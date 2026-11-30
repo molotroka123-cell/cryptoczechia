@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>/cryptoczechia/en/</link>
+  <atom:link href="/cryptoczechia/en/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
+  <lastBuildDate>Mon, 30 Nov 2026 08:00:00 +0100</lastBuildDate>
+  <item><title>Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap</title><link>/cryptoczechia/en/articles/crypto-tax-czech-republic-2026/</link>
+    <guid isPermaLink="false">/cryptoczechia/en/articles/crypto-tax-czech-republic-2026/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Tax</category>
+    <description>How crypto sales are taxed in Czechia since 15 February 2025: the 3-year holding test, the CZK 100,000 exemption, the stablecoin exception and the CZK 40m cap.</description></item>
+  <item><title>How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register</title><link>/cryptoczechia/en/articles/how-to-check-crypto-licence-mica/</link>
+    <guid isPermaLink="false">/cryptoczechia/en/articles/how-to-check-crypto-licence-mica/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Regulation</category>
+    <description>Since 1 July 2026 only MiCA-authorised firms may offer crypto services in Czechia. How to check a licence in the ČNB's JERRS lists and the ESMA register.</description></item>
+  <item><title>Stablecoins in the EU after MiCA: why USDT is disappearing and what USDC and EURC mean</title><link>/cryptoczechia/en/articles/stablecoins-after-mica-usdt-usdc-eurc/</link>
+    <guid isPermaLink="false">/cryptoczechia/en/articles/stablecoins-after-mica-usdt-usdc-eurc/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <description>Why regulated EU exchanges stopped offering USDT under MiCA, what ESMA expects from October 2026 and how stablecoins are taxed in the Czech Republic.</description></item>
+  <item><title>How to buy bitcoin safely in Prague: bank, exchange, bitcoin ATM or OTC</title><link>/cryptoczechia/en/articles/how-to-buy-bitcoin-safely-in-prague/</link>
+    <guid isPermaLink="false">/cryptoczechia/en/articles/how-to-buy-bitcoin-safely-in-prague/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Prague</category>
+    <description>A neutral guide to buying bitcoin in Prague and Czechia after MiCA: banking apps, licensed exchanges, bitcoin ATMs, OTC deals and safe storage.</description></item>
+  <item><title>Crypto scams in the Czech Republic: how to spot them and what to do if it has already happened</title><link>/cryptoczechia/en/articles/crypto-scams-czech-republic/</link>
+    <guid isPermaLink="false">/cryptoczechia/en/articles/crypto-scams-czech-republic/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Security</category>
+    <description>Fake "AI" trading platforms, calls in the name of the ČNB or police, remote access to your PC. Typical crypto scams in Czechia and what to do if you have paid.</description></item>
+  <item><title>Prague's bitcoin scene after the end of Paralelní Polis</title><link>/cryptoczechia/en/articles/prague-bitcoin-scene-after-paralelni-polis/</link>
+    <guid isPermaLink="false">/cryptoczechia/en/articles/prague-bitcoin-scene-after-paralelni-polis/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Prague</category>
+    <description>For 12 years Paralelní Polis in Prague was the symbol of the Czech crypto scene. Why it ended, what is at Dělnická 43 now and where the community meets.</description></item>
+</channel></rss>

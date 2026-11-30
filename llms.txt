@@ -1,0 +1,34 @@
+# CryptoCzechia
+
+> Independent crypto news and guides for the Czech Republic, published in Czech (primary), English and Russian. Every article is fact-checked against official sources (ČNB, Czech Financial Administration, e-Sbírka, EUR-Lex, ESMA) and ends with a list of sources. Content is information only, not investment or tax advice.
+
+Articles are dated 30 November 2026. Authored by the CryptoCzechia editorial team.
+
+## Články (čeština)
+- [Daně z kryptoměn v Česku: časový test, hodnotový test a limit 40 milionů](/cryptoczechia/clanky/dane-z-kryptomen-2026/): Jak se v Česku daní prodej kryptoměn podle pravidel platných od 15. 2. 2025: tříletý časový test, osvobození do 100 000 Kč ročně, výjimka pro stablecoiny a limit 40 milionů.
+- [Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP](/cryptoczechia/clanky/jak-overit-licenci-kryptosluzby-mica/): Od 1. 7. 2026 smí v Česku poskytovat služby s kryptoaktivy jen subjekty s povolením podle MiCA. Návod, jak licenci ověřit v seznamu ČNB (JERRS) a v registru ESMA.
+- [Stablecoiny v EU po MiCA: proč mizí USDT a co znamenají USDC a EURC](/cryptoczechia/clanky/stablecoiny-po-mica-usdt-usdc-eurc/): MiCA rozlišuje e-money tokeny a tokeny vázané na aktiva. Vysvětlujeme, proč regulované burzy v EU přestaly nabízet USDT, co požaduje ESMA od října 2026 a jak stablecoiny zdaňuje Česko.
+- [Jak bezpečně koupit bitcoin v Praze: banka, burza, bitcoinmat, nebo OTC](/cryptoczechia/clanky/jak-bezpecne-koupit-bitcoin-v-praze/): Neutrální průvodce nákupem bitcoinu v Praze a v Česku po konci přechodného období MiCA: bankovní aplikace, licencované burzy a směnárny, bitcoinmaty, OTC obchody a bezpečné uložení.
+- [Kryptopodvody v Česku: jak je poznat a co dělat, když už se to stalo](/cryptoczechia/clanky/kryptopodvody-jak-je-poznat/): Falešné „AI" obchodní platformy, telefonáty jménem ČNB či policie, vzdálený přístup do počítače. Přehled typických kryptopodvodů podle varování ČNB a Policie ČR a postup, když už jste peníze poslali.
+- [Pražská bitcoinová scéna po konci Paralelní Polis](/cryptoczechia/clanky/prazska-bitcoinova-scena-po-paralelni-polis/): Paralelní Polis v Holešovicích byla dvanáct let symbolem české kryptoscény. Jak vznikla, proč skončila, co je dnes v černém domě v Dělnické 43 a kde se pražská komunita potkává dnes.
+
+## Articles (English)
+- [Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap](/cryptoczechia/en/articles/crypto-tax-czech-republic-2026/): How crypto sales are taxed in Czechia since 15 February 2025: the 3-year holding test, the CZK 100,000 exemption, the stablecoin exception and the CZK 40m cap.
+- [How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register](/cryptoczechia/en/articles/how-to-check-crypto-licence-mica/): Since 1 July 2026 only MiCA-authorised firms may offer crypto services in Czechia. How to check a licence in the ČNB's JERRS lists and the ESMA register.
+- [Stablecoins in the EU after MiCA: why USDT is disappearing and what USDC and EURC mean](/cryptoczechia/en/articles/stablecoins-after-mica-usdt-usdc-eurc/): Why regulated EU exchanges stopped offering USDT under MiCA, what ESMA expects from October 2026 and how stablecoins are taxed in the Czech Republic.
+- [How to buy bitcoin safely in Prague: bank, exchange, bitcoin ATM or OTC](/cryptoczechia/en/articles/how-to-buy-bitcoin-safely-in-prague/): A neutral guide to buying bitcoin in Prague and Czechia after MiCA: banking apps, licensed exchanges, bitcoin ATMs, OTC deals and safe storage.
+- [Crypto scams in the Czech Republic: how to spot them and what to do if it has already happened](/cryptoczechia/en/articles/crypto-scams-czech-republic/): Fake "AI" trading platforms, calls in the name of the ČNB or police, remote access to your PC. Typical crypto scams in Czechia and what to do if you have paid.
+- [Prague's bitcoin scene after the end of Paralelní Polis](/cryptoczechia/en/articles/prague-bitcoin-scene-after-paralelni-polis/): For 12 years Paralelní Polis in Prague was the symbol of the Czech crypto scene. Why it ended, what is at Dělnická 43 now and where the community meets.
+
+## Статьи (русский)
+- [Налоги на криптовалюту в Чехии: тест времени, тест суммы и лимит 40 миллионов](/cryptoczechia/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/): Налоги на продажу криптовалюты в Чехии с 15.02.2025: трёхлетний тест владения, освобождение до 100 000 крон в год, исключение для стейблкоинов и лимит 40 млн.
+- [Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP](/cryptoczechia/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/): С 1 июля 2026 г. оказывать криптоуслуги в Чехии могут только компании с лицензией MiCA. Как проверить её в списке ČNB (JERRS) и в реестре ESMA.
+- [Стейблкоины в ЕС после MiCA: почему исчезает USDT и что означают USDC и EURC](/cryptoczechia/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/): Почему биржи ЕС убрали USDT, чего ESMA требует с октября 2026 г., чем EMT отличаются от ART по MiCA и как стейблкоины облагаются налогом в Чехии.
+- [Как безопасно купить биткоин в Праге: банк, биржа, биткоинмат или OTC](/cryptoczechia/ru/stati/kak-bezopasno-kupit-bitkoin-v-prage/): Нейтральный гид по покупке биткоина в Праге и Чехии после переходного периода MiCA: банковские приложения, лицензированные биржи, биткоинматы, OTC и хранение.
+- [Криптомошенничество в Чехии: как его распознать и что делать, если это уже случилось](/cryptoczechia/ru/stati/kriptomoshennichestvo-v-chehii/): Фальшивые «ИИ»-платформы, звонки от имени ČNB или полиции, удалённый доступ к ПК. Типичные криптомошенничества в Чехии и что делать, если деньги уже ушли.
+- [Биткоин-сцена Праги после закрытия Paralelní Polis](/cryptoczechia/ru/stati/bitkoin-scena-pragi-posle-paralelni-polis/): Paralelní Polis 12 лет была символом криптосцены Чехии. Как она возникла, почему закрылась, что сейчас в доме на Dělnická 43 и где собирается сообщество.
+
+## Pages
+- [O nás / About](/cryptoczechia/o-nas/): editorial independence, corrections policy, image credits
+- [Reklama / Advertise](/cryptoczechia/reklama/): ads accepted only from licensed crypto-asset service providers
+- [RSS (cs)](/cryptoczechia/feed.xml), [RSS (en)](/cryptoczechia/en/feed.xml), [RSS (ru)](/cryptoczechia/ru/feed.xml)

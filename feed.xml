@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel><title>CryptoCzechia — Český kryptoměnový deník</title><link>/cryptoczechia/</link>
+  <atom:link href="/cryptoczechia/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Nezávislé zprávy a průvodce o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, trhy a pražská bitcoinová scéna.</description><language>cs</language>
+  <lastBuildDate>Mon, 30 Nov 2026 08:00:00 +0100</lastBuildDate>
+  <item><title>Daně z kryptoměn v Česku: časový test, hodnotový test a limit 40 milionů</title><link>/cryptoczechia/clanky/dane-z-kryptomen-2026/</link>
+    <guid isPermaLink="false">/cryptoczechia/clanky/dane-z-kryptomen-2026/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Daně</category>
+    <description>Jak se v Česku daní prodej kryptoměn podle pravidel platných od 15. 2. 2025: tříletý časový test, osvobození do 100 000 Kč ročně, výjimka pro stablecoiny a limit 40 milionů.</description></item>
+  <item><title>Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP</title><link>/cryptoczechia/clanky/jak-overit-licenci-kryptosluzby-mica/</link>
+    <guid isPermaLink="false">/cryptoczechia/clanky/jak-overit-licenci-kryptosluzby-mica/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Regulace</category>
+    <description>Od 1. 7. 2026 smí v Česku poskytovat služby s kryptoaktivy jen subjekty s povolením podle MiCA. Návod, jak licenci ověřit v seznamu ČNB (JERRS) a v registru ESMA.</description></item>
+  <item><title>Stablecoiny v EU po MiCA: proč mizí USDT a co znamenají USDC a EURC</title><link>/cryptoczechia/clanky/stablecoiny-po-mica-usdt-usdc-eurc/</link>
+    <guid isPermaLink="false">/cryptoczechia/clanky/stablecoiny-po-mica-usdt-usdc-eurc/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Trhy</category>
+    <description>MiCA rozlišuje e-money tokeny a tokeny vázané na aktiva. Vysvětlujeme, proč regulované burzy v EU přestaly nabízet USDT, co požaduje ESMA od října 2026 a jak stablecoiny zdaňuje Česko.</description></item>
+  <item><title>Jak bezpečně koupit bitcoin v Praze: banka, burza, bitcoinmat, nebo OTC</title><link>/cryptoczechia/clanky/jak-bezpecne-koupit-bitcoin-v-praze/</link>
+    <guid isPermaLink="false">/cryptoczechia/clanky/jak-bezpecne-koupit-bitcoin-v-praze/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Praha</category>
+    <description>Neutrální průvodce nákupem bitcoinu v Praze a v Česku po konci přechodného období MiCA: bankovní aplikace, licencované burzy a směnárny, bitcoinmaty, OTC obchody a bezpečné uložení.</description></item>
+  <item><title>Kryptopodvody v Česku: jak je poznat a co dělat, když už se to stalo</title><link>/cryptoczechia/clanky/kryptopodvody-jak-je-poznat/</link>
+    <guid isPermaLink="false">/cryptoczechia/clanky/kryptopodvody-jak-je-poznat/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Bezpečnost</category>
+    <description>Falešné „AI" obchodní platformy, telefonáty jménem ČNB či policie, vzdálený přístup do počítače. Přehled typických kryptopodvodů podle varování ČNB a Policie ČR a postup, když už jste peníze poslali.</description></item>
+  <item><title>Pražská bitcoinová scéna po konci Paralelní Polis</title><link>/cryptoczechia/clanky/prazska-bitcoinova-scena-po-paralelni-polis/</link>
+    <guid isPermaLink="false">/cryptoczechia/clanky/prazska-bitcoinova-scena-po-paralelni-polis/</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Praha</category>
+    <description>Paralelní Polis v Holešovicích byla dvanáct let symbolem české kryptoscény. Jak vznikla, proč skončila, co je dnes v černém domě v Dělnické 43 a kde se pražská komunita potkává dnes.</description></item>
+</channel></rss>
