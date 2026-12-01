@@ -48,5 +48,5 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://molotroka123-cell.github.io/cryptoczechia/sitemap.xml
-Sitemap: https://molotroka123-cell.github.io/cryptoczechia/sitemap-news.xml
+Sitemap: https://cryptoczechia.com/sitemap.xml
+Sitemap: https://cryptoczechia.com/sitemap-news.xml

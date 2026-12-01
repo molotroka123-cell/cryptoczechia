@@ -1,59 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-<channel><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://molotroka123-cell.github.io/cryptoczechia/</link>
-  <atom:link href="https://molotroka123-cell.github.io/cryptoczechia/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link>
+  <atom:link href="https://cryptoczechia.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
   <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0100</lastBuildDate>
-  <item><title>Bitcoin lost almost a quarter of its value in November 2026. What happened and what it means</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/bitcoin-november-2026-crash/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/bitcoin-november-2026-crash/</guid>
+  <item><title>Bitcoin lost almost a quarter of its value in November 2026. What happened and what it means</title><link>https://cryptoczechia.com/articles/bitcoin-november-2026-crash/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/bitcoin-november-2026-crash/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
     <description>Bitcoin ended November 2026 near $59,500, 24% below where the month began. The key days, the liquidations and the causes reported by the media.</description></item>
-  <item><title>DAC8: Brussels gives Czechia two months. What it means for crypto holders</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/dac8-czechia-two-months/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/dac8-czechia-two-months/</guid>
+  <item><title>DAC8: Brussels gives Czechia two months. What it means for crypto holders</title><link>https://cryptoczechia.com/articles/dac8-czechia-two-months/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/dac8-czechia-two-months/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Tax</category>
     <description>On 19 November 2026 the European Commission told Czechia to fully transpose the DAC8 crypto reporting directive. What is reported, from when, and who is affected.</description></item>
-  <item><title>Five months after the MiCA transition ended: 11 firms hold a Czech licence</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/mica-transition-over-11-licences/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/mica-transition-over-11-licences/</guid>
+  <item><title>Five months after the MiCA transition ended: 11 firms hold a Czech licence</title><link>https://cryptoczechia.com/articles/mica-transition-over-11-licences/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/mica-transition-over-11-licences/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Regulation</category>
     <description>Since 1 July 2026 only firms authorised under MiCA may offer crypto services in Czechia. The CNB assessed 251 applications and authorised 11 entities. What it means for clients.</description></item>
-  <item><title>A year of bitcoin at the Czech National Bank: what we know about the $1 million test portfolio</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/cnb-bitcoin-test-portfolio-one-year/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/cnb-bitcoin-test-portfolio-one-year/</guid>
+  <item><title>A year of bitcoin at the Czech National Bank: what we know about the $1 million test portfolio</title><link>https://cryptoczechia.com/articles/cnb-bitcoin-test-portfolio-one-year/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/cnb-bitcoin-test-portfolio-one-year/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
     <description>In November 2025 the CNB bought digital assets for the first time — a $1 million test portfolio including bitcoin. What it tests, why it is not part of the reserves and what the 2026 downturn means for it.</description></item>
-  <item><title>Anthropic published formal proofs about lattice cryptography. Do they threaten bitcoin?</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/anthropic-lattice-proofs-quantum-bitcoin/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/anthropic-lattice-proofs-quantum-bitcoin/</guid>
+  <item><title>Anthropic published formal proofs about lattice cryptography. Do they threaten bitcoin?</title><link>https://cryptoczechia.com/articles/anthropic-lattice-proofs-quantum-bitcoin/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/anthropic-lattice-proofs-quantum-bitcoin/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Security</category>
     <description>On 30 November 2026 Anthropic released four mathematical papers on lattice problems with proofs checked in Lean 4. What they contain, why they are not a practical attack and why they do not directly concern bitcoin.</description></item>
-  <item><title>Leverage and liquidations: what November 2026 taught small traders</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/leverage-liquidations-november-lessons/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/leverage-liquidations-november-lessons/</guid>
+  <item><title>Leverage and liquidations: what November 2026 taught small traders</title><link>https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Security</category>
     <description>In November 2026 billions of dollars of leveraged crypto positions were liquidated. How liquidation works, how much movement 5× or 10× leverage survives, and why a 99% win rate need not mean profit.</description></item>
-  <item><title>Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/crypto-tax-czech-republic-2026/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/crypto-tax-czech-republic-2026/</guid>
+  <item><title>Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap</title><link>https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Tax</category>
     <description>How crypto sales are taxed in Czechia since 15 February 2025: the 3-year holding test, the CZK 100,000 exemption, the stablecoin exception and the CZK 40m cap.</description></item>
-  <item><title>How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/how-to-check-crypto-licence-mica/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/how-to-check-crypto-licence-mica/</guid>
+  <item><title>How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register</title><link>https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Regulation</category>
     <description>Since 1 July 2026 only MiCA-authorised firms may offer crypto services in Czechia. How to check a licence in the ČNB's JERRS lists and the ESMA register.</description></item>
-  <item><title>Stablecoins in the EU after MiCA: why USDT is disappearing and what USDC and EURC mean</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/stablecoins-after-mica-usdt-usdc-eurc/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/stablecoins-after-mica-usdt-usdc-eurc/</guid>
+  <item><title>Stablecoins in the EU after MiCA: why USDT is disappearing and what USDC and EURC mean</title><link>https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Markets</category>
     <description>Why regulated EU exchanges stopped offering USDT under MiCA, what ESMA expects from October 2026 and how stablecoins are taxed in the Czech Republic.</description></item>
-  <item><title>How to buy bitcoin safely in Prague: bank, exchange, bitcoin ATM or OTC</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/how-to-buy-bitcoin-safely-in-prague/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/how-to-buy-bitcoin-safely-in-prague/</guid>
+  <item><title>How to buy bitcoin safely in Prague: bank, exchange, bitcoin ATM or OTC</title><link>https://cryptoczechia.com/articles/how-to-buy-bitcoin-safely-in-prague/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/how-to-buy-bitcoin-safely-in-prague/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Prague</category>
     <description>A neutral guide to buying bitcoin in Prague and Czechia after MiCA: banking apps, licensed exchanges, bitcoin ATMs, OTC deals and safe storage.</description></item>
-  <item><title>Crypto scams in the Czech Republic: how to spot them and what to do if it has already happened</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/crypto-scams-czech-republic/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/crypto-scams-czech-republic/</guid>
+  <item><title>Crypto scams in the Czech Republic: how to spot them and what to do if it has already happened</title><link>https://cryptoczechia.com/articles/crypto-scams-czech-republic/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/crypto-scams-czech-republic/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Security</category>
     <description>Fake "AI" trading platforms, calls in the name of the ČNB or police, remote access to your PC. Typical crypto scams in Czechia and what to do if you have paid.</description></item>
-  <item><title>Prague's bitcoin scene after the end of Paralelní Polis</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/prague-bitcoin-scene-after-paralelni-polis/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/prague-bitcoin-scene-after-paralelni-polis/</guid>
+  <item><title>Prague's bitcoin scene after the end of Paralelní Polis</title><link>https://cryptoczechia.com/articles/prague-bitcoin-scene-after-paralelni-polis/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/prague-bitcoin-scene-after-paralelni-polis/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Prague</category>
     <description>For 12 years Paralelní Polis in Prague was the symbol of the Czech crypto scene. Why it ended, what is at Dělnická 43 now and where the community meets.</description></item>
-  <item><title>Daily market brief 1 December 2026: bitcoin at CZK 1,359,172 (+3.2% in 24 h)</title><link>https://molotroka123-cell.github.io/cryptoczechia/articles/daily-market-brief-2026-12-01/</link>
-    <guid isPermaLink="true">https://molotroka123-cell.github.io/cryptoczechia/articles/daily-market-brief-2026-12-01/</guid>
+  <item><title>Daily market brief 1 December 2026: bitcoin at CZK 1,359,172 (+3.2% in 24 h)</title><link>https://cryptoczechia.com/articles/daily-market-brief-2026-12-01/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/daily-market-brief-2026-12-01/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
     <description>Bitcoin, Ether, Solana, XRP and stablecoin prices in Czech crowns on 1 December 2026, with 24-hour and 7-day changes. An automatic CryptoCzechia brief from CoinGecko data.</description></item>
 </channel></rss>
