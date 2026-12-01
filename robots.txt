@@ -1,4 +1,4 @@
-# CryptoCzechia — all crawlers, including AI assistants, are welcome.
+# CryptoCzechia — all search & AI crawlers are welcome.
 
 User-agent: GPTBot
 Allow: /
@@ -30,7 +30,16 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
+User-agent: Googlebot-News
+Allow: /
+
 User-agent: Bingbot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: SeznamBot
 Allow: /
 
 User-agent: Applebot-Extended
@@ -39,4 +48,5 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://cryptoczechia.com/sitemap.xml
+Sitemap: https://molotroka123-cell.github.io/cryptoczechia/sitemap.xml
+Sitemap: https://molotroka123-cell.github.io/cryptoczechia/sitemap-news.xml
