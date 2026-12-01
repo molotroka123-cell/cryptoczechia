@@ -5,6 +5,7 @@
 Latest update: 1 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Articles (English)
+- [Warren Buffett dies at 96. The investor who called bitcoin "rat poison squared"](https://cryptoczechia.com/articles/warren-buffett-dies-96/): Berkshire Hathaway announced on 1 December 2026 that Warren Buffett, its chairman emeritus, has died at 96. What we know, the tributes, and his long scepticism of bitcoin.
 - [Bitcoin lost almost a quarter of its value in November 2026. What happened and what it means](https://cryptoczechia.com/articles/bitcoin-november-2026-crash/): Bitcoin ended November 2026 near $59,500, 24% below where the month began. The key days, the liquidations and the causes reported by the media.
 - [DAC8: Brussels gives Czechia two months. What it means for crypto holders](https://cryptoczechia.com/articles/dac8-czechia-two-months/): On 19 November 2026 the European Commission told Czechia to fully transpose the DAC8 crypto reporting directive. What is reported, from when, and who is affected.
 - [Five months after the MiCA transition ended: 11 firms hold a Czech licence](https://cryptoczechia.com/articles/mica-transition-over-11-licences/): Since 1 July 2026 only firms authorised under MiCA may offer crypto services in Czechia. The CNB assessed 251 applications and authorised 11 entities. What it means for clients.
@@ -20,6 +21,7 @@ Latest update: 1 December 2026. Authored by the CryptoCzechia editorial team.
 - [Daily market brief 1 December 2026: bitcoin at CZK 1,360,542 (+2.8% in 24 h)](https://cryptoczechia.com/articles/daily-market-brief-2026-12-01/): Bitcoin, Ether, Solana, XRP and stablecoin prices in Czech crowns on 1 December 2026, with 24-hour and 7-day changes. An automatic CryptoCzechia brief from CoinGecko data.
 
 ## Články (čeština)
+- [Zemřel Warren Buffett (96). Investor, který bitcoin nazval „jedem na krysy na druhou"](https://cryptoczechia.com/cs/clanky/warren-buffett-zemrel-96/): Berkshire Hathaway 1. prosince 2026 oznámila, že její čestný předseda Warren Buffett zemřel ve věku 96 let. Co víme, reakce a jeho dlouholetá skepse k bitcoinu.
 - [Bitcoin v listopadu 2026 ztratil téměř čtvrtinu hodnoty. Co se stalo a co z toho plyne](https://cryptoczechia.com/cs/clanky/bitcoin-listopad-2026-pad/): Bitcoin zakončil listopad 2026 kolem 59 500 USD, o 24 % níž než na začátku měsíce. Přehled klíčových dnů, likvidací a příčin, o kterých píší média.
 - [DAC8: Brusel dal Česku dva měsíce. Co to znamená pro držitele kryptoměn](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/): Evropská komise 19. listopadu 2026 vyzvala Česko k plné transpozici směrnice DAC8 o hlášení kryptotransakcí. Co se hlásí, od kdy a koho se to týká.
 - [Pět měsíců po konci přechodného období MiCA: licenci v Česku má 11 firem](https://cryptoczechia.com/cs/clanky/mica-konec-prechodneho-obdobi-11-licenci/): Od 1. července 2026 smějí v Česku nabízet kryptoslužby jen firmy s povolením podle MiCA. ČNB posoudila 251 žádostí, licenci udělila 11 subjektům. Co to znamená pro klienty.
@@ -35,6 +37,7 @@ Latest update: 1 December 2026. Authored by the CryptoCzechia editorial team.
 - [Denní přehled trhu 1. 12. 2026: bitcoin 1 360 542 Kč (+2,8 % za 24 h)](https://cryptoczechia.com/cs/clanky/denni-prehled-trhu-2026-12-01/): Ceny bitcoinu, etherea, solany, XRP a stablecoinů v korunách k 1. 12. 2026, změny za 24 hodin a 7 dní. Automatický přehled CryptoCzechia z dat CoinGecko.
 
 ## Статьи (русский)
+- [Умер Уоррен Баффет (96). Инвестор, назвавший биткоин «крысиным ядом в квадрате»](https://cryptoczechia.com/ru/stati/umer-uorren-baffet-96/): Berkshire Hathaway 1 декабря 2026 года объявила, что её почётный председатель Уоррен Баффет умер в возрасте 96 лет. Что известно, реакция и его многолетний скепсис к биткоину.
 - [Биткоин в ноябре 2026 потерял почти четверть стоимости. Что произошло и что из этого следует](https://cryptoczechia.com/ru/stati/bitkoin-noyabr-2026-padenie/): Биткоин закончил ноябрь 2026 около 59 500 долларов — на 24 % ниже начала месяца. Ключевые дни, ликвидации и причины, о которых пишут СМИ.
 - [DAC8: Брюссель дал Чехии два месяца. Что это значит для владельцев криптовалют](https://cryptoczechia.com/ru/stati/dac8-chehiya-dva-mesyaca/): 19 ноября 2026 Еврокомиссия потребовала от Чехии полностью перенести в своё право директиву DAC8 об отчётности по криптосделкам. Что сообщается, с какого момента и кого касается.
 - [Пять месяцев после конца переходного периода MiCA: лицензия в Чехии есть у 11 компаний](https://cryptoczechia.com/ru/stati/mica-konec-perehodnogo-perioda/): С 1 июля 2026 года криптоуслуги в Чехии могут предлагать только компании с разрешением по MiCA. ЧНБ рассмотрел 251 заявку и выдал лицензию 11 компаниям. Что это значит для клиентов.
