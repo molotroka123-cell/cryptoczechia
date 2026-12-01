@@ -19,7 +19,9 @@
   function num(el) { var v = parseFloat(String(el.value).replace(",", ".")); return isFinite(v) && v > 0 ? v : 0; }
 
   function price(root) {
-    var lang = root.dataset.lang, t = TXT[lang], p = null, last = "btc";
+    var lang = root.dataset.lang, t = TXT[lang], p = null, last = "btc", coin = root.dataset.coin || "bitcoin";
+    function m(v) { return v >= 100 ? 0 : v >= 1 ? 2 : 4; }
+    if (+root.dataset.czk) p = { czk: +root.dataset.czk, eur: +root.dataset.eur, usd: +root.dataset.usd };
     var q = function (k) { return $(root, '[data-tp="' + k + '"]'); };
     var inB = q("in-btc"), inF = q("in-fiat"), cur = q("cur");
     function conv(from) {
@@ -33,19 +35,19 @@
     inF.addEventListener("input", function () { conv("fiat"); });
     cur.addEventListener("change", function () { conv(last); });
     function load() {
-      getJSON(API + "/simple/price?ids=bitcoin&vs_currencies=czk,eur,usd&include_24hr_change=true").then(function (d) {
-        var b = d.bitcoin; p = { czk: b.czk, eur: b.eur, usd: b.usd };
-        q("czk").textContent = fmt(lang, b.czk, "czk");
-        q("eur").textContent = fmt(lang, b.eur, "eur");
-        q("usd").textContent = fmt(lang, b.usd, "usd");
+      getJSON(API + "/simple/price?ids=" + coin + "&vs_currencies=czk,eur,usd&include_24hr_change=true").then(function (d) {
+        var b = d[coin]; p = { czk: b.czk, eur: b.eur, usd: b.usd };
+        q("czk").textContent = fmt(lang, b.czk, "czk", m(b.czk));
+        q("eur").textContent = fmt(lang, b.eur, "eur", m(b.eur));
+        q("usd").textContent = fmt(lang, b.usd, "usd", m(b.usd));
         var ch = b.czk_24h_change, el = q("ch");
         el.textContent = (ch >= 0 ? "▲ " : "▼ ") + fmt(lang, Math.abs(ch), null, 2) + " % (" + t.ch + ")";
         el.className = "tp-ch " + (ch >= 0 ? "up" : "down");
         conv(last);
-      }).catch(function () { q("ch").textContent = t.fail; });
+      }).catch(function () { var el = q("ch"); el.textContent = p ? "" : t.fail; el.className = "tp-ch"; el.style.whiteSpace = "normal"; conv(last); });
     }
     function chart() {
-      getJSON(API + "/coins/bitcoin/market_chart?vs_currency=czk&days=30").then(function (d) {
+      getJSON(API + "/coins/" + coin + "/market_chart?vs_currency=czk&days=30").then(function (d) {
         var pts = d.prices; if (!pts || pts.length < 2) return;
         var box = q("chart"), W = Math.max(280, Math.round(box.clientWidth || 800)), H = Math.max(160, Math.round(W * 7 / 16)), P = 8, L = 58, B = 26;
         var xs = pts.map(function (x) { return x[0]; }), ys = pts.map(function (x) { return x[1]; });
@@ -59,7 +61,7 @@
         for (i = 0; i <= 3; i++) {
           v = lo + (hi - lo) * i / 3;
           g += '<line x1="' + L + '" x2="' + (W - P) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '" stroke="var(--line)"/>' +
-            '<text x="' + (L - 6) + '" y="' + (Y(v) + 4).toFixed(1) + '" text-anchor="end" font-size="12" fill="var(--ink-3)">' + fmt(lang, Math.round(v / 1000), null, 0) + "k</text>";
+            '<text x="' + (L - 6) + '" y="' + (Y(v) + 4).toFixed(1) + '" text-anchor="end" font-size="12" fill="var(--ink-3)">' + (hi >= 20000 ? fmt(lang, Math.round(v / 1000), null, 0) + "k" : fmt(lang, v, null, hi >= 100 ? 0 : 2)) + "</text>";
         }
         var nx = W < 500 ? 2 : 4;
         for (i = 0; i <= nx; i++) {
@@ -70,9 +72,9 @@
         q("chart").innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" aria-hidden="true">' + g +
           '<path d="' + line + "L" + X(x1).toFixed(1) + " " + (H - B) + "L" + L + " " + (H - B) + 'Z" fill="' + col + '" opacity=".1"/>' +
           '<path d="' + line + '" fill="none" stroke="' + col + '" stroke-width="2.2" vector-effect="non-scaling-stroke"/></svg>';
-      }).catch(function () { q("chart").textContent = t.fail; });
+      }).catch(function () { var c = q("chart"); c.textContent = t.fail; c.className += " tool-note"; });
     }
-    load(); chart(); setInterval(load, 60000);
+    conv("btc"); load(); chart(); setInterval(load, 60000);
   }
 
   function register(root) {
