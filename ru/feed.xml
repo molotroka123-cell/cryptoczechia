@@ -1,59 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-<channel><title>CryptoCzechia — Криптоновости Чехии</title><link>/cryptoczechia/ru/</link>
-  <atom:link href="/cryptoczechia/ru/feed.xml" rel="self" type="application/rss+xml"/>
+<channel><title>CryptoCzechia — Криптоновости Чехии</title><link>https://cryptoczechia.com/ru/</link>
+  <atom:link href="https://cryptoczechia.com/ru/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Независимые новости и гиды о криптовалютах в Чехии: регулирование MiCA и ČNB, налоги на криптовалюту, безопасность, рынки и биткоин-сцена Праги.</description><language>ru</language>
   <lastBuildDate>Mon, 30 Nov 2026 08:00:00 +0100</lastBuildDate>
-  <item><title>Биткоин в ноябре 2026 потерял почти четверть стоимости. Что произошло и что из этого следует</title><link>/cryptoczechia/ru/stati/bitkoin-noyabr-2026-padenie/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/bitkoin-noyabr-2026-padenie/</guid>
+  <item><title>Биткоин в ноябре 2026 потерял почти четверть стоимости. Что произошло и что из этого следует</title><link>https://cryptoczechia.com/ru/stati/bitkoin-noyabr-2026-padenie/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/bitkoin-noyabr-2026-padenie/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Рынки</category>
     <description>Биткоин закончил ноябрь 2026 около 59 500 долларов — на 24 % ниже начала месяца. Ключевые дни, ликвидации и причины, о которых пишут СМИ.</description></item>
-  <item><title>DAC8: Брюссель дал Чехии два месяца. Что это значит для владельцев криптовалют</title><link>/cryptoczechia/ru/stati/dac8-chehiya-dva-mesyaca/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/dac8-chehiya-dva-mesyaca/</guid>
+  <item><title>DAC8: Брюссель дал Чехии два месяца. Что это значит для владельцев криптовалют</title><link>https://cryptoczechia.com/ru/stati/dac8-chehiya-dva-mesyaca/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/dac8-chehiya-dva-mesyaca/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Налоги</category>
     <description>19 ноября 2026 Еврокомиссия потребовала от Чехии полностью перенести в своё право директиву DAC8 об отчётности по криптосделкам. Что сообщается, с какого момента и кого касается.</description></item>
-  <item><title>Пять месяцев после конца переходного периода MiCA: лицензия в Чехии есть у 11 компаний</title><link>/cryptoczechia/ru/stati/mica-konec-perehodnogo-perioda/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/mica-konec-perehodnogo-perioda/</guid>
+  <item><title>Пять месяцев после конца переходного периода MiCA: лицензия в Чехии есть у 11 компаний</title><link>https://cryptoczechia.com/ru/stati/mica-konec-perehodnogo-perioda/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/mica-konec-perehodnogo-perioda/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Регулирование</category>
     <description>С 1 июля 2026 года криптоуслуги в Чехии могут предлагать только компании с разрешением по MiCA. ЧНБ рассмотрел 251 заявку и выдал лицензию 11 компаниям. Что это значит для клиентов.</description></item>
-  <item><title>Год с биткоином в ЧНБ: что известно о тестовом портфеле на миллион долларов</title><link>/cryptoczechia/ru/stati/cnb-bitkoin-testovyi-portfel-god/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/cnb-bitkoin-testovyi-portfel-god/</guid>
+  <item><title>Год с биткоином в ЧНБ: что известно о тестовом портфеле на миллион долларов</title><link>https://cryptoczechia.com/ru/stati/cnb-bitkoin-testovyi-portfel-god/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/cnb-bitkoin-testovyi-portfel-god/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Рынки</category>
     <description>В ноябре 2025 года ЧНБ впервые купил цифровые активы — тестовый портфель на 1 млн долларов с биткоином. Что именно тестируется, почему это не резервы и что значит для него спад 2026 года.</description></item>
-  <item><title>Anthropic опубликовал формальные доказательства о решёточной криптографии. Угрожает ли это биткоину?</title><link>/cryptoczechia/ru/stati/anthropic-reshetki-kvantovye-algoritmy-bitkoin/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/anthropic-reshetki-kvantovye-algoritmy-bitkoin/</guid>
+  <item><title>Anthropic опубликовал формальные доказательства о решёточной криптографии. Угрожает ли это биткоину?</title><link>https://cryptoczechia.com/ru/stati/anthropic-reshetki-kvantovye-algoritmy-bitkoin/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/anthropic-reshetki-kvantovye-algoritmy-bitkoin/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Безопасность</category>
     <description>30 ноября 2026 года Anthropic выложил четыре математические работы о решёточных задачах с доказательствами, проверенными в Lean 4. Что в них, почему это не практическая атака и почему биткоин напрямую не затронут.</description></item>
-  <item><title>Плечо и ликвидации: чему ноябрь 2026 научил частных трейдеров</title><link>/cryptoczechia/ru/stati/plecho-i-likvidacii-uroki-noyabrya/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/plecho-i-likvidacii-uroki-noyabrya/</guid>
+  <item><title>Плечо и ликвидации: чему ноябрь 2026 научил частных трейдеров</title><link>https://cryptoczechia.com/ru/stati/plecho-i-likvidacii-uroki-noyabrya/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/plecho-i-likvidacii-uroki-noyabrya/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Безопасность</category>
     <description>В ноябре 2026 года ликвидировали криптопозиции с плечом на миллиарды долларов. Как работает ликвидация, какое движение выдерживает плечо 5× или 10× и почему 99 % прибыльных сделок не означают прибыль.</description></item>
-  <item><title>Налоги на криптовалюту в Чехии: тест времени, тест суммы и лимит 40 миллионов</title><link>/cryptoczechia/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/</guid>
+  <item><title>Налоги на криптовалюту в Чехии: тест времени, тест суммы и лимит 40 миллионов</title><link>https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Налоги</category>
     <description>Налоги на продажу криптовалюты в Чехии с 15.02.2025: трёхлетний тест владения, освобождение до 100 000 крон в год, исключение для стейблкоинов и лимит 40 млн.</description></item>
-  <item><title>Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP</title><link>/cryptoczechia/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/</guid>
+  <item><title>Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP</title><link>https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Регулирование</category>
     <description>С 1 июля 2026 г. оказывать криптоуслуги в Чехии могут только компании с лицензией MiCA. Как проверить её в списке ČNB (JERRS) и в реестре ESMA.</description></item>
-  <item><title>Стейблкоины в ЕС после MiCA: почему исчезает USDT и что означают USDC и EURC</title><link>/cryptoczechia/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/</guid>
+  <item><title>Стейблкоины в ЕС после MiCA: почему исчезает USDT и что означают USDC и EURC</title><link>https://cryptoczechia.com/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Рынки</category>
     <description>Почему биржи ЕС убрали USDT, чего ESMA требует с октября 2026 г., чем EMT отличаются от ART по MiCA и как стейблкоины облагаются налогом в Чехии.</description></item>
-  <item><title>Как безопасно купить биткоин в Праге: банк, биржа, биткоинмат или OTC</title><link>/cryptoczechia/ru/stati/kak-bezopasno-kupit-bitkoin-v-prage/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/kak-bezopasno-kupit-bitkoin-v-prage/</guid>
+  <item><title>Как безопасно купить биткоин в Праге: банк, биржа, биткоинмат или OTC</title><link>https://cryptoczechia.com/ru/stati/kak-bezopasno-kupit-bitkoin-v-prage/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/kak-bezopasno-kupit-bitkoin-v-prage/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Прага</category>
     <description>Нейтральный гид по покупке биткоина в Праге и Чехии после переходного периода MiCA: банковские приложения, лицензированные биржи, биткоинматы, OTC и хранение.</description></item>
-  <item><title>Криптомошенничество в Чехии: как его распознать и что делать, если это уже случилось</title><link>/cryptoczechia/ru/stati/kriptomoshennichestvo-v-chehii/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/kriptomoshennichestvo-v-chehii/</guid>
+  <item><title>Криптомошенничество в Чехии: как его распознать и что делать, если это уже случилось</title><link>https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Безопасность</category>
     <description>Фальшивые «ИИ»-платформы, звонки от имени ČNB или полиции, удалённый доступ к ПК. Типичные криптомошенничества в Чехии и что делать, если деньги уже ушли.</description></item>
-  <item><title>Биткоин-сцена Праги после закрытия Paralelní Polis</title><link>/cryptoczechia/ru/stati/bitkoin-scena-pragi-posle-paralelni-polis/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/bitkoin-scena-pragi-posle-paralelni-polis/</guid>
+  <item><title>Биткоин-сцена Праги после закрытия Paralelní Polis</title><link>https://cryptoczechia.com/ru/stati/bitkoin-scena-pragi-posle-paralelni-polis/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/bitkoin-scena-pragi-posle-paralelni-polis/</guid>
     <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Прага</category>
     <description>Paralelní Polis 12 лет была символом криптосцены Чехии. Как она возникла, почему закрылась, что сейчас в доме на Dělnická 43 и где собирается сообщество.</description></item>
-  <item><title>Обзор рынка 1 декабря 2026: биткоин 1 359 172 крон (+3,2 % за 24 ч)</title><link>/cryptoczechia/ru/stati/ezhednevnyi-obzor-rynka-2026-12-01/</link>
-    <guid isPermaLink="false">/cryptoczechia/ru/stati/ezhednevnyi-obzor-rynka-2026-12-01/</guid>
+  <item><title>Обзор рынка 1 декабря 2026: биткоин 1 359 172 крон (+3,2 % за 24 ч)</title><link>https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-01/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-01/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Рынки</category>
     <description>Цены биткоина, эфира, Solana, XRP и стейблкоинов в кронах на 1 декабря 2026, изменения за 24 часа и 7 дней. Автоматический обзор CryptoCzechia по данным CoinGecko.</description></item>
 </channel></rss>

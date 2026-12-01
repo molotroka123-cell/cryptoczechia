@@ -39,3 +39,4 @@ Allow: /
 User-agent: *
 Allow: /
 
+Sitemap: https://cryptoczechia.com/sitemap.xml
