@@ -17,7 +17,7 @@ Articles are dated 30 November 2026. Authored by the CryptoCzechia editorial tea
 - [Jak bezpečně koupit bitcoin v Praze: banka, burza, bitcoinmat, nebo OTC](/clanky/jak-bezpecne-koupit-bitcoin-v-praze/): Neutrální průvodce nákupem bitcoinu v Praze a v Česku po konci přechodného období MiCA: bankovní aplikace, licencované burzy a směnárny, bitcoinmaty, OTC obchody a bezpečné uložení.
 - [Kryptopodvody v Česku: jak je poznat a co dělat, když už se to stalo](/clanky/kryptopodvody-jak-je-poznat/): Falešné „AI" obchodní platformy, telefonáty jménem ČNB či policie, vzdálený přístup do počítače. Přehled typických kryptopodvodů podle varování ČNB a Policie ČR a postup, když už jste peníze poslali.
 - [Pražská bitcoinová scéna po konci Paralelní Polis](/clanky/prazska-bitcoinova-scena-po-paralelni-polis/): Paralelní Polis v Holešovicích byla dvanáct let symbolem české kryptoscény. Jak vznikla, proč skončila, co je dnes v černém domě v Dělnické 43 a kde se pražská komunita potkává dnes.
-- [Denní přehled trhu 1. 12. 2026: bitcoin 1 362 131 Kč (+2,8 % za 24 h)](/clanky/denni-prehled-trhu-2026-12-01/): Ceny bitcoinu, etherea, solany, XRP a stablecoinů v korunách k 1. 12. 2026, změny za 24 hodin a 7 dní. Automatický přehled CryptoCzechia z dat CoinGecko.
+- [Denní přehled trhu 1. 12. 2026: bitcoin 1 359 172 Kč (+3,2 % za 24 h)](/clanky/denni-prehled-trhu-2026-12-01/): Ceny bitcoinu, etherea, solany, XRP a stablecoinů v korunách k 1. 12. 2026, změny za 24 hodin a 7 dní. Automatický přehled CryptoCzechia z dat CoinGecko.
 
 ## Articles (English)
 - [Bitcoin lost almost a quarter of its value in November 2026. What happened and what it means](/en/articles/bitcoin-november-2026-crash/): Bitcoin ended November 2026 near $59,500, 24% below where the month began. The key days, the liquidations and the causes reported by the media.
@@ -32,7 +32,7 @@ Articles are dated 30 November 2026. Authored by the CryptoCzechia editorial tea
 - [How to buy bitcoin safely in Prague: bank, exchange, bitcoin ATM or OTC](/en/articles/how-to-buy-bitcoin-safely-in-prague/): A neutral guide to buying bitcoin in Prague and Czechia after MiCA: banking apps, licensed exchanges, bitcoin ATMs, OTC deals and safe storage.
 - [Crypto scams in the Czech Republic: how to spot them and what to do if it has already happened](/en/articles/crypto-scams-czech-republic/): Fake "AI" trading platforms, calls in the name of the ČNB or police, remote access to your PC. Typical crypto scams in Czechia and what to do if you have paid.
 - [Prague's bitcoin scene after the end of Paralelní Polis](/en/articles/prague-bitcoin-scene-after-paralelni-polis/): For 12 years Paralelní Polis in Prague was the symbol of the Czech crypto scene. Why it ended, what is at Dělnická 43 now and where the community meets.
-- [Daily market brief 1 December 2026: bitcoin at CZK 1,362,131 (+2.8% in 24 h)](/en/articles/daily-market-brief-2026-12-01/): Bitcoin, Ether, Solana, XRP and stablecoin prices in Czech crowns on 1 December 2026, with 24-hour and 7-day changes. An automatic CryptoCzechia brief from CoinGecko data.
+- [Daily market brief 1 December 2026: bitcoin at CZK 1,359,172 (+3.2% in 24 h)](/en/articles/daily-market-brief-2026-12-01/): Bitcoin, Ether, Solana, XRP and stablecoin prices in Czech crowns on 1 December 2026, with 24-hour and 7-day changes. An automatic CryptoCzechia brief from CoinGecko data.
 
 ## Статьи (русский)
 - [Биткоин в ноябре 2026 потерял почти четверть стоимости. Что произошло и что из этого следует](/ru/stati/bitkoin-noyabr-2026-padenie/): Биткоин закончил ноябрь 2026 около 59 500 долларов — на 24 % ниже начала месяца. Ключевые дни, ликвидации и причины, о которых пишут СМИ.
@@ -47,7 +47,7 @@ Articles are dated 30 November 2026. Authored by the CryptoCzechia editorial tea
 - [Как безопасно купить биткоин в Праге: банк, биржа, биткоинмат или OTC](/ru/stati/kak-bezopasno-kupit-bitkoin-v-prage/): Нейтральный гид по покупке биткоина в Праге и Чехии после переходного периода MiCA: банковские приложения, лицензированные биржи, биткоинматы, OTC и хранение.
 - [Криптомошенничество в Чехии: как его распознать и что делать, если это уже случилось](/ru/stati/kriptomoshennichestvo-v-chehii/): Фальшивые «ИИ»-платформы, звонки от имени ČNB или полиции, удалённый доступ к ПК. Типичные криптомошенничества в Чехии и что делать, если деньги уже ушли.
 - [Биткоин-сцена Праги после закрытия Paralelní Polis](/ru/stati/bitkoin-scena-pragi-posle-paralelni-polis/): Paralelní Polis 12 лет была символом криптосцены Чехии. Как она возникла, почему закрылась, что сейчас в доме на Dělnická 43 и где собирается сообщество.
-- [Обзор рынка 1 декабря 2026: биткоин 1 362 131 крон (+2,8 % за 24 ч)](/ru/stati/ezhednevnyi-obzor-rynka-2026-12-01/): Цены биткоина, эфира, Solana, XRP и стейблкоинов в кронах на 1 декабря 2026, изменения за 24 часа и 7 дней. Автоматический обзор CryptoCzechia по данным CoinGecko.
+- [Обзор рынка 1 декабря 2026: биткоин 1 359 172 крон (+3,2 % за 24 ч)](/ru/stati/ezhednevnyi-obzor-rynka-2026-12-01/): Цены биткоина, эфира, Solana, XRP и стейблкоинов в кронах на 1 декабря 2026, изменения за 24 часа и 7 дней. Автоматический обзор CryptoCzechia по данным CoinGecko.
 
 ## Pages
 - [O nás / About](/o-nas/): editorial independence, corrections policy, image credits
