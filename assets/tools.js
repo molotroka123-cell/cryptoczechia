@@ -39,7 +39,7 @@
         q("eur").textContent = fmt(lang, b.eur, "eur");
         q("usd").textContent = fmt(lang, b.usd, "usd");
         var ch = b.czk_24h_change, el = q("ch");
-        el.textContent = (ch >= 0 ? "▲ " : "▼ ") + Math.abs(ch).toFixed(2) + " % (" + t.ch + ")";
+        el.textContent = (ch >= 0 ? "▲ " : "▼ ") + fmt(lang, Math.abs(ch), null, 2) + " % (" + t.ch + ")";
         el.className = "tp-ch " + (ch >= 0 ? "up" : "down");
         conv(last);
       }).catch(function () { q("ch").textContent = t.fail; });
@@ -134,6 +134,25 @@
     calc();
   }
 
-  var H = { price: price, register: register, taxcalc: taxcalc };
+  function markets(root) {
+    var lang = root.dataset.lang;
+    function load() {
+      getJSON(API + "/coins/markets?vs_currency=czk&order=market_cap_desc&per_page=20&page=1&price_change_percentage=24h").then(function (d) {
+        d.forEach(function (c) {
+          var tr = root.querySelector('tr[data-id="' + c.id + '"]'); if (!tr) return;
+          var p = c.current_price;
+          tr.querySelector(".mk-p").textContent = fmt(lang, p, "czk", p >= 100 ? 0 : p >= 1 ? 2 : 4);
+          var ch = c.price_change_percentage_24h, el = tr.querySelector(".mk-ch");
+          if (ch != null) {
+            el.textContent = (ch >= 0 ? "▲ " : "▼ ") + fmt(lang, Math.abs(ch), null, 2) + " %";
+            el.className = "mk-ch " + (ch >= 0 ? "up" : "down");
+          }
+        });
+      }).catch(function () { /* keep the server-rendered snapshot */ });
+    }
+    load(); setInterval(load, 120000);
+  }
+
+  var H = { price: price, markets: markets, register: register, taxcalc: taxcalc };
   document.querySelectorAll(".tool[data-tool]").forEach(function (el) { var f = H[el.dataset.tool]; if (f) f(el); });
 })();
