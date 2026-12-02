@@ -5,13 +5,16 @@
 .pk-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
 .pk-layer { position: absolute; inset: 0; }
 .pk-layer.soft { opacity: 0; filter: blur(9px); }
-.pk-b { position: absolute; display: block; aspect-ratio: 1; transform: rotate(var(--r)); will-change: transform; }
+.pk-b { position: absolute; top: -12vh; display: block; aspect-ratio: 1; will-change: transform;
+  animation: pk-fall var(--t) linear var(--dl) infinite; }
 .pk-b .pk-chip { display: block; width: 100%; height: 100%; filter: drop-shadow(0 8px 14px rgba(14, 27, 44, .28)); }
-.pk-b.d2 { opacity: .8; }
-.pk-b.d3 { opacity: .55; }
+.pk-b.d2 { opacity: .75; }
+.pk-b.d3 { opacity: .5; filter: blur(2px); }
+@keyframes pk-fall { from { transform: translate3d(0, 0, 0) rotate(0deg); } to { transform: translate3d(3vw, 126vh, 0) rotate(var(--sp)); } }
 .pk-page .post, .pk-page .col-side > * { position: relative; }
-@media (max-width: 1279px) { .pk-b { width: 36px !important; } .pk-layer.sharp { opacity: .45; } }
+@media (max-width: 1279px) { .pk-b { width: 34px !important; } .pk-layer.sharp { opacity: .45; } }
 @media (max-width: 700px) { .pk-b.d3 { display: none; } }
+@media (prefers-reduced-motion: reduce) { .pk-b { animation: none; top: auto; } .pk-b:nth-child(odd) { top: 20%; } .pk-b:nth-child(even) { top: 65%; } }
 
 /* ---------- felt stage ---------- */
 .pk-stage { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 18px; margin-inline: 0; container-type: inline-size; isolation: isolate; background: #0B3D2A; }
@@ -66,3 +69,7 @@
 .pk-stage figcaption a { color: inherit; }
 @media (prefers-reduced-motion: no-preference) { .pk-photo { animation: pk-zoom 18s ease-out both; } }
 @keyframes pk-zoom { from { transform: scale(1.08); } to { transform: none; } }
+
+/* readable column over the falling chips: chips stay visible in the gutters and faintly behind the text */
+.pk-page .post, .pk-page .col-side > .box { background: color-mix(in srgb, var(--bg) 90%, transparent); box-shadow: 0 0 0 14px color-mix(in srgb, var(--bg) 90%, transparent); border-radius: 6px; }
+.pk-page .col-side > .box { background: color-mix(in srgb, var(--surface) 94%, transparent); box-shadow: none; }
