@@ -150,6 +150,230 @@
     load(); setInterval(load, 120000);
   }
 
-  var H = { price: price, markets: markets, register: register, taxcalc: taxcalc };
+  /* ---------- calculators: converter, satoshi, profit / break-even, DCA, halving ---------- */
+  var TX2 = {
+    en: { live: "Live CoinGecko rates, updated", coins: "Coins bought", feeB: "Buy fee", gross: "Sale value before the fee", feeS: "Sell fee", net: "Proceeds after fees", pl: "Net profit / loss", roi: "ROI", be: "Break-even sell price", need: "Enter the buy price and the amount invested (fees below 100 %).",
+      n: "Number of purchases", inv: "Total invested", got: "Bought", avg: "Average buy price", val: "Value today", dpl: "Profit / loss", loading: "Loading historical prices…", none: "No purchase falls into this period yet. Choose an earlier date.", amt: "Enter the amount per purchase.", clamp: "The first purchase was moved into the last 365 days, the range of the available data.",
+      dfail: "Historical prices could not be loaded. CoinGecko limits free requests — please try again in a minute." },
+    cs: { live: "Živé kurzy CoinGecko, aktualizováno", coins: "Koupeno mincí", feeB: "Poplatek za nákup", gross: "Hodnota prodeje před poplatkem", feeS: "Poplatek za prodej", net: "Výnos po poplatcích", pl: "Čistý zisk / ztráta", roi: "ROI", be: "Break-even prodejní cena", need: "Zadejte nákupní cenu a investovanou částku (poplatky pod 100 %).",
+      n: "Počet nákupů", inv: "Celkem vloženo", got: "Nakoupeno", avg: "Průměrná nákupní cena", val: "Dnešní hodnota", dpl: "Zisk / ztráta", loading: "Načítám historické ceny…", none: "Do tohoto období zatím nespadá žádný nákup. Zvolte dřívější datum.", amt: "Zadejte částku na jeden nákup.", clamp: "První nákup byl posunut do posledních 365 dní, tedy do rozsahu dostupných dat.",
+      dfail: "Historické ceny se nepodařilo načíst. CoinGecko omezuje počet bezplatných dotazů — zkuste to prosím za minutu znovu." },
+    ru: { live: "Актуальные курсы CoinGecko, обновлено", coins: "Куплено монет", feeB: "Комиссия за покупку", gross: "Стоимость продажи до комиссии", feeS: "Комиссия за продажу", net: "Выручка после комиссий", pl: "Чистая прибыль / убыток", roi: "ROI", be: "Цена безубыточности", need: "Введите цену покупки и вложенную сумму (комиссии меньше 100 %).",
+      n: "Количество покупок", inv: "Всего вложено", got: "Куплено", avg: "Средняя цена покупки", val: "Стоимость сегодня", dpl: "Прибыль / убыток", loading: "Загружаю исторические цены…", none: "В этот период пока не попадает ни одна покупка. Выберите более раннюю дату.", amt: "Введите сумму одной покупки.", clamp: "Первая покупка перенесена в пределы последних 365 дней — диапазона доступных данных.",
+      dfail: "Не удалось загрузить исторические цены. CoinGecko ограничивает бесплатные запросы — попробуйте ещё раз через минуту." }
+  };
+  var FIAT = { czk: 1, eur: 1, usd: 1 };
+  function mkRow(label, text, cls) {
+    var d = document.createElement("div"); d.className = "row" + (cls ? " " + cls : "");
+    var a = document.createElement("span"); a.textContent = label;
+    var b = document.createElement("span"); b.textContent = text;
+    d.appendChild(a); d.appendChild(b); return d;
+  }
+  function mkNote(s) { var p = document.createElement("p"); p.className = "tool-note"; p.textContent = s; return p; }
+  function plain(v, d) { var s = v.toFixed(d); return s.indexOf(".") < 0 ? s : s.replace(/\.?0+$/, ""); } /* value for <input type=number>, never exponent notation */
+  function signed(lang, v, cur, max) { return (v > 0 ? "+" : "") + fmt(lang, v, cur, max); }
+  function clock(lang) { return new Date().toLocaleTimeString(LOC[lang], { hour: "2-digit", minute: "2-digit" }); }
+
+  function convert(root) {
+    var lang = root.dataset.lang, t = TX2[lang], coins = JSON.parse(root.dataset.coins);
+    var v = { czk: 1, eur: +root.dataset.eur, usd: +root.dataset.usd }, sym = {}; /* v = value of one unit in CZK */
+    coins.forEach(function (c) { v[c.id] = +c.p; sym[c.id] = c.sym; });
+    var q = function (k) { return $(root, '[data-cv="' + k + '"]'); };
+    var amt = q("amt"), from = q("from"), to = q("to"), out = q("out"), rate = q("rate"), st = q("status");
+    function show(x, u) {
+      if (FIAT[u]) return fmt(lang, x, u, x >= 1 || x === 0 ? 2 : 6);
+      return fmt(lang, x, null, x >= 100 ? 2 : x >= 1 ? 4 : 8) + " " + sym[u];
+    }
+    function calc() {
+      var f = from.value, g = to.value; if (!(v[f] > 0) || !(v[g] > 0)) return;
+      var a = num(amt), r = v[f] / v[g];
+      out.textContent = show(a, f) + " = " + show(a * r, g);
+      rate.textContent = f === g ? "" : show(1, f) + " = " + show(r, g) + " · " + show(1, g) + " = " + show(1 / r, f);
+    }
+    function load() {
+      getJSON(API + "/simple/price?ids=" + coins.map(function (c) { return c.id; }).join(",") + "&vs_currencies=czk,eur,usd").then(function (d) {
+        var n = 0, b = d.bitcoin;
+        coins.forEach(function (c) { var p = d[c.id]; if (p && p.czk > 0) { v[c.id] = p.czk; n++; } });
+        if (b && b.czk > 0 && b.eur > 0 && b.usd > 0) { v.eur = b.czk / b.eur; v.usd = b.czk / b.usd; }
+        if (n) { st.textContent = t.live + " " + clock(lang) + "."; calc(); }
+      }).catch(function () { /* keep the server-rendered snapshot and its timestamp */ });
+    }
+    amt.addEventListener("input", calc);
+    from.addEventListener("change", calc);
+    to.addEventListener("change", calc);
+    q("swap").addEventListener("click", function () { var x = from.value; from.value = to.value; to.value = x; calc(); });
+    calc(); load(); setInterval(load, 120000);
+  }
+
+  function sats(root) {
+    var lang = root.dataset.lang, t = TX2[lang], last = "sat";
+    var p = { czk: +root.dataset.czk, eur: +root.dataset.eur, usd: +root.dataset.usd };
+    var q = function (k) { return $(root, '[data-st="' + k + '"]'); };
+    var inS = q("sat"), inB = q("btc"), inF = q("fiat"), cur = q("cur"), rate = q("rate"), st = q("status");
+    function upd(src) {
+      last = src;
+      var c = cur.value, r = p[c], btc = src === "sat" ? Math.round(num(inS)) / 1e8 : src === "btc" ? num(inB) : num(inF) / r, f = btc * r;
+      if (src !== "sat") inS.value = btc ? Math.round(btc * 1e8) : "";
+      if (src !== "btc") inB.value = btc ? plain(btc, 8) : "";
+      if (src !== "fiat") inF.value = btc ? plain(f, f >= 1 ? 2 : 4) : "";
+      rate.textContent = "1 BTC = " + fmt(lang, r, c, 0) + " · " + fmt(lang, 1000, null, 0) + " sats = " + fmt(lang, r / 1e5, c, 2) +
+        " · " + fmt(lang, 1, c, 0) + " = " + fmt(lang, 1e8 / r, null, 0) + " sats";
+    }
+    inS.addEventListener("input", function () { upd("sat"); });
+    inB.addEventListener("input", function () { upd("btc"); });
+    inF.addEventListener("input", function () { upd("fiat"); });
+    cur.addEventListener("change", function () { upd(last); });
+    function load() {
+      getJSON(API + "/simple/price?ids=bitcoin&vs_currencies=czk,eur,usd").then(function (d) {
+        var b = d.bitcoin; if (!b || !(b.czk > 0) || !(b.eur > 0) || !(b.usd > 0)) return;
+        p = { czk: b.czk, eur: b.eur, usd: b.usd };
+        st.textContent = t.live + " " + clock(lang) + "."; upd(last);
+      }).catch(function () { /* keep the snapshot price */ });
+    }
+    upd("sat"); load(); setInterval(load, 120000);
+  }
+
+  function profit(root) {
+    var lang = root.dataset.lang, t = TX2[lang];
+    var q = function (k) { return $(root, '[data-pf="' + k + '"]'); }, g = function (k) { return num(q(k)); }, out = q("out");
+    function calc() {
+      var buy = g("buy"), sell = g("sell"), amt = g("amt"), fb = g("fb") / 100, fs = g("fs") / 100;
+      out.textContent = "";
+      if (!buy || !amt || fb >= 1 || fs >= 1) { out.appendChild(mkNote(t.need)); return; }
+      var coins = amt * (1 - fb) / buy;
+      out.appendChild(mkRow(t.coins, fmt(lang, coins, null, 8)));
+      out.appendChild(mkRow(t.feeB, fmt(lang, amt * fb, "czk", 2)));
+      if (sell) {
+        var gross = coins * sell, net = gross * (1 - fs), pl = net - amt, cls = pl >= 0 ? "up" : "down";
+        out.appendChild(mkRow(t.gross, fmt(lang, gross, "czk", 2)));
+        out.appendChild(mkRow(t.feeS, fmt(lang, gross * fs, "czk", 2)));
+        out.appendChild(mkRow(t.net, fmt(lang, net, "czk", 2)));
+        out.appendChild(mkRow(t.pl, signed(lang, pl, "czk", 2), "total " + cls));
+        out.appendChild(mkRow(t.roi, signed(lang, pl / amt * 100, null, 2) + " %", cls));
+      }
+      out.appendChild(mkRow(t.be, fmt(lang, buy / ((1 - fb) * (1 - fs)), "czk", 2)));
+    }
+    root.querySelectorAll("input[data-pf]").forEach(function (el) { el.addEventListener("input", calc); });
+    q("use").addEventListener("click", function () {
+      var el = q("sell"), set = function (x) { if (x > 0) { el.value = plain(x, 2); calc(); } };
+      set(+root.dataset.btc);
+      getJSON(API + "/simple/price?ids=bitcoin&vs_currencies=czk").then(function (d) { if (d.bitcoin) set(d.bitcoin.czk); }).catch(function () { /* snapshot price stays */ });
+    });
+    calc();
+  }
+
+  function dca(root) {
+    var lang = root.dataset.lang, t = TX2[lang], DAY = 864e5, cache = {};
+    var q = function (k) { return $(root, '[data-dc="' + k + '"]'); };
+    var amt = q("amt"), freq = q("freq"), start = q("start"), coin = q("coin"), out = q("out"), box = q("chart"), retry = q("retry");
+    var now = new Date(), t0 = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+    var lo = t0 - 364 * DAY, hi = t0 - DAY;
+    function iso(ms) { return new Date(ms).toISOString().slice(0, 10); }
+    start.min = iso(lo); start.max = iso(hi); if (!start.value) start.value = iso(lo);
+    function msg(s) { out.textContent = ""; out.appendChild(mkNote(s)); box.textContent = ""; }
+    function dates(s, end) { /* purchase days: every 7 days, or the same day of each month (clamped to the month's length) */
+      var a = [], d = new Date(s), y = d.getUTCFullYear(), m = d.getUTCMonth(), day = d.getUTCDate(), i = 0, x;
+      for (; i < 400; i++) {
+        x = freq.value === "w" ? s + i * 7 * DAY : Date.UTC(y, m + i, Math.min(day, new Date(Date.UTC(y, m + i + 1, 0)).getUTCDate()));
+        if (x > end) break;
+        a.push(x);
+      }
+      return a;
+    }
+    function draw(ser) {
+      box.textContent = "";
+      if (ser.length < 2) return;
+      var W = Math.max(280, Math.round(box.clientWidth || 800)), H = Math.max(160, Math.round(W * 7 / 16)), P = 8, L = 58, B = 26;
+      var x0 = ser[0][0], x1 = ser[ser.length - 1][0], top = 0, i, v;
+      for (i = 0; i < ser.length; i++) top = Math.max(top, ser[i][1], ser[i][2]);
+      top = top * 1.08 || 1;
+      var X = function (x) { return L + (x - x0) / (x1 - x0) * (W - L - P); }, Y = function (y) { return P + (top - y) / top * (H - P - B); };
+      var path = function (k, step) {
+        var s = "", j;
+        for (j = 0; j < ser.length; j++) {
+          if (j && step) s += "L" + X(ser[j][0]).toFixed(1) + " " + Y(ser[j - 1][k]).toFixed(1);
+          s += (j ? "L" : "M") + X(ser[j][0]).toFixed(1) + " " + Y(ser[j][k]).toFixed(1);
+        }
+        return s;
+      };
+      var g = "";
+      for (i = 0; i <= 3; i++) {
+        v = top * i / 3;
+        g += '<line x1="' + L + '" x2="' + (W - P) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '" stroke="var(--line)"/>' +
+          '<text x="' + (L - 6) + '" y="' + (Y(v) + 4).toFixed(1) + '" text-anchor="end" font-size="12" fill="var(--ink-3)">' + (top >= 20000 ? fmt(lang, Math.round(v / 1000), null, 0) + "k" : fmt(lang, v, null, 0)) + "</text>";
+      }
+      var nx = W < 500 ? 2 : 4;
+      for (i = 0; i <= nx; i++) {
+        v = x0 + (x1 - x0) * i / nx;
+        g += '<text x="' + X(v).toFixed(1) + '" y="' + (H - 6) + '" text-anchor="' + (i === 0 ? "start" : i === nx ? "end" : "middle") +
+          '" font-size="12" fill="var(--ink-3)">' + new Date(v).toLocaleDateString(LOC[lang], { day: "numeric", month: "numeric", timeZone: "UTC" }) + "</text>";
+      }
+      box.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" aria-hidden="true">' + g +
+        '<path d="' + path(1, true) + '" fill="none" stroke="var(--ink-3)" stroke-width="2" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/>' +
+        '<path d="' + path(2, false) + '" fill="none" stroke="var(--blue-ink)" stroke-width="2.2" vector-effect="non-scaling-stroke"/></svg>';
+    }
+    function render(pts) {
+      var A = num(amt), s = Date.parse(start.value + "T00:00:00Z"), moved = false;
+      retry.hidden = true;
+      if (!A) return msg(t.amt);
+      if (isNaN(s)) s = lo;
+      if (s < lo) { s = lo; moved = true; }
+      if (s > t0) { s = hi; moved = true; }
+      var ds = dates(s, pts[pts.length - 1][0]), k = 0, coins = 0, inv = 0, ser = [], i, sym = coin.options[coin.selectedIndex].getAttribute("data-sym");
+      for (i = 0; i < pts.length; i++) {
+        if (!(pts[i][1] > 0)) continue;
+        while (k < ds.length && ds[k] <= pts[i][0]) { coins += A / pts[i][1]; inv += A; k++; }
+        if (k) ser.push([pts[i][0], inv, coins * pts[i][1]]);
+      }
+      if (!k) return msg(t.none);
+      var val = ser[ser.length - 1][2], pl = val - inv, cls = pl >= 0 ? "up" : "down";
+      out.textContent = "";
+      out.appendChild(mkRow(t.n, fmt(lang, k, null, 0)));
+      out.appendChild(mkRow(t.inv, fmt(lang, inv, "czk", 0)));
+      out.appendChild(mkRow(t.got, fmt(lang, coins, null, 8) + " " + sym));
+      out.appendChild(mkRow(t.avg, fmt(lang, inv / coins, "czk", inv / coins >= 100 ? 0 : 2)));
+      out.appendChild(mkRow(t.val, fmt(lang, val, "czk", 0)));
+      out.appendChild(mkRow(t.dpl, signed(lang, pl, "czk", 0) + " (" + signed(lang, pl / inv * 100, null, 2) + " %)", "total " + cls));
+      if (moved) out.appendChild(mkNote(t.clamp));
+      draw(ser);
+    }
+    function load() {
+      var c = coin.value;
+      if (cache[c]) return render(cache[c]);
+      retry.hidden = true; msg(t.loading);
+      getJSON(API + "/coins/" + c + "/market_chart?vs_currency=czk&days=365&interval=daily").then(function (d) {
+        if (!d.prices || d.prices.length < 2) throw new Error("empty");
+        cache[c] = d.prices;
+        if (coin.value === c) render(d.prices);
+      }).catch(function () { if (coin.value === c) { msg(t.dfail); retry.hidden = false; } });
+    }
+    amt.addEventListener("input", load);
+    freq.addEventListener("change", load);
+    start.addEventListener("change", load);
+    coin.addEventListener("change", load);
+    retry.addEventListener("click", load);
+    load();
+  }
+
+  function halving(root) {
+    /* Estimate only: 4th halving = block 840,000 (20 Apr 2024, 00:09 UTC); next = block 1,050,000; 10 minutes per block. No API call. */
+    var lang = root.dataset.lang, LAST = Date.UTC(2024, 3, 20, 0, 9), PER = 210000, BLK = 6e5, ETA = LAST + PER * BLK;
+    var q = function (k) { return $(root, '[data-hv="' + k + '"]'); };
+    q("date").textContent = new Date(ETA).toLocaleDateString(LOC[lang], { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+    function tick() {
+      var now = Date.now(), done = Math.min(PER, Math.max(0, Math.floor((now - LAST) / BLK))), ms = Math.max(0, ETA - now);
+      q("d").textContent = fmt(lang, Math.floor(ms / 864e5), null, 0);
+      q("h").textContent = Math.floor(ms % 864e5 / 36e5);
+      q("m").textContent = Math.floor(ms % 36e5 / 6e4);
+      q("cur").textContent = "≈ " + fmt(lang, 840000 + done, null, 0);
+      q("left").textContent = "≈ " + fmt(lang, PER - done, null, 0);
+      q("pct").textContent = new Intl.NumberFormat(LOC[lang], { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(done * 100 / PER);
+      q("bar").value = done;
+      if (!ms) q("past").hidden = false;
+    }
+    tick(); setInterval(tick, 30000);
+  }
+
+  var H = { price: price, markets: markets, register: register, taxcalc: taxcalc, convert: convert, sats: sats, profit: profit, dca: dca, halving: halving };
   document.querySelectorAll(".tool[data-tool]").forEach(function (el) { var f = H[el.dataset.tool]; if (f) f(el); });
 })();
