@@ -550,3 +550,6 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .fx-f input:focus-visible, .fx-f select:focus-visible { outline: 2px solid var(--blue-ink); outline-offset: 1px; }
 .cv-row .fx-f { margin: 0; }
 .fx-date { margin: .4em 0 0; font-size: .82rem; color: var(--ink-3); }
+.club-link { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 1.2em 0 0; font-size: .76rem; color: var(--ink-3); }
+.club-link a { display: inline-block; padding: 3px 10px; border: 1px solid var(--line); border-radius: 99px; color: var(--ink-2, var(--ink)); font-weight: 700; text-decoration: none; }
+.club-link a:hover { border-color: var(--blue-ink); }
