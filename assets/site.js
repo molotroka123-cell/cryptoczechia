@@ -233,3 +233,118 @@
     }).catch(function () { /* counter unreachable: leave hidden */ });
 })();
 
+/* Interactive price chart: timeframes, currencies, hover/touch read-out. Data from CoinGecko, cached for 5 minutes. */
+(function () {
+  "use strict";
+  var boxes = document.querySelectorAll("[data-ichart]");
+  if (!boxes.length || !window.fetch) return;
+  var API = "https://api.coingecko.com/api/v3", NS = "http://www.w3.org/2000/svg";
+  var lang = document.documentElement.lang || "en", mem = {};
+  var W = 600, H = 220, PAD = 10;
+  function money(v, cur) {
+    var d = v >= 1000 ? 0 : v >= 10 ? 2 : 4;
+    return v.toLocaleString(lang, { minimumFractionDigits: d, maximumFractionDigits: d }) + " " + cur.toUpperCase();
+  }
+  function when(ts, days) {
+    var o = days <= 1 ? { hour: "2-digit", minute: "2-digit" }
+      : days <= 30 ? { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }
+      : { day: "numeric", month: "short", year: "numeric" };
+    return new Date(ts).toLocaleString(lang, o);
+  }
+  function getData(coin, cur, days) {
+    var key = coin + "|" + cur + "|" + days, hit = mem[key];
+    if (!hit) { try { hit = JSON.parse(sessionStorage.getItem("cc-ic-" + key)); } catch (e) { hit = null; } }
+    if (hit && Date.now() - hit.t < 5 * 60000) { mem[key] = hit; return Promise.resolve(hit.p); }
+    return fetch(API + "/coins/" + coin + "/market_chart?vs_currency=" + cur + "&days=" + days)
+      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+      .then(function (d) {
+        var all = d.prices || [], step = Math.max(1, Math.floor(all.length / 240));
+        var p = all.filter(function (v, i) { return i % step === 0 || i === all.length - 1; });
+        if (p.length < 2) throw new Error("empty");
+        mem[key] = { t: Date.now(), p: p };
+        try { sessionStorage.setItem("cc-ic-" + key, JSON.stringify(mem[key])); } catch (e) { /* ignore */ }
+        return p;
+      })
+      .catch(function () {
+        /* live data unavailable (usually rate limited): use the copy saved on the site by tools/chart_snapshot.py */
+        return fetch("/assets/charts/" + coin + "-" + cur + "-" + days + ".json")
+          .then(function (r) { if (!r.ok) throw new Error("no snapshot"); return r.json(); })
+          .then(function (d) { if (!d.p || d.p.length < 2) throw new Error("empty"); return d.p; });
+      });
+  }
+  Array.prototype.forEach.call(boxes, function (box) {
+    var coin = box.dataset.coin, cur = box.dataset.cur, days = +box.dataset.days, pts = null, req = 0;
+    var svg = box.querySelector("svg"), plot = box.querySelector(".ic-plot");
+    var elPrice = box.querySelector(".ic-price"), elChg = box.querySelector(".ic-chg"), elWhen = box.querySelector(".ic-when");
+    var elX = box.querySelector(".ic-x"), elDot = box.querySelector(".ic-dot"), elMsg = box.querySelector(".ic-msg");
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function xy(i, lo, hi) {
+      return [i / (pts.length - 1) * W, PAD + (1 - (pts[i][1] - lo) / ((hi - lo) || 1)) * (H - 2 * PAD)];
+    }
+    function head(i) {
+      var first = pts[0][1], v = pts[i][1], ch = (v / first - 1) * 100;
+      elPrice.textContent = money(v, cur);
+      elChg.textContent = (ch >= 0 ? "+" : "") + ch.toLocaleString(lang, { maximumFractionDigits: 2 }) + " %";
+      elChg.className = "ic-chg " + (ch >= 0 ? "up" : "down");
+      elWhen.textContent = when(pts[i][0], days);
+    }
+    function draw() {
+      var lo = Infinity, hi = -Infinity, i;
+      for (i = 0; i < pts.length; i++) { lo = Math.min(lo, pts[i][1]); hi = Math.max(hi, pts[i][1]); }
+      var up = pts[pts.length - 1][1] >= pts[0][1], color = up ? "#16A34A" : "#EF4444", d = "";
+      for (i = 0; i < pts.length; i++) { var q = xy(i, lo, hi); d += (i ? "L" : "M") + q[0].toFixed(1) + "," + q[1].toFixed(1); }
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      var area = document.createElementNS(NS, "path");
+      area.setAttribute("d", d + "L" + W + "," + H + "L0," + H + "Z"); area.setAttribute("fill", color); area.setAttribute("fill-opacity", ".12");
+      var line = document.createElementNS(NS, "path");
+      line.setAttribute("d", d); line.setAttribute("class", "ic-line"); line.setAttribute("stroke", color);
+      svg.appendChild(area); svg.appendChild(line);
+      if (!reduce && line.getTotalLength) {
+        var len = line.getTotalLength();
+        line.style.strokeDasharray = len; line.style.strokeDashoffset = len;
+        line.getBoundingClientRect();
+        line.style.transition = "stroke-dashoffset .7s cubic-bezier(.23, 1, .32, 1)"; line.style.strokeDashoffset = "0";
+      }
+      elDot.style.background = color;
+      box.querySelector(".ic-min").textContent = box.dataset.min + ": " + money(lo, cur);
+      box.querySelector(".ic-max").textContent = box.dataset.max + ": " + money(hi, cur);
+      box._lo = lo; box._hi = hi;
+      head(pts.length - 1);
+    }
+    function load() {
+      var my = ++req;
+      box.classList.add("is-loading"); elMsg.hidden = true;
+      getData(coin, cur, days).then(function (p) {
+        if (my !== req) return;
+        pts = p; box.classList.remove("is-loading"); draw();
+      }).catch(function () {
+        if (my !== req) return;
+        box.classList.remove("is-loading");
+        if (!pts) { elMsg.textContent = box.dataset.err; elMsg.hidden = false; }
+      });
+    }
+    function press(sel, attr, val) {
+      Array.prototype.forEach.call(box.querySelectorAll(sel), function (b) { b.setAttribute("aria-pressed", b.getAttribute(attr) === String(val) ? "true" : "false"); });
+    }
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      if (b.dataset.days) { days = +b.dataset.days; press("[data-days]", "data-days", days); pts = null; load(); }
+      if (b.dataset.cur) { cur = b.dataset.cur; press("[data-cur]", "data-cur", cur); pts = null; load(); }
+    });
+    function probe(e) {
+      if (!pts) return;
+      var r = plot.getBoundingClientRect(), f = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+      var i = Math.round(f * (pts.length - 1)), q = xy(i, box._lo, box._hi);
+      elX.hidden = false; elDot.hidden = false;
+      elX.style.left = (q[0] / W * r.width) + "px";
+      elDot.style.left = (q[0] / W * r.width) + "px"; elDot.style.top = (q[1] / H * r.height) + "px";
+      head(i);
+    }
+    plot.addEventListener("pointermove", probe);
+    plot.addEventListener("pointerdown", probe);
+    plot.addEventListener("pointerleave", function () { elX.hidden = true; elDot.hidden = true; if (pts) head(pts.length - 1); });
+    load();
+  });
+})();
+
