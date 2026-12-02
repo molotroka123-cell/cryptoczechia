@@ -180,3 +180,56 @@
   setInterval(function () { if (!doc.hidden) loadPrices(); }, 60000);
   setInterval(function () { if (!doc.hidden) loadChart(); }, 10 * 60000);
 })();
+
+/* Home hero: rotate the top articles. Pauses on hover, focus and in a hidden tab; no auto-rotation with reduced motion. */
+(function () {
+  "use strict";
+  var box = document.querySelector("[data-hero]");
+  if (!box) return;
+  var slides = box.querySelectorAll(".hero-slide");
+  var dots = document.querySelectorAll(".hero-dots button");
+  if (slides.length < 2) return;
+  var cur = 0, timer = 0, hold = false;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function show(n) {
+    cur = (n + slides.length) % slides.length;
+    for (var i = 0; i < slides.length; i++) {
+      slides[i].classList.toggle("is-on", i === cur);
+      if (dots[i]) { if (i === cur) dots[i].setAttribute("aria-current", "true"); else dots[i].removeAttribute("aria-current"); }
+    }
+  }
+  function stop() { if (timer) clearInterval(timer); timer = 0; }
+  function start() { stop(); if (!reduce) timer = setInterval(function () { if (!hold && !document.hidden) show(cur + 1); }, 7000); }
+  for (var d = 0; d < dots.length; d++) (function (n) { dots[n].addEventListener("click", function () { show(n); start(); }); })(d);
+  var hero = box.closest(".hero") || box;
+  hero.addEventListener("pointerenter", function () { hold = true; });
+  hero.addEventListener("pointerleave", function () { hold = false; });
+  hero.addEventListener("focusin", function () { hold = true; });
+  hero.addEventListener("focusout", function () { hold = false; });
+  var x0 = null;
+  box.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener("touchend", function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) { show(cur + (dx < 0 ? 1 : -1)); start(); }
+  }, { passive: true });
+  start();
+})();
+
+/* Article view counter: one count per article per browser session; the number stays hidden if the counter is unreachable. */
+(function () {
+  "use strict";
+  var el = document.querySelector("[data-views]");
+  if (!el || !window.fetch) return;
+  var key = "a-" + el.getAttribute("data-views"), seen = false;
+  try { seen = sessionStorage.getItem("cc-v-" + key) === "1"; } catch (e) { /* ignore */ }
+  fetch("https://abacus.jasoncameron.dev/" + (seen ? "get" : "hit") + "/cryptoczechia/" + key)
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || typeof d.value !== "number") return;
+      try { sessionStorage.setItem("cc-v-" + key, "1"); } catch (e) { /* ignore */ }
+      el.querySelector("b").textContent = d.value.toLocaleString(document.documentElement.lang || "en");
+      el.hidden = false;
+    }).catch(function () { /* counter unreachable: leave hidden */ });
+})();
+
