@@ -48,7 +48,15 @@
   if (!boxes.length) return;
   var IDS = "bitcoin,ethereum,tether,usd-coin,solana,ripple";
   var API = "https://api.coingecko.com/api/v3";
-  var cur = "eur", last = null, chart = {};
+  var cur = "eur", last = null, chart = {}, snapTs = null;
+  /* server-rendered snapshot (build time): shown immediately and kept if the API is unavailable */
+  try {
+    var sn = JSON.parse(boxes[0].getAttribute("data-snap") || "null");
+    if (sn && sn.px && Object.keys(sn.px).length) {
+      last = sn.px;
+      if (sn.at) snapTs = Date.parse(sn.at.replace(" ", "T") + ":00Z");
+    }
+  } catch (e) { /* no snapshot */ }
   try { var saved = localStorage.getItem("cc-cur"); if (saved === "eur" || saved === "czk") cur = saved; } catch (e) { /* storage unavailable */ }
 
   function fmt(v) {
@@ -112,8 +120,8 @@
       .catch(function () {
         var stale = cacheGet("cc-px", 30 * 60000);
         if (stale && !last) { last = stale.d; render(); status(true, stale.t); return; }
-        if (!last) render();
-        status(false);
+        render();
+        if (last) status(true, snapTs || Date.now()); else status(false);
       });
   }
   function loadChart() {
@@ -140,8 +148,10 @@
         fig.querySelector("[data-chart-min]").textContent = "—";
         fig.querySelector("[data-chart-max]").textContent = "—";
         fig.querySelector("[data-chart-change]").textContent = "—";
+        fig.hidden = true; /* no empty chart with dashes; it appears once data arrives */
         return;
       }
+      fig.hidden = false;
       var pts = data.pts, min = Math.min.apply(null, pts), max = Math.max.apply(null, pts), span = max - min || 1;
       var W = 300, H = 110, n = pts.length;
       var line = pts.map(function (v, i) { return (i / (n - 1) * W).toFixed(1) + "," + (H - 6 - (v - min) / span * (H - 12)).toFixed(1); });

@@ -2,7 +2,7 @@
 
 > Independent crypto news and guides for the Czech Republic, published in English (primary), Czech and Russian. Every article is fact-checked against official sources (ČNB, Czech Financial Administration, e-Sbírka, EUR-Lex, ESMA) and ends with a list of sources. Content is information only, not investment or tax advice.
 
-Latest update: 1 December 2026. Authored by the CryptoCzechia editorial team.
+Latest update: 2 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Articles (English)
 - [Warren Buffett dies at 96: net worth, legacy and his famous bitcoin quotes](https://cryptoczechia.com/articles/warren-buffett-dies-96/): Warren Buffett, the Berkshire Hathaway legend, died on 1 December 2026 at 96. His net worth, what happens to his shares, the tributes and his best-known quotes on bitcoin.
@@ -25,6 +25,8 @@ Latest update: 1 December 2026. Authored by the CryptoCzechia editorial team.
 - [What Is Bitcoin and How Does It Work? A Beginner's Guide](https://cryptoczechia.com/articles/what-is-bitcoin/): What is bitcoin and how does it work? Blockchain, mining, the bitcoin halving, how many bitcoins there are, wallets, Czech rules and how to start safely.
 - [How to Check if a Broker Is Regulated: CNB Register and Warnings](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/): How to check if a broker or crypto firm is regulated in Czechia: CNB warnings, the JERRS register, the ESMA MiCA register and what to do after a crypto scam.
 - [Crypto exchange fees in Czechia: Coinmate, Kraken, Revolut](https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/): Crypto exchange fees compared for Czech users as of 1 Dec 2026: Coinmate, Kraken, Revolut and Bitpanda trading, deposit and withdrawal fees, plus spread vs fee.
+- [Crypto in the Czech tax return: where to report it, deadlines and records](https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/): A practical walk-through of reporting crypto sales in the Czech personal income tax return: Annex 2 and other income under section 10, expenses, conversion to CZK, deadlines and records, based on Financial Administration sources.
+- [How to buy cryptocurrency and Ethereum in Czechia: a step-by-step beginner's guide](https://cryptoczechia.com/articles/how-to-buy-cryptocurrency-czech-republic-beginners/): A practical post-MiCA guide to buying crypto, including Ethereum, in Czechia: choosing a licensed provider, checking registers, the first purchase, fees, wallets and tax.
 - [Daily market brief 1 December 2026: bitcoin at CZK 1,360,542 (+2.8% in 24 h)](https://cryptoczechia.com/articles/daily-market-brief-2026-12-01/): Bitcoin, Ether, Solana, XRP and stablecoin prices in Czech crowns on 1 December 2026, with 24-hour and 7-day changes. An automatic CryptoCzechia brief from CoinGecko data.
 
 ## Články (čeština)
@@ -48,6 +50,8 @@ Latest update: 1 December 2026. Authored by the CryptoCzechia editorial team.
 - [Krypto peněženka: úschova u burzy, hardwarová peněženka a seed](https://cryptoczechia.com/cs/clanky/krypto-penezenka/): Krypto peněženka srozumitelně: rozdíl mezi úschovou u poskytovatele a vlastní peněženkou, hardwarová peněženka Trezor, bezpečný seed a co k úschově říká MiCA.
 - [ČNB registr a varování ČNB: jak ověřit firmu před investicí](https://cryptoczechia.com/cs/clanky/cnb-registr-varovani/): Kde najdete varování ČNB před firmami bez licence, jak ověřit firmu v ČNB registru JERRS a v registru ESMA a co dělat, když jste se stali obětí kryptopodvodu.
 - [Kryptoburza a poplatky: srovnání Coinmate, Kraken, Revolut](https://cryptoczechia.com/cs/clanky/kryptoburza-poplatky-srovnani/): Kolik vás stojí kryptoburza? Srovnání poplatků Coinmate, Kraken, Revolut a Bitpanda k 1. 12. 2026: obchod, vklad, výběr a rozdíl mezi spreadem a poplatkem.
+- [Daňové přiznání a kryptoměny: kam co napsat, termíny a evidence](https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/): Praktický postup, jak kryptoměny uvést v daňovém přiznání fyzických osob: Příloha č. 2 a ostatní příjmy podle § 10, výdaje, přepočet na koruny, lhůty a evidence podle Finanční správy.
+- [Jak koupit kryptoměny a ethereum v Česku: postup pro začátečníky krok za krokem](https://cryptoczechia.com/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecnici/): Praktický postup, jak koupit kryptoměny včetně etherea v Česku po MiCA: výběr licencovaného poskytovatele, ověření v registrech, první nákup, poplatky, peněženka a daně.
 - [Denní přehled trhu 1. 12. 2026: bitcoin 1 360 542 Kč (+2,8 % za 24 h)](https://cryptoczechia.com/cs/clanky/denni-prehled-trhu-2026-12-01/): Ceny bitcoinu, etherea, solany, XRP a stablecoinů v korunách k 1. 12. 2026, změny za 24 hodin a 7 dní. Automatický přehled CryptoCzechia z dat CoinGecko.
 
 ## Статьи (русский)
@@ -71,6 +75,8 @@ Latest update: 1 December 2026. Authored by the CryptoCzechia editorial team.
 - [Что такое биткоин и как он работает: гид для начинающих](https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/): Что такое биткоин и как работает биткоин: блокчейн, майнинг, халвинг биткоина, сколько всего биткоинов, кошельки, правила в Чехии и как начать безопасно.
 - [Как проверить лицензию брокера в Чехии: реестр и предупреждения ЧНБ](https://cryptoczechia.com/ru/stati/preduprezhdeniya-cnb-proverit-licenziyu/): Где искать предупреждения Чешского национального банка о фирмах без лицензии, как проверить лицензию брокера в реестрах JERRS и ESMA и что делать при обмане.
 - [Комиссии криптобирж в Чехии: Coinmate, Kraken, Revolut](https://cryptoczechia.com/ru/stati/komissii-kriptobirzh/): Комиссии криптобирж для клиентов в Чехии на 1.12.2026: торговые сборы, ввод и вывод у Coinmate, Kraken, Revolut и Bitpanda и разница между спредом и комиссией.
+- [Криптовалюта в налоговой декларации Чехии: куда вписывать, сроки и учёт](https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/): Практический порядок отражения продажи криптовалюты в чешской декларации физлица: Приложение № 2 и прочие доходы по § 10, расходы, пересчёт в кроны, сроки и учёт по материалам Налогового управления.
+- [Как купить криптовалюту и эфириум в Чехии: пошаговая инструкция для новичка](https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichku/): Практический гид по покупке криптовалюты, включая эфириум, в Чехии после MiCA: выбор лицензированного провайдера, проверка по реестрам, первая покупка, комиссии, кошелёк и налоги.
 - [Обзор рынка 1 декабря 2026: биткоин 1 360 542 крон (+2,8 % за 24 ч)](https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-01/): Цены биткоина, эфира, Solana, XRP и стейблкоинов в кронах на 1 декабря 2026, изменения за 24 часа и 7 дней. Автоматический обзор CryptoCzechia по данным CoinGecko.
 
 ## Pages

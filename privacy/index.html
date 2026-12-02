@@ -6,7 +6,7 @@
 <title>Privacy | CryptoCzechia</title>
 <meta name="description" content="What data CryptoCzechia processes: no cookies or tracking, Google Fonts, prices from CoinGecko.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.coingecko.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://api.coingecko.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://cryptoczechia.com/privacy/">
 <link rel="alternate" hreflang="en" href="https://cryptoczechia.com/privacy/"><link rel="alternate" hreflang="cs" href="https://cryptoczechia.com/cs/ochrana-soukromi/"><link rel="alternate" hreflang="ru" href="https://cryptoczechia.com/ru/konfidencialnost/"><link rel="alternate" hreflang="x-default" href="https://cryptoczechia.com/privacy/">
@@ -27,9 +27,8 @@
 <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/assets/logo-180.png">
 <link rel="alternate" type="application/rss+xml" title="CryptoCzechia (EN)" href="https://cryptoczechia.com/feed.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Onest:wght@400;500;600&display=swap">
+<link rel="preload" href="/assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "NewsMediaOrganization", "@id": "https://cryptoczechia.com/#org", "name": "CryptoCzechia", "url": "https://cryptoczechia.com/", "logo": {"@type": "ImageObject", "url": "https://cryptoczechia.com/assets/logo-512.png", "width": 512, "height": 512}, "publishingPrinciples": "https://cryptoczechia.com/about/", "correctionsPolicy": "https://cryptoczechia.com/about/#opravy", "ethicsPolicy": "https://cryptoczechia.com/about/", "foundingLocation": {"@type": "Place", "name": "Praha, Česká republika"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cryptoczechia.com/"}, {"@type": "ListItem", "position": 2, "name": "Privacy", "item": "https://cryptoczechia.com/privacy/"}]}, {"@type": "WebPage", "name": "Privacy", "url": "https://cryptoczechia.com/privacy/", "inLanguage": "en"}]}</script>
 </head>
@@ -46,17 +45,17 @@
 <main id="obsah">
 <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Privacy</span></li></ol></nav></div>
 <div class="wrap layout">
-  <article class="col-main post static"><header class="post-head"><h1>Privacy</h1></header><div class="prose"><p class="lede">This website uses no cookies and no analytics or advertising trackers.</p>
+  <article class="col-main post static"><header class="post-head"><h1>Privacy</h1></header><div class="prose"><p class="lede">This website uses no advertising trackers. We measure anonymous traffic with Google Analytics only if you allow it in the banner; your choice is stored in your browser (localStorage).</p>
 <h2>What happens when you visit</h2><ul>
 <li><strong>Fonts</strong> are loaded from Google Fonts, so your IP address is visible to Google.</li>
 <li><strong>Crypto prices</strong> are downloaded by your browser directly from CoinGecko's public API, which therefore sees your IP address.</li>
 <li><strong>Your currency choice</strong> (EUR/CZK) is stored only in your browser (localStorage) and is never sent anywhere.</li>
 <li>The hosting provider may keep standard server logs for security and operations.</li></ul>
 <h2>Contact</h2><p>a contact e-mail will be published once the domain is live.</p></div></article>
-  <aside class="col-side"><aside class="ad ad-side" aria-label="Advertisement"><span class="ad-label">Advertisement</span><p>Ad space for licensed crypto services</p><p class="ad-size">300 × 250</p><a href="/advertise/">Advertising terms</a></aside><section class="box follow" aria-labelledby="fl-en">
+  <aside class="col-side"><section class="box follow" aria-labelledby="fl-en">
   <h2 id="fl-en" class="sec-title">Get new articles</h2>
-  <p>Follow new articles via RSS. A Telegram channel is coming soon.</p>
-  <p class="follow-actions"><a class="btn btn-blue" href="/feed.xml"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="6" cy="18" r="2" fill="currentColor"/></svg>RSS feed</a><span class="soon">Telegram soon</span></p>
+  <p>Follow new articles via RSS in your news reader (Feedly, Inoreader and others).</p>
+  <p class="follow-actions"><a class="btn btn-blue" href="/feed.xml"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="6" cy="18" r="2" fill="currentColor"/></svg>RSS feed</a></p>
   
 </section></aside>
 </div>
@@ -66,12 +65,13 @@
     <div class="foot-brand"><a class="logo logo-foot" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="1" y="1" width="30" height="30" rx="7" fill="#fff" stroke="#0E1B2C" stroke-width="1.6"/><path d="M2.6 16h26.8v11.4a2.4 2.4 0 0 1-2.4 2.4H5a2.4 2.4 0 0 1-2.4-2.4z" fill="#D7141A"/><path d="M2.6 4.9 18 16 2.6 27.1z" fill="#11457E"/></svg><span class="wm"><span class="wm-name">Crypto<span>Czechia</span></span><span class="wm-tag">Crypto news for the Czech Republic</span></span></a>
       <p class="foot-disc">This content is for information and education only. It is not investment, tax or legal advice. Crypto-assets are high-risk investments.</p></div>
     <nav aria-label="Sections"><ul><li><a href="/news/">News</a></li><li><a href="/category/regulation/">Regulation</a></li><li><a href="/category/tax/">Tax</a></li><li><a href="/category/markets/">Markets</a></li><li><a href="/category/security/">Security</a></li><li><a href="/category/prague/">Prague</a></li></ul></nav>
-    <nav aria-label="Tools"><ul><li><a href="/bitcoin-price/">Bitcoin price</a></li><li><a href="/crypto-prices/">Crypto prices</a></li><li><a href="/ethereum-price/">Ethereum price</a></li><li><a href="/solana-price/">Solana price</a></li><li><a href="/xrp-price/">XRP price</a></li><li><a href="/licensed-crypto-providers/">Licence register</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/crypto-tax-calculator/">Tax calculator</a></li></ul></nav>
+    <nav aria-label="Tools"><ul><li><a href="/licensed-crypto-providers/">Licence register</a></li><li><a href="/crypto-tax-calculator/">Tax calculator</a></li><li><a href="/crypto-prices/">Crypto prices</a></li><li><a href="/bitcoin-price/">Bitcoin price</a></li></ul></nav>
     <nav aria-label="CryptoCzechia"><ul><li><a href="/about/">About</a></li><li><a href="/about/#kontakt">Contact</a></li><li><a href="/advertise/">Advertise</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/feed.xml">RSS</a></li></ul>
       </nav>
   </div>
   <div class="wrap foot-bottom"><p>© 2026 CryptoCzechia. All rights reserved.</p><p class="foot-langs"><a href="/privacy/" hreflang="en" lang="en">English</a> <a href="/cs/ochrana-soukromi/" hreflang="cs" lang="cs">Čeština</a> <a href="/ru/konfidencialnost/" hreflang="ru" lang="ru">Русский</a></p></div>
 </footer>
 <script src="/assets/site.js" defer></script>
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>

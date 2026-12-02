@@ -4,7 +4,7 @@
 <channel><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link>
   <atom:link href="https://cryptoczechia.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
-  <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 08:00:00 +0100</lastBuildDate>
   <item><title>Warren Buffett dies at 96: net worth, legacy and his famous bitcoin quotes</title><link>https://cryptoczechia.com/articles/warren-buffett-dies-96/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/warren-buffett-dies-96/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
@@ -85,6 +85,14 @@
     <guid isPermaLink="true">https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
     <description>Crypto exchange fees compared for Czech users as of 1 Dec 2026: Coinmate, Kraken, Revolut and Bitpanda trading, deposit and withdrawal fees, plus spread vs fee.</description></item>
+  <item><title>Crypto in the Czech tax return: where to report it, deadlines and records</title><link>https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/</guid>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate><category>Tax</category>
+    <description>A practical walk-through of reporting crypto sales in the Czech personal income tax return: Annex 2 and other income under section 10, expenses, conversion to CZK, deadlines and records, based on Financial Administration sources.</description></item>
+  <item><title>How to buy cryptocurrency and Ethereum in Czechia: a step-by-step beginner's guide</title><link>https://cryptoczechia.com/articles/how-to-buy-cryptocurrency-czech-republic-beginners/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/how-to-buy-cryptocurrency-czech-republic-beginners/</guid>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <description>A practical post-MiCA guide to buying crypto, including Ethereum, in Czechia: choosing a licensed provider, checking registers, the first purchase, fees, wallets and tax.</description></item>
   <item><title>Daily market brief 1 December 2026: bitcoin at CZK 1,360,542 (+2.8% in 24 h)</title><link>https://cryptoczechia.com/articles/daily-market-brief-2026-12-01/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/daily-market-brief-2026-12-01/</guid>
     <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
