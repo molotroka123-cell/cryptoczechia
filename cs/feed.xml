@@ -6,7 +6,13 @@
   <description>Nezávislé zprávy a průvodce o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, trhy a pražská bitcoinová scéna.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>news@cryptoczechia.com (Daniil Samsonov)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Wed, 02 Dec 2026 01:49:34 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 15:21:11 +0100</lastBuildDate>
+  <item><title>SwapMe: směnárna kryptoměn v Praze s vlastní kanceláří</title><link>https://cryptoczechia.com/cs/clanky/swapme-kryptosmenarna-praha/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/swapme-kryptosmenarna-praha/</guid>
+    <pubDate>Wed, 02 Dec 2026 15:21:11 +0100</pubDate><category>Praha</category>
+    <dc:creator>Daniil Samsonov</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-swapme.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Komerční sdělení. SwapMe je osobní směnárna kryptoměn v Praze: USDT, USDC a BTC za koruny, eura nebo dolary. Kurz na vaši částku znáte předem.</description></item>
   <item><title>Daňové přiznání a kryptoměny: kam co napsat, termíny a evidence</title><link>https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/</guid>
     <pubDate>Wed, 02 Dec 2026 01:49:34 +0100</pubDate><category>Daně</category>
