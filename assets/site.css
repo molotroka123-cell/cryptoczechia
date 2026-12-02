@@ -426,3 +426,23 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
   .mk-table { min-width: 0; }
   .mk-table td, .mk-table th { padding-inline: 6px; }
 }
+
+/* ---------- hero price card (replaces map) ---------- */
+.hero .hero-card { align-self: center; margin: 0; padding: 18px 20px; border-radius: 16px; background: rgba(9, 20, 36, .72); border: 1px solid rgba(156, 195, 255, .28); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #fff; box-shadow: 0 18px 40px rgba(0, 0, 0, .25); }
+.hero .hc-title { margin: 0 0 10px; font: 700 .78rem/1.2 var(--font-head); letter-spacing: .14em; text-transform: uppercase; color: #C9D6EA; }
+.hero .hc-table { width: 100%; min-width: 0; border-collapse: collapse; font-size: 1rem; }
+.hero .hc-table th, .hero .hc-table td { border: 0; border-bottom: 1px solid rgba(255, 255, 255, .1); padding: 10px 4px; background: none; color: #fff; white-space: nowrap; }
+.hero .hc-table tr:last-child th, .hero .hc-table tr:last-child td { border-bottom: 0; }
+.hero .hc-table th { text-align: left; font-weight: 600; }
+.hero .hc-table th a { color: #fff; text-decoration: none; }
+.hero .hc-table th a:hover { text-decoration: underline; text-decoration-color: var(--red); }
+.hero .hc-table small { color: #9fb3c8; font-weight: 600; }
+.hero .hc-table .mk-p { text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
+.hero .hc-table .mk-ch { text-align: right; font-size: .88rem; font-variant-numeric: tabular-nums; width: 1%; padding-left: 12px; }
+.hero .hc-table .mk-ch.up { color: #4ADE80; } .hero .hc-table .mk-ch.down { color: #F87171; }
+.hero .hc-more { margin: 12px 0 6px; }
+.hero .hc-all { display: inline-block; color: #fff; font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--red); }
+.hero .hc-links { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; font-size: .88rem; }
+.hero .hc-links a { color: #C9D6EA; }
+.hero .hc-src { margin: 8px 0 0; font-size: .74rem; color: #8ea3bb; }
+@media (max-width: 899px) { .hero .hero-card { margin-top: 22px; } }
