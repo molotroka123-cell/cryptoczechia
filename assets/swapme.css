@@ -116,3 +116,8 @@ tr.sm-rv { transform: none; }
   .sm-stage *, .sm-stage *::before, .sm-stage *::after, .sm-pin::after { animation: none !important; }
   .sm-shine, .sm-p, .sm-pin::after { display: none; }
 }
+
+/* very bottom of the page: topic tags and, on the Russian page, the Telegram contact */
+.sm-tags { display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 1.4em 0 .4em; font-size: .78rem; color: var(--ink-3); }
+.sm-contact { margin: 0; font-size: .78rem; color: var(--ink-3); }
+.sm-contact a { color: inherit; }
