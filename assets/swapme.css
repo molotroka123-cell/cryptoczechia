@@ -121,3 +121,5 @@ tr.sm-rv { transform: none; }
 .sm-tags { display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 1.4em 0 .4em; font-size: .78rem; color: var(--ink-3); }
 .sm-contact { margin: 0; font-size: .78rem; color: var(--ink-3); }
 .sm-contact a { color: inherit; }
+.sm-page .prose a.sm-tg { display: inline-block; padding: .15em .7em; border-radius: 99px; background: #FF5900; color: #fff; font-weight: 700; text-decoration: none; }
+.sm-page .prose a.sm-tg:hover { background: #D94A00; }
