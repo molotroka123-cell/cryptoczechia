@@ -374,6 +374,38 @@
     tick(); setInterval(tick, 30000);
   }
 
-  var H = { price: price, markets: markets, register: register, taxcalc: taxcalc, convert: convert, sats: sats, profit: profit, dca: dca, halving: halving };
+  /* ---------- currency converter on Czech National Bank rates (rates are embedded in the page at build time) ---------- */
+  function fx(root) {
+    var rates;
+    try { rates = JSON.parse(root.dataset.rates); } catch (err) { return; }
+    rates.CZK = 1;
+    var q = function (k) { return root.querySelector('[data-fx="' + k + '"]'); };
+    var amt = q("amt"), from = q("from"), to = q("to"), out = q("out"), line = q("rate");
+    var lang = document.documentElement.lang || "en", names = null;
+    try { names = new Intl.DisplayNames([lang], { type: "currency" }); } catch (err) { names = null; }
+    function label(code) {
+      var n = "";
+      if (code === "CZK" && !names) n = root.dataset.crown;
+      else if (names) { try { n = names.of(code); } catch (err) { n = ""; } }
+      return n && n !== code ? code + " — " + n : code;
+    }
+    [from, to].forEach(function (sel) { Array.prototype.forEach.call(sel.options, function (o) { o.textContent = label(o.value); }); });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-cur-name]"), function (el) {
+      if (el.textContent || !names) return;
+      try { el.textContent = names.of(el.getAttribute("data-cur-name")); } catch (err) { /* keep the code only */ }
+    });
+    function nf(v, d) { return v.toLocaleString(lang, { minimumFractionDigits: d, maximumFractionDigits: d }); }
+    function calc() {
+      var a = parseFloat(String(amt.value).replace(",", "."));
+      var r = rates[from.value] / rates[to.value];
+      line.textContent = "1 " + from.value + " = " + nf(r, r < 0.1 ? 5 : 3) + " " + to.value;
+      out.textContent = a >= 0 ? nf(a, a % 1 ? 2 : 0) + " " + from.value + " = " + nf(a * r, 2) + " " + to.value : "—";
+    }
+    amt.addEventListener("input", calc); from.addEventListener("change", calc); to.addEventListener("change", calc);
+    q("swap").addEventListener("click", function () { var v = from.value; from.value = to.value; to.value = v; calc(); });
+    calc();
+  }
+
+  var H = { price: price, markets: markets, register: register, taxcalc: taxcalc, convert: convert, sats: sats, profit: profit, dca: dca, halving: halving, fx: fx };
   document.querySelectorAll(".tool[data-tool]").forEach(function (el) { var f = H[el.dataset.tool]; if (f) f(el); });
 })();
