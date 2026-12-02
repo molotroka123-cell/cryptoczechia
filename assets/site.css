@@ -566,6 +566,9 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .fx-f input:focus-visible, .fx-f select:focus-visible { outline: 2px solid var(--blue-ink); outline-offset: 1px; }
 .cv-row .fx-f { margin: 0; }
 .fx-date { margin: .4em 0 0; font-size: .82rem; color: var(--ink-3); }
-.club-link { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 1.2em 0 0; font-size: .76rem; color: var(--ink-3); }
-.club-link a { display: inline-block; padding: 3px 10px; border: 1px solid var(--line); border-radius: 99px; color: var(--ink-2, var(--ink)); font-weight: 700; text-decoration: none; }
-.club-link a:hover { border-color: var(--blue-ink); }
+.club-link { margin: 1.6em 0; }
+.club-link a { display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 99px; background: linear-gradient(135deg, #0F7A4A, #0B3D2A);
+  color: #fff !important; font: 800 1rem/1 var(--font-head); text-decoration: none !important; box-shadow: 0 6px 18px rgba(15, 122, 74, .35); transition: transform .15s ease, box-shadow .2s ease; }
+.club-link a:active { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) { .club-link a:hover { box-shadow: 0 8px 24px rgba(15, 122, 74, .5); } }
+
