@@ -29,3 +29,19 @@
   window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
   frame();
 })();
+
+/* Closable SwapMe banner: collapses smoothly; stays closed for this browser session. */
+(function () {
+  "use strict";
+  var bn = document.querySelector("[data-sm-bn]");
+  if (!bn) return;
+  var closed = false;
+  try { closed = sessionStorage.getItem("cc-sm-bn") === "1"; } catch (e) { /* ignore */ }
+  if (closed) { bn.hidden = true; return; }
+  bn.querySelector(".bn-x").addEventListener("click", function () {
+    bn.classList.add("is-closed");
+    try { sessionStorage.setItem("cc-sm-bn", "1"); } catch (e) { /* ignore */ }
+    setTimeout(function () { bn.hidden = true; }, 500);
+  });
+})();
+
