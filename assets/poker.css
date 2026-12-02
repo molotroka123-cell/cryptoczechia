@@ -73,3 +73,11 @@
 /* readable column over the falling chips: chips stay visible in the gutters and faintly behind the text */
 .pk-page .post, .pk-page .col-side > .box { background: color-mix(in srgb, var(--bg) 90%, transparent); box-shadow: 0 0 0 14px color-mix(in srgb, var(--bg) 90%, transparent); border-radius: 6px; }
 .pk-page .col-side > .box { background: color-mix(in srgb, var(--surface) 94%, transparent); box-shadow: none; }
+
+/* the labelled SwapMe advert inside the poker articles: a visible card with the brand logo */
+.pk-page .prose blockquote.note:has(a[href*="swapme"]) { position: relative; padding: 18px 20px 18px 20px; border-left: 4px solid #FF5900; border-radius: 12px;
+  background: linear-gradient(135deg, #141416, #2A1A10); color: #FFF3E6; }
+.pk-page .prose blockquote.note:has(a[href*="swapme"])::before { content: ""; display: block; width: 150px; height: 27px; margin-bottom: 10px;
+  background: url(/assets/img/swapme-logo.webp) left center / contain no-repeat; }
+.pk-page .prose blockquote.note:has(a[href*="swapme"]) strong { color: #FFB25C; }
+.pk-page .prose blockquote.note:has(a[href*="swapme"]) a { display: inline-block; margin-top: 4px; padding: 6px 14px; border-radius: 99px; background: #FF5900; color: #fff; font-weight: 700; text-decoration: none; }
