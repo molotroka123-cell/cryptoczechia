@@ -86,16 +86,11 @@
       var sm = document.createElement("small");
       sm.textContent = " · " + r.h + " · " + r.a + " · " + r.d + (r.l && r.l !== r.n ? " · " + r.l : "");
       el.appendChild(sm);
-      if (/^https?:\/\//.test(r.w)) {
-        var a = document.createElement("a"); a.href = r.w; a.rel = "nofollow noopener"; a.target = "_blank";
-        a.textContent = r.w.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
-        el.appendChild(document.createElement("br")); el.appendChild(a);
-      }
       return el;
     }
     function render() {
       var s = q.value.trim().toLowerCase();
-      var hits = rows.filter(function (r) { return !s || (r.n + " " + r.l + " " + r.lei + " " + r.w).toLowerCase().indexOf(s) >= 0; });
+      var hits = rows.filter(function (r) { return !s || (r.n + " " + r.l + " " + r.lei).toLowerCase().indexOf(s) >= 0; });
       n.textContent = hits.length;
       list.textContent = "";
       if (!hits.length) { var e = document.createElement("li"); e.textContent = t.none; list.appendChild(e); return; }
