@@ -4,97 +4,97 @@
 <channel><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link>
   <atom:link href="https://cryptoczechia.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 08:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 01:49:34 +0100</lastBuildDate>
   <item><title>Warren Buffett dies at 96: net worth, legacy and his famous bitcoin quotes</title><link>https://cryptoczechia.com/articles/warren-buffett-dies-96/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/warren-buffett-dies-96/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <pubDate>Wed, 02 Dec 2026 00:52:16 +0100</pubDate><category>Markets</category>
     <description>Warren Buffett, the Berkshire Hathaway legend, died on 1 December 2026 at 96. His net worth, what happens to his shares, the tributes and his best-known quotes on bitcoin.</description></item>
   <item><title>Bitcoin lost almost a quarter of its value in November 2026. What happened and what it means</title><link>https://cryptoczechia.com/articles/bitcoin-november-2026-crash/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/bitcoin-november-2026-crash/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <pubDate>Tue, 01 Dec 2026 17:32:38 +0100</pubDate><category>Markets</category>
     <description>Bitcoin ended November 2026 near $59,500, 24% below where the month began. The key days, the liquidations and the causes reported by the media.</description></item>
   <item><title>Michael Caine dies at 93, on the same day as Warren Buffett</title><link>https://cryptoczechia.com/articles/michael-caine-dies-93/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/michael-caine-dies-93/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <pubDate>Wed, 02 Dec 2026 01:37:58 +0100</pubDate><category>Markets</category>
     <description>Actor Michael Caine, two-time Oscar winner and Alfred in The Dark Knight trilogy, died on 1 December 2026 aged 93, the same day as Warren Buffett.</description></item>
   <item><title>Amazon releases Ergo, a 1.1-trillion-parameter open-weights AI model. What it can do and where it falls short</title><link>https://cryptoczechia.com/articles/amazon-ergo-open-weights-ai-model/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/amazon-ergo-open-weights-ai-model/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <pubDate>Wed, 02 Dec 2026 01:03:30 +0100</pubDate><category>Markets</category>
     <description>Amazon unveiled Ergo at AWS re:Invent on 1 December 2026: an open-weights model with 1.1 trillion parameters, aimed at coding agents. Benchmarks, pricing, licence limits and what it means for AMZN.</description></item>
   <item><title>DAC8: Brussels gives Czechia two months. What it means for crypto holders</title><link>https://cryptoczechia.com/articles/dac8-czechia-two-months/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/dac8-czechia-two-months/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Tax</category>
+    <pubDate>Tue, 01 Dec 2026 17:32:38 +0100</pubDate><category>Tax</category>
     <description>On 19 November 2026 the European Commission told Czechia to fully transpose the DAC8 crypto reporting directive. What is reported, from when, and who is affected.</description></item>
   <item><title>Five months after the MiCA transition ended: 11 firms hold a Czech licence</title><link>https://cryptoczechia.com/articles/mica-transition-over-11-licences/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/mica-transition-over-11-licences/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Regulation</category>
+    <pubDate>Tue, 01 Dec 2026 17:32:38 +0100</pubDate><category>Regulation</category>
     <description>Since 1 July 2026 only firms authorised under MiCA may offer crypto services in Czechia. The CNB assessed 251 applications and authorised 11 entities. What it means for clients.</description></item>
   <item><title>A year of bitcoin at the Czech National Bank: what we know about the $1 million test portfolio</title><link>https://cryptoczechia.com/articles/cnb-bitcoin-test-portfolio-one-year/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/cnb-bitcoin-test-portfolio-one-year/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <pubDate>Tue, 01 Dec 2026 17:32:38 +0100</pubDate><category>Markets</category>
     <description>In November 2025 the CNB bought digital assets for the first time — a $1 million test portfolio including bitcoin. What it tests, why it is not part of the reserves and what the 2026 downturn means for it.</description></item>
   <item><title>Anthropic published formal proofs about lattice cryptography. Do they threaten bitcoin?</title><link>https://cryptoczechia.com/articles/anthropic-lattice-proofs-quantum-bitcoin/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/anthropic-lattice-proofs-quantum-bitcoin/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Security</category>
+    <pubDate>Tue, 01 Dec 2026 17:32:38 +0100</pubDate><category>Security</category>
     <description>On 30 November 2026 Anthropic released four mathematical papers on lattice problems with proofs checked in Lean 4. What they contain, why they are not a practical attack and why they do not directly concern bitcoin.</description></item>
   <item><title>Leverage and liquidations: what November 2026 taught small traders</title><link>https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Security</category>
+    <pubDate>Tue, 01 Dec 2026 17:32:38 +0100</pubDate><category>Security</category>
     <description>In November 2026 billions of dollars of leveraged crypto positions were liquidated. How liquidation works, how much movement 5× or 10× leverage survives, and why a 99% win rate need not mean profit.</description></item>
   <item><title>Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap</title><link>https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/</guid>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Tax</category>
+    <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Tax</category>
     <description>How crypto sales are taxed in Czechia since 15 February 2025: the 3-year holding test, the CZK 100,000 exemption, the stablecoin exception and the CZK 40m cap.</description></item>
   <item><title>How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register</title><link>https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/</guid>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Regulation</category>
+    <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Regulation</category>
     <description>Since 1 July 2026 only MiCA-authorised firms may offer crypto services in Czechia. How to check a licence in the ČNB's JERRS lists and the ESMA register.</description></item>
   <item><title>Stablecoins in the EU after MiCA: why USDT is disappearing and what USDC and EURC mean</title><link>https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/</guid>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Markets</category>
     <description>Why regulated EU exchanges stopped offering USDT under MiCA, what ESMA expects from October 2026 and how stablecoins are taxed in the Czech Republic.</description></item>
   <item><title>How to buy bitcoin safely in Prague: bank, exchange, bitcoin ATM or OTC</title><link>https://cryptoczechia.com/articles/how-to-buy-bitcoin-safely-in-prague/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/how-to-buy-bitcoin-safely-in-prague/</guid>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Prague</category>
+    <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Prague</category>
     <description>A neutral guide to buying bitcoin in Prague and Czechia after MiCA: banking apps, licensed exchanges, bitcoin ATMs, OTC deals and safe storage.</description></item>
   <item><title>Crypto scams in the Czech Republic: how to spot them and what to do if it has already happened</title><link>https://cryptoczechia.com/articles/crypto-scams-czech-republic/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/crypto-scams-czech-republic/</guid>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Security</category>
+    <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Security</category>
     <description>Fake "AI" trading platforms, calls in the name of the ČNB or police, remote access to your PC. Typical crypto scams in Czechia and what to do if you have paid.</description></item>
   <item><title>Prague's bitcoin scene after the end of Paralelní Polis</title><link>https://cryptoczechia.com/articles/prague-bitcoin-scene-after-paralelni-polis/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/prague-bitcoin-scene-after-paralelni-polis/</guid>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0100</pubDate><category>Prague</category>
+    <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Prague</category>
     <description>For 12 years Paralelní Polis in Prague was the symbol of the Czech crypto scene. Why it ended, what is at Dělnická 43 now and where the community meets.</description></item>
   <item><title>Bitcoin ATM in Prague: how it works, fees, limits and scams</title><link>https://cryptoczechia.com/articles/bitcoin-atm-prague/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/bitcoin-atm-prague/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Prague</category>
+    <pubDate>Wed, 02 Dec 2026 01:24:59 +0100</pubDate><category>Prague</category>
     <description>Using a bitcoin ATM in Prague: how the machines work, what the fees are made of, when ID is required, how to check the operator's licence and avoid scams.</description></item>
   <item><title>Hardware wallet or custodial? Crypto wallets explained for Czechia</title><link>https://cryptoczechia.com/articles/hardware-wallet-guide/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/hardware-wallet-guide/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Security</category>
+    <pubDate>Wed, 02 Dec 2026 01:24:59 +0100</pubDate><category>Security</category>
     <description>Hardware wallet vs custodial wallet explained: who holds the keys, how to protect a seed phrase, Trezor from Prague and what MiCA says about custody.</description></item>
   <item><title>What Is Bitcoin and How Does It Work? A Beginner's Guide</title><link>https://cryptoczechia.com/articles/what-is-bitcoin/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/what-is-bitcoin/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <pubDate>Wed, 02 Dec 2026 01:24:59 +0100</pubDate><category>Markets</category>
     <description>What is bitcoin and how does it work? Blockchain, mining, the bitcoin halving, how many bitcoins there are, wallets, Czech rules and how to start safely.</description></item>
   <item><title>How to Check if a Broker Is Regulated: CNB Register and Warnings</title><link>https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Security</category>
+    <pubDate>Wed, 02 Dec 2026 01:24:59 +0100</pubDate><category>Security</category>
     <description>How to check if a broker or crypto firm is regulated in Czechia: CNB warnings, the JERRS register, the ESMA MiCA register and what to do after a crypto scam.</description></item>
   <item><title>Crypto exchange fees in Czechia: Coinmate, Kraken, Revolut</title><link>https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <pubDate>Wed, 02 Dec 2026 01:24:59 +0100</pubDate><category>Markets</category>
     <description>Crypto exchange fees compared for Czech users as of 1 Dec 2026: Coinmate, Kraken, Revolut and Bitpanda trading, deposit and withdrawal fees, plus spread vs fee.</description></item>
   <item><title>Crypto in the Czech tax return: where to report it, deadlines and records</title><link>https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/</guid>
-    <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate><category>Tax</category>
+    <pubDate>Wed, 02 Dec 2026 01:49:34 +0100</pubDate><category>Tax</category>
     <description>A practical walk-through of reporting crypto sales in the Czech personal income tax return: Annex 2 and other income under section 10, expenses, conversion to CZK, deadlines and records, based on Financial Administration sources.</description></item>
   <item><title>How to buy cryptocurrency and Ethereum in Czechia: a step-by-step beginner's guide</title><link>https://cryptoczechia.com/articles/how-to-buy-cryptocurrency-czech-republic-beginners/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/how-to-buy-cryptocurrency-czech-republic-beginners/</guid>
-    <pubDate>Wed, 02 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <pubDate>Wed, 02 Dec 2026 01:49:34 +0100</pubDate><category>Markets</category>
     <description>A practical post-MiCA guide to buying crypto, including Ethereum, in Czechia: choosing a licensed provider, checking registers, the first purchase, fees, wallets and tax.</description></item>
   <item><title>Daily market brief 1 December 2026: bitcoin at CZK 1,360,542 (+2.8% in 24 h)</title><link>https://cryptoczechia.com/articles/daily-market-brief-2026-12-01/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/daily-market-brief-2026-12-01/</guid>
-    <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate><category>Markets</category>
+    <pubDate>Tue, 01 Dec 2026 17:32:38 +0100</pubDate><category>Markets</category>
     <description>Bitcoin, Ether, Solana, XRP and stablecoin prices in Czech crowns on 1 December 2026, with 24-hour and 7-day changes. An automatic CryptoCzechia brief from CoinGecko data.</description></item>
 </channel></rss>
