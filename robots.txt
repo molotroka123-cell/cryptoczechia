@@ -50,3 +50,4 @@ Allow: /
 
 Sitemap: https://cryptoczechia.com/sitemap.xml
 Sitemap: https://cryptoczechia.com/sitemap-news.xml
+Sitemap: https://cryptoczechia.com/sitemap-images.xml

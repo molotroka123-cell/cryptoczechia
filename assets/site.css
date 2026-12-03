@@ -637,3 +637,11 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
   .as-panel { right: 12px; left: 12px; width: auto; bottom: calc(var(--as-b) + 60px); max-height: calc(100vh - var(--as-b) - 76px); max-height: calc(100dvh - var(--as-b) - 76px); }
 }
 @media print { .as { display: none; } }
+
+/* gallery (owner 03.12) */
+.gal { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin: 20px 0 48px; }
+.gal-item { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.gal-item img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.gal-item figcaption { padding: 10px 12px 12px; font-size: .95rem; font-weight: 600; line-height: 1.35; }
+.gal-item figcaption a { color: var(--ink); text-decoration: none; }
+.gal-item figcaption a:hover { color: var(--blue-ink); text-decoration: underline; }
