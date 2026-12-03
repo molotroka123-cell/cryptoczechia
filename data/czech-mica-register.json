@@ -1,0 +1,1818 @@
+{
+ "note": "Convenience copy, not an official register. Crypto-asset service providers authorised under MiCA that serve the Czech Republic.",
+ "source": "CASP Tracker (casptracker.eu), based on the ESMA MiCA interim registers",
+ "license": "CC BY 4.0, attribution to CASP Tracker required",
+ "data_updated": "2026-11-25",
+ "count": 201,
+ "items": [
+  {
+   "name": "Invity Finance s.r.o.",
+   "legal_name": "Invity Finance s.r.o.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "64880741U1SN9TUWJ897",
+   "authorised": "2026-02-11",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "MP Developers s.r.o.",
+   "legal_name": "MP Developers s.r.o.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "64889KAWPMO81X649843",
+   "authorised": "2026-02-11",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "ILAVO GROUP a.s.",
+   "legal_name": "ILAVO GROUP a.s.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "315700DWN9FHXPPTHD55",
+   "authorised": "2026-02-12",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "COINMATE a.s.",
+   "legal_name": "COINMATE a.s.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "3157005QCM6Y91CUV844",
+   "authorised": "2026-02-27",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "MipSoftware s.r.o.",
+   "legal_name": "MipSoftware s.r.o.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "9845006074DB79BFA392",
+   "authorised": "2026-02-27",
+   "services": "custody, order execution, transfers"
+  },
+  {
+   "name": "Pluso a.s.",
+   "legal_name": "Pluso a.s.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "315700GXG7KIZFLV9R66",
+   "authorised": "2026-02-27",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "GG Digital, a.s.",
+   "legal_name": "GG Digital, a.s.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "984500C0OE94NDA81B62",
+   "authorised": "2026-05-14",
+   "services": "custody, exchange for money, crypto-to-crypto, advice, transfers"
+  },
+  {
+   "name": "IP wBTCb solutions, s.r.o.",
+   "legal_name": "IP wBTCb solutions, s.r.o.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "315700I7V6W7BLAI9Z32",
+   "authorised": "2026-06-13",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Simple Coin s.r.o.",
+   "legal_name": "Simple Coin s.r.o.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "3157008PWKP5LP7AR251",
+   "authorised": "2026-06-23",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "wBTCb.cz, s.r.o.",
+   "legal_name": "wBTCb.cz, s.r.o.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "3157009R9J4OHLL5NY32",
+   "authorised": "2026-06-26",
+   "services": "exchange for money"
+  },
+  {
+   "name": "Altlift s.r.o.",
+   "legal_name": "Altlift s.r.o.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "8945004PZEJSSPTTVB16",
+   "authorised": "2026-06-30",
+   "services": "order execution, order transmission, advice"
+  },
+  {
+   "name": "Partners Banka, a.s.",
+   "legal_name": "Partners Banka, a.s.",
+   "home_state": "CZ",
+   "authority": "Czech National Bank (CNB)",
+   "lei": "315700J0QGFRKN11MF15",
+   "authorised": "2026-07-29",
+   "services": "order transmission"
+  },
+  {
+   "name": "21bitcoin",
+   "legal_name": "FIOR Digital GmbH",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "529900HMYYJR2NHVZ124",
+   "authorised": "2025-11-27",
+   "services": "custody, exchange for money, transfers"
+  },
+  {
+   "name": "360 Treasury Systems AG",
+   "legal_name": "360 Treasury Systems AG",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "529900P0204W9HA8JP36",
+   "authorised": "2025-04-02",
+   "services": "trading platform"
+  },
+  {
+   "name": "Acheron | Acheron Trading",
+   "legal_name": "Acheron Europe B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "699400TPXCI7R4A0NG65",
+   "authorised": "2025-05-26",
+   "services": "custody, order execution, advice, portfolio management, transfers"
+  },
+  {
+   "name": "Alaric Securities",
+   "legal_name": "Alaric Securities OOD",
+   "home_state": "BG",
+   "authority": "Financial Supervision Commission (FSC)",
+   "lei": "549300I48OJHSE9OZS95",
+   "authorised": "2025-12-22",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, placing, order transmission, advice, portfolio management, transfers"
+  },
+  {
+   "name": "AlphaRoute",
+   "legal_name": "SIA AlphaRoute",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "259400JCJJ78A4ZCXP93",
+   "authorised": "2026-06-18",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, placing, transfers"
+  },
+  {
+   "name": "Altcoins",
+   "legal_name": "Altcoins BG EООD",
+   "home_state": "BG",
+   "authority": "Financial Supervision Commission (FSC)",
+   "lei": "984500FBAE2EDEF1C317",
+   "authorised": "2026-07-21",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Amdax B.V.|Amdax Group",
+   "legal_name": "Amdax B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500T7PFN30PF3ZQ87",
+   "authorised": "2025-06-26",
+   "services": "custody, order execution, portfolio management, transfers"
+  },
+  {
+   "name": "AMINA EU",
+   "legal_name": "AMINA (Austria) AG",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "5299005I4LYIFW7GKB54",
+   "authorised": "2025-10-29",
+   "services": "custody, exchange for money, crypto-to-crypto, portfolio management, transfers"
+  },
+  {
+   "name": "Ari10 | Ari10 NL | WEB3 Technology B.V. | RGLTD Cashify",
+   "legal_name": "WEB3 Technology B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500YJVIN0Q94ZZG58",
+   "authorised": "2026-02-12",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Atrya Technologies SIA",
+   "legal_name": "Atrya Technologies SIA",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "648800CZ0UN5M4WVZ402",
+   "authorised": "2026-09-30",
+   "services": "custody, crypto-to-crypto"
+  },
+  {
+   "name": "AvianLabs Netherlands B.V.",
+   "legal_name": "AvianLabs Netherlands B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "894500KQLQQYOD1PPX55",
+   "authorised": "2025-04-02",
+   "services": "exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "B2C2",
+   "legal_name": "B2C2 Europe Sarl",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "969500OA6NVZB5BXAB29",
+   "authorised": "2026-05-13",
+   "services": "exchange for money, crypto-to-crypto, order execution"
+  },
+  {
+   "name": "Baader Bank AG",
+   "legal_name": "Baader Bank Aktiengesellschaft",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "529900JFOPPEDUR61H13",
+   "authorised": "2025-05-16",
+   "services": "order execution"
+  },
+  {
+   "name": "Backpack EU",
+   "legal_name": "\"Trek Technologies\" SIA",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "6488C2PNI17093U2YA18",
+   "authorised": "2026-05-27",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "Bank Frick AG",
+   "legal_name": "Bank Frick AG",
+   "home_state": "LI",
+   "authority": "Finanzmarktaufsicht (FMA)",
+   "lei": "529900RQOBT3ZJMDRK43",
+   "authorised": "2025-12-23",
+   "services": "custody, order execution, transfers"
+  },
+  {
+   "name": "Banking Circle",
+   "legal_name": "Banking Circle S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "213800W1NGBLERUS6M39",
+   "authorised": "2026-02-16",
+   "services": "exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "BANQUE DELUBAC",
+   "legal_name": "BANQUE DELUBAC ET CIE",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500A4IPKVUBH3CA90",
+   "authorised": "2025-10-23",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, advice, portfolio management, transfers"
+  },
+  {
+   "name": "Bequant",
+   "legal_name": "Bequant Pro Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "213800Y834JOMU87Z285",
+   "authorised": "2026-06-30",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "BingX EU",
+   "legal_name": "MEGE zweite GmbH",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "984500G149054BADD925",
+   "authorised": "2026-10-13",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Bit2Me",
+   "legal_name": "Bitcoinforme S.L.",
+   "home_state": "ES",
+   "authority": "Comision Nacional del Mercado de Valores (CNMV)",
+   "lei": "9598007R5LSUJLGLS853",
+   "authorised": "2025-10-31",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, placing, order transmission, transfers"
+  },
+  {
+   "name": "BITCOIN STORE",
+   "legal_name": "DIGITAL ASSETS Limited liability company for intermediation and services",
+   "home_state": "HR",
+   "authority": "Croatian Financial Services Supervisory Agency (HANFA)",
+   "lei": "984500NB7D12BC5B4A79",
+   "authorised": "2026-06-01",
+   "services": "custody, exchange for money, crypto-to-crypto, placing, order transmission, transfers"
+  },
+  {
+   "name": "Bitcoin Suisse (Europe) AG",
+   "legal_name": "Bitcoin Suisse (Europe) AG",
+   "home_state": "LI",
+   "authority": "Finanzmarktaufsicht (FMA)",
+   "lei": "5067009TZLDD94Q3W662",
+   "authorised": "2026-06-22",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "BITCOINMAT",
+   "legal_name": "FINTECH SK s. r. o.",
+   "home_state": "SK",
+   "authority": "National Bank of Slovakia (NBS)",
+   "lei": "31570000GC0U68O6PA08",
+   "authorised": "2025-12-19",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "bitFlyer EUROPE",
+   "legal_name": "bitFlyer EUROPE S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "984500D4465EFA89EF38",
+   "authorised": "2026-06-26",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "BitGo Europe GmbH",
+   "legal_name": "BitGo Europe GmbH",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "391200IJ3B1IP7993O16",
+   "authorised": "2025-05-09",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Bitonic B.V.",
+   "legal_name": "Bitonic B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "7245001BEJ6U6AUU1S58",
+   "authorised": "2025-11-21",
+   "services": "custody, exchange for money, order execution, transfers"
+  },
+  {
+   "name": "Bitpanda",
+   "legal_name": "Bitpanda GmbH",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "5493007WZ7IFULIL8G21",
+   "authorised": "2025-04-09",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, placing, order transmission, transfers"
+  },
+  {
+   "name": "Bitpanda Asset Management GmbH",
+   "legal_name": "Bitpanda Asset Management GmbH",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "9845005X9B7N610K0093",
+   "authorised": "2025-01-24",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "BitPay B.V.",
+   "legal_name": "BitPay B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500F2THLY5MHEIM78",
+   "authorised": "2026-07-16",
+   "services": "exchange for money, transfers"
+  },
+  {
+   "name": "BITSTACK",
+   "legal_name": "BITSTACK DIGITAL ASSETS SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "894500RKZ3TVTPIF7V84",
+   "authorised": "2025-06-30",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "Bitstamp",
+   "legal_name": "Bitstamp Europe S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "549300XIBGTJ0PLIEO72",
+   "authorised": "2025-05-15",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Bitvavo B.V.",
+   "legal_name": "Bitvavo B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500MX2WBKDJP9HE56",
+   "authorised": "2025-06-26",
+   "services": "custody, trading platform, transfers"
+  },
+  {
+   "name": "Bleap",
+   "legal_name": "Bleap SIA",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "2549005P20R5UTQWNB80",
+   "authorised": "2026-06-25",
+   "services": "exchange for money, crypto-to-crypto"
+  },
+  {
+   "name": "BlockBen",
+   "legal_name": "BlockBen SIA",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "254900BBV7FA7LUG5913",
+   "authorised": "2025-12-03",
+   "services": "custody, exchange for money, crypto-to-crypto, placing, transfers"
+  },
+  {
+   "name": "Blockchain.com",
+   "legal_name": "Blockchain.com Operations (Malta) Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "254900GDCT8070R2VV26",
+   "authorised": "2025-10-22",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "Blockrise",
+   "legal_name": "Blockrise Capital B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500J6RZI9SE1AAP41",
+   "authorised": "2025-11-25",
+   "services": "custody, order execution, portfolio management, transfers"
+  },
+  {
+   "name": "BLOX B.V.",
+   "legal_name": "BLOX B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500Z8JCXSX3351I94",
+   "authorised": "2025-09-30",
+   "services": "custody, exchange for money, transfers"
+  },
+  {
+   "name": "BNY",
+   "legal_name": "BNY SA/NV",
+   "home_state": "BE",
+   "authority": "National Bank of Belgium (NBB)",
+   "lei": "MMYX0N4ZEZ13Z4XCG897",
+   "authorised": "2026-07-20",
+   "services": "custody, transfers"
+  },
+  {
+   "name": "Boerse Stuttgart Digital Custody GmbH",
+   "legal_name": "Boerse Stuttgart Digital Custody GmbH",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "529900RC04FR9EHUT228",
+   "authorised": "2025-01-17",
+   "services": "custody, transfers"
+  },
+  {
+   "name": "Bridge",
+   "legal_name": "Bridge Building S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "254900MVWQXMF77YZP65",
+   "authorised": "2026-06-29",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "Bullish Europe GmbH",
+   "legal_name": "Bullish Europe GmbH",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "2549008CBASK5Q680X12",
+   "authorised": "2025-09-04",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "BVNK",
+   "legal_name": "System Pay Services (Malta) Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "984500640Z8ADE893D04",
+   "authorised": "2026-02-13",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "Bybit",
+   "legal_name": "Bybit EU GmbH",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "5299005V5GBSN2A4C303",
+   "authorised": "2025-05-28",
+   "services": "custody, exchange for money, crypto-to-crypto, placing, transfers"
+  },
+  {
+   "name": "Calamatta Cuschieri Investment Services Limited",
+   "legal_name": "Calamatta Cuschieri Investment Services Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "391200EKTIW0OR813R66",
+   "authorised": "2026-03-03",
+   "services": "custody, order execution"
+  },
+  {
+   "name": "capital.com",
+   "legal_name": "CAPITAL VAULT LTD",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "984500C46B3B7B69Y904",
+   "authorised": "2025-12-01",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "Celsion Bank AG",
+   "legal_name": "Celsion Bank AG",
+   "home_state": "LI",
+   "authority": "Finanzmarktaufsicht (FMA)",
+   "lei": "529900QHHMJYY9QSAC33",
+   "authorised": "2026-03-13",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Change",
+   "legal_name": "Change Securities B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "7245009PUAT6U71IXZ51",
+   "authorised": "2026-04-20",
+   "services": "custody, exchange for money, order execution"
+  },
+  {
+   "name": "CIRCLE",
+   "legal_name": "CIRCLE INTERNET FINANCIAL EUROPE SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500OYUDADGZKCR583",
+   "authorised": "2026-04-23",
+   "services": "custody, transfers"
+  },
+  {
+   "name": "ClearBank Europe B.V.",
+   "legal_name": "ClearBank Europe N.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500EAW1MTCM9M1X68",
+   "authorised": "2026-04-03",
+   "services": "order execution, order transmission, transfers"
+  },
+  {
+   "name": "Clearstream",
+   "legal_name": "Clearstream Banking S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "549300OL514RA0SXJJ44",
+   "authorised": "2025-02-07",
+   "services": "custody"
+  },
+  {
+   "name": "Cloverum",
+   "legal_name": "Cloverum Finance (CY) Limited",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "213800IWLH982X74LO71",
+   "authorised": "2026-07-06",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Coinbase",
+   "legal_name": "Coinbase Luxembourg S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "984500F14CA4571AAC11",
+   "authorised": "2025-06-20",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, placing, order transmission, transfers"
+  },
+  {
+   "name": "Coingate",
+   "legal_name": "UAB \"Decentralized\"",
+   "home_state": "LT",
+   "authority": "Bank of Lithuania (LSC)",
+   "lei": "6488907MV9XAA08E4E40",
+   "authorised": "2025-12-16",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Coinify",
+   "legal_name": "Coinify ApS",
+   "home_state": "DK",
+   "authority": "Finanstilsynet",
+   "lei": "9845009Q9DDAE03FDE38",
+   "authorised": "2026-05-29",
+   "services": "exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "CoinJar",
+   "legal_name": "CoinJar Europe Limited",
+   "home_state": "IE",
+   "authority": "Central Bank of Ireland (CBI)",
+   "lei": "98450066Q3A1G1A4T786",
+   "authorised": "2025-12-09",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "COLLECT & EXCHANGE CY LTD",
+   "legal_name": "COLLECT & EXCHANGE CY LTD",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "2138005C815T9EZU4C75",
+   "authorised": "2025-09-22",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Confirmo Limited",
+   "legal_name": "Confirmo Limited",
+   "home_state": "IE",
+   "authority": "Central Bank of Ireland (CBI)",
+   "lei": "984500F75CJ82D8B7D76",
+   "authorised": "2025-12-16",
+   "services": "exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "CPS",
+   "legal_name": "CPS Europe S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "984500CFB88366E9B834",
+   "authorised": "2026-07-03",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "CRIPTAN",
+   "legal_name": "CRIPTAN TRADE S.L.",
+   "home_state": "ES",
+   "authority": "Comision Nacional del Mercado de Valores (CNMV)",
+   "lei": "959800AZN23P7F30C189",
+   "authorised": "2026-06-26",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "CROSSMINT",
+   "legal_name": "CROSSMINT EUROPE S.L.",
+   "home_state": "ES",
+   "authority": "Comision Nacional del Mercado de Valores (CNMV)",
+   "lei": "959800B6XCG14MKLTJ51",
+   "authorised": "2026-06-26",
+   "services": "custody, exchange for money, transfers"
+  },
+  {
+   "name": "Crypto.com",
+   "legal_name": "Foris DAX MT Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "2549005CVR5HH70FDO07",
+   "authorised": "2025-01-27",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Cryptonow",
+   "legal_name": "Cryptonow GmbH",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "529900LZM6X3GBFNLG10",
+   "authorised": "2025-10-15",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "CRYPTOPOCKET",
+   "legal_name": "FINTECH PAYMENTS PSC S.L.",
+   "home_state": "ES",
+   "authority": "Comision Nacional del Mercado de Valores (CNMV)",
+   "lei": "549300746K71T6YJCV41",
+   "authorised": "2026-07-31",
+   "services": "exchange for money"
+  },
+  {
+   "name": "Cryptovoucher",
+   "legal_name": "Fintegence, s.r.o.",
+   "home_state": "SK",
+   "authority": "National Bank of Slovakia (NBS)",
+   "lei": "097900CAKA0000272448",
+   "authorised": "2025-12-18",
+   "services": "custody, exchange for money, transfers"
+  },
+  {
+   "name": "Damex",
+   "legal_name": "Damex Digital LTD",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "9845008E8QA4CCFE5F68",
+   "authorised": "2026-01-29",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "DASK KRYPTO",
+   "legal_name": "S.K. DASK KRYPTO LTD",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "254900K8AF5VMJFMZN69",
+   "authorised": "2026-06-08",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "DEBLOCK",
+   "legal_name": "DEBLOCK SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "254900XTUI35BGIBXP21",
+   "authorised": "2025-05-23",
+   "services": "exchange for money, crypto-to-crypto, order execution"
+  },
+  {
+   "name": "Deutsche Bank Aktiengesellschaft",
+   "legal_name": "Deutsche Bank Aktiengesellschaft",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "7LTWFZYICNSX8D621K86",
+   "authorised": "2026-10-12",
+   "services": "custody, transfers"
+  },
+  {
+   "name": "DLT Securities GmbH",
+   "legal_name": "DLT Securities GmbH",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "391200EYHDBM1YQI7A32",
+   "authorised": "2025-12-18",
+   "services": "exchange for money, crypto-to-crypto, order execution, placing, order transmission, advice, portfolio management"
+  },
+  {
+   "name": "DriveWealth",
+   "legal_name": "UAB DriveWealth Europe",
+   "home_state": "LT",
+   "authority": "Bank of Lithuania (LSC)",
+   "lei": "894500HTR904ROVYPH84",
+   "authorised": "2026-11-09",
+   "services": "custody, order execution, order transmission"
+  },
+  {
+   "name": "DUE",
+   "legal_name": "DUE NETWORK S.L.",
+   "home_state": "ES",
+   "authority": "Comision Nacional del Mercado de Valores (CNMV)",
+   "lei": "89450026TTLUZJV1XM36",
+   "authorised": "2026-06-12",
+   "services": "exchange for money, crypto-to-crypto"
+  },
+  {
+   "name": "e Toro",
+   "legal_name": "eToro (Europe) Ltd",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "213800GIFQMSV7HROS23",
+   "authorised": "2025-01-16",
+   "services": "custody, exchange for money, order execution, order transmission, advice, portfolio management, transfers"
+  },
+  {
+   "name": "ELECTROCOIN",
+   "legal_name": "ELECTROCOIN Ltd for services",
+   "home_state": "HR",
+   "authority": "Croatian Financial Services Supervisory Agency (HANFA)",
+   "lei": "747800R015JVW1T4WZ71",
+   "authorised": "2026-04-09",
+   "services": "custody, exchange for money, crypto-to-crypto"
+  },
+  {
+   "name": "EU Internet Ventures |OSL Pay | WisPay",
+   "legal_name": "EU Internet Ventures B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "69940000HAL9ODW3IMO22",
+   "authorised": "2025-10-08",
+   "services": "exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "EUWAX AG",
+   "legal_name": "EUWAX AG",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "529900032TYR45XIEW79",
+   "authorised": "2025-04-01",
+   "services": "exchange for money, crypto-to-crypto, order execution"
+  },
+  {
+   "name": "Everest",
+   "legal_name": "Everest Network Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "984500C3A855AC77FE74",
+   "authorised": "2026-06-30",
+   "services": "custody, order execution, placing, order transmission, transfers"
+  },
+  {
+   "name": "FalconX",
+   "legal_name": "FalconX Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "984500F6A0762F9LA923",
+   "authorised": "2026-06-26",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "FAZIL CRYPTO",
+   "legal_name": "BASQUE PAY S.L.",
+   "home_state": "ES",
+   "authority": "Comision Nacional del Mercado de Valores (CNMV)",
+   "lei": "9598005WW6HZ4V82BZ26",
+   "authorised": "2026-07-31",
+   "services": "order transmission"
+  },
+  {
+   "name": "FF Digital",
+   "legal_name": "FF Digital EOOD",
+   "home_state": "BG",
+   "authority": "Financial Supervision Commission (FSC)",
+   "lei": "648851FOKWX4PG639059",
+   "authorised": "2026-10-15",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, order execution, order transmission, portfolio management, transfers"
+  },
+  {
+   "name": "Fiat Republic Netherlands B.V.",
+   "legal_name": "Fiat Republic Netherlands B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500GVWT7QULV8CR59",
+   "authorised": "2025-08-05",
+   "services": "custody, transfers"
+  },
+  {
+   "name": "FINARY",
+   "legal_name": "FINARY SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500RQH18PU24DM081",
+   "authorised": "2026-07-06",
+   "services": "custody, order transmission, transfers"
+  },
+  {
+   "name": "Finst B.V.",
+   "legal_name": "Finst B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500UI8UD7HKGVJX65",
+   "authorised": "2025-07-24",
+   "services": "custody, order execution, order transmission, transfers"
+  },
+  {
+   "name": "FIPTO",
+   "legal_name": "FIPTO PI SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500A0DYUNF5NX9R84",
+   "authorised": "2026-01-23",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "Firefish",
+   "legal_name": "Firefish Europe s.r.o.",
+   "home_state": "SK",
+   "authority": "National Bank of Slovakia (NBS)",
+   "lei": "9845004E55FCFA069549",
+   "authorised": "2026-01-02",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "FIRI AS",
+   "legal_name": "FIRI AS",
+   "home_state": "NO",
+   "authority": "Norwegian Financial Supervisory Authority (Finanstilsynet)",
+   "lei": "9845003B8462B18FHE35",
+   "authorised": "2026-05-22",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "flatexDEGIRO Bank AG",
+   "legal_name": "flatexDEGIRO Bank AG",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "529900MKYC1FZ83V3121",
+   "authorised": "2025-04-04",
+   "services": "order execution"
+  },
+  {
+   "name": "Floin AG",
+   "legal_name": "Floin AG",
+   "home_state": "LI",
+   "authority": "Finanzmarktaufsicht (FMA)",
+   "lei": "391200Z1YA45VPMIGP98",
+   "authorised": "2026-06-10",
+   "services": "custody, exchange for money, crypto-to-crypto, placing, transfers"
+  },
+  {
+   "name": "FUMBI",
+   "legal_name": "FUMBI, s.r.o.",
+   "home_state": "SK",
+   "authority": "National Bank of Slovakia (NBS)",
+   "lei": "097900CAKA0000269926",
+   "authorised": "2025-12-18",
+   "services": "custody, exchange for money, crypto-to-crypto, advice, portfolio management, transfers"
+  },
+  {
+   "name": "Gate",
+   "legal_name": "Gate Technology Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "984500D6A0F945BB5A15",
+   "authorised": "2025-09-29",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "GateHub Exchange",
+   "legal_name": "GateHub Exchange družba za izvajanje storitev v zvezi s kriptosredstvi d.o.o.",
+   "home_state": "SI",
+   "authority": "Securities Market Agency (ATVP)",
+   "lei": "485100FKB79GMCXY4P55",
+   "authorised": "2026-08-24",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Gemini",
+   "legal_name": "Gemini Intergalactic EU Ltd",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "2138002QAMX8PPKSO715",
+   "authorised": "2025-08-21",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, placing, order transmission, transfers"
+  },
+  {
+   "name": "GOIN",
+   "legal_name": "GOin SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "894500LM6DICD790FQ34",
+   "authorised": "2025-06-19",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, advice, portfolio management, transfers"
+  },
+  {
+   "name": "GOIN CRYPTO",
+   "legal_name": "PRAKMA MARKETS S.L.",
+   "home_state": "ES",
+   "authority": "Comision Nacional del Mercado de Valores (CNMV)",
+   "lei": "959800BLRZ4Z36U5HK79",
+   "authorised": "2026-10-09",
+   "services": "custody, order transmission, transfers"
+  },
+  {
+   "name": "Hercle",
+   "legal_name": "HERCLE S.R.L.",
+   "home_state": "IT",
+   "authority": "Commissione Nazionale per le Societa e la Borsa (CONSOB)",
+   "lei": "984500AEBA8A0HQ44988",
+   "authorised": "2026-06-30",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Hidden Road Partners CIV NL B.V. | Ripple Prime",
+   "legal_name": "Hidden Road Partners CIV NL B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "549300OOZDNZ3F2XJW21",
+   "authorised": "2024-12-30",
+   "services": "exchange for money, crypto-to-crypto, order execution"
+  },
+  {
+   "name": "Hodleris",
+   "legal_name": "Hodleris SIA",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "648812ZREA1B126B8G06",
+   "authorised": "2026-06-25",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Hodli",
+   "legal_name": "HODLIE S.R.L.",
+   "home_state": "IT",
+   "authority": "Commissione Nazionale per le Societa e la Borsa (CONSOB)",
+   "lei": "9845006D4F5D2E5F8554",
+   "authorised": "2026-06-30",
+   "services": "custody, portfolio management"
+  },
+  {
+   "name": "Hyphe Markets GmbH",
+   "legal_name": "Hyphe Markets GmbH",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "3912000K5NAA00M4HH04",
+   "authorised": "2025-11-24",
+   "services": "exchange for money"
+  },
+  {
+   "name": "IG Europe GmbH",
+   "legal_name": "IG Europe GmbH",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "213800HFC5G4V293BN91",
+   "authorised": "2025-11-21",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution"
+  },
+  {
+   "name": "Ilirika",
+   "legal_name": "ILIRIKA borzno posredniška hiša d.d.",
+   "home_state": "SI",
+   "authority": "Securities Market Agency (ATVP)",
+   "lei": "529900OSVFQK3XISEQ85",
+   "authorised": "2025-10-04",
+   "services": "custody, order execution, order transmission, portfolio management"
+  },
+  {
+   "name": "Interactive Brokers Ireland Limited",
+   "legal_name": "Interactive Brokers Ireland Limited",
+   "home_state": "IE",
+   "authority": "Central Bank of Ireland (CBI)",
+   "lei": "5493001B9LDFCQUY9273",
+   "authorised": "2026-01-22",
+   "services": "order transmission"
+  },
+  {
+   "name": "J2TX Ltd",
+   "legal_name": "J2TX Ltd",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "213800186TP6OZSHUV17",
+   "authorised": "2026-03-16",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Januar",
+   "legal_name": "Januar ApS",
+   "home_state": "DK",
+   "authority": "Finanstilsynet",
+   "lei": "984500A43E7FFC73CR76",
+   "authorised": "2026-06-29",
+   "services": "custody, order execution, transfers"
+  },
+  {
+   "name": "Kaiser Partner Privatbank",
+   "legal_name": "Kaiser Partner Privatbank AG",
+   "home_state": "LI",
+   "authority": "Finanzmarktaufsicht (FMA)",
+   "lei": "529900DPOQPLDSF3R482",
+   "authorised": "2026-06-29",
+   "services": "custody, order transmission, portfolio management, transfers"
+  },
+  {
+   "name": "KEYROCK",
+   "legal_name": "KEYROCK FR SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "9845001BAFC53ODN8C90",
+   "authorised": "2026-06-12",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "Kraken Digital Asset Exchange (“Kraken”)",
+   "legal_name": "Payward Europe Solutions Limited",
+   "home_state": "IE",
+   "authority": "Central Bank of Ireland (CBI)",
+   "lei": "254900641D8KNHUZYX24",
+   "authorised": "2025-06-25",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, placing, order transmission, portfolio management, transfers"
+  },
+  {
+   "name": "KRYPTO KNIGHT",
+   "legal_name": "Krypto Knight Ltd",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "984500I2EA955E934537",
+   "authorised": "2026-06-15",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "KuCoin EU",
+   "legal_name": "KuCoin EU Exchange GmbH",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "529900B4G0EGK7Z9KT45",
+   "authorised": "2025-11-27",
+   "services": "custody, exchange for money, crypto-to-crypto, placing, transfers"
+  },
+  {
+   "name": "Kvarn X",
+   "legal_name": "Kvarn Capital Oy",
+   "home_state": "FI",
+   "authority": "Finanssivalvonta (FIN-FSA)",
+   "lei": "9845009F15A5B9FD7F45",
+   "authorised": "2025-12-02",
+   "services": "custody, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Legend Trading",
+   "legal_name": "Legend Financial Ireland Limited",
+   "home_state": "IE",
+   "authority": "Central Bank of Ireland (CBI)",
+   "lei": "9845007FA1A8E1DE3989",
+   "authorised": "2025-10-10",
+   "services": "exchange for money, crypto-to-crypto"
+  },
+  {
+   "name": "LEONOD",
+   "legal_name": "LEONOD SARL",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500O878F3MGJCYV50",
+   "authorised": "2026-06-22",
+   "services": "exchange for money"
+  },
+  {
+   "name": "Lightspark Payments Europe AS",
+   "legal_name": "Lightspark Payments Europe AS",
+   "home_state": "EE",
+   "authority": "Estonian Financial Supervision Authority (EFSA)",
+   "lei": "6488O0OC79779MZX1E44",
+   "authorised": "2026-06-15",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Lightyear Europe AS",
+   "legal_name": "Lightyear Europe AS",
+   "home_state": "EE",
+   "authority": "Estonian Financial Supervision Authority (EFSA)",
+   "lei": "254900BBBJZF2IE8EN54",
+   "authorised": "2025-11-17",
+   "services": "custody, order execution, order transmission"
+  },
+  {
+   "name": "Madison Six|crypto4me",
+   "legal_name": "Madison Six j. s. a.",
+   "home_state": "SK",
+   "authority": "National Bank of Slovakia (NBS)",
+   "lei": "097900CAKA0000249459",
+   "authorised": "2025-12-18",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "MEATAL GEAR",
+   "legal_name": "METAL GEAR SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500PQYLQG3CSJ5041",
+   "authorised": "2025-07-04",
+   "services": "custody, exchange for money, order execution, transfers"
+  },
+  {
+   "name": "Micar Assets",
+   "legal_name": "UAB Micar assets",
+   "home_state": "LT",
+   "authority": "Bank of Lithuania (LSC)",
+   "lei": "894500R6HJP62BZX4M89",
+   "authorised": "2026-02-26",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Monflo, Monflow B.V.",
+   "legal_name": "Monflo B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500BUG93MDFGYQG03",
+   "authorised": "2025-12-04",
+   "services": "custody, order execution, transfers"
+  },
+  {
+   "name": "MoonPay Europe B.V.",
+   "legal_name": "MoonPay Europe B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "254900KXWAZ3B1340G26",
+   "authorised": "2024-12-30",
+   "services": "exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "NBX",
+   "legal_name": "NORWEGIAN BLOCK EXCHANGE AS",
+   "home_state": "NO",
+   "authority": "Norwegian Financial Supervisory Authority (Finanstilsynet)",
+   "lei": "5493004WNVZP9EMYI834",
+   "authorised": "2026-06-29",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Neverless",
+   "legal_name": "Neverless SIA",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "9845008O5EQ5A4B63R72",
+   "authorised": "2026-05-20",
+   "services": "custody, exchange for money, crypto-to-crypto, portfolio management, transfers"
+  },
+  {
+   "name": "Newrails",
+   "legal_name": "Newrails, UAB",
+   "home_state": "LT",
+   "authority": "Bank of Lithuania (LSC)",
+   "lei": "875500ONK4E5XGIP7O24",
+   "authorised": "2025-11-14",
+   "services": "custody, transfers"
+  },
+  {
+   "name": "Nexdesk",
+   "legal_name": "Nexdesk SIA",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "894500ISUYBQF9I7BE66",
+   "authorised": "2025-12-10",
+   "services": "custody, order execution, transfers"
+  },
+  {
+   "name": "Noah",
+   "legal_name": "Noah LV SIA",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "984500F4C47H19274320",
+   "authorised": "2026-09-30",
+   "services": "custody, exchange for money, order execution, transfers"
+  },
+  {
+   "name": "Nodu Digital",
+   "legal_name": "Nodu Digital, SIA",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "98450065E59FDCD93R40",
+   "authorised": "2026-07-08",
+   "services": "exchange for money, transfers"
+  },
+  {
+   "name": "Noemon Finance Ltd",
+   "legal_name": "Noemon Finance Ltd",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "25490004TC93R20KW073",
+   "authorised": "2026-03-02",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, advice, portfolio management"
+  },
+  {
+   "name": "NOEMON TECH LTD",
+   "legal_name": "NOEMON TECH LTD",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "254900JFRZG8P67ZHI74",
+   "authorised": "2026-06-29",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, placing, order transmission, advice, portfolio management, transfers"
+  },
+  {
+   "name": "Northstake",
+   "legal_name": "Northstake ApS",
+   "home_state": "DK",
+   "authority": "Finanstilsynet",
+   "lei": "98450010C0CB6A4E8A79",
+   "authorised": "2026-04-07",
+   "services": "custody, order execution, transfers"
+  },
+  {
+   "name": "Okazio",
+   "legal_name": "Okazio s.r.o.",
+   "home_state": "SK",
+   "authority": "National Bank of Slovakia (NBS)",
+   "lei": "097900CAKA0000233454",
+   "authorised": "2026-01-15",
+   "services": "custody, order execution, advice, portfolio management, transfers"
+  },
+  {
+   "name": "OKX",
+   "legal_name": "OKX Europe Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "54930069NLWEIGLHXU42",
+   "authorised": "2025-01-27",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, order execution, placing, order transmission, portfolio management, transfers"
+  },
+  {
+   "name": "One Trading Exchange B.V.",
+   "legal_name": "One Trading Exchange B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "984500AA963ED2BA8460",
+   "authorised": "2025-05-15",
+   "services": "custody, trading platform"
+  },
+  {
+   "name": "OP Digital",
+   "legal_name": "OP Digital Services Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "213800ZWEHNKOCS3AC78",
+   "authorised": "2026-06-23",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "OSL EU",
+   "legal_name": "OSL EU GmbH",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "8945001TKX2A5OJMNR45",
+   "authorised": "2026-07-07",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Paybis",
+   "legal_name": "SIA \"Paybis Europe\"",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "259400LUESNGU5XM2J49",
+   "authorised": "2026-05-12",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, advice, transfers"
+  },
+  {
+   "name": "Payhound",
+   "legal_name": "Payhound Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "9845001DD90AF543DC90",
+   "authorised": "2025-11-24",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "PAYMIUM",
+   "legal_name": "PAYMIUM SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500D241WXU9J7MI33",
+   "authorised": "2026-06-22",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "Paymonade",
+   "legal_name": "Paymonade AG",
+   "home_state": "LI",
+   "authority": "Finanzmarktaufsicht (FMA)",
+   "lei": "529900AAZRC5LYVR7134",
+   "authorised": "2026-07-10",
+   "services": "exchange for money, transfers"
+  },
+  {
+   "name": "PAYTOP",
+   "legal_name": "PAYTOP SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500VA4A8CRCS2N988",
+   "authorised": "2026-05-21",
+   "services": "custody, exchange for money, transfers"
+  },
+  {
+   "name": "PELICAN EXCHANGE EUROPE (CY) LTD",
+   "legal_name": "PELICAN EXCHANGE EUROPE (CY) LTD",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "984500EBL33F46CBF732",
+   "authorised": "2025-12-22",
+   "services": "order execution, order transmission, advice, portfolio management"
+  },
+  {
+   "name": "Penning",
+   "legal_name": "Penning Financial Services ApS",
+   "home_state": "DK",
+   "authority": "Finanstilsynet",
+   "lei": "9845000E4A7414709361",
+   "authorised": "2026-01-15",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, portfolio management, transfers"
+  },
+  {
+   "name": "PM MTF LTD",
+   "legal_name": "PM MTF LTD",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "2138005EFA978Y43G944",
+   "authorised": "2026-07-20",
+   "services": "custody, trading platform, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Push / Aave Push",
+   "legal_name": "Push Virtual Assets Ireland Limited",
+   "home_state": "IE",
+   "authority": "Central Bank of Ireland (CBI)",
+   "lei": "635400NEDOJDEJEQZQ77",
+   "authorised": "2025-11-12",
+   "services": "exchange for money, crypto-to-crypto"
+  },
+  {
+   "name": "Ramp Network",
+   "legal_name": "Ramp Swaps (Ireland) Limited",
+   "home_state": "IE",
+   "authority": "Central Bank of Ireland (CBI)",
+   "lei": "89450036UW3ID72T1M84.",
+   "authorised": "2025-12-02",
+   "services": "exchange for money"
+  },
+  {
+   "name": "REGULAR",
+   "legal_name": "REGULAR FINANCE SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500Y5SNO2WBYDB059",
+   "authorised": "2026-09-11",
+   "services": "custody, exchange for money, advice, portfolio management, transfers"
+  },
+  {
+   "name": "RELAI",
+   "legal_name": "RELAI EU SASU",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "9695003EKRFOMYXJQL11",
+   "authorised": "2025-10-23",
+   "services": "exchange for money"
+  },
+  {
+   "name": "Revolut",
+   "legal_name": "Revolut Digital Assets (Europe) Ltd",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "549300ET4IUR6RCZOL84",
+   "authorised": "2025-10-20",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, placing, transfers"
+  },
+  {
+   "name": "Ripple Payments Europe S.A.",
+   "legal_name": "Ripple Payments Europe S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "2549000KEHDV2LWRRZ45",
+   "authorised": "2026-06-29",
+   "services": "exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Robinhood",
+   "legal_name": "Robinhood Europe, UAB",
+   "home_state": "LT",
+   "authority": "Bank of Lithuania (LSC)",
+   "lei": "254900GTP4UXQO1UMI36",
+   "authorised": "2025-05-29",
+   "services": "custody, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Ronin EM Ltd",
+   "legal_name": "Ronin EM Ltd",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "213800V83W83UL8WR118",
+   "authorised": "2026-06-22",
+   "services": "custody, order execution, order transmission, transfers"
+  },
+  {
+   "name": "RULEMATCH",
+   "legal_name": "RULEMATCH Europe AG",
+   "home_state": "LI",
+   "authority": "Finanzmarktaufsicht (FMA)",
+   "lei": "529900PEBGKH34UTD845",
+   "authorised": "2026-06-01",
+   "services": "custody, trading platform, transfers"
+  },
+  {
+   "name": "SafeLynx",
+   "legal_name": "SafeLynx Technologies ApS",
+   "home_state": "DK",
+   "authority": "Finanstilsynet",
+   "lei": "9845003F777K7DFF4E96",
+   "authorised": "2026-06-30",
+   "services": "exchange for money"
+  },
+  {
+   "name": "Simplex / Nuvei",
+   "legal_name": "Nuvei Liquidity UAB",
+   "home_state": "LT",
+   "authority": "Bank of Lithuania (LSC)",
+   "lei": "894500IY99QLL9M0SR28",
+   "authorised": "2025-12-16",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Skrill, NETELLER",
+   "legal_name": "Paysafe Payment Solutions Limited.",
+   "home_state": "IE",
+   "authority": "Central Bank of Ireland (CBI)",
+   "lei": "213800QBQVHWRBHJTA89",
+   "authorised": "2025-12-03",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "SMART VALOR",
+   "legal_name": "SMART VALOR AG",
+   "home_state": "LI",
+   "authority": "Finanzmarktaufsicht (FMA)",
+   "lei": "254900S56908SP1E8O53",
+   "authorised": "2026-07-01",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "SOCIETE GENERALE - FORGE",
+   "legal_name": "SOCIETE GENERALE - FORGE",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500FX8K40ZDW4F377",
+   "authorised": "2025-10-23",
+   "services": "custody, order execution, transfers"
+  },
+  {
+   "name": "Socios.com",
+   "legal_name": "Socios Europe Services Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "984500EBA2E9980CDD80",
+   "authorised": "2025-09-10",
+   "services": "custody, exchange for money, crypto-to-crypto, placing, transfers"
+  },
+  {
+   "name": "Solidgate , SG Digital Assets",
+   "legal_name": "SG Digital Assets Limited",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "254900YI6BJ1QQQZIY62",
+   "authorised": "2026-07-13",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Stable Mint Ltd.",
+   "legal_name": "Stable Mint Ltd.",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "984500A64C0EA64BC554",
+   "authorised": "2026-05-29",
+   "services": "custody, transfers"
+  },
+  {
+   "name": "Standard Chartered",
+   "legal_name": "Standard Chartered Luxembourg S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "213800HAR45C9K18O294",
+   "authorised": "2026-06-25",
+   "services": "custody, transfers"
+  },
+  {
+   "name": "STOKR",
+   "legal_name": "STOKR S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "984500BA521C5EMR1D63",
+   "authorised": "2026-06-22",
+   "services": "custody, transfers"
+  },
+  {
+   "name": "StoneX",
+   "legal_name": "StoneX Digital International Limited",
+   "home_state": "IE",
+   "authority": "Central Bank of Ireland (CBI)",
+   "lei": "98450043FB90T6REA408",
+   "authorised": "2025-12-19",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Strike",
+   "legal_name": "Zap (Strike) Europe Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "984500457TABOA3BZ224",
+   "authorised": "2026-06-25",
+   "services": "custody, exchange for money, order execution, transfers"
+  },
+  {
+   "name": "SWISSBORG",
+   "legal_name": "BLOCKNODES SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "969500PZJWT3TD1SUI59",
+   "authorised": "2026-03-05",
+   "services": "custody, order execution, placing, advice, portfolio management, transfers"
+  },
+  {
+   "name": "Swissquote",
+   "legal_name": "Swissquote Bank Europe SA",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "549300M2IHOB9P5WE714",
+   "authorised": "2026-04-24",
+   "services": "custody, order execution, transfers"
+  },
+  {
+   "name": "Sygnum Europe",
+   "legal_name": "Sygnum Europe AG",
+   "home_state": "LI",
+   "authority": "Finanzmarktaufsicht (FMA)",
+   "lei": "506700NPCDRP5LN89R92",
+   "authorised": "2026-06-26",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Tangany GmbH",
+   "legal_name": "Tangany GmbH",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "529900WKXS5ZPJY9W498",
+   "authorised": "2025-08-08",
+   "services": "custody, transfers"
+  },
+  {
+   "name": "TEROXX DIGITAL ASSET LTD",
+   "legal_name": "TEROXX DIGITAL ASSET LTD",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "636700PBO692C1R9V561",
+   "authorised": "2025-10-13",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, placing, advice, portfolio management, transfers"
+  },
+  {
+   "name": "Tesseract",
+   "legal_name": "Tesseract Investment Oy",
+   "home_state": "FI",
+   "authority": "Finanssivalvonta (FIN-FSA)",
+   "lei": "743700GULNWPBLJ7A022",
+   "authorised": "2025-09-12",
+   "services": "custody, order transmission, advice, portfolio management, transfers"
+  },
+  {
+   "name": "tothemoon",
+   "legal_name": "Brilliantscope Trading Limited",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "9845009846V10FGD4840",
+   "authorised": "2026-06-29",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, placing, order transmission, transfers"
+  },
+  {
+   "name": "Trade Republic Bank GmbH",
+   "legal_name": "Trade Republic Bank GmbH",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "5299009IFX1XTKDY4568",
+   "authorised": "2025-04-28",
+   "services": "custody, order execution, order transmission, transfers"
+  },
+  {
+   "name": "Tradias GmbH",
+   "legal_name": "Tradias GmbH",
+   "home_state": "DE",
+   "authority": "Federal Financial Supervisory Authority (BaFin)",
+   "lei": "529900FYBTAGIOS54M10",
+   "authorised": "2025-03-19",
+   "services": "exchange for money, crypto-to-crypto, order execution, placing, transfers"
+  },
+  {
+   "name": "Trading 212",
+   "legal_name": "Trading 212 Markets Ltd",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "21380045KC28948FNE32",
+   "authorised": "2025-09-22",
+   "services": "custody, exchange for money, order execution, order transmission"
+  },
+  {
+   "name": "Trading.com",
+   "legal_name": "Trading.com Markets EU Ltd",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "213800QT8WZK738XGX35",
+   "authorised": "2026-03-23",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, portfolio management"
+  },
+  {
+   "name": "Transak",
+   "legal_name": "Transak GmbH",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "529900EEGMA1G5Y2DT85",
+   "authorised": "2026-11-10",
+   "services": "exchange for money"
+  },
+  {
+   "name": "TRIA BRIDGE",
+   "legal_name": "TRIA BRIDGE LIMITED (ex Tokenomica Bridge Ltd)",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "9845007E2C96JA7B8653",
+   "authorised": "2026-06-29",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, advice, portfolio management, transfers"
+  },
+  {
+   "name": "Twino",
+   "legal_name": "AS TWINO Investments",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "984500856AF4DF5FAT57",
+   "authorised": "2026-06-04",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution"
+  },
+  {
+   "name": "Uphold",
+   "legal_name": "Uphold Digital Assets Europe, Unipessoal Lda",
+   "home_state": "PT",
+   "authority": "Banco de Portugal",
+   "lei": "254900QWGNL1STBZDC19",
+   "authorised": "2026-11-11",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Validvent",
+   "legal_name": "Validvent Technology GmbH",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "9845002BEC2C588CC678",
+   "authorised": "2026-04-15",
+   "services": "advice"
+  },
+  {
+   "name": "Virtu Financial Ireland Limited",
+   "legal_name": "Virtu Financial Ireland Limited",
+   "home_state": "IE",
+   "authority": "Central Bank of Ireland (CBI)",
+   "lei": "549300XG5LFGN1IGYC71",
+   "authorised": "2026-04-28",
+   "services": "exchange for money, crypto-to-crypto"
+  },
+  {
+   "name": "Vivid Money B.V.",
+   "legal_name": "Vivid Money B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "7245009PWS7YLG3JPF78",
+   "authorised": "2025-05-01",
+   "services": "custody, order transmission"
+  },
+  {
+   "name": "Webull",
+   "legal_name": "Webull Securities (Europe) B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "894500CUU8Y0ZBG8DX95",
+   "authorised": "2026-06-30",
+   "services": "custody, order transmission"
+  },
+  {
+   "name": "WhiteBIT EU",
+   "legal_name": "WB-Shields Innovations GmbH",
+   "home_state": "AT",
+   "authority": "Austrian Financial Market Authority (FMA)",
+   "lei": "254900ERDZ4CZ5IF7P56",
+   "authorised": "2026-06-18",
+   "services": "custody, exchange for money, crypto-to-crypto, placing, transfers"
+  },
+  {
+   "name": "WOORTON",
+   "legal_name": "WOORTON SAS",
+   "home_state": "FR",
+   "authority": "Autorité des Marchés Financiers (AMF)",
+   "lei": "213800RF9FDNJ92AE175",
+   "authorised": "2026-07-23",
+   "services": "exchange for money, crypto-to-crypto, order execution"
+  },
+  {
+   "name": "Xcoins",
+   "legal_name": "CF Technologies Ltd",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "98450091A6D61FB36406",
+   "authorised": "2026-06-27",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "XTB Limited",
+   "legal_name": "XTB Limited",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "259400HM2TR4U3LF5D43",
+   "authorised": "2025-12-15",
+   "services": "custody, order execution, order transmission"
+  },
+  {
+   "name": "YouHodler",
+   "legal_name": "YOUHODLER ITALY S.R.L.",
+   "home_state": "IT",
+   "authority": "Commissione Nazionale per le Societa e la Borsa (CONSOB)",
+   "lei": "894500I5LYET12OFII30",
+   "authorised": "2026-10-08",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
+  },
+  {
+   "name": "ZBX",
+   "legal_name": "Zillion Bits Limited",
+   "home_state": "MT",
+   "authority": "Malta Financial Services Authority (MFSA)",
+   "lei": "254900FESD7AF56FOQ37",
+   "authorised": "2025-02-06",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, order execution, placing, order transmission, transfers"
+  },
+  {
+   "name": "Zebedee Europe B.V.",
+   "legal_name": "Zebedee Europe B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500B2I1LR33CAWG54",
+   "authorised": "2024-12-30",
+   "services": "custody, exchange for money, transfers"
+  },
+  {
+   "name": "zerohash europe",
+   "legal_name": "zerohash europe B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500G7QSOMFR1GQA47",
+   "authorised": "2025-10-29",
+   "services": "custody, trading platform, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Zodia",
+   "legal_name": "Zodia Custody (Europe) S.A.",
+   "home_state": "LU",
+   "authority": "Commission de Surveillance du Secteur Financier (CSSF)",
+   "lei": "213800K35A9YPYDQKB81",
+   "authorised": "2025-12-12",
+   "services": "custody, transfers"
+  }
+ ]
+}

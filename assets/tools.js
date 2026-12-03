@@ -78,25 +78,19 @@
   }
 
   function register(root) {
-    var lang = root.dataset.lang, t = TXT[lang], rows = [];
-    var q = $(root, '[data-rg="q"]'), n = $(root, '[data-rg="n"]'), list = $(root, '[data-rg="list"]');
-    function li(r) {
-      var el = document.createElement("li"), s = document.createElement("strong");
-      s.textContent = r.n; el.appendChild(s);
-      var sm = document.createElement("small");
-      sm.textContent = " · " + r.h + " · " + r.a + " · " + r.d + (r.l && r.l !== r.n ? " · " + r.l : "");
-      el.appendChild(sm);
-      return el;
-    }
+    /* All providers are static table rows; the search box only hides the rows that do not match. */
+    var q = $(root, '[data-rg="q"]'), n = $(root, '[data-rg="n"]'), none = $(root, '[data-rg="none"]');
+    var rows = Array.prototype.slice.call(root.querySelectorAll('[data-rg="table"] tbody tr'));
     function render() {
-      var s = q.value.trim().toLowerCase();
-      var hits = rows.filter(function (r) { return !s || (r.n + " " + r.l + " " + r.lei).toLowerCase().indexOf(s) >= 0; });
-      n.textContent = hits.length;
-      list.textContent = "";
-      if (!hits.length) { var e = document.createElement("li"); e.textContent = t.none; list.appendChild(e); return; }
-      hits.slice(0, 250).forEach(function (r) { list.appendChild(li(r)); });
+      var s = q.value.trim().toLowerCase(), c = 0;
+      rows.forEach(function (r) {
+        var hit = !s || (r.getAttribute("data-k") || "").indexOf(s) >= 0;
+        r.hidden = !hit;
+        if (hit) c++;
+      });
+      n.textContent = c;
+      if (none) none.hidden = c > 0;
     }
-    getJSON("/assets/casps-cz.json").then(function (d) { rows = d; render(); });
     q.addEventListener("input", render);
   }
 
