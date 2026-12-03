@@ -6,7 +6,25 @@
   <description>Nezávislé zprávy a průvodce o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, trhy a pražská bitcoinová scéna.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>news@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Thu, 03 Dec 2026 17:17:08 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 22:53:44 +0100</lastBuildDate>
+  <item><title>Kde hledat bydlení v Česku: 5 webů pro pronájem a koupi</title><link>https://cryptoczechia.com/cs/clanky/kde-hledat-bydleni-realitni-weby/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/kde-hledat-bydleni-realitni-weby/</guid>
+    <pubDate>Thu, 03 Dec 2026 22:53:44 +0100</pubDate><category>Praha</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-bydleni-weby.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Sreality, Bezrealitky, UlovDomov, Reality.iDNES a Bazoš: čím se liší pět webů pro hledání bydlení v Česku, kolik stojí nastěhování a jak se vyhnout podvodníkům.</description></item>
+  <item><title>Seed fráze z 12 slov: jak funguje a proč ji nelze uhodnout</title><link>https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/</guid>
+    <pubDate>Thu, 03 Dec 2026 22:53:44 +0100</pubDate><category>Bezpečnost</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-seed-fraze.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Jak se 12 slov mění v bitcoinovou peněženku, kolik seed frází existuje, proč je hádání nemožné a jak se fráze kradou doopravdy: fotky, falešné aplikace.</description></item>
+  <item><title>Co Telegram doopravdy šifruje: cloudové a tajné chaty</title><link>https://cryptoczechia.com/cs/clanky/telegram-sifrovani-cloudove-a-tajne-chaty/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/telegram-sifrovani-cloudove-a-tajne-chaty/</guid>
+    <pubDate>Thu, 03 Dec 2026 22:53:44 +0100</pubDate><category>Bezpečnost</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-telegram-sifrovani.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Běžné chaty Telegramu nemají koncové šifrování, to mají jen tajné chaty. V čem se liší, co vidí server a co nabízejí Signal a WhatsApp.</description></item>
   <item><title>Denní přehled trhu 3. 12. 2026: bitcoin 1 226 341 Kč (−8,5 % za 24 h)</title><link>https://cryptoczechia.com/cs/clanky/denni-prehled-trhu-2026-12-03/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/denni-prehled-trhu-2026-12-03/</guid>
     <pubDate>Thu, 03 Dec 2026 17:17:08 +0100</pubDate><category>Trhy</category>

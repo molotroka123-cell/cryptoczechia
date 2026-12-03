@@ -74,6 +74,10 @@
     ["stable", /^(стеибл|stablecoin|stabl)/],
     ["crypto", /^(крипт[аыуое]$|криптои$|криптовалют|криптоактив|crypto$|cryptocurrenc|kryptomen|krypto$|kryptoaktiv)/],
     ["poker", /^(покер|poker)/],
+    ["rent", /^(аренд|снять|снима|сдат|съем|pronaj|najem|najm|rent|lease)/],
+    ["home", /^(квартир|жиль|недвижимост|byt$|byty|bytu|bydlen|nemovitost|realit|flat|apartment|housing|property|estate)/],
+    ["seed", /^(сид|seed|мнемони|mnemoni|recovery|obnovovac)/],
+    ["encrypt", /^(шифр|зашифр|encrypt|cipher|sifrov|zasifrov|e2e)/],
     ["fee", /^(комисс|fee$|fees$|poplat)/],
     ["legal", /^(закон|легальн|legal|zakon)/],
     ["declare", /^(деклар|priznan)/]

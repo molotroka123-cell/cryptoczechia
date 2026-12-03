@@ -365,3 +365,34 @@
     });
   });
 })();
+
+/* Visit source counter: one anonymous count per browser session, by where the visitor came from (utm_source or the referring site).
+   No cookies, no identifiers: only the totals per source are stored by the counter. Read by tools/views_snapshot.py. */
+(function () {
+  "use strict";
+  if (!window.fetch) return;
+  try { if (sessionStorage.getItem("cc-src")) return; sessionStorage.setItem("cc-src", "1"); } catch (e) { return; }
+  var KNOWN = { telegram: 1, rss: 1, tumblr: 1, dzen: 1, substack: 1, reddit: 1, facebook: 1, instagram: 1, x: 1, google: 1, newsletter: 1, pult: 1 };
+  var src = "", m = /[?&]utm_source=([a-z0-9_-]{1,24})/i.exec(location.search);
+  if (m) src = m[1].toLowerCase();
+  if (!src) {
+    var h = "";
+    try { h = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : ""; } catch (e) { h = ""; }
+    if (!h) src = "direct";
+    else if (h === location.hostname.replace(/^www\./, "")) return;
+    else if (/google\./.test(h)) src = "google";
+    else if (/seznam\.cz$/.test(h)) src = "seznam";
+    else if (/bing\.com$/.test(h)) src = "bing";
+    else if (/yandex\.|ya\.ru$/.test(h)) src = "yandex";
+    else if (/duckduckgo\.com$/.test(h)) src = "duckduckgo";
+    else if (/(^|\.)t\.me$|telegram\.org$/.test(h)) src = "telegram";
+    else if (/facebook\.com$|fb\.com$/.test(h)) src = "facebook";
+    else if (/instagram\.com$/.test(h)) src = "instagram";
+    else if (/(^|\.)x\.com$|twitter\.com$|(^|\.)t\.co$/.test(h)) src = "x";
+    else if (/reddit\.com$/.test(h)) src = "reddit";
+    else if (/chatgpt\.com$|openai\.com$|perplexity\.ai$|claude\.ai$/.test(h)) src = "ai";
+    else src = "other";
+  }
+  if (!KNOWN[src] && !/^(direct|seznam|bing|yandex|duckduckgo|ai|other)$/.test(src)) src = "other";
+  fetch("https://abacus.jasoncameron.dev/hit/cryptoczechia/s-" + src).catch(function () { /* the counter is optional */ });
+})();

@@ -1,0 +1,367 @@
+/* CryptoCzechia — minimal progressive enhancement. No tracking. */
+(function () {
+  "use strict";
+  var doc = document, lang = doc.body.getAttribute("data-lang") || "cs";
+  var LOCALES = { cs: "cs-CZ", en: "en-GB", ru: "ru-RU" };
+  var MSG = {
+    cs: { upd: "Aktualizováno", fail: "Data se nepodařilo načíst" },
+    en: { upd: "Updated", fail: "Could not load data" },
+    ru: { upd: "Обновлено", fail: "Не удалось загрузить данные" }
+  }[lang] || { upd: "Updated", fail: "Could not load data" };
+
+  /* ---------- mobile navigation ---------- */
+  var burger = doc.querySelector(".burger"), nav = doc.getElementById("main-nav");
+  if (burger && nav) {
+    var setOpen = function (open) {
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+      nav.classList.toggle("open", open);
+      doc.body.classList.toggle("nav-open", open);
+      burger.querySelector(".vh").textContent = open ? burger.dataset.close : burger.dataset.open;
+      if (open) { var first = nav.querySelector("a"); if (first) first.focus(); }
+    };
+    burger.addEventListener("click", function () { setOpen(burger.getAttribute("aria-expanded") !== "true"); });
+    doc.addEventListener("click", function (e) {
+      if (nav.classList.contains("open") && !nav.contains(e.target) && !burger.contains(e.target)) setOpen(false);
+    });
+    doc.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("open")) { setOpen(false); burger.focus(); }
+    });
+    window.matchMedia("(min-width: 1081px)").addEventListener("change", function (m) { if (m.matches) setOpen(false); });
+  }
+
+  /* ---------- reading progress ---------- */
+  var bar = doc.querySelector(".progress span"), post = doc.querySelector(".post");
+  if (bar && post) {
+    var ticking = false;
+    var update = function () {
+      var r = post.getBoundingClientRect(), total = r.height - window.innerHeight;
+      var p = total > 0 ? Math.min(1, Math.max(0, -r.top / total)) : 1;
+      bar.style.transform = "scaleX(" + p + ")";
+      ticking = false;
+    };
+    window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    update();
+  }
+
+  /* ---------- live markets (CoinGecko public API) ---------- */
+  var boxes = doc.querySelectorAll("[data-markets]");
+  if (!boxes.length) return;
+  var IDS = "bitcoin,ethereum,tether,usd-coin,solana,ripple";
+  var API = "https://api.coingecko.com/api/v3";
+  var cur = "eur", last = null, chart = {}, snapTs = null;
+  /* server-rendered snapshot (build time): shown immediately and kept if the API is unavailable */
+  try {
+    var sn = JSON.parse(boxes[0].getAttribute("data-snap") || "null");
+    if (sn && sn.px && Object.keys(sn.px).length) {
+      last = sn.px;
+      if (sn.at) snapTs = Date.parse(sn.at.replace(" ", "T") + ":00Z");
+    }
+  } catch (e) { /* no snapshot */ }
+  try { var saved = localStorage.getItem("cc-cur"); if (saved === "eur" || saved === "czk") cur = saved; } catch (e) { /* storage unavailable */ }
+
+  function fmt(v) {
+    if (v == null || isNaN(v)) return "—";
+    var digits = v >= 1000 ? 0 : v >= 10 ? 2 : 4;
+    try {
+      return new Intl.NumberFormat(LOCALES[lang], { style: "currency", currency: cur.toUpperCase(), minimumFractionDigits: digits, maximumFractionDigits: digits }).format(v);
+    } catch (e) { return v.toFixed(digits) + " " + cur.toUpperCase(); }
+  }
+  function pct(v) {
+    if (v == null || isNaN(v)) return "—";
+    return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2).replace(".", lang === "en" ? "." : ",") + " %";
+  }
+  function setChg(el, v) {
+    el.textContent = pct(v);
+    el.classList.toggle("up", v > 0);
+    el.classList.toggle("down", v < 0);
+  }
+  function fetchJSON(url) {
+    var ctrl = "AbortController" in window ? new AbortController() : null;
+    var t = setTimeout(function () { if (ctrl) ctrl.abort(); }, 12000);
+    return fetch(url, ctrl ? { signal: ctrl.signal } : {}).then(function (r) {
+      clearTimeout(t);
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    });
+  }
+  function status(ok, ts) {
+    var now = new Date(ts || Date.now());
+    boxes.forEach(function (b) {
+      b.classList.toggle("failed", !ok);
+      var s = b.querySelector("[data-mk-status]");
+      if (s) s.textContent = ok ? MSG.upd + " " + now.toLocaleTimeString(LOCALES[lang], { hour: "2-digit", minute: "2-digit" }) : MSG.fail;
+    });
+  }
+  function render() {
+    doc.querySelectorAll("[data-cur-label]").forEach(function (el) { el.textContent = "(" + cur.toUpperCase() + ")"; });
+    doc.querySelectorAll(".cur-toggle button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.cur === cur ? "true" : "false"); });
+    doc.querySelectorAll("[data-coin]").forEach(function (row) {
+      var d = last && last[row.dataset.coin];
+      var px = row.querySelector('[data-field="price"]'), ch = row.querySelector('[data-field="change"]');
+      if (px) px.textContent = d ? fmt(d[cur]) : "—";
+      if (ch) setChg(ch, d ? d[cur + "_24h_change"] : null);
+    });
+    drawChart();
+  }
+  /* small shared cache so moving between pages does not hit the API rate limit */
+  function cacheGet(key, maxAge) {
+    try {
+      var c = JSON.parse(localStorage.getItem(key) || "null");
+      if (c && Date.now() - c.t < maxAge) return c;
+    } catch (e) { /* ignore */ }
+    return null;
+  }
+  function cacheSet(key, obj) { try { localStorage.setItem(key, JSON.stringify(obj)); } catch (e) { /* ignore */ } }
+  function loadPrices() {
+    var c = cacheGet("cc-px", 55000);
+    if (c) { last = c.d; render(); status(true, c.t); return Promise.resolve(); }
+    return fetchJSON(API + "/simple/price?ids=" + IDS + "&vs_currencies=eur,czk&include_24hr_change=true")
+      .then(function (data) { last = data; cacheSet("cc-px", { t: Date.now(), d: data }); render(); status(true); })
+      .catch(function () {
+        var stale = cacheGet("cc-px", 30 * 60000);
+        if (stale && !last) { last = stale.d; render(); status(true, stale.t); return; }
+        render();
+        if (last) status(true, snapTs || Date.now()); else status(false);
+      });
+  }
+  function loadChart() {
+    if (!doc.querySelector("[data-btc-chart]")) return;
+    var c = cur;
+    if (!chart[c]) { var cc = cacheGet("cc-chart-" + c, 60 * 60000); if (cc) chart[c] = cc; }
+    if (chart[c] && Date.now() - chart[c].t < 10 * 60 * 1000) { drawChart(); return; }
+    fetchJSON(API + "/coins/bitcoin/market_chart?vs_currency=" + c + "&days=7")
+      .then(function (d) {
+        var pts = (d.prices || []).map(function (p) { return p[1]; });
+        var step = Math.max(1, Math.floor(pts.length / 120));
+        chart[c] = { t: Date.now(), pts: pts.filter(function (v, i) { return i % step === 0 || i === pts.length - 1; }) };
+        cacheSet("cc-chart-" + c, chart[c]); drawChart();
+      })
+      .catch(function () { /* keep empty chart */ });
+  }
+  function drawChart() {
+    var data = chart[cur];
+    doc.querySelectorAll("[data-btc-chart]").forEach(function (svg) {
+      var fig = svg.closest(".chart");
+      var title = svg.querySelector("title");
+      while (svg.lastChild && svg.lastChild !== title) svg.removeChild(svg.lastChild);
+      if (!data || data.pts.length < 2) {
+        fig.querySelector("[data-chart-min]").textContent = "—";
+        fig.querySelector("[data-chart-max]").textContent = "—";
+        fig.querySelector("[data-chart-change]").textContent = "—";
+        fig.hidden = true; /* no empty chart with dashes; it appears once data arrives */
+        return;
+      }
+      fig.hidden = false;
+      var pts = data.pts, min = Math.min.apply(null, pts), max = Math.max.apply(null, pts), span = max - min || 1;
+      var W = 300, H = 110, n = pts.length;
+      var line = pts.map(function (v, i) { return (i / (n - 1) * W).toFixed(1) + "," + (H - 6 - (v - min) / span * (H - 12)).toFixed(1); });
+      var down = pts[n - 1] < pts[0], ns = "http://www.w3.org/2000/svg";
+      var area = doc.createElementNS(ns, "polygon");
+      area.setAttribute("points", "0," + H + " " + line.join(" ") + " " + W + "," + H);
+      area.setAttribute("class", "chart-area" + (down ? " down" : ""));
+      var pl = doc.createElementNS(ns, "polyline");
+      pl.setAttribute("points", line.join(" "));
+      pl.setAttribute("class", "chart-line" + (down ? " down" : ""));
+      svg.appendChild(area); svg.appendChild(pl);
+      fig.querySelector("[data-chart-min]").textContent = fmt(min);
+      fig.querySelector("[data-chart-max]").textContent = fmt(max);
+      setChg(fig.querySelector("[data-chart-change]"), (pts[n - 1] / pts[0] - 1) * 100);
+    });
+  }
+  doc.addEventListener("click", function (e) {
+    var b = e.target.closest(".cur-toggle button");
+    if (!b || b.dataset.cur === cur) return;
+    cur = b.dataset.cur;
+    try { localStorage.setItem("cc-cur", cur); } catch (err) { /* ignore */ }
+    render(); loadChart();
+  });
+  render();
+  loadPrices(); loadChart();
+  setInterval(function () { if (!doc.hidden) loadPrices(); }, 60000);
+  setInterval(function () { if (!doc.hidden) loadChart(); }, 10 * 60000);
+})();
+
+/* Home hero: rotate the top articles. Pauses on hover, focus and in a hidden tab; no auto-rotation with reduced motion. */
+(function () {
+  "use strict";
+  var box = document.querySelector("[data-hero]");
+  if (!box) return;
+  var slides = box.querySelectorAll(".hero-slide");
+  var dots = document.querySelectorAll(".hero-dots button");
+  if (slides.length < 2) return;
+  var cur = 0, timer = 0, hold = false;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function show(n) {
+    cur = (n + slides.length) % slides.length;
+    for (var i = 0; i < slides.length; i++) {
+      slides[i].classList.toggle("is-on", i === cur);
+      if (dots[i]) { if (i === cur) dots[i].setAttribute("aria-current", "true"); else dots[i].removeAttribute("aria-current"); }
+    }
+  }
+  function stop() { if (timer) clearInterval(timer); timer = 0; }
+  function start() { stop(); if (!reduce) timer = setInterval(function () { if (!hold && !document.hidden) show(cur + 1); }, 7000); }
+  for (var d = 0; d < dots.length; d++) (function (n) { dots[n].addEventListener("click", function () { show(n); start(); }); })(d);
+  var hero = box.closest(".hero") || box;
+  hero.addEventListener("pointerenter", function () { hold = true; });
+  hero.addEventListener("pointerleave", function () { hold = false; });
+  hero.addEventListener("focusin", function () { hold = true; });
+  hero.addEventListener("focusout", function () { hold = false; });
+  var x0 = null;
+  box.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener("touchend", function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) { show(cur + (dx < 0 ? 1 : -1)); start(); }
+  }, { passive: true });
+  start();
+})();
+
+/* Article view counter: one count per article per browser session; the number stays hidden if the counter is unreachable. */
+(function () {
+  "use strict";
+  var el = document.querySelector("[data-views]");
+  if (!el || !window.fetch) return;
+  var key = "a-" + el.getAttribute("data-views"), seen = false;
+  try { seen = sessionStorage.getItem("cc-v-" + key) === "1"; } catch (e) { /* ignore */ }
+  fetch("https://abacus.jasoncameron.dev/" + (seen ? "get" : "hit") + "/cryptoczechia/" + key)
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || typeof d.value !== "number") return;
+      try { sessionStorage.setItem("cc-v-" + key, "1"); } catch (e) { /* ignore */ }
+      el.querySelector("b").textContent = d.value.toLocaleString(document.documentElement.lang || "en");
+      el.hidden = false;
+    }).catch(function () { /* counter unreachable: leave hidden */ });
+})();
+
+/* Interactive price chart: timeframes, currencies, hover/touch read-out. Data from CoinGecko, cached for 5 minutes. */
+(function () {
+  "use strict";
+  var boxes = document.querySelectorAll("[data-ichart]");
+  if (!boxes.length || !window.fetch) return;
+  var API = "https://api.coingecko.com/api/v3", NS = "http://www.w3.org/2000/svg";
+  var lang = document.documentElement.lang || "en", mem = {};
+  var W = 600, H = 220, PAD = 10;
+  function money(v, cur) {
+    var d = v >= 1000 ? 0 : v >= 10 ? 2 : 4;
+    return v.toLocaleString(lang, { minimumFractionDigits: d, maximumFractionDigits: d }) + " " + cur.toUpperCase();
+  }
+  function when(ts, days) {
+    var o = days <= 1 ? { hour: "2-digit", minute: "2-digit" }
+      : days <= 30 ? { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }
+      : { day: "numeric", month: "short", year: "numeric" };
+    return new Date(ts).toLocaleString(lang, o);
+  }
+  function getData(coin, cur, days) {
+    var key = coin + "|" + cur + "|" + days, hit = mem[key];
+    if (!hit) { try { hit = JSON.parse(sessionStorage.getItem("cc-ic-" + key)); } catch (e) { hit = null; } }
+    if (hit && Date.now() - hit.t < 5 * 60000) { mem[key] = hit; return Promise.resolve(hit.p); }
+    return fetch(API + "/coins/" + coin + "/market_chart?vs_currency=" + cur + "&days=" + days)
+      .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+      .then(function (d) {
+        var all = d.prices || [], step = Math.max(1, Math.floor(all.length / 240));
+        var p = all.filter(function (v, i) { return i % step === 0 || i === all.length - 1; });
+        if (p.length < 2) throw new Error("empty");
+        mem[key] = { t: Date.now(), p: p };
+        try { sessionStorage.setItem("cc-ic-" + key, JSON.stringify(mem[key])); } catch (e) { /* ignore */ }
+        return p;
+      })
+      .catch(function () {
+        /* live data unavailable (usually rate limited): use the copy saved on the site by tools/chart_snapshot.py */
+        return fetch("/assets/charts/" + coin + "-" + cur + "-" + days + ".json")
+          .then(function (r) { if (!r.ok) throw new Error("no snapshot"); return r.json(); })
+          .then(function (d) { if (!d.p || d.p.length < 2) throw new Error("empty"); return d.p; });
+      });
+  }
+  Array.prototype.forEach.call(boxes, function (box) {
+    var coin = box.dataset.coin, cur = box.dataset.cur, days = +box.dataset.days, pts = null, req = 0;
+    var svg = box.querySelector("svg"), plot = box.querySelector(".ic-plot");
+    var elPrice = box.querySelector(".ic-price"), elChg = box.querySelector(".ic-chg"), elWhen = box.querySelector(".ic-when");
+    var elX = box.querySelector(".ic-x"), elDot = box.querySelector(".ic-dot"), elMsg = box.querySelector(".ic-msg");
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function xy(i, lo, hi) {
+      return [i / (pts.length - 1) * W, PAD + (1 - (pts[i][1] - lo) / ((hi - lo) || 1)) * (H - 2 * PAD)];
+    }
+    function head(i) {
+      var first = pts[0][1], v = pts[i][1], ch = (v / first - 1) * 100;
+      elPrice.textContent = money(v, cur);
+      elChg.textContent = (ch >= 0 ? "+" : "") + ch.toLocaleString(lang, { maximumFractionDigits: 2 }) + " %";
+      elChg.className = "ic-chg " + (ch >= 0 ? "up" : "down");
+      elWhen.textContent = when(pts[i][0], days);
+    }
+    function draw() {
+      var lo = Infinity, hi = -Infinity, i;
+      for (i = 0; i < pts.length; i++) { lo = Math.min(lo, pts[i][1]); hi = Math.max(hi, pts[i][1]); }
+      var up = pts[pts.length - 1][1] >= pts[0][1], color = up ? "#16A34A" : "#EF4444", d = "";
+      for (i = 0; i < pts.length; i++) { var q = xy(i, lo, hi); d += (i ? "L" : "M") + q[0].toFixed(1) + "," + q[1].toFixed(1); }
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      var area = document.createElementNS(NS, "path");
+      area.setAttribute("d", d + "L" + W + "," + H + "L0," + H + "Z"); area.setAttribute("fill", color); area.setAttribute("fill-opacity", ".12");
+      var line = document.createElementNS(NS, "path");
+      line.setAttribute("d", d); line.setAttribute("class", "ic-line"); line.setAttribute("stroke", color);
+      svg.appendChild(area); svg.appendChild(line);
+      if (!reduce && line.getTotalLength) {
+        var len = line.getTotalLength();
+        line.style.strokeDasharray = len; line.style.strokeDashoffset = len;
+        line.getBoundingClientRect();
+        line.style.transition = "stroke-dashoffset .7s cubic-bezier(.23, 1, .32, 1)"; line.style.strokeDashoffset = "0";
+      }
+      elDot.style.background = color;
+      box.querySelector(".ic-min").textContent = box.dataset.min + ": " + money(lo, cur);
+      box.querySelector(".ic-max").textContent = box.dataset.max + ": " + money(hi, cur);
+      box._lo = lo; box._hi = hi;
+      head(pts.length - 1);
+    }
+    function load() {
+      var my = ++req;
+      box.classList.add("is-loading"); elMsg.hidden = true;
+      getData(coin, cur, days).then(function (p) {
+        if (my !== req) return;
+        pts = p; box.classList.remove("is-loading"); draw();
+      }).catch(function () {
+        if (my !== req) return;
+        box.classList.remove("is-loading");
+        if (!pts) { elMsg.textContent = box.dataset.err; elMsg.hidden = false; }
+      });
+    }
+    function press(sel, attr, val) {
+      Array.prototype.forEach.call(box.querySelectorAll(sel), function (b) { b.setAttribute("aria-pressed", b.getAttribute(attr) === String(val) ? "true" : "false"); });
+    }
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      if (b.dataset.days) { days = +b.dataset.days; press("[data-days]", "data-days", days); pts = null; load(); }
+      if (b.dataset.cur) { cur = b.dataset.cur; press("[data-cur]", "data-cur", cur); pts = null; load(); }
+    });
+    function probe(e) {
+      if (!pts) return;
+      var r = plot.getBoundingClientRect(), f = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+      var i = Math.round(f * (pts.length - 1)), q = xy(i, box._lo, box._hi);
+      elX.hidden = false; elDot.hidden = false;
+      elX.style.left = (q[0] / W * r.width) + "px";
+      elDot.style.left = (q[0] / W * r.width) + "px"; elDot.style.top = (q[1] / H * r.height) + "px";
+      head(i);
+    }
+    plot.addEventListener("pointermove", probe);
+    plot.addEventListener("pointerdown", probe);
+    plot.addEventListener("pointerleave", function () { elX.hidden = true; elDot.hidden = true; if (pts) head(pts.length - 1); });
+    load();
+  });
+})();
+
+
+/* Instagram reel: the official player is loaded only after the reader taps (no third-party requests before that). */
+(function () {
+  "use strict";
+  Array.prototype.forEach.call(document.querySelectorAll("[data-reel]"), function (fig) {
+    var btn = fig.querySelector(".reel-play"), id = fig.getAttribute("data-reel");
+    if (!btn || !/^[A-Za-z0-9_-]{5,20}$/.test(id)) return;
+    btn.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = "https://www.instagram.com/reel/" + id + "/embed/";
+      f.title = fig.getAttribute("aria-label") || "Instagram";
+      f.loading = "lazy"; f.allow = "autoplay; encrypted-media; picture-in-picture"; f.setAttribute("allowfullscreen", "");
+      f.className = "reel-frame";
+      btn.replaceWith(f);
+    });
+  });
+})();
