@@ -645,3 +645,12 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .gal-item figcaption { padding: 10px 12px 12px; font-size: .95rem; font-weight: 600; line-height: 1.35; }
 .gal-item figcaption a { color: var(--ink); text-decoration: none; }
 .gal-item figcaption a:hover { color: var(--blue-ink); text-decoration: underline; }
+
+/* rate updates (owner 03.12) */
+.rate-list { display: grid; gap: 12px; margin: 18px 0 40px; }
+.rate-item { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--blue-ink); border-radius: var(--radius); padding: 14px 16px; }
+.rate-item h2 { font-size: 1.08rem; margin: 2px 0 6px; }
+.rate-item h2 a { color: var(--ink); text-decoration: none; }
+.rate-item h2 a:hover { text-decoration: underline; }
+.rate-item p { margin: 0; }
+.rate-date { font-size: .82rem; opacity: .7; }
