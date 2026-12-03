@@ -1,0 +1,34 @@
+/* GPU theme: circuit background + 'overclock the graphics card' mini-game (owner 03.12). No logos. */
+.gpu-page { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cg fill='none' stroke='%2376b900' stroke-opacity='.10' stroke-width='2'%3E%3Cpath d='M0 40h70l20 20h60M240 120h-80l-20 20H60M0 200h50l20-20h90l20 20h60M120 0v30l20 20v40'/%3E%3C/g%3E%3Cg fill='%2376b900' fill-opacity='.14'%3E%3Ccircle cx='150' cy='60' r='4'/%3E%3Ccircle cx='60' cy='140' r='4'/%3E%3Ccircle cx='140' cy='90' r='4'/%3E%3C/g%3E%3C/svg%3E"); background-attachment: fixed; }
+.gpu-game { --heat: 0; margin: 22px 0 26px; padding: 16px 18px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface);
+  box-shadow: 0 0 0 calc(var(--heat) * 3px) color-mix(in srgb, #e5484d calc(var(--heat) * 55%), transparent); transition: box-shadow .2s ease; }
+.gpu-h { margin: 0 0 2px; font-weight: 800; font-size: 1.05rem; }
+.gpu-hint { margin: 0 0 12px; font-size: .92rem; opacity: .8; }
+.gpu-row { display: flex; align-items: center; gap: 16px; }
+.gpu-card { flex: 1 1 auto; min-width: 0; height: auto; max-width: 420px; }
+.gpu-boss { flex: 0 0 96px; width: 96px; height: auto; }
+.gpu-body { fill: #141b27; stroke: color-mix(in srgb, #76b900, #e5484d calc(var(--heat) * 100%)); stroke-width: 3; }
+.gpu-strip { fill: color-mix(in srgb, #76b900, #ff5a36 calc(var(--heat) * 100%)); }
+.gpu-ring { fill: #0b1018; stroke: #2a3546; stroke-width: 3; }
+.gpu-fan { fill: #9fb3c8; }
+.gpu-hub { fill: #2a3546; }
+.gpu-pins rect { fill: #d9a441; }
+.boss-jacket { fill: #15171c; } .boss-collar { fill: #2b2f38; }
+.boss-head { fill: #f0c9a0; } .boss-hair { fill: #d9dde3; }
+.boss-glasses rect, .boss-glasses path { fill: none; stroke: #20242c; stroke-width: 2.4; }
+.boss-eye { fill: #20242c; }
+.boss-mouth { fill: none; stroke: #7a2e2e; stroke-width: 3.2; stroke-linecap: round; }
+.boss-sweat { fill: #6cc4ff; opacity: 0; transition: opacity .2s ease; }
+.gpu-game.is-hot .boss-sweat { opacity: 1; }
+.gpu-meter { height: 10px; margin: 14px 0 10px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.gpu-meter span { display: block; height: 100%; width: 100%; transform-origin: left center; transform: scaleX(var(--heat)); background: linear-gradient(90deg, #76b900, #ffb020 60%, #e5484d); }
+.gpu-stats { display: flex; gap: 18px; margin: 0 0 6px; flex-wrap: wrap; }
+.gpu-stats div { min-width: 96px; } .gpu-stats dt { font-size: .78rem; opacity: .7; } .gpu-stats dd { margin: 0; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.gpu-msg { min-height: 1.3em; margin: 0 0 10px; font-weight: 700; color: #e5484d; }
+.gpu-btn { width: 100%; padding: 14px 16px; border: 0; border-radius: 12px; font: inherit; font-weight: 800; color: #0b1018; background: #76b900; cursor: pointer;
+  touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; transition: transform .12s cubic-bezier(.23, 1, .32, 1), background-color .15s ease; }
+.gpu-btn:active, .gpu-btn.is-down { transform: scale(.97); background: #8fd400; }
+.gpu-btn:disabled { background: #7b8696; cursor: not-allowed; }
+.gpu-btn:focus-visible { outline: 3px solid var(--blue-ink); outline-offset: 3px; }
+@media (max-width: 520px) { .gpu-boss { flex-basis: 72px; width: 72px; } .gpu-row { gap: 10px; } }
+@media (prefers-reduced-motion: reduce) { .gpu-game, .gpu-btn, .boss-sweat { transition: none; } }
