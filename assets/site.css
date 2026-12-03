@@ -654,3 +654,15 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .rate-item h2 a:hover { text-decoration: underline; }
 .rate-item p { margin: 0; }
 .rate-date { font-size: .82rem; opacity: .7; }
+
+/* Instagram reel, click to load (owner 03.12) */
+.reel { margin: 24px auto; max-width: 400px; }
+.reel-play { display: grid; place-items: center; gap: 12px; align-content: center; width: 100%; aspect-ratio: 9 / 14; border: 1px solid var(--line); border-radius: var(--radius); cursor: pointer; font: inherit; font-weight: 800; color: #fff;
+  background: radial-gradient(120% 90% at 30% 10%, #2a3f1a 0%, #0b1220 70%); transition: transform .15s cubic-bezier(.23, 1, .32, 1); }
+.reel-play:active { transform: scale(.98); }
+.reel-play:focus-visible { outline: 3px solid var(--blue-ink); outline-offset: 3px; }
+.reel-ico { width: 84px; height: 84px; border-radius: 50%; background: rgba(255, 255, 255, .92); position: relative; }
+.reel-ico::after { content: ""; position: absolute; left: 34px; top: 24px; border-left: 28px solid #0b1220; border-top: 18px solid transparent; border-bottom: 18px solid transparent; }
+.reel-frame { display: block; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: var(--radius); background: #000; }
+.reel figcaption { margin-top: 8px; font-size: .85rem; opacity: .8; }
+@media (prefers-reduced-motion: reduce) { .reel-play { transition: none; } }

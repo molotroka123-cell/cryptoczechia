@@ -348,3 +348,20 @@
   });
 })();
 
+
+/* Instagram reel: the official player is loaded only after the reader taps (no third-party requests before that). */
+(function () {
+  "use strict";
+  Array.prototype.forEach.call(document.querySelectorAll("[data-reel]"), function (fig) {
+    var btn = fig.querySelector(".reel-play"), id = fig.getAttribute("data-reel");
+    if (!btn || !/^[A-Za-z0-9_-]{5,20}$/.test(id)) return;
+    btn.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = "https://www.instagram.com/reel/" + id + "/embed/";
+      f.title = fig.getAttribute("aria-label") || "Instagram";
+      f.loading = "lazy"; f.allow = "autoplay; encrypted-media; picture-in-picture"; f.setAttribute("allowfullscreen", "");
+      f.className = "reel-frame";
+      btn.replaceWith(f);
+    });
+  });
+})();
