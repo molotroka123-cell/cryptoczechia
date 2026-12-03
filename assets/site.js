@@ -394,6 +394,7 @@
     else src = "other";
   }
   if (!KNOWN[src] && !/^(direct|seznam|bing|yandex|duckduckgo|ai|other)$/.test(src)) src = "other";
+  try { sessionStorage.setItem("cc-srcv", src); } catch (e) { /* ignore */ }   // the smart block orders articles by it
   fetch("https://abacus.jasoncameron.dev/hit/cryptoczechia/s-" + src).catch(function () { /* the counter is optional */ });
 })();
 
@@ -426,4 +427,63 @@
     var d = document.documentElement;
     if ((window.scrollY + window.innerHeight) / d.scrollHeight > 0.5) { window.removeEventListener("scroll", onScroll); show(); }
   }, { passive: true });
+})();
+
+/* Smart "read next" block (smart_page.py): the same set of links for everyone, ordered by where the visitor came from.
+   Search and AI assistants: least read first. Direct, Pult, newsletter: most read first. Telegram, social, RSS, other
+   sites: same category first, then most read. Articles already opened in this browser go last. */
+(function () {
+  "use strict";
+  var box = document.querySelector("[data-smart]");
+  if (!box) return;
+  var cells = Array.prototype.slice.call(box.querySelectorAll(".smart-i"));
+  if (cells.length < 2) return;
+  var src = "direct", read = [];
+  try { src = sessionStorage.getItem("cc-srcv") || "direct"; } catch (e) { /* ignore */ }
+  try { read = JSON.parse(localStorage.getItem("cc-read") || "[]"); } catch (e) { read = []; }
+  var mode = /^(google|seznam|bing|yandex|duckduckgo|ai)$/.test(src) ? "discover" : /^(direct|pult|newsletter)$/.test(src) ? "top" : "near";
+  var cat = box.getAttribute("data-cat");
+  function v(el) { return Number(el.getAttribute("data-views")) || 0; }
+  cells.forEach(function (el, i) { el._i = i; });
+  cells.sort(function (a, b) {
+    var ra = read.indexOf(a.getAttribute("data-id")) >= 0, rb = read.indexOf(b.getAttribute("data-id")) >= 0;
+    if (ra !== rb) return ra ? 1 : -1;
+    if (mode === "near") {
+      var ca = a.getAttribute("data-cat") === cat, cb = b.getAttribute("data-cat") === cat;
+      if (ca !== cb) return ca ? -1 : 1;
+    }
+    var d = mode === "discover" ? v(a) - v(b) : v(b) - v(a);
+    return d || a._i - b._i;
+  });
+  var grid = cells[0].parentNode;
+  cells.forEach(function (el, i) { el.hidden = i >= 3; grid.appendChild(el); });
+  var h = box.querySelector(".sec-title"), label = box.getAttribute("data-h-" + mode);
+  if (h && label) h.textContent = label;
+  box.setAttribute("data-mode", mode);
+  function count(what) {
+    try { fetch("https://abacus.jasoncameron.dev/hit/cryptoczechia/f-" + what).catch(function () {}); } catch (e) { /* optional */ }
+    if (window.gtag) window.gtag("event", "smart_click", { mode: mode, place: what });
+  }
+  box.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("a")) count("smart-" + mode); });
+  // remember this article as read
+  var id = box.getAttribute("data-id");
+  if (id && read.indexOf(id) < 0) { read.push(id); try { localStorage.setItem("cc-read", JSON.stringify(read.slice(-60))); } catch (e) { /* ignore */ } }
+  // "Next" bar: appears near the end of the article, never together with the subscribe pop-up or the consent banner
+  var bar = document.querySelector("[data-next]"), first = cells[0];
+  if (!bar || !first) return;
+  bar.href = first.getAttribute("data-href");
+  bar.querySelector("b").textContent = first.getAttribute("data-title");
+  bar.addEventListener("click", function () { count("next"); });
+  var on = false;
+  function busy() { return !!document.querySelector(".consent, .as-on, .subpop.is-on"); }
+  function tick() {
+    var d = document.documentElement, p = (window.scrollY + window.innerHeight) / d.scrollHeight;
+    var r = box.getBoundingClientRect(), want = p > 0.62 && r.top > window.innerHeight && !busy();
+    if (want === on) return;
+    on = want;
+    if (on) { bar.hidden = false; requestAnimationFrame(function () { bar.classList.add("is-on"); }); }
+    else { bar.classList.remove("is-on"); setTimeout(function () { if (!on) bar.hidden = true; }, 220); }
+  }
+  window.addEventListener("scroll", tick, { passive: true });
+  setInterval(tick, 1500);
 })();
