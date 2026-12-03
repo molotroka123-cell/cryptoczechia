@@ -666,3 +666,10 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .reel-frame { display: block; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: var(--radius); background: #000; }
 .reel figcaption { margin-top: 8px; font-size: .85rem; opacity: .8; }
 @media (prefers-reduced-motion: reduce) { .reel-play { transition: none; } }
+
+/* coin labels linked to price pages; static conversion table (SEO plan 02.12) */
+.coin-link { color: inherit; text-decoration: none; }
+.coin-link:hover b { text-decoration: underline; }
+.conv-table { width: 100%; border-collapse: collapse; }
+.conv-table td { padding: 8px 12px; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.conv-table td:last-child { text-align: right; font-weight: 700; }
