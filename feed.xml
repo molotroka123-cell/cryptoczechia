@@ -6,7 +6,13 @@
   <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>news@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link></image>
-  <lastBuildDate>Thu, 03 Dec 2026 22:53:44 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 23:04:52 +0100</lastBuildDate>
+  <item><title>Bitcoin developers promise post-quantum proposals by January 2027</title><link>https://cryptoczechia.com/articles/bitcoin-developers-post-quantum-proposals-january-2027/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/bitcoin-developers-post-quantum-proposals-january-2027/</guid>
+    <pubDate>Thu, 03 Dec 2026 23:04:52 +0100</pubDate><category>Security</category>
+    <dc:creator>Editorial team CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-btc-pq-plan.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Nine Bitcoin Core developers name post-quantum signatures their top priority and promise draft proposals by the end of January 2027. What it means.</description></item>
   <item><title>The 12-word seed phrase: how it works and why it can't be guessed</title><link>https://cryptoczechia.com/articles/seed-phrase-12-words-how-it-works/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/seed-phrase-12-words-how-it-works/</guid>
     <pubDate>Thu, 03 Dec 2026 22:53:44 +0100</pubDate><category>Security</category>
