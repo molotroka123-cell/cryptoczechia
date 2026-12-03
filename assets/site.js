@@ -396,3 +396,34 @@
   if (!KNOWN[src] && !/^(direct|seznam|bing|yandex|duckduckgo|ai|other)$/.test(src)) src = "other";
   fetch("https://abacus.jasoncameron.dev/hit/cryptoczechia/s-" + src).catch(function () { /* the counter is optional */ });
 })();
+
+/* Subscribe pop-up: after 35 seconds or half a page of reading, never over the consent banner, at most once in two weeks. */
+(function () {
+  "use strict";
+  var box = document.querySelector("[data-subpop]");
+  if (!box) return;
+  var KEY = "cc-subpop", DAY = 86400000;
+  try { if (Date.now() - Number(localStorage.getItem(KEY) || 0) < 14 * DAY) return; } catch (e) { return; }
+  var shown = false;
+  function busy() { return !!document.querySelector(".consent, .as-on"); }
+  function hide(remember) {
+    box.classList.remove("is-on");
+    setTimeout(function () { box.hidden = true; }, 240);
+    if (remember) { try { localStorage.setItem(KEY, String(Date.now())); } catch (e) { /* ignore */ } }
+  }
+  function show() {
+    if (shown) return;
+    if (busy()) { setTimeout(show, 8000); return; }
+    shown = true;
+    box.hidden = false;
+    requestAnimationFrame(function () { requestAnimationFrame(function () { box.classList.add("is-on"); }); });
+    if (window.gtag) window.gtag("event", "subpop_show");
+  }
+  box.querySelector("[data-subpop-no]").addEventListener("click", function () { hide(true); });
+  box.querySelector("[data-subpop-yes]").addEventListener("click", function () { if (window.gtag) window.gtag("event", "subpop_click"); hide(true); });
+  setTimeout(show, 35000);
+  window.addEventListener("scroll", function onScroll() {
+    var d = document.documentElement;
+    if ((window.scrollY + window.innerHeight) / d.scrollHeight > 0.5) { window.removeEventListener("scroll", onScroll); show(); }
+  }, { passive: true });
+})();
