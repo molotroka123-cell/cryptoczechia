@@ -750,3 +750,7 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .mv-strip b { color: #e5484d; font-variant-numeric: tabular-nums; }
 .mv-strip.up b { color: #1f9d55; }
 .mv-more { margin-left: auto; color: var(--blue-ink); font-weight: 700; }
+
+/* About page: animated logo on a white card (the artwork has a white background) */
+.about-logo { margin: 0 0 22px; padding: 14px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); text-align: center; }
+.about-logo img { width: min(100%, 320px); height: auto; }
