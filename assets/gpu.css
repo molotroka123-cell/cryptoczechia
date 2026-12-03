@@ -32,3 +32,4 @@
 .gpu-btn:focus-visible { outline: 3px solid var(--blue-ink); outline-offset: 3px; }
 @media (max-width: 520px) { .gpu-boss { flex-basis: 72px; width: 72px; } .gpu-row { gap: 10px; } }
 @media (prefers-reduced-motion: reduce) { .gpu-game, .gpu-btn, .boss-sweat { transition: none; } }
+.gpu-game { scroll-margin-top: 90px; }
