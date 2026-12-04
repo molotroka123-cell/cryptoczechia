@@ -514,3 +514,36 @@ window.ccCountOk = (function () {
   window.addEventListener("scroll", tick, { passive: true });
   setInterval(tick, 1500);
 })();
+
+/* ---------- breaking strip (breaking_page.py): hide at view time what is older than 24 h; never reveals anything ---------- */
+(function () {
+  "use strict";
+  var strip = document.querySelector("[data-bk]");
+  if (!strip) return;
+  var cards = strip.querySelectorAll(".bk-card"), now = Date.now(), left = 0;
+  Array.prototype.forEach.call(cards, function (c) {
+    var at = Date.parse(c.getAttribute("data-at") || ""), age = now - at;
+    if (isNaN(at)) { if (!c.hidden) left++; return; }
+    if (age > 24 * 36e5) c.hidden = true;
+    var live = c.querySelector("[data-bk-live]");
+    if (live && age >= 2 * 36e5) live.hidden = true;
+    if (!c.hidden) left++;
+  });
+  if (!left) { strip.hidden = true; return; }
+  var sc = strip.querySelector(".bk-scroll"), prev = strip.querySelector("[data-bk-prev]"), next = strip.querySelector("[data-bk-next]");
+  if (!sc || !prev || !next) return;
+  function sync() {
+    prev.disabled = sc.scrollLeft < 4;
+    next.disabled = sc.scrollLeft + sc.clientWidth >= sc.scrollWidth - 4;
+  }
+  function go(dir) {
+    var c = sc.querySelector(".bk-card:not([hidden])"), step = c ? c.getBoundingClientRect().width + 12 : sc.clientWidth;
+    var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    sc.scrollBy({ left: dir * step, behavior: calm ? "auto" : "smooth" });
+  }
+  prev.addEventListener("click", function () { go(-1); });
+  next.addEventListener("click", function () { go(1); });
+  sc.addEventListener("scroll", sync, { passive: true });
+  window.addEventListener("resize", sync);
+  sync();
+})();
