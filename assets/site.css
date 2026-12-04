@@ -105,6 +105,9 @@ p { margin: 0 0 1em; }
 .wm-name { font: 800 1.2rem/1.1 var(--font-head); letter-spacing: -.02em; color: var(--ink); }
 .wm-name span { color: var(--blue-ink); }
 .wm-tag { font-size: .7rem; color: var(--ink-3); letter-spacing: .02em; margin-top: 2px; }
+.logo .mark.mark-glow { /* the glowing emblem in the header (article of the week, advert): bigger than the flag mark, same line, header height unchanged */ display: block; width: 50px; height: 50px; margin: -8px -4px -8px -8px; line-height: 0; }
+.logo .mark.mark-glow img { display: block; width: 100%; height: 100%; }
+@media (max-width: 700px) { .logo .mark.mark-glow { width: 44px; height: 44px; } }
 .main-nav ul, .langs, .side-list, .mk-list, .ticks, .social, .crumbs ol, .langswitch-list { list-style: none; margin: 0; padding: 0; }
 .main-nav { margin-left: auto; }
 .main-nav ul { display: flex; gap: 2px; }
@@ -329,6 +332,10 @@ p.sec-title { font-size: 1.05rem; margin-bottom: 10px; }
 .ad-inline { min-height: 110px; margin: 1.6em 0; }
 
 /* ---------- article ---------- */
+.spot { /* one slim line under the header: why this page has the glowing emblem */ display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin: 12px 0 2px; padding: 8px 14px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); font-size: .86rem; line-height: 1.35; }
+.spot b { font-weight: 800; color: #c8102e; white-space: nowrap; }
+.spot-ad b { color: var(--ink-3); text-transform: uppercase; font-size: .78rem; letter-spacing: .1em; }
+.spot span { color: var(--ink-3); }
 .progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60; pointer-events: none; }
 .progress span { display: block; height: 100%; width: 100%; background: var(--red); transform-origin: 0 50%; transform: scaleX(0); }
 .crumbs { padding-top: 16px; font-size: .82rem; color: var(--ink-3); }
@@ -813,12 +820,4 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 @media (hover: hover) and (pointer: fine) { .next-step:hover b { text-decoration: underline; } }
 
 /* spotlight strip with the glowing emblem: article of the week and the labelled advert (owner 04.12) */
-.spot { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin: 12px 0 2px; padding: 8px 14px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); font-size: .86rem; line-height: 1.35; }
-.spot b { font-weight: 800; color: #c8102e; white-space: nowrap; }
-.spot-ad b { color: var(--ink-3); text-transform: uppercase; font-size: .78rem; letter-spacing: .1em; }
-.spot span { color: var(--ink-3); }
-/* the glowing emblem in the header: bigger than the flag mark, centred on the same line, without changing the header height */
-.logo .mark-glow { display: block; width: 50px; height: 50px; margin: -8px -4px -8px -8px; line-height: 0; }
-.logo .mark-glow img { display: block; width: 100%; height: 100%; }
-@media (max-width: 700px) { .logo .mark-glow { width: 44px; height: 44px; margin: -8px -4px -8px -8px; } }
 @media print { .spot { display: none; } }
