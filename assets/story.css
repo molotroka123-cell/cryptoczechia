@@ -97,7 +97,9 @@
 .sc-b { position: absolute; display: block; opacity: .24; will-change: transform; animation: sc-drift var(--t) ease-in-out var(--dl) infinite alternate; }
 .sc-b img { display: block; width: 100%; height: auto; filter: blur(7px) saturate(.85); }
 @keyframes sc-drift { from { transform: translate3d(0, 0, 0) rotate(0deg); } to { transform: translate3d(var(--dx), var(--dy), 0) rotate(var(--r)); } }
+:root[data-theme="dark"] .sc-b { opacity: .38; }   /* on the dark page the faint stickers all but disappeared */
 @media (max-width: 900px) { .sc-b { opacity: .19; } .sc-b.n1, .sc-b.n4 { display: none; } .sc-b { width: 150px !important; } .sc-b img { filter: blur(6px) saturate(.8); } }
+@media (max-width: 900px) { :root[data-theme="dark"] .sc-b { opacity: .32; } }
 
 @media (prefers-reduced-motion: reduce) {
   .st-thief-a { animation: none; transform: translateY(18%); }
