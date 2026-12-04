@@ -78,7 +78,7 @@
 .st-out .st-sum dt { font-weight: 800; } .st-out .st-sum dd { font-size: 1.15rem; font-weight: 800; color: #c2410c; }
 .st-note { margin: 10px 0 0; font-size: .84rem; line-height: 1.45; opacity: .78; }
 
-/* ---- scam: cartoon thief peeking over the edge */
+/* ---- scam: cartoon thieves in the top stage */
 .st-scam-in { position: relative; height: clamp(230px, 46vw, 330px); overflow: hidden; background: radial-gradient(120% 90% at 70% 20%, #3a1418 0%, #0b1220 62%); }
 .st-tape { position: absolute; inset: 0; }
 .st-tape span { position: absolute; left: -10%; width: 120%; height: 26px; top: calc(18% + var(--i) * 58%); transform: rotate(calc(-5deg + var(--i) * 9deg));
@@ -91,18 +91,18 @@
 @keyframes st-bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -7px; } }
 .st-scam-h { position: absolute; left: 0; right: 0; top: 12px; margin: 0; padding: 0 16px; text-align: center; font-weight: 900; font-size: clamp(1.05rem, 3.4vw, 1.6rem); line-height: 1.2; color: #fff; text-shadow: 0 2px 10px rgba(0, 0, 0, .6); }
 .st-ai { opacity: .7; white-space: nowrap; }
-/* the thief peeks over the first warning box of the article */
-.st-scam .prose .has-peek { position: relative; margin-top: 118px; }
-.st-scam .prose h2.has-peek { border-top: 3px solid #e5484d; padding-top: 14px; }
-.st-peek { position: absolute; right: 18px; top: -103px; width: 96px; clip-path: inset(0 0 26% 0); height: auto; pointer-events: none; z-index: -1; transform: translateY(60px); opacity: 0;
-  transition: transform .45s var(--st-ease, cubic-bezier(0.23, 1, 0.32, 1)), opacity .2s ease; }
-.has-peek { isolation: isolate; }
-.has-peek.is-in .st-peek { transform: none; opacity: 1; }
+/* quiet background of a scam article: the stickers, blurred and faint, drifting slowly behind the text.
+   The blur sits on the image and the motion on its wrapper, so the blurred picture is painted once and only moved. */
+.sc-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.sc-b { position: absolute; display: block; opacity: .24; will-change: transform; animation: sc-drift var(--t) ease-in-out var(--dl) infinite alternate; }
+.sc-b img { display: block; width: 100%; height: auto; filter: blur(7px) saturate(.85); }
+@keyframes sc-drift { from { transform: translate3d(0, 0, 0) rotate(0deg); } to { transform: translate3d(var(--dx), var(--dy), 0) rotate(var(--r)); } }
+@media (max-width: 900px) { .sc-b { opacity: .19; } .sc-b.n1, .sc-b.n4 { display: none; } .sc-b { width: 150px !important; } .sc-b img { filter: blur(6px) saturate(.8); } }
 
 @media (prefers-reduced-motion: reduce) {
   .st-thief-a { animation: none; transform: translateY(18%); }
   .st-thief-b { animation: none; transform: translateY(12%); }
-  .st-peek { transition: opacity .2s ease; transform: none; }
+  .sc-b { animation: none; }
   .st-pin { animation: none; opacity: 1; transform: none; }
   .st-win:not(.is-on) { animation: none; }
   .st-packet { animation: none; transform: translateX(250px); }
