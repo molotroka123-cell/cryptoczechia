@@ -24,7 +24,8 @@
     });
     if (!best) return null;
     best.returning = p.n >= W.visits && nr >= W.reads;   // new readers: always low, whatever the score
-    best.pos = !best.returning ? "low" : best.S >= W.top && best.parts.A >= W.topA ? "top" : best.S >= W.mid ? "mid" : "low";
+    best.pos = !best.returning ? "low" : best.S >= W.top && best.parts.A >= W.topA && best.parts.N === 1 ? "top"   /* top only once: after the reader has seen the item it never returns to the top (owner 04.12) */
+       : best.S >= W.mid ? "mid" : "low";
     return best;
   }
 
