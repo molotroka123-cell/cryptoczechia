@@ -242,6 +242,14 @@ body.nav-open { overflow: hidden; }
 /* ---------- layout ---------- */
 .layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 28px 8px; }
 @media (min-width: 1024px) { .layout { grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; } }
+#obsah.bk-on {
+  display: flex; flex-direction: column;
+  /* Core 2.0 (assets/core.js): the "Breaking" strip is last in the DOM; mid and top move it up by `order` only. Default (no JavaScript, new reader, any error): the strip is last in the DOM and on the page, so low needs no rule. */
+}
+#obsah.bk-on > .bk { margin-top: 28px; border-top: 1px solid var(--line); }
+html[data-bk-pos="mid"] #obsah.bk-on > .bk { order: 1; margin-top: 0; }
+html[data-bk-pos="mid"] #obsah.bk-on > :not(.bk):not(.hero) { order: 2; }
+html[data-bk-pos="top"] #obsah.bk-on > .bk { order: -1; margin-top: 0; border-top: 0; }
 .col-side { display: flex; flex-direction: column; gap: 20px; }
 @media (min-width: 1024px) { .article-layout .col-side { position: sticky; top: calc(var(--head-h) + 20px); align-self: start; } }
 .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
@@ -282,6 +290,18 @@ p.sec-title { font-size: 1.05rem; margin-bottom: 10px; }
 .cat-sec { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: var(--radius); padding: 16px 16px 6px; }
 .cat-sec .sec-title { font-size: 1.1rem; }
 .cat-sec .sec-title::before { background: var(--c); }
+html[data-o-regulace="1"] .cat-sec[data-cat="regulace"] { order: 1; }
+html[data-o-regulace="2"] .cat-sec[data-cat="regulace"] { order: 2; }
+html[data-o-regulace="3"] .cat-sec[data-cat="regulace"] { order: 3; }
+html[data-o-bezpecnost="1"] .cat-sec[data-cat="bezpecnost"] { order: 1; }
+html[data-o-bezpecnost="2"] .cat-sec[data-cat="bezpecnost"] { order: 2; }
+html[data-o-bezpecnost="3"] .cat-sec[data-cat="bezpecnost"] { order: 3; }
+html[data-o-praha="1"] .cat-sec[data-cat="praha"] { order: 1; }
+html[data-o-praha="2"] .cat-sec[data-cat="praha"] { order: 2; }
+html[data-o-praha="3"] .cat-sec[data-cat="praha"] { order: 3; }
+html[data-o-trhy="1"] .cat-sec[data-cat="trhy"] { order: 1; }
+html[data-o-trhy="2"] .cat-sec[data-cat="trhy"] { order: 2; }
+html[data-o-trhy="3"] .cat-sec[data-cat="trhy"] { order: 3; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .card-lead, .card-grid { transition: transform .2s ease, box-shadow .2s ease; }
   .card-lead:hover, .card-grid:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(14, 27, 44, .12); }

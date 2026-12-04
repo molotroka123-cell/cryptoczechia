@@ -160,6 +160,44 @@
   }
   if (doc.readyState === "loading") doc.addEventListener("DOMContentLoaded", watchBlock); else watchBlock();   // after site.js has ordered the block
 
+  // ---- Core 2.0 (assets/core.js): the "Breaking" strip. One cc_home_block when it enters the viewport (and the seen map is
+  // updated), one cc_home_block_click per click on a source, the archive link or an arrow. Same sinks and consent rule as cc_reco_*.
+  var core = window.ccCore, strip = core && core.state ? doc.querySelector("section.bk") : null;
+  function bk(name, extra) {
+    var x = { block: "breaking", pos: core.state.pos, score: core.state.score, bucket: core.state.bucket, explored: core.state.explored, top_item: core.state.top_item };
+    for (var k in extra) x[k] = extra[k];
+    push({ e: name, x: x });
+    if (window.gtag) window.gtag("event", "cc_" + name, x);
+    try { doc.dispatchEvent(new CustomEvent("cc-reco", { detail: { event: "cc_" + name, properties: x } })); } catch (e) { /* old browser */ }
+  }
+  if (strip) {
+    var sid = function (c) { return c.id.replace(/^s-/, ""); };
+    var watchStrip = function () {
+      if (!window.IntersectionObserver) return;
+      var io = new IntersectionObserver(function (es) {
+        if (!es.some(function (x) { return x.isIntersecting; })) return;
+        io.disconnect();
+        var sc = strip.querySelector(".bk-scroll"), r = sc.getBoundingClientRect();
+        core.mark([].filter.call(strip.querySelectorAll(".bk-card:not([hidden])"), function (c) {
+          var b = c.getBoundingClientRect();
+          return b.right > r.left + 4 && b.left < r.right - 4;
+        }).map(sid));
+        bk("home_block");
+      }, { threshold: 0.4 });
+      io.observe(strip);
+    };
+    if (doc.readyState === "loading") doc.addEventListener("DOMContentLoaded", watchStrip); else watchStrip();
+    strip.addEventListener("click", function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest("a, button") : null;
+      if (!a || !strip.contains(a)) return;
+      var what = a.closest(".bk-src") ? "source" : a.classList.contains("bk-all") ? "archive" : a.closest(".bk-nav") ? "arrow" : "";
+      if (!what) return;
+      var card = a.closest(".bk-card"), item = card ? sid(card) : "";
+      if (what === "source" && item) core.mark([], item);
+      bk("home_block_click", { clicked: what, item: item });
+    }, true);
+  }
+
   // ---- sinks
   var ph = null, meta = doc.querySelector('meta[name="cc-ph"]');
   if (meta) {
@@ -168,7 +206,7 @@
   }
   // real readers only, as for the counters: the live site and not a Lighthouse run; a test browser on a local copy may send (tests replace the host)
   if (ph && !(location.hostname === "cryptoczechia.com" ? !/Lighthouse/i.test(navigator.userAgent) : navigator.webdriver === true)) ph = null;
-  var NAMES = { page: "cc_page", read: "cc_read", click: "cc_click", reco_show: "cc_reco_show", reco_click: "cc_reco_click", sub: "cc_sub", save: "cc_save", tool: "cc_tool", lang: "cc_click" };
+  var NAMES = { page: "cc_page", read: "cc_read", click: "cc_click", reco_show: "cc_reco_show", reco_click: "cc_reco_click", sub: "cc_sub", save: "cc_save", tool: "cc_tool", lang: "cc_click", home_block: "cc_home_block", home_block_click: "cc_home_block_click" };
 
   function props(e) {
     var p = {
@@ -177,6 +215,7 @@
       article_id: e.id, category: e.cat, lang: e.lang, source: e.src, seconds: e.s, depth: e.d,
       position: e.pos, mode: e.mode, ref: e.ref, target: e.to, kind: e.e === "lang" ? "lang" : e.k
     };
+    Object.keys(e.x || {}).forEach(function (n) { p[n] = e.x[n]; });
     Object.keys(e.exp || {}).forEach(function (n) { p["$feature/" + n] = e.exp[n]; });
     Object.keys(p).forEach(function (k) { if (p[k] === undefined || p[k] === "" || p[k] === null) delete p[k]; });
     return p;
