@@ -1,3 +1,11 @@
+/* Counters count real readers only: the live site (not a local copy, not a Lighthouse speed test). Automated test browsers
+   on a local copy may count because the tests replace the counter service. Added 04.12.2026 after local speed tests inflated the totals. */
+window.ccCountOk = (function () {
+  var live = location.hostname === "cryptoczechia.com";
+  if (live) return !/Lighthouse/i.test(navigator.userAgent);
+  return navigator.webdriver === true;
+})();
+
 /* CryptoCzechia — minimal progressive enhancement. No tracking. */
 (function () {
   "use strict";
@@ -223,7 +231,7 @@
   if (!el || !window.fetch) return;
   var key = "a-" + el.getAttribute("data-views"), seen = false;
   try { seen = sessionStorage.getItem("cc-v-" + key) === "1"; } catch (e) { /* ignore */ }
-  fetch("https://abacus.jasoncameron.dev/" + (seen ? "get" : "hit") + "/cryptoczechia/" + key)
+  fetch("https://abacus.jasoncameron.dev/" + (seen || !window.ccCountOk ? "get" : "hit") + "/cryptoczechia/" + key)
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
       if (!d || typeof d.value !== "number") return;
@@ -395,7 +403,7 @@
   }
   if (!KNOWN[src] && !/^(direct|seznam|bing|yandex|duckduckgo|ai|other)$/.test(src)) src = "other";
   try { sessionStorage.setItem("cc-srcv", src); } catch (e) { /* ignore */ }   // the smart block orders articles by it
-  fetch("https://abacus.jasoncameron.dev/hit/cryptoczechia/s-" + src).catch(function () { /* the counter is optional */ });
+  if (window.ccCountOk) fetch("https://abacus.jasoncameron.dev/hit/cryptoczechia/s-" + src).catch(function () { /* the counter is optional */ });
 })();
 
 /* Subscribe pop-up: after 35 seconds or half a page of reading, never over the consent banner, at most once in two weeks. */
@@ -461,7 +469,7 @@
   if (h && label) h.textContent = label;
   box.setAttribute("data-mode", mode);
   function count(what) {
-    try { fetch("https://abacus.jasoncameron.dev/hit/cryptoczechia/f-" + what).catch(function () {}); } catch (e) { /* optional */ }
+    try { if (window.ccCountOk) fetch("https://abacus.jasoncameron.dev/hit/cryptoczechia/f-" + what).catch(function () {}); } catch (e) { /* optional */ }
     if (window.gtag) window.gtag("event", "smart_click", { mode: mode, place: what });
   }
   box.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("a")) count("smart-" + mode); });
