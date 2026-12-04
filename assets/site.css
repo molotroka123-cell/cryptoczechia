@@ -813,16 +813,12 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 @media (hover: hover) and (pointer: fine) { .next-step:hover b { text-decoration: underline; } }
 
 /* spotlight strip with the glowing emblem: article of the week and the labelled advert (owner 04.12) */
-.spot { display: flex; align-items: center; gap: 16px; margin: 14px 0 2px; padding: 12px 18px 12px 14px; border-radius: var(--radius); background: #fff; color: #10203f; border: 1px solid #dfe5f0;
-  box-shadow: 0 8px 26px rgba(17, 69, 126, .12); animation: spot-in .32s cubic-bezier(0.23, 1, 0.32, 1) both; }
-.spot picture { flex: 0 0 auto; display: block; line-height: 0; }
-.spot img { width: 104px; height: 104px; display: block; }
-.spot { overflow: hidden; }
-.spot p { margin: 0; display: grid; gap: 2px; }
-.spot b { font-size: 1.12rem; font-weight: 900; letter-spacing: .01em; color: #c8102e; }
-.spot-ad b { color: #5b6b86; text-transform: uppercase; font-size: .86rem; letter-spacing: .1em; }
-.spot span { font-size: .9rem; line-height: 1.35; color: #33415f; }
-@keyframes spot-in { from { opacity: 0; transform: translateY(-8px); } }
-@media (max-width: 560px) { .spot { gap: 12px; padding: 10px 14px 10px 10px; } .spot img { width: 84px; height: 84px; } .spot b { font-size: 1.02rem; } .spot span { font-size: .84rem; } }
-@media (prefers-reduced-motion: reduce) { .spot { animation: none; } }
+.spot { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin: 12px 0 2px; padding: 8px 14px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); font-size: .86rem; line-height: 1.35; }
+.spot b { font-weight: 800; color: #c8102e; white-space: nowrap; }
+.spot-ad b { color: var(--ink-3); text-transform: uppercase; font-size: .78rem; letter-spacing: .1em; }
+.spot span { color: var(--ink-3); }
+/* the glowing emblem in the header: bigger than the flag mark, centred on the same line, without changing the header height */
+.logo .mark-glow { display: block; width: 50px; height: 50px; margin: -8px -4px -8px -8px; line-height: 0; }
+.logo .mark-glow img { display: block; width: 100%; height: 100%; }
+@media (max-width: 700px) { .logo .mark-glow { width: 44px; height: 44px; margin: -8px -4px -8px -8px; } }
 @media print { .spot { display: none; } }
