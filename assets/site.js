@@ -184,7 +184,8 @@ window.ccCountOk = (function () {
     render(); loadChart();
   });
   render();
-  loadPrices(); loadChart();
+  /* the snapshot is already on screen; fetch fresh prices when the browser is idle (at the latest after 2.5 s) so the API calls do not compete with the first paint */
+  (window.requestIdleCallback || function (f) { return setTimeout(f, 1200); })(function () { loadPrices(); loadChart(); }, { timeout: 2500 });
   setInterval(function () { if (!doc.hidden) loadPrices(); }, 60000);
   setInterval(function () { if (!doc.hidden) loadChart(); }, 10 * 60000);
 })();
@@ -352,7 +353,7 @@ window.ccCountOk = (function () {
     plot.addEventListener("pointermove", probe);
     plot.addEventListener("pointerdown", probe);
     plot.addEventListener("pointerleave", function () { elX.hidden = true; elDot.hidden = true; if (pts) head(pts.length - 1); });
-    load();
+    (window.requestIdleCallback || function (f) { return setTimeout(f, 1200); })(function () { if (!pts) load(); }, { timeout: 2500 });   /* first fetch when idle */
   });
 })();
 
@@ -438,33 +439,52 @@ window.ccCountOk = (function () {
 })();
 
 /* Smart "read next" block (smart_page.py): the same set of links for everyone, ordered by where the visitor came from.
-   Search and AI assistants: the same topic first, least read first within it. Direct, Pult, newsletter: most read first. Telegram, social, RSS, other
-   sites: same category first, then most read. Articles already opened in this browser go last. */
+   Search and AI assistants: the same topic first, the most read first within it, and the third place for a same-topic article few have read.
+   Direct, Pult, newsletter: most read first, topics this reader opened before ahead of the rest. Telegram, social, RSS, other sites:
+   same category first, then most read. Articles already opened in this browser go last (the list comes from journey.js). */
 (function () {
   "use strict";
   var box = document.querySelector("[data-smart]");
   if (!box) return;
   var cells = Array.prototype.slice.call(box.querySelectorAll(".smart-i"));
   if (cells.length < 2) return;
-  var src = "direct", read = [];
+  var src = "direct", J = window.ccJ || { read: [], cats: {} }, read = J.read || [], id = box.getAttribute("data-id");
   try { src = sessionStorage.getItem("cc-srcv") || "direct"; } catch (e) { /* ignore */ }
-  try { read = JSON.parse(localStorage.getItem("cc-read") || "[]"); } catch (e) { read = []; }
   var mode = /^(google|seznam|bing|yandex|duckduckgo|ai)$/.test(src) ? "discover" : /^(direct|pult|newsletter)$/.test(src) ? "top" : "near";
   var cat = box.getAttribute("data-cat");
   function v(el) { return Number(el.getAttribute("data-views")) || 0; }
+  function isRead(el) { return read.indexOf(el.getAttribute("data-id")) >= 0; }
+  function same(el) { return el.getAttribute("data-cat") === cat; }
+  function liked(el) { return ((J.cats || {})[el.getAttribute("data-cat")] || 0) >= 2; }
   cells.forEach(function (el, i) { el._i = i; });
   cells.sort(function (a, b) {
-    var ra = read.indexOf(a.getAttribute("data-id")) >= 0, rb = read.indexOf(b.getAttribute("data-id")) >= 0;
+    var ra = isRead(a), rb = isRead(b);
     if (ra !== rb) return ra ? 1 : -1;
-    if (mode !== "top") {   // relevance first for search and social visitors (council 04.12): the same topic, then the view rule
-      var ca = a.getAttribute("data-cat") === cat, cb = b.getAttribute("data-cat") === cat;
-      if (ca !== cb) return ca ? -1 : 1;
-    }
-    var d = mode === "discover" ? v(a) - v(b) : v(b) - v(a);
-    return d || a._i - b._i;
+    if (mode !== "top") {   // relevance first for search and social visitors (council 04.12): the same topic, then the most read
+      if (same(a) !== same(b)) return same(a) ? -1 : 1;
+    } else if (liked(a) !== liked(b)) return liked(a) ? -1 : 1;
+    return (v(b) - v(a)) || a._i - b._i;
   });
+  if (mode === "discover" && cells.length > 3) {   // one place for a relevant article that few have found yet; the strongest two stay in front
+    var rest = cells.slice(3).filter(function (el) { return same(el) && !isRead(el); });
+    if (rest.length && same(cells[2])) {
+      var low = rest.reduce(function (m, el) { return v(el) < v(m) ? el : m; }, rest[0]);
+      if (v(low) < v(cells[2])) { cells.splice(cells.indexOf(low), 1); cells.splice(2, 0, low); }
+    }
+  }
   var grid = cells[0].parentNode;
   cells.forEach(function (el, i) { el.hidden = i >= 3; grid.appendChild(el); });
+  box.setAttribute("data-ranker", "rules");
+  if (root_exp_reco() && window.ccReco) window.ccReco.ready(function (ok) {   // recommender (assets/reco.js, bucket "reco"): same links, other order
+    if (!ok) return;
+    var ids = window.ccReco.rank(cells, { id: id, cat: cat, mode: mode, read: read, cats: J.cats || {}, seq: J.seq || [] });
+    if (!ids || ids.length !== cells.length) return;
+    cells.sort(function (a, b) { return ids.indexOf(a.getAttribute("data-id")) - ids.indexOf(b.getAttribute("data-id")); });
+    cells.forEach(function (el, i) { el.hidden = i >= 3; grid.appendChild(el); });
+    box.setAttribute("data-ranker", "reco");
+    if (bar && !step && cells[0]) { bar.href = cells[0].getAttribute("data-href"); bar.querySelector("b").textContent = cells[0].getAttribute("data-title"); }
+  });
+  function root_exp_reco() { return document.documentElement.dataset.expSmart === "reco"; }
   var h = box.querySelector(".sec-title"), label = box.getAttribute("data-h-" + mode);
   if (h && label) h.textContent = label;
   box.setAttribute("data-mode", mode);
@@ -473,9 +493,6 @@ window.ccCountOk = (function () {
     if (window.gtag) window.gtag("event", "smart_click", { mode: mode, place: what });
   }
   box.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("a")) count("smart-" + mode); });
-  // remember this article as read
-  var id = box.getAttribute("data-id");
-  if (id && read.indexOf(id) < 0) { read.push(id); try { localStorage.setItem("cc-read", JSON.stringify(read.slice(-60))); } catch (e) { /* ignore */ } }
   // "Next" bar: appears near the end of the article, never together with the subscribe pop-up or the consent banner
   var bar = document.querySelector("[data-next]"), first = cells[0];
   var step = document.querySelector("[data-next-step]");
