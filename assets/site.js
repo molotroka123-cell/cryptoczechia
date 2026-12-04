@@ -430,7 +430,7 @@
 })();
 
 /* Smart "read next" block (smart_page.py): the same set of links for everyone, ordered by where the visitor came from.
-   Search and AI assistants: least read first. Direct, Pult, newsletter: most read first. Telegram, social, RSS, other
+   Search and AI assistants: the same topic first, least read first within it. Direct, Pult, newsletter: most read first. Telegram, social, RSS, other
    sites: same category first, then most read. Articles already opened in this browser go last. */
 (function () {
   "use strict";
@@ -448,7 +448,7 @@
   cells.sort(function (a, b) {
     var ra = read.indexOf(a.getAttribute("data-id")) >= 0, rb = read.indexOf(b.getAttribute("data-id")) >= 0;
     if (ra !== rb) return ra ? 1 : -1;
-    if (mode === "near") {
+    if (mode !== "top") {   // relevance first for search and social visitors (council 04.12): the same topic, then the view rule
       var ca = a.getAttribute("data-cat") === cat, cb = b.getAttribute("data-cat") === cat;
       if (ca !== cb) return ca ? -1 : 1;
     }
@@ -470,7 +470,9 @@
   if (id && read.indexOf(id) < 0) { read.push(id); try { localStorage.setItem("cc-read", JSON.stringify(read.slice(-60))); } catch (e) { /* ignore */ } }
   // "Next" bar: appears near the end of the article, never together with the subscribe pop-up or the consent banner
   var bar = document.querySelector("[data-next]"), first = cells[0];
-  if (!bar || !first) return;
+  var step = document.querySelector("[data-next-step]");
+  if (step) step.addEventListener("click", function () { count("step"); });
+  if (!bar || !first || step) return;   // an article with an editor-picked next step does not need the bar
   bar.href = first.getAttribute("data-href");
   bar.querySelector("b").textContent = first.getAttribute("data-title");
   bar.addEventListener("click", function () { count("next"); });

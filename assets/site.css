@@ -804,3 +804,10 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .nextbar b { font-weight: 800; }
 @media (prefers-reduced-motion: reduce) { .nextbar { transform: none; transition: opacity .2s ease; } }
 @media print { .nextbar { display: none; } }
+
+/* editor-picked next step inside an article */
+.next-step { display: grid; gap: 4px; margin: 26px 0; padding: 16px 18px; border: 1px solid var(--line); border-left: 4px solid var(--blue, #11457E); border-radius: var(--radius); background: var(--surface); color: var(--ink); text-decoration: none; }
+.next-step span { font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--blue-ink); }
+.next-step b { font-size: 1.12rem; line-height: 1.25; }
+.next-step i { font-style: normal; font-size: .93rem; opacity: .8; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+@media (hover: hover) and (pointer: fine) { .next-step:hover b { text-decoration: underline; } }

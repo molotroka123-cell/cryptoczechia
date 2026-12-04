@@ -50,6 +50,20 @@
     }
   });
 
+  // ---- scam: the thief peeks over the first warning box when it scrolls into view
+  if (document.body.classList.contains("st-scam")) {
+    var note = document.querySelector(".prose blockquote, .prose h2:nth-of-type(2)");
+    if (note) {
+      var im = document.createElement("img");
+      im.className = "st-peek"; im.alt = ""; im.width = 357; im.height = 503; im.loading = "lazy"; im.src = "/assets/img/st-thief-peek.webp";
+      note.classList.add("has-peek"); note.appendChild(im);
+      if ("IntersectionObserver" in window) {
+        var po = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { po.disconnect(); note.classList.add("is-in"); } }, { threshold: 0.6 });
+        po.observe(note);
+      } else note.classList.add("is-in");
+    }
+  }
+
   // ---- homes: money needed to move in
   $$("[data-rent]").forEach(function (box) {
     var nf = new Intl.NumberFormat(LOC[box.getAttribute("data-lang")] || "en-GB", { maximumFractionDigits: 0 });
