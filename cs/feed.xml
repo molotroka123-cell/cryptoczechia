@@ -6,7 +6,13 @@
   <description>Nezávislé zprávy a průvodce o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, trhy a pražská bitcoinová scéna.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>news@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Fri, 04 Dec 2026 17:17:10 +0100</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 22:04:56 +0100</lastBuildDate>
+  <item><title>Nepotvrzeno: fáma, že OpenAI dokázala P = BQP. Co to znamená a proč zatím chybí potvrzení</title><link>https://cryptoczechia.com/cs/clanky/fama-openai-p-bqp-shkreli-nepotvrzeno/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/fama-openai-p-bqp-shkreli-nepotvrzeno/</guid>
+    <pubDate>Fri, 04 Dec 2026 22:04:56 +0100</pubDate><category>Bezpečnost</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-bqp-rumour.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Martin Shkreli 4. prosince 2026 napsal na X, že OpenAI předala zpravodajským službám důkaz P = BQP. Nic není potvrzeno. Vysvětlujeme, co rovnost je a co nemění.</description></item>
   <item><title>Denní přehled trhu 4. 12. 2026: bitcoin 1 151 644 Kč (−5,9 % za 24 h)</title><link>https://cryptoczechia.com/cs/clanky/denni-prehled-trhu-2026-12-04/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/denni-prehled-trhu-2026-12-04/</guid>
     <pubDate>Fri, 04 Dec 2026 17:17:10 +0100</pubDate><category>Trhy</category>

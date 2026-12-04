@@ -6,7 +6,13 @@
   <description>Независимые новости и гиды о криптовалютах в Чехии: регулирование MiCA и ČNB, налоги на криптовалюту, безопасность, рынки и биткоин-сцена Праги.</description><language>ru</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>news@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Криптоновости Чехии</title><link>https://cryptoczechia.com/ru/</link></image>
-  <lastBuildDate>Fri, 04 Dec 2026 17:17:10 +0100</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 22:04:56 +0100</lastBuildDate>
+  <item><title>Не подтверждено: слух, что OpenAI доказала P = BQP. Что это значит и почему пока нет подтверждений</title><link>https://cryptoczechia.com/ru/stati/slukh-openai-p-bqp-shkreli-nepodtverzhdeno/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/slukh-openai-p-bqp-shkreli-nepodtverzhdeno/</guid>
+    <pubDate>Fri, 04 Dec 2026 22:04:56 +0100</pubDate><category>Безопасность</category>
+    <dc:creator>Редакция CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-bqp-rumour.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>4 декабря 2026 года Мартин Шкрели написал в X, что OpenAI передала разведке доказательство P = BQP. Подтверждений нет. Объясняем, что это за равенство и чего оно не меняет.</description></item>
   <item><title>Обзор рынка 4 декабря 2026: биткоин 1 151 644 крон (−5,9 % за 24 ч)</title><link>https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-04/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-04/</guid>
     <pubDate>Fri, 04 Dec 2026 17:17:10 +0100</pubDate><category>Рынки</category>
