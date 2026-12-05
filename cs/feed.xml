@@ -6,7 +6,19 @@
   <description>Nezávislé zprávy o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, kurzy v korunách a bitcoin v Praze. Průvodce pro začátečníky.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>news@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Sat, 05 Dec 2026 22:09:09 +0100</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 00:14:34 +0100</lastBuildDate>
+  <item><title>Kvantový počítač a bitcoin: odkud se vzal humbuk kolem „prolomení šifrování“ (Část 1)</title><link>https://cryptoczechia.com/cs/clanky/kvantovy-pocitac-a-bitcoin-humbuk-cast-1/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/kvantovy-pocitac-a-bitcoin-humbuk-cast-1/</guid>
+    <pubDate>Sun, 06 Dec 2026 00:14:34 +0100</pubDate><category>Bezpečnost</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-quantum-noise-p1.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Co se stalo 1.–3. prosince, proč všichni mluví o prolomení šifrování a komu kromě bitcoinu kvantové téma hrozí. Fakta zvlášť, zvěsti zvlášť.</description></item>
+  <item><title>Postkvantová kryptografie jednoduše: co se stalo se zámky internetu (Část 2)</title><link>https://cryptoczechia.com/cs/clanky/postkvantova-kryptografie-jednoduse-cast-2/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/postkvantova-kryptografie-jednoduse-cast-2/</guid>
+    <pubDate>Sun, 06 Dec 2026 00:14:34 +0100</pubDate><category>Bezpečnost</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-quantum-noise-p2.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Jak funguje šifrování, co s tím má společného 61 × 53 a co se doopravdy změnilo po varování NSA. Rozbor pro ty, kdo se v tom ještě nevyznají, plus seznam úkolů na dnes.</description></item>
   <item><title>Vánoční podvody 2026: falešné e-shopy, SMS od dopravce a podvodné bazary — jak je poznat</title><link>https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/</guid>
     <pubDate>Sat, 05 Dec 2026 22:09:09 +0100</pubDate><category>Bezpečnost</category>
