@@ -369,8 +369,8 @@ html[data-o-trhy="3"] .cat-sec[data-cat="trhy"] { order: 3; }
 .crumbs [aria-current] { color: var(--ink-3); display: inline-block; max-width: 40ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }
 .post { min-width: 0; }
 .post-head { margin-bottom: 20px; /* one rhythm under the language switch for whatever follows: cover, move card, stage, TOC (collapses with their own top margin) */ }
-.post-head h1 { font-size: clamp(1.7rem, 4.4vw, 2.6rem); font-weight: 800; margin: 12px 0 12px; }
-.standfirst { font-size: 1.16rem; line-height: 1.55; color: var(--ink-2); max-width: 62ch; }
+.post-head h1 { font-size: clamp(1.7rem, 4.4vw, 2.6rem); font-weight: 800; margin: 12px 0 12px; text-wrap: balance; }
+.standfirst { font-size: 1.16rem; line-height: 1.55; color: var(--ink-2); max-width: 62ch; text-wrap: pretty; }
 .byline { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .86rem; color: var(--ink-3); padding: 12px 0; border-block: 1px solid var(--line); }
 .byline span { display: inline-flex; align-items: center; gap: 5px; }
 .byline .by { color: var(--ink); font-weight: 600; }
@@ -964,7 +964,7 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .bk-nav button { width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--ink); font: 700 1.2rem/1 var(--font-head); cursor: pointer; }
 .bk-nav button:disabled { opacity: .4; cursor: default; }
 @media (min-width: 720px) { .bk-nav { display: inline-flex; } }
-.bk-scroll { overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: thin; -webkit-overflow-scrolling: touch; padding-bottom: 6px; }
+.bk-scroll { position: relative; /* clips the visually hidden labels of off-screen cards: without it they widened the page on phones */ overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: thin; -webkit-overflow-scrolling: touch; padding-bottom: 6px; }
 .bk-list { display: flex; gap: 12px; margin: 0; padding: 0; list-style: none; }
 .bk-card { flex: 0 0 min(82vw, 320px); display: flex; flex-direction: column; scroll-snap-align: start; padding: 11px 14px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
 @media (min-width: 720px) { .bk-card { flex-basis: calc((100% - 24px) / 3); } }

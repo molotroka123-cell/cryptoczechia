@@ -131,21 +131,21 @@
 /* ---- fx: "the rate board" (bad exchange rates guide). Navy-teal wash + 3 slow orbs + blurred currency glyphs; split-flap strip flips once.
    Glyphs blur 3.5px, dark .34 / light .16 (like the scam stickers); colours stay in the site palette, orange is the single accent. */
 .fx-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; contain: strict;
-  background: linear-gradient(170deg, rgba(91, 63, 181, .05), rgba(15, 27, 45, .0) 40%, rgba(18, 130, 150, .05)); }
+  background: linear-gradient(170deg, rgba(91, 63, 181, .04), rgba(15, 27, 45, 0) 40%, rgba(18, 130, 150, .02)); }
 .fx-o { position: absolute; width: min(75vw, 720px); aspect-ratio: 1; border-radius: 50%; will-change: transform; animation: fx-drift var(--t, 40s) ease-in-out infinite alternate; }
-.fx-o.o0 { left: -18%; top: -14%; --t: 42s; --x: 18vw; --y: 12vh; background: radial-gradient(closest-side, rgba(91, 63, 181, .09), rgba(91, 63, 181, 0)); }
-.fx-o.o1 { right: -22%; top: 30%; --t: 50s; --x: -16vw; --y: -10vh; background: radial-gradient(closest-side, rgba(18, 140, 160, .10), rgba(18, 140, 160, 0)); }
+.fx-o.o0 { left: -18%; top: -14%; --t: 42s; --x: 18vw; --y: 12vh; background: radial-gradient(closest-side, rgba(91, 63, 181, .06), rgba(91, 63, 181, 0)); }
+.fx-o.o1 { right: -22%; top: 30%; --t: 50s; --x: -16vw; --y: -10vh; background: radial-gradient(closest-side, rgba(18, 140, 160, .03), rgba(18, 140, 160, 0)); }
 .fx-o.o2 { left: 20%; bottom: -34%; --t: 36s; --x: 14vw; --y: -8vh; background: radial-gradient(closest-side, rgba(232, 89, 12, .10), rgba(232, 89, 12, 0)); }
 @keyframes fx-drift { to { transform: translate3d(var(--x), var(--y), 0); } }
-.fx-g { position: absolute; inset: -110px 0; filter: blur(3.5px); color: #1d4f66; opacity: .06; font: 800 40px/1 var(--font-head); }
+.fx-g { position: absolute; inset: -110px 0; filter: blur(3.5px); color: #1d4f66; opacity: .05; font: 800 40px/1 var(--font-head); }
 .fx-g i { position: absolute; font-style: normal; transform: rotate(var(--r)); white-space: nowrap; }
 @supports (animation-timeline: scroll()) { .fx-g { will-change: transform; animation: fx-par linear both; animation-timeline: scroll(root); } }
 @keyframes fx-par { to { transform: translate3d(0, -100px, 0); } }
-:root[data-theme="dark"] .fx-bg { background: linear-gradient(170deg, rgba(91, 63, 181, .09), rgba(15, 27, 45, 0) 38%, rgba(18, 130, 150, .20)); }
+:root[data-theme="dark"] .fx-bg { background: linear-gradient(170deg, rgba(91, 63, 181, .06), rgba(15, 27, 45, 0) 38%, rgba(18, 130, 150, .20)); }
 :root[data-theme="dark"] .fx-g { color: #3f7686; opacity: .36; }
 :root[data-theme="dark"] .fx-o.o0 { background: radial-gradient(closest-side, rgba(91, 63, 181, .26), rgba(91, 63, 181, 0)); }
 :root[data-theme="dark"] .fx-o.o1 { background: radial-gradient(closest-side, rgba(18, 150, 170, .22), rgba(18, 150, 170, 0)); }
-@media (max-width: 900px) { .fx-g { opacity: .045; } :root[data-theme="dark"] .fx-g { opacity: .34; } .fx-g i:nth-child(3n) { display: none; } }
+@media (max-width: 900px) { .fx-g { opacity: .03; } :root[data-theme="dark"] .fx-g { opacity: .34; } .fx-g i:nth-child(3n) { display: none; } }
 
 .fx-board { display: flex; gap: 6px; margin: 14px 0 4px; height: 36px; perspective: 500px; }
 .fx-t { position: relative; flex: 1 1 0; min-width: 0; }
@@ -162,3 +162,4 @@
   .fx-t::before { display: none; }
   .fx-t::after { animation: none; transform: none; opacity: 1; }
 }
+:root[data-theme="dark"] .fx-t:not(.q)::before, :root[data-theme="dark"] .fx-t:not(.q)::after { background: linear-gradient(#1d3452 calc(50% - .5px), #0a1424 calc(50% - .5px) calc(50% + .5px), #223c5d calc(50% + .5px)); }
