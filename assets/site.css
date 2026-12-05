@@ -394,6 +394,7 @@ html[data-o-trhy="3"] .cat-sec[data-cat="trhy"] { order: 3; }
 .prose h3 { font-size: 1.15rem; font-weight: 700; margin: 1.4em 0 .5em; }
 .prose ul, .prose ol { padding-left: 1.3em; margin: 0 0 1.1em; }
 .prose li { margin: .35em 0; }
+.prose code { overflow-wrap: anywhere; word-break: break-word; font-size: .9em; /* long hashes and addresses must wrap on phones */ }
 .prose li::marker { color: var(--red); font-weight: 700; }
 .prose a { word-break: break-word; }
 .prose strong { font-weight: 600; }
