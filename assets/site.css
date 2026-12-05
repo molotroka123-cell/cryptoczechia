@@ -1053,3 +1053,11 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .bn-x:focus-visible { outline: 2px solid var(--blue-ink); outline-offset: 2px; }
 @media (hover: hover) and (pointer: fine) { .sm-bn-card:hover .bn-cta { text-decoration: underline; } }
 .sm-nat .sm-bn-card { padding-right: 16px; }
+
+/* two-part story: big "part 2" button at the end of part 1 (owner 05.12) */
+.next-step.next-part { margin: 34px 0 10px; padding: 20px 22px; border-left-width: 6px; background: var(--blue, #11457E); color: #fff; }
+.next-step.next-part span, .next-step.next-part i { color: #fff; opacity: .9; }
+.next-step.next-part b { font-size: 1.3rem; }
+@media (hover: hover) and (pointer: fine) { .next-step.next-part { transition: transform .16s cubic-bezier(0.23, 1, 0.32, 1); } .next-step.next-part:hover { transform: translateY(-2px); } }
+
+.editor-photo { display: block; width: 160px; height: 160px; border-radius: 50%; object-fit: cover; margin: 0 0 14px; }
