@@ -335,6 +335,7 @@ html[data-o-trhy="3"] .cat-sec[data-cat="trhy"] { order: 3; }
 .col-main > .markets { margin-bottom: 22px; }
 
 .follow p { color: var(--ink-2); font-size: .92rem; }
+.follow .sec-title + p { margin-top: 8px; }
 .follow-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 0; }
 .soon { font-size: .82rem; color: var(--ink-3); border: 1px dashed var(--line); border-radius: 8px; padding: 8px 10px; }
 .social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
@@ -367,6 +368,7 @@ html[data-o-trhy="3"] .cat-sec[data-cat="trhy"] { order: 3; }
 .crumbs a { color: var(--ink-2); }
 .crumbs [aria-current] { color: var(--ink-3); display: inline-block; max-width: 40ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }
 .post { min-width: 0; }
+.post-head { margin-bottom: 20px; /* one rhythm under the language switch for whatever follows: cover, move card, stage, TOC (collapses with their own top margin) */ }
 .post-head h1 { font-size: clamp(1.7rem, 4.4vw, 2.6rem); font-weight: 800; margin: 12px 0 12px; }
 .standfirst { font-size: 1.16rem; line-height: 1.55; color: var(--ink-2); max-width: 62ch; }
 .byline { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .86rem; color: var(--ink-3); padding: 12px 0; border-block: 1px solid var(--line); }
@@ -374,7 +376,7 @@ html[data-o-trhy="3"] .cat-sec[data-cat="trhy"] { order: 3; }
 .byline .by { color: var(--ink); font-weight: 600; }
 .langswitch { display: inline; font-size: .84rem; color: var(--ink-3); margin: 0; }
 .langswitch-list { display: inline-flex; gap: 8px; margin: 10px 0 0 6px; font-size: .84rem; }
-.langswitch-list a { display: inline-block; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }
+.langswitch-list a { display: inline-block; padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }
 .post-img { margin: 20px 0 8px; }
 .post-img img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
 .post-img figcaption { font-size: .75rem; color: var(--ink-3); margin-top: 6px; }
@@ -420,7 +422,7 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 
 /* 404 */
 .nf { padding-block: 64px; text-align: center; }
-.nf-code { font: 800 5rem/1 var(--font-head); color: var(--blue-ink); margin: 0; }
+.nf-code { font: 800 5rem/1 var(--font-head); color: var(--blue-ink); margin: 0 0 8px; }
 .nf p:last-child { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
 
 /* ---------- footer ---------- */
@@ -464,6 +466,7 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .tool-chart { width: 100%; min-height: 160px; }
 .tool-chart svg { width: 100%; height: auto; display: block; }
 .tool-note { color: var(--ink-3); font-size: .88rem; }
+.tool-result + .tool-note, .tool-form + .tool-note { margin-top: 12px; }
 .tool-result { display: grid; gap: 4px; }
 .tool-result .row { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
 .tool-result .row.total { font-weight: 800; font-size: 1.15rem; border-bottom: 0; }
@@ -831,6 +834,7 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .rg-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
 .rg-table th { position: sticky; top: 0; background: var(--surface-2); text-align: left; padding: 8px 10px; }
 .rg-table td { padding: 8px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+.rg-table td:last-child { min-width: 260px; /* the services list squeezed to 110px made 240px-tall rows on phones; the wrap scrolls sideways */ }
 .rg-table tr[hidden] { display: none; }
 
 /* rate updates: move card, coloured cells, home strip (owner 03.12) */

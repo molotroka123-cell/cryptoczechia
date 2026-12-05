@@ -127,3 +127,38 @@
   .st-bits, .st-word { transition-duration: .01s; transition-delay: 0s; transform: none !important; }
 }
 @media print { .st-tabs { display: none; } }
+
+/* ---- fx: "the rate board" (bad exchange rates guide). Navy-teal wash + 3 slow orbs + blurred currency glyphs; split-flap strip flips once.
+   Glyphs blur 3.5px, dark .34 / light .16 (like the scam stickers); colours stay in the site palette, orange is the single accent. */
+.fx-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; contain: strict;
+  background: linear-gradient(170deg, rgba(91, 63, 181, .05), rgba(15, 27, 45, .0) 40%, rgba(18, 130, 150, .05)); }
+.fx-o { position: absolute; width: min(75vw, 720px); aspect-ratio: 1; border-radius: 50%; will-change: transform; animation: fx-drift var(--t, 40s) ease-in-out infinite alternate; }
+.fx-o.o0 { left: -18%; top: -14%; --t: 42s; --x: 18vw; --y: 12vh; background: radial-gradient(closest-side, rgba(91, 63, 181, .09), rgba(91, 63, 181, 0)); }
+.fx-o.o1 { right: -22%; top: 30%; --t: 50s; --x: -16vw; --y: -10vh; background: radial-gradient(closest-side, rgba(18, 140, 160, .10), rgba(18, 140, 160, 0)); }
+.fx-o.o2 { left: 20%; bottom: -34%; --t: 36s; --x: 14vw; --y: -8vh; background: radial-gradient(closest-side, rgba(232, 89, 12, .10), rgba(232, 89, 12, 0)); }
+@keyframes fx-drift { to { transform: translate3d(var(--x), var(--y), 0); } }
+.fx-g { position: absolute; inset: -110px 0; filter: blur(3.5px); color: #1d4f66; opacity: .06; font: 800 40px/1 var(--font-head); }
+.fx-g i { position: absolute; font-style: normal; transform: rotate(var(--r)); white-space: nowrap; }
+@supports (animation-timeline: scroll()) { .fx-g { will-change: transform; animation: fx-par linear both; animation-timeline: scroll(root); } }
+@keyframes fx-par { to { transform: translate3d(0, -100px, 0); } }
+:root[data-theme="dark"] .fx-bg { background: linear-gradient(170deg, rgba(91, 63, 181, .09), rgba(15, 27, 45, 0) 38%, rgba(18, 130, 150, .20)); }
+:root[data-theme="dark"] .fx-g { color: #3f7686; opacity: .36; }
+:root[data-theme="dark"] .fx-o.o0 { background: radial-gradient(closest-side, rgba(91, 63, 181, .26), rgba(91, 63, 181, 0)); }
+:root[data-theme="dark"] .fx-o.o1 { background: radial-gradient(closest-side, rgba(18, 150, 170, .22), rgba(18, 150, 170, 0)); }
+@media (max-width: 900px) { .fx-g { opacity: .045; } :root[data-theme="dark"] .fx-g { opacity: .34; } .fx-g i:nth-child(3n) { display: none; } }
+
+.fx-board { display: flex; gap: 6px; margin: 14px 0 4px; height: 36px; perspective: 500px; }
+.fx-t { position: relative; flex: 1 1 0; min-width: 0; }
+.fx-t::before, .fx-t::after { content: attr(data-b); position: absolute; inset: 0; display: grid; place-items: center; border-radius: 6px; overflow: hidden; white-space: nowrap;
+  font: 800 clamp(.58rem, 2.4vw, .78rem)/1 var(--font-head); letter-spacing: .02em; padding: 0 2px; color: #F4F6FA; backface-visibility: hidden;
+  background: linear-gradient(#0F1B2D calc(50% - .5px), #070e1a calc(50% - .5px) calc(50% + .5px), #13233a calc(50% + .5px)); box-shadow: 0 1px 0 rgba(255, 255, 255, .06) inset; }
+.fx-t.q::before, .fx-t.q::after { color: #0F1B2D; background: linear-gradient(#E8590C calc(50% - .5px), #b7440a calc(50% - .5px) calc(50% + .5px), #f0661a calc(50% + .5px)); font-size: clamp(.8rem, 3.2vw, 1rem); }
+.fx-t::before { content: attr(data-a); opacity: .85; animation: fx-out .26s cubic-bezier(0.23, 1, 0.32, 1) both; animation-delay: calc(var(--i) * 60ms + 120ms); }
+.fx-t::after { transform: rotateX(90deg); opacity: 0; animation: fx-in .42s cubic-bezier(0.23, 1, 0.32, 1) both; animation-delay: calc(var(--i) * 60ms + 260ms); }
+@keyframes fx-out { to { transform: rotateX(-90deg); opacity: 0; } }
+@keyframes fx-in { to { transform: rotateX(0); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .fx-o, .fx-g { animation: none; }
+  .fx-t::before { display: none; }
+  .fx-t::after { animation: none; transform: none; opacity: 1; }
+}
