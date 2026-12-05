@@ -4,7 +4,7 @@
 <channel><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link>
   <atom:link href="https://cryptoczechia.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
-  <copyright>© CryptoCzechia</copyright><managingEditor>news@cryptoczechia.com (CryptoCzechia)</managingEditor>
+  <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link></image>
   <lastBuildDate>Sun, 06 Dec 2026 00:14:34 +0100</lastBuildDate>
   <item><title>Post-quantum cryptography explained: what is happening to the locks of the internet (Part 2)</title><link>https://cryptoczechia.com/articles/post-quantum-cryptography-explained-part-2/</link>
