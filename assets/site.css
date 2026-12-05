@@ -1061,3 +1061,4 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 @media (hover: hover) and (pointer: fine) { .next-step.next-part { transition: transform .16s cubic-bezier(0.23, 1, 0.32, 1); } .next-step.next-part:hover { transform: translateY(-2px); } }
 
 .editor-photo { display: block; width: 160px; height: 160px; border-radius: 50%; object-fit: cover; margin: 0 0 14px; }
+.editor-initials { display: grid; place-items: center; background: var(--blue, #11457E); color: #fff; font-size: 3rem; font-weight: 800; letter-spacing: .02em; }
