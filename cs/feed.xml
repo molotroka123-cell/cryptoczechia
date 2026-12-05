@@ -6,7 +6,19 @@
   <description>Nezávislé zprávy a průvodce o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, trhy a pražská bitcoinová scéna.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>news@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Sat, 05 Dec 2026 11:48:29 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 15:03:27 +0100</lastBuildDate>
+  <item><title>Kolik by stálo prolomení jednoho klíče bitcoinu, kdyby fáma o AI útoku platila? Odhad technického ředitele Ledgeru</title><link>https://cryptoczechia.com/cs/clanky/kolik-by-stalo-prolomeni-jednoho-klice-bitcoinu-ai-fama/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/kolik-by-stalo-prolomeni-jednoho-klice-bitcoinu-ai-fama/</guid>
+    <pubDate>Sat, 05 Dec 2026 15:03:27 +0100</pubDate><category>Bezpečnost</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-key-break-cost.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Technický ředitel Ledgeru srovnal cenu hypotetického útoku na eliptické křivky s kořistí: podle převyprávění zhruba 80krát dražší než lup. Fáma není dokázána. Co je ověřeno a co ne.</description></item>
+  <item><title>Daňové přiznání za rok 2026: termíny a typické chyby cizince v Česku</title><link>https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/</guid>
+    <pubDate>Sat, 05 Dec 2026 14:57:35 +0100</pubDate><category>Daně</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-priznani-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Kdo v Česku musí podat přiznání za příjmy roku 2026, jaké lhůty platí podle pravidla, jak vypočítat termíny roku 2027, jaká je pokuta za opožděné podání a kde se nejčastěji chybuje.</description></item>
   <item><title>50 BTC z roku 2009 v pohybu: štítek „Satoshi“ je označován za falešný. Co ukazuje blockchain</title><link>https://cryptoczechia.com/cs/clanky/50-btc-z-roku-2009-v-pohybu-satoshi-blockchain/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/50-btc-z-roku-2009-v-pohybu-satoshi-blockchain/</guid>
     <pubDate>Sat, 05 Dec 2026 11:48:29 +0100</pubDate><category>Trhy</category>
