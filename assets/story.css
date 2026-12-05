@@ -101,6 +101,19 @@
 @media (max-width: 900px) { .sc-b { opacity: .19; } .sc-b.n1, .sc-b.n4 { display: none; } .sc-b { width: 150px !important; } .sc-b img { filter: blur(3px); } }
 @media (max-width: 900px) { :root[data-theme="dark"] .sc-b { opacity: .32; } }
 
+/* ---- margin: blurred cover photo as the page backdrop (Trump Media article), same quiet feel as the scam stickers.
+   Photo blur 22px (an atmosphere, not a second portrait), light page .12 / dark page .36; navy gradient keeps text AA. */
+.mg-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; contain: strict; }
+.mg-photo { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; object-position: 50% 30%; filter: blur(22px) saturate(.85); opacity: .12; }
+.mg-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 18, 32, .05) 0%, rgba(10, 18, 32, .02) 45%, rgba(10, 18, 32, 0) 100%); }
+.mg-glow { position: absolute; left: 50%; top: 58%; width: min(70vw, 620px); aspect-ratio: 1; margin: calc(min(70vw, 620px) / -2) 0 0 calc(min(70vw, 620px) / -2); border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(247, 147, 26, .30), rgba(247, 147, 26, 0)); opacity: .5; will-change: transform; animation: mg-glow 34s ease-in-out infinite alternate; }
+@keyframes mg-glow { from { transform: translate3d(-22vw, -12vh, 0) scale(.9); opacity: .34; } to { transform: translate3d(22vw, 14vh, 0) scale(1.1); opacity: .56; } }
+:root[data-theme="dark"] .mg-photo { opacity: .36; }
+:root[data-theme="dark"] .mg-shade { background: linear-gradient(180deg, rgba(10, 18, 32, .78) 0%, rgba(10, 18, 32, .5) 40%, rgba(10, 18, 32, .12) 100%); }
+@media (max-width: 900px) { .mg-photo { filter: blur(18px) saturate(.85); opacity: .1; } :root[data-theme="dark"] .mg-photo { opacity: .32; } }
+@media (prefers-reduced-motion: reduce) { .mg-glow { animation: none; transform: translate3d(8vw, 4vh, 0); } }
+
 @media (prefers-reduced-motion: reduce) {
   .st-thief-a { animation: none; transform: translateY(18%); }
   .st-thief-b { animation: none; transform: translateY(12%); }

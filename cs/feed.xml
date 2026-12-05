@@ -6,7 +6,25 @@
   <description>Nezávislé zprávy a průvodce o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, trhy a pražská bitcoinová scéna.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>news@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Sat, 05 Dec 2026 02:17:03 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 08:00:00 +0100</lastBuildDate>
+  <item><title>Mateřská firma americké kryptoburzy získala podmíněné schválení národní trustové banky</title><link>https://cryptoczechia.com/cs/clanky/matka-americke-kryptoburzy-podminene-schvaleni-trust-banky/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/matka-americke-kryptoburzy-podminene-schvaleni-trust-banky/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:39:29 +0100</pubDate><category>Trhy</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-payward-trust-charter.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Americký regulátor OCC podmíněně schválil Payward National Trust Company. Co to znamená, co je potřeba před spuštěním a co zůstává neznámé.</description></item>
+  <item><title>Trump Media: přesuny 575,5 BTC podle trackerů a spor o kustoda</title><link>https://cryptoczechia.com/cs/clanky/trump-media-575-btc-anchorage-kustod/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/trump-media-575-btc-anchorage-kustod/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:39:29 +0100</pubDate><category>Trhy</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-trump-media-onchain-custody.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Trackery hlásí odchod 575,5 BTC z adresy Trump Media, Anchorage tvrdí, že nebyla kustodem firmy, ač je uvedena v podáních SEC. Co je potvrzeno a co ne.</description></item>
+  <item><title>Bitcoin spadl pod 42 000 dolarů: co je známo o likvidacích a proč se čísla liší</title><link>https://cryptoczechia.com/cs/clanky/bitcoin-pod-42000-likvidace-4-prosince/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/bitcoin-pod-42000-likvidace-4-prosince/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:38:09 +0100</pubDate><category>Trhy</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-btc-42k-crash.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Bitcoin 4. prosince nakrátko klesl pod 42 000 dolarů. Cenové úrovně s časy, odhady likvidací od různých trackerů a příčiny, které uvádějí média.</description></item>
   <item><title>Bitcoin za den klesl o 16,7 %: 44 497 dolarů 5. prosince</title><link>https://cryptoczechia.com/cs/clanky/kurz-bitcoinu-2026-12-05/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/kurz-bitcoinu-2026-12-05/</guid>
     <pubDate>Sat, 05 Dec 2026 02:17:03 +0100</pubDate><category>Trhy</category>

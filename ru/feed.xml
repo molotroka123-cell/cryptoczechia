@@ -6,7 +6,25 @@
   <description>Независимые новости и гиды о криптовалютах в Чехии: регулирование MiCA и ČNB, налоги на криптовалюту, безопасность, рынки и биткоин-сцена Праги.</description><language>ru</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>news@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Криптоновости Чехии</title><link>https://cryptoczechia.com/ru/</link></image>
-  <lastBuildDate>Sat, 05 Dec 2026 02:17:03 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 08:00:00 +0100</lastBuildDate>
+  <item><title>Материнская компания американской криптобиржи получила условное одобрение на национальный трастовый банк</title><link>https://cryptoczechia.com/ru/stati/roditel-kripto-birzhi-uslovnoe-odobrenie-trast-bank-ssha/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/roditel-kripto-birzhi-uslovnoe-odobrenie-trast-bank-ssha/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:39:29 +0100</pubDate><category>Рынки</category>
+    <dc:creator>Редакция CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-payward-trust-charter.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Регулятор США OCC условно одобрил Payward National Trust Company. Что это значит, что нужно для запуска и что остаётся неизвестным.</description></item>
+  <item><title>Trump Media: перемещения 575,5 BTC по данным трекеров и спор о кастодиане</title><link>https://cryptoczechia.com/ru/stati/trump-media-575-btc-anchorage-kastodian/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/trump-media-575-btc-anchorage-kastodian/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:39:29 +0100</pubDate><category>Рынки</category>
+    <dc:creator>Редакция CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-trump-media-onchain-custody.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Трекеры сообщают о переводе 575,5 BTC с адреса Trump Media, а Anchorage заявляет, что не была её кастодианом, хотя названа в документах SEC. Что подтверждено.</description></item>
+  <item><title>Биткоин упал ниже 42 000 долларов: что известно о ликвидациях и почему цифры расходятся</title><link>https://cryptoczechia.com/ru/stati/bitkoin-pod-42000-likvidacii-4-dekabrya/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/bitkoin-pod-42000-likvidacii-4-dekabrya/</guid>
+    <pubDate>Sat, 05 Dec 2026 02:38:09 +0100</pubDate><category>Рынки</category>
+    <dc:creator>Редакция CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-btc-42k-crash.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>4 декабря биткоин ненадолго опустился ниже 42 000 долларов. Уровни цены с временем, оценки ликвидаций у разных трекеров и причины падения, которые называют СМИ.</description></item>
   <item><title>Биткоин упал на 16,7 % за сутки: 44 497 долларов на 5 декабря</title><link>https://cryptoczechia.com/ru/stati/kurs-bitkoina-2026-12-05/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/kurs-bitkoina-2026-12-05/</guid>
     <pubDate>Sat, 05 Dec 2026 02:17:03 +0100</pubDate><category>Рынки</category>

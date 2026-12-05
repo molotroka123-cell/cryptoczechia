@@ -95,34 +95,79 @@
   }
 
   function taxcalc(root) {
-    var lang = root.dataset.lang, t = TXT[lang];
-    var g = function (k) { return num($(root, '[data-tx="' + k + '"]')); }, out = $(root, '[data-tx="out"]');
-    function row(label, v, cls) {
-      var d = document.createElement("div"); d.className = "row" + (cls ? " " + cls : "");
-      var a = document.createElement("span"); a.textContent = label;
-      var b = document.createElement("span"); b.textContent = fmt(lang, v, "czk");
-      d.appendChild(a); d.appendChild(b); return d;
+    var lang = root.dataset.lang, t = TXT[lang], M = root.dataset, en = lang === "en", gs = en ? "," : "\u00a0", ds = en ? "." : ",";
+    var K = ["a", "b", "c", "d"], inp = {}, val = { a: 0, b: 0, c: 0, d: 0 }, els = {}, bars = {}, empty = true, resVis = true, SK = "cc-tx";
+    K.forEach(function (k) { inp[k] = $(root, 'input[data-tx="' + k + '"]'); });
+    root.querySelectorAll("[data-v]").forEach(function (e) { els[e.dataset.v] = e; });
+    root.querySelectorAll("[data-b]").forEach(function (e) { bars[e.dataset.b] = e; });
+    var S = function (n) { return $(root, '[data-s="' + n + '"]'); }, out = $(root, '[data-tx="out"]');
+    function parse(s) {
+      var bad = /[^\d\s.,\u00a0]/.test(s), m = s.replace(/[^\d.,]/g, ""), i = en ? m.indexOf(".") : m.search(/[.,]/);
+      var ip = (i < 0 ? m : m.slice(0, i)).replace(/\D/g, "").replace(/^0+(?=\d)/, ""), dp = i < 0 ? null : m.slice(i + 1).replace(/\D/g, "").slice(0, 2);
+      return { bad: bad, n: parseFloat((ip || "0") + (dp ? "." + dp : "")), s: ip.replace(/\B(?=(\d{3})+$)/g, gs) + (dp === null ? "" : ds + dp) };
     }
+    function sig(s) { return s.replace(en ? /[^\d.]/g : /[^\d.,]/g, "").length; }
     function note(s) { var p = document.createElement("p"); p.className = "tool-note"; p.textContent = s; return p; }
+    function put(k, s) { var e = els[k]; if (e && e.textContent !== s) { e.textContent = s; e.classList.remove("tx-t"); void e.offsetWidth; e.classList.add("tx-t"); } }
+    function money(v) { return fmt(lang, v, "czk"); }
+    function warn(k, msg) {
+      var w = $(root, '[data-w="' + k + '"]'); w.textContent = msg || ""; w.hidden = !msg;
+      inp[k].setAttribute("aria-invalid", msg ? "true" : "false"); inp[k].closest(".tx-f").classList.toggle("tx-err", !!msg);
+    }
     function calc() {
-      var A = g("a"), Bv = g("b"), C = Math.min(g("c"), Bv), D = g("d");
+      var A = val.a, Bv = val.b, C = Math.min(val.c, Bv), D = val.d;
       var exT = Math.min(A, 40e6), overT = A - exT;
       var nonEmt = Bv - C, exV = nonEmt <= 100000 ? nonEmt : 0;
       var taxable = Bv - exV;
       var costShare = Bv > 0 ? D * taxable / Bv : 0;
       if (costShare > taxable) costShare = taxable;
-      var base = Math.max(0, taxable - costShare) + overT;
-      out.textContent = "";
-      out.appendChild(row(t.exempt + " — " + t.exT, exT));
-      out.appendChild(row(t.exempt + " — " + t.exV, exV));
-      out.appendChild(row(t.taxable, taxable + overT));
-      out.appendChild(row(t.base, base));
-      out.appendChild(row(t.tax + " (15 %)", Math.round(base * 0.15), "total"));
-      if (overT > 0) out.appendChild(note(t.over));
-      if (D > Bv) out.appendChild(note(t.cost));
+      var base = Math.max(0, taxable - costShare) + overT, tax = Math.round(base * 0.15);
+      empty = A + Bv <= 0;
+      var seg = { exT: exT, exV: exV, taxable: taxable + overT };
+      put("exT", money(exT)); put("exV", money(exV)); put("taxable", money(taxable + overT)); put("base", money(base));
+      put("tax", money(tax)); put("taxbig", money(tax)); put("sumtax", money(tax));
+      Object.keys(seg).forEach(function (k) { bars[k].hidden = !(seg[k] > 0); bars[k].style.flexGrow = seg[k]; });
+      S("empty").hidden = !empty; S("body").hidden = empty; S("zero").hidden = tax > 0; out.classList.toggle("tx-nil", tax === 0);
+      var me = S("meter"); me.hidden = !(nonEmt > 0);
+      put("used", M.mUsed.replace("{a}", fmt(lang, nonEmt, null, 0)).replace("{b}", fmt(lang, 100000, null, 0)));
+      bars.meter.style.width = Math.min(nonEmt / 1000, 100) + "%"; me.classList.toggle("tx-over", nonEmt > 100000); S("overlim").hidden = !(nonEmt > 100000);
+      var n = S("notes"); n.textContent = "";
+      if (overT > 0) n.appendChild(note(t.over));
+      if (D > Bv) n.appendChild(note(t.cost));
+      warn("c", val.c > Bv ? M.mEmt : "");
+      showSum();
     }
-    root.querySelectorAll("input[data-tx]").forEach(function (el) { el.addEventListener("input", calc); });
-    calc();
+    function showSum() { S("sum").hidden = empty || resVis; }
+    function save() { try { sessionStorage.setItem(SK, JSON.stringify(K.map(function (k) { return inp[k].value; }))); } catch (x) {} }
+    function set(k, s) { var p = parse(s); inp[k].value = p.s; val[k] = p.n; }
+    function fill(arr) { K.forEach(function (k, i) { set(k, String(arr[i] == null ? "" : arr[i])); }); calc(); save(); }
+    K.forEach(function (k) {
+      inp[k].addEventListener("input", function () {
+        var el = inp[k], c = sig(el.value.slice(0, el.selectionStart || 0)), p = parse(el.value), i, r = 0;
+        el.value = p.s; val[k] = p.n;
+        for (i = 0; i < p.s.length && r < c; i++) if (/[\d]/.test(p.s[i]) || p.s[i] === ds) r++;
+        try { el.setSelectionRange(i, i); } catch (x) {}
+        calc(); if (p.bad) warn(k, M.mBad); else if (k !== "c") warn(k, ""); save();
+      });
+    });
+    root.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button"), k, p; if (!b) return;
+      if (b.classList.contains("tx-q")) {
+        p = b.closest(".tx-f").querySelector(".tx-help"); p.hidden = !p.hidden; b.setAttribute("aria-expanded", String(!p.hidden));
+      } else if (b.dataset.add) { k = b.dataset.for; set(k, String(val[k] + +b.dataset.add)); calc(); save(); inp[k].focus(); }
+      else if (b.dataset.clr) { k = b.dataset.clr; set(k, ""); calc(); save(); inp[k].focus(); }
+      else if (b.dataset.act === "ex") fill(M.mEx.split(","));
+      else if (b.dataset.act === "rs") { fill([]); inp.a.focus(); }
+      else if (b.dataset.act === "cp") {
+        var tx = [document.title].concat([].map.call(root.querySelectorAll(".tx-line"), function (d) { return d.querySelector(".tx-ll").textContent + ": " + d.querySelector("b").textContent; }), [location.href.split("#")[0]]).join("\n");
+        var done = function () { var o = b.textContent; b.textContent = b.dataset.done; setTimeout(function () { b.textContent = o; }, 1600); };
+        var fb = function () { var a = document.createElement("textarea"); a.value = tx; a.style.position = "fixed"; a.style.opacity = "0"; document.body.appendChild(a); a.select(); try { document.execCommand("copy"); done(); } catch (x) {} a.remove(); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(tx).then(done, fb); else fb();
+      }
+    });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (en_) { resVis = en_[0].isIntersecting || en_[0].boundingClientRect.top < 0; showSum(); }).observe($(root, ".tx-res"));
+    var saved = null; try { saved = JSON.parse(sessionStorage.getItem(SK)); } catch (x) {}
+    fill(Array.isArray(saved) && saved.length === 4 ? saved : []);
   }
 
   function markets(root) {
