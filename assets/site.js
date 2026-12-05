@@ -547,3 +547,18 @@ window.ccCountOk = (function () {
   window.addEventListener("resize", sync);
   sync();
 })();
+
+/* Closable labelled advert card inside an article (front matter sm_ads); poker pages have their own copy in poker.js. */
+(function () {
+  "use strict";
+  var bn = document.querySelector("[data-sm-bn]");
+  if (!bn || document.body.classList.contains("pk-page")) return;
+  var closed = false;
+  try { closed = sessionStorage.getItem("cc-sm-bn") === "1"; } catch (e) { /* ignore */ }
+  if (closed) { bn.hidden = true; return; }
+  bn.querySelector(".bn-x").addEventListener("click", function () {
+    bn.classList.add("is-closed");
+    try { sessionStorage.setItem("cc-sm-bn", "1"); } catch (e) { /* ignore */ }
+    setTimeout(function () { bn.hidden = true; }, 500);
+  });
+})();
