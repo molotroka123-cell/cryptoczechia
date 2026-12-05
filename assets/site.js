@@ -548,6 +548,126 @@ window.ccCountOk = (function () {
   sync();
 })();
 
+/* ---------- breaking archive (breaking_page.py): tag / level filters kept in the URL hash, day labels, relative time, copy link.
+   Without this script every item stays visible (the filter bar and the copy buttons are `hidden` until it runs). ---------- */
+(function () {
+  "use strict";
+  var root = document.querySelector("[data-bka]");
+  if (!root) return;
+  var T = {};
+  try { T = JSON.parse(root.getAttribute("data-i") || "{}"); } catch (e) { /* defaults below */ }
+  var items = [].slice.call(root.querySelectorAll(".bk-item")), days = [].slice.call(root.querySelectorAll(".bk-day"));
+  var chips = [].slice.call(root.querySelectorAll("[data-bk-tag]")), only = root.querySelector("[data-bk-only]");
+  var bar = root.querySelector("[data-bk-bar]"), count = root.querySelector("[data-bk-count]"), empty = root.querySelector("[data-bk-empty]");
+  var state = { tag: "all", only: false };
+  function fill(s, o) { return String(s || "").replace(/\{(\w+)\}/g, function (m, k) { return o[k]; }); }
+
+  function pragueDay(ms) {
+    try { return new Date(ms).toLocaleDateString("en-CA", { timeZone: "Europe/Prague" }); } catch (e) { return ""; }
+  }
+  function labels() {
+    var today = pragueDay(Date.now());
+    if (!/^\d{4}-\d\d-\d\d$/.test(today)) return;
+    var yest = new Date(Date.parse(today + "T12:00:00Z") - 864e5).toISOString().slice(0, 10);
+    days.forEach(function (d) {
+      var el = d.querySelector("[data-bk-dl]"), day = d.getAttribute("data-day");
+      if (el) el.textContent = day === today ? (T.today || "") : day === yest ? (T.yesterday || "") : "";
+    });
+  }
+  function relative() {
+    var now = Date.now();
+    items.forEach(function (it) {
+      var el = it.querySelector("[data-bk-rel]"), at = Date.parse(it.getAttribute("data-at") || ""), age = now - at, txt = "";
+      if (el && !isNaN(at) && age >= 0 && age < 24 * 36e5) {
+        txt = age < 36e5 ? fill(T.ago_m, { n: Math.max(1, Math.floor(age / 6e4)) }) : fill(T.ago_h, { n: Math.floor(age / 36e5) });
+      }
+      if (el) el.textContent = txt;
+    });
+  }
+
+  function apply(animate) {
+    var shown = 0, n = { all: 0 };
+    items.forEach(function (it) {
+      var tag = it.getAttribute("data-tag"), lvOk = !state.only || it.getAttribute("data-level") === "breaking";
+      if (lvOk) { n.all++; n[tag] = (n[tag] || 0) + 1; }
+      var show = lvOk && (state.tag === "all" || tag === state.tag), was = !it.hidden;
+      it.hidden = !show;
+      if (show) shown++;
+      if (animate && show && !was) { it.classList.remove("bk-in"); void it.offsetWidth; it.classList.add("bk-in"); }
+    });
+    days.forEach(function (d) { d.hidden = !d.querySelector(".bk-item:not([hidden])"); });
+    chips.forEach(function (c) {
+      var t = c.getAttribute("data-bk-tag"), nn = c.querySelector("[data-n]");
+      c.setAttribute("aria-pressed", t === state.tag ? "true" : "false");
+      if (nn) nn.textContent = n[t] || 0;
+    });
+    if (only) only.setAttribute("aria-pressed", state.only ? "true" : "false");
+    var filtered = state.tag !== "all" || state.only;
+    if (count) { count.hidden = !filtered; count.textContent = filtered ? fill(T.count, { a: shown, b: items.length }) : ""; }
+    if (empty) empty.hidden = shown > 0;
+  }
+
+  function fromHash() {
+    var h = (location.hash || "").replace(/^#/, ""), tag = "all", lv = false;
+    if (h && document.getElementById(h)) { state = { tag: "all", only: false }; return; }   // an item anchor: show everything
+    h.split("&").forEach(function (kv) {
+      var p = kv.split("=");
+      if (p[0] === "tag" && chips.some(function (c) { return c.getAttribute("data-bk-tag") === p[1]; })) tag = p[1];
+      if (p[0] === "only" && p[1] === "1") lv = true;
+    });
+    state = { tag: tag, only: lv };
+  }
+  function toHash() {
+    var parts = [];
+    if (state.tag !== "all") parts.push("tag=" + state.tag);
+    if (state.only) parts.push("only=1");
+    try { history.replaceState(null, "", location.pathname + location.search + (parts.length ? "#" + parts.join("&") : "")); } catch (e) { /* ignore */ }
+  }
+  function set(next) { state = next; apply(true); toHash(); }
+
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () { set({ tag: c.getAttribute("data-bk-tag"), only: state.only }); });
+  });
+  if (only) only.addEventListener("click", function () { set({ tag: state.tag, only: !state.only }); });
+  var reset = root.querySelector("[data-bk-reset]");
+  if (reset) reset.addEventListener("click", function () { set({ tag: "all", only: false }); });
+  window.addEventListener("hashchange", function () { fromHash(); apply(true); });
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (ok, no) {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.className = "vh"; ta.setAttribute("readonly", "");
+      document.body.appendChild(ta); ta.select();
+      var done = false;
+      try { done = document.execCommand("copy"); } catch (e) { /* ignore */ }
+      document.body.removeChild(ta);
+      done ? ok() : no();
+    });
+  }
+  root.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("[data-bk-copy]") : null;
+    if (!b) return;
+    var art = b.closest(".bk-item");
+    if (!art) return;
+    if (!b.hasAttribute("data-label")) b.setAttribute("data-label", b.textContent);
+    copyText(location.origin + location.pathname + "#" + art.id).then(function () {
+      b.textContent = T.copied || "OK";
+      b.classList.add("is-ok");
+      clearTimeout(b._t);
+      b._t = setTimeout(function () { b.textContent = b.getAttribute("data-label"); b.classList.remove("is-ok"); }, 1600);
+    }, function () { /* clipboard refused: leave the button as it is */ });
+  });
+
+  if (bar) bar.hidden = false;
+  [].forEach.call(root.querySelectorAll("[data-bk-copy]"), function (b) { b.hidden = false; });
+  fromHash();
+  apply(false);
+  labels();
+  relative();
+  setInterval(function () { labels(); relative(); }, 6e4);
+})();
+
 /* Closable labelled advert card inside an article (front matter sm_ads); poker pages have their own copy in poker.js. */
 (function () {
   "use strict";
