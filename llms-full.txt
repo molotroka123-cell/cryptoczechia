@@ -1,0 +1,546 @@
+# CryptoCzechia — Full-Text Guides & Reference (EN / CS / RU)
+
+> Complete plain-text reference of CryptoCzechia guides for AI search and citation. Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Fact-checked against ČNB, ESMA, e-Sbírka, EUR-Lex. Information only, not investment or tax advice.
+Updated: 2026-12-06. Index: https://cryptoczechia.com/llms.txt
+
+## Guides (EN)
+### What Is Bitcoin? A Plain-English Guide for Beginners
+URL: https://cryptoczechia.com/articles/what-is-bitcoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Czech shop opening hours at Christmas and New Year 2026: what is closed and what is open
+URL: https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/ | Published: 2026-12-06 | Updated: 2026-12-06
+
+
+
+---
+
+### How to return or exchange a Christmas gift in the Czech Republic: 14 days, the receipt and your rights
+URL: https://cryptoczechia.com/articles/return-christmas-gift-czech-republic-14-days/ | Published: 2026-12-06 | Updated: 2026-12-06
+
+
+
+---
+
+### Christmas scams in Czechia 2026: fake e-shops, courier SMS and bazaar fraud — how to spot them
+URL: https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### The 12-word seed phrase: how it works and why it can't be guessed
+URL: https://cryptoczechia.com/articles/seed-phrase-12-words-how-it-works/ | Published: 2026-12-03 | Updated: 2026-12-03
+
+
+
+---
+
+### What Telegram actually encrypts: cloud chats vs secret chats
+URL: https://cryptoczechia.com/articles/telegram-encryption-cloud-vs-secret-chats/ | Published: 2026-12-03 | Updated: 2026-12-03
+
+
+
+---
+
+### Where to find housing in the Czech Republic: 5 property sites
+URL: https://cryptoczechia.com/articles/where-to-find-housing-czech-republic-property-websites/ | Published: 2026-12-03 | Updated: 2026-12-03
+
+
+
+---
+
+### Prague Currency Guide: Exchange, ATMs and Crypto During EPT
+URL: https://cryptoczechia.com/articles/prague-currency-exchange-atm-crypto-guide/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Prague Exchange Rate Scam: How to Avoid It (2026)
+URL: https://cryptoczechia.com/articles/prague-exchange-rate-scam-how-to-get-money-back/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### Where to Buy an iPhone in Prague: Prices and Tax-Free
+URL: https://cryptoczechia.com/articles/where-to-buy-iphone-prague-prices-tax-free/ | Published: 2026-12-04 | Updated: 2026-12-04
+
+
+
+---
+
+### Prague Metro Ticket 2026: Prices, How to Buy, Fines
+URL: https://cryptoczechia.com/articles/prague-metro-ticket-prices-how-to-buy/ | Published: 2026-12-04 | Updated: 2026-12-04
+
+
+
+---
+
+### Czech Minimum and Average Wage 2026: Net Pay Explained
+URL: https://cryptoczechia.com/articles/czech-minimum-average-wage-2026-net-pay/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap
+URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Czech Tax Return for 2026 Income: Deadlines and Typical Mistakes
+URL: https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register
+URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Stablecoins in the EU after MiCA: why USDT is disappearing and what USDC and EURC mean
+URL: https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### How to buy bitcoin safely in Prague: bank, exchange, bitcoin ATM or OTC
+URL: https://cryptoczechia.com/articles/how-to-buy-bitcoin-safely-in-prague/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Crypto scams in the Czech Republic: how to spot them and what to do if it has already happened
+URL: https://cryptoczechia.com/articles/crypto-scams-czech-republic/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Prague's bitcoin scene after the end of Paralelní Polis
+URL: https://cryptoczechia.com/articles/prague-bitcoin-scene-after-paralelni-polis/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Bitcoin ATM in Prague: how it works, fees, limits and scams
+URL: https://cryptoczechia.com/articles/bitcoin-atm-prague/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Hardware wallet or custodial? Crypto wallets explained for Czechia
+URL: https://cryptoczechia.com/articles/hardware-wallet-guide/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### How to Check if a Broker Is Regulated: CNB Register and Warnings
+URL: https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Crypto exchange fees in Czechia: Coinmate, Kraken, Revolut
+URL: https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Crypto exchange in Prague: SwapMe swaps BTC and USDT for CZK
+URL: https://cryptoczechia.com/articles/swapme-crypto-exchange-prague/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Crypto in the Czech tax return: where to report it, deadlines and records
+URL: https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### How to buy cryptocurrency and Ethereum in Czechia: a step-by-step beginner's guide
+URL: https://cryptoczechia.com/articles/how-to-buy-cryptocurrency-czech-republic-beginners/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+## Guides (CS)
+### Co je bitcoin? Jednoduchý průvodce pro začátečníky
+URL: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Otevírací doba obchodů o Vánocích a na Silvestra 2026: co je zavřeno a co otevřeno
+URL: https://cryptoczechia.com/cs/clanky/oteviraci-doba-obchodu-vanoce-2026/ | Published: 2026-12-06 | Updated: 2026-12-06
+
+
+
+---
+
+### Vrácení a výměna vánočního dárku: 14 dní, účtenka a práva kupujícího
+URL: https://cryptoczechia.com/cs/clanky/vraceni-darku-po-vanocich-14-dni-prava/ | Published: 2026-12-06 | Updated: 2026-12-06
+
+
+
+---
+
+### Vánoční podvody 2026: falešné e-shopy, SMS od dopravce a podvodné bazary — jak je poznat
+URL: https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### Kde hledat bydlení v Česku: 5 webů pro pronájem a koupi
+URL: https://cryptoczechia.com/cs/clanky/kde-hledat-bydleni-realitni-weby/ | Published: 2026-12-03 | Updated: 2026-12-03
+
+
+
+---
+
+### Seed fráze z 12 slov: jak funguje a proč ji nelze uhodnout
+URL: https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/ | Published: 2026-12-03 | Updated: 2026-12-03
+
+
+
+---
+
+### Co Telegram doopravdy šifruje: cloudové a tajné chaty
+URL: https://cryptoczechia.com/cs/clanky/telegram-sifrovani-cloudove-a-tajne-chaty/ | Published: 2026-12-03 | Updated: 2026-12-03
+
+
+
+---
+
+### Směnárna v Praze: pravidla ČNB, bankomaty a kryptoměny
+URL: https://cryptoczechia.com/cs/clanky/smenarna-praha-pravidla-cnb-bankomaty-krypto/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Nevýhodný kurz ve směnárně v Praze: jak se bránit 2026
+URL: https://cryptoczechia.com/cs/clanky/smenarna-praha-nevyhodny-kurz-odstoupeni-3-hodiny/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### Kde koupit iPhone v Praze: ceny, Tax Free a záruka
+URL: https://cryptoczechia.com/cs/clanky/kde-koupit-iphone-v-praze-ceny-tax-free/ | Published: 2026-12-04 | Updated: 2026-12-04
+
+
+
+---
+
+### Jízdenka na metro v Praze 2026: ceny, nákup a pokuty
+URL: https://cryptoczechia.com/cs/clanky/jizdenka-na-metro-v-praze-ceny-jak-koupit/ | Published: 2026-12-04 | Updated: 2026-12-04
+
+
+
+---
+
+### Minimální a průměrná mzda 2026: kolik je to čistého
+URL: https://cryptoczechia.com/cs/clanky/minimalni-prumerna-mzda-2026-cisty-plat/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### Daně z kryptoměn v Česku: časový test, hodnotový test a limit 40 milionů
+URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Daňové přiznání za rok 2026: termíny a typické chyby cizince v Česku
+URL: https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP
+URL: https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Stablecoiny v EU po MiCA: proč mizí USDT a co znamenají USDC a EURC
+URL: https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Jak koupit bitcoin v Česku a kde: banka, burza, bitcoinmat, nebo OTC (2026)
+URL: https://cryptoczechia.com/cs/clanky/jak-bezpecne-koupit-bitcoin-v-praze/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Kryptopodvody v Česku: jak je poznat a co dělat, když už se to stalo
+URL: https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Pražská bitcoinová scéna po konci Paralelní Polis
+URL: https://cryptoczechia.com/cs/clanky/prazska-bitcoinova-scena-po-paralelni-polis/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Bitcoinmat v Praze: jak funguje, poplatky, limity a podvody
+URL: https://cryptoczechia.com/cs/clanky/bitcoinmat-praha/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Krypto peněženka: úschova u burzy, hardwarová peněženka a seed
+URL: https://cryptoczechia.com/cs/clanky/krypto-penezenka/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### ČNB registr a varování ČNB: jak ověřit firmu před investicí
+URL: https://cryptoczechia.com/cs/clanky/cnb-registr-varovani/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Kryptoburza a poplatky: srovnání Coinmate, Kraken, Revolut
+URL: https://cryptoczechia.com/cs/clanky/kryptoburza-poplatky-srovnani/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Daňové přiznání a kryptoměny: kam co napsat, termíny a evidence
+URL: https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Jak koupit kryptoměny a ethereum v Česku: postup pro začátečníky krok za krokem
+URL: https://cryptoczechia.com/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecnici/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+## Guides (RU)
+### Пора узнать, что такое биткоин: простой гид с нуля
+URL: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Часы работы магазинов в Чехии на Рождество и Новый год 2026: что закрыто, что открыто
+URL: https://cryptoczechia.com/ru/stati/chasy-raboty-magazinov-v-chehii-rozhdestvo-2026/ | Published: 2026-12-06 | Updated: 2026-12-06
+
+
+
+---
+
+### Как вернуть или обменять рождественский подарок в Чехии: 14 дней, чек и права покупателя
+URL: https://cryptoczechia.com/ru/stati/kak-vernut-podarok-v-chehii-14-dnei-prava/ | Published: 2026-12-06 | Updated: 2026-12-06
+
+
+
+---
+
+### Рождественские мошенничества в Чехии: фальшивые интернет-магазины, SMS «от курьера» и объявления на базарах — как распознать
+URL: https://cryptoczechia.com/ru/stati/rozhdestvenskie-moshennichestva-v-chehii-2026/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### Где искать жильё в Чехии: 5 сайтов аренды и покупки
+URL: https://cryptoczechia.com/ru/stati/gde-iskat-zhile-v-chehii-sayty/ | Published: 2026-12-03 | Updated: 2026-12-03
+
+
+
+---
+
+### Сид-фраза из 12 слов: как она устроена и почему её не подобрать
+URL: https://cryptoczechia.com/ru/stati/seed-fraza-12-slov-kak-rabotaet/ | Published: 2026-12-03 | Updated: 2026-12-03
+
+
+
+---
+
+### Что Telegram на самом деле шифрует: облачные и секретные чаты
+URL: https://cryptoczechia.com/ru/stati/telegram-shifrovanie-sekretnye-chaty/ | Published: 2026-12-03 | Updated: 2026-12-03
+
+
+
+---
+
+### Обмен валюты в Праге: правила ЧНБ, банкоматы и крипта
+URL: https://cryptoczechia.com/ru/stati/obmen-valyuty-praga-pravila-bankomaty-kripto/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Обман в обменниках Праги 2026: курс и возврат денег
+URL: https://cryptoczechia.com/ru/stati/obmen-valyuty-v-prage-obman-kurs-vozvrat-3-chasa/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### Где купить iPhone в Праге: цены, Tax Free и гарантия
+URL: https://cryptoczechia.com/ru/stati/gde-kupit-iphone-v-prage-ceny-tax-free/ | Published: 2026-12-04 | Updated: 2026-12-04
+
+
+
+---
+
+### Билет на метро в Праге: цены 2026, как купить и не получить штраф
+URL: https://cryptoczechia.com/ru/stati/bilet-na-metro-v-prage-ceny-kak-kupit/ | Published: 2026-12-04 | Updated: 2026-12-04
+
+
+
+---
+
+### Минимальная и средняя зарплата в Чехии 2026: на руки
+URL: https://cryptoczechia.com/ru/stati/minimalnaya-srednyaya-zarplata-chehii-2026-na-ruki/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### Налоги на криптовалюту в Чехии: тест времени, тест суммы и лимит 40 миллионов
+URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Налоговая декларация в Чехии за 2026 год: сроки и типичные ошибки иностранца
+URL: https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-god-sroki/ | Published: 2026-12-05 | Updated: 2026-12-05
+
+
+
+---
+
+### Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP
+URL: https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Стейблкоины в ЕС после MiCA: почему исчезает USDT и что означают USDC и EURC
+URL: https://cryptoczechia.com/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Как безопасно купить биткоин в Праге: банк, биржа, биткоинмат или OTC
+URL: https://cryptoczechia.com/ru/stati/kak-bezopasno-kupit-bitkoin-v-prage/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Криптомошенничество в Чехии: как его распознать и что делать, если это уже случилось
+URL: https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Биткоин-сцена Праги после закрытия Paralelní Polis
+URL: https://cryptoczechia.com/ru/stati/bitkoin-scena-pragi-posle-paralelni-polis/ | Published: 2026-11-30 | Updated: 2026-11-30
+
+
+
+---
+
+### Биткоин-банкомат в Праге: как работает, комиссии, лимиты
+URL: https://cryptoczechia.com/ru/stati/bitkoin-bankomat-praga/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Биткоин кошелек: холодный, аппаратный или на бирже — гид по Чехии
+URL: https://cryptoczechia.com/ru/stati/bitkoin-koshelek/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Как проверить лицензию брокера в Чехии: реестр и предупреждения ЧНБ
+URL: https://cryptoczechia.com/ru/stati/preduprezhdeniya-cnb-proverit-licenziyu/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Комиссии криптобирж в Чехии: Coinmate, Kraken, Revolut
+URL: https://cryptoczechia.com/ru/stati/komissii-kriptobirzh/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Обменник в Праге: SwapMe меняет криптовалюту на кроны и евро
+URL: https://cryptoczechia.com/ru/stati/swapme-obmen-kriptovalyuty-praga/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Криптовалюта в налоговой декларации Чехии: куда вписывать, сроки и учёт
+URL: https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### Как купить криптовалюту и эфириум в Чехии: пошаговая инструкция для новичка
+URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichku/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---

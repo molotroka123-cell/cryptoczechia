@@ -220,6 +220,7 @@ Latest update: 6 December 2026. Authored by the CryptoCzechia editorial team.
 - [Обновление курсов](https://cryptoczechia.com/ru/obnovlenie-kursov/): короткие ежедневные обновления рынка на одной странице
 
 ## Pages
+- [Full-text AI index (llms-full.txt)](https://cryptoczechia.com/llms-full.txt): complete plain-text guides in EN, CS and RU for AI search and RAG
 - [About / O nás](https://cryptoczechia.com/about/): editorial independence, corrections policy, image credits
 - [Advertise / Reklama](https://cryptoczechia.com/advertise/): ads accepted only from licensed crypto-asset service providers
 - [Sitemap](https://cryptoczechia.com/sitemap.xml), [Google News Sitemap](https://cryptoczechia.com/sitemap-news.xml)
