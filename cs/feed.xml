@@ -6,7 +6,13 @@
   <description>Nezávislé zprávy o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, kurzy v korunách a bitcoin v Praze. Průvodce pro začátečníky.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Sun, 06 Dec 2026 15:29:42 +0100</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 16:28:24 +0100</lastBuildDate>
+  <item><title>Falešná podpora kryptoburzy: jak připravili 50 klientů o 6 milionů dolarů</title><link>https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/</guid>
+    <pubDate>Sun, 06 Dec 2026 16:28:24 +0100</pubDate><category>Bezpečnost</category>
+    <dc:creator>Redakce CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-support-impostor-scam.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>V USA obvinili 21letého muže z Bronxu z krádeže 6 milionů dolarů pod rouškou podpory kryptoburzy. Jak schéma funguje a jak se bránit v Česku.</description></item>
   <item><title>Ethereum Foundation varuje před křivkou BN254: ohrožuje SNARK systémy, ale běžný ETH a síť L1 jsou v bezpečí</title><link>https://cryptoczechia.com/cs/clanky/ethereum-foundation-varovani-krivka-bn254-bezpecnost-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/ethereum-foundation-varovani-krivka-bn254-bezpecnost-2026/</guid>
     <pubDate>Sun, 06 Dec 2026 15:29:42 +0100</pubDate><category>Bezpečnost</category>
