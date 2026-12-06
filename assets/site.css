@@ -1062,3 +1062,18 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 
 .editor-photo { display: block; width: 160px; height: 160px; border-radius: 50%; object-fit: cover; margin: 0 0 14px; }
 .editor-initials { display: grid; place-items: center; background: var(--blue, #11457E); color: #fff; font-size: 3rem; font-weight: 800; letter-spacing: .02em; }
+
+/* newsletter signup (inside .box.follow) */
+.nl { margin: 8px 0 16px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.nl-title { font: 700 1rem/1.3 var(--font-body); margin: 0 0 4px; }
+.nl p { margin: 4px 0; }
+.nl-row { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+.nl-lab { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.nl input { font: inherit; font-size: 16px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); min-width: 0; width: 100%; box-sizing: border-box; }
+.nl input:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.nl .btn { min-height: 44px; cursor: pointer; border: 0; }
+.nl-note { font-size: .78rem; color: var(--ink-3); }
+.nl-msg { font-weight: 600; font-size: .9rem; color: var(--ink); }
+.nl-msg.is-err { color: var(--down); }
+.nl.is-done .nl-row, .nl.is-done .nl-note { display: none; }
+@media (min-width: 420px) { .nl-row { flex-direction: row; } .nl .btn { flex: 0 0 auto; } }

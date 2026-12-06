@@ -8,7 +8,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="seznam-wmt" content="2KcKpnnghVr5czq7d11446AkQIWIAb0N">
 <meta name="cc-ph" content="https://eu.i.posthog.com|phc_qtrrWFPGNqmYJQaPbDuKxwFzh3nrcrKudmopJa2cWu2L">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://abacus.jasoncameron.dev https://eu.i.posthog.com https://api.coingecko.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.instagram.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://docs.google.com https://abacus.jasoncameron.dev https://eu.i.posthog.com https://api.coingecko.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.instagram.com; object-src 'none'; base-uri 'self'; form-action 'self' https://docs.google.com; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://cryptoczechia.com/satoshi-converter/">
 <link rel="alternate" hreflang="en" href="https://cryptoczechia.com/satoshi-converter/"><link rel="alternate" hreflang="cs" href="https://cryptoczechia.com/cs/satoshi-prevodnik/"><link rel="alternate" hreflang="ru" href="https://cryptoczechia.com/ru/konverter-satoshi/"><link rel="alternate" hreflang="x-default" href="https://cryptoczechia.com/satoshi-converter/">
@@ -31,7 +31,7 @@
 <link rel="alternate" type="application/rss+xml" title="CryptoCzechia (EN)" href="https://cryptoczechia.com/feed.xml">
 <link rel="preload" href="/assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=6d016356">
+<link rel="stylesheet" href="/assets/site.css?v=3e0357b8">
 <script src="/assets/theme.js?v=cec60a1d"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "NewsMediaOrganization", "@id": "https://cryptoczechia.com/#org", "name": "CryptoCzechia", "url": "https://cryptoczechia.com/", "logo": {"@type": "ImageObject", "url": "https://cryptoczechia.com/assets/logo-512.png", "width": 512, "height": 512}, "publishingPrinciples": "https://cryptoczechia.com/about/", "correctionsPolicy": "https://cryptoczechia.com/about/#opravy", "ethicsPolicy": "https://cryptoczechia.com/about/", "foundingLocation": {"@type": "Place", "name": "Praha, Česká republika"}, "legalName": "TRENDEDGE s.r.o.", "taxID": "24034339", "address": {"@type": "PostalAddress", "streetAddress": "Rybná 716/24", "postalCode": "110 00", "addressLocality": "Praha", "addressCountry": "CZ"}, "email": "info@cryptoczechia.com", "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "email": "info@cryptoczechia.com", "availableLanguage": ["cs", "en", "ru"]}, "sameAs": ["https://medium.com/@molotroka228", "https://cryptoczechia.blogspot.com/", "https://t.me/crypto_czechi"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cryptoczechia.com/"}, {"@type": "ListItem", "position": 2, "name": "Satoshi converter: sats, BTC and CZK", "item": "https://cryptoczechia.com/satoshi-converter/"}]}, {"@type": "WebPage", "name": "Satoshi converter: sats, BTC and CZK", "url": "https://cryptoczechia.com/satoshi-converter/", "inLanguage": "en"}]}</script>
 </head>
@@ -49,19 +49,26 @@
 <div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Satoshi converter: sats, BTC and CZK</span></li></ol></nav></div>
 <div class="wrap layout">
   <article class="col-main post static"><header class="post-head"><h1>Satoshi converter: sats, BTC and CZK</h1></header><div class="prose"><p>A satoshi (sat) is the smallest unit of bitcoin: one hundred-millionth of a BTC. Enter a value in any field and the other two are recalculated.</p>
-<div class="tool" data-tool="sats" data-lang="en" data-czk="965989" data-eur="39593" data-usd="42871">
+<div class="tool" data-tool="sats" data-lang="en" data-czk="970770" data-eur="39789" data-usd="43083">
 <div class="tool-form tf-2"><label>Satoshi (sats) <input type="number" inputmode="decimal" min="0" step="any" value="100000" data-st="sat"></label>
 <label>Bitcoin (BTC) <input type="number" inputmode="decimal" min="0" step="any" value="0.001" data-st="btc"></label>
 <label>Amount in <select data-st="cur"><option value="czk">CZK</option><option value="eur">EUR</option><option value="usd">USD</option></select>
-<input type="number" inputmode="decimal" min="0" step="any" value="965.99" data-st="fiat"></label></div>
-<p class="cv-out cv-small" data-st="rate">1 BTC = CZK 965,989</p>
-<p class="tool-note" data-st="status">BTC price as of 2026-12-05 23:57 UTC from our stored snapshot, refreshed from CoinGecko in your browser when available.</p></div>
+<input type="number" inputmode="decimal" min="0" step="any" value="970.77" data-st="fiat"></label></div>
+<p class="cv-out cv-small" data-st="rate">1 BTC = CZK 970,770</p>
+<p class="tool-note" data-st="status">BTC price as of 2026-12-06 00:08 UTC from our stored snapshot, refreshed from CoinGecko in your browser when available.</p></div>
 <h2>Bitcoin units</h2><ul><li>1 BTC = 100,000,000 satoshi</li><li>1 mBTC (millibitcoin) = 100,000 satoshi = 0.001 BTC</li><li>1 bit (μBTC, microbitcoin) = 100 satoshi = 0.000001 BTC</li><li>1 satoshi = 0.00000001 BTC</li></ul><p>The unit is named after Satoshi Nakamoto, the pseudonymous author of the Bitcoin white paper. Bitcoin&#x27;s ledger itself counts in satoshi; BTC is a display convention.</p>
 <h2>Why count in sats</h2><p>One bitcoin is worth far more than typical everyday amounts, so those come out as tiny fractions of a BTC. Sats make them easier to read: 0.0001 BTC is 10,000 sats. On the Lightning Network, payments are usually quoted in sats.</p>
 <p class="tool-links"><strong>Related:</strong> <a href="/bitcoin-price/">Bitcoin price</a> · <a href="/crypto-converter/">Crypto converter</a> · <a href="/bitcoin-halving/">Bitcoin halving</a> · <a href="/articles/hardware-wallet-guide/">Crypto wallets explained</a> · <a href="/articles/what-is-bitcoin/">What is bitcoin: a beginner&#x27;s guide</a></p>
 <section class="faq"><h2>FAQ</h2><h3>How many satoshi are in one bitcoin?</h3><p>100,000,000. One satoshi is 0.00000001 BTC.</p><h3>Can I buy less than one bitcoin?</h3><p>Yes. Bitcoin is divisible to eight decimal places, so you can buy any fraction, down to amounts counted in satoshi; providers set their own minimum order.</p><h3>What is the difference between sats and bits?</h3><p>A bit (microbitcoin) is one millionth of a bitcoin, which equals 100 satoshi.</p></section><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many satoshi are in one bitcoin?", "acceptedAnswer": {"@type": "Answer", "text": "100,000,000. One satoshi is 0.00000001 BTC."}}, {"@type": "Question", "name": "Can I buy less than one bitcoin?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Bitcoin is divisible to eight decimal places, so you can buy any fraction, down to amounts counted in satoshi; providers set their own minimum order."}}, {"@type": "Question", "name": "What is the difference between sats and bits?", "acceptedAnswer": {"@type": "Answer", "text": "A bit (microbitcoin) is one millionth of a bitcoin, which equals 100 satoshi."}}]}</script><nav class="tool-links tool-more" aria-label="More tools"><strong>More tools:</strong> <a href="/crypto-converter/">Crypto converter</a> · <a href="/dca-calculator/">DCA calculator</a> · <a href="/crypto-profit-calculator/">Profit calculator</a> · <a href="/bitcoin-halving/">Bitcoin halving</a> · <a href="/currency-converter/">Currency converter</a> · <a href="/bitcoin-price/">Bitcoin price</a> · <a href="/crypto-prices/">Crypto prices</a> · <a href="/crypto-tax-calculator/">Tax calculator</a> · <a href="/licensed-crypto-providers/">Licence register</a></nav><script src="/assets/tools.js?v=77bf632c" defer></script></div></article>
   <aside class="col-side"><section class="box follow" aria-labelledby="fl-en">
   <h2 id="fl-en" class="sec-title">Get new articles</h2>
+  <form class="nl" data-nl data-lang="en" data-ok="Done! Your first email arrives this evening." data-err="Something went wrong, please try again" data-bad="Enter a valid e-mail" action="#" method="post" novalidate>
+  <h3 class="nl-title">Evening newsletter</h3>
+  <p>The day&#x27;s top news on money and crypto in Czechia. Once a day, no spam, unsubscribe in one click.</p>
+  <div class="nl-row"><label class="nl-lab" for="nl-en">Your e-mail</label><input id="nl-en" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="Your e-mail"><button class="btn btn-blue" type="submit">Subscribe</button></div>
+  <p class="nl-note">By subscribing you agree to the <a href="/privacy/">privacy policy</a>.</p>
+  <p class="nl-msg" role="status" aria-live="polite" hidden></p>
+</form>
   <p>Follow new articles via RSS in your news reader (Feedly, Inoreader and others).</p>
   <p class="follow-actions"><a class="btn btn-blue" href="/feed.xml"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="6" cy="18" r="2" fill="currentColor"/></svg>RSS feed</a></p>
   <ul class="social"><li><a href="https://medium.com/@molotroka228" rel="noopener" target="_blank">Medium</a></li><li><a href="https://cryptoczechia.blogspot.com/" rel="noopener" target="_blank">Blogger</a></li></ul>
@@ -83,8 +90,8 @@
 <aside class="subpop" data-subpop hidden aria-label="New articles as soon as they are out"><div class="subpop-t"><p class="subpop-h">New articles as soon as they are out</p><p>Follow CryptoCzechia in your feed reader: one feed, no e-mail needed.</p></div><div class="subpop-b"><a class="btn btn-blue" data-subpop-yes href="/feed.xml">Subscribe</a><button type="button" class="btn subpop-no" data-subpop-no>Later</button></div></aside>
 <script src="/assets/journey.js?v=bbc3d03d" defer></script>
 <script src="/assets/behavior.js?v=2d17643b" defer></script>
-<script src="/assets/site.js?v=2b23ce20" defer></script>
+<script src="/assets/site.js?v=c8d75b79" defer></script>
 <script src="/assets/consent.js?v=56707191" defer></script>
-<script src="/assets/assist.js?v=d9181ded" data-v="en:caf86f72,cs:e5a99b73,ru:127bfef4" defer></script>
+<script src="/assets/assist.js?v=d9181ded" data-v="en:3f80a7da,cs:e9772c80,ru:cdbdb4c1" defer></script>
 </body>
 </html>

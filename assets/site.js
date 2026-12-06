@@ -682,3 +682,26 @@ window.ccCountOk = (function () {
     setTimeout(function () { bn.hidden = true; }, 500);
   });
 })();
+
+/* Newsletter signup: posts to a Google Form (no-cors, fire and forget). */
+(function () {
+  "use strict";
+  var URL = "https://docs.google.com/forms/d/e/1FAIpQLSdhx7EfEbIruUCDlZGTggPjWR1QK6fNx_qxiQTjbQpVpfizCg/formResponse";
+  [].forEach.call(document.querySelectorAll("form[data-nl]"), function (f) {
+    var inp = f.querySelector("input[type=email]"), msg = f.querySelector(".nl-msg"), btn = f.querySelector("button[type=submit]");
+    function say(t, err) { msg.textContent = t; msg.classList.toggle("is-err", !!err); msg.hidden = false; }
+    f.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var v = (inp.value || "").trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { say(f.getAttribute("data-bad"), true); inp.focus(); return; }
+      btn.disabled = true;
+      var body = new URLSearchParams({ "entry.955500892": v, "entry.1311444620": f.getAttribute("data-lang") + " " + location.pathname });
+      fetch(URL, { method: "POST", mode: "no-cors", body: body }).then(function () {
+        f.classList.add("is-done");
+        say(f.getAttribute("data-ok"), false);
+        var b = document.createElement("button");   // lets behavior.js log its "sub" event
+        b.type = "button"; b.hidden = true; b.setAttribute("data-sub", ""); f.appendChild(b); b.click(); b.remove();
+      }, function () { btn.disabled = false; say(f.getAttribute("data-err"), true); });
+    });
+  });
+})();
