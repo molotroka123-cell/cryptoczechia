@@ -867,8 +867,9 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .mv-more { margin-left: auto; color: var(--blue-ink); font-weight: 700; }
 
 /* About page: animated logo on a white card (the artwork has a white background) */
-.about-logo { margin: 0 0 22px; padding: 14px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); text-align: center; }
-.about-logo img { width: min(100%, 320px); height: auto; }
+.about-logo { margin: 0 0 22px; padding: 14px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); display: flex; justify-content: center; align-items: center; }
+.about-logo picture { display: block; width: min(100%, 320px); margin: 0 auto; }
+.about-logo img { display: block; width: 100%; height: auto; margin: 0 auto; }
 
 /* rate strip on phones: one tidy row, the arrow stays on the right (owner 04.12) */
 .mv-strip { flex-wrap: nowrap; }
