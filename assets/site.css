@@ -374,6 +374,7 @@ html[data-o-trhy="3"] .cat-sec[data-cat="trhy"] { order: 3; }
 .byline { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .86rem; color: var(--ink-3); padding: 12px 0; border-block: 1px solid var(--line); }
 .byline span { display: inline-flex; align-items: center; gap: 5px; }
 .byline .by { color: var(--ink); font-weight: 600; }
+.byline-note { font-size: .86rem; color: var(--ink-2, var(--ink-3)); margin: 8px 0 0; }
 .langswitch { display: inline; font-size: .84rem; color: var(--ink-3); margin: 0; }
 .langswitch-list { display: inline-flex; gap: 8px; margin: 10px 0 0 6px; font-size: .84rem; }
 .langswitch-list a { display: inline-block; padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }
