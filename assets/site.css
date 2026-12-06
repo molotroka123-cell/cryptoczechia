@@ -1083,3 +1083,18 @@ th { background: var(--surface-2); font-family: var(--font-head); font-size: .82
 .nl-msg.is-err { color: var(--down); }
 .nl.is-done .nl-row, .nl.is-done .nl-note { display: none; }
 @media (min-width: 420px) { .nl-row { flex-direction: row; } .nl .btn { flex: 0 0 auto; } }
+
+/* research */
+.rs-chart { margin: 0 0 1.2em; }
+.rs-chart svg { width: 100%; height: auto; display: block; }
+.rs-grid { stroke: var(--line); stroke-width: 1; }
+.rs-tx { fill: var(--ink-3); font-size: 12px; font-family: var(--font-body); }
+.rs-b { fill: var(--ink); font-weight: 600; }
+.rs-all, .rs-cz { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.rs-all { stroke: var(--blue-ink); }
+.rs-cz { stroke: var(--red-ink); }
+.rs-chart figcaption { color: var(--ink-2); font-size: .9rem; }
+.rs-key { display: inline-block; width: 18px; height: 3px; margin: 0 6px 3px 12px; vertical-align: middle; }
+.rs-k1 { background: var(--blue-ink); margin-left: 0; }
+.rs-k2 { background: var(--red-ink); }
+.rs-card { border: 1px solid var(--line); border-radius: 12px; padding: 4px 18px 8px; background: var(--surface); }
