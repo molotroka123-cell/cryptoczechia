@@ -6,7 +6,19 @@
   <description>Независимые новости и гиды о криптовалютах в Чехии: регулирование MiCA и ČNB, налоги на криптовалюту, безопасность, рынки и биткоин-сцена Праги.</description><language>ru</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Криптоновости Чехии</title><link>https://cryptoczechia.com/ru/</link></image>
-  <lastBuildDate>Mon, 07 Dec 2026 05:40:23 +0100</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 12:17:38 +0100</lastBuildDate>
+  <item><title>Мошеннические SMS в Чехии: как распознать и что делать, если вы нажали на ссылку</title><link>https://cryptoczechia.com/ru/stati/moshennicheskie-sms-v-chehii-kak-raspoznat/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/moshennicheskie-sms-v-chehii-kak-raspoznat/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:17:38 +0100</pubDate><category>Безопасность</category>
+    <dc:creator>Даниил Самсонов</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-podvodne-sms.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Как распознать мошенническое SMS за 10 секунд: отправитель, домен ссылки, спешка и просьба заплатить. Виды сообщений, чего не делают настоящие организации и куда жаловаться.</description></item>
+  <item><title>"Výpověď z nájmu: как расторгнуть аренду квартиры в Чехии, сроки и образец 2026"</title><link>https://cryptoczechia.com/ru/stati/rastorzhenie-arendy-v-chehii-vypoved-obrazec/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/rastorzhenie-arendy-v-chehii-vypoved-obrazec/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:17:38 +0100</pubDate><category>Прага</category>
+    <dc:creator>Элле Чешкова</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-vypoved-z-najmu.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Кто и когда может расторгнуть аренду квартиры в Чехии, как считается трёхмесячный срок, когда можно без срока, что с залогом, и образцы výpověď для квартиранта и хозяина.</description></item>
   <item><title>Как бесплатно проверить арендодателя и квартиру в кадастре Чехии (ČÚZK) за 2 минуты до оплаты залога</title><link>https://cryptoczechia.com/ru/stati/kak-proverit-arendodatelya-i-kvartiru-v-kadastre-chekhii-cuzk/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/kak-proverit-arendodatelya-i-kvartiru-v-kadastre-chekhii-cuzk/</guid>
     <pubDate>Mon, 07 Dec 2026 05:40:23 +0100</pubDate><category>Прага</category>
@@ -277,12 +289,6 @@
     <dc:creator>Редакция CryptoCzechia</dc:creator>
     <media:content url="https://cryptoczechia.com/og/ru-binance-notice.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>После октябрьского взлома на 6,3 млрд долларов Бинанс разослала судебный приказ на 23 444 биткоин-адреса. Что он требует и сколько уже заморожено.</description></item>
-  <item><title>Обменник в Праге: SwapMe меняет криптовалюту на кроны и евро</title><link>https://cryptoczechia.com/ru/stati/swapme-obmen-kriptovalyuty-praga/</link>
-    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/swapme-obmen-kriptovalyuty-praga/</guid>
-    <pubDate>Wed, 02 Dec 2026 15:21:11 +0100</pubDate><category>Прага</category>
-    <dc:creator>Константин Буньковский</dc:creator>
-    <media:content url="https://cryptoczechia.com/og/ru-swapme.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>Реклама. Криптообменник SwapMe в Праге: как продать биткоин и USDT за кроны, евро и доллары, как купить криптовалюту за наличные и что подготовить.</description></item>
   <item><title>Криптовалюта в налоговой декларации Чехии: куда вписывать, сроки и учёт</title><link>https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/</guid>
     <pubDate>Wed, 02 Dec 2026 01:49:34 +0100</pubDate><category>Налоги</category>

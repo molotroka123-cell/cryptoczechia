@@ -11,6 +11,20 @@ URL: https://cryptoczechia.com/articles/what-is-bitcoin/ | Published: 2026-12-02
 
 ---
 
+### "Ending a lease in Czechia (výpověď z nájmu): notice periods, rules and a template for 2026"
+URL: https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-template/ | Published: 2026-12-07 | Updated: 2026-12-07
+
+
+
+---
+
+### Scam SMS in Czechia: how to spot them and what to do if you clicked
+URL: https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/ | Published: 2026-12-07 | Updated: 2026-12-07
+
+
+
+---
+
 ### Czech shop opening hours at Christmas and New Year 2026: what is closed and what is open
 URL: https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/ | Published: 2026-12-06 | Updated: 2026-12-06
 
@@ -165,13 +179,6 @@ URL: https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/ | P
 
 ---
 
-### Crypto exchange in Prague: SwapMe swaps BTC and USDT for CZK
-URL: https://cryptoczechia.com/articles/swapme-crypto-exchange-prague/ | Published: 2026-12-02 | Updated: 2026-12-02
-
-
-
----
-
 ### Crypto in the Czech tax return: where to report it, deadlines and records
 URL: https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/ | Published: 2026-12-02 | Updated: 2026-12-02
 
@@ -189,6 +196,20 @@ URL: https://cryptoczechia.com/articles/how-to-buy-cryptocurrency-czech-republic
 ## Guides (CS)
 ### Co je bitcoin? Jednoduchý průvodce pro začátečníky
 URL: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Podvodné SMS: jak je poznat a co dělat, když kliknete
+URL: https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/ | Published: 2026-12-07 | Updated: 2026-12-07
+
+
+
+---
+
+### "Výpověď z nájmu: vzor, lhůty a pravidla 2026"
+URL: https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/ | Published: 2026-12-07 | Updated: 2026-12-07
 
 
 
@@ -370,6 +391,20 @@ URL: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/ | Published: 2026-12
 
 ---
 
+### Мошеннические SMS в Чехии: как распознать и что делать, если вы нажали на ссылку
+URL: https://cryptoczechia.com/ru/stati/moshennicheskie-sms-v-chehii-kak-raspoznat/ | Published: 2026-12-07 | Updated: 2026-12-07
+
+
+
+---
+
+### "Výpověď z nájmu: как расторгнуть аренду квартиры в Чехии, сроки и образец 2026"
+URL: https://cryptoczechia.com/ru/stati/rastorzhenie-arendy-v-chehii-vypoved-obrazec/ | Published: 2026-12-07 | Updated: 2026-12-07
+
+
+
+---
+
 ### Часы работы магазинов в Чехии на Рождество и Новый год 2026: что закрыто, что открыто
 URL: https://cryptoczechia.com/ru/stati/chasy-raboty-magazinov-v-chehii-rozhdestvo-2026/ | Published: 2026-12-06 | Updated: 2026-12-06
 
@@ -519,13 +554,6 @@ URL: https://cryptoczechia.com/ru/stati/preduprezhdeniya-cnb-proverit-licenziyu/
 
 ### Комиссии криптобирж в Чехии: Coinmate, Kraken, Revolut
 URL: https://cryptoczechia.com/ru/stati/komissii-kriptobirzh/ | Published: 2026-12-02 | Updated: 2026-12-02
-
-
-
----
-
-### Обменник в Праге: SwapMe меняет криптовалюту на кроны и евро
-URL: https://cryptoczechia.com/ru/stati/swapme-obmen-kriptovalyuty-praga/ | Published: 2026-12-02 | Updated: 2026-12-02
 
 
 
