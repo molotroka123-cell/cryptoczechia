@@ -11,6 +11,13 @@ URL: https://cryptoczechia.com/articles/what-is-bitcoin/ | Published: 2026-12-02
 
 ---
 
+### What Changes in Czechia on 1 January 2027: 11 Money Changes
+URL: https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/ | Published: 2026-12-07 | Updated: 2026-12-07
+
+
+
+---
+
 ### "Ending a lease in Czechia (výpověď z nájmu): notice periods, rules and a template for 2026"
 URL: https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-template/ | Published: 2026-12-07 | Updated: 2026-12-08
 
@@ -208,6 +215,13 @@ URL: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/ | Published: 2026-12-02 
 
 ---
 
+### Co se mění od 1. ledna 2027: 11 změn pro vaši peněženku
+URL: https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/ | Published: 2026-12-07 | Updated: 2026-12-07
+
+
+
+---
+
 ### Podvodné SMS: jak je poznat a co dělat, když kliknete
 URL: https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/ | Published: 2026-12-07 | Updated: 2026-12-07
 
@@ -400,6 +414,13 @@ URL: https://cryptoczechia.com/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecn
 ## Guides (RU)
 ### Пора узнать, что такое биткоин: простой гид с нуля
 URL: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Что меняется в Чехии с 1 января 2027: 11 изменений для кошелька
+URL: https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/ | Published: 2026-12-07 | Updated: 2026-12-07
 
 
 
