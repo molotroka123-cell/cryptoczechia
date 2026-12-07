@@ -11,6 +11,13 @@ URL: https://cryptoczechia.com/articles/what-is-bitcoin/ | Published: 2026-12-02
 
 ---
 
+### Tax Return or Annual Settlement: What a Czech Employee Does for 2026
+URL: https://cryptoczechia.com/articles/czech-employee-tax-return-or-annual-settlement-2026/ | Published: 2026-12-08 | Updated: 2026-12-08
+
+
+
+---
+
 ### "Prague Student Savings Guide 2026: 22 Legal Ways to Pay Less"
 URL: https://cryptoczechia.com/articles/prague-student-money-saving-guide-2026/ | Published: 2026-12-07 | Updated: 2026-12-07
 
@@ -131,14 +138,14 @@ URL: https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigne
 ---
 
 ### How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register
-URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Published: 2026-11-30 | Updated: 2026-12-08
 
 
 
 ---
 
 ### Stablecoins in the EU after MiCA: why USDT is disappearing and what USDC and EURC mean
-URL: https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-12-08
 
 
 
@@ -187,7 +194,7 @@ URL: https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/ | P
 ---
 
 ### Crypto exchange fees in Czechia: Coinmate, Kraken, Revolut
-URL: https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/ | Published: 2026-12-02 | Updated: 2026-12-02
+URL: https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/ | Published: 2026-12-02 | Updated: 2026-12-08
 
 
 
@@ -217,6 +224,13 @@ URL: https://cryptoczechia.com/articles/how-to-buy-cryptocurrency-czech-republic
 ## Guides (CS)
 ### Co je bitcoin? Jednoduchý průvodce pro začátečníky
 URL: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Daňové přiznání, nebo roční zúčtování: co má udělat zaměstnanec za rok 2026
+URL: https://cryptoczechia.com/cs/clanky/danove-priznani-nebo-rocni-zuctovani-zamestnanec-2026/ | Published: 2026-12-08 | Updated: 2026-12-08
 
 
 
@@ -342,14 +356,14 @@ URL: https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/ | 
 ---
 
 ### Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP
-URL: https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/ | Published: 2026-11-30 | Updated: 2026-12-08
 
 
 
 ---
 
 ### Stablecoiny v EU po MiCA: proč mizí USDT a co znamenají USDC a EURC
-URL: https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-12-08
 
 
 
@@ -398,7 +412,7 @@ URL: https://cryptoczechia.com/cs/clanky/cnb-registr-varovani/ | Published: 2026
 ---
 
 ### Kryptoburza a poplatky: srovnání Coinmate, Kraken, Revolut
-URL: https://cryptoczechia.com/cs/clanky/kryptoburza-poplatky-srovnani/ | Published: 2026-12-02 | Updated: 2026-12-02
+URL: https://cryptoczechia.com/cs/clanky/kryptoburza-poplatky-srovnani/ | Published: 2026-12-02 | Updated: 2026-12-08
 
 
 
@@ -428,6 +442,13 @@ URL: https://cryptoczechia.com/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecn
 ## Guides (RU)
 ### Пора узнать, что такое биткоин: простой гид с нуля
 URL: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Декларация или годовой пересчёт у работодателя: что делать работнику в Чехии за 2026 год
+URL: https://cryptoczechia.com/ru/stati/deklaraciya-ili-godovoi-pereschet-u-rabotodatelya-chehiya-2026/ | Published: 2026-12-08 | Updated: 2026-12-08
 
 
 
@@ -553,14 +574,14 @@ URL: https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-g
 ---
 
 ### Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP
-URL: https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/ | Published: 2026-11-30 | Updated: 2026-12-08
 
 
 
 ---
 
 ### Стейблкоины в ЕС после MiCA: почему исчезает USDT и что означают USDC и EURC
-URL: https://cryptoczechia.com/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-12-08
 
 
 
@@ -609,7 +630,7 @@ URL: https://cryptoczechia.com/ru/stati/preduprezhdeniya-cnb-proverit-licenziyu/
 ---
 
 ### Комиссии криптобирж в Чехии: Coinmate, Kraken, Revolut
-URL: https://cryptoczechia.com/ru/stati/komissii-kriptobirzh/ | Published: 2026-12-02 | Updated: 2026-12-02
+URL: https://cryptoczechia.com/ru/stati/komissii-kriptobirzh/ | Published: 2026-12-02 | Updated: 2026-12-08
 
 
 
