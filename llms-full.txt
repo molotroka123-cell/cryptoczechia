@@ -11,6 +11,13 @@ URL: https://cryptoczechia.com/articles/what-is-bitcoin/ | Published: 2026-12-02
 
 ---
 
+### Bank account frozen in Czechia over sanctions: what the Constitutional Court decided
+URL: https://cryptoczechia.com/articles/bank-account-frozen-czechia-sanctions-what-to-do/ | Published: 2026-12-08 | Updated: 2026-12-08
+
+
+
+---
+
 ### MiCA licence in the Czech Republic: how to get a CASP licence from the ČNB
 URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Published: 2026-12-08 | Updated: 2026-12-08
 
@@ -243,6 +250,13 @@ URL: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/ | Published: 2026-12-02 
 
 ---
 
+### Zmrazený účet kvůli sankcím: co rozhodl Ústavní soud a co dělat
+URL: https://cryptoczechia.com/cs/clanky/zmrazeny-ucet-sankce-ustavni-soud-co-delat/ | Published: 2026-12-08 | Updated: 2026-12-08
+
+
+
+---
+
 ### Licence MiCA v Česku: jak získat povolení CASP od ČNB
 URL: https://cryptoczechia.com/cs/clanky/licence-casp-mica-cesko-jak-ziskat/ | Published: 2026-12-08 | Updated: 2026-12-08
 
@@ -470,6 +484,13 @@ URL: https://cryptoczechia.com/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecn
 ## Guides (RU)
 ### Пора узнать, что такое биткоин: простой гид с нуля
 URL: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Заморозили счёт в Чехии из-за санкций: что решил Конституционный суд и что делать
+URL: https://cryptoczechia.com/ru/stati/zamorozili-schet-v-chehii-sankcii-chto-delat/ | Published: 2026-12-08 | Updated: 2026-12-08
 
 
 

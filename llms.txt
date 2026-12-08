@@ -7,6 +7,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 ## Tools (English)
 - [Licensed crypto providers in the Czech Republic](https://cryptoczechia.com/licensed-crypto-providers/): Which crypto exchanges and services hold a MiCA licence in Czechia: firms authorised in the Czech Republic and EU firms passported here. Search the ESMA register data.
 - [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/): Estimate Czech income tax on crypto sales: the 3-year time test, the CZK 100,000 annual limit, e-money tokens and deductible costs. Orientation only.
+- [3-year time test calculator for crypto in Czechia](https://cryptoczechia.com/crypto-time-test-calculator/): Enter the date you bought crypto and see the first day a sale is exempt under the Czech 3-year time test, the days left and the CZK 100,000 test.
 - [Crypto prices today in Czech crowns](https://cryptoczechia.com/crypto-prices/): Live prices of the top 20 cryptocurrencies in Czech crowns: bitcoin, ether, XRP, solana and more, with 24-hour change and market cap. Data: CoinGecko.
 - [Bitcoin price today in CZK and EUR](https://cryptoczechia.com/bitcoin-price/): Live bitcoin price in Czech crowns and euros, 24-hour change, 30-day chart and a BTC to CZK/EUR converter. Data: CoinGecko.
 - [Crypto converter to CZK, EUR and USD](https://cryptoczechia.com/crypto-converter/): Convert bitcoin, ether and the 20 largest cryptocurrencies to Czech crowns, euros or dollars and back. Live CoinGecko rates, works both ways.
@@ -16,6 +17,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Guides (English)
 ### Regulation
+- [Bank account frozen in Czechia over sanctions: what the Constitutional Court decided](https://cryptoczechia.com/articles/bank-account-frozen-czechia-sanctions-what-to-do/): Frozen bank account sanctions Czech Republic: the Constitutional Court rejected a Russian enterprise's complaint (III. ÚS 2941/26). How freezing works and what to do if your bank asks for documents.
 - [MiCA licence in the Czech Republic: how to get a CASP licence from the ČNB](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/): MiCA licence in the Czech Republic: who needs a CASP licence, minimum capital of EUR 50,000 to 150,000, ČNB timeline, application contents and EU passporting.
 - [Deposit Insurance in Czechia: EUR 100,000, the Payout Deadline and What to Do if a Bank Fails](https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/): How deposit insurance works in Czechia: a EUR 100,000 limit per client per bank, payouts starting within 7 working days, joint accounts, what is not insured and how to collect your money.
 - [How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/): MiCA licence in the Czech Republic: how to check a crypto licence in the ČNB CASP lists (JERRS) and ESMA register. Required since 1 July 2026.
@@ -94,6 +96,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 ## Nástroje (čeština)
 - [Licencované kryptoslužby v Česku](https://cryptoczechia.com/cs/licencovane-kryptosluzby/): Které kryptoburzy a služby mají licenci podle MiCA v Česku: firmy s povolením v ČR a firmy z EU s evropským pasem. Vyhledávání v datech registru ESMA.
 - [Kalkulačka daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/): Orientační výpočet daně z prodeje kryptoměn v Česku: časový test 3 roky, limit 100 000 Kč, e-money tokeny a výdaje. Pouze orientačně.
+- [Kalkulačka tříletého časového testu kryptoměn](https://cryptoczechia.com/cs/kalkulacka-casoveho-testu/): Zadejte datum nákupu kryptoměny a zjistěte, od kterého dne je prodej osvobozen časovým testem (déle než 3 roky), kolik dní zbývá a zda se vejdete do 100 000 Kč.
 - [Kryptoměny aktuálně: kurzy v korunách](https://cryptoczechia.com/cs/kurzy-kryptomen/): Aktuální kurzy 20 největších kryptoměn v korunách: bitcoin, ether, XRP, solana a další, změna za 24 hodin a tržní kapitalizace. Data: CoinGecko.
 - [Kurz bitcoinu dnes v korunách a eurech](https://cryptoczechia.com/cs/cena-bitcoinu/): Aktuální cena bitcoinu v korunách a eurech, změna za 24 hodin, graf za 30 dní a převodník BTC na Kč/EUR. Data: CoinGecko.
 - [Převodník kryptoměn na koruny, eura a dolary](https://cryptoczechia.com/cs/prevodnik-kryptomen/): Převeďte bitcoin, ether a další z 20 největších kryptoměn na koruny, eura nebo dolary i zpět. Aktuální kurzy z CoinGecko, převod oběma směry.
@@ -103,6 +106,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Průvodci (čeština)
 ### Regulace
+- [Zmrazený účet kvůli sankcím: co rozhodl Ústavní soud a co dělat](https://cryptoczechia.com/cs/clanky/zmrazeny-ucet-sankce-ustavni-soud-co-delat/): Zmrazený účet sankce: Ústavní soud odmítl stížnost ruského podniku (III. ÚS 2941/26). Jak zmrazení funguje, role FAÚ, výjimky a co dělat, když banka žádá doklady.
 - [Licence MiCA v Česku: jak získat povolení CASP od ČNB](https://cryptoczechia.com/cs/clanky/licence-casp-mica-cesko-jak-ziskat/): Licence MiCA v Česku: kdo potřebuje povolení CASP, minimální kapitál 50 000 až 150 000 EUR, lhůty ČNB, obsah žádosti a pasportizace v rámci EU.
 - [Pojištění vkladů v Česku: 100 000 eur, lhůta výplaty a co dělat, když banka zkrachuje](https://cryptoczechia.com/cs/clanky/pojisteni-vkladu-v-cesku-100-000-eur-co-kdyz-banka-zkrachuje/): Jak funguje pojištění vkladů v Česku: limit 100 000 EUR na klienta v jedné bance, 7 pracovních dnů do zahájení výplat, společné účty, co pojištěno není a jak získat peníze.
 - [Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/): MiCA licence v Česku: jak ověřit licenci kryptoslužby v seznamech CASP ČNB (JERRS) a v registru ESMA. Povinná od 1. července 2026.
@@ -181,6 +185,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 ## Инструменты (русский)
 - [Лицензированные криптосервисы в Чехии](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/): У каких криптобирж и сервисов есть лицензия MiCA в Чехии: компании с разрешением в ЧР и компании ЕС по европейскому паспорту. Поиск по данным реестра ESMA.
 - [Калькулятор налога на криптовалюту в Чехии](https://cryptoczechia.com/ru/kalkulyator-naloga-na-kriptovalyutu/): Ориентировочный расчёт налога с продажи криптовалюты в Чехии: правило 3 лет, лимит 100 000 крон, e-money токены и расходы. Только для ориентира.
+- [Калькулятор трёхлетнего теста для криптовалюты в Чехии](https://cryptoczechia.com/ru/kalkulyator-trekhletnego-testa/): Введите дату покупки криптовалюты и узнайте, с какого дня продажа освобождена от налога по чешскому правилу 3 лет, сколько дней осталось и вписываетесь ли вы в 100 000 крон.
 - [Курсы криптовалют в чешских кронах](https://cryptoczechia.com/ru/kursy-kriptovalyut/): Актуальные курсы 20 крупнейших криптовалют в чешских кронах: биткоин, эфир, XRP, солана и другие, изменение за 24 часа и капитализация. Данные: CoinGecko.
 - [Курс биткоина сегодня в кронах и евро](https://cryptoczechia.com/ru/kurs-bitkoina/): Актуальный курс биткоина в чешских кронах и евро, изменение за 24 часа, график за 30 дней и конвертер BTC в кроны/евро. Данные: CoinGecko.
 - [Конвертер криптовалют в кроны, евро и доллары](https://cryptoczechia.com/ru/konverter-kriptovalyut/): Переведите биткоин, эфир и другие монеты из топ-20 в чешские кроны, евро или доллары и обратно. Актуальные курсы CoinGecko, пересчёт в обе стороны.
@@ -190,6 +195,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Гиды (русский)
 ### Регулирование
+- [Заморозили счёт в Чехии из-за санкций: что решил Конституционный суд и что делать](https://cryptoczechia.com/ru/stati/zamorozili-schet-v-chehii-sankcii-chto-delat/): Заморозили счёт санкции Чехия: Конституционный суд отклонил жалобу российского предприятия (III. ÚS 2941/26). Как работает заморозка и что делать, если банк просит документы.
 - [Лицензия MiCA в Чехии: как компании получить разрешение CASP в ЧНБ](https://cryptoczechia.com/ru/stati/licenziya-casp-mica-chehiya-kak-poluchit/): Лицензия MiCA в Чехии: кому нужно разрешение CASP, минимальный капитал от 50 000 до 150 000 евро, сроки ЧНБ, состав заявки и паспортизация в ЕС.
 - [Страхование вкладов в Чехии: 100 000 евро, срок выплаты и что делать, если банк обанкротился](https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-evro-chto-esli-bank-obankrotitsya/): Как работает страхование вкладов в Чехии: лимит 100 000 EUR на клиента в одном банке, 7 рабочих дней до начала выплат, совместные счета, что не застраховано и как получить деньги.
 - [Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/): Лицензия MiCA в Чехии: как проверить лицензию криптосервиса в списках CASP банка ČNB (JERRS) и в реестре ESMA. Обязательна с 1 июля 2026 года.
