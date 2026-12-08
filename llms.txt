@@ -16,6 +16,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Guides (English)
 ### Regulation
+- [Deposit Insurance in Czechia: EUR 100,000, the Payout Deadline and What to Do if a Bank Fails](https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/): How deposit insurance works in Czechia: a EUR 100,000 limit per client per bank, payouts starting within 7 working days, joint accounts, what is not insured and how to collect your money.
 - [How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/): MiCA licence in the Czech Republic: how to check a crypto licence in the ČNB CASP lists (JERRS) and ESMA register. Required since 1 July 2026.
 ### Tax
 - [Tax Return or Annual Settlement: What a Czech Employee Does for 2026](https://cryptoczechia.com/articles/czech-employee-tax-return-or-annual-settlement-2026/): When an employee in Czechia does not have to file a tax return for 2026, how to ask the employer for the annual settlement by 15 February 2027, and the cases where a return is unavoidable.
@@ -101,6 +102,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Průvodci (čeština)
 ### Regulace
+- [Pojištění vkladů v Česku: 100 000 eur, lhůta výplaty a co dělat, když banka zkrachuje](https://cryptoczechia.com/cs/clanky/pojisteni-vkladu-v-cesku-100-000-eur-co-kdyz-banka-zkrachuje/): Jak funguje pojištění vkladů v Česku: limit 100 000 EUR na klienta v jedné bance, 7 pracovních dnů do zahájení výplat, společné účty, co pojištěno není a jak získat peníze.
 - [Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/): MiCA licence v Česku: jak ověřit licenci kryptoslužby v seznamech CASP ČNB (JERRS) a v registru ESMA. Povinná od 1. července 2026.
 ### Daně
 - [Daňové přiznání, nebo roční zúčtování: co má udělat zaměstnanec za rok 2026](https://cryptoczechia.com/cs/clanky/danove-priznani-nebo-rocni-zuctovani-zamestnanec-2026/): Kdy zaměstnanec za rok 2026 nemusí podávat daňové přiznání, jak požádat zaměstnavatele o roční zúčtování záloh do 15. února 2027 a v jakých případech se bez přiznání neobejdete.
@@ -186,6 +188,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Гиды (русский)
 ### Регулирование
+- [Страхование вкладов в Чехии: 100 000 евро, срок выплаты и что делать, если банк обанкротился](https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-evro-chto-esli-bank-obankrotitsya/): Как работает страхование вкладов в Чехии: лимит 100 000 EUR на клиента в одном банке, 7 рабочих дней до начала выплат, совместные счета, что не застраховано и как получить деньги.
 - [Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/): Лицензия MiCA в Чехии: как проверить лицензию криптосервиса в списках CASP банка ČNB (JERRS) и в реестре ESMA. Обязательна с 1 июля 2026 года.
 ### Налоги
 - [Декларация или годовой пересчёт у работодателя: что делать работнику в Чехии за 2026 год](https://cryptoczechia.com/ru/stati/deklaraciya-ili-godovoi-pereschet-u-rabotodatelya-chehiya-2026/): Когда работнику в Чехии не нужно подавать декларацию за 2026 год, как попросить годовой пересчёт налога у работодателя до 15 февраля 2027 и в каких случаях без декларации не обойтись.
