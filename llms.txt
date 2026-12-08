@@ -16,6 +16,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Guides (English)
 ### Regulation
+- [MiCA licence in the Czech Republic: how to get a CASP licence from the ČNB](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/): MiCA licence in the Czech Republic: who needs a CASP licence, minimum capital of EUR 50,000 to 150,000, ČNB timeline, application contents and EU passporting.
 - [Deposit Insurance in Czechia: EUR 100,000, the Payout Deadline and What to Do if a Bank Fails](https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/): How deposit insurance works in Czechia: a EUR 100,000 limit per client per bank, payouts starting within 7 working days, joint accounts, what is not insured and how to collect your money.
 - [How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/): MiCA licence in the Czech Republic: how to check a crypto licence in the ČNB CASP lists (JERRS) and ESMA register. Required since 1 July 2026.
 ### Tax
@@ -102,6 +103,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Průvodci (čeština)
 ### Regulace
+- [Licence MiCA v Česku: jak získat povolení CASP od ČNB](https://cryptoczechia.com/cs/clanky/licence-casp-mica-cesko-jak-ziskat/): Licence MiCA v Česku: kdo potřebuje povolení CASP, minimální kapitál 50 000 až 150 000 EUR, lhůty ČNB, obsah žádosti a pasportizace v rámci EU.
 - [Pojištění vkladů v Česku: 100 000 eur, lhůta výplaty a co dělat, když banka zkrachuje](https://cryptoczechia.com/cs/clanky/pojisteni-vkladu-v-cesku-100-000-eur-co-kdyz-banka-zkrachuje/): Jak funguje pojištění vkladů v Česku: limit 100 000 EUR na klienta v jedné bance, 7 pracovních dnů do zahájení výplat, společné účty, co pojištěno není a jak získat peníze.
 - [Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/): MiCA licence v Česku: jak ověřit licenci kryptoslužby v seznamech CASP ČNB (JERRS) a v registru ESMA. Povinná od 1. července 2026.
 ### Daně
@@ -188,6 +190,7 @@ Latest update: 8 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Гиды (русский)
 ### Регулирование
+- [Лицензия MiCA в Чехии: как компании получить разрешение CASP в ЧНБ](https://cryptoczechia.com/ru/stati/licenziya-casp-mica-chehiya-kak-poluchit/): Лицензия MiCA в Чехии: кому нужно разрешение CASP, минимальный капитал от 50 000 до 150 000 евро, сроки ЧНБ, состав заявки и паспортизация в ЕС.
 - [Страхование вкладов в Чехии: 100 000 евро, срок выплаты и что делать, если банк обанкротился](https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-evro-chto-esli-bank-obankrotitsya/): Как работает страхование вкладов в Чехии: лимит 100 000 EUR на клиента в одном банке, 7 рабочих дней до начала выплат, совместные счета, что не застраховано и как получить деньги.
 - [Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/): Лицензия MiCA в Чехии: как проверить лицензию криптосервиса в списках CASP банка ČNB (JERRS) и в реестре ESMA. Обязательна с 1 июля 2026 года.
 ### Налоги

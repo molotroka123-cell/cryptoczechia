@@ -11,6 +11,13 @@ URL: https://cryptoczechia.com/articles/what-is-bitcoin/ | Published: 2026-12-02
 
 ---
 
+### MiCA licence in the Czech Republic: how to get a CASP licence from the ČNB
+URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Published: 2026-12-08 | Updated: 2026-12-08
+
+
+
+---
+
 ### Deposit Insurance in Czechia: EUR 100,000, the Payout Deadline and What to Do if a Bank Fails
 URL: https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/ | Published: 2026-12-08 | Updated: 2026-12-08
 
@@ -236,6 +243,13 @@ URL: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/ | Published: 2026-12-02 
 
 ---
 
+### Licence MiCA v Česku: jak získat povolení CASP od ČNB
+URL: https://cryptoczechia.com/cs/clanky/licence-casp-mica-cesko-jak-ziskat/ | Published: 2026-12-08 | Updated: 2026-12-08
+
+
+
+---
+
 ### Pojištění vkladů v Česku: 100 000 eur, lhůta výplaty a co dělat, když banka zkrachuje
 URL: https://cryptoczechia.com/cs/clanky/pojisteni-vkladu-v-cesku-100-000-eur-co-kdyz-banka-zkrachuje/ | Published: 2026-12-08 | Updated: 2026-12-08
 
@@ -456,6 +470,13 @@ URL: https://cryptoczechia.com/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecn
 ## Guides (RU)
 ### Пора узнать, что такое биткоин: простой гид с нуля
 URL: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Лицензия MiCA в Чехии: как компании получить разрешение CASP в ЧНБ
+URL: https://cryptoczechia.com/ru/stati/licenziya-casp-mica-chehiya-kak-poluchit/ | Published: 2026-12-08 | Updated: 2026-12-08
 
 
 
