@@ -6,7 +6,43 @@
   <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link></image>
-  <lastBuildDate>Tue, 08 Dec 2026 17:17:07 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 00:25:44 +0100</lastBuildDate>
+  <item><title>Tokyo, London and New York trading sessions in Bitcoin (2026): how global liquidity windows shape intraday volatility</title><link>https://cryptoczechia.com/articles/bitcoin-tokyo-london-new-york-sessions-liquidity-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/bitcoin-tokyo-london-new-york-sessions-liquidity-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Markets</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-btc-sessions-liquidity-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>How Bitcoin's 24/7 market still follows Tokyo, London and New York liquidity windows in 2026: Prague CET hours, US equity open overlap, spot ETF settlement and weekend depth drops.</description></item>
+  <item><title>Czech crypto tax audit checklist (2026): exact documents Finanční správa asks for to prove the 3-year test, 100,000 CZK limit and FIFO cost basis</title><link>https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Tax</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-crypto-tax-audit-cz-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Exact documents Czech Finanční správa requests in a 2026 crypto tax audit: 3-year time test, CZK 100,000 exemption, FIFO cost basis, SEPA bank trail and 3–10 year retention.</description></item>
+  <item><title>Czech apartment utilities settlement (vyúčtování) in 2026: April 30 deadline, July 31 refunds and the CZK 50/day penalty</title><link>https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Prague</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-cz-utility-bills-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Complete 2026 guide to Czech apartment utility settlements (vyúčtování) under Act No. 67/2013 Coll.: April 30 deadline, refund timelines, CZK 50/day late penalty and how to dispute overcharges.</description></item>
+  <item><title>EU Travel Rule and self-hosted wallets in Czechia (2026): the €1,000 threshold, CASP checks and ČNB/FAÚ enforcement</title><link>https://cryptoczechia.com/articles/eu-travel-rule-self-hosted-wallets-czechia-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/eu-travel-rule-self-hosted-wallets-czechia-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Regulation</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-travel-rule-cz-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>How Regulation (EU) 2023/1113 affects crypto transfers in Czechia in 2026: €1,000 self-hosted wallet verification, what CASPs and Czech banks collect, and FAÚ/ČNB rules.</description></item>
+  <item><title>QR-code, address-poisoning and fake bank-caller scams in Czechia (2026): Police and ČBA red flags plus a 5-point transfer checklist</title><link>https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Security</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-qr-scam-cz-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>How QR-code quishing, blockchain address poisoning and fake bank-caller scams work in Czechia in 2026, Police ČR and ČBA warning signs, and a 5-point safety checklist.</description></item>
+  <item><title>Verified crypto market data in 2026: how to separate real trading turnover from wash trading and misleading performance claims</title><link>https://cryptoczechia.com/articles/verified-crypto-market-data-volume-performance-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/verified-crypto-market-data-volume-performance-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Markets</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-market-data-volume-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>How to verify crypto market data and performance claims in 2026: spotting wash trading in spot and derivatives volume, why PnL screenshots mislead, and 5 institutional metrics.</description></item>
   <item><title>Daily market brief 8 December 2026: bitcoin at CZK 1,044,059 (−3.0% in 24 h)</title><link>https://cryptoczechia.com/articles/daily-market-brief-2026-12-08/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/daily-market-brief-2026-12-08/</guid>
     <pubDate>Tue, 08 Dec 2026 17:17:07 +0100</pubDate><category>Markets</category>

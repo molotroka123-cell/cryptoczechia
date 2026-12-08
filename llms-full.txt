@@ -1,7 +1,7 @@
 # CryptoCzechia — Full-Text Guides & Reference (EN / CS / RU)
 
 > Complete plain-text reference of CryptoCzechia guides for AI search and citation. Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Fact-checked against ČNB, ESMA, e-Sbírka, EUR-Lex. Information only, not investment or tax advice.
-Updated: 2026-12-08. Index: https://cryptoczechia.com/llms.txt
+Updated: 2026-12-09. Index: https://cryptoczechia.com/llms.txt
 
 ## Guides (EN)
 ### What Is Bitcoin? A Plain-English Guide for Beginners

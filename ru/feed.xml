@@ -6,7 +6,43 @@
   <description>Независимые новости и гиды о криптовалютах в Чехии: регулирование MiCA и ČNB, налоги на криптовалюту, безопасность, рынки и биткоин-сцена Праги.</description><language>ru</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Криптоновости Чехии</title><link>https://cryptoczechia.com/ru/</link></image>
-  <lastBuildDate>Tue, 08 Dec 2026 17:17:07 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 00:25:44 +0100</lastBuildDate>
+  <item><title>Актуальность данных, реальный оборот и проверка результатов в крипто (2026): 5 институциональных метрик</title><link>https://cryptoczechia.com/ru/stati/aktualnost-dannyh-oborot-i-proverka-rezultatov-kripto-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/aktualnost-dannyh-oborot-i-proverka-rezultatov-kripto-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Рынки</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-market-data-volume-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Как отличить реальный спотовый и деривативный оборот от накрутки (wash trading) в 2026 году, почему скриншоты доходности вводят в заблуждение и 5 метрик проверки данных.</description></item>
+  <item><title>Торговые сессии Биткоина (2026): как Токио, Лондон и Нью-Йорк формируют ликвидность и внутридневную волатильность</title><link>https://cryptoczechia.com/ru/stati/bitkoin-torgovye-sessii-tokio-london-nyu-jork-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/bitkoin-torgovye-sessii-tokio-london-nyu-jork-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Рынки</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-btc-sessions-liquidity-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Почему круглосуточный рынок Биткоина в 2026 году подчиняется часам Токио, Лондона и Нью-Йорка: расписание по UTC и Праге (CET), окно спотовых ETF и падение ликвидности в выходные.</description></item>
+  <item><title>Мошенничество с QR-кодами, подмена адреса (address poisoning) и звонки «из банка» в Чехии (2026): признаки Полиции ЧР и ČBA и чек-лист из 5 пунктов</title><link>https://cryptoczechia.com/ru/stati/moshennichestvo-qr-podmena-adresa-banki-chehiya-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/moshennichestvo-qr-podmena-adresa-banki-chehiya-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Безопасность</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-qr-scam-cz-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Как в Чехии в 2026 году работают поддельные QR-платежи, address poisoning в крипте и звонки лжебанкиров: предупреждения Полиции ЧР и ČBA и 5-шаговая проверка перевода.</description></item>
+  <item><title>Налоговая проверка криптовалют в Чехии (2026): какие документы запрашивает Finanční správa для 3-летнего теста, лимита 100 000 крон и FIFO</title><link>https://cryptoczechia.com/ru/stati/nalogovaya-proverka-kripty-chehiya-dokumenty-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/nalogovaya-proverka-kripty-chehiya-dokumenty-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Налоги</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-crypto-tax-audit-cz-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Какие документы требует Finanční správa при проверке криптоактивов в Чехии в 2026 году: 3-летний тест, лимит 100 000 Kč, расчёт FIFO, выписки SEPA и сроки хранения 3–10 лет.</description></item>
+  <item><title>Перерасчёт коммунальных услуг в Чехии (vyúčtování) в 2026 году: срок 30 апреля, возврат до 31 июля и штраф 50 крон в день</title><link>https://cryptoczechia.com/ru/stati/pereraschet-kommunalki-chehiya-vyuctovani-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/pereraschet-kommunalki-chehiya-vyuctovani-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Прага</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-cz-utility-bills-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Как работает годовой перерасчёт коммуналки (vyúčtování) в Чехии по закону № 67/2013 Sb. в 2026 году: дедлайн 30 апреля, сроки возврата, штраф 50 Kč/день и оспаривание.</description></item>
+  <item><title>Правило Travel Rule и личные кошельки в Чехии (2026): порог 1 000 евро, проверки CASP и контроль ČNB и FAÚ</title><link>https://cryptoczechia.com/ru/stati/travel-rule-svoi-koshelki-chehiya-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/travel-rule-svoi-koshelki-chehiya-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Регулирование</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-travel-rule-cz-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Как регламент ЕС 2023/1113 (Travel Rule) работает в Чехии в 2026 году: верификация личных кошельков свыше 1 000 евро, требования CASP и чешских банков, контроль ČNB и FAÚ.</description></item>
   <item><title>Обзор рынка 8 декабря 2026: биткоин 1 044 059 крон (−3,0 % за 24 ч)</title><link>https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-08/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-08/</guid>
     <pubDate>Tue, 08 Dec 2026 17:17:07 +0100</pubDate><category>Рынки</category>

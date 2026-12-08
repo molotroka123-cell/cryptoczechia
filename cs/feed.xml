@@ -6,7 +6,43 @@
   <description>Nezávislé zprávy o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, kurzy v korunách a bitcoin v Praze. Průvodce pro začátečníky.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Tue, 08 Dec 2026 17:17:07 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 00:25:44 +0100</lastBuildDate>
+  <item><title>Obchodní seance Bitcoinu (2026): jak Tokio, Londýn a New York tvarují likviditu a intradenní volatilitu</title><link>https://cryptoczechia.com/cs/clanky/bitcoin-obchodni-seance-tokio-londyn-new-york-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/bitcoin-obchodni-seance-tokio-londyn-new-york-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Trhy</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-btc-sessions-liquidity-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Jak se na nepřetržitém trhu Bitcoinu v roce 2026 projevují obchodní hodiny Tokia, Londýna a New Yorku: překryv seancí v českém čase (CET), vliv amerických ETF a víkendová hloubka trhu.</description></item>
+  <item><title>Daňová kontrola kryptoměn v Česku 2026: jaké doklady vyžaduje Finanční správa pro 3letý test, limit 100 000 Kč a FIFO</title><link>https://cryptoczechia.com/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Daně</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-crypto-tax-audit-cz-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Přesný seznam dokladů, které Finanční správa žádá v roce 2026: důkaz 3letého časového testu, limitu 100 000 Kč, výpočtu FIFO, SEPA výpisů a archivační lhůty 3–10 let.</description></item>
+  <item><title>Ověřená krypto data v roce 2026: jak poznat reálný obchodní obrat od wash tradingu a falešných výsledků</title><link>https://cryptoczechia.com/cs/clanky/overena-krypto-data-obrat-vysledky-metriky-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/overena-krypto-data-obrat-vysledky-metriky-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Trhy</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-market-data-volume-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Jak v roce 2026 ověřit pravost krypto dat, reálný spotový a derivátový obrat a deklarované výsledky: odhalení wash tradingu, zkreslené screenshoty a 5 institucionálních metrik.</description></item>
+  <item><title>Podvody přes QR kód, address poisoning a falešný bankéř v Česku (2026): varování Policie ČR a ČBA a 5bodová kontrola před platbou</title><link>https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Bezpečnost</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-qr-scam-cz-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Jak v Česku v roce 2026 fungují podvodné QR platby, address poisoning u kryptoměn a falešné hovory z banky: varovné signály Policie ČR a ČBA a 5bodový checklist.</description></item>
+  <item><title>Travel Rule v Česku 2026 a vlastní peněženky: co se děje nad 1 000 eur, jak ověřují CASP a jak kontrolují ČNB a FAÚ</title><link>https://cryptoczechia.com/cs/clanky/travel-rule-vlastni-penezenky-cesko-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/travel-rule-vlastni-penezenky-cesko-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Regulace</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-travel-rule-cz-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Jak v Česku v roce 2026 funguje nařízení EU 2023/1113 (Travel Rule): limit 1 000 eur pro vlastní peněženky, povinnosti CASP i českých bank a dohled ČNB a FAÚ.</description></item>
+  <item><title>Vyúčtování služeb a energií v nájmu 2026: termín 30. dubna, vrácení do 31. července a pokuta 50 Kč za den</title><link>https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/</guid>
+    <pubDate>Wed, 09 Dec 2026 00:25:44 +0100</pubDate><category>Praha</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-cz-utility-bills-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Jak funguje vyúčtování služeb v nájmu podle zákona č. 67/2013 Sb. v roce 2026: termín 30. dubna, vrácení přeplatku, pokuta 50 Kč za den prodlení a jak reklamovat chyby.</description></item>
   <item><title>Denní přehled trhu 8. 12. 2026: bitcoin 1 044 059 Kč (−3,0 % za 24 h)</title><link>https://cryptoczechia.com/cs/clanky/denni-prehled-trhu-2026-12-08/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/denni-prehled-trhu-2026-12-08/</guid>
     <pubDate>Tue, 08 Dec 2026 17:17:07 +0100</pubDate><category>Trhy</category>
