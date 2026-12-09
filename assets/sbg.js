@@ -1,0 +1,3 @@
+(function(){var box=document.querySelector("[data-sbg]");if(!box)return;var frames=box.querySelectorAll("i"),ticking=false;document.documentElement.classList.add("sbg-page");document.documentElement.setAttribute("data-theme","dark");function paint(){ticking=false;var max=document.documentElement.scrollHeight-window.innerHeight;var p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;for(var i=1;i<frames.length;i++){var o=Math.min(1,Math.max(0,p*(frames.length-1)-(i-1)));frames[i].style.opacity=o.toFixed(3);}}
+function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(paint);}}
+window.addEventListener("scroll",onScroll,{passive:true});window.addEventListener("resize",onScroll,{passive:true});paint();})();
