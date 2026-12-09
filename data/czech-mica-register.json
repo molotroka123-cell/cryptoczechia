@@ -2,8 +2,8 @@
  "note": "Convenience copy, not an official register. Crypto-asset service providers authorised under MiCA that serve the Czech Republic.",
  "source": "CASP Tracker (casptracker.eu), based on the ESMA MiCA interim registers",
  "license": "CC BY 4.0, attribution to CASP Tracker required",
- "data_updated": "2026-11-25",
- "count": 201,
+ "data_updated": "2026-12-03",
+ "count": 202,
  "items": [
   {
    "name": "Invity Finance s.r.o.",
@@ -184,15 +184,6 @@
    "lei": "5299005I4LYIFW7GKB54",
    "authorised": "2025-10-29",
    "services": "custody, exchange for money, crypto-to-crypto, portfolio management, transfers"
-  },
-  {
-   "name": "Ari10 | Ari10 NL | WEB3 Technology B.V. | RGLTD Cashify",
-   "legal_name": "WEB3 Technology B.V.",
-   "home_state": "NL",
-   "authority": "Netherlands Authority for the Financial Markets (AFM)",
-   "lei": "724500YJVIN0Q94ZZG58",
-   "authorised": "2026-02-12",
-   "services": "custody, exchange for money, crypto-to-crypto, transfers"
   },
   {
    "name": "Atrya Technologies SIA",
@@ -715,6 +706,15 @@
    "lei": "254900XTUI35BGIBXP21",
    "authorised": "2025-05-23",
    "services": "exchange for money, crypto-to-crypto, order execution"
+  },
+  {
+   "name": "Depa",
+   "legal_name": "Depa LV SIA",
+   "home_state": "LV",
+   "authority": "Latvijas Banka",
+   "lei": "984500O2FC6A6ADE7B61",
+   "authorised": "2026-12-02",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
   },
   {
    "name": "Deutsche Bank Aktiengesellschaft",
@@ -1695,6 +1695,15 @@
    "authority": "Banco de Portugal",
    "lei": "254900QWGNL1STBZDC19",
    "authorised": "2026-11-11",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "VAAC Technology B.V.| RGLTD |Cashify",
+   "legal_name": "VAAC Technology B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500YJVIN0Q94ZZG58",
+   "authorised": "2026-02-12",
    "services": "custody, exchange for money, crypto-to-crypto, transfers"
   },
   {

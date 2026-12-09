@@ -11,6 +11,13 @@ URL: https://cryptoczechia.com/articles/what-is-bitcoin/ | Published: 2026-12-02
 
 ---
 
+### MiCA register for Czechia, December 2026: what changed
+URL: https://cryptoczechia.com/articles/mica-register-czech-republic-december-2026/ | Published: 2026-12-09 | Updated: 2026-12-09
+
+
+
+---
+
 ### Bank account frozen in Czechia over sanctions: what the Constitutional Court decided
 URL: https://cryptoczechia.com/articles/bank-account-frozen-czechia-sanctions-what-to-do/ | Published: 2026-12-08 | Updated: 2026-12-08
 
@@ -250,6 +257,13 @@ URL: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/ | Published: 2026-12-02 
 
 ---
 
+### Registr MiCA pro Česko, prosinec 2026: co se změnilo
+URL: https://cryptoczechia.com/cs/clanky/registr-mica-cesko-prosinec-2026/ | Published: 2026-12-09 | Updated: 2026-12-09
+
+
+
+---
+
 ### Zmrazený účet kvůli sankcím: co rozhodl Ústavní soud a co dělat
 URL: https://cryptoczechia.com/cs/clanky/zmrazeny-ucet-sankce-ustavni-soud-co-delat/ | Published: 2026-12-08 | Updated: 2026-12-08
 
@@ -484,6 +498,13 @@ URL: https://cryptoczechia.com/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecn
 ## Guides (RU)
 ### Пора узнать, что такое биткоин: простой гид с нуля
 URL: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Реестр MiCA для Чехии, декабрь 2026: что изменилось
+URL: https://cryptoczechia.com/ru/stati/reestr-mica-chehiya-dekabr-2026/ | Published: 2026-12-09 | Updated: 2026-12-09
 
 
 

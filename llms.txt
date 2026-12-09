@@ -17,6 +17,7 @@ Latest update: 9 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Guides (English)
 ### Regulation
+- [MiCA register for Czechia, December 2026: what changed](https://cryptoczechia.com/articles/mica-register-czech-republic-december-2026/): MiCA register for Czechia: entries serving Czechia rose from 201 to 202 between 25 Nov and 3 Dec 2026. Every change in a table, counts by country and service.
 - [Bank account frozen in Czechia over sanctions: what the Constitutional Court decided](https://cryptoczechia.com/articles/bank-account-frozen-czechia-sanctions-what-to-do/): Frozen bank account sanctions Czech Republic: the Constitutional Court rejected a Russian enterprise's complaint (III. ÚS 2941/26). How freezing works and what to do if your bank asks for documents.
 - [MiCA licence in the Czech Republic: how to get a CASP licence from the ČNB](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/): MiCA licence in the Czech Republic: who needs a CASP licence, minimum capital of EUR 50,000 to 150,000, ČNB timeline, application contents and EU passporting.
 - [Deposit Insurance in Czechia: EUR 100,000, the Payout Deadline and What to Do if a Bank Fails](https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/): How deposit insurance works in Czechia: a EUR 100,000 limit per client per bank, payouts starting within 7 working days, joint accounts, what is not insured and how to collect your money.
@@ -114,6 +115,7 @@ Latest update: 9 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Průvodci (čeština)
 ### Regulace
+- [Registr MiCA pro Česko, prosinec 2026: co se změnilo](https://cryptoczechia.com/cs/clanky/registr-mica-cesko-prosinec-2026/): Mezi daty registru z 25. listopadu a 3. prosince 2026 stoupl počet záznamů pro Česko z 201 na 202. Tabulka všech změn, počty podle zemí a služeb a metodika.
 - [Zmrazený účet kvůli sankcím: co rozhodl Ústavní soud a co dělat](https://cryptoczechia.com/cs/clanky/zmrazeny-ucet-sankce-ustavni-soud-co-delat/): Zmrazený účet sankce: Ústavní soud odmítl stížnost ruského podniku (III. ÚS 2941/26). Jak zmrazení funguje, role FAÚ, výjimky a co dělat, když banka žádá doklady.
 - [Licence MiCA v Česku: jak získat povolení CASP od ČNB](https://cryptoczechia.com/cs/clanky/licence-casp-mica-cesko-jak-ziskat/): Licence MiCA v Česku: kdo potřebuje povolení CASP, minimální kapitál 50 000 až 150 000 EUR, lhůty ČNB, obsah žádosti a pasportizace v rámci EU.
 - [Pojištění vkladů v Česku: 100 000 eur, lhůta výplaty a co dělat, když banka zkrachuje](https://cryptoczechia.com/cs/clanky/pojisteni-vkladu-v-cesku-100-000-eur-co-kdyz-banka-zkrachuje/): Jak funguje pojištění vkladů v Česku: limit 100 000 EUR na klienta v jedné bance, 7 pracovních dnů do zahájení výplat, společné účty, co pojištěno není a jak získat peníze.
@@ -211,6 +213,7 @@ Latest update: 9 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Гиды (русский)
 ### Регулирование
+- [Реестр MiCA для Чехии, декабрь 2026: что изменилось](https://cryptoczechia.com/ru/stati/reestr-mica-chehiya-dekabr-2026/): Между данными реестра от 25 ноября и 3 декабря 2026 года число записей для Чехии выросло с 201 до 202. Таблица всех изменений, счёт по странам и услугам и методика.
 - [Заморозили счёт в Чехии из-за санкций: что решил Конституционный суд и что делать](https://cryptoczechia.com/ru/stati/zamorozili-schet-v-chehii-sankcii-chto-delat/): Заморозили счёт санкции Чехия: Конституционный суд отклонил жалобу российского предприятия (III. ÚS 2941/26). Как работает заморозка и что делать, если банк просит документы.
 - [Лицензия MiCA в Чехии: как компании получить разрешение CASP в ЧНБ](https://cryptoczechia.com/ru/stati/licenziya-casp-mica-chehiya-kak-poluchit/): Лицензия MiCA в Чехии: кому нужно разрешение CASP, минимальный капитал от 50 000 до 150 000 евро, сроки ЧНБ, состав заявки и паспортизация в ЕС.
 - [Страхование вкладов в Чехии: 100 000 евро, срок выплаты и что делать, если банк обанкротился](https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-evro-chto-esli-bank-obankrotitsya/): Как работает страхование вкладов в Чехии: лимит 100 000 EUR на клиента в одном банке, 7 рабочих дней до начала выплат, совместные счета, что не застраховано и как получить деньги.
