@@ -26,7 +26,7 @@ URL: https://cryptoczechia.com/articles/bank-account-frozen-czechia-sanctions-wh
 ---
 
 ### MiCA licence in the Czech Republic: how to get a CASP licence from the ČNB
-URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Published: 2026-12-08 | Updated: 2026-12-08
+URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Published: 2026-12-08 | Updated: 2026-12-09
 
 
 
@@ -152,7 +152,7 @@ URL: https://cryptoczechia.com/articles/czech-minimum-average-wage-2026-net-pay/
 ---
 
 ### Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap
-URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Published: 2026-11-30 | Updated: 2026-12-09
 
 
 
@@ -166,7 +166,7 @@ URL: https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigne
 ---
 
 ### How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register
-URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Published: 2026-11-30 | Updated: 2026-12-08
+URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Published: 2026-11-30 | Updated: 2026-12-09
 
 
 
@@ -272,7 +272,7 @@ URL: https://cryptoczechia.com/cs/clanky/zmrazeny-ucet-sankce-ustavni-soud-co-de
 ---
 
 ### Licence MiCA v Česku: jak získat povolení CASP od ČNB
-URL: https://cryptoczechia.com/cs/clanky/licence-casp-mica-cesko-jak-ziskat/ | Published: 2026-12-08 | Updated: 2026-12-08
+URL: https://cryptoczechia.com/cs/clanky/licence-casp-mica-cesko-jak-ziskat/ | Published: 2026-12-08 | Updated: 2026-12-09
 
 
 
@@ -398,7 +398,7 @@ URL: https://cryptoczechia.com/cs/clanky/minimalni-prumerna-mzda-2026-cisty-plat
 ---
 
 ### Daně z kryptoměn v Česku: časový test, hodnotový test a limit 40 milionů
-URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Published: 2026-11-30 | Updated: 2026-12-09
 
 
 
@@ -412,7 +412,7 @@ URL: https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/ | 
 ---
 
 ### Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP
-URL: https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/ | Published: 2026-11-30 | Updated: 2026-12-08
+URL: https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/ | Published: 2026-11-30 | Updated: 2026-12-09
 
 
 
@@ -518,7 +518,7 @@ URL: https://cryptoczechia.com/ru/stati/zamorozili-schet-v-chehii-sankcii-chto-d
 ---
 
 ### Лицензия MiCA в Чехии: как компании получить разрешение CASP в ЧНБ
-URL: https://cryptoczechia.com/ru/stati/licenziya-casp-mica-chehiya-kak-poluchit/ | Published: 2026-12-08 | Updated: 2026-12-08
+URL: https://cryptoczechia.com/ru/stati/licenziya-casp-mica-chehiya-kak-poluchit/ | Published: 2026-12-08 | Updated: 2026-12-09
 
 
 
@@ -644,7 +644,7 @@ URL: https://cryptoczechia.com/ru/stati/minimalnaya-srednyaya-zarplata-chehii-20
 ---
 
 ### Налоги на криптовалюту в Чехии: тест времени, тест суммы и лимит 40 миллионов
-URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/ | Published: 2026-11-30 | Updated: 2026-12-09
 
 
 
@@ -658,7 +658,7 @@ URL: https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-g
 ---
 
 ### Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP
-URL: https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/ | Published: 2026-11-30 | Updated: 2026-12-08
+URL: https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/ | Published: 2026-11-30 | Updated: 2026-12-09
 
 
 
