@@ -1,0 +1,2 @@
+(function(){var el=document.querySelector("[data-mag-return]");if(!el)return;var n=0;try{n=(window.ccJ&&window.ccJ.ok&&window.ccJ.profile().n)||0;}catch(e){n=0;}
+if(n>=2||/[?&]mag=1/.test(location.search))el.hidden=false;})();
