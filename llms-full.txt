@@ -270,6 +270,13 @@ URL: https://cryptoczechia.com/articles/how-to-buy-cryptocurrency-czech-republic
 
 ---
 
+### "Czech Crypto Exchange & Broker Fee Comparison (December 2026)"
+URL: https://cryptoczechia.com/articles/czech-crypto-exchange-fees-comparison-2026/ | Published: 2026-12-10 | Updated: 2026-12-10
+
+
+
+---
+
 ## Guides (CS)
 ### Co je bitcoin? Jednoduchý průvodce pro začátečníky
 URL: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/ | Published: 2026-12-02 | Updated: 2026-12-05
@@ -537,6 +544,13 @@ URL: https://cryptoczechia.com/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecn
 
 ---
 
+### "Srovnání poplatků českých kryptosměnáren a burz (prosinec 2026)"
+URL: https://cryptoczechia.com/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/ | Published: 2026-12-10 | Updated: 2026-12-10
+
+
+
+---
+
 ## Guides (RU)
 ### Пора узнать, что такое биткоин: простой гид с нуля
 URL: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/ | Published: 2026-12-02 | Updated: 2026-12-05
@@ -799,6 +813,13 @@ URL: https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-dek
 
 ### Как купить криптовалюту и эфириум в Чехии: пошаговая инструкция для новичка
 URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichku/ | Published: 2026-12-02 | Updated: 2026-12-02
+
+
+
+---
+
+### "Сравнение комиссий чешских криптообменников и бирж (декабрь 2026)"
+URL: https://cryptoczechia.com/ru/stati/sravnenie-komissij-cheshskih-kriptoobmennikov-birzh-2026/ | Published: 2026-12-10 | Updated: 2026-12-10
 
 
 
