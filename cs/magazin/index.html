@@ -49,203 +49,371 @@
 <main id="obsah">
 <div class="wrap"><nav class="crumbs" aria-label="Drobečková navigace"><ol><li><a href="/cs/">Úvod</a></li><li><span aria-current="page">CryptoCzechia Krypto Magazín · Číslo 01</span></li></ol></nav></div>
 <style>
-.mag-shell{max-width:1120px;margin:14px auto 40px;padding:0 16px}
+.mag-shell{max-width:1160px;margin:10px auto 36px;padding:0 14px}
 .mag-radio{position:absolute;opacity:0;pointer-events:none}
-.mag-topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-radius:14px;background:#120e0a;color:#f5deb3;border:1px solid #3a2e1d;margin-bottom:14px}
-.mag-topbar-left{font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
-.mag-btn{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;border-radius:9px;border:1px solid #d4af6a;background:rgba(212,175,106,.14);color:#f5deb3;font-weight:800;font-size:.84rem;cursor:pointer;user-select:none;text-decoration:none}
-.mag-btn:hover{background:#d4af6a;color:#120e0a}
-.mag-btn-primary{background:#d4af6a;color:#120e0a}
+
+/* Glossy Masthead */
+.mag-masthead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:14px;background:linear-gradient(135deg,#0f0d0b,#1b1611);color:#f7ecd6;border:1px solid rgba(212,175,106,.45);margin-bottom:12px;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.mag-mast-title{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:1.38rem;font-weight:700;letter-spacing:.01em;color:#fff;line-height:1.2}
+.mag-mast-sub{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#d4af6a;font-weight:700;margin-top:3px}
+.mag-print-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:10px;border:1px solid #d4af6a;background:linear-gradient(135deg,#e2c282,#c69c52);color:#120e0a;font-weight:800;font-size:.82rem;cursor:pointer;white-space:nowrap;box-shadow:0 4px 14px rgba(212,175,106,.28)}
+.mag-print-btn:hover{filter:brightness(1.06)}
+
+/* Mini-Cover Visual Strip */
+.mag-thumbs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;margin-bottom:10px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.mag-thumb{position:relative;flex:0 0 auto;width:54px;height:72px;border-radius:8px;overflow:hidden;border:2px solid rgba(255,255,255,.14);background:#0c0c0e;cursor:pointer;opacity:.68;transition:transform .16s ease,opacity .16s ease,border-color .16s ease}
+.mag-thumb img{width:100%;height:100%;object-fit:contain;display:block;background:#09090b}
+.mag-thumb span{position:absolute;right:3px;bottom:3px;padding:1px 5px;border-radius:4px;background:rgba(0,0,0,.78);color:#f5deb3;font-size:.64rem;font-weight:800;line-height:1.2}
+
+/* Luxury 2-Page Spread */
 .mag-stage{position:relative}
-.mag-sheet{display:none;grid-template-columns:1fr 1fr;gap:0;background:#111;color:#f3f3f3;border:1px solid #2c261d;border-radius:16px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.38)}
-.mag-art-col{background:#080808;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.mag-art-col img{width:100%;height:100%;max-height:680px;object-fit:cover;display:block}
-.mag-txt-col{padding:28px 26px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(160deg,#14110e,#0d0d0d)}
-.mag-kicker{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#d4af6a;font-weight:800;margin-bottom:8px}
-.mag-h2{font-size:1.65rem;line-height:1.18;margin:0 0 12px;color:#fff;font-weight:900;border:0;padding:0}
-.mag-lead{font-size:.98rem;line-height:1.58;color:#d6d3ce;margin:0 0 16px}
-.mag-bullets{margin:0 0 18px;padding-left:18px;color:#e5e2dc;line-height:1.52;font-size:.92rem}
-.mag-bullets li{margin-bottom:6px}
-.mag-cta{display:inline-block;padding:10px 16px;border-radius:9px;background:#f5deb3;color:#120e0a;font-weight:800;font-size:.86rem;text-decoration:none}
-.mag-card-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:14px;border-top:1px solid #2b251c}
-.mag-folio{font-size:.82rem;letter-spacing:.08em;color:#d4af6a;font-weight:800}
-.mag-pills-bar{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px;padding:10px;border-radius:12px;background:#141210;border:1px solid #2e281f}
-.mag-pill{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;border-radius:8px;border:1px solid #3c3326;background:#1b1713;color:#cfc5b4;font-weight:800;font-size:.82rem;cursor:pointer;user-select:none}
-#mp0:checked ~ .mag-stage .mag-sheet[data-page="0"]{display:grid}#mp0:checked ~ .mag-pills-bar label[for="mp0"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}#mp1:checked ~ .mag-stage .mag-sheet[data-page="1"]{display:grid}#mp1:checked ~ .mag-pills-bar label[for="mp1"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}#mp2:checked ~ .mag-stage .mag-sheet[data-page="2"]{display:grid}#mp2:checked ~ .mag-pills-bar label[for="mp2"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}#mp3:checked ~ .mag-stage .mag-sheet[data-page="3"]{display:grid}#mp3:checked ~ .mag-pills-bar label[for="mp3"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}#mp4:checked ~ .mag-stage .mag-sheet[data-page="4"]{display:grid}#mp4:checked ~ .mag-pills-bar label[for="mp4"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}#mp5:checked ~ .mag-stage .mag-sheet[data-page="5"]{display:grid}#mp5:checked ~ .mag-pills-bar label[for="mp5"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}#mp6:checked ~ .mag-stage .mag-sheet[data-page="6"]{display:grid}#mp6:checked ~ .mag-pills-bar label[for="mp6"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}#mp7:checked ~ .mag-stage .mag-sheet[data-page="7"]{display:grid}#mp7:checked ~ .mag-pills-bar label[for="mp7"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}#mp8:checked ~ .mag-stage .mag-sheet[data-page="8"]{display:grid}#mp8:checked ~ .mag-pills-bar label[for="mp8"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}#mp9:checked ~ .mag-stage .mag-sheet[data-page="9"]{display:grid}#mp9:checked ~ .mag-pills-bar label[for="mp9"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}#mp10:checked ~ .mag-stage .mag-sheet[data-page="10"]{display:grid}#mp10:checked ~ .mag-pills-bar label[for="mp10"]{background:#d4af6a;color:#120e0a;border-color:#d4af6a}
-@media (max-width:820px){
-  .mag-sheet{grid-template-columns:1fr}
-  .mag-art-col img{max-height:460px}
-  .mag-txt-col{padding:20px 16px}
-  .mag-h2{font-size:1.3rem}
+.mag-sheet{display:none;grid-template-columns:1.05fr 1fr;gap:0;border-radius:14px;overflow:hidden;border:1px solid rgba(212,175,106,.35);box-shadow:0 24px 60px rgba(0,0,0,.42);background:#0a0a0c}
+
+/* Left Glossy Plate — ZERO CROPPING! */
+.mag-art-col{background:radial-gradient(circle at 50% 45%,#1a1816,#08080a);padding:20px;display:flex;align-items:center;justify-content:center;position:relative;box-shadow:inset -18px 0 28px -18px rgba(0,0,0,.75)}
+.mag-plate{width:100%;display:flex;align-items:center;justify-content:center}
+.mag-plate img{width:auto;max-width:100%;height:auto;max-height:740px;object-fit:contain;border-radius:4px;box-shadow:0 16px 40px rgba(0,0,0,.65);display:block}
+
+/* Right Warm Ivory Print Paper */
+.mag-paper-col{background:#faf7f0;color:#181614;padding:30px 32px 24px;display:flex;flex-direction:column;position:relative;box-shadow:inset 16px 0 24px -18px rgba(0,0,0,.16)}
+.mag-folio-top{display:flex;justify-content:space-between;align-items:center;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#7a6b55;font-weight:700;padding-bottom:12px;border-bottom:1px solid #e4dccb;margin-bottom:20px}
+.mag-kicker{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:#9b6f26;font-weight:800;margin-bottom:10px}
+.mag-h2{font-family:Georgia,"Times New Roman",serif;font-size:1.78rem;line-height:1.16;margin:0 0 14px;color:#111;font-weight:700;border:0;padding:0;letter-spacing:-.01em}
+.mag-rule{width:48px;height:2px;background:#c59b4d;margin-bottom:16px}
+.mag-lead{font-family:Georgia,"Times New Roman",serif;font-size:1.03rem;line-height:1.65;color:#2c2824;margin:0 0 18px}
+.mag-lead::first-letter{font-size:2.35rem;font-weight:700;float:left;line-height:.88;padding-right:8px;padding-top:4px;color:#8c621d}
+.mag-bullets{margin:0 0 20px;padding-left:18px;color:#2b2723;line-height:1.58;font-size:.93rem}
+.mag-bullets li{margin-bottom:7px}
+.mag-bullets li::marker{color:#b08538}
+.mag-cta-wrap{margin-top:4px;margin-bottom:18px}
+.mag-cta{display:inline-flex;align-items:center;gap:6px;padding:11px 18px;border-radius:8px;background:#141210;color:#f5deb3;font-weight:700;font-size:.86rem;text-decoration:none;letter-spacing:.02em;border:1px solid #141210}
+.mag-cta:hover{background:#9b6f26;border-color:#9b6f26;color:#fff}
+.mag-folio-bot{margin-top:auto;padding-top:14px;border-top:1px solid #e4dccb;display:flex;justify-content:space-between;font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:#8a7b66;font-weight:700}
+
+/* Sticky Effortless Thumb Control Bar */
+.mag-dock{position:sticky;bottom:14px;z-index:40;margin:16px auto 0;max-width:520px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:8px 10px;border-radius:16px;background:rgba(16,14,12,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(212,175,106,.5);box-shadow:0 12px 32px rgba(0,0,0,.48)}
+.mag-dock-btn{min-height:46px;padding:0 16px;border-radius:11px;border:1px solid rgba(212,175,106,.45);background:rgba(212,175,106,.14);color:#f7e4bc;font-weight:800;font-size:.92rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;user-select:none;-webkit-tap-highlight-color:transparent}
+.mag-dock-btn:active{transform:scale(.97)}
+.mag-dock-next{background:linear-gradient(135deg,#e2c282,#c69c52);color:#120e0a;border-color:#e2c282}
+.mag-dock-mid{text-align:center;min-width:86px}
+.mag-dock-count{font-size:.88rem;font-weight:800;color:#fff;letter-spacing:.06em}
+.mag-dock-bar{height:3px;width:72px;margin:5px auto 0;border-radius:99px;background:rgba(255,255,255,.16);overflow:hidden}
+.mag-dock-fill{height:100%;width:9%;background:#d4af6a;border-radius:99px;transition:width .2s ease}
+
+#mp0:checked ~ .mag-stage .mag-sheet[data-page="0"]{display:grid}#mp0:checked ~ .mag-thumbs label[for="mp0"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}#mp1:checked ~ .mag-stage .mag-sheet[data-page="1"]{display:grid}#mp1:checked ~ .mag-thumbs label[for="mp1"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}#mp2:checked ~ .mag-stage .mag-sheet[data-page="2"]{display:grid}#mp2:checked ~ .mag-thumbs label[for="mp2"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}#mp3:checked ~ .mag-stage .mag-sheet[data-page="3"]{display:grid}#mp3:checked ~ .mag-thumbs label[for="mp3"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}#mp4:checked ~ .mag-stage .mag-sheet[data-page="4"]{display:grid}#mp4:checked ~ .mag-thumbs label[for="mp4"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}#mp5:checked ~ .mag-stage .mag-sheet[data-page="5"]{display:grid}#mp5:checked ~ .mag-thumbs label[for="mp5"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}#mp6:checked ~ .mag-stage .mag-sheet[data-page="6"]{display:grid}#mp6:checked ~ .mag-thumbs label[for="mp6"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}#mp7:checked ~ .mag-stage .mag-sheet[data-page="7"]{display:grid}#mp7:checked ~ .mag-thumbs label[for="mp7"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}#mp8:checked ~ .mag-stage .mag-sheet[data-page="8"]{display:grid}#mp8:checked ~ .mag-thumbs label[for="mp8"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}#mp9:checked ~ .mag-stage .mag-sheet[data-page="9"]{display:grid}#mp9:checked ~ .mag-thumbs label[for="mp9"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}#mp10:checked ~ .mag-stage .mag-sheet[data-page="10"]{display:grid}#mp10:checked ~ .mag-thumbs label[for="mp10"]{border-color:#d4af6a;opacity:1;transform:translateY(-2px);box-shadow:0 6px 16px rgba(212,175,106,.28)}
+
+@media (max-width:860px){
+  .mag-shell{padding:0 10px}
+  .mag-masthead{padding:12px 14px}
+  .mag-mast-title{font-size:1.16rem}
+  .mag-sheet{grid-template-columns:1fr;border-radius:12px}
+  .mag-art-col{padding:10px;box-shadow:none}
+  .mag-plate img{max-height:70vh;width:auto;max-width:100%;height:auto;object-fit:contain}
+  .mag-paper-col{padding:20px 18px 18px;box-shadow:none}
+  .mag-h2{font-size:1.36rem}
+  .mag-lead{font-size:.96rem}
+  .mag-dock{bottom:10px;max-width:100%;padding:7px 8px}
+  .mag-dock-btn{min-height:48px;font-size:.92rem}
 }
+
+/* True Print-Shop Ready A4 Landscape Spread Layout */
 @media print{
-  header.site-head,footer.site-foot,.mag-topbar,.mag-pills-bar,.mag-card-nav,.mag-cta{display:none !important}
+  @page{size:A4 landscape;margin:10mm}
+  header.site-head,footer.site-foot,.breadcrumb,.mag-masthead,.mag-thumbs,.mag-dock,.mag-cta-wrap,#assist-fab,.assist-fab{display:none !important}
+  body{background:#fff !important;color:#111 !important}
   .mag-shell{max-width:100%;margin:0;padding:0}
-  .mag-sheet{display:grid !important;grid-template-columns:1fr 1fr !important;page-break-after:always;break-after:page;border:0;box-shadow:none;min-height:92vh;border-radius:0}
+  .mag-sheet{display:grid !important;grid-template-columns:1fr 1fr !important;page-break-after:always;break-after:page;border:1px solid #ddd;border-radius:0;box-shadow:none;height:185mm;background:#fff !important}
+  .mag-art-col{background:#fff !important;padding:8mm;box-shadow:none !important}
+  .mag-plate img{max-height:168mm !important;max-width:100% !important;box-shadow:none !important;border-radius:0}
+  .mag-paper-col{background:#fff !important;color:#111 !important;padding:10mm 10mm 8mm;box-shadow:none !important}
+  .mag-h2{font-size:18pt;color:#000}
+  .mag-lead{font-size:10.5pt;color:#111}
+  .mag-bullets{font-size:9.5pt;color:#111}
 }
 </style>
 
-<div class="mag-shell" id="mag-top">
-  <h1 style="margin:0 0 10px;font-size:1.45rem;font-weight:900;letter-spacing:-.02em">CryptoCzechia Krypto Magazín · Číslo 01</h1>
-  <div class="mag-topbar">
-    <div class="mag-topbar-left">📖 EDICE 1 · PROSINEC 2026 · ČÍSLO 01</div>
-    <button type="button" class="mag-btn mag-btn-primary" id="mag-print-btn">🖨️ Tisk / PDF (A4)</button>
+<div class="mag-shell" id="mag-top" data-total="11">
+  <div class="mag-masthead">
+    <div>
+      <h1 class="mag-mast-title">CryptoCzechia Krypto Magazín · Číslo 01</h1>
+      <div class="mag-mast-sub">EDICE 1 · PROSINEC 2026 · ČÍSLO 01 · Přejeďte prstem nebo klepněte</div>
+    </div>
+    <button type="button" class="mag-print-btn" id="mag-print-btn">🖨️ Tisk / PDF (A4)</button>
   </div>
 
   <input class="mag-radio" type="radio" name="magpg" id="mp0" checked><input class="mag-radio" type="radio" name="magpg" id="mp1"><input class="mag-radio" type="radio" name="magpg" id="mp2"><input class="mag-radio" type="radio" name="magpg" id="mp3"><input class="mag-radio" type="radio" name="magpg" id="mp4"><input class="mag-radio" type="radio" name="magpg" id="mp5"><input class="mag-radio" type="radio" name="magpg" id="mp6"><input class="mag-radio" type="radio" name="magpg" id="mp7"><input class="mag-radio" type="radio" name="magpg" id="mp8"><input class="mag-radio" type="radio" name="magpg" id="mp9"><input class="mag-radio" type="radio" name="magpg" id="mp10">
+
+  <div class="mag-thumbs" aria-label="Issue pages">
+    <label class="mag-thumb" for="mp0" title="CryptoCzechia Krypto Magazín — Číslo 01"><img src="/assets/img/mag/cover-01.webp" alt="01" width="72" height="96" loading="lazy" decoding="async"><span>01</span></label><label class="mag-thumb" for="mp1" title="Proč tvoříme jediný trojjazyčný krypto magazín v Česku"><img src="/assets/img/mag/spread-editor.webp" alt="02" width="72" height="96" loading="lazy" decoding="async"><span>02</span></label><label class="mag-thumb" for="mp2" title="Registr MiCA v ČR a pravidlo 1 000 EUR pro vlastní peněženky"><img src="/assets/img/mag/spread-mica.webp" alt="03" width="72" height="96" loading="lazy" decoding="async"><span>03</span></label><label class="mag-thumb" for="mp3" title="Pád a odraz Bitcoinu: 50 BTC z roku 2009 a světové obchodní seance"><img src="/assets/img/mag/spread-crash.webp" alt="04" width="72" height="96" loading="lazy" decoding="async"><span>04</span></label><label class="mag-thumb" for="mp4" title="0% daň z krypta v ČR: 3letý test, limit 100 000 Kč a doklady pro kontrolu"><img src="/assets/img/mag/spread-tax.webp" alt="05" width="72" height="96" loading="lazy" decoding="async"><span>05</span></label><label class="mag-thumb" for="mp5" title="Náklady na život v Praze 2027: mzda 24 900 Kč, nájmy a zdražení Lítačky"><img src="/assets/img/mag/spread-prague.webp" alt="06" width="72" height="96" loading="lazy" decoding="async"><span>06</span></label><label class="mag-thumb" for="mp6" title="5 peněžních pastí v Česku a bezplatná kontrola majitele v katastru ČÚZK"><img src="/assets/img/mag/spread-traps.webp" alt="07" width="72" height="96" loading="lazy" decoding="async"><span>07</span></label><label class="mag-thumb" for="mp7" title="QR podvody, address poisoning a falešní bankéři v Česku 2026"><img src="/assets/img/mag/spread-scam.webp" alt="08" width="72" height="96" loading="lazy" decoding="async"><span>08</span></label><label class="mag-thumb" for="mp8" title="EPT Praha průvodce a jak české banky přistupují ke kryptu v roce 2026"><img src="/assets/img/mag/spread-ept.webp" alt="09" width="72" height="96" loading="lazy" decoding="async"><span>09</span></label><label class="mag-thumb" for="mp9" title="Skutečný vs. nafouknutý obrat v kryptu: jak ověřit data a výsledky"><img src="/assets/img/mag/spread-data.webp" alt="10" width="72" height="96" loading="lazy" decoding="async"><span>10</span></label><label class="mag-thumb" for="mp10" title="CryptoCzechia — Nezávislé krypto a finanční médium v Praze"><img src="/assets/img/mag/back-cover.webp" alt="11" width="72" height="96" loading="lazy" decoding="async"><span>11</span></label>
+  </div>
 
   <div class="mag-stage" id="mag-stage">
     
 <article class="mag-sheet" data-page="0">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/cover-01.webp" alt="CryptoCzechia Krypto Magazín — Číslo 01" width="1200" height="1600" loading="eager" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/cover-01.webp" alt="CryptoCzechia Krypto Magazín — Číslo 01" width="1200" height="1600" loading="eager" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>01 / 11</span>
+    </div>
     <div class="mag-kicker">SBĚRATELSKÁ TIŠTĚNÁ I DIGITÁLNÍ EDICE</div>
     <h2 class="mag-h2">CryptoCzechia Krypto Magazín — Číslo 01</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">První prosincové sběratelské vydání 2026: Registr MiCA v ČR, křižovatka Bitcoinu, životní náklady v Praze 2027, krypto daně, EPT Praha a ověřená tržní data.</p>
     
     
-    <div class="mag-card-nav"><label class="mag-btn" for="mp10">← Předchozí</label><span class="mag-folio">Strana 01 / 11</span><label class="mag-btn mag-btn-primary" for="mp1">Další →</label></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
 <article class="mag-sheet" data-page="1">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/spread-editor.webp" alt="Proč tvoříme jediný trojjazyčný krypto magazín v Česku" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/spread-editor.webp" alt="Proč tvoříme jediný trojjazyčný krypto magazín v Česku" width="1200" height="1600" loading="lazy" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>02 / 11</span>
+    </div>
     <div class="mag-kicker">SLOVO ŠÉFREDAKTORA · OBSAH</div>
     <h2 class="mag-h2">Proč tvoříme jediný trojjazyčný krypto magazín v Česku</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">Každý měsíc vybíráme ty nejlepší ověřené analýzy, kalkulačky a české regulační přehledy do jedné trvalé edice připravené i k tisku — bez prázdného hypu, výhradně z primárních zdrojů.</p>
     <ul class="mag-bullets"><li>Živé vydání: průběžně doplňujeme celý prosinec 2026 před pamětním tiskem</li><li>5 pilířů: Regulace (MiCA), Trhy, Daně, Praha a Bezpečnost</li><li>Vydavatel: TRENDEDGE s.r.o. (Praha, IČO 24034339) · Šéfredaktor: Kostiantyn Bunkovskyi</li></ul>
-    <div style="margin-bottom:16px"><a class="mag-cta" href="/cs/o-nas/">Číst celý článek na webu →</a></div>
-    <div class="mag-card-nav"><label class="mag-btn" for="mp0">← Předchozí</label><span class="mag-folio">Strana 02 / 11</span><label class="mag-btn mag-btn-primary" for="mp2">Další →</label></div>
+    <div class="mag-cta-wrap"><a class="mag-cta" href="/cs/o-nas/">Číst celý článek →</a></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
 <article class="mag-sheet" data-page="2">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/spread-mica.webp" alt="Registr MiCA v ČR a pravidlo 1 000 EUR pro vlastní peněženky" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/spread-mica.webp" alt="Registr MiCA v ČR a pravidlo 1 000 EUR pro vlastní peněženky" width="1200" height="1600" loading="lazy" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>03 / 11</span>
+    </div>
     <div class="mag-kicker">REGULACE · MiCA A TRAVEL RULE</div>
     <h2 class="mag-h2">Registr MiCA v ČR a pravidlo 1 000 EUR pro vlastní peněženky</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">Podle zákona č. 31/2025 Sb. a nařízení EU 2023/1113 dohlíží ČNB na licence poskytovatelů krypto služeb i ověřování vlastních peněženek nad 1 000 EUR.</p>
     <ul class="mag-bullets"><li>Veřejný CSV tracker licencovaných a pasportovaných subjektů pod ČNB</li><li>Co se děje při převodu nad 1 000 EUR na vlastní hardwarovou peněženku</li><li>Jak během 2 minut ověřit legální oprávnění poskytovatele</li></ul>
-    <div style="margin-bottom:16px"><a class="mag-cta" href="/cs/clanky/travel-rule-vlastni-penezenky-cesko-2026/">Číst celý článek na webu →</a></div>
-    <div class="mag-card-nav"><label class="mag-btn" for="mp1">← Předchozí</label><span class="mag-folio">Strana 03 / 11</span><label class="mag-btn mag-btn-primary" for="mp3">Další →</label></div>
+    <div class="mag-cta-wrap"><a class="mag-cta" href="/cs/clanky/travel-rule-vlastni-penezenky-cesko-2026/">Číst celý článek →</a></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
 <article class="mag-sheet" data-page="3">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/spread-crash.webp" alt="Pád a odraz Bitcoinu: 50 BTC z roku 2009 a světové obchodní seance" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/spread-crash.webp" alt="Pád a odraz Bitcoinu: 50 BTC z roku 2009 a světové obchodní seance" width="1200" height="1600" loading="lazy" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>04 / 11</span>
+    </div>
     <div class="mag-kicker">TRHY · BITCOIN NA KŘIŽOVATCE</div>
     <h2 class="mag-h2">Pád a odraz Bitcoinu: 50 BTC z roku 2009 a světové obchodní seance</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">Prosinec 2026 prověřil nervy trhu: probudily se historické mince z roku 2009 a likvidita mezi Tokiem, Londýnem a New Yorkem přinesla prudké výkyvy kolem 47–51 tis. USD.</p>
     <ul class="mag-bullets"><li>Proč londýnská seance často určuje obrat po otevření New Yorku</li><li>Rozbor pohybu 50 BTC ze starých peněženek z roku 2009</li><li>Jak vypořádací hodiny ETF mění denní volatilitu trhu</li></ul>
-    <div style="margin-bottom:16px"><a class="mag-cta" href="/cs/clanky/bitcoin-obchodni-seance-tokio-londyn-new-york-2026/">Číst celý článek na webu →</a></div>
-    <div class="mag-card-nav"><label class="mag-btn" for="mp2">← Předchozí</label><span class="mag-folio">Strana 04 / 11</span><label class="mag-btn mag-btn-primary" for="mp4">Další →</label></div>
+    <div class="mag-cta-wrap"><a class="mag-cta" href="/cs/clanky/bitcoin-obchodni-seance-tokio-londyn-new-york-2026/">Číst celý článek →</a></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
 <article class="mag-sheet" data-page="4">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/spread-tax.webp" alt="0% daň z krypta v ČR: 3letý test, limit 100 000 Kč a doklady pro kontrolu" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/spread-tax.webp" alt="0% daň z krypta v ČR: 3letý test, limit 100 000 Kč a doklady pro kontrolu" width="1200" height="1600" loading="lazy" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>05 / 11</span>
+    </div>
     <div class="mag-kicker">DANĚ · ČESKO 2026 / 2027</div>
     <h2 class="mag-h2">0% daň z krypta v ČR: 3letý test, limit 100 000 Kč a doklady pro kontrolu</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">Česko nabízí jasná osvobození: 3letý časový test a roční limit příjmů 100 000 Kč. Strop 40 mil. Kč ale u krypta zůstává a Finanční správa vyžaduje průkazné FIFO záznamy.</p>
     <ul class="mag-bullets"><li>Jaké doklady archivovat 3–10 let (SEPA výpisy, CSV exporty, hashe transakcí)</li><li>Proč se limit 100 000 Kč počítá z hrubých příjmů, nikoliv ze zisku</li><li>Interaktivní daňová kalkulačka přímo na CryptoCzechia.com</li></ul>
-    <div style="margin-bottom:16px"><a class="mag-cta" href="/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/">Číst celý článek na webu →</a></div>
-    <div class="mag-card-nav"><label class="mag-btn" for="mp3">← Předchozí</label><span class="mag-folio">Strana 05 / 11</span><label class="mag-btn mag-btn-primary" for="mp5">Další →</label></div>
+    <div class="mag-cta-wrap"><a class="mag-cta" href="/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/">Číst celý článek →</a></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
 <article class="mag-sheet" data-page="5">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/spread-prague.webp" alt="Náklady na život v Praze 2027: mzda 24 900 Kč, nájmy a zdražení Lítačky" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/spread-prague.webp" alt="Náklady na život v Praze 2027: mzda 24 900 Kč, nájmy a zdražení Lítačky" width="1200" height="1600" loading="lazy" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>06 / 11</span>
+    </div>
     <div class="mag-kicker">ŽIVOT V PRAZE · VYDÁNÍ 2027</div>
     <h2 class="mag-h2">Náklady na život v Praze 2027: mzda 24 900 Kč, nájmy a zdražení Lítačky</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">Průměrná mzda v Praze dosáhla 64 140 Kč, minimální mzda roste od 1. 1. 2027 na 24 900 Kč, medián 1+kk je 18 600 Kč a roční Lítačka míří na 4 750 Kč.</p>
     <ul class="mag-bullets"><li>Interaktivní Live kalkulačka rozpočtu Praha 2027 v Kč, EUR a BTC</li><li>Zákon č. 67/2013 Sb.: vyúčtování do 30. 4. a pokuta 50 Kč/den za prodlení</li><li>5 legálních způsobů, jak v Praze ušetřit až 8 500 Kč měsíčně</li></ul>
-    <div style="margin-bottom:16px"><a class="mag-cta" href="/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/">Číst celý článek na webu →</a></div>
-    <div class="mag-card-nav"><label class="mag-btn" for="mp4">← Předchozí</label><span class="mag-folio">Strana 06 / 11</span><label class="mag-btn mag-btn-primary" for="mp6">Další →</label></div>
+    <div class="mag-cta-wrap"><a class="mag-cta" href="/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/">Číst celý článek →</a></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
 <article class="mag-sheet" data-page="6">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/spread-traps.webp" alt="5 peněžních pastí v Česku a bezplatná kontrola majitele v katastru ČÚZK" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/spread-traps.webp" alt="5 peněžních pastí v Česku a bezplatná kontrola majitele v katastru ČÚZK" width="1200" height="1600" loading="lazy" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>07 / 11</span>
+    </div>
     <div class="mag-kicker">OCHRANA SPOTŘEBITELE · ČR</div>
     <h2 class="mag-h2">5 peněžních pastí v Česku a bezplatná kontrola majitele v katastru ČÚZK</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">Od 3hodinového práva zrušit nevýhodnou směnu (do 1 000 EUR) po maximální kauci 3 nájmů a odmítnutí DCC v bankomatu — konkrétní paragrafy, které vám ušetří tisíce.</p>
     <ul class="mag-bullets"><li>Jak za 2 minuty zdarma ověřit skutečného majitele bytu v katastru ČÚZK</li><li>Pokuta v MHD Praha (PID): jak funguje sleva do 15 dnů</li><li>Průvodce úsporami pro studenty a nově příchozí v Praze</li></ul>
-    <div style="margin-bottom:16px"><a class="mag-cta" href="/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/">Číst celý článek na webu →</a></div>
-    <div class="mag-card-nav"><label class="mag-btn" for="mp5">← Předchozí</label><span class="mag-folio">Strana 07 / 11</span><label class="mag-btn mag-btn-primary" for="mp7">Další →</label></div>
+    <div class="mag-cta-wrap"><a class="mag-cta" href="/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/">Číst celý článek →</a></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
 <article class="mag-sheet" data-page="7">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/spread-scam.webp" alt="QR podvody, address poisoning a falešní bankéři v Česku 2026" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/spread-scam.webp" alt="QR podvody, address poisoning a falešní bankéři v Česku 2026" width="1200" height="1600" loading="lazy" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>08 / 11</span>
+    </div>
     <div class="mag-kicker">BEZPEČNOST · OCHRANA PŘED PODVODY</div>
     <h2 class="mag-h2">QR podvody, address poisoning a falešní bankéři v Česku 2026</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">Útočníci už nepotřebují viry: podvržené hovory z banky, přelepené QR kódy a nulové převody napodobující začátek a konec vaší adresy připravují lidi o miliony.</p>
     <ul class="mag-bullets"><li>Proč nikdy nekopírovat krypto adresu z historie transakcí</li><li>5bodový bezpečnostní checklist Policie ČR a ČBA před každým převodem</li><li>Technické varování: bezpečnostní upozornění ke křivce BN254 srozumitelně</li></ul>
-    <div style="margin-bottom:16px"><a class="mag-cta" href="/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/">Číst celý článek na webu →</a></div>
-    <div class="mag-card-nav"><label class="mag-btn" for="mp6">← Předchozí</label><span class="mag-folio">Strana 08 / 11</span><label class="mag-btn mag-btn-primary" for="mp8">Další →</label></div>
+    <div class="mag-cta-wrap"><a class="mag-cta" href="/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/">Číst celý článek →</a></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
 <article class="mag-sheet" data-page="8">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/spread-ept.webp" alt="EPT Praha průvodce a jak české banky přistupují ke kryptu v roce 2026" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/spread-ept.webp" alt="EPT Praha průvodce a jak české banky přistupují ke kryptu v roce 2026" width="1200" height="1600" loading="lazy" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>09 / 11</span>
+    </div>
     <div class="mag-kicker">PRAHA · EPT A ČESKÉ BANKY</div>
     <h2 class="mag-h2">EPT Praha průvodce a jak české banky přistupují ke kryptu v roce 2026</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">Každý prosinec hostí Praha tisíce hráčů a návštěvníků na EPT v hotelu Hilton — jak vyřešit SEPA převody, AML kontroly, bankomaty a české banky bez blokace účtu.</p>
     <ul class="mag-bullets"><li>Kompletní přehled EPT Praha: termíny, Hilton, doklady a hotovost</li><li>Jaké AML dokumenty požadují české banky u SEPA převodů z krypta</li><li>Jak se proměnila pražská bitcoinová scéna po Paralelní Polis</li></ul>
-    <div style="margin-bottom:16px"><a class="mag-cta" href="/cs/clanky/ceske-banky-a-kryptomeny-2026-sepa-platby-blokace-uctu-mica/">Číst celý článek na webu →</a></div>
-    <div class="mag-card-nav"><label class="mag-btn" for="mp7">← Předchozí</label><span class="mag-folio">Strana 09 / 11</span><label class="mag-btn mag-btn-primary" for="mp9">Další →</label></div>
+    <div class="mag-cta-wrap"><a class="mag-cta" href="/cs/clanky/ceske-banky-a-kryptomeny-2026-sepa-platby-blokace-uctu-mica/">Číst celý článek →</a></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
 <article class="mag-sheet" data-page="9">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/spread-data.webp" alt="Skutečný vs. nafouknutý obrat v kryptu: jak ověřit data a výsledky" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/spread-data.webp" alt="Skutečný vs. nafouknutý obrat v kryptu: jak ověřit data a výsledky" width="1200" height="1600" loading="lazy" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>10 / 11</span>
+    </div>
     <div class="mag-kicker">DATOVÝ AUDIT · OBRAT A METRIKY</div>
     <h2 class="mag-h2">Skutečný vs. nafouknutý obrat v kryptu: jak ověřit data a výsledky</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">Proč neověřené screenshoty zisků a umělé objemy klamou čtenáře — a 5 institucionálních kontrol (reálný obrat, out-of-sample test, max drawdown, čisté poplatky, časová razítka).</p>
     <ul class="mag-bullets"><li>Spot vs. derivátový obrat: jak poznat falešnou likviditu dřív než uvěříte grafu</li><li>Proč čisté výsledky po poplatcích a out-of-sample testy poráží cherry-picking</li><li>Náš redakční standard: každé číslo na CryptoCzechia má zdroj a datum</li></ul>
-    <div style="margin-bottom:16px"><a class="mag-cta" href="/cs/clanky/overena-krypto-data-obrat-vysledky-metriky-2026/">Číst celý článek na webu →</a></div>
-    <div class="mag-card-nav"><label class="mag-btn" for="mp8">← Předchozí</label><span class="mag-folio">Strana 10 / 11</span><label class="mag-btn mag-btn-primary" for="mp10">Další →</label></div>
+    <div class="mag-cta-wrap"><a class="mag-cta" href="/cs/clanky/overena-krypto-data-obrat-vysledky-metriky-2026/">Číst celý článek →</a></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
 <article class="mag-sheet" data-page="10">
   <div class="mag-art-col">
-    <img src="/assets/img/mag/back-cover.webp" alt="CryptoCzechia — Nezávislé krypto a finanční médium v Praze" width="1200" height="1600" loading="lazy" decoding="async">
+    <div class="mag-plate">
+      <img src="/assets/img/mag/back-cover.webp" alt="CryptoCzechia — Nezávislé krypto a finanční médium v Praze" width="1200" height="1600" loading="lazy" decoding="async">
+    </div>
   </div>
-  <div class="mag-txt-col">
+  <div class="mag-paper-col">
+    <div class="mag-folio-top">
+      <span>CRYPTOCZECHIA · ISSUE 01</span>
+      <span>11 / 11</span>
+    </div>
     <div class="mag-kicker">ČÍSLO 01 · PROSINEC 2026 · PŘIPRAVENO K TISKU</div>
     <h2 class="mag-h2">CryptoCzechia — Nezávislé krypto a finanční médium v Praze</h2>
+    <div class="mag-rule"></div>
     <p class="mag-lead">Vychází měsíčně v češtině, angličtině a ruštině. Vydavatel: TRENDEDGE s.r.o. (Praha, IČO 24034339). Šéfredaktor: Kostiantyn Bunkovskyi · info@cryptoczechia.com · cryptoczechia.com / cryptoczechia.cz · Telegram @crypto_czechi.</p>
     
-    <div style="margin-bottom:16px"><a class="mag-cta" href="/cs/">Číst celý článek na webu →</a></div>
-    <div class="mag-card-nav"><label class="mag-btn" for="mp9">← Předchozí</label><span class="mag-folio">Strana 11 / 11</span><label class="mag-btn mag-btn-primary" for="mp0">Další →</label></div>
+    <div class="mag-cta-wrap"><a class="mag-cta" href="/cs/">Číst celý článek →</a></div>
+    <div class="mag-folio-bot">
+      <span>PRAGUE · DECEMBER 2026</span>
+      <span>CRYPTOCZECHIA.COM</span>
+    </div>
   </div>
 </article>
   </div>
 
-  <div class="mag-pills-bar" aria-label="Pages">
-    <label class="mag-pill" for="mp0">01</label><label class="mag-pill" for="mp1">02</label><label class="mag-pill" for="mp2">03</label><label class="mag-pill" for="mp3">04</label><label class="mag-pill" for="mp4">05</label><label class="mag-pill" for="mp5">06</label><label class="mag-pill" for="mp6">07</label><label class="mag-pill" for="mp7">08</label><label class="mag-pill" for="mp8">09</label><label class="mag-pill" for="mp9">10</label><label class="mag-pill" for="mp10">11</label>
+  <div class="mag-dock" role="navigation" aria-label="Magazine navigation">
+    <button type="button" class="mag-dock-btn" id="mag-prev-btn">← Zpět</button>
+    <div class="mag-dock-mid">
+      <div class="mag-dock-count" id="mag-dock-count">01 / 11</div>
+      <div class="mag-dock-bar"><div class="mag-dock-fill" id="mag-dock-fill"></div></div>
+    </div>
+    <button type="button" class="mag-dock-btn mag-dock-next" id="mag-next-btn">Další →</button>
   </div>
 </div>
-<script src="/assets/magazine.js?v=c6f4bbd1" defer></script>
+<script src="/assets/magazine.js?v=eb8e79a7" defer></script>
 
 </main>
 <footer class="site-foot">
@@ -266,6 +434,6 @@
 <script src="/assets/behavior.js?v=2d17643b" defer></script>
 <script src="/assets/site.js?v=d2deeec0" defer></script>
 <script src="/assets/consent.js?v=56707191" defer></script>
-<script src="/assets/assist.js?v=d9181ded" data-v="en:2d980e30,cs:18dbcdc9,ru:c918a3ec" defer></script>
+<script src="/assets/assist.js?v=d9181ded" data-v="en:19e50585,cs:5bd95add,ru:a8970042" defer></script>
 </body>
 </html>
