@@ -11,6 +11,13 @@ URL: https://cryptoczechia.com/articles/what-is-bitcoin/ | Published: 2026-12-02
 
 ---
 
+### Bitcoin Self-Custody vs Spot ETP/ETF in Czechia (2026–2027): 5-Year Fee Math, Tax Differences & Counterparty Risk
+URL: https://cryptoczechia.com/articles/bitcoin-self-custody-vs-spot-etf-etp-5-year-cost-tax-czechia-2026/ | Published: 2026-12-10 | Updated: 2026-12-10
+
+
+
+---
+
 ### Fashion in 2026, the year in review. Luxury got pricier, sneakers slipped, and a parcel of clothes from China now costs 3 euros more
 URL: https://cryptoczechia.com/articles/fashion-2026-year-in-review-key-news/ | Published: 2026-12-09 | Updated: 2026-12-09
 
@@ -271,6 +278,13 @@ URL: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/ | Published: 2026-12-02 
 
 ---
 
+### Vlastní držení Bitcoinu vs spotové ETP/ETF v Česku (2026–2027): 5leté náklady, daně a rizika protistrany
+URL: https://cryptoczechia.com/cs/clanky/vlastni-drzeni-bitcoinu-vs-etf-etp-naklady-a-dane-v-cesku-2026/ | Published: 2026-12-10 | Updated: 2026-12-10
+
+
+
+---
+
 ### Móda 2026, ohlédnutí za rokem. Luxus zdražil, tenisky ztratily a balíček s oblečením z Číny stojí o 3 eura víc
 URL: https://cryptoczechia.com/cs/clanky/moda-2026-ohlednuti-za-rokem-hlavni-udalosti/ | Published: 2026-12-09 | Updated: 2026-12-09
 
@@ -526,6 +540,13 @@ URL: https://cryptoczechia.com/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecn
 ## Guides (RU)
 ### Пора узнать, что такое биткоин: простой гид с нуля
 URL: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/ | Published: 2026-12-02 | Updated: 2026-12-05
+
+
+
+---
+
+### Свой Bitcoin против спотовых ETP/ETF в Чехии (2026–2027): расходы за 5 лет, налоги и риски контрагента
+URL: https://cryptoczechia.com/ru/stati/svoj-bitkoin-ili-etf-etp-sravnenie-rashodov-i-nalogov-v-chehii-2026/ | Published: 2026-12-10 | Updated: 2026-12-10
 
 
 
