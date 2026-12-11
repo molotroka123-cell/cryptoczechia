@@ -1,0 +1,10 @@
+snapshot_date,channel,provider,rail,regulatory_status,entry_fee_pct,entry_spread_pct,fx_conversion_pct,network_withdrawal_czk,hw_wallet_czk,annual_ter_pct,ter_5y_compounded_pct,exit_fee_pct,exit_spread_pct,tco_5y_100k_czk_pct,tco_5y_500k_czk_pct
+2026-12-10,Licensed Exchange + Self-Custody,Kraken Pro,SEPA EUR,EU CASP Passport (ESMA),0.25,0.08,0.20,150,1990,0.00,0.00,0.25,0.08,3.00,1.29
+2026-12-10,Licensed Exchange + Self-Custody,Coinmate,Direct CZK,Czech CASP (CNB),0.40,0.25,0.00,150,1990,0.00,0.00,0.40,0.25,3.44,1.73
+2026-12-10,Licensed Exchange + Self-Custody,Coinbase Advanced,SEPA EUR,EU CASP Passport (ESMA),0.40,0.10,0.20,150,1990,0.00,0.00,0.40,0.10,3.34,1.63
+2026-12-10,Czech Online Broker (CASP),Anycoin,Direct CZK,Czech CASP (CNB),0.90,0.60,0.00,150,1990,0.00,0.00,0.90,0.60,5.14,3.43
+2026-12-10,Czech Online Broker (CASP),Simplecoin,Direct CZK,Czech CASP (CNB),1.50,0.70,0.00,150,1990,0.00,0.00,1.50,0.70,6.54,4.83
+2026-12-10,European Bitcoin Spot ETP,CoinShares Physical BTC (Xetra),EUR Brokerage,Regulated ETP (MiFID II),0.20,0.12,0.30,0,0,0.25,1.24,0.20,0.12,2.18,2.18
+2026-12-10,European Bitcoin Spot ETP,21Shares Bitcoin Core (Xetra),EUR Brokerage,Regulated ETP (MiFID II),0.20,0.12,0.30,0,0,0.21,1.05,0.20,0.12,1.99,1.99
+2026-12-10,European Bitcoin Spot ETP,Fidelity Physical BTC (Xetra),EUR Brokerage,Regulated ETP (MiFID II),0.20,0.12,0.30,0,0,0.35,1.74,0.20,0.12,2.68,2.68
+2026-12-10,Bitcoin ATM (Cash CZK),Prague General Bytes ATM (Avg),Cash CZK,Czech CASP Operator,5.50,1.50,0.00,150,1990,0.00,0.00,5.50,1.50,16.14,14.43
