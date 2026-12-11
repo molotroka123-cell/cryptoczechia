@@ -6,7 +6,37 @@
   <description>Nezávislé zprávy o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, kurzy v korunách a bitcoin v Praze. Průvodce pro začátečníky.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Fri, 11 Dec 2026 13:37:07 +0100</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 14:10:48 +0100</lastBuildDate>
+  <item><title>Daňový checklist pro kryptoměny do 31. prosince 2026: limit 100 tis. Kč, 3letý test, EMT a DAC8</title><link>https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/</guid>
+    <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Daně</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-czech-crypto-tax-year-end-2026-checklist.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Praktický daňový checklist před koncem roku 2026 v Česku: § 4(1)(zj) limit 100 000 Kč hrubých příjmů, 3letý časový test a strop 40 mil. Kč, výjimka EMT a exporty pro DAC8.</description></item>
+  <item><title>Dohled ČNB po konci přechodného období MiCA (Q4 2026): 248 žádostí, AI kontrola v ČNB Lab a zásahy proti nelicencovaným firmám</title><link>https://cryptoczechia.com/cs/clanky/dohled-cnb-mica-q4-2026-248-zadosti-ai-kontrola/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/dohled-cnb-mica-q4-2026-248-zadosti-ai-kontrola/</guid>
+    <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Regulace</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-cnb-mica-post-transition-enforcement-q4-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Jak Česká národní banka vymáhá nařízení MiCA po 1. červenci 2026: 248/251 podání, 12 domácích zápisů a 190 pasportovaných CASP, interní AI v ČNB Lab a zákaz externích zprostředkovatelů.</description></item>
+  <item><title>Partners Banka jako první tradiční česká banka v registru MiCA ČNB: bankovní nákup vs. Bitcoin ETP vs. burzy (2026)</title><link>https://cryptoczechia.com/cs/clanky/partners-banka-ceske-banky-krypto-mica-etp-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/partners-banka-ceske-banky-krypto-mica-etp-2026/</guid>
+    <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Banky a ETF</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-partners-banka-cnb-mica-first-czech-bank-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Rozbor vstupu Partners Banka do registru MiCA pod kódem „g“, daňová změna u ETP vs. přímého Bitcoinu podle zákona č. 360/2025 Sb. a srovnání tří hlavních cest v ČR.</description></item>
+  <item><title>Pravidla MiCA pro stablecoiny a EMT před rokem 2027: lednové termíny ESMA, 2 české žádosti o EMT a rozdíl mezi USDC a USDT</title><link>https://cryptoczechia.com/cs/clanky/pravidla-mica-stablecoiny-emt-cesko-2027-usdc-eurc-usdt/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/pravidla-mica-stablecoiny-emt-cesko-2027-usdc-eurc-usdt/</guid>
+    <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Regulace</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-mica-stablecoin-emt-compliance-czechia-2027.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Co se mění pro USDC, EURC a USDT v Česku před lednem 2027: stanovisko ESMA75-113276571-1742, 2 žádosti o EMI u ČNB, články 48–50 MiCA a český zákon o daních z příjmů.</description></item>
+  <item><title>Daně z kryptoměn pro OSVČ a s.r.o. v Česku (2026–2027): paušální daň, účetnictví a DPH</title><link>https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-osvc-sro-cesko-2026-2027-ucetnictvi/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-osvc-sro-cesko-2026-2027-ucetnictvi/</guid>
+    <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Daně</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-czech-osvc-sro-crypto-tax-accounting-2026-2027.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Srovnání daňového a účetního režimu kryptoměn v ČR pro roky 2026–2027: fyzická osoba (§ 10), OSVČ (§ 7 a limit 50 tis. Kč u paušální daně), s.r.o. (zásoby „svého druhu“, 21% DPPO) a DPH dle Hedqvist.</description></item>
   <item><title>Jak koupit první Bitcoin za 5 000 Kč v Česku (2026): praktický návod krok za krokem bez zbytečných poplatků</title><link>https://cryptoczechia.com/cs/clanky/jak-koupit-prvni-bitcoin-za-5000-kc-cesko-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/jak-koupit-prvni-bitcoin-za-5000-kc-cesko-2026/</guid>
     <pubDate>Fri, 11 Dec 2026 13:37:07 +0100</pubDate><category>Trhy</category>

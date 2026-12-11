@@ -6,7 +6,37 @@
   <description>Независимые новости и гиды о криптовалютах в Чехии: регулирование MiCA и ČNB, налоги на криптовалюту, безопасность, рынки и биткоин-сцена Праги.</description><language>ru</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Криптоновости Чехии</title><link>https://cryptoczechia.com/ru/</link></image>
-  <lastBuildDate>Fri, 11 Dec 2026 13:37:07 +0100</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 14:10:48 +0100</lastBuildDate>
+  <item><title>Надзор ČNB после переходного периода MiCA (IV квартал 2026): 248 заявок, ИИ-контроль в ČNB Lab и запреты нелегалам</title><link>https://cryptoczechia.com/ru/stati/nadzor-cnb-mica-q4-2026-248-zayavok-ai-kontrol/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/nadzor-cnb-mica-q4-2026-248-zayavok-ai-kontrol/</guid>
+    <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Регулирование</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-cnb-mica-post-transition-enforcement-q4-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Как Чешский национальный банк применяет MiCA после 1 июля 2026 года: 248/251 заявок, 12 чешских записей и 190 паспортизированных CASP, внутренний ИИ в ČNB Lab и запрет агентов.</description></item>
+  <item><title>Налоговый чек-лист по крипте в Чехии до 31 декабря 2026: лимит 100 тыс. крон, 3 года, EMT и DAC8</title><link>https://cryptoczechia.com/ru/stati/nalogovyj-chek-list-kripta-chehiya-do-31-dekabrya-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/nalogovyj-chek-list-kripta-chehiya-do-31-dekabrya-2026/</guid>
+    <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Налоги</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-czech-crypto-tax-year-end-2026-checklist.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Практический налоговый чек-лист для владельцев криптовалюты в Чехии до 31 декабря 2026: порог 100 000 Kč валовой выручки (§ 4(1)(zj)), 3-летний тест и потолок 40 млн Kč, ловушка EMT и экспорт под DAC8.</description></item>
+  <item><title>Partners Banka стал первым традиционным чешским банком в реестре MiCA ČNB: банковский вход, Bitcoin ETP и биржи в 2026 году</title><link>https://cryptoczechia.com/ru/stati/partners-banka-cheshskie-banki-kripta-mica-etp-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/partners-banka-cheshskie-banki-kripta-mica-etp-2026/</guid>
+    <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Банки и ETF</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-partners-banka-cnb-mica-first-czech-bank-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Как Partners Banka вошёл в реестр MiCA ČNB по коду услуги «g», почему с 2026 года налог на ETP и прямой Bitcoin разошёлся по закону № 360/2025 Sb. и какой канал выбрать.</description></item>
+  <item><title>Правила MiCA для стейблкоинов и EMT к 2027 году: январский дедлайн ESMA, 2 заявки в ČNB и разница между USDC и USDT</title><link>https://cryptoczechia.com/ru/stati/pravila-mica-steyblkoiny-emt-chehiya-2027-usdc-eurc-usdt/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/pravila-mica-steyblkoiny-emt-chehiya-2027-usdc-eurc-usdt/</guid>
+    <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Регулирование</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-mica-stablecoin-emt-compliance-czechia-2027.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Что меняется для USDC, EURC и USDT в Чехии перед январём 2027 года: позиция ESMA75-113276571-1742, 2 заявки на лицензию EMI в ČNB, статьи 48–50 MiCA и налоги в ЧР.</description></item>
+  <item><title>Налоги на крипту для OSVČ и s.r.o. в Чехии (2026–2027): паушал 50 тыс., бухучёт и НДС</title><link>https://cryptoczechia.com/ru/stati/nalogi-na-kriptu-osvc-sro-chehiya-2026-2027-uchet/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/nalogi-na-kriptu-osvc-sro-chehiya-2026-2027-uchet/</guid>
+    <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Налоги</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-czech-osvc-sro-crypto-tax-accounting-2026-2027.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Сравнение налогового и бухгалтерского режимов для крипты в Чехии на 2026–2027 годы: физлица (§ 10), ИП OSVČ (ловушка 50 тыс. крон на paušální daň), компании s.r.o. (21% DPPO и запасы «особого рода») и НДС по делу Hedqvist.</description></item>
   <item><title>Как купить первый Bitcoin на 5 000 крон в Чехии (2026): пошаговый сценарий для новичка без переплат</title><link>https://cryptoczechia.com/ru/stati/pervaya-pokupka-bitkoina-na-5000-kron-chehiya-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/pervaya-pokupka-bitkoina-na-5000-kron-chehiya-2026/</guid>
     <pubDate>Fri, 11 Dec 2026 13:37:07 +0100</pubDate><category>Рынки</category>
