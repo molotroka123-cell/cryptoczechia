@@ -6,7 +6,25 @@
   <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link></image>
-  <lastBuildDate>Fri, 11 Dec 2026 03:11:11 +0100</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 04:54:26 +0100</lastBuildDate>
+  <item><title>DAC8 and Czech Crypto Tax for 2026: What Exchanges Report to Finanční správa and How to Prepare</title><link>https://cryptoczechia.com/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/</guid>
+    <pubDate>Fri, 11 Dec 2026 04:54:26 +0100</pubDate><category>Tax</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-dac8-czech-crypto-tax-2026-guide.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>How EU Directive DAC8 applies to 2026 crypto transactions in Czechia. What exchanges report to Finanční správa, the 3-year and CZK 100,000 exemptions, and your checklist.</description></item>
+  <item><title>How to Buy and Sell Crypto Safely in Czechia (2026–2027): Step-by-Step Guide After MiCA</title><link>https://cryptoczechia.com/articles/how-to-buy-and-sell-crypto-safely-in-czechia-2026-mica-guide/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/how-to-buy-and-sell-crypto-safely-in-czechia-2026-mica-guide/</guid>
+    <pubDate>Fri, 11 Dec 2026 04:54:26 +0100</pubDate><category>Markets</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-cz-buy-sell-crypto-guide-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Practical step-by-step guide to buying and selling Bitcoin, ETH, and USDT legally in Czechia for CZK or EUR after MiCA. ČNB licensing, fees, Travel Rule, and self-custody.</description></item>
+  <item><title>Czech Banks and Crypto Exchange Transfers (2026–2027): AML Checks, SEPA, and Preventing Account Freezes</title><link>https://cryptoczechia.com/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/</guid>
+    <pubDate>Fri, 11 Dec 2026 04:54:26 +0100</pubDate><category>Regulation</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-czech-banks-crypto-policy-index-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>How Czech banks treat SEPA and CZK transfers from crypto exchanges after MiCA. Top AML triggers, safe withdrawal workflow, and exact documents compliance teams ask for.</description></item>
   <item><title>Cyberattacks Hit Czech Interior Ministry and Tax Office: What the eDoklady Outage Teaches Crypto Holders</title><link>https://cryptoczechia.com/articles/czech-interior-ministry-tax-office-cyberattack-crypto-security-lessons/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/czech-interior-ministry-tax-office-cyberattack-crypto-security-lessons/</guid>
     <pubDate>Fri, 11 Dec 2026 03:11:11 +0100</pubDate><category>Security</category>
