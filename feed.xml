@@ -6,7 +6,19 @@
   <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link></image>
-  <lastBuildDate>Fri, 11 Dec 2026 04:54:26 +0100</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 05:33:48 +0100</lastBuildDate>
+  <item><title>Complete Practical Handbook to Crypto, Banks, and Taxes in Czechia (2026–2027)</title><link>https://cryptoczechia.com/articles/complete-practical-handbook-crypto-banks-taxes-czechia-2026-2027/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/complete-practical-handbook-crypto-banks-taxes-czechia-2026-2027/</guid>
+    <pubDate>Fri, 11 Dec 2026 05:33:48 +0100</pubDate><category>Markets</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-cz-complete-crypto-handbook-2026-2027.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>End-to-end practical handbook for Czech residents: buying Bitcoin and stablecoins after MiCA, avoiding Czech bank AML freezes, 0% tax tests, DAC8 reporting, and security.</description></item>
+  <item><title>CryptoCzechia Research (CC-RES-2026-01): Empirical Analysis of Czech Crypto Market Efficiency and Regulation After MiCA</title><link>https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/</guid>
+    <pubDate>Fri, 11 Dec 2026 05:33:48 +0100</pubDate><category>Research</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-cc-research-2026-01.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Original empirical study by CryptoCzechia Research Lab (CC-RES-2026-01, CC BY 4.0): quantitative analysis of ČNB/ESMA CASP licensing, 5-year BTC TCO in CZK, bank AML, and DAC8.</description></item>
   <item><title>DAC8 and Czech Crypto Tax for 2026: What Exchanges Report to Finanční správa and How to Prepare</title><link>https://cryptoczechia.com/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/</guid>
     <pubDate>Fri, 11 Dec 2026 04:54:26 +0100</pubDate><category>Tax</category>
