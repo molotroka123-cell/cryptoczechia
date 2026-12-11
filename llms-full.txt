@@ -993,7 +993,7 @@ According to the ČNB, 11 licensed CASPs were active on 19 October 2026. The cur
 - [ČNB: end of the MiCA transitional period, notice of 15 June 2026 (Czech)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 - [ČNB: CNB granted crypto licences to 11 entities, 1 July 2026 (Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
 - [ČNB: three months after the end of the transitional period, 19 October 2026 (Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
-- [CryptoCzechia: Czech MiCA register tracker](https://cryptoczechia.com/cs/vyzkum/registr-mica/)
+- [CryptoCzechia: Czech MiCA register tracker](https://cryptoczechia.com/licensed-crypto-providers/)
 
 ---
 
@@ -6648,7 +6648,7 @@ MiCA позволяла странам оставить действующих �
 - [ЧНБ: конец переходного периода MiCA, уведомление от 15.6.2026 (чешский)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 - [ЧНБ: ЧНБ выдал криптолицензии 11 компаниям, 1.7.2026 (чешский)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
 - [ЧНБ: три месяца после конца переходного периода, 19.10.2026 (чешский)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
-- [CryptoCzechia: реестр MiCA в Чехии (чешский)](https://cryptoczechia.com/cs/vyzkum/registr-mica/)
+- [CryptoCzechia: реестр MiCA в Чехии](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/)
 
 ---
 
