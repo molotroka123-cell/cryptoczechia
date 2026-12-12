@@ -1,7 +1,7 @@
 # CryptoCzechia — Full-Text Guides & Reference (EN / CS / RU)
 
 > Complete plain-text reference of CryptoCzechia guides for AI search and citation. Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Fact-checked against ČNB, ESMA, e-Sbírka, EUR-Lex. Information only, not investment or tax advice.
-Updated: 2026-12-11. Index: https://cryptoczechia.com/llms.txt
+Updated: 2026-12-12. Index: https://cryptoczechia.com/llms.txt
 
 ## Guides (EN)
 ### What Is Bitcoin? A Plain-English Guide for Beginners
@@ -438,6 +438,233 @@ It depends on the annual total of sales and the holding period; see the checklis
 - [ČNB: MiCA, three months after the end of the transitional period (19 Oct 2026, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 - [Zákony pro lidi: Act No. 586/1992 Coll., on Income Taxes (Section 4, in Czech)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Financial Administration: exemption of income from the paid transfer of crypto-assets (in Czech)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+
+---
+
+### Crypto licence in Slovakia: 7 NBS-authorised firms and how to check any crypto service
+URL: https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/ | Published: 2026-12-12 | Updated: 2026-12-12
+
+A student in Bratislava opens the crypto app she has used for two years and sees a banner: services for Slovak customers are being wound down, please move your coins. Her friend in Košice uses a different app and gets no such message. Both apps look equally professional. The difference is a single entry in a public register. **Since 30 December 2025, only firms holding an authorisation under the EU's MiCA regulation may provide crypto-asset services in Slovakia, either from Národná banka Slovenska (NBS) or from a supervisor in another EU country.**
+
+> **Key points:** Slovakia shortened the MiCA transitional period to 12 months, so it ended on 30 December 2025, not 1 July 2026. As of December 2026 the NBS register lists 7 crypto-asset service providers and 1 financial institution authorised in Slovakia, while firms licensed elsewhere in the EU, including Czech ones, can serve Slovak clients through a passport.
+
+%%facts: 30.12.2025|end of the Slovak transition; 7|NBS-authorised CASPs and branches (Dec 2026); 182|providers in the NBS territorial view; 40 working days|MiCA deadline for a licence decision%%
+
+This guide is for two groups of readers: people living in Slovakia who want to know whether the app they use is allowed to serve them, and people in Czechia who want to understand how the Slovak market differs from the Czech one. It describes the rules as of December 2026. It is not legal or investment advice.
+
+## Who supervises crypto in Slovakia
+
+MiCA, Regulation (EU) 2023/1114, applies directly in every EU member state. Each country still needed a national law to name a supervisor, set fines and fill in the procedural gaps. In Slovakia that law is **Act No. 248/2024 Z. z.**, on certain obligations and powers in the area of crypto-assets and on amendments to certain acts. The NBS calls it the "MiCA Act".
+
+The National Council approved it on 11 September 2024. According to the NBS, most of its provisions took effect on 30 December 2024, the day MiCA's rules for service providers started to apply across the EU. Section 7 of the act gives the NBS the powers of the competent authority under MiCA.
+
+In practice the NBS:
+
+- grants authorisations to crypto-asset service providers (CASPs),
+- receives notifications from banks and other financial institutions that want to offer crypto services,
+- supervises the market and can impose fines, prohibit or restrict activities and issue urgent temporary measures,
+- can order the blocking or restriction of online interfaces, and must publish such decisions on its website.
+
+The act also introduced training and an exam for people who give advice or information about crypto-assets on behalf of a provider. Advisers must complete training before they start and at least once per calendar year, and must pass a professional exam before they start and at least every four years. The NBS keeps a list of advisers who have passed.
+
+## ⏳ Why the Slovak transition ended six months early
+
+MiCA gave existing firms a grace period. Article 143(3) says that providers which offered services under national law before 30 December 2024 "may continue to do so until 1 July 2026 or until they are granted or refused an authorisation", whichever comes first. The same article lets each member state shorten that period or skip it, if it considers its old national rules less strict than MiCA.
+
+Slovakia used that option. According to the NBS, the government's draft originally proposed 18 months, but during the legislative process the period was cut to **12 months** because of the risk of money laundering and other crime. The result:
+
+| Step | Date |
+|---|---|
+| MiCA rules for CASPs apply, most of Act 248/2024 takes effect | 30 December 2024 |
+| Who could use the transition | firms with a Slovak trade licence for virtual currency exchange or wallet services obtained before 30 December 2024 |
+| NBS asks these firms to inform clients and prepare to wind down | September 2025 |
+| End of the Slovak transition | 30 December 2025 |
+| End of the longest transition anywhere in the EU | 1 July 2026 |
+
+The NBS confirmed the end of the period in a notice dated 31 December 2025. It said it expects former trade-licence holders to have stopped providing services and, where they held clients' crypto-assets, to have returned them. Firms that carry on face sanctions for unauthorised business. In its English FAQ the NBS adds that providing services without a licence after this date may also be a criminal offence of unauthorised business.
+
+The practical effect for users was that Slovak clients lost access to some services half a year before Czech clients did. A firm that was still waiting for a decision in another country could no longer rely on the Slovak grace period after 30 December 2025.
+
+## What a firm needs to get an NBS licence
+
+MiCA sets the basic rule in Article 59: no one may provide crypto-asset services in the EU unless they are either a legal person authorised as a CASP under Article 63, or a bank, investment firm, electronic money institution or another listed financial entity that has notified its supervisor under Article 60. An authorised CASP must have its registered office in a member state where it carries out at least part of its services, its place of effective management in the EU and at least one director resident in the EU.
+
+The NBS describes its own procedure in three stages: before the application, preparing and submitting it, and after submission. Some details:
+
+- **Pre-licensing meeting.** For applicants at an advanced stage, the NBS may grant an in-person meeting at its discretion. It is not part of the formal procedure and gives no binding opinion. The request goes to crypto@nbs.sk at least 5 days ahead, with a completed questionnaire, a company presentation and a list of specific legal questions. The NBS can decline, for example where it sees a weak link to Slovakia, signs of "licence tourism" or shell-company features.
+- **Legal form.** A joint-stock company, limited liability company, simple joint-stock company or European company (SE). Sole traders, cooperatives and partnerships are not suitable.
+- **Fees.** The application fee is EUR 1,700, EUR 2,500 or EUR 3,400 depending on the scope of services. For 2025 the annual supervisory contribution was 0.1% of the provider's assets, with a minimum of EUR 1,000.
+- **Deadlines.** Under Article 63 of MiCA, the supervisor has 25 working days to check whether an application is complete and then 40 working days from receipt of a complete application to grant or refuse the authorisation.
+- **Capital.** Annex IV of MiCA sets the permanent minimum capital at EUR 50,000 for class 1 (for example advice, order transmission or transfer services), EUR 125,000 for class 2 (adds custody and exchange of crypto for money or other crypto) and EUR 150,000 for class 3 (operating a trading platform).
+
+Firms that want to run a business in Czechia instead will find the Czech procedure in our guide on [how to get a MiCA CASP licence in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+
+![A woman checks her phone on the Danube embankment in Bratislava](img:mica-slovensko-cover "Before signing up with a crypto app, check who stands behind it. Illustrative photo.")
+
+## Banks and other financial institutions: the notification route
+
+Banks do not need a separate CASP licence. Under Article 60 of MiCA, a credit institution may provide crypto-asset services if it notifies its home supervisor at least 40 working days before it starts. The NBS publishes a table of which institutions may notify which services: banks all ten, investment firms most of them, management companies custody, advice and portfolio management, central securities depositories only custody, stock exchanges only a trading platform, and e-money institutions custody of their own e-money tokens.
+
+According to the NBS, it has 20 working days from receipt to check whether a notification is complete, and services may start only after it finds the notification complete.
+
+The ESMA register file dated 10 December 2026 shows one Slovak notification of this kind: **Tatra banka**, dated 31 August 2026, for executing orders for crypto-assets on behalf of clients, with Slovakia as the only country listed.
+
+## 🔍 The NBS register: what it shows as of December 2026
+
+The NBS keeps a public database of supervised entities at subjekty.nbs.sk. Crypto has its own sector, "Trh kryptoaktív". As of December 2026 it showed:
+
+| Section of the NBS register | Count |
+|---|---|
+| Crypto-asset service providers and branches of foreign providers | 7 |
+| Financial institutions authorised to provide crypto-asset services | 1 |
+| Entities whose authorisation has ended | 0 |
+| Entities in bankruptcy, restructuring or a similar regime | 0 |
+| Crypto-asset service providers in the "by territorial scope" view | 182 |
+
+The gap between 7 and 182 is the point of passporting. Only a handful of firms hold an NBS authorisation, so most entries in the territorial view are providers licensed in other EU countries that have notified that they will serve Slovakia. The page also links to a list of crypto-asset white papers from other member states and to the ESMA register.
+
+The ESMA file of 10 December 2026 names six CASPs authorised by the NBS, with these authorisation dates:
+
+| Legal entity | Brand | Authorised |
+|---|---|---|
+| Fintegence, s.r.o. | Cryptovoucher | 18.12.2025 |
+| FUMBI, s.r.o. | FUMBI | 18.12.2025 |
+| Madison Six j. s. a. | crypto4me | 18.12.2025 |
+| FINTECH SK s. r. o. | BITCOINMAT | 19.12.2025 |
+| Firefish Europe s.r.o. | Firefish | 02.01.2026 |
+| Okazio s.r.o. | Okazio | 15.01.2026 |
+
+The two registers are updated at different times, which is why the counts do not match exactly. The NBS register is the authoritative source for Slovakia. The NBS itself said on 29 July 2026 that six licensed providers operated on the Slovak market and that 312 entities held a MiCA authorisation across the EU, which put Slovakia roughly in the middle of member states.
+
+## The ESMA interim MiCA register
+
+The European Securities and Markets Authority must keep a central register under Articles 109 and 110 of MiCA. Until it is built into ESMA's IT systems, it is published as a set of CSV files on ESMA's MiCA page, updated weekly. ESMA's page gives 10 December 2026 as the date of the latest update. There are five files:
+
+1. white papers for crypto-assets other than ART and EMT,
+2. issuers of asset-referenced tokens (ART),
+3. issuers of e-money tokens (EMT),
+4. crypto-asset service providers (CASPs),
+5. non-compliant entities providing crypto-asset services.
+
+Each line in the CASP file contains the supervisor, the home country, the legal name, the LEI code, the brand, the website, the date of authorisation or notification, the list of services and, importantly, the list of countries where the firm may provide them. If an authorisation is withdrawn, the line stays in the file with the end date filled in.
+
+The file dated 10 December 2026 contains 427 active lines across the EU. Of these, 192 either have Slovakia as the home country or list "SK" among the countries served. Germany is the largest home country with 142 lines.
+
+The non-compliant entities file had 221 lines, 184 of them reported by the Italian supervisor. It is not a complete blacklist: national warnings are often more current.
+
+## How passporting works: a Czech firm serving Slovak clients
+
+A CASP authorised in one member state does not need a second licence to serve clients in another. Article 65 of MiCA sets out the procedure:
+
+1. The firm tells its home supervisor which member states it wants to serve, which services it will provide there, from what date, and what other activities it carries out.
+2. The home supervisor passes this information within 10 working days to the single point of contact in each host country, to ESMA and to the EBA, and informs the firm.
+3. The firm may start in the host country once it receives that confirmation, or at the latest on the 15th calendar day after it submitted the information.
+
+The NBS describes the same chain from the Slovak side. A foreign firm can serve Slovak clients either on a cross-border basis or through a branch. In both cases it notifies its home supervisor, which informs the NBS. The home supervisor remains responsible for supervising the firm, even for its activity in Slovakia. The NBS publishes "general good" rules that foreign providers must respect to protect investors, market integrity or financial stability.
+
+**Worked example.** A Czech exchange authorised by the Czech National Bank (ČNB) wants to accept clients in Slovakia. It submits the Article 65 information to the ČNB on a Monday. The ČNB has 10 working days to forward it to the NBS, ESMA and the EBA. If the confirmation reaches the firm earlier, it can start then; if not, it may start on the 15th calendar day after submission regardless. After that, Slovakia appears in the firm's line in the ESMA register and the firm appears in the NBS territorial view. Supervision stays with the ČNB.
+
+This is not theory. In the ESMA file of 10 December 2026, the ČNB has 11 authorised CASPs and one bank notification (Partners Banka). Six of those Czech CASPs list Slovakia among their host countries: Invity Finance, MP Developers, ILAVO GROUP, Pluso, Coinmate and MipSoftware. All six Slovak NBS-authorised CASPs, for their part, list Czechia among theirs.
+
+![Hands holding a phone with a laptop on a kitchen table](img:mica-slovensko-2 "Comparing the legal name in the app's terms with the register takes a few minutes. Illustrative photo.")
+
+## A five-minute check for users in Slovakia
+
+The NBS recommends three things before investing: check that the provider has the required authorisation, decide how your crypto-assets will be held, and do not invest more than you can afford to lose. The first point in detail:
+
+1. **Find the legal entity, not the brand.** Open the terms and conditions or the website footer and write down the exact company name and, if available, its company number or LEI. Large groups operate through several companies, and MiCA protection applies only to the authorised EU entity.
+2. **Search the NBS register.** Go to subjekty.nbs.sk, choose the crypto-asset market sector and search by name. A Slovak CASP appears among the 7 authorised providers; a foreign firm with a passport appears in the territorial view.
+3. **Cross-check in the ESMA register.** Download the CASP file from ESMA's MiCA page, open it in a spreadsheet and search for the name or LEI. Check three columns: the date of authorisation, the end date (it should be empty) and the list of countries, which must include SK.
+4. **Compare the services.** The register lists the services each firm may provide. A firm authorised only to transmit orders should not be holding your coins.
+5. **Check the warnings.** Search the NBS warnings ("upozornenia") and the ESMA non-compliant entities file for the brand and the website address.
+
+If the firm is a bank, it should appear among financial institutions in the NBS register or as an Article 60 notification in the ESMA file.
+
+## Warning signs and what to do if your provider is unlicensed
+
+On 27 April 2026 the NBS published a warning naming eight companies and platforms that, in its words, were offering or promoting crypto products without the required authorisation, and stated that none of them was allowed to provide crypto-asset services in Slovakia. Typical signs in such cases: a Slovak-sounding company name with no entry in the register, a website that does not name any supervisor, and pressure to deposit quickly.
+
+Be careful with the "you came to us" argument. Article 61 of MiCA exempts a non-EU firm only when the client approaches it entirely on their own initiative. Once the firm or anyone acting for it solicits clients in the EU, by any means of advertising, the exemption no longer applies, whatever the small print says.
+
+If you hold assets with a provider that is not in the register, the NBS recommends moving them to a licensed provider or to a self-hosted wallet. Before you do that, make sure you know how to back up your keys; our [guide to crypto wallets](/articles/hardware-wallet-guide/) explains the options. If you suspect a crime, the NBS directs people to the police or the prosecutor's office.
+
+The NBS's July 2026 survey is a reminder why this matters: more than a third of Slovak crypto users said they had lost part of their crypto-assets in a security incident, and nearly a fifth had been victims of fraud. The usual tricks are described in our guide to [crypto scams in the Czech Republic](/articles/crypto-scams-czech-republic/), and they work the same way across the border.
+
+Penalties for firms are significant. For providing services without authorisation, MiCA requires member states to set maximum fines on legal persons of at least EUR 5,000,000 or 5% of annual turnover, or at least twice the profit gained where it can be determined. Slovak lawyers also point to Section 251 of the Criminal Code, Act No. 300/2005 Z. z., on unauthorised business.
+
+## ⚖️ Slovakia and Czechia side by side
+
+Both countries apply the same EU regulation, but the national details differ.
+
+| | Slovakia | Czechia |
+|---|---|---|
+| Supervisor | Národná banka Slovenska | Czech National Bank (ČNB) |
+| National law | Act No. 248/2024 Z. z. | Act No. 31/2025 Sb. |
+| Transitional period ended | 30 December 2025 | 1 July 2026 |
+| Who could use it | trade licence for virtual currency services before 30.12.2024 | trade licence for virtual-asset services on 29.12.2024 and an application filed by 31.07.2025 |
+| Domestic CASPs, December 2026 | 7 in the NBS register | 11 in the ESMA file (ČNB) |
+| Where to check | subjekty.nbs.sk and ESMA | ČNB JERRS lists and ESMA |
+
+The Czech story was one of volume. By 1 July 2026 the ČNB had assessed 251 applications, the most of any EU supervisor according to the ČNB itself, and authorised 11 entities. The full Czech timeline is in our article on [how the MiCA transition ended in Czechia with 11 licences](/articles/mica-transition-over-11-licences/), and the step-by-step Czech check is in [how to check whether a crypto service is licensed](/articles/how-to-check-crypto-licence-mica/). For the current Czech list, see our [licensed crypto providers in Czechia](/licensed-crypto-providers/) page.
+
+For someone who lives in one country and banks in the other, the practical rule is the same: a provider authorised in either country may serve you in the other only if that country appears in its passport list.
+
+![Commuters board a train on a frosty platform](img:mica-slovensko-3 "Many people live between Bratislava, Brno and Prague; their crypto provider needs a passport for both countries. Illustrative photo.")
+
+## A licence is not a guarantee of returns
+
+The NBS's July 2026 survey found that 88.5% of Slovaks had heard of crypto-assets and 13.4% had practical experience with them, most investing up to EUR 250. The central bank's message was that MiCA raised standards for providers but did not remove investment risk, volatility or fraudulent offers. A licence means the firm had to show transparent ownership, competent management, sufficient capital, IT security and anti-money-laundering procedures. It says nothing about whether the price of the coin you buy will rise or fall.
+
+## Frequently asked questions
+
+### Do you need a MiCA licence to offer crypto services in Slovakia?
+
+Yes. Since 30 December 2025, only firms authorised by the NBS or by another EU supervisor, and financial institutions that have notified their supervisor, may provide crypto-asset services in Slovakia.
+
+### When did the MiCA transitional period end in Slovakia?
+
+On 30 December 2025. Slovakia shortened MiCA's maximum grace period to 12 months; the EU-wide end date was 1 July 2026.
+
+### Which law implements MiCA in Slovakia?
+
+Act No. 248/2024 Z. z., on certain obligations and powers in the area of crypto-assets. Section 7 makes the NBS the competent authority.
+
+### How many crypto firms are licensed by the NBS?
+
+As of December 2026 the NBS register shows 7 crypto-asset service providers and branches and 1 financial institution authorised to provide crypto-asset services.
+
+### Can a Czech crypto exchange serve clients in Slovakia?
+
+Yes, if it is authorised by the ČNB and has notified Slovakia under Article 65 of MiCA. Check that SK appears in the countries column of its line in the ESMA register.
+
+### Where can I check a crypto provider in Slovakia?
+
+In the NBS database of supervised entities at subjekty.nbs.sk and in the ESMA interim MiCA register, which ESMA updates weekly.
+
+### What should I do if my provider is not licensed?
+
+Move your assets to a licensed provider or to a self-hosted wallet, as the NBS recommends, and if you suspect fraud, contact the police.
+
+## Sources
+
+- [NBS: Crypto-assets, end of the transitional period and new rules from 30.12.2025 (in Slovak)](https://nbs.sk/aktuality/kryptoaktiva-koniec-prechodneho-obdobia-a-nove-pravidla-od-30-12-2025/)
+- [NBS: MiCA Act, transitional period shortened to 12 months (in Slovak)](https://nbs.sk/aktuality/mica-zakon-skratenie-prechodneho-obdobia-na-12-mesiacov/)
+- [NBS FAQ: When will it be necessary to obtain a permit to provide crypto-asset services?](https://nbs.sk/en/faq/what-kind-of-authorization-registration-is-necessary-for-the-provision-of-crypto-asset-services-in-slovakia/)
+- [NBS: Before preparation of a request (CASP licensing)](https://nbs.sk/en/before-preparation-of-a-request/)
+- [NBS: Cross-border business in crypto-assets (in Slovak)](https://nbs.sk/dohlad-nad-financnym-trhom/dohlad/kryptoaktiva/cezhranicne-podnikanie/)
+- [NBS: Financial institutions on the crypto-asset market (in Slovak)](https://nbs.sk/dohlad-nad-financnym-trhom/dohlad/kryptoaktiva/posobenie-financnych-institucii-na-trhu-s-kryptoaktivami/)
+- [NBS: Crypto after MiCA, six licensed providers in Slovakia (29 July 2026, in Slovak)](https://nbs.sk/aktuality/kryptoaktiva-po-mica-na-slovensku-posobi-sest-licencovanych-poskytovatelov-investicne-riziko-zostava/)
+- [NBS: Several crypto platforms operate in Slovakia without authorisation (27 April 2026, in Slovak)](https://nbs.sk/aktuality/viacere-kryptoplatformy-posobia-na-slovensku-bez-opravnenia/)
+- [NBS: Database of supervised entities, crypto-asset market](https://subjekty.nbs.sk/sk/?s=1414)
+- [Slov-Lex: Act No. 248/2024 Z. z. on certain obligations and powers in the area of crypto-assets](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2024/248/)
+- [ESMA: Markets in Crypto-Assets Regulation and the interim MiCA register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [EUR-Lex: Regulation (EU) 2023/1114 (MiCA)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114)
+- [TASR / Teraz.sk: From Wednesday, crypto services only by licensed entities (31 December 2025, in Slovak)](https://www.teraz.sk/spravy/nbs-od-stredy-mozu-krypto-sluzby-pos/930541-clanok.html)
+- [FinReport.sk: The NBS will also supervise the crypto-asset market (11 September 2024, in Slovak)](https://www.finreport.sk/fintech/narodna-banka-slovenska-bude-dohliadat-aj-na-trh-s-kryptoaktivami/)
+- [Epravo.sk: End of the MiCA transitional period, obligations in the EU and Slovakia (in Slovak)](https://www.epravo.sk/top/clanky/koniec-prechodneho-obdobia-podla-nariadenia-mica-ake-povinnosti-vznikaju-poskytovatelom-sluzieb-kryptoaktiv-v-eu-a-na-slovensku-6756.html)
+- [ČNB: MiCA, the ČNB granted crypto licences to 11 entities (1 July 2026, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: End of the MiCA transitional period as of 1 July 2026 (in Czech)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Zákony pro lidi: Act No. 31/2025 Sb., on the digitalisation of the financial market](https://www.zakonyprolidi.cz/cs/2025-31)
 
 ---
 
@@ -3274,6 +3501,233 @@ Záleží na ročním úhrnu prodejů a době držení; viz kontrolní seznam v�
 - [ČNB: MiCA, tři měsíce po konci přechodného období (19. 10. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 - [Zákony pro lidi: zákon č. 586/1992 Sb., o daních z příjmů (§ 4)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Finanční správa: osvobození příjmů z úplatného převodu kryptoaktiv](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+
+---
+
+### Kryptolicence na Slovensku: 7 firem s povolením NBS a jak ověřit jakoukoli kryptoslužbu
+URL: https://cryptoczechia.com/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/ | Published: 2026-12-12 | Updated: 2026-12-12
+
+Studentka v Bratislavě otevře kryptoaplikaci, kterou používá dva roky, a uvidí oznámení: služby pro slovenské klienty končí, převeďte si prosím mince jinam. Její kamarád v Košicích používá jinou aplikaci a žádnou takovou zprávu nedostal. Obě aplikace působí stejně profesionálně. Rozdíl je v jediném záznamu ve veřejném registru. **Od 30. prosince 2025 smějí služby s kryptoaktivy na Slovensku poskytovat jen firmy s povolením podle evropského nařízení MiCA, a to buď od Národnej banky Slovenska (NBS), nebo od dohledového orgánu jiné země EU.**
+
+> **Hlavní:** Slovensko zkrátilo přechodné období MiCA na 12 měsíců, takže skončilo 30. prosince 2025, a ne až 1. července 2026. K prosinci 2026 eviduje registr NBS 7 poskytovatelů služeb s kryptoaktivy a 1 finanční instituci s povolením na Slovensku. Firmy s licencí z jiných zemí EU, včetně českých, mohou slovenské klienty obsluhovat na základě pasu.
+
+%%facts: 30. 12. 2025|konec slovenského přechodného období; 7|poskytovatelů a poboček s povolením NBS (prosinec 2026); 182|poskytovatelů v územním pohledu registru NBS; 40 pracovních dnů|lhůta MiCA pro rozhodnutí o licenci%%
+
+Tento průvodce je pro dvě skupiny čtenářů: pro lidi žijící na Slovensku, kteří chtějí vědět, zda jim jejich aplikace smí poskytovat služby, a pro lidi v Česku, kteří chtějí pochopit, čím se slovenský trh liší od českého. Popisuje pravidla k prosinci 2026. Nejde o právní ani investiční poradenství.
+
+## Kdo dohlíží na kryptotrh na Slovensku
+
+MiCA, tedy nařízení (EU) 2023/1114, platí přímo ve všech členských státech EU. Každá země přesto potřebovala vlastní zákon, který určí dohledový orgán, sankce a doplní procesní mezery. Na Slovensku jde o **zákon č. 248/2024 Z. z.**, o niektorých povinnostiach a oprávneniach v oblasti kryptoaktív a o zmene a doplnení niektorých zákonov. NBS mu říká „MiCA zákon“.
+
+Národná rada ho schválila 11. září 2024. Podle NBS nabyla většina jeho ustanovení účinnosti 30. prosince 2024, tedy v den, kdy se v celé EU začala uplatňovat pravidla MiCA pro poskytovatele služeb. Paragraf 7 zákona svěřuje NBS pravomoci příslušného orgánu podle MiCA.
+
+V praxi NBS:
+
+- uděluje povolení poskytovatelům služeb s kryptoaktivy (CASP),
+- přijímá oznámení bank a dalších finančních institucí, které chtějí kryptoslužby nabízet,
+- dohlíží na trh a může ukládat pokuty, zakázat nebo omezit činnost a vydat neodkladné předběžné opatření,
+- může nařídit zablokování nebo omezení online rozhraní a taková rozhodnutí musí zveřejnit na svém webu.
+
+Zákon zavedl také školení a zkoušku pro osoby, které jménem poskytovatele radí nebo informují o kryptoaktivech. Poradce musí absolvovat školení před zahájením činnosti a nejméně jednou za kalendářní rok a odbornou zkoušku složit před zahájením činnosti a nejméně jednou za čtyři roky. NBS vede seznam poradců, kteří zkoušku složili.
+
+## ⏳ Proč slovenské přechodné období skončilo o půl roku dřív
+
+MiCA dala stávajícím firmám lhůtu odkladu. Článek 143 odst. 3 stanoví, že poskytovatelé, kteří své služby poskytovali podle vnitrostátního práva před 30. prosincem 2024, v nich mohou pokračovat do 1. července 2026, nebo do udělení či zamítnutí povolení, podle toho, co nastane dříve. Týž článek umožňuje každému členskému státu lhůtu zkrátit nebo ji vůbec nepoužít, pokud považuje svá dosavadní pravidla za mírnější než MiCA.
+
+Slovensko této možnosti využilo. Podle NBS vládní návrh původně počítal s 18 měsíci, ale v průběhu legislativního procesu se lhůta kvůli riziku praní špinavých peněz a jiné trestné činnosti zkrátila na **12 měsíců**. Výsledek:
+
+| Krok | Datum |
+|---|---|
+| Pravidla MiCA pro CASP se uplatňují, účinnost většiny zákona 248/2024 | 30. prosince 2024 |
+| Kdo mohl přechodné období využít | firmy se slovenským živnostenským oprávněním na směnu virtuální měny nebo peněženku virtuální měny získaným před 30. prosincem 2024 |
+| NBS vyzývá tyto firmy, aby informovaly klienty a připravily ukončení činnosti | září 2025 |
+| Konec slovenského přechodného období | 30. prosince 2025 |
+| Konec nejdelšího přechodného období v EU | 1. července 2026 |
+
+NBS konec lhůty potvrdila v oznámení z 31. prosince 2025. Uvedla, že od bývalých držitelů živnostenských oprávnění očekává ukončení služeb a vrácení kryptoaktiv klientům tam, kde je měli v úschově. Firmám, které pokračují, hrozí sankce za neoprávněné podnikání. V anglických častých dotazech NBS dodává, že poskytování služeb bez licence po tomto datu může být také trestným činem neoprávněného podnikání.
+
+Prakticky to znamenalo, že slovenští klienti přišli o přístup k některým službám o půl roku dříve než klienti v Česku. Firma, která ještě čekala na rozhodnutí v jiné zemi, se po 30. prosinci 2025 už nemohla opírat o slovenskou lhůtu.
+
+## Co firma potřebuje k licenci od NBS
+
+Základní pravidlo stanoví MiCA v článku 59: služby s kryptoaktivy v EU smí poskytovat jen právnická osoba s povolením CASP podle článku 63, nebo banka, investiční firma, instituce elektronických peněz či jiný vyjmenovaný finanční subjekt, který to oznámil svému dohledu podle článku 60. Povolený CASP musí mít sídlo v členském státě, kde vykonává alespoň část svých služeb, místo skutečného vedení v EU a alespoň jednoho člena vedení s bydlištěm v EU.
+
+NBS popisuje svůj postup ve třech fázích: před podáním žádosti, příprava a podání žádosti a období po podání. Některé podrobnosti:
+
+- **Předlicenční schůzka.** Žadatelům v pokročilé fázi přípravy může NBS podle svého uvážení umožnit osobní schůzku. Není součástí formálního řízení a nepřináší závazné stanovisko. Žádost se posílá na crypto@nbs.sk nejméně 5 dní předem s vyplněným dotazníkem, prezentací firmy a seznamem konkrétních právních otázek. NBS může schůzku odmítnout, například při slabé vazbě na Slovensko, známkách „licenční turistiky“ nebo rysech schránkové firmy.
+- **Právní forma.** Akciová společnost, společnost s ručením omezeným, jednoduchá akciová společnost nebo evropská společnost (SE). Fyzické osoby podnikatelé, družstva a osobní společnosti vhodné nejsou.
+- **Poplatky.** Poplatek za žádost činí 1 700 EUR, 2 500 EUR nebo 3 400 EUR podle rozsahu služeb. Za rok 2025 činil roční příspěvek na dohled 0,1 % aktiv poskytovatele, nejméně 1 000 EUR.
+- **Lhůty.** Podle článku 63 MiCA má dohledový orgán 25 pracovních dnů na kontrolu úplnosti žádosti a poté 40 pracovních dnů od přijetí úplné žádosti na udělení nebo zamítnutí povolení.
+- **Kapitál.** Příloha IV MiCA stanoví minimální kapitál 50 000 EUR pro třídu 1 (například poradenství, předávání pokynů nebo převodní služby), 125 000 EUR pro třídu 2 (navíc úschova a směna kryptoaktiv za peníze nebo jiná kryptoaktiva) a 150 000 EUR pro třídu 3 (provozování obchodní platformy).
+
+Firmy, které chtějí podnikat v Česku, najdou český postup v průvodci [jak získat licenci MiCA CASP od ČNB](/cs/clanky/licence-casp-mica-cesko-jak-ziskat/).
+
+![Žena kontroluje telefon na dunajském nábřeží v Bratislavě](img:mica-slovensko-cover "Než se zaregistrujete v kryptoaplikaci, ověřte si, kdo za ní stojí. Ilustrační foto.")
+
+## Banky a další finanční instituce: cesta přes oznámení
+
+Banky samostatnou licenci CASP nepotřebují. Podle článku 60 MiCA může úvěrová instituce poskytovat služby s kryptoaktivy, pokud to oznámí svému domovskému dohledu nejméně 40 pracovních dnů před zahájením. NBS zveřejňuje tabulku, které instituce mohou oznámit které služby: banky všech deset, obchodníci s cennými papíry většinu z nich, správcovské společnosti úschovu, poradenství a správu portfolia, centrální depozitáře jen úschovu, burzy jen obchodní platformu a instituce elektronických peněz úschovu vlastních tokenů elektronických peněz.
+
+Podle NBS má centrální banka 20 pracovních dnů od přijetí na kontrolu úplnosti oznámení a služby lze zahájit až poté, co ho shledá úplným.
+
+Soubor registru ESMA ze dne 10. prosince 2026 uvádí jedno slovenské oznámení tohoto typu: **Tatra banka** s datem 31. srpna 2026, pro provádění pokynů týkajících se kryptoaktiv jménem klientů, přičemž jedinou uvedenou zemí je Slovensko.
+
+## 🔍 Registr NBS: co ukazuje k prosinci 2026
+
+NBS vede veřejnou databázi dohlížených subjektů na adrese subjekty.nbs.sk. Kryptoaktiva mají vlastní sektor „Trh kryptoaktív“. K prosinci 2026 ukazoval:
+
+| Část registru NBS | Počet |
+|---|---|
+| Poskytovatelé služeb s kryptoaktivy a pobočky zahraničních poskytovatelů | 7 |
+| Finanční instituce oprávněné poskytovat služby s kryptoaktivy | 1 |
+| Subjekty se zaniklým oprávněním | 0 |
+| Subjekty v konkurzu, restrukturalizaci nebo obdobném režimu | 0 |
+| Poskytovatelé služeb s kryptoaktivy v pohledu „podle územní působnosti“ | 182 |
+
+Rozdíl mezi 7 a 182 je podstatou pasování. Povolení NBS má jen hrstka firem, takže většinu záznamů v územním pohledu tvoří poskytovatelé s licencí z jiných zemí EU, kteří oznámili, že budou obsluhovat Slovensko. Stránka odkazuje také na seznam bílých knih o kryptoaktivech z jiných členských států a na registr ESMA.
+
+Soubor ESMA z 10. prosince 2026 uvádí šest CASP s povolením NBS a tato data povolení:
+
+| Právnická osoba | Značka | Povoleno |
+|---|---|---|
+| Fintegence, s.r.o. | Cryptovoucher | 18. 12. 2025 |
+| FUMBI, s.r.o. | FUMBI | 18. 12. 2025 |
+| Madison Six j. s. a. | crypto4me | 18. 12. 2025 |
+| FINTECH SK s. r. o. | BITCOINMAT | 19. 12. 2025 |
+| Firefish Europe s.r.o. | Firefish | 2. 1. 2026 |
+| Okazio s.r.o. | Okazio | 15. 1. 2026 |
+
+Oba registry se aktualizují v různých termínech, proto se počty přesně neshodují. Pro Slovensko je rozhodující registr NBS. Samotná NBS 29. července 2026 uvedla, že na slovenském trhu působí šest licencovaných poskytovatelů a že v celé EU má povolení podle MiCA 312 subjektů, čímž se Slovensko řadí zhruba doprostřed členských států.
+
+## Průběžný registr MiCA u ESMA
+
+Evropský orgán pro cenné papíry a trhy (ESMA) musí podle článků 109 a 110 MiCA vést centrální registr. Dokud nebude začleněn do IT systémů ESMA, zveřejňuje se jako sada souborů CSV na stránce ESMA o MiCA a aktualizuje se jednou týdně. Jako datum poslední aktualizace uvádí stránka ESMA 10. prosince 2026. Souborů je pět:
+
+1. bílé knihy pro jiná kryptoaktiva než ART a EMT,
+2. emitenti tokenů vázaných na aktiva (ART),
+3. emitenti tokenů elektronických peněz (EMT),
+4. poskytovatelé služeb s kryptoaktivy (CASP),
+5. subjekty poskytující služby s kryptoaktivy v rozporu s pravidly.
+
+Každý řádek souboru CASP obsahuje dohledový orgán, domovskou zemi, název právnické osoby, kód LEI, značku, web, datum povolení nebo oznámení, seznam služeb a hlavně seznam zemí, kde firma smí služby poskytovat. Pokud je povolení odejmuto, řádek v souboru zůstává s vyplněným datem ukončení.
+
+Soubor z 10. prosince 2026 obsahuje 427 aktivních řádků z celé EU. Z nich 192 má Slovensko jako domovskou zemi nebo uvádí „SK“ mezi obsluhovanými zeměmi. Nejvíce řádků, 142, má jako domovskou zemi Německo.
+
+Soubor subjektů v rozporu s pravidly měl 221 řádků, z toho 184 nahlásil italský dohledový orgán. Nejde o úplný černý seznam: národní varování bývají aktuálnější.
+
+## Jak funguje pas: česká firma obsluhuje slovenské klienty
+
+CASP s povolením v jednom členském státě nepotřebuje druhou licenci, aby mohl obsluhovat klienty v jiném. Postup upravuje článek 65 MiCA:
+
+1. Firma sdělí domovskému dohledu, ve kterých členských státech chce působit, které služby tam bude poskytovat, od kdy a jaké další činnosti vykonává.
+2. Domovský dohled tyto informace do 10 pracovních dnů předá jednotnému kontaktnímu místu každé hostitelské země, ESMA a EBA a informuje o tom firmu.
+3. Firma může v hostitelské zemi začít, jakmile dostane toto potvrzení, nejpozději však od 15. kalendářního dne po předání informací.
+
+NBS popisuje stejný řetězec ze slovenské strany. Zahraniční firma může slovenské klienty obsluhovat buď přeshraničně, nebo prostřednictvím pobočky. V obou případech podává oznámení svému domovskému dohledu, který informuje NBS. Dohled nad firmou zůstává u domovského orgánu, i pokud jde o její činnost na Slovensku. NBS zveřejňuje pravidla obecného blaha („všeobecného prospechu“), která musí zahraniční poskytovatelé dodržovat kvůli ochraně investorů, integritě trhu nebo finanční stabilitě.
+
+**Modelový příklad.** Česká burza s povolením České národní banky (ČNB) chce přijímat klienty ze Slovenska. V pondělí předá ČNB informace podle článku 65. ČNB má 10 pracovních dnů na jejich předání NBS, ESMA a EBA. Pokud firma dostane potvrzení dříve, může začít hned; pokud ne, smí začít nejpozději 15. kalendářní den po předání informací. Poté se Slovensko objeví v jejím řádku v registru ESMA a firma se objeví v územním pohledu registru NBS. Dohled zůstává u ČNB.
+
+Nejde o teorii. V souboru ESMA z 10. prosince 2026 má ČNB 11 povolených CASP a jedno oznámení banky (Partners Banka). Šest z těchto českých CASP uvádí Slovensko mezi hostitelskými zeměmi: Invity Finance, MP Developers, ILAVO GROUP, Pluso, Coinmate a MipSoftware. Všech šest slovenských CASP s povolením NBS naopak uvádí mezi svými zeměmi Česko.
+
+![Ruce držící telefon u notebooku na kuchyňském stole](img:mica-slovensko-2 "Porovnat název firmy z obchodních podmínek s registrem trvá pár minut. Ilustrační foto.")
+
+## Kontrola za pět minut pro uživatele na Slovensku
+
+NBS před investováním doporučuje tři věci: ověřit, že poskytovatel má potřebné povolení, rozhodnout se, jak budou kryptoaktiva uložena, a neinvestovat víc, než si můžete dovolit ztratit. První bod podrobněji:
+
+1. **Najděte právnickou osobu, ne značku.** Otevřete obchodní podmínky nebo patičku webu a zapište si přesný název firmy, případně její IČO nebo kód LEI. Velké skupiny působí přes několik společností a ochrana podle MiCA se vztahuje jen na povolený subjekt v EU.
+2. **Prohledejte registr NBS.** Na subjekty.nbs.sk zvolte sektor trhu kryptoaktiv a hledejte podle názvu. Slovenský CASP se objeví mezi 7 povolenými poskytovateli, zahraniční firma s pasem v územním pohledu.
+3. **Ověřte to v registru ESMA.** Stáhněte si soubor CASP ze stránky ESMA o MiCA, otevřete ho v tabulkovém editoru a vyhledejte název nebo LEI. Zkontrolujte tři sloupce: datum povolení, datum ukončení (má být prázdné) a seznam zemí, který musí obsahovat SK.
+4. **Porovnejte služby.** Registr uvádí služby, které smí každá firma poskytovat. Firma, která má povolení jen k předávání pokynů, by neměla držet vaše mince.
+5. **Zkontrolujte varování.** Vyhledejte značku a adresu webu ve varováních NBS („upozornenia“) a v souboru ESMA se subjekty v rozporu s pravidly.
+
+Pokud jde o banku, měla by být v registru NBS mezi finančními institucemi nebo v souboru ESMA jako oznámení podle článku 60.
+
+## Varovné signály a co dělat, když váš poskytovatel licenci nemá
+
+NBS 27. dubna 2026 zveřejnila varování, ve kterém jmenovala osm společností a platforem, které podle ní nabízely nebo propagovaly kryptoprodukty bez potřebného povolení, a uvedla, že žádná z nich není oprávněna poskytovat služby s kryptoaktivy na Slovensku. Typické znaky takových případů: slovensky znějící název firmy bez záznamu v registru, web, který neuvádí žádný dohledový orgán, a tlak na rychlý vklad.
+
+Pozor na argument „přišli jste za námi sami“. Článek 61 MiCA vyjímá firmu ze třetí země jen tehdy, když ji klient osloví zcela z vlastní iniciativy. Jakmile firma nebo kdokoli jednající jejím jménem klienty v EU jakýmkoli způsobem propagace oslovuje, výjimka neplatí, ať drobné písmo tvrdí cokoli.
+
+Pokud máte aktiva u poskytovatele, který v registru není, NBS doporučuje převést je k licencovanému poskytovateli nebo do vlastní peněženky. Předtím si ověřte, že umíte zálohovat klíče; možnosti vysvětluje náš průvodce [kryptopeněženkou](/cs/clanky/krypto-penezenka/). Při podezření na trestný čin NBS odkazuje na policii nebo prokuraturu.
+
+Červencový průzkum NBS z roku 2026 ukazuje, proč na tom záleží: více než třetina slovenských uživatelů kryptoaktiv uvedla, že při bezpečnostním incidentu přišla o část kryptoaktiv, a téměř pětina se stala obětí podvodu. Obvyklé triky popisuje náš průvodce [kryptopodvody: jak je poznat](/cs/clanky/kryptopodvody-jak-je-poznat/) a přes hranici fungují stejně.
+
+Sankce pro firmy jsou citelné. Za poskytování služeb bez povolení musí členské státy podle MiCA stanovit maximální pokuty pro právnické osoby nejméně ve výši 5 000 000 EUR nebo 5 % ročního obratu, případně nejméně dvojnásobku získaného zisku, lze-li ho určit. Slovenští právníci upozorňují také na § 251 trestního zákona, zákona č. 300/2005 Z. z., o neoprávněném podnikání.
+
+## ⚖️ Slovensko a Česko vedle sebe
+
+Obě země uplatňují stejné nařízení EU, národní podrobnosti se ale liší.
+
+| | Slovensko | Česko |
+|---|---|---|
+| Dohledový orgán | Národná banka Slovenska | Česká národní banka (ČNB) |
+| Národní zákon | zákon č. 248/2024 Z. z. | zákon č. 31/2025 Sb. |
+| Přechodné období skončilo | 30. prosince 2025 | 1. července 2026 |
+| Kdo ho mohl využít | živnostenské oprávnění na služby s virtuální měnou před 30. 12. 2024 | živnost na služby související s virtuálními aktivy k 29. 12. 2024 a žádost podaná do 31. 7. 2025 |
+| Domácí CASP, prosinec 2026 | 7 v registru NBS | 11 v souboru ESMA (ČNB) |
+| Kde ověřit | subjekty.nbs.sk a ESMA | seznamy ČNB (JERRS) a ESMA |
+
+Česká zkušenost byla o objemu. Do 1. července 2026 ČNB posoudila 251 žádostí, podle vlastních slov nejvíce ze všech dohledových orgánů v EU, a povolení udělila 11 subjektům. Celý český vývoj shrnuje náš článek [MiCA: konec přechodného období a 11 licencí](/cs/clanky/mica-konec-prechodneho-obdobi-11-licenci/), krok za krokem českou kontrolu popisuje [jak ověřit, že má kryptoslužba licenci](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/). Aktuální český seznam najdete na stránce [licencované kryptoslužby v Česku](/cs/licencovane-kryptosluzby/).
+
+Pro toho, kdo žije v jedné zemi a s penězi pracuje v druhé, platí stejné praktické pravidlo: poskytovatel s povolením v jedné z obou zemí vás smí obsluhovat ve druhé jen tehdy, pokud ji má v seznamu zemí svého pasu.
+
+![Cestující nastupují do vlaku na zamrzlém nástupišti](img:mica-slovensko-3 "Mnoho lidí žije mezi Bratislavou, Brnem a Prahou; jejich kryptoposkytovatel potřebuje pas pro obě země. Ilustrační foto.")
+
+## Licence není záruka výnosu
+
+Červencový průzkum NBS z roku 2026 zjistil, že o kryptoaktivech slyšelo 88,5 % Slováků a praktickou zkušenost s nimi má 13,4 %, přičemž většina investuje do 250 EUR. Centrální banka zdůraznila, že MiCA zvýšila standardy poskytovatelů, ale neodstranila investiční riziko, volatilitu ani podvodné nabídky. Licence znamená, že firma musela doložit transparentní vlastnictví, odbornost vedení, dostatečný kapitál, IT bezpečnost a postupy proti praní peněz. O tom, zda cena kupované mince poroste, nebo klesne, neříká nic.
+
+## Časté otázky
+
+### Je na Slovensku k nabízení kryptoslužeb potřeba licence MiCA?
+
+Ano. Od 30. prosince 2025 smějí služby s kryptoaktivy na Slovensku poskytovat jen firmy s povolením NBS nebo jiného dohledového orgánu EU a finanční instituce, které to oznámily svému dohledu.
+
+### Kdy skončilo přechodné období MiCA na Slovensku?
+
+30. prosince 2025. Slovensko zkrátilo nejdelší možnou lhůtu podle MiCA na 12 měsíců; v celé EU skončila 1. července 2026.
+
+### Kterým zákonem Slovensko provádí MiCA?
+
+Zákonem č. 248/2024 Z. z., o niektorých povinnostiach a oprávneniach v oblasti kryptoaktív. Paragraf 7 určuje NBS jako příslušný orgán.
+
+### Kolik kryptofirem má licenci od NBS?
+
+K prosinci 2026 registr NBS uvádí 7 poskytovatelů služeb s kryptoaktivy a poboček a 1 finanční instituci oprávněnou poskytovat služby s kryptoaktivy.
+
+### Může česká kryptoburza obsluhovat klienty na Slovensku?
+
+Ano, pokud má povolení ČNB a oznámila Slovensko podle článku 65 MiCA. Ověřte si, že v jejím řádku v registru ESMA je ve sloupci zemí uvedeno SK.
+
+### Kde ověřím kryptoposkytovatele na Slovensku?
+
+V databázi dohlížených subjektů NBS na subjekty.nbs.sk a v průběžném registru MiCA u ESMA, který ESMA aktualizuje jednou týdně.
+
+### Co dělat, když můj poskytovatel licenci nemá?
+
+Převeďte aktiva k licencovanému poskytovateli nebo do vlastní peněženky, jak doporučuje NBS, a při podezření na podvod se obraťte na policii.
+
+## Zdroje
+
+- [NBS: Kryptoaktíva, koniec prechodného obdobia a nové pravidlá od 30. 12. 2025](https://nbs.sk/aktuality/kryptoaktiva-koniec-prechodneho-obdobia-a-nove-pravidla-od-30-12-2025/)
+- [NBS: MiCA zákon, skrátenie prechodného obdobia na 12 mesiacov](https://nbs.sk/aktuality/mica-zakon-skratenie-prechodneho-obdobia-na-12-mesiacov/)
+- [NBS FAQ: When will it be necessary to obtain a permit to provide crypto-asset services? (anglicky)](https://nbs.sk/en/faq/what-kind-of-authorization-registration-is-necessary-for-the-provision-of-crypto-asset-services-in-slovakia/)
+- [NBS: Before preparation of a request, licence CASP (anglicky)](https://nbs.sk/en/before-preparation-of-a-request/)
+- [NBS: Cezhraničné podnikanie v oblasti kryptoaktív](https://nbs.sk/dohlad-nad-financnym-trhom/dohlad/kryptoaktiva/cezhranicne-podnikanie/)
+- [NBS: Pôsobenie finančných inštitúcií na trhu s kryptoaktívami](https://nbs.sk/dohlad-nad-financnym-trhom/dohlad/kryptoaktiva/posobenie-financnych-institucii-na-trhu-s-kryptoaktivami/)
+- [NBS: Kryptoaktíva po MiCA, na Slovensku pôsobí šesť licencovaných poskytovateľov (29. 7. 2026)](https://nbs.sk/aktuality/kryptoaktiva-po-mica-na-slovensku-posobi-sest-licencovanych-poskytovatelov-investicne-riziko-zostava/)
+- [NBS: Viaceré kryptoplatformy pôsobia na Slovensku bez oprávnenia (27. 4. 2026)](https://nbs.sk/aktuality/viacere-kryptoplatformy-posobia-na-slovensku-bez-opravnenia/)
+- [NBS: Databáza dohliadaných subjektov, trh kryptoaktív](https://subjekty.nbs.sk/sk/?s=1414)
+- [Slov-Lex: zákon č. 248/2024 Z. z. o niektorých povinnostiach a oprávneniach v oblasti kryptoaktív](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2024/248/)
+- [ESMA: Nařízení o trzích kryptoaktiv a průběžný registr MiCA (anglicky)](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [EUR-Lex: nařízení (EU) 2023/1114 (MiCA)](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32023R1114)
+- [TASR / Teraz.sk: NBS: Od stredy môžu krypto služby poskytovať len licencované subjekty (31. 12. 2025)](https://www.teraz.sk/spravy/nbs-od-stredy-mozu-krypto-sluzby-pos/930541-clanok.html)
+- [FinReport.sk: Národná banka Slovenska bude dohliadať aj na trh s kryptoaktívami (11. 9. 2024)](https://www.finreport.sk/fintech/narodna-banka-slovenska-bude-dohliadat-aj-na-trh-s-kryptoaktivami/)
+- [Epravo.sk: Koniec prechodného obdobia podľa nariadenia MiCA](https://www.epravo.sk/top/clanky/koniec-prechodneho-obdobia-podla-nariadenia-mica-ake-povinnosti-vznikaju-poskytovatelom-sluzieb-kryptoaktiv-v-eu-a-na-slovensku-6756.html)
+- [ČNB: MiCA – ČNB udělila kryptolicenci 11 subjektům (1. 7. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Upozornění – konec přechodného období podle nařízení MiCA k 1. 7. 2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Zákony pro lidi: zákon č. 31/2025 Sb., o digitalizaci finančního trhu](https://www.zakonyprolidi.cz/cs/2025-31)
 
 ---
 
