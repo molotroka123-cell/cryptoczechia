@@ -462,7 +462,7 @@ Karel from Prague-Smíchov has kept 0.5 BTC on a hardware wallet since 2021. In 
 
 A Bitcoin ETP is a security. You buy it through a securities account, just like a share, and the broker asks for ID and a suitability questionnaire under MiFID II. The issuer holds the bitcoin through a custodian such as Coinbase Prime or BitGo. You hold a claim on the issuer, not the coins themselves. If the issuer or custodian fails, you become a creditor.
 
-With self-custody you hold the private keys yourself. Nobody can freeze or block your coins, but nobody can recover them either. If you buy bitcoin directly, the exchange or broker that sells it to you needs a MiCA licence; you can check it in the [register of licensed crypto providers](/licensed-crypto-providers/).
+With self-custody you hold the private keys yourself. Nobody can freeze or block your coins, but nobody can recover them either. If you [buy bitcoin directly](article:nakup), the exchange or broker that sells it to you needs a MiCA licence; you can check it in the [register of licensed crypto providers](/licensed-crypto-providers/).
 
 MiCA does not change national tax law, and the EU deposit guarantee does not help here: it covers bank deposits up to EUR 100,000, not ETPs and not crypto.
 
@@ -509,7 +509,7 @@ An ETP trades only during exchange hours on weekdays (on Xetra, 9:00–17:30). I
 2. **Forgetting UTXO consolidation.** Many small deposits make one large sale expensive in a busy network.
 3. **Treating an ETP like a bank deposit.** It is not insured by the deposit guarantee. If the issuer goes bankrupt, recovery can take years.
 4. **Mixing up the tax rules.** The CZK 40 million cap applies to crypto, not to securities. Without records of purchase dates and prices you cannot prove the three-year test.
-5. **A weak seed backup.** A seed phrase on a computer, in a cloud note or on a USB stick is a critical failure. Keep it offline, ideally on metal, in more than one place. Our [hardware wallet guide](/articles/hardware-wallet-guide/) and the explainer on [how a 12-word seed phrase works](/articles/seed-phrase-12-words-how-it-works/) cover the basics.
+5. **A weak seed backup.** [A seed phrase on a computer](article:seed-fraze), in a cloud note or on a USB stick is a critical failure. Keep it offline, ideally on metal, in more than one place. Our [hardware wallet guide](/articles/hardware-wallet-guide/) and the explainer on [how a 12-word seed phrase works](/articles/seed-phrase-12-words-how-it-works/) cover the basics.
 
 ## What to do if something goes wrong
 
@@ -1977,7 +1977,7 @@ The same logic runs through the stablecoin market: see [what MiCA changed for US
 According to a ČNB notice of 15 June 2026, providers without authorisation must cease their activities, inform their clients and transfer their crypto-assets and money to a licensed provider or to a wallet under the client's control. If you are a client of such a service:
 
 1. follow the provider's communications about winding down,
-2. transfer your funds to a licensed provider or to your own wallet (check beforehand that you have a backup of its recovery phrase; our [wallet guide](/articles/hardware-wallet-guide/) explains the options),
+2. transfer your funds to a licensed provider or to your own wallet (check beforehand that you have a [backup of its recovery phrase](article:seed-fraze); our [wallet guide](/articles/hardware-wallet-guide/) explains the options),
 3. if you suspect that someone is providing services without authorisation, you can report it to the ČNB via its online form. For a summary of ČNB warnings and how to find them, see [ČNB warning list: how to check a firm](article:cnbwarn).
 
 According to the ČNB, providing services without authorisation carries fines with an upper limit of over CZK 100 million.
@@ -2804,7 +2804,7 @@ No. Authorisation concerns the provider, not the price of the coin. The ČNB rep
 ### Czech Crypto Exchange & Broker Fee Comparison (December 2026)
 URL: https://cryptoczechia.com/articles/czech-crypto-exchange-fees-comparison-2026/ | Published: 2026-12-10 | Updated: 2026-12-10
 
-When buying Bitcoin in Czechia, most retail investors compare only the advertised maker/taker rate. On a CZK 100,000 purchase, however, the real gap between the cheapest and most expensive route routinely reaches CZK 1,500–4,000, mostly lost to hidden broker spreads or retail bank CZK-to-EUR conversion.
+When [buying Bitcoin in Czechia](article:nakup), most retail investors compare only the advertised maker/taker rate. On a CZK 100,000 purchase, however, the real gap between the cheapest and most expensive route routinely reaches CZK 1,500–4,000, mostly lost to hidden broker spreads or retail bank CZK-to-EUR conversion.
 
 %%facts: CZK 1,500–4,000|gap on a CZK 100,000 buy; 2.5–3.9%|bank FX on CZK→EUR; 1.5–3.5%|instant-buy cost; €1,000|Travel Rule threshold%%
 
@@ -4810,7 +4810,7 @@ Stejná logika platí na trhu se stablecoiny: viz [co MiCA změnila u USDT, USDC
 Podle upozornění ČNB z 15. června 2026 musí poskytovatelé bez povolení ukončit činnost, informovat klienty a převést jejich kryptoaktiva a peníze k licencovanému poskytovateli nebo do peněženky pod kontrolou klienta. Pokud jste klientem takové služby:
 
 1. sledujte komunikaci poskytovatele o ukončení činnosti,
-2. převeďte prostředky k licencovanému poskytovateli nebo do vlastní peněženky (ověřte si předem, že k ní máte zálohu obnovovací fráze; možnosti vysvětluje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/)),
+2. převeďte prostředky k licencovanému poskytovateli nebo do vlastní peněženky (ověřte si předem, že k ní máte [zálohu obnovovací fráze](article:seed-fraze); možnosti vysvětluje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/)),
 3. pokud máte podezření, že někdo poskytuje služby bez povolení, můžete to oznámit ČNB přes její elektronický formulář. Přehled varování ČNB a návod, jak je dohledat, shrnuje článek [ČNB registr a varování ČNB](article:cnbwarn).
 
 Za poskytování služeb bez povolení hrozí podle ČNB pokuty s horní hranicí přes 100 milionů korun.
@@ -5039,7 +5039,7 @@ URL: https://cryptoczechia.com/cs/clanky/krypto-penezenka/ | Published: 2026-12-
 
 > **Hlavní:** Na burze drží vaše klíče licencovaná firma, která musí podle MiCA oddělit majetek klientů. V hardwarové peněžence je máte jen vy a jedinou cestou zpět je seed. Seed nikdy nefoťte a nikam nezadávejte.
 
-V tomto průvodci vysvětlujeme rozdíl mezi úschovou u poskytovatele a vlastní (self-custody) peněženkou, co je hardwarová peněženka, proč je seed nejcitlivější údaj, jaký máte, a jak do toho vstupuje evropské nařízení MiCA. Jak bitcoin koupit, popisujeme v samostatných článcích [Jak bezpečně koupit bitcoin v Praze](/cs/clanky/jak-bezpecne-koupit-bitcoin-v-praze/) a [Jak koupit kryptoměny pro začátečníky](/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecnici/).
+V tomto průvodci vysvětlujeme rozdíl mezi úschovou u poskytovatele a vlastní (self-custody) peněženkou, co je hardwarová peněženka, proč je seed nejcitlivější údaj, jaký máte, a jak do toho vstupuje evropské nařízení MiCA. [Jak bitcoin koupit](article:nakup), popisujeme v samostatných článcích [Jak bezpečně koupit bitcoin v Praze](/cs/clanky/jak-bezpecne-koupit-bitcoin-v-praze/) a [Jak koupit kryptoměny pro začátečníky](/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecnici/).
 
 ## 🔑 Dva základní modely: úschova u poskytovatele, nebo vlastní klíče
 
@@ -5633,7 +5633,7 @@ Ne. Povolení se týká poskytovatele, ne ceny kryptoměny. ČNB opakuje, že ne
 ### Srovnání poplatků českých kryptosměnáren a burz (prosinec 2026)
 URL: https://cryptoczechia.com/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/ | Published: 2026-12-10 | Updated: 2026-12-10
 
-Při nákupu Bitcoinu v České republice se většina investorů dívá pouze na základní obchodní poplatek. V praxi ale rozdíl mezi levným a drahým nákupem za 100 000 Kč běžně dosahuje 1 500 až 4 000 Kč. Peníze se nejčastěji ztrácejí ve skrytém spreadu směnárny nebo při bankovní konverzi korun na eura.
+Při [nákupu Bitcoinu v České republice](article:nakup) se většina investorů dívá pouze na základní obchodní poplatek. V praxi ale rozdíl mezi levným a drahým nákupem za 100 000 Kč běžně dosahuje 1 500 až 4 000 Kč. Peníze se nejčastěji ztrácejí ve [skrytém spreadu směnárny](article:smenarna-kurz) nebo při bankovní konverzi korun na eura.
 
 %%facts: 1 500–4 000 Kč|rozdíl na nákupu za 100 000 Kč; 2,5–3,9 %|marže banky CZK→EUR; 1,5–3,5 %|Instant Buy; 1 000 €|hranice Travel Rule%%
 
@@ -6132,7 +6132,7 @@ URL: https://cryptoczechia.com/ru/stati/svoj-bitkoin-ili-etf-etp-sravnenie-rasho
 
 Биткоин-ETP — это ценная бумага. Её покупают через брокерский счёт, как акцию, и брокер просит документ и анкету на пригодность по правилам MiFID II. Эмитент хранит биткоины у кастодиана, например Coinbase Prime или BitGo. У вас есть требование к эмитенту, а не сами монеты. Если эмитент или кастодиан обанкротится, вы станете кредитором.
 
-Со своим кошельком приватные ключи у вас. Никто не заморозит и не заблокирует монеты, но и восстановить их никто не сможет. Если вы покупаете биткоин напрямую, биржа или обменник, который его продаёт, должен иметь лицензию MiCA; проверить её можно в [реестре лицензированных криптосервисов](/ru/licenzirovannye-kriptoservisy/).
+Со своим кошельком приватные ключи у вас. Никто не заморозит и не заблокирует монеты, но и восстановить их никто не сможет. Если вы [покупаете биткоин напрямую](article:nakup), биржа или обменник, который его продаёт, должен иметь лицензию MiCA; проверить её можно в [реестре лицензированных криптосервисов](/ru/licenzirovannye-kriptoservisy/).
 
 MiCA не меняет национальные налоговые законы. Не поможет и страхование вкладов: оно покрывает банковские депозиты до 100 000 евро, но не ETP и не криптовалюту.
 
@@ -7868,7 +7868,7 @@ URL: https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/ | Publis
 2. **Ничего не устанавливайте по чужому указанию.** Приложение для удалённого доступа даёт постороннему человеку полный контроль над вашим устройством.
 3. **Не входите в интернет-банк во время телефонного разговора** с тем, кто вам позвонил. Банки так не действуют.
 4. **Положите трубку и перезвоните** по номеру с официального сайта учреждения, а не по номеру, который вам дали.
-5. **Никому не сообщайте seed-фразу** своего [криптокошелька](article:wallet). Ни одной легитимной службе поддержки она не нужна. Фальшивая «поддержка» бывает и отдельной схемой: читайте, [как фейковая поддержка криптобиржи выманила 6 млн долларов](/ru/stati/feikovaya-podderzhka-kriptobirzhi-moshennichestvo-6-mln/).
+5. **[Никому не сообщайте seed-фразу](article:seed-fraze)** своего [криптокошелька](article:wallet). Ни одной легитимной службе поддержки она не нужна. Фальшивая «поддержка» бывает и отдельной схемой: читайте, [как фейковая поддержка криптобиржи выманила 6 млн долларов](/ru/stati/feikovaya-podderzhka-kriptobirzhi-moshennichestvo-6-mln/).
 6. **Говорите об этом с близкими**, особенно с пожилыми родителями. Мошенники нацеливаются и на пенсионеров: осенью 2026 г. ČNB предупредил о предложении, злоупотребляющем его именем, согласно которому ČNB вместе с правительством якобы предлагал «программу удвоения» вложенных денег. Никакой такой программы не существует.
 
 Мошенничество не только про крипту: туристы теряют деньги и в обменниках с очень невыгодным курсом. Читайте, [как работает ловушка с курсом и как отказаться от обмена за 3 часа](article:smenarna-kurz).
@@ -8465,7 +8465,7 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 
 ## Шаг 6: Где хранить монеты и налоги 🔐
 
-После покупки можно оставить монеты у провайдера (кастодиальное хранение) или перевести на собственный кошелёк, где ключи у вас. Различия, резервную копию seed-фразы и риски разбирает статья [Биткоин-кошелёк](article:wallet). Для эфириума ethereum.org отмечает, что транзакции требуют комиссии в ETH, которая может расти при высоком спросе. Всегда перепроверяйте адрес и сеть и сначала отправляйте небольшую сумму.
+После покупки можно оставить монеты у провайдера (кастодиальное хранение) или перевести на собственный кошелёк, где ключи у вас. Различия, [резервную копию seed-фразы](article:seed-fraze) и риски разбирает статья [Биткоин-кошелёк](article:wallet). Для эфириума ethereum.org отмечает, что транзакции требуют комиссии в ETH, которая может расти при высоком спросе. Всегда перепроверяйте адрес и сеть и сначала отправляйте небольшую сумму.
 
 Налоги: временной тест, стоимостной тест и лимит объяснены в статье [Налоги на криптовалюту в Чехии](article:dane); можно попробовать [калькулятор налога](/ru/kalkulyator-naloga-na-kriptovalyutu/), а когда истекут три года, покажет [калькулятор трёхлетнего теста](/ru/kalkulyator-trekhletnego-testa/). Непонятные термины есть в [словаре](/ru/slovar/).
 
@@ -8513,7 +8513,7 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 ### Сравнение комиссий чешских криптообменников и бирж (декабрь 2026)
 URL: https://cryptoczechia.com/ru/stati/sravnenie-komissij-cheshskih-kriptoobmennikov-birzh-2026/ | Published: 2026-12-10 | Updated: 2026-12-10
 
-Покупая биткоин в Чехии, большинство пользователей смотрят только на базовую торговую комиссию площадки. На практике разница между выгодной и дорогой покупкой на 100 000 крон достигает 1 500–4 000 Kč. Чаще всего эти деньги теряются в скрытом спреде обменника или при автоматической конвертации крон в евро чешским банком.
+[Покупая биткоин в Чехии](article:nakup), большинство пользователей смотрят только на базовую торговую комиссию площадки. На практике разница между выгодной и дорогой покупкой на 100 000 крон достигает 1 500–4 000 Kč. Чаще всего эти деньги теряются в [скрытом спреде обменника](article:smenarna-kurz) или при автоматической конвертации крон в евро чешским банком.
 
 %%facts: 1 500–4 000 Kč|разница на покупке за 100 000 крон; 2,5–3,9 %|банковская маржа CZK→EUR; 1,5–3,5 %|Instant Buy; 1 000 €|порог Travel Rule%%
 
