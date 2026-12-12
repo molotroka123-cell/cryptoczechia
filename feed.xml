@@ -6,7 +6,13 @@
   <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link></image>
-  <lastBuildDate>Sat, 12 Dec 2026 12:39:36 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 17:17:10 +0100</lastBuildDate>
+  <item><title>Daily market brief 12 December 2026: bitcoin at CZK 1,093,548 (+3.2% in 24 h)</title><link>https://cryptoczechia.com/articles/daily-market-brief-2026-12-12/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/daily-market-brief-2026-12-12/</guid>
+    <pubDate>Sat, 12 Dec 2026 17:17:10 +0100</pubDate><category>Markets</category>
+    <dc:creator>Editorial team CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-daily-20261212.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Bitcoin, Ether, Solana, XRP and stablecoin prices in Czech crowns on 12 December 2026, with 24-hour and 7-day changes. An automatic CryptoCzechia brief from CoinGecko data.</description></item>
   <item><title>Hotd0g iOS 15–27.3 vulnerability: what we know and what iPhone owners should do</title><link>https://cryptoczechia.com/articles/iphone-hotd0g-ios-sandbox-escape-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/iphone-hotd0g-ios-sandbox-escape-2026/</guid>
     <pubDate>Sat, 12 Dec 2026 12:39:36 +0100</pubDate><category>Security</category>
@@ -19,12 +25,6 @@
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-mica-slovensko.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>How crypto firms get a MiCA licence in Slovakia, why the transition ended on 30.12.2025, and how to check a provider in the NBS and ESMA registers.</description></item>
-  <item><title>Daily market brief 11 December 2026: bitcoin at CZK 1,058,846 (−1.5% in 24 h)</title><link>https://cryptoczechia.com/articles/daily-market-brief-2026-12-11/</link>
-    <guid isPermaLink="true">https://cryptoczechia.com/articles/daily-market-brief-2026-12-11/</guid>
-    <pubDate>Fri, 11 Dec 2026 17:17:07 +0100</pubDate><category>Markets</category>
-    <dc:creator>Editorial team CryptoCzechia</dc:creator>
-    <media:content url="https://cryptoczechia.com/og/en-daily-20261211.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>Bitcoin, Ether, Solana, XRP and stablecoin prices in Czech crowns on 11 December 2026, with 24-hour and 7-day changes. Based on CoinGecko data.</description></item>
   <item><title>ČNB Post-Transition MiCA Enforcement (Q4 2026): 248 Applications, ČNB Lab AI Supervision, and Unlicensed Cessation Orders</title><link>https://cryptoczechia.com/articles/cnb-mica-enforcement-q4-2026-248-applications-ai-supervision/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/cnb-mica-enforcement-q4-2026-248-applications-ai-supervision/</guid>
     <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Regulation</category>

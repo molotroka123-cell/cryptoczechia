@@ -6,7 +6,13 @@
   <description>Независимые новости и гиды о криптовалютах в Чехии: регулирование MiCA и ČNB, налоги на криптовалюту, безопасность, рынки и биткоин-сцена Праги.</description><language>ru</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Криптоновости Чехии</title><link>https://cryptoczechia.com/ru/</link></image>
-  <lastBuildDate>Sat, 12 Dec 2026 12:39:36 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 17:17:10 +0100</lastBuildDate>
+  <item><title>Обзор рынка 12 декабря 2026: биткоин 1 093 548 крон (+3,2 % за 24 ч)</title><link>https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-12/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-12/</guid>
+    <pubDate>Sat, 12 Dec 2026 17:17:10 +0100</pubDate><category>Рынки</category>
+    <dc:creator>Редакция CryptoCzechia</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-daily-20261212.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Цены биткоина, эфира, Solana, XRP и стейблкоинов в кронах на 12 декабря 2026, изменения за 24 часа и 7 дней. Автоматический обзор CryptoCzechia по данным CoinGecko.</description></item>
   <item><title>Уязвимость Hotd0g в iOS 15–27.3: что известно и что делать владельцам iPhone</title><link>https://cryptoczechia.com/ru/stati/iphone-hotd0g-ios-dyra-pesochnica-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/iphone-hotd0g-ios-dyra-pesochnica-2026/</guid>
     <pubDate>Sat, 12 Dec 2026 12:39:36 +0100</pubDate><category>Безопасность</category>
@@ -31,12 +37,6 @@
     <dc:creator>Константин Буньковский</dc:creator>
     <media:content url="https://cryptoczechia.com/og/ru-krypto-dedictvi-cz.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Как передать биткоин семье в Чехии: наследственное дело у нотариуса, доступ к бирже и кошельку, налог 0 по § 4a, зачёт 3 лет и порог 5 млн Kč.</description></item>
-  <item><title>Обзор рынка 11 декабря 2026: биткоин 1 058 846 крон (−1,5 % за 24 ч)</title><link>https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-11/</link>
-    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-11/</guid>
-    <pubDate>Fri, 11 Dec 2026 17:17:07 +0100</pubDate><category>Рынки</category>
-    <dc:creator>Редакция CryptoCzechia</dc:creator>
-    <media:content url="https://cryptoczechia.com/og/ru-daily-20261211.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>Цены биткоина, эфира, Solana, XRP и стейблкоинов в кронах на 11 декабря 2026, изменения за 24 часа и 7 дней. По данным CoinGecko.</description></item>
   <item><title>Надзор ČNB после переходного периода MiCA (IV квартал 2026): 248 заявок, ИИ-контроль в ČNB Lab и запреты нелегалам</title><link>https://cryptoczechia.com/ru/stati/nadzor-cnb-mica-q4-2026-248-zayavok-ai-kontrol/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/nadzor-cnb-mica-q4-2026-248-zayavok-ai-kontrol/</guid>
     <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Регулирование</category>
