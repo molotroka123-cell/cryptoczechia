@@ -641,6 +641,8 @@ Growth of the register copy itself is steady. CASP Tracker's change history show
 
 Do not treat the table as a licence check; confirm any provider in the CNB and ESMA registers, and check the CNB warning list as described in [how to check if a firm is regulated](/articles/cnb-warning-list-check-if-regulated/). Terms such as CASP, LEI or passport are explained in our [glossary](/glossary/). This is general information, not financial advice.
 
+**Related:** [how to get a crypto licence (CASP) in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+
 ---
 
 ### Bank account frozen in Czechia over sanctions: what the Constitutional Court decided
@@ -761,7 +763,7 @@ The owner of the property applies to FAÚ, preferably through the office's data 
 
 ---
 
-### MiCA licence in the Czech Republic: how to get a CASP licence from the ČNB
+### Crypto licence in the Czech Republic: how to get a CASP licence under MiCA from the ČNB
 URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Published: 2026-12-08 | Updated: 2026-12-09
 
 Since 1 July 2026 there is no grandfathering left: a company that wants to offer crypto-asset services to clients in Czechia needs a **CASP licence** under the EU Markets in Crypto-Assets Regulation (MiCA), or must be a financial institution that has notified its supervisor. This guide is for firms that want to obtain a Czech licence. If you are a customer checking a provider, go to [How to check a crypto licence under MiCA](/articles/how-to-check-crypto-licence-mica/) instead.
@@ -1903,6 +1905,8 @@ URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Publ
 
 Until the summer of 2026, a trade licence was all it took to run a crypto exchange office in the Czech Republic. Not any more. The EU regulation on markets in crypto-assets, known as **MiCA** (Regulation (EU) 2023/1114), introduced a mandatory licence for crypto-asset service providers, and the last transitional period ended on **1 July 2026**.
 
+Running a firm and need the licence yourself? See [how to get a crypto licence in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+
 Since then, crypto-asset services in the EU may be offered only by firms authorised by the supervisory authority of a member state, or by a bank or other financial institution that has properly notified its intention to do so.
 
 For ordinary users, this boils down to one simple question to ask before every sign-up: **Does this company have a licence?** The answer can be found in public registers within a few minutes.
@@ -2610,6 +2614,8 @@ No exchange suits everyone. Go through these points, preferably in this order:
 
 Selling crypto at a profit can be subject to income tax; whether a swap into another coin is taxed has not yet been officially clarified. Exchanges usually do not pay the tax for you. The rules, including the time test and limits, are summarised in [crypto tax in Czechia 2026](article:dane), and the [crypto tax calculator](/crypto-tax-calculator/) gives a rough estimate.
 
+**Related:** [how to get a crypto licence (CASP) in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+
 ## Sources
 
 - Coinmate: fees and home page (coinmate.io), 7 Dec 2026
@@ -3247,6 +3253,8 @@ Ne, je pseudonymní: všechny transakce jsou veřejné a adresu lze spojit s tot
 
 Záleží na ročním úhrnu prodejů a době držení; viz kontrolní seznam výše, [článek o daních](/cs/clanky/dane-z-kryptomen-2026/) a [kalkulačku](/cs/kalkulacka-dane-z-kryptomen/). Pro svou situaci se obraťte na daňového poradce.
 
+**K tématu:** [co doopravdy hýbe cenou bitcoinu: 8 sil trhu](/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/).
+
 ## Zdroje
 
 - [Bitcoin: A Peer-to-Peer Electronic Cash System (white paper, Satoshi Nakamoto, 2008)](https://bitcoin.org/bitcoin.pdf)
@@ -3862,6 +3870,8 @@ Systém upravuje zákon č. 21/1992 Sb., o bankách, od § 41a, a evropská smě
 
 Zajímají-li vás převody a kontroly v bankách, přečtěte si [rozbor o českých bankách, SEPA platbách a AML kontrolách](article:czech-banks-crypto-2026). O podvodnících, kteří využívají strach o peníze, píšeme v textu o [pěti peněžních pastech](article:money-traps-cz-2026) a ve varování před [vánočními podvody](article:xmas-scams-2026). Částky a termíny pro peněženku na začátku příštího roku jsou v článku [co se mění od 1. ledna 2027](article:zmeny-2027). Pokud v Česku teprve vybíráte banku, poslouží průvodce [český bankovní účet pro cizince](/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/); všechny texty o bankách najdete v rubrice [Banky a ETF](/cs/kategorie/banky-etf/).
 
+**K tématu:** [jakou banku vybrat v Česku: srovnání 10 bank podle poplatků](/cs/clanky/jakou-banku-vybrat-v-cesku-2027-ucty-poplatky-karty-prevody/).
+
 ## Zdroje
 
 - Garanční systém finančního trhu, „O pojištění vkladů“: https://www.garancnisystem.cz/o-pojisteni-vkladu
@@ -4403,6 +4413,8 @@ Ano. Stejná slova v jiném pořadí jsou jiné číslo a jiná peněženka a ne
 
 Považovat ji za kompromitovanou: vytvořit novou peněženku s novou frází a převést na ni prostředky. Radí to i Kaspersky v rozboru SparkCat.
 
+**K tématu:** [dědictví kryptoměn v Česku: notář, klíče a daň](/cs/clanky/dedictvi-kryptomen-v-cesku-2026/).
+
 ## Zdroje
 
 - [BIP-39: Mnemonic code for generating deterministic keys](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
@@ -4625,6 +4637,8 @@ Hodnotový test do 100 000 Kč výslovně vylučuje elektronické peněžní tok
 ### Je směna BTC za ETH zdanitelná?
 
 Zákon to výslovně neřeší a oficiální výklad k této otázce zatím nebyl zveřejněn. Doporučujeme vést evidenci všech směn a v nejasných případech se obrátit na daňového poradce.
+
+**K tématu:** [dědictví kryptoměn v Česku: notář, klíče a daň](/cs/clanky/dedictvi-kryptomen-v-cesku-2026/).
 
 ## Zdroje
 
@@ -5105,6 +5119,8 @@ Aktuální hodnotu svých prostředků si můžete zkontrolovat na stránce [Cen
 
 Tento text slouží ke vzdělávání a nepředstavuje investiční doporučení.
 
+**K tématu:** [dědictví kryptoměn v Česku: notář, klíče a daň](/cs/clanky/dedictvi-kryptomen-v-cesku-2026/).
+
 ## Zdroje
 
 - [EUR-Lex: nařízení (EU) 2023/1114 (MiCA), recitál 83, čl. 3 odst. 1 bod 17, čl. 70 a 75](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114)
@@ -5510,6 +5526,8 @@ Co může finanční úřad chtít při kontrole, shrnuje náš [checklist dokla
 
 Se směrnicí DAC8 se navíc zvyšuje množství dat, které o transakcích mají finanční úřady k dispozici, jak popisujeme v článku [DAC8 v Česku po dvou měsících](article:dac8). Orientační výpočet si můžete udělat v [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/); pojmy vysvětluje [slovník](/cs/slovnik/). K tomu, jak se liší stablecoiny, viz [stablecoiny po MiCA](article:stablecoiny).
 
+**K tématu:** [dědictví kryptoměn v Česku: notář, klíče a daň](/cs/clanky/dedictvi-kryptomen-v-cesku-2026/).
+
 ## Zdroje
 
 - [Finanční správa: Obecné informace k dani z příjmů fyzických osob (lhůty, povinnost podat přiznání)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/obecne-informace)
@@ -5600,6 +5618,8 @@ Záleží na době držení a hodnotě prodeje. Přesná pravidla viz článek o
 Ne. Povolení se týká poskytovatele, ne ceny kryptoměny. ČNB opakuje, že nejlepší ochranou je obezřetnost a dostatek informací.
 
 *Tento text je informační a nejde o investiční poradenství.*
+
+**K tématu:** [co doopravdy hýbe cenou bitcoinu: 8 sil trhu](/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/).
 
 ## Zdroje
 
@@ -6066,6 +6086,8 @@ Bitcoin.org предупреждает: цена биткоина «может �
 ### Нужно ли платить налог?
 
 Зависит от суммы продаж за год и срока владения; см. чек-лист выше, [статью о налогах](/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/) и [калькулятор](/ru/kalkulyator-naloga-na-kriptovalyutu/). Для личной ситуации обратитесь к налоговому консультанту.
+
+**По теме:** [что на самом деле двигает курс биткоина: 8 сил рынка](/ru/stati/kak-ustroen-kriptorynok-chto-dvigaet-kurs-bitkoina/).
 
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
 
@@ -6690,6 +6712,8 @@ URL: https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-ev
 
 Если вас интересуют переводы и проверки в банках, смотрите [разбор про банки Чехии, SEPA и AML-проверки](article:czech-banks-crypto-2026). О мошенниках, которые пользуются страхом за деньги, написано в [материале про пять денежных ловушек](article:money-traps-cz-2026) и в [предупреждении о рождественских мошенничествах](article:xmas-scams-2026). Сроки и суммы для кошелька в начале следующего года собраны в статье [что меняется с 1 января 2027](article:zmeny-2027). Если вы недавно в Чехии и только выбираете банк, пригодится гид [чешский банк для иностранца](/ru/stati/cheshskij-bank-dlya-inostranca-sepa-swift-aml-gid-2026/), а все материалы о банках собраны в разделе [Банки и ETF](/ru/kategoriya/banki-etf/).
 
+**По теме:** [какой банк выбрать в Чехии: сравнение 10 банков по комиссиям](/ru/stati/kakoj-bank-vybrat-v-chehii-2027-scheta-komissii-karty-perevody/).
+
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
 
 ## Источники
@@ -7245,6 +7269,8 @@ URL: https://cryptoczechia.com/ru/stati/seed-fraza-12-slov-kak-rabotaet/ | Publi
 
 Считать её скомпрометированной: создать новый кошелёк с новой фразой и перевести на него средства. Так советует и «Лаборатория Касперского» в разборе SparkCat.
 
+**По теме:** [как передать криптовалюту по наследству в Чехии: нотариус, ключи и налог](/ru/stati/kriptovalyuta-po-nasledstvu-v-chehii-2026/).
+
 ## Источники
 
 - [BIP-39: Mnemonic code for generating deterministic keys](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
@@ -7469,6 +7495,8 @@ GFŘ также сообщила, что комплексный материал
 ### Облагается ли налогом обмен BTC на ETH?
 
 Закон прямо этот вопрос не регулирует, а официальное толкование пока не опубликовано. Рекомендуем вести учёт всех обменов и в неясных случаях обращаться к налоговому консультанту.
+
+**По теме:** [как передать криптовалюту по наследству в Чехии: нотариус, ключи и налог](/ru/stati/kriptovalyuta-po-nasledstvu-v-chehii-2026/).
 
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
 
@@ -7961,6 +7989,8 @@ Trezor также отмечает, что ручное деление фраз�
 
 Материал носит образовательный характер и не является инвестиционной рекомендацией.
 
+**По теме:** [как передать криптовалюту по наследству в Чехии: нотариус, ключи и налог](/ru/stati/kriptovalyuta-po-nasledstvu-v-chehii-2026/).
+
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
 
 ## Источники
@@ -8374,6 +8404,8 @@ URL: https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-dek
 
 С директивой DAC8 у налоговых органов станет больше данных о сделках: подробности в материале [DAC8 в Чехии спустя два месяца](article:dac8). Для ориентировочного расчёта есть [калькулятор налога на криптовалюту](/ru/kalkulyator-naloga-na-kriptovalyutu/); термины объясняет [словарь](/ru/slovar/). О различиях стейблкоинов см. [стейблкоины после MiCA](article:stablecoiny).
 
+**По теме:** [как передать криптовалюту по наследству в Чехии: нотариус, ключи и налог](/ru/stati/kriptovalyuta-po-nasledstvu-v-chehii-2026/).
+
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
 
 ## Источники
@@ -8464,6 +8496,8 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 Нет. Разрешение относится к провайдеру, а не к цене монеты. ČNB напоминает, что лучшая защита — это осмотрительность и достаточная информация.
 
 *Текст носит информационный характер и не является инвестиционной рекомендацией.*
+
+**По теме:** [что на самом деле двигает курс биткоина: 8 сил рынка](/ru/stati/kak-ustroen-kriptorynok-chto-dvigaet-kurs-bitkoina/).
 
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
 

@@ -1,0 +1,142 @@
+(function () {
+  var root = document.getElementById('mag-library');
+  if (!root) return;
+
+  var base = root.getAttribute('data-base') || '/assets/mag/issue01/ru';
+  var total = parseInt(root.getAttribute('data-total') || '30', 10);
+  var stage = document.getElementById('reader-stage');
+  var frameL = document.getElementById('frame-left');
+  var frameR = document.getElementById('frame-right');
+  var imgL = document.getElementById('img-left');
+  var imgR = document.getElementById('img-right');
+  var countEl = document.getElementById('mag-dock-count');
+  var fillEl = document.getElementById('mag-dock-fill');
+  var prevBtn = document.getElementById('mag-prev-btn');
+  var nextBtn = document.getElementById('mag-next-btn');
+  var openBtn = document.getElementById('lib-open-btn');
+  var spreadBtn = document.getElementById('mode-spread-btn');
+  var singleBtn = document.getElementById('mode-single-btn');
+  var thumbs = Array.prototype.slice.call(document.querySelectorAll('.lib-thumb'));
+
+  var cur = 1; // 1..total
+  var spreadMode = window.innerWidth >= 900;
+
+  function pad(n) { return n < 10 ? '0' + n : String(n); }
+  function srcOf(p) { return base + '/p' + pad(p) + '.webp'; }
+
+  function preload(p) {
+    if (p >= 1 && p <= total) {
+      var im = new Image();
+      im.src = srcOf(p);
+    }
+  }
+
+  function render(scrollToReader) {
+    if (cur < 1) cur = 1;
+    if (cur > total) cur = total;
+
+    var showTwo = spreadMode && cur > 1 && cur < total;
+    var leftPg = cur;
+    var rightPg = null;
+
+    if (showTwo) {
+      // Align even-odd print spreads: 02-03, 04-05, ..., 28-29
+      leftPg = (cur % 2 === 0) ? cur : cur - 1;
+      if (leftPg < 2) leftPg = 2;
+      rightPg = leftPg + 1;
+      cur = leftPg;
+    }
+
+    imgL.src = srcOf(leftPg);
+    imgL.alt = 'Page ' + pad(leftPg);
+    frameL.classList.remove('hidden');
+
+    if (rightPg && rightPg <= total) {
+      imgR.src = srcOf(rightPg);
+      imgR.alt = 'Page ' + pad(rightPg);
+      frameR.classList.remove('hidden');
+      stage.classList.add('spread-mode');
+      countEl.textContent = pad(leftPg) + '–' + pad(rightPg) + ' / ' + pad(total);
+      fillEl.style.width = Math.round((rightPg / total) * 100) + '%';
+      preload(rightPg + 1);
+      preload(rightPg + 2);
+    } else {
+      frameR.classList.add('hidden');
+      stage.classList.remove('spread-mode');
+      countEl.textContent = pad(leftPg) + ' / ' + pad(total);
+      fillEl.style.width = Math.round((leftPg / total) * 100) + '%';
+      preload(leftPg + 1);
+    }
+
+    if (spreadBtn) spreadBtn.classList.toggle('active', spreadMode);
+    if (singleBtn) singleBtn.classList.toggle('active', !spreadMode);
+
+    thumbs.forEach(function (t) {
+      var p = parseInt(t.getAttribute('data-go'), 10);
+      var isAct = (p === leftPg) || (rightPg && p === rightPg);
+      t.classList.toggle('active', !!isAct);
+      if (p === leftPg && t.scrollIntoView) {
+        try { t.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (e) {}
+      }
+    });
+
+    if (scrollToReader) {
+      var box = document.getElementById('reader-box');
+      if (box) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  function step(dir) {
+    if (spreadMode) {
+      if (dir > 0) {
+        if (cur === 1) cur = 2;
+        else if (cur >= total - 1) cur = total;
+        else cur += 2;
+      } else {
+        if (cur === total) cur = total - 2;
+        else if (cur <= 2) cur = 1;
+        else cur -= 2;
+      }
+    } else {
+      cur = cur + dir;
+      if (cur < 1) cur = total;
+      if (cur > total) cur = 1;
+    }
+    render(false);
+  }
+
+  if (prevBtn) prevBtn.addEventListener('click', function () { step(-1); });
+  if (nextBtn) nextBtn.addEventListener('click', function () { step(1); });
+  if (openBtn) openBtn.addEventListener('click', function () { render(true); });
+  if (spreadBtn) spreadBtn.addEventListener('click', function () { spreadMode = true; render(false); });
+  if (singleBtn) singleBtn.addEventListener('click', function () { spreadMode = false; render(false); });
+
+  thumbs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      cur = parseInt(t.getAttribute('data-go'), 10);
+      render(false);
+    });
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') step(1);
+    if (e.key === 'ArrowLeft') step(-1);
+  });
+
+  if (stage) {
+    var sx = 0, sy = 0;
+    stage.addEventListener('touchstart', function (e) {
+      sx = e.changedTouches[0].screenX;
+      sy = e.changedTouches[0].screenY;
+    }, { passive: true });
+    stage.addEventListener('touchend', function (e) {
+      var dx = e.changedTouches[0].screenX - sx;
+      var dy = e.changedTouches[0].screenY - sy;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+        step(dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+  }
+
+  render(false);
+})();
