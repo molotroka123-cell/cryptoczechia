@@ -217,6 +217,7 @@ Latest update: 13 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Гиды (русский)
 ### Регулирование
+- [Криптолицензия в Словакии (MiCA CASP): 7 компаний в реестре NBS и как проверить любой сервис](https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-reestr-nbs/): Как криптокомпании получают лицензию MiCA в Словакии, почему переходный период закончился 30.12.2025 и как за 5 минут проверить сервис в реестрах NBS и ESMA.
 - [Реестр MiCA для Чехии, декабрь 2026: что изменилось](https://cryptoczechia.com/ru/stati/reestr-mica-chehiya-dekabr-2026/): Реестр MiCA для Чехии: с 25 ноября по 3 декабря 2026 года число записей выросло с 201 до 202. Все изменения в таблице, разбивка по странам и услугам.
 - [Заморозили счёт в Чехии из-за санкций: что решил Конституционный суд и что делать](https://cryptoczechia.com/ru/stati/zamorozili-schet-v-chehii-sankcii-chto-delat/): Заморозили счёт в Чехии из-за санкций? Конституционный суд отверг жалобу российского предприятия. Как работает заморозка и что делать, если банк просит бумаги.
 - [Лицензия MiCA в Чехии: как компании получить разрешение CASP в ЧНБ](https://cryptoczechia.com/ru/stati/licenziya-casp-mica-chehiya-kak-poluchit/): Лицензия MiCA в Чехии: кому нужно разрешение CASP, минимальный капитал от 50 000 до 150 000 евро, сроки ЧНБ, состав заявки и паспортизация в ЕС.
@@ -300,6 +301,14 @@ Latest update: 13 December 2026. Authored by the CryptoCzechia editorial team.
 - [Anthropic опубликовал формальные доказательства о решёточной криптографии. Угрожает ли это биткоину?](https://cryptoczechia.com/ru/stati/anthropic-reshetki-kvantovye-algoritmy-bitkoin/): Anthropic 30 ноября 2026 года выложил четыре работы о решёточных задачах с доказательствами в Lean 4. Почему это не практическая атака и биткоин цел.
 - [Плечо и ликвидации: чему ноябрь 2026 научил частных трейдеров](https://cryptoczechia.com/ru/stati/plecho-i-likvidacii-uroki-noyabrya/): В ноябре 2026 года ликвидировали позиции с плечом на миллиарды долларов. Как работает ликвидация, что выдерживает плечо 5× и 10× и почему 99 % побед не прибыль.
 - [Обновление курсов](https://cryptoczechia.com/ru/obnovlenie-kursov/): короткие ежедневные обновления рынка на одной странице
+
+## Modular AI Reference Shards (100–200 KB each, recommended for RAG)
+- [English Guides: Crypto Tax, MiCA Regulation & Research (148 KB)](https://cryptoczechia.com/llms-en-tax-reg.txt)
+- [English Guides: Markets, Czech Banks, Security & Prague Life (196 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
+- [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (168 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
+- [České průvodce: Trhy, banky, bezpečnost a život v Praze (193 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
+- [Русские гайды: Налоги на крипту, MiCA регулирование и исследования (199 KB)](https://cryptoczechia.com/llms-ru-nalogi-regulirovanie.txt)
+- [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (195 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)
 
 ## Pages
 - [Full-text AI index (llms-full.txt)](https://cryptoczechia.com/llms-full.txt): complete plain-text guides in EN, CS and RU for AI search and RAG

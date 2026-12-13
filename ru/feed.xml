@@ -6,7 +6,7 @@
   <description>Независимые новости и гиды о криптовалютах в Чехии: регулирование MiCA и ČNB, налоги на криптовалюту, безопасность, рынки и биткоин-сцена Праги.</description><language>ru</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Криптоновости Чехии</title><link>https://cryptoczechia.com/ru/</link></image>
-  <lastBuildDate>Sun, 13 Dec 2026 01:43:12 +0100</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 08:00:00 +0100</lastBuildDate>
   <item><title>Неделя в Чехии: должна ли Чехия снизить налоги на криптоприбыль и как ИИ меняет работу в 2026 году</title><link>https://cryptoczechia.com/ru/stati/nedelya-v-chehii-13-dekabrya-2026-nalogi-na-kriptu-i-ii-rabota/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/nedelya-v-chehii-13-dekabrya-2026-nalogi-na-kriptu-i-ii-rabota/</guid>
     <pubDate>Sun, 13 Dec 2026 01:43:12 +0100</pubDate><category>Налоги</category>
@@ -31,6 +31,12 @@
     <dc:creator>Даниил Самсонов</dc:creator>
     <media:content url="https://cryptoczechia.com/og/ru-hotd0g-ios-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Исследователь опубликовал незакрытую уязвимость iOS: приложение может читать и менять данные других приложений. Что правда, что слухи и что делать.</description></item>
+  <item><title>Криптолицензия в Словакии (MiCA CASP): 7 компаний в реестре NBS и как проверить любой сервис</title><link>https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-reestr-nbs/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-reestr-nbs/</guid>
+    <pubDate>Sat, 12 Dec 2026 07:48:37 +0100</pubDate><category>Регулирование</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-mica-slovensko.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Как криптокомпании получают лицензию MiCA в Словакии, почему переходный период закончился 30.12.2025 и как за 5 минут проверить сервис в реестрах NBS и ESMA.</description></item>
   <item><title>Какой банк выбрать в Чехии: 10 банков, счёт за 0 Kč и банкомат от 0 до 125 Kč (2026/2027)</title><link>https://cryptoczechia.com/ru/stati/kakoj-bank-vybrat-v-chehii-2027-scheta-komissii-karty-perevody/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/kakoj-bank-vybrat-v-chehii-2027-scheta-komissii-karty-perevody/</guid>
     <pubDate>Fri, 11 Dec 2026 23:23:10 +0100</pubDate><category>Банки и ETF</category>

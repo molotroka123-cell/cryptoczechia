@@ -1,0 +1,1995 @@
+# CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
+
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-13. Index: https://cryptoczechia.com/llms.txt
+
+## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
+URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
+
+**Reuters s odkazem na jednu nejmenovanou osobu obeznámenou se situací uvádí, že Trump Media & Technology Group, společnost nesoucí jméno Donalda Trumpa a provozující síť Truth Social, dostala margin call k půjčce 200 milionů dolarů zajištěné bitcoinem a převedla věřiteli 25 milionů dolarů.** Je to jediný zdroj: žádné podání u SEC ani prohlášení společnosti či věřitele převod zatím nepotvrzuje. Jde o firmu, nikoli o osobní peníze Donalda Trumpa.
+
+## Co je margin call u půjčky zajištěné bitcoinem a jak funguje LTV?
+
+Margin call je výzva věřitele k doplnění zástavy nebo částečnému splacení, když hodnota zástavy klesne a podíl dluhu k hodnotě (LTV) překročí smluvní hranici. U půjčky 200 milionů dolarů pro Trump Media začalo LTV na 74 %, jak plyne z podání 8-K.
+
+## Co se psalo 4. prosince
+
+Podle Reuters byl bitcoin v době zprávy za den níže o 4 % a od začátku měsíce ztratil přes 20 %. Není známo, zda bylo 25 milionů dolarů zaplaceno v hotovosti, nebo v bitcoinech.
+
+Souvislosti plynou z dokumentů. Ve formuláři 8-K podaném 2. prosince společnost zveřejnila dvě úvěrové smlouvy podepsané 29. listopadu: 250 milionů dolarů od Coinbase Credit a 200 milionů od Blockchain.com (BVI) II, celkem 450 milionů. Podle téhož podání peníze šly na zpětný odkup všech konvertibilních dluhopisů za 883,5 milionu dolarů.
+
+## 🏦 Jak funguje půjčka zajištěná bitcoinem
+
+Dlužník dá bitcoiny do zástavy a dostane peníze. **LTV (loan-to-value)** je dluh jako podíl hodnoty zástavy. Příklad: mince za 100 dolarů, půjčka 74 dolarů, LTV 74 %. Půjčka 200 milionů začala právě na 74 % (8-K).
+
+Když ty mince klesnou na 85 dolarů, dluh 74 je už 87 % zástavy. **Margin call** je výzva věřitele k doplnění zástavy nebo částečnému splacení. Podle CNBC je na reakci 12 hodin a cenová hladina, která margin call spouští, je v podané smlouvě začerněná.
+
+Pojmy jako páka, margin call a likvidace krok za krokem vysvětluje náš [průvodce bitcoinem pro začátečníky](article:beginner), stručné definice najdete ve [slovníku kryptoměn](/cs/slovnik/). Jak nucené prodeje dopadly na drobné obchodníky v listopadu, popisuje článek [Páka a likvidace: lekce z listopadu](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/).
+
+## Co znamená „věřitel může prodat bez varování“
+
+Podle CNBC může věřitel při dosažení 87 % hodnoty zástavy prodat část zástavy nebo celou, aniž by předtím vyhlásil margin call. Vyplývá to ze struktury: podle 8-K byly bitcoiny převedeny věřiteli s plným přechodem vlastnictví a podle CoinDesk je může věřitel prodávat či dále zastavovat bez souhlasu dlužníka. Druhá půjčka, 250 milionů, funguje jinak: věřitel získal zajišťovací právo, nikoli vlastnictví (8-K).
+
+## Proč z poklesu ceny vzniká zpráva
+
+Cena zástavy při čerpání není zveřejněna. Použijeme-li pokles o 15 % na obchodní rozpětí z 30. listopadu (přibližně 57 800 až 60 600 dolarů), vyjde pásmo zhruba 49 200 až 51 500 dolarů (FinancialMarkets.com, CNBC). Analytik Adam Morgan McCarthy z LO:TECH odhaduje 50 000 až 51 000. Jsou to odhady, ne údaje z dokumentu.
+
+V pátek bitcoin klesl na 50 018 dolarů, nejníže téměř za tři roky (CNBC, Coin Metrics), a podle FinancialMarkets.com odpoledne pod toto pásmo spadl. Příčiny poklesu viz článek o [reakci trhu na kvantovou paniku](article:quantum-panic-answer) a [kurzovní poznámku k bitcoinu z 4. prosince](article:kurz-20261204). Akcie společnosti od začátku roku 2026 ztratily téměř 70 % (Crypto Briefing).
+
+## ✅ Co je potvrzeno a co ne
+
+**Potvrzeno dokumenty (8-K z 2. prosince):**
+- dvě půjčky, 250 a 200 milionů dolarů; u půjčky 200 milionů úrok 8,15 % a počáteční LTV 74 %;
+- právo věřitele prodat zástavu při 87 % LTV (podle výkladu CNBC).
+
+**Nepotvrzeno:**
+- samotný margin call a převod 25 milionů dolarů (jeden zdroj Reuters);
+- zda šlo o hotovost, nebo bitcoiny;
+- že věřitel cokoli prodal: podle FinancialMarkets.com žádné pozdější podání u SEC v pátek večer margin call ani prodej neukazovalo.
+
+## Co sledovat dál
+
+- Nový formulář 8-K či jiné podání u SEC zmiňující margin call, doplnění zástavy nebo prodej.
+- Vyjádření společnosti nebo věřitele.
+- Bitcoin poblíž pásem 49 200 až 51 500 a 50 000 až 51 000 dolarů, která uvedli CNBC a analytik LO:TECH ([aktuální cena bitcoinu](/cs/cena-bitcoinu/)); hladina margin callu je začerněná.
+- Kde jsou bitcoiny firmy skutečně uložené: viz [Trump Media, 575 BTC a spor o kustoda](/cs/clanky/trump-media-575-btc-anchorage-kustod/).
+
+Toto není investiční doporučení ani předpověď.
+
+## Zdroje
+
+- [Reuters (přes 104.9 The Wolf): Trump Media převádí 25 milionů dolarů na krytí margin callu, říká zdroj (4. prosince 2026)](https://www.1049thewolf.com/2026/12/04/trump-media-transfers-25-million-to-cover-blockchain-com-margin-call-source-says/)
+- [CoinDesk: podmínky půjčky a práva věřitele k zástavě (3. prosince 2026)](https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan)
+- [CNBC: výprodej bitcoinu testuje novou půjčku Trump Media (4. prosince 2026)](https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html)
+- [Crypto Briefing: riziko likvidace (4. prosince 2026)](https://cryptobriefing.com/trump-media-bitcoin-liquidation-risk/)
+- [FinancialMarkets.com: pásmo, ve kterém může věřitel prodat zástavu (4. prosince 2026)](https://www.financialmarkets.com/article/bitcoins-slide-reached-the-range-where-analysts-estimate-trump-medias-lender-can)
+- [SEC EDGAR: Trump Media & Technology Group, formulář 8-K (2. prosince 2026)](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
+- Foto: oficiální prezidentský portrét, Daniel Torok / Výkonný úřad prezidenta USA, volné dílo, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg)
+
+---
+
+## Co je bitcoin? Jednoduchý průvodce pro začátečníky
+URL: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/ | Category: trhy | Updated: 2026-12-05
+
+**3. ledna 2009 spustil člověk, jehož skutečné jméno dodnes nikdo nezná, program a do jeho prvního bloku vepsal novinový titulek o záchraně bank.** Tak vznikl bitcoin. Nemá kancelář, ředitele ani tlačítko „zrušit platbu“ a mincí nikdy nebude víc než 21 milionů.
+
+A teď o něm zase mluví všichni: 5. prosince cena za den spadla o 15,8 %. Pokud jste slovo „bitcoin“ slyšeli stokrát, ale nikdy jste nepochopili, co se za ním skrývá, tento průvodce je pro vás.
+
+Je psaný pro ty, kdo o bitcoinu slyšeli, ale nikdy nezačali: pro starší lidi i pro mladé, kteří vidí titulky a memy, ale nevědí, na čem všechno stojí. Nenajdete tu výzvy ke koupi ani předpovědi ceny. Najdete vysvětlení:
+
+- kdo a proč bitcoin vymyslel,
+- jak funguje,
+- v čem je riziko,
+- co si v Česku ověřit před prvním krokem.
+
+Nejde o investiční doporučení.
+
+Bitcoin je teď ve zprávách kvůli propadu. Podle naší [poznámky o kurzu z 5. prosince](article:kurz-20261205) stál 5. prosince v 16:30 pražského času **42 845 dolarů**, tedy o **15,8 % méně než o den dříve**. To není důvod k panice ani ke koupi. Je to ukázka hlavní vlastnosti bitcoinu: jeho cena se může za několik hodin silně změnit a peníze lze ztratit.
+
+Proč trh v posledních dnech klesal, rozebíráme zvlášť, například v textu o [likvidacích 4. prosince](article:btc-42k-crash). Likvidací se rozumí násilné uzavření sázky na půjčené peníze, když cena jde proti ní; podrobně to vysvětluje lekce 7.
+
+> **Hlavní:** Bitcoin vznikl 3. ledna 2009 a mincí nikdy nebude víc než 21 milionů. Platbu nelze vzít zpět a cena silně kolísá: 5. prosince spadla za den o 15,8 %.
+
+## Bitcoin za 60 sekund
+
+- **Co to je.** Digitální peníze bez banky a bez státu v roli „majitele“. Síť počítačů po celém světě vede společnou veřejnou knihu záznamů o tom, komu co patří.
+- **Kdo ho vymyslel.** Člověk nebo skupina pod pseudonymem Satoshi Nakamoto. Skutečná identita není známa.
+- **Kdy.** Popis systému vyšel 31. října 2008, první blok vznikl 3. ledna 2009.
+- **Kolik jich bude.** Nejvýše 21 milionů. Je to zapsáno v pravidlech sítě.
+- **Hlavní rizika.** Cena silně kolísá, platbu nelze vzít zpět, ztráta klíče znamená ztrátu peněz a kolem kryptoměn působí mnoho podvodníků.
+- **Jak k tomu přistupují opatrní začátečníci.** Nejdřív pochopit, pak teprve rozhodovat. ČNB uvádí, že investovat lze jen prostředky, o které si člověk může dovolit přijít.
+
+## Jak tento průvodce číst
+
+Průvodce je postavený jako minikurz o sedmi krátkých lekcích. Na konci každé lekce je jeden řádek „Hlavní myšlenka“: pokud máte málo času, čtěte jen je.
+
+Po lekcích následují:
+
+- principy bitcoinu,
+- samostatné bloky pro starší a pro ty, kdo se teprve učí,
+- kontrolní seznam pro Česko,
+- slovníček s 20 pojmy,
+- 12 častých otázek,
+- zdroje.
+
+| Lekce | O čem |
+|---|---|
+| 1 | Odkud se bitcoin vzal: kdo, kdy, kde a proč |
+| 2 | Jak fungují „peníze bez banky“: kniha, adresa, klíč, podpis |
+| 3 | Co se stane, když pošlete 1 bitcoin, krok za krokem |
+| 4 | Blockchain, uzly a těžba bez žargonu |
+| 5 | Proč nejvýš 21 milionů a co je halving |
+| 6 | Jak uchovávat: peněženka, klíče, obnovovací fráze |
+| 7 | Rizika: cena, nevratnost, podvodníci, páka |
+
+Jedno slovo předem, ať nepřekvapí. **Pákový efekt** (páka) znamená obchodovat za půjčené peníze: jako byste ovládali hodnotu mnohonásobně větší, než kolik vám doopravdy patří. Zisk i ztráta se tím zvětší, a když cena půjde proti vám, platforma sázku sama uzavře. Tomu se říká **likvidace**. Víc v lekci 7.
+
+## Lekce 1. Odkud se bitcoin vzal: kdo, kdy, kde a proč
+
+### Kdo bitcoin vytvořil
+
+Bitcoin popsal člověk nebo skupina lidí pod jménem **Satoshi Nakamoto**. Je to pseudonym. Kdo za ním stojí, není známo: podle Wikipedie byli navrhováni různí kandidáti, ale žádná verze není potvrzena.
+
+Autor komunikoval s vývojáři do konce roku 2010. V roce 2011, jak píše tatáž encyklopedie, napsal vývojáři Mikovi Hearnovi, že „přešel k jiným věcem“ (*moved on to other things*), a už se neozval.
+
+Je dobré znát jeden hlasitý případ: spor Craiga Wrighta, který tvrdil, že je autorem. **V březnu 2024** rozhodl Vrchní soud Anglie a Walesu (soudce James Mellor), že Wright Nakamotem není; písemné rozhodnutí bylo zveřejněno 20. května 2024 a podle Wikipedie mluví o padělaných dokumentech. Ke každému hlasitému „já jsem Satoshi“ je proto namístě skepse.
+
+Wikipedie odhaduje, že peněženky spojované s autorem obsahují 750 tisíc až 1,1 milionu bitcoinů, ale jde o odhad, ne o fakt.
+
+> **Nezaměňujte Satoshiho s parodiemi.** Skutečný autor bitcoinu se podepisoval Satoshi Nakamoto — jde o pseudonym, totožnost není známa. Na sítích je mnoho účtů s podobnými jmény, například vtipné „Shibetoshi Nakamoto“, pod nímž vystupuje jeden ze tvůrců Dogecoinu. Autor bitcoinu to není.
+
+### Kdy a kde
+
+**31. října 2008** byl do kryptografické e-mailové konference odeslán odkaz na dokument *Bitcoin: A Peer-to-Peer Electronic Cash System* („Bitcoin: peer-to-peer systém elektronické hotovosti“). Takovému úvodnímu textu, který popisuje, jak projekt funguje, se říká *white paper* (česky „bílá kniha“); v tomto průvodci jím myslíme právě tento dokument z roku 2008.
+
+**3. ledna 2009** Nakamoto vytvořil první blok sítě, takzvaný **genesis blok**. Podle Wikipedie o devět dní později vývojář Hal Finney přijal první transakci: deset bitcoinů od Nakamota.
+
+A „kde“? V žádné zemi. Bitcoin nepatří firmě a nemá ústředí. Je to program s otevřeným kódem a množina počítačů, které se podle stejných pravidel shodnou na záznamech. Proto ho žádná vláda nemůže jednoduše „vypnout“, ale také se s případným sporem není na koho obrátit.
+
+### Proč: co říkají primární zdroje
+
+Verzí „proč“ je na internetu hodně, proto zůstaneme u toho, co lze přečíst v textech samotného autora.
+
+**První. Odborný článek z roku 2008.** Úvod popisuje problém takto: obchod na internetu se téměř výhradně spoléhá na finanční instituce jako důvěryhodné prostředníky (*Commerce on the Internet has come to rely almost exclusively on financial institutions serving as trusted third parties*). Systém funguje „dost dobře pro většinu transakcí“, ale trpí „vrozenými slabinami modelu založeného na důvěře“. Zcela nevratné platby například nejsou možné, protože banky musí řešit spory; to zvyšuje náklady a „odřezává možnost malých příležitostných plateb“.
+
+Závěr autora: potřebujeme platební systém „založený na kryptografickém důkazu místo důvěry“ (*based on cryptographic proof instead of trust*), kde se dvě strany vyrovnají přímo, bez důvěryhodné třetí strany.
+
+**Druhé. Příspěvek z roku 2009.** Dne 11. února 2009 Nakamoto nap
+
+---
+
+## 50 BTC z roku 2009 v pohybu: štítek „Satoshi“ je označován za falešný. Co ukazuje blockchain
+URL: https://cryptoczechia.com/cs/clanky/50-btc-z-roku-2009-v-pohybu-satoshi-blockchain/ | Category: trhy | Updated: 2026-12-06
+
+**50 BTC z roku 2009 se 5. prosince 2026 opravdu pohnulo (blok 978 871), ale nic neprokazuje, že patří Satoshimu Nakamotovi.**
+
+Štítek „Satoshi“ dala adrese analytická firma Arkham a nyní je označován za falešný. Titulky o „probuzeném Satoshim“ berte s rezervou a podle jediného alertu neobchodujte.
+
+Mince byly vytěženy 18. prosince 2009 a dosud se nikdy nepohnuly.
+
+> **Aktualizováno 5. prosince odpoledne:** štítek „Satoshi“ u této adresy je označován za falešný. Podle [PANews](https://panews.io/articles/01a245d4-98c4-73f3-8b9c-17fe72bea569) (s odkazem na Solid Intel), [TechFlow](https://www.techflowpost.com/en-US/newsletter/148460/arkham-system-hacked-fake-satoshi-labels), [ChainCatcher](https://www.chaincatcher.com/en/article/2310576) a [Crypto Briefing](https://cryptobriefing.com/arkham-hack-adds-fake-labels-no-bitcoin-moved-from-satoshi-wallets/) Arkham uvedl, že jeho systémy byly napadeny a útočník přidal falešné štítky Satoshiho; mince v peněženkách spojovaných se Satoshim se nepohnuly. Žádné z těchto médií neodkazuje na vlastní prohlášení Arkhamu a na sociálních sítích se objevuje i jiná verze — obyčejná chyba ve značení bez hacku. Samotný převod 50 BTC je skutečný: síť ho potvrdila v bloku 978 871 (časové razítko bloku 10:53 UTC).
+
+## Pohnul 50 BTC z roku 2009 Satoshi Nakamoto?
+
+Ne — nic nepotvrzuje, že 50 BTC převedených 5. prosince 2026 v bloku 978 871 patří Satoshimu Nakamotovi. Štítek „Satoshi“ u této adresy je označován za falešný a mince pocházejí z bloku 30 178 vytěženého 18. prosince 2009 neznámým raným těžařem.
+
+## 🔗 Co ukazuje blockchain
+
+Transakce `31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140` je vidět na dvou nezávislých veřejných prohlížečích bloků: [mempool.space](https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140) a [blockstream.info](https://blockstream.info/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140). V 10:42 UTC (11:42 v Praze) byla mezi nepotvrzenými transakcemi, s poplatkem 1 219 [satoshi](/cs/satoshi-prevodnik/).
+
+- **Co se utrácí.** Jeden výstup 50 BTC typu pay-to-public-key (P2PK), vytvořený odměnou za těžbu bloku 30 178. Časová značka bloku: 18. prosince 2009, 00:56 UTC. Tento výstup nebyl nikdy utracen.
+- **Prach.** Spolu s ním se utrácejí čtyři drobné výstupy („prach“) po 546 až 548 satoshi, dohromady 2 188 satoshi. Podle všeho je na příslušnou adresu v průběhu let poslali cizí lidé.
+- **Kam to jde.** Vše míří na jedinou novou adresu typu P2WSH (`bc1qtsua306cz56dkgty77d6klr86sz0segh8sul8lcavrecclyn4xmsldkaul`): 50,00000969 BTC.
+- **Kolik to stojí.** Při kurzu asi 42 549 USD za bitcoin (kurz CoinGecko v době psaní) zhruba 2,1 milionu dolarů. Aktuální kurz najdete na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
+
+| Položka | Hodnota |
+|---|---|
+| Datum vytěžení | 18. prosince 2009, 00:56 UTC |
+| Blok | 30 178 |
+| Částka | 50 BTC (na vstupu 50,00002188 BTC s prachem) |
+| Typ utraceného výstupu | P2PK (veřejný klíč je přímo ve výstupu) |
+| Typ cílové adresy | P2WSH |
+| Stav | potvrzeno, blok 978 871 |
+
+## Je to Satoshi?
+
+Zatím není důvod říct ano, ani ne. Adresa `16pLdM4yWFkW4XSGJv5RT9HzL7J8bUapjM` je v Arkhamu označena jako „Satoshi Nakamoto“. O této transakci psalo médium [Bitcoin Sistemi](https://en.bitcoinsistemi.com/breaking-satoshi-nakamoto-is-allegedly-moving-his-bitcoins/): pohyb nazývá „údajným“ (alleged), odvolává se na data mempoolu a Arkhamu a uvádí, že potvrzení blokem chybělo. Článek se opírá o záznam v blockchainu, ne o převyprávění.
+
+Štítek není důkaz. Žádný veřejný záznam nespojuje tyto mince se Satoshim Nakamotem podpisem ani jiným ověřením a sám Satoshi se nevyjádřil.
+
+Kontext. Badatel Sergio Demian Lerner [si v roce 2013 všiml](https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/) pravidelnosti v poli ExtraNonce nejstarších bloků („Patoshi pattern“) a odhadl, že jedna entita vytěžila kolem milionu bitcoinů.
+
+Sám napsal, že si nemůže být na 100 % jistý, že všechny tyto bloky patří Satoshimu. Podle [Cointelegraphu](https://cointelegraph.com/magazine/big-questions-does-satoshi-actually-own-1-million-bitcoin) Lerner dodnes stojí za odhadem zhruba 1,1 milionu BTC, ale případ označuje za nepřímý. Veřejná datová sada vycházející z práce Lernera a Jamesona Loppa ([bensig/patoshi-addresses na GitHubu](https://github.com/bensig/patoshi-addresses)) obsahuje 21 953 bloků, dohromady 1 097 650 BTC.
+
+Blok 30 178 v souboru je, se stejným veřejným klíčem jako ve výstupu. To znamená jen, že blok je zařazen k „Patoshi pattern“; že majitelem vzoru je Satoshi, zůstává předpoklad. V prosinci 2009 těžili i mnozí další.
+
+**Co se změnilo po první verzi.** Média uvedla, že Arkham označil štítek za důsledek průniku do svých systémů. [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis) přináší i rozbor, podle kterého mince pocházejí z odměny bloku 30 178 a se Satoshim nesouvisejí; podle této verze štítek vznikl proto, že blok je na seznamu „možných Patoshiho bloků“. Zda šlo u Arkhamu o hack, nebo o chybu, nelze z otevřených zdrojů určit.
+
+Začínáte? Náš [průvodce bitcoinem pro začátečníky](article:beginner) srozumitelně vysvětluje peněženky, klíče i blockchain.
+
+## Stalo se to už dříve?
+
+Ano, a víckrát. Dne 20. května 2020 se pohnulo 50 BTC z bloku 3 654 vytěženého v únoru 2009. [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/) uvedl důvody, proč to Satoshi nebyl, včetně slov Nica Cartera a samotného Lernera, že blok ve vzoru není. V roce 2026, jak píše Cointelegraph s odkazem na Bitquery, se 5. září pohnulo asi 600 BTC z 12 bloků z března 2010; Bitquery zjistila, že 10 z 12 bloků vzoru neodpovídá.
+
+Tentokrát je to jinak: blok 30 178 na seznamu vzoru je. I tak z toho nelze dělat jistý závěr: Cointelegraph připomíná, že klíče lze zdědit, prodat, ukrást nebo obnovit.
+
+## ⚛️ Souvisí to s kvantovými počítači?
+
+Přímou souvislost data neukazují. Výstupy P2PK ukládají veřejný klíč přímo do blockchainu, a proto se takové mince objevují v kvantové debatě: hypotetický dostatečně výkonný kvantový počítač by mohl z veřejného klíče odvodit soukromý. Je to vidět přímo v odměně bloku 30 178: v jejím skriptu je veřejný klíč.
+
+Dne 3. prosince podle [CoinDesku](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years) čtyři peněženky nečinné asi 17 let přesunuly po 50 BTC na nové adresy, den poté, c
+
+---
+
+## Týden v Česku: bitcoin po propadu, inflace 2,4 % a první pokles sazeb hypoték po osmi měsících
+URL: https://cryptoczechia.com/cs/clanky/tyden-v-cesku-12-prosince-2026-bitcoin-inflace-hypoteky/ | Category: trhy | Updated: 2026-12-12
+
+V sobotu 5. prosince se bitcoin během víkendu propadl na 40 800 dolarů a o týden později už zase stál přes milion korun. Ve středu americký Federální rezervní systém zvýšil sazbu, ve čtvrtek Český statistický úřad zveřejnil listopadovou inflaci a pražští zastupitelé požádali vládu o právo omezovat Airbnb. To všechno se stalo za jediný týden.
+
+Zkoušíme nový formát: jedno velké vydání, tři témata, každé s vlastním redaktorem. **Daniil Samsonov** se věnuje trhům, **Kostiantyn Bunkovskyi** penězům a rozhodnutím úřadů, **Roman Belkov** bydlení a hypotékám. Vydání připravila a graficky upravila **Elle Ceškova**.
+
+> **Hlavní věci týdne:** bitcoin od večera 5. prosince získal v korunách zpět asi 10 % po pádu na minimum za téměř tři roky; inflace v Česku v listopadu 2,4 %, stejně jako v říjnu; ČNB rozhoduje o sazbě 4 % ve čtvrtek 17. prosince; průměrná sazba hypoték v prosinci 5,81 % místo 5,96 %.
+
+%%facts: 1,08 mil. Kč|bitcoin večer 12.12.; 2,4 %|inflace v listopadu; 17.12.|zasedání ČNB a ECB; 5,81 %|Hypoindex, prosinec%%
+
+%%video: podcast-roman|Dobrý den, jsem Roman Belkov z CryptoCzechia. Hypoteční sazby poprvé po osmi měsících klesly na 5,81 procenta. Praha chce regulovat Airbnb. A ve čtvrtek 17. prosince rozhoduje ČNB.|%%
+
+## Téma 1. Trhy: víkendový propad a odraz asi o 10 %
+
+![Daniil Samsonov, redaktor sekce o trzích CryptoCzechia](img:tri-temy-daniil "Daniil Samsonov, redaktor sekce o trzích a bitcoinu.")
+
+*Vede Daniil Samsonov, redaktor sekce o trzích.*
+
+### Co se stalo
+
+V pátek 4. prosince přes den stál bitcoin kolem 51 000 dolarů. Do soboty 5. prosince cena klesla zhruba na 40 800 dolarů, tedy zhruba o 20 % (data CoinGecko a Cointelegraph). Podle Cointelegraphu je to nejnižší úroveň za téměř tři roky a zhruba o 68 % méně než historické maximum 126 200 dolarů z října 2025 ([Cointelegraph, 7.12.2026](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week)).
+
+Výprodej podnítilo nucené uzavírání pák: podle propočtů CoinDesku bylo na futures v sobotu i v neděli zlikvidováno po 5,6 mld. dolarů ([CoinDesk, 7.12.2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)). Jednu příčinu propadu zdroje neuvádějí. Tento týden trh hodně řešil plán kvantové ochrany bitcoinu, o kterém jsme psali zvlášť: [devět velkých firem podpořilo kvantovou obranu bitcoinu](/cs/clanky/kvantova-obrana-bitcoinu-instituce-podpora/).
+
+Velcí držitelé se zachovali různě. Společnost Strategy dokoupila 500 BTC za průměrnou cenu 48 270 dolarů, zatímco britská Smarter Web prodala 805 BTC a splatila úvěrovou linku u Coinbase (CoinDesk, tamtéž).
+
+### Peníze odcházely z ETF
+
+Ani fondy ceně nepomáhaly. Za pět obchodních dnů do 4. prosince odteklo z amerických spotových bitcoinových ETF 1,799 mld. dolarů. Hůř na tom byl jen týden od 24. února 2025, kdy odteklo 2,62 mld. Největší část odlivu připadla na fond IBIT od BlackRocku: 1,54 mld. Z etherových ETF odteklo za stejný týden 364,6 mil. dolarů, už desátý týden v řadě ([StockAnalysis podle dat Farside, 7.12.2026](https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/)).
+
+### Fed zvýšil sazbu
+
+Ve středu 9. prosince Federální rezervní systém USA jednomyslně, 12 hlasy z 12, zvýšil pásmo sazby o 0,25 p. b. na 4–4,25 % ([Federal Reserve, 9.12.2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)). Trh s tímto rozhodnutím počítal předem: už v pondělí CoinDesk psal, že zvýšení o 25 bazických bodů je v cenách zahrnuto. Navzdory zvýšení sazby byl bitcoin v sobotu večer hodnotnější než o týden dříve.
+
+### Kde jsme teď
+
+| Aktivum | 12.12., kolem 19:30 pražského času | Od 20:00 5.12., v korunách |
+|---|---|---|
+| Bitcoin | 1 082 870 Kč (47 686 $) | asi +10 % |
+| Ethereum | 33 128 Kč (1 459 $) | asi +10 % |
+| Kurz ČNB 11.12. | 24,495 Kč za euro, 22,647 Kč za dolar | — |
+
+Ceny podle CoinGecka na sobotní večer, kurz podle fixingu ČNB ([kurzovní lístek č. 238](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=11.12.2026)). Důležitá poznámka: růst o asi 10 % se počítá od večera 5. prosince, tedy téměř od dna. Při srovnání se začátkem prosince je bitcoin stále levnější.
+
+**Co to znamená pro čtenáře v Česku.** Pro daně v Česku nehraje roli denní cena, ale to, kolik mincí držíte a za jakou částku je za rok prodáte. Osvobození od daně platí při držení delším než tři roky, nebo pokud celkový příjem z prodejů za rok nepřesáhne 100 000 Kč. Podrobně v [našem rozboru daně z kryptoměn](/cs/clanky/dane-z-kryptomen-2026/). Prodej v panice může sníst daňovou výhodu i zisk.
+
+## Téma 2. Peníze a rozhodnutí: inflace 2,4 % a čtvrtek v ČNB
+
+![Kostiantyn Bunkovskyi, šéfredaktor CryptoCzechia](img:tri-temy-kostiantyn "Kostiantyn Bunkovskyi, šéfredaktor CryptoCzechia.")
+
+*Vede Kostiantyn Bunkovskyi, šéfredaktor.*
+
+### Inflace se nerozjela
+
+Ve čtvrtek 10. prosince zveřejnil Český statistický úřad (ČSÚ) data za listopad: ceny meziročně vzrostly o 2,4 %, přesně jako v říjnu. Za měsíc spotřebitelské ceny dokonce klesly o 0,3 % ([ČSÚ, 10.12.2026](https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026)).
+
+Hlavním důvodem je benzin a nafta. Pohonné hmoty za měsíc zlevnily o 8,5 %, i když meziročně jsou stále dražší o 22,1 % (v říjnu to bylo +35,6 %). Služby meziročně zdražily o 4,7 %, zboží jen o 0,8 %. Znamená to, že služby, od kadeřníka po restauraci, zdražují znatelně rychleji než zboží v obchodě. Česká národní banka čísla stručně okomentovala titulkem «Inflaci v listopadu brzdily pohonné hmoty» ([ČNB](https://www.cnb.cz/cs/)).
+
+### Čtvrtek 17. prosince: poslední zasedání roku
+
+Bankovní rada ČNB 5. listopadu hlasy 4 ku 3 zvýšila základní sazbu o 0,25 p. b. na 4 % ([ČNB](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1793865600000/?tab=statement)). Další měnověpolitické zasedání proběhne ve čtvrtek 17. prosince, rozhodnutí bude oznámeno ve 14:30 ([ČNB](https://www.cnb.cz/cs/cnb-news/kalendar/Jednani-bankovni-rady-menovepoliticke-jednani-00015)). Ve stejný den oznámí své rozhodnutí také Evropská centrální banka ([ECB](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html)).
+
+Proč se to týká každého: na sazbě ČNB závisejí úroky z hypoték a úvěrů, výnos spořicích účtů i kurz koruny. Předpovědi nedáváme, rozhodnutí bude známo 17. prosince a my napíšeme, co mění.
+
+### Web ČNB funguje jen z Česka a Slovenska
+
+Od 11. prosince ČNB omez
+
+---
+
+## Zranitelnost Hotd0g v iOS 15–27.3: co víme a co dělat majitelé iPhonu
+URL: https://cryptoczechia.com/cs/clanky/iphone-hotd0g-zranitelnost-ios-sandbox-2026/ | Category: bezpecnost | Updated: 2026-12-12
+
+Druhý den se v chatech šíří snímek z GitHubu: „nový hack iPhonu, funguje i na iOS 27.3, stačí otevřít web“. **Zranitelnost je skutečně zveřejněná a zatím neopravená, ale že stačí navštívit web, nepotvrzuje žádný zdroj.**
+
+> **Hlavní:** 11. prosince 2026 zveřejnil výzkumník s přezdívkou lostfnm na GitHubu popis zranitelnosti Hotd0g pro iOS 15.0–27.3. Jde o únik ze sandboxu: aplikace v iPhonu může číst a měnit část dat jiných aplikací. Oprava od Applu v době zveřejnění neexistuje.
+
+## Co přesně bylo zveřejněno
+
+Podle autora umožňuje Hotd0g obejít sandbox iOS, tedy mechanismus, který aplikacím brání sahat do cizích souborů. Aplikace získá přístup ke čtení i zápisu do složek s daty jiných aplikací, k médiím a ke knihovně uživatele. Výjimky autor uvádí sám: klíčenku (Keychain), systém oprávnění TCC a „živá“ data aplikace Zdraví.
+
+Postiženy jsou verze iOS 15.0 až 27.3 včetně předběžné verze 27.3 RC. Autor píše, že chybu nahlásil Applu 24. července 2026 a po pěti měsících bez opravy ji zveřejnil sám. Číslo CVE zatím chyba nemá, veřejný komentář Applu také ne.
+
+## „Stačí otevřít web“: je to pravda?
+
+Podle dostupných informací ne. Hotd0g je popsán jako chyba, kterou zneužije aplikace, která už v telefonu běží. Ani popis autora, ani články o něm nemluví o napadení přes prohlížeč nebo bez akce uživatele. V praxi tedy riziko vzniká, pokud je v iPhonu nainstalovaná škodlivá aplikace. Samotný odkaz v chatu telefon nenapadne.
+
+Důvod k bezstarostnosti to ale není: veřejná chyba bez opravy je dárek pro autory škodlivého softwaru. Mohou se pokusit dostat takovou aplikaci do obchodu nebo přemluvit lidi k instalaci mimo App Store.
+
+## Co udělat hned
+
+- **Neinstalujte nové aplikace od neznámých vývojářů**, zvlášť „kryptopeněženky“, „obchodní boty“ a „bezplatné VPN“. Smažte, co nepoužíváte.
+- **Neukládejte seed frázi jako fotku nebo poznámku.** Média patří do oblasti, ke které chyba dává přístup. Fráze patří na papír nebo kov, ne do galerie.
+- **Hardwarová peněženka je v bezpečí**: její klíče nejsou uložené v iPhonu.
+- **Zapněte automatické aktualizace** (Nastavení → Obecné → Aktualizace softwaru) a opravu nainstalujte, jakmile ji Apple vydá.
+- **Neinstalujte konfigurační profily a „beta certifikáty“** z odkazů v chatech.
+
+## Co bude dál
+
+Jakmile Apple vydá aktualizaci s opravou, článek doplníme. Jak se obvykle kradou kryptoměny z telefonu, jsme popsali na příkladu [falešného Polymarketu v App Store](article:polymtrade-scam), pravidla uložení najdete v průvodci [seed frází](article:seed-fraze).
+
+## Zdroje
+
+- [OneJailbreak: Hotd0g Zero-Day Sandbox Escape for iOS 15.0–27.3](https://onejailbreak.com/blog/hotd0g-zero-day-sandbox-escape-for-ios-15-0-27-3/)
+- [NewsAgent Data: výzkumník zveřejnil zranitelnost iOS Hotd0g (čínsky)](https://newsagentdata.com/news/a/1353127726-ios-hotd0g)
+
+---
+
+## Jakou banku vybrat v Česku: 10 bank, účet za 0 Kč a bankomat od 0 do 125 Kč (2026/2027)
+URL: https://cryptoczechia.com/cs/clanky/jakou-banku-vybrat-v-cesku-2027-ucty-poplatky-karty-prevody/ | Category: banky | Updated: 2026-12-12
+
+Přišla první výplata a vy vybíráte 1 000 korun z bankomatu u metra. Za měsíc najdete ve výpisu čtyři řádky po 40 nebo 49 Kč, přestože účet byl inzerovaný jako „zdarma“. Chyba to není: **vedení účtu v Česku stojí skoro všude 0 Kč, platí se ale za cizí bankomaty, převody mimo SEPA a směnu měn, a rozdíl mezi bankami v těchto položkách dosahuje stovek korun měsíčně.**
+
+> **Hlavní:** Bezplatný tarif mají všechny banky z tohoto přehledu, liší se ale tím, které operace jsou v něm zdarma. Porovnávejte tři věci: cenu cizího bankomatu, cenu převodu v jiné měně než euro a kurz, který banka použije u karty v zahraničí. Vklady v bance se sídlem v Česku jsou pojištěné do 100 000 EUR na klienta.
+
+Všechny částky níže pocházejí z oficiálních ceníků a sazebníků bank platných v prosinci 2026. Data účinnosti ceníků najdete v části „Zdroje“. Banky mění podmínky několikrát do roka, proto si před založením účtu otevřete aktuální ceník svého tarifu: je to PDF na webu banky, obvykle v sekci „Ceník“ nebo „Sazebník“.
+
+%%facts: 0 Kč|vedení účtu v základním tarifu u 10 bank; 35–49 Kč|cizí bankomat v ČR u Air Bank, ČS, ČSOB, KB, UniCredit; 100 000 EUR|pojištění vkladů na klienta v jedné bance; 9. 7. 2027|termín pro odchozí okamžité platby v eurech%%
+
+## Ve zkratce: jaká banka pro koho
+
+Pokud nemáte čas číst všechno, začněte touto tabulkou. Podrobnosti a přesné ceny jednotlivých bank najdete níže.
+
+| Když je pro vás hlavní | Podívejte se na | Proč |
+|---|---|---|
+| Neplatit za bankomaty | Raiffeisenbank CHYTRÝ, Fio, MONETA Tom Plus, Partners Banka | banka si neúčtuje poplatek za výběr v Česku ani v zahraničí |
+| Je vám méně než 26 let | Komerční banka, tarif Standard | do 26 let je tarif zdarma |
+| Peníze vám chodí ze zemí mimo EU | Air Bank, Fio (kromě eur), mBank | příchozí SWIFT stojí 100 Kč, u řady velkých bank 1 % z částky |
+| Často platíte kartou v zahraničí | Raiffeisenbank, Partners Banka | přirážka 0,49 % u Raiffeisenbank, kurz ECB bez navýšení u Partners Banka |
+| Chcete koupit bitcoin přímo v bance | Partners Banka | nákup a prodej bitcoinu v aplikaci banky |
+
+## Kolik stojí samotný účet: zdarma, s podmínkou, nebo za poplatek
+
+Téměř každá velká banka v Česku má tarif, za který nezaplatíte nic za žádných podmínek. Placené balíčky existují souběžně a prodávají pohodlí: víc karet, cizí bankomaty zdarma, lepší kurz. Níže jsou základní tarify a jejich nejbližší placené varianty.
+
+| Banka | Tarif | Měsíčně | Podmínka nebo poznámka |
+|---|---|---|---|
+| Česká spořitelna | Standard účet / Plus účet | 0 Kč / 100 Kč | Plus zdarma při 4 platbách kartou za měsíc a od 70 let |
+| ČSOB | ČSOB Plus Konto | 0 Kč | debetní karta je v ceně |
+| Komerční banka | Start / Standard / Komfort | 0 / 39 / 89 Kč | Standard zdarma do 26 let, Komfort za 44,50 Kč od 18 do 26 let |
+| Raiffeisenbank | CHYTRÝ účet / AKTIVNÍ účet | 0 / 49 Kč | AKTIVNÍ má bezplatnou akci pro studenty a děti |
+| Air Bank | Běžný účet | 0 Kč | až 10 účtů v CZK, EUR a USD |
+| Fio banka | Osobní účet | 0 Kč | první karta Visa a první Mastercard zdarma |
+| mBank | mKonto | 0 Kč | jedno mKonto na osobu |
+| UniCredit Bank | START / OPEN / TOP | 0 / 89 / 299 Kč | TOP zdarma při 40 000 Kč příjmů měsíčně nebo 1 mil. Kč vkladů |
+| MONETA Money Bank | Tom Plus | 0 Kč | dvě karty Standard v ceně |
+| Partners Banka | Pro jednoho | 0 Kč | noví klienti zakládají účet přes bankovní identitu |
+
+Pár detailů, které v reklamě nevidíte.
+
+Česká spořitelna má dva tarify pro dospělé. **Standard účet** je zdarma vždy, obsahuje jednu debetní kartu, druhá a každá další stojí 25 Kč měsíčně. **Plus účet** stojí 100 Kč, poplatek se ale neúčtuje, pokud v daném měsíci provedete aspoň čtyři platby kartou u obchodníka nebo na internetu. Banka započítá transakce, o kterých ví do 22:00 posledního dne v měsíci. Nový Plus účet je zdarma v měsíci založení a ve dvou následujících kalendářních měsících. Pokud kartou platíte méně než čtyřikrát měsíčně, za rok zaplatíte 1 200 Kč.
+
+Komerční banka po přechodu na aplikaci KB+ prodává účty v „tarifech“. **Start** je zdarma a obsahuje jednu kartu. **Standard** stojí 39 Kč měsíčně, tedy 468 Kč ročně, pro klienty od 6 do 26 let je ale zdarma. Sleva končí dnem následujícím po dovršení věku. **Komfort** za 89 Kč přidává cizí bankomaty zdarma v Česku a ve „Vybraných evropských státech“ a směnu za tržní kurz.
+
+U UniCredit Bank je **START** dostupný od 15 let a nestojí nic. **TOP** za 299 Kč je zdarma, pokud na účty za měsíc přijde aspoň 40 000 Kč bezhotovostně nebo pokud celkové vklady v bance dosahují 1 mil. Kč. Převody z vlastních účtů téhož klienta se nezapočítávají.
+
+V Raiffeisenbank je **CHYTRÝ účet** zdarma bez podmínek, v ceně je jedna plastová karta, každá další stojí 65 Kč měsíčně, virtuální karty jsou zdarma. **AKTIVNÍ účet** za 49 Kč zahrnuje dvě karty a vedení vedlejších měnových složek účtu. Směnárna v aplikaci U CHYTRÉHO účtu je objem RB směnárny omezený na 20 000 Kč za měsíc.
+
+Další náklady se skrývají v drobnostech. V České spořitelně stojí přihlášení a potvrzení platby heslem a SMS 3,50 Kč, přes aplikaci George nic. V ČSOB stojí papírový výpis poštou 100 Kč měsíčně (65 Kč pro klienty od 65 let), elektronický je zdarma. V MONETA stojí výběr korun na pobočce 0,1 % z částky, minimálně 150 Kč. Skoro všude jsou operace „s asistencí“ o řád dražší než v aplikaci.
+
+## 🏧 Bankomaty: kde vybírat zdarma a kde zaplatit až 125 Kč
+
+Tahle položka ceníku ujídá peníze nejčastěji. Banka si účtuje poplatek za výběr z „cizího“ bankomatu a provozovatel bankomatu může přidat vlastní. Poplatek provozovatele banka neovlivní: zobrazí se na obrazovce před potvrzením a v tu chvíli lze výběr ještě zrušit.
+
+| Banka a tarif | Vlastní a partnerské bankomaty | Cizí bankomat v ČR | V zahraničí |
+|---|---|---|---|
+| Česká spořitelna, Standard | 0 Kč | 40 Kč | 40 Kč v eurech, 125 Kč v jiných měnách, 5 Kč v bankomatech skupiny Erste |
+| Česká spořitelna, Plus | 0 Kč | 40 Kč | jako Standard, ale bankomaty Erste zdarma |
+| ČSOB Plus Konto | 0 Kč | 40 Kč | 40 Kč v eurech v EU/EHP, 100 Kč v ostatních případech |
+| Komerční banka, Start | 0 Kč ve sdílené síti | 49 Kč | 49 Kč ve Vybraných evropských státech, 99 Kč jinde |
+| Komerční banka, Standard | 0 Kč ve sdílené síti | 2 výběry na kartu měsíčně zdarma, dál 49 Kč | totéž, mimo vybrané státy 99 Kč |
+| Raiffeisenbank, CHYTRÝ | 0 Kč | 0 Kč | 0 Kč |
+| Air Bank | 0 Kč ve vlastních a sdílených | 35 Kč | 35 Kč v EU, 100 Kč mimo EU |
+| Fio banka | 0 Kč | 0 Kč | 0 Kč |
+| mBank, mKonto | 0 Kč v Planet Cash s logem mBank | 0 Kč od 1 500
+
+---
+
+## Hypotéka pro cizince v Česku: 20 % vlastních peněz, sazba 5,81 % a co banka prověří
+URL: https://cryptoczechia.com/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/ | Category: praha | Updated: 2026-12-11
+
+Další dopis od pronajímatele s novou výší nájmu, kalkulačka v telefonu a jediná otázka: co kdyby místo nájmu šly peníze do hypotéky? K této úvaze dochází mnoho cizinců v Praze ve třetím nebo pátém roce života v Česku. **České banky hypotéky cizincům poskytují, ale ne všem stejně: rozhoduje druh pobytu, občanství a příjem v Česku. Podle pravidel České národní banky (ČNB) navíc úvěr na vlastní bydlení nesmí přesáhnout 80 % hodnoty nemovitosti (90 % u žadatelů mladších 36 let).**
+
+> **Hlavní:** Občané EU obvykle dosáhnou na hypotéku s přechodným pobytem, u občanů třetích zemí řada bank vyžaduje trvalý pobyt. Vlastních peněz potřebujete nejméně 20 % ceny, průměrná nabídková sazba podle Swiss Life Hypoindexu byla v prosinci 2026 na 5,81 %. Daň z nabytí nemovitých věcí je zrušená, zůstává ale odhad, poplatky katastru a povinné pojištění.
+
+%%facts: 80 %|maximální LTV podle ČNB; 5,81 %|průměrná sazba, Hypoindex prosinec 2026; 28 778 Kč|splátka úvěru 4,8 mil. na 30 let; 2 000 Kč|poplatek za návrh na vklad%%
+
+Tento průvodce shrnuje pravidla platná v prosinci 2026: co píšou samy banky ve svých metodikách, jaké limity platí u ČNB, kolik úvěr stojí podle čerstvého indexu sazeb a co se děje po podpisu smlouvy. Pokud zatím bydlíte v nájmu a zvažujete vlastní bydlení, začněte rozborem, [o kolik může pronajímatel zvýšit nájem](/cs/clanky/zvyseni-najemneho-2026-o-kolik-muze-pronajimatel-zvysit-najem/): to je váš srovnávací bod.
+
+## Může si cizinec v Česku vůbec koupit byt
+
+Může. Omezení nabývání nemovitostí cizinci obsahoval § 17 devizového zákona. Novela č. 206/2011 Sb. tento paragraf s účinností od **19. července 2011** zrušila. Od té doby může cizinec nabývat v Česku jakoukoli nemovitost, pokud zvláštní zákon nestanoví jinak. Občanství tedy koupi bytu za vlastní peníze nebrání.
+
+S hypotékou je to složitější. Zákon bance nezakazuje cizincům půjčovat, ale ani jí to nenařizuje. Každá banka sama určuje, koho považuje za spolehlivého dlužníka, a zapisuje to do interních metodik. Odtud hlavní rada celého článku: podmínky srovnávejte u konkrétních bank, ne podle obecných článků na internetu.
+
+## Komu banka půjčí: EU, dlouhodobý a trvalý pobyt
+
+Abychom nepřevyprávěli fámy, opíráme se o dva dokumenty, které banky zveřejňují pro své pracovníky a zprostředkovatele. Jde o metodiku hypotečních úvěrů Komerční banky (platná od 1. října 2026) a pravidla pro žadatele Raiffeisenbank (verze ze srpna 2026). Dobře ukazují, jak trh dělí cizince do skupin.
+
+### Komerční banka
+
+Podle metodiky KB musí mít žadatel pravidelný stabilní příjem, být starší 18 let a mít **přidělené české rodné číslo**. Žadatelem může být:
+
+- občan ČR;
+- občan členského státu EU s přechodným nebo trvalým pobytem v ČR;
+- občan jiného státu, který má povolen **trvalý pobyt** v ČR.
+
+Zvláštní pravidlo platí pro smíšené páry: hypotéku lze poskytnout manželům, z nichž jeden je občan ČR nebo cizinec s pobytem a rodným číslem a druhý cizinec bez povolení k pobytu. Příjem druhého z manželů se však do bonity nezapočítá.
+
+### Raiffeisenbank
+
+Tady jsou pravidla rozdělena do čtyř situací:
+
+1. **Občané EU.** Žadatel dokládá vztah k ČR trvající ke dni žádosti nejméně 1 rok. Stačí jeden z dokumentů: povolení k pobytu, pracovní smlouva nebo potvrzení o příjmu.
+2. **Občané mimo EU, kteří už jsou klienty banky.** Stačí platné povolení k **dlouhodobému nebo trvalému pobytu** a příjem ze zdrojů v ČR (nebo poukazovaný ze zahraničí na účet u této banky). Klientem je ten, kdo má u banky úvěrový produkt nejméně 24 měsíců, nebo má posledních 24 měsíců měsíčně na účtu u ní kreditní obraty alespoň 25 000 Kč.
+3. **Občané mimo EU, kteří klienty nejsou.** Hlavní žadatel musí mít **trvalý pobyt**. Spolužadatel může mít dlouhodobý.
+4. Pokud klientem nejste a jste občanem jedné ze zemí ze seznamu banky, mezi nimiž je **Rusko a Bělorusko**, musí trvalý pobyt doložit i spolužadatel.
+
+Tato banka má ještě dvě pravidla, která je dobré znát předem. Pokud je hlavním žadatelem (tím s nejvyšším příjmem) cizinec, LTV u účelové hypotéky nepřesáhne **80 %, a to ani u žadatele mladšího 36 let**. A pokud je hlavní žadatel občanem státu mimo EU, k sazbě se připočítává přirážka podle tabulky banky.
+
+### Co z toho plyne
+
+| Váš status | Co čekat v praxi |
+|---|---|
+| Občan EU s přechodným pobytem | Hypotéka je reálná, banky sledují délku života a příjem v Česku |
+| Třetí země, trvalý pobyt | Podmínky nejblíže českým žadatelům |
+| Třetí země, dlouhodobý pobyt | Část bank odmítne, šance tam, kde jste dlouholetý klient |
+| Bez pobytu v Česku | Jen jako spolužadatel s manželem s pobytem, příjem se nezapočítá |
+
+Obě metodiky hledí na příjem: Raiffeisenbank přímo vyžaduje příjem ze zdrojů v ČR nebo poukazovaný do banky v ČR. Mzda chodící na český účet a historie tohoto účtu řeknou bance víc než jakákoli potvrzení ze zahraničí. Pokud ještě nemáte banku pro výplatu, pomůže průvodce [český bankovní účet pro cizince](/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/).
+
+## 🏦 Limity ČNB pro rok 2026: LTV, DSTI a DTI
+
+Česká národní banka reguluje hypotéky třemi ukazateli. Zní hrozivě, smysl je ale jednoduchý.
+
+- **LTV** (loan to value): jakou část hodnoty nemovitosti pokrývá úvěr.
+- **DSTI** (debt service to income): jakou část čistého měsíčního příjmu spolknou všechny splátky dluhů.
+- **DTI** (debt to income): kolikrát jsou všechny vaše dluhy vyšší než čistý roční příjem.
+
+### Co je závazné
+
+Závazný je dnes jen limit LTV. Podle opatření obecné povahy ČNB smí hypotéka na vlastní bydlení pokrýt **nejvýše 80 % hodnoty** nemovitosti, u žadatelů **mladších 36 let** nejvýše **90 %**. Zákon o ČNB dovoluje poskytovateli limit překročit nejvýše u **5 %** objemu takových úvěrů (tzv. zákonná výjimka, § 45a zákona č. 6/1993 Sb.).
+
+Další dva limity jsou vypnuté:
+
+- horní hranici DSTI ČNB deaktivovala s účinností od **1. července 2023** (předtím činila 45 %, u žadatelů mladších 36 let 50 %);
+- horní hranice DTI je deaktivovaná od **1. ledna 2024** (předtím 8,5násobek ročního příjmu, u žadatelů mladších 36 let 9,5násobek).
+
+Poslední změnou samotných závazných limitů bylo právě vypnutí DTI. Na jednání o finanční stabilitě **25. listopadu 2026** bankovní rada ČNB pravidla pro hypotéky neměnila. Ponechala LTV na 80 % (90 %), DTI a DSTI deaktivované a proticyklickou kapitálovou rezervu na 1,5 %.
+
+### Co je doporučené
+
+Vedle závazného limitu má ČNB doporučení pro poskytovatele. Jeho aktuální znění bylo zveřejněno 15. prosince 2025 a poskytovatelům se doporučuje postupovat podle něj **nejpozději od 1. dubna 20
+
+---
+
+## Co doopravdy hýbe cenou bitcoinu: 8 sil trhu, kterým je dobré rozumět před prvním nákupem
+URL: https://cryptoczechia.com/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/ | Category: trhy | Updated: 2026-12-11
+
+Ráno všedního dne, pražská tramvaj cestou do práce. Otevřete aplikaci a vidíte, že bitcoin přes noc ztratil několik procent. Zprávy píšou o sazbě Fedu, ve skupině známých se řeší „likvidace“ a v korunách se číslo z nějakého důvodu změnilo méně než v dolarech. Pokud kryptoměny sledujete teprve krátce, vypadá to celé jako šum. **Cena bitcoinu ve skutečnosti nemá žádného pána: skládá se z posledních obchodů mezi kupujícími a prodávajícími na mnoha platformách a rovnováhu mezi nimi posouvá několik docela srozumitelných sil.**
+
+> **Hlavní:** Nabídka bitcoinu je známa předem: nikdy ne víc než 21 milionů mincí, odměna za blok od dubna 2024 činí 3,125 BTC. Krátkodobé pohyby většinou vysvětlují peníze, ne mince: toky do spotových ETF, sazby centrálních bank, páka na derivátech a kurz dolaru ke koruně. Níže rozebíráme každou sílu na doložených událostech z let 2024–2026, bez předpovědí a rad.
+
+%%facts: 21 mil.|maximum bitcoinů; 3,125 BTC|odměna za blok od 20. 4. 2024; 6,2 mld. $|odliv ze spotových ETF v USA v listopadu 2026; 4,00 %|2T repo ČNB od 6. 11. 2026; 22,647 Kč|kurz dolaru ČNB k 11. 12. 2026%%
+
+Článek je vzdělávací. Nenajdete v něm obchodní signály, předpovědi ceny ani doporučení cokoli kupovat či prodávat. Aktuální graf a přepočet na koruny a eura najdete na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
+
+## Odkud se vlastně bere „kurz bitcoinu“
+
+Akcie ČEZ mají hlavní trh, Burzu cenných papírů Praha, a tam je jedna závěrečná cena. Bitcoin takové místo nemá. Obchoduje se nepřetržitě na mnoha burzách, v párech k dolaru, euru, koruně a stablecoinům. Číslo, které vidíte v aplikaci, je obvykle buď cena posledního obchodu na konkrétní burze, nebo index složený z několika platforem.
+
+K obchodu dojde, když kupující přijme cenu prodávajícího nebo naopak. Pokud je víc kupujících ochotných platit hned než prodávajících, cena roste, dokud se nenajdou noví prodávající. Celý zbytek článku popisuje, kdo v danou chvíli stojí na straně poptávky a kdo na straně nabídky, a proč.
+
+Hned na začátku se vyplatí rozlišovat dva trhy:
+
+- **Spotový trh.** Tady se skutečné bitcoiny mění za peníze. Koupíte a mince je vaše.
+- **Trh derivátů.** Tady se obchodují kontrakty na cenu bitcoinu: futures, perpetuální futures, opce. Mince nikdo nedostává, zato lze použít páku.
+
+Deriváty ovlivňují spotovou cenu přes arbitráž: když futures prudce zlevní, obchodníci koupí levný kontrakt a prodají spot a ceny se srovnají. Jak silně deriváty někdy trh vedou, ukazuje 4. prosinec 2026, o kterém píšeme níže.
+
+## ⛏️ Nabídka: 21 milionů a rozvrh halvingů
+
+První síla je nejpředvídatelnější. Nové bitcoiny vznikají jen jako odměna těžaři, který najde další blok. Výše odměny je zapsaná v pravidlech sítě a každých **210 000 bloků** se snižuje na polovinu. To je halving. Podle bitcoin.org činila odměna v roce 2009 50 BTC za blok a bitcoinů nikdy nebude víc než **21 milionů**.
+
+| Halving | Datum | Výška bloku | Odměna po halvingu |
+|---|---|---|---|
+| První | 28. 11. 2012 | 210 000 | 25 BTC |
+| Druhý | 9. 7. 2016 | 420 000 | 12,5 BTC |
+| Třetí | 11. 5. 2020 | 630 000 | 6,25 BTC |
+| Čtvrtý | 20. 4. 2024 | 840 000 | 3,125 BTC |
+| Pátý (odhad) | 2028 | 1 050 000 | 1,5625 BTC |
+
+Proč jde datum dalšího halvingu určit jen přibližně? Protože síť se řídí bloky, ne kalendářem. Každých 2 016 bloků síť přepočítá obtížnost těžby tak, aby tento úsek trval zhruba dva týdny, tedy 1 209 600 sekund, jak uvádí dokumentace pro vývojáře. V průměru to je jeden blok za 10 minut neboli 144 bloků denně. Když těžaři připojí nové vybavení, bloky nějakou dobu přibývají rychleji a halving se posune o něco dřív. Živý odpočet do bloku 1 050 000 najdete na naší stránce [bitcoin halving](/cs/bitcoin-halving/).
+
+Z těchto čísel se snadno spočítá, kolik nových mincí přichází na trh. Od dubna 2024 je to 144 × 3,125 = **zhruba 450 BTC denně**. Po halvingu v roce 2028 to bude zhruba 225 BTC. Podle bitcoin.org klesne odměna za blok na nulu přibližně kolem roku 2140, potom budou těžaři žít jen z poplatků.
+
+Co z toho plyne pro cenu? Rozvrh emise znají všichni účastníci trhu předem, nemůže je překvapit. Halving proto sám o sobě v konkrétní den růst „nezapne“. Důležitější je jiná věc: při malé denní emisi cena mnohem víc závisí na tom, kolik peněz na trh přichází a kolik z něj odchází. Jednoduchý modelový výpočet: při ceně 50 000 dolarů stojí 450 nových mincí 22,5 milionu dolarů denně. To je výrazně méně než částky, které v roce 2026 za jediný den přitekly do amerických burzovních fondů nebo z nich odtekly.
+
+## Spotové bitcoinové ETF: největší nový kupující i prodávající
+
+**10. ledna 2024** americká Komise pro cenné papíry (SEC) schválila kotaci a obchodování spotových bitcoinových ETP, jak vyplývá z prohlášení tehdejšího předsedy Garyho Genslera. Hned druhý den, 11. ledna, začalo obchodovat jedenáct fondů a podle dat LSEG, která citovala agentura Reuters, se za první den obchodovaly jejich akcie za **4,6 miliardy dolarů**.
+
+Jak to ovlivňuje cenu bitcoinu? Fond drží skutečné mince. Když investoři akcie fondu víc kupují, než prodávají, zvláštní účastníci (authorized participants) vytvoří nové akcie a fond k nim dokoupí bitcoiny. Když investoři odcházejí, proces běží opačně a mince se prodávají nebo převádějí. SEC zpočátku povolovala vytváření a odkup akcií jen v hotovosti. **29. července 2025** regulátor povolil i naturální schéma (in-kind), kdy se do fondu a z fondu převádějí přímo bitcoiny.
+
+Pro trh to znamená, že investor v USA, který nikdy neotevřel kryptoburzu, přes běžný makléřský účet ovlivňuje poptávku po bitcoinu. Denní čisté toky do fondů se staly jedním z hlavních čísel, která obchodníci sledují.
+
+Listopad 2026 ukázal, jak to funguje opačným směrem:
+
+- Podle dat Farside Investors, která cituje CoinDesk, odteklo jen 30. listopadu (v pondělí) z amerických spotových bitcoinových ETF **423,5 milionu dolarů**. Byl to devátý obchodní den odlivu v řadě.
+- Čistý odliv za listopad dosáhl zhruba **6,2 miliardy dolarů**, nejvíc od spuštění fondů. Podle měsíčního přehledu CoinDesk Indices a ETF Express činil odliv z amerických spotových fondů 6,36 miliardy dolarů, z toho 4,99 miliardy (61 %) připadlo na fond IBIT společnosti BlackRock.
+- Samotný bitcoin za listopad ztratil zhruba 23 %. Podle CoinDesku to byl nejhorší měsíc od června 2022.
+- Celková aktiva burzovních produktů na bitcoin po celém světě činila na konci měsíce 84,3 miliardy dolarů.
+
+Porovnejte tyto částky s 22,5 milionu dolarů modelové denní emise z předchozí kapitoly. Jeden den odlivu ve výši 423,5 milionu dolarů odp
+
+---
+
+## Partners Banka jako první tradiční česká banka v registru MiCA ČNB: bankovní nákup vs. Bitcoin ETP vs. burzy (2026)
+URL: https://cryptoczechia.com/cs/clanky/partners-banka-ceske-banky-krypto-mica-etp-2026/ | Category: banky | Updated: 2026-12-11
+
+Společnost **Partners Banka, a.s.** se zapsala do evropského registru poskytovatelů služeb souvisejících s kryptoaktivy (CASP) podle nařízení MiCA. Banka se sídlem v Praze (IČO `09727094`, LEI `315700J0QGFRKN11MF15`) byla do registru zapsána **29. července 2026** (aktualizace dat 4. srpna 2026). V našem přehledu z 3. prosince 2026, který eviduje **202 aktivních poskytovatelů** obsluhujících Českou republiku (`12` domácích subjektů a `190` pasportovaných firem z EU), zůstává Partners Banka jedinou klasickou retailovou bankou mezi specializovanými kryptofirmami.
+
+> **Hlavní:** Partners Banka prodává bitcoin ve své aplikaci od 500 Kč, obchody i úschovu zajišťuje licencovaný český partner. Bitcoin ETP na Xetra jsou cenné papíry a od 1. ledna 2026 u nich osvobození po 3 letech nemá strop 40 mil. Kč. Mince na vlastní peněženku vybere jen burza.
+
+## 🏦 Jak funguje bankovní služba Partners Banka pod MiCA
+
+Povolení Partners Banky pokrývá **službu kódu „g“**, tedy přijímání a předávání pokynů k obchodování s kryptoaktivy jménem klientů v České republice. Produkt banka veřejně oznámila 5. srpna 2026 a v mobilní aplikaci jej spustila **10. srpna 2026** s minimální investicí **500 Kč**. Samotnou realizaci obchodů i úschovu (custody) zajišťuje licencovaný český partner podle MiCA, nikoli vlastní samostatná blockchainová peněženka banky.
+
+Současně Česká národní banka (ČNB) rozvíjí vlastní technologické projekty: pilotní tokenizaci dluhopisů na technologii DLT a [testovací portfolio digitálních aktiv](/cs/clanky/cnb-bitcoin-testovaci-portfolio-rok/) v objemu 1 milion USD pro výzkumné účely. Pro běžného investora v Česku tak dnes existují tři odlišné cesty k Bitcoinu.
+
+## ⚖️ Srovnání tří hlavních cest v Česku (2026)
+
+| Parametr | Partners Banka (v aplikaci) | Fyzické Bitcoin ETP (Xetra) | Licencované burzy (Coinmate, Kraken aj.) |
+|---|---|---|---|
+| **Právní povaha aktiva** | Kryptoaktivum (úschova u partnera) | Cenný papír (MiFID II) | Kryptoaktivum (vlastní držení) |
+| **Minimální částka** | 500 Kč | 1 kus ETP přes brokera | Obvykle 250–1 200 Kč |
+| **Osvobození po 3 letech (2026)** | Do stropu **40 mil. Kč/rok** | **Bez stropu 40 mil. Kč** | Do stropu **40 mil. Kč/rok** |
+| **Roční limit 100 tis. Kč** | Platí (hrubé příjmy) | Samostatný limit 100 tis. Kč pro cenné papíry | Platí (hrubé příjmy) |
+| **Převod na vlastní peněženku** | Omezen podmínkami partnera | Nelze (centrální depozitář) | Plná možnost self-custody |
+| **Bankovní AML kontroly** | Minimální (v rámci jedné banky) | Standardní KYC brokera | Oddělené kontroly CZK/SEPA + Travel Rule > 1 000 EUR |
+
+### 1. Nákup přímo v bankovní aplikaci
+
+Hlavním přínosem bankovního řešení je odstranění komplikací při převodu korun na externí burzy, které popisuje náš přehled [české banky a kryptoměny](/cs/clanky/ceske-banky-a-kryptomeny-2026-sepa-platby-blokace-uctu-mica/). Nevýhodou je závislost na úschově třetí strany namísto přímého držení privátních klíčů, třeba na [hardwarové peněžence](/cs/clanky/krypto-penezenka/).
+
+### 2. Fyzicky kryté Bitcoin ETP na burze Xetra
+
+Evropské fyzicky kryté Bitcoin ETP spadají právně pod cenné papíry (MiFID II), nejde o kryptoaktiva. Hlavní příklady jsou **CoinShares Physical BTC** (roční TER `0,15 %`, 5leté TCO `1,97 %` dle naší [výzkumné studie CC-RES-2026-01](/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/)), **21Shares Bitcoin Core** (akční TER `0,10 %` do 30. června 2027, poté `0,21 %`; TCO `2,21 %`) a **Fidelity Physical BTC** (`0,25 %` TER; TCO `2,46 %`).
+
+Zásadní změnu přinesl **zákon č. 360/2025 Sb.** s účinností od **1. ledna 2026**: zrušil roční limit osvobození 40 milionů Kč pro cenné papíry a podíly po uplynutí 3letého časového testu, zatímco **u přímých kryptoaktiv strop 40 milionů Kč v platnosti zůstal**. U velmi vysokých prodejů výrazně nad 40 mil. Kč ročně tak mají ETP daňovou výhodu; pro běžné investory srovnává přesné náklady naše analýza [vlastní Bitcoin vs. ETF/ETP: 5leté náklady a daně](/cs/clanky/vlastni-drzeni-bitcoinu-vs-etf-etp-naklady-a-dane-v-cesku-2026/). Kdy vám uplynou tři roky, spočítá [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+
+### 3. Licencované domácí a evropské burzy
+
+Burzy zapsané v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/) zůstávají jedinou cestou k plné vlastní úschově (self-custody), hluboké knize objednávek a širší nabídce kryptoměn. Vyžadují však pečlivou evidenci původu peněz a plnění Travel Rule nad 1 000 EUR.
+
+*Upozornění: Tento článek slouží pouze pro informaci a nepředstavuje investiční, daňové ani právní poradenství.*
+
+## Zdroje
+
+- ESMA / CASP Tracker — zápis Partners Banka, a.s. (LEI `315700J0QGFRKN11MF15`, snapshot 3. 12. 2026): https://casptracker.eu/
+- Česká národní banka (ČNB) — registr JERRS a dohled MiCA: https://www.cnb.cz/cnb/jerrs
+- Zákon č. 360/2025 Sb., kterým se mění zákon č. 586/1992 Sb., o daních z příjmů: https://www.e-sbirka.cz/sb/1992/586
+- CryptoCzechia Research Lab — Studie CC-RES-2026-01 v2.0 (tarify ETP Xetra k 10. 12. 2026)
+
+---
+
+## Jak koupit první Bitcoin za 5 000 Kč v Česku (2026): praktický návod krok za krokem bez zbytečných poplatků
+URL: https://cryptoczechia.com/cs/clanky/jak-koupit-prvni-bitcoin-za-5000-kc-cesko-2026/ | Category: trhy | Updated: 2026-12-11
+
+Při [prvním nákupu Bitcoinu](article:nakup) lidi většinou netrápí technologie. Bojí se, že udělají chybu nebo zbytečně přeplatí na skrytém spreadu. Tento návod ukazuje bezpečný, praktický scénář prvního nákupu v Česku za **5 000 Kč** (zhruba 200 EUR).
+
+> **Hlavní:** Na 5 000 Kč vyjde licencovaná CZK burza zhruba na 20–43 Kč, pražský bitcoinmat může vzít kolem 350 Kč. Poskytovatele ověřte v registru MiCA, před přesunem do vlastní peněženky pošlete malou testovací částku a hned si zapište datum, cenu a poplatek kvůli daním.
+
+## Proč je právě 5 000 Kč ideální testovací částka
+
+Částka 5 000 Kč je dostatečná na to, aby ji nesežraly minimální poplatky sítě a bankovního převodu, a zároveň dostatečně nízká, aby vás běžné výkyvy trhu nedostaly pod finanční tlak. Berte první nákup jako bezpečný nácvik celého procesu od ověření licence až po uložení dokladu pro daňovou evidenci.
+
+## ⚖️ Srovnání 4 způsobů nákupu za 5 000 Kč
+
+| Způsob nákupu | Odhad nákladů (vstup) | Rychlost | Výhody a nevýhody při částce 5 000 Kč |
+|---|---|---|---|
+| **Licencovaná CZK burza** (např. Coinmate) | ~0,4 %–0,85 % | Minuty až pár hodin | Přímý trh BTC/CZK bez převodu měny; nejnižší náklad (~20–43 Kč). |
+| **Česká online směnárna (CASP)** | ~1,5 %–2,2 % | 5–30 minut | Velmi jednoduché rozhraní bez burzovní knihy; vyšší marže (~75–110 Kč). |
+| **Evropská burza přes SEPA (EUR)** | Poplatek burzy + FX banky (~0,5 %–2 %) | 1 pracovní den | Dobré při platbě z eurového účtu; při směně CZK→EUR v bance vzniká kurzová ztráta. |
+| **Pražský bitcoinmat (ATM)** | ~7 % spread a více | Okamžitě | **Nevýhodné:** z 5 000 Kč okamžitě ztrácíte přibližně 350 Kč jen na kurzu. |
+
+Poplatky jednotlivých platforem porovnává naše [srovnání poplatků českých kryptosměnáren a burz](/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/).
+
+## Co si připravit před registrací
+
+1. **Doklad totožnosti nebo Bank iD:** platný občanský průkaz, pas či povolení k pobytu. Řada českých platforem umožňuje rychlé ověření přes **Bank iD**.
+2. **Vlastní bankovní účet v ČR:** vklady i výběry posílejte výhradně z účtu vedeného na vaše jméno, protože shoda jména je základní podmínka AML compliance.
+3. **Zabezpečení přihlášení:** hned po registraci zapněte dvoufaktorové ověření přes autentikační aplikaci nebo **passkey / hardwarový klíč FIDO2** místo SMS.
+
+## Postup krok za krokem
+
+### Krok 1. Zkontrolujte tržní kurz v korunách
+
+Podívejte se na [aktuální kurz Bitcoinu v Kč](/cs/cena-bitcoinu/), abyste věděli, kolik satoshi (zlomků Bitcoinu) za 5 000 Kč zhruba dostanete (například při ceně kolem 1 060 000 Kč/BTC jde přibližně o `0,0047 BTC`). Stejnou částku v satoshi ukáže [satoshi převodník](/cs/satoshi-prevodnik/).
+
+### Krok 2. Ověřte provozovatele v registru MiCA
+
+Vyhledejte vybranou burzu či směnárnu v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/). Po skončení přechodného období MiCA smějí v Česku legálně působit pouze licencovaní poskytovatelé se statusem CASP.
+
+### Krok 3. Rychlá orientace v základních pojmech
+
+Pokud narazíte na pojmy jako spread, limitní objednávka nebo TXID, otevřete si stručný [kryptoměnový slovník](/cs/slovnik/).
+
+### Krok 4. Vklad korun a zadání nákupu
+
+- Převeďte 5 000 Kč ze svého osobního účtu na účet burzy se správným variabilním symbolem.
+- Otevřete pár **BTC/CZK**. Místo okamžitého nákupu za tržní cenu lze využít jednoduchý **limitní příkaz (Limit Order)** těsně pod aktuální cenou v knize objednávek. Máte tak pod kontrolou přesnou cenu i poplatek.
+
+### Krok 5. Zkušební výběr do vlastní peněženky
+
+U částky 5 000 Kč lze Bitcoin dočasně ponechat na velké licencované burze zabezpečené pomocí passkey, než si pořídíte hardwarovou peněženku (Trezor, Ledger). Pokud si už vlastní peněženku zakládáte, **neposílejte celou částku najednou**: nejprve odešlete malou testovací částku (řádově 250–500 Kč), ověřte bezchybné připsání a teprve poté převeďte zbytek. Rozdíl mezi úschovou u burzy a hardwarovou peněženkou vysvětluje náš [průvodce krypto peněženkami](/cs/clanky/krypto-penezenka/).
+
+## 🧾 Daňová evidence od prvního dne a DAC8
+
+V České republice je prodej kryptoměn u fyzických osob osvobozen od daně z příjmů při držení **déle než 3 roky** (v rámci ročního stropu 40 mil. Kč) **nebo** pokud vaše **roční hrubé příjmy z prodeje nepřesáhnou 100 000 Kč**. Pořizovací cenu a datum nákupu však při kontrole prokazuje poplatník. Od roku 2026 navíc platí směrnice **DAC8**, na jejímž základě burzy shromažďují data pro Finanční správu.
+
+Hned po prvním nákupu si uložte do tabulky 4 údaje:
+1. **Datum a čas nákupu** (pražského času).
+2. **Pořizovací cenu v Kč (5 000 Kč)** a nakoupené množství BTC.
+3. **Poplatek burze** v Kč či BTC.
+4. **Identifikátor objednávky / TXID** a PDF potvrzení z účtu burzy.
+
+Daňové scénáře si můžete orientačně spočítat v naší [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/) a datum splnění tříletého testu v [kalkulačce časového testu](/cs/kalkulacka-casoveho-testu/).
+
+Upozornění: Tento článek slouží pouze k informování a vzdělávání. Nepředstavuje investiční, právní ani daňové poradenství.
+
+**K tématu:** [co doopravdy hýbe cenou bitcoinu: 8 sil trhu](/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/).
+
+## Zdroje
+
+- [Česká národní banka: dohled a registr MiCA](https://www.cnb.cz/)
+- [Finanční správa ČR: zdanění kryptoaktiv a evidence](https://financnisprava.gov.cz/)
+- [EUR-Lex: Směrnice Rady (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/)
+
+---
+
+## První kroky s kryptoměnami v Česku (2026): 10 chyb začátečníků, na kterých se tratí peníze
+URL: https://cryptoczechia.com/cs/clanky/prvni-kroky-kryptomeny-cesko-10-chyb-zacatecniku-2026/ | Category: bezpecnost | Updated: 2026-12-11
+
+Vstup do světa kryptoměn v České republice je v roce 2026 jasněji regulovaný než kdy dříve. Evropské nařízení **MiCA** platí naplno, banky mají jasnější compliance postupy a daňová pravidla jsou pevně daná. Přesto začátečníci v Praze, Brně i Ostravě stále přicházejí o peníze, většinou ne kvůli poklesu trhu, ale kvůli základním chybám v bezpečnosti, poplatcích a evidenci.
+
+> **Hlavní:** Používejte jen poskytovatele s licencí CASP a seed frázi mějte offline. Nejdřív pošlete malou zkušební platbu a první měsíce se vyhněte páce. Peníze vybírejte na účet na vlastní jméno a každý nákup si zapisujte kvůli daním.
+
+Tady je deset konkrétních chyb, kterým se lze vyhnout ještě před prvním nákupem. Postup krok za krokem od nuly najdete v naší mapě [Jak začít s kryptoměnami](/cs/jak-zacit/).
+
+## 1. Výběr platformy bez licence MiCA nebo šedého P2P
+
+Největší chybou na startu je spolehnout se na neověřený web nebo anonymní nabídky na Telegramu. Po skončení přechodného období MiCA smějí klientům v Česku poskytovat kryptoslužby jen subjekty se statusem **CASP**, tedy s licencí České národní banky (ČNB) nebo evropským pasem v registru ESMA.
+
+**Jak správně:** před registrací si vždy ověřte provozovatele v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+
+## 2. Uložení seed fráze do snímku obrazovky, cloudu nebo chatu
+
+[Seed fráze (12 či 24 slov)](article:seed-fraze) je přímý klíč k vašim prostředkům. Pokud ji vyfotíte do mobilu, nahrajete do iCloudu, Google Drive nebo uložíte do zpráv v Telegramu, stačí jediný únik hesla a útočník peněženku okamžitě vyprázdní.
+
+**Jak správně:** zapište frázi výhradně offline na papír nebo kovovou destičku. Jak zvolit vhodnou úschovu, popisuje náš [průvodce kryptopeněženkou](/cs/clanky/krypto-penezenka/).
+
+## 3. Chybná síť převodu a vynechání testovací platby
+
+Stejný token (například USDT nebo USDC) běží na různých sítích: Ethereum (ERC-20), Tron (TRC-20), Arbitrum či Solana. U Bitcoinu je rozdíl mezi hlavní vrstvou a sítí Lightning. Odeslání na nekompatibilní síť vede k drahé záchraně nebo nevratné ztrátě.
+
+**Jak správně:** před větším převodem vždy pošlete nejprve zkušební částku (řádově okolo 500 Kč) a vyčkejte na potvrzené připsání.
+
+## 4. Zbytečné přeplácení v pouličních bitcoinmatech
+
+Kryptoautomaty v centru měst působí pohodlně, ale patří k nejdražším způsobům nákupu: spread se běžně pohybuje kolem **7–10 %**. Navíc dle unijního nařízení TFR a českého AML zákona musí provozovatel nad hranici **1 000 EUR** ověřovat identitu klienta.
+
+**Jak správně:** pro běžné nákupy používejte licencovanou burzu s bankovním převodem v CZK nebo SEPA EUR; automat má smysl jen výjimečně u malých hotovostních částek. Jak pražské automaty fungují, včetně poplatků a limitů, popisuje článek [Bitcoinmat v Praze](/cs/clanky/bitcoinmat-praha/).
+
+## 5. Důvěra klonům v App Store a kopírování adres z historie
+
+Podvodníci dokážou dostat falešné kopie známých aplikací i do oficiálního obchodu Apple. Častý je také *address poisoning*: útočník vám pošle drobnou transakci z adresy, která má shodné první a poslední znaky s vaší peněženkou, aby vás nachytal při kopírování z historie.
+
+**Jak správně:** kontrolujte celou adresu znak po znaku a ověřujte vydavatele aplikace. Viz rozbor skutečného případu [falešné aplikace Polymtrade v App Store](/cs/clanky/polymtrade-falesna-aplikace-app-store/) a širší průvodce [kryptopodvody v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/).
+
+## 6. Výběr peněz do české banky od cizích osob a bez dokladů
+
+České banky u příchozích plateb z kryptoburz hlídají původ prostředků podle zákona č. 253/2008 Sb. (AML). Nejčastější spouštěč blokace účtu jsou P2P převody od cizích fyzických osob místo přímé výplaty z vlastní ověřené burzy.
+
+**Jak správně:** posílejte si peníze výhradně ze svého ověřeného účtu na burze na vlastní bankovní účet a uchovávejte potvrzení o nákupech. Podrobnosti najdete v článku [České banky a převody z kryptoburz](/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
+
+## 7. Záměna pravidel českých daní: 3letý test, limit 100 000 Kč, EMT a DAC8
+
+V Česku platí pro fyzické osoby dvě samostatné cesty osvobození od daně z příjmů: buď kryptoměnu držíte **déle než 3 roky** (v rámci ročního stropu 40 mil. Kč), **nebo** vaše **roční hrubé příjmy z prodeje nepřesáhnou 100 000 Kč**. Pozor: na tokeny elektronických peněz (**EMT**, např. USDC nebo EURC) se limit 100 000 Kč nevztahuje, 3letý test pro ně ale platí. Směrnice **DAC8** zavádí od roku 2026 reportování transakcí finančním správám.
+
+**Jak správně:** evidujte každý nákup a svůj výpočet si ověřte v bezplatné [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+
+## 8. Automatické držení USDT po MiCA bez znalosti jeho statusu
+
+Po zavedení MiCA musí emitenti stablecoinů v EU splňovat přísná pravidla pro elektronické peníze (EMT) a rezervy. Zatímco některé tokeny licenci v EU získaly (např. USDC), jiné jí nedisponují (USDT) a evropské burzy u nich omezily služby.
+
+**Jak správně:** nenechávejte úspory v jednom stablecoinu naslepo. Přehled rozdílů shrnuje náš průvodce [Stablecoiny po MiCA](/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/).
+
+## 9. Pákové obchody a placené „signály“ v prvním měsíci
+
+Obchodování s finanční pákou (futures) a placené telegramové skupiny slibující jistý zisk jsou nejrychlejší cestou, jak přijít o celý počáteční vklad během jediného prudkého pohybu trhu. Jak rychle to jde, ukázal listopad 2026: [Páka a likvidace: lekce z listopadu](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/).
+
+**Jak správně:** začněte výhradně na spotovém trhu bez páky a pouze s částkou, jejíž výkyvy nenaruší váš běžný rozpočet.
+
+## 10. Nákup v emocích bez kontroly aktuálního kurzu v korunách
+
+Média uvádějí cenu Bitcoinu nejčastěji v dolarech, ale účty v Česku platíte v korunách. Měnový kurz USD/CZK a [skrytý spread směnárny](article:smenarna-kurz) mohou vstupní náklady nepozorovaně zvýšit o několik procent.
+
+**Jak správně:** před každým nákupem si ověřte [aktuální cenu Bitcoinu v korunách (CZK)](/cs/cena-bitcoinu/) a porovnejte ji s finální nabídkou směnárny.
+
+## Kontrolní seznam před prvním nákupem
+
+1. Poskytovatel je dohledatelný v registru MiCA (ČNB / ESMA).
+2. Účet na burze chrání passkey nebo hardwarový klíč FIDO2 místo SMS.
+3. Seed fráze je zapsaná offline a nikdy neprošla telefonem ani cloudem.
+4. Bankovní převody jdou jen mezi vaším vlastním účtem a ověřenou burzou.
+5. Datum nákupu, cena v Kč a poplatek jsou od prvního dne uložené pro daňovou evidenc
+
+---
+
+## Kompletní praktický průvodce kryptoměnami, bankami a daněmi v Česku (2026–2027)
+URL: https://cryptoczechia.com/cs/clanky/kompletni-pruvodce-kryptomenami-bankami-danemi-v-cesku-2026-2027/ | Category: trhy | Updated: 2026-12-11
+
+Žijete-li v Česku a držíte Bitcoin, Ethereum nebo stablecoiny, případně teprve plánujete první nákup, největší potíž dnes není nedostatek článků o kryptoměnách. Většina návodů na internetu však ignoruje českou realitu: **korunové převody (CZK)**, dohled **České národní banky (ČNB)**, plnou účinnost nařízení **MiCA**, evropské hlášení **DAC8**, bankovní **AML prověrky** a lokální podvody.
+
+> **Hlavní:** Využívejte jen poskytovatele s licencí CASP od ČNB nebo s evropským pasem. Kryptoměny držené déle než 3 roky nebo prodeje do 100 000 Kč ročně mohou být od daně osvobozené. Peníze vybírejte přes SEPA/CZK na vlastní účet a doklady mějte připravené pro banku.
+
+Tento manuál redakce **CryptoCzechia** shrnuje v jednom přehledném dokumentu vše podstatné pro roky 2026–2027.
+
+---
+
+## Kapitola 1. Právní rámec kryptoměn v ČR po 1. červenci 2026
+
+Po skončení přechodného období evropského nařízení **MiCA** (1. července 2026) už k provozování krypto směnárny nestačí běžná živnost. Klienty v Česku mohou legálně obsluhovat pouze poskytovatelé se statusem **CASP** (licence ČNB nebo notifikovaný evropský pas v registru ESMA).
+
+- Držení, nákup i prodej kryptoměn jsou v ČR plně legální.
+- Před registrací vždy ověřte provozovatele v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+
+---
+
+## Kapitola 2. Kolik skutečně stojí nákup Bitcoinu v Česku (propočet v CZK)
+
+U modelového nákupu za **50 000 Kč** (při srovnání s tržní cenou na stránce [cena Bitcoinu v korunách](/cs/cena-bitcoinu/)) činí rozdíl mezi nejlevnějším a nejdražším kanálem až **desetinásobek**:
+
+| Kanál nákupu za 50 000 Kč | Přímý poplatek | Skrytý spread / FX marže | Reálný náklad v Kč | Hodnocení |
+|---|---:|---:|---:|---|
+| **Licencovaná burza (SEPA EUR z eurového účtu)** | 0,2 % (100 Kč) | 0,2 %–0,4 % | **~200–300 Kč** | Nejvyšší efektivita |
+| **Česká online směnárna (CASP, CZK)** | 0,8 %–1,5 % | 0,5 %–1,0 % | **~750–1 250 Kč** | Rychlé a jednoduché v CZK |
+| **Nákup platební kartou v aplikaci** | 2,0 %–3,5 % | 1,5 %–2,5 % | **~1 750–3 000 Kč** | Drahé pro vyšší částky |
+| **Bitcoinmat (hotovost)** | 4,0 %–7,0 % | 1,5 %–3,0 % | **~3 000–5 000 Kč** | Nejméně výhodné |
+
+Detailní srovnání najdete ve [srovnání poplatků českých kryptosměnáren a burz](/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/).
+
+---
+
+## Kapitola 3. Stablecoiny po MiCA: USDT, USDC a EURC
+
+Nařízení MiCA rozlišuje regulované tokeny elektronických peněz (**EMT**, např. **USDC** a **EURC**) a neregulované stablecoiny. Pro evropské licencované burzy a plynulé SEPA výběry jsou nejčistší volbou **USDC** a **EURC**. Hodnotový daňový test (100 000 Kč) se na EMT nevztahuje. Podrobně to rozebírá článek [Stablecoiny v EU po MiCA](/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/).
+
+---
+
+## Kapitola 4. České banky a AML kontroly: jak předejít blokaci účtu
+
+Podle AML zákona č. 253/2008 Sb. spouštějí blokaci účtu nejčastěji čtyři chyby: **P2P převody od cizích fyzických osob**, **neshoda jména odesílatele**, **dělení větší částky na sérii menších plateb (structuring)** a **chybějící podklady původu peněz**.
+
+Mějte připravenou složku čtyř dokladů (původní fiat příjem, vstup na burzu, CSV historie obchodů, potvrzení KYC) a využívejte přímé SEPA/CZK převody z licencovaných burz na vlastní účet. Podrobnosti: [České banky a převody z kryptoburz (2026–2027)](/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
+
+---
+
+## Kapitola 5. Bezpečná úschova, Travel Rule a ochrana před podvody
+
+- **Dlouhodobé úspory** držte na hardwarové peněžence se [zálohou seed fráze](article:seed-fraze) offline (papír / kov), nikdy v cloudu ani na fotce. Možnosti srovnává náš [průvodce krypto peněženkami](/cs/clanky/krypto-penezenka/).
+- **Na burzách** používejte FIDO2 / passkey místo SMS.
+- **Pozor na aktuální scamy v ČR:** falešné aplikace v oficiálních obchodech (viz [falešná aplikace Polymtrade v App Store](/cs/clanky/polymtrade-falesna-aplikace-app-store/)), phishing po výpadcích státních systémů ([kyberútok na MV ČR a Finanční správu](/cs/clanky/kyberneticky-utok-mv-cr-financni-sprava-edoklady-krypto-bezpecnost/)) a podvržené adresy (*address poisoning*). Další triky popisuje průvodce [kryptopodvody v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/).
+
+---
+
+## Kapitola 6. Daně z kryptoměn (2026–2027) a směrnice DAC8
+
+V Česku platí pro fyzické osoby dvě klíčová osvobození od daně (0 %):
+1. **Časový test (více než 3 roky držení):** do ročního stropu **40 mil. Kč** (od roku 2026 platí jen pro kryptoaktiva, u cenných papírů byl zrušen). Kdy test u jednotlivých nákupů uplyne, ukáže [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+2. **Hodnotový test (příjmy z prodeje do 100 000 Kč ročně):** nevztahuje se na tokeny EMT.
+
+V ostatních případech se zisk daní sazbou **15 %** (resp. **23 %** nad limit). Orientační výpočet provedete v [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/). Od zdaňovacího období 2026 navíc platí sběr dat podle směrnice **DAC8**. Viz náš rozbor [DAC8 a daň z kryptoměn v Česku 2026](/cs/clanky/dac8-a-dan-z-kryptomen-v-cesku-2026-co-burzy-hlasi-financni-sprave/).
+
+---
+
+## Kapitola 7. Roční checklist držitele kryptoměn v ČR
+
+- [ ] Ověřené licence všech používaných burz v [registru MiCA](/cs/licencovane-kryptosluzby/).
+- [ ] Přímé SEPA/CZK převody výhradně na vlastní účet (žádné anonymní P2P).
+- [ ] Hardwarová peněženka + offline záloha seed fráze + FIDO2 na burzách.
+- [ ] Stažené kompletní CSV exporty obchodů za rok 2026 do lokálního šifrovaného archivu.
+- [ ] Zkontrolovaný časový a hodnotový test v [daňové kalkulačce](/cs/kalkulacka-dane-z-kryptomen/).
+
+*Tento manuál má informativní charakter a nenahrazuje individuální právní, daňové ani investiční poradenství.*
+
+## Zdroje
+
+- Česká národní banka (ČNB): https://www.cnb.cz/
+- Finanční správa ČR: https://financnisprava.gov.cz/
+- Ministerstvo financí ČR: https://www.mfcr.cz/
+- Finanční analytický úřad (FAÚ): https://fau.gov.cz/
+- Studie CryptoCzechia Research Lab (CC-RES-2026-01): https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/
+
+---
+
+## Jak bezpečně koupit a prodat kryptoměny v Česku v roce 2026–2027: průvodce po MiCA
+URL: https://cryptoczechia.com/cs/clanky/jak-bezpecne-koupit-a-prodat-kryptomeny-v-cesku-2026-mica/ | Category: trhy | Updated: 2026-12-11
+
+Český kryptoměnový trh v roce 2026 definitivně opustil šedou zónu. Po skončení přechodného období evropského nařízení **MiCA** (1. července 2026) už k provozování směnárny nestačí běžná živnost: legálně obsluhovat klienty v Česku mohou pouze poskytovatelé se statusem **CASP** (licence ČNB, nebo licence jiného regulátora v EU s pasem pro Česko).
+
+> **Hlavní:** Licenci poskytovatele ověřte dřív, než pošlete peníze. Licencovaná burza bývá nejlevnější cestou, bitcoinmat stojí 4–10 %. Používejte jen bankovní účet na své jméno, dlouhodobé úspory držte ve vlastní peněžence a každý nákup si zapisujte kvůli daním.
+
+## 🔍 Krok 1. Ověřte licenci poskytovatele ještě před registrací
+
+Základní pravidlo po MiCA zní jednoduše: neposílejte koruny ani USDT na platformu, kterou jste neověřili. Ani přítomnost v oficiálním App Store negarantuje bezpečnost (viz případ [falešné aplikace Polymtrade](/cs/clanky/polymtrade-falesna-aplikace-app-store/)).
+
+- Otevřete náš [registr licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/) s přehledem subjektů s povolením ČNB a ESMA.
+- Zkontrolujte, zda název společnosti v podmínkách odpovídá záznamu v registru a zda firma není na [seznamu varování ČNB](/cs/clanky/cnb-registr-varovani/).
+
+## Krok 2. Zvolte správný kanál nákupu (CZK, SEPA EUR, kryptoautomat)
+
+| Způsob | Poplatek / spread | Rychlost | Pro koho se hodí |
+|---|---|---|---|
+| **Licencovaná burza (CZK / SEPA EUR)** | 0,1 %–0,6 % + spread | minuty až 1 pracovní den | Nejlepší poměr ceny a bezpečnosti pro většinu částek. |
+| **Česká online směnárna (CASP)** | 0,8 %–2,5 % | 5–30 minut | Rychlý nákup v korunách s jednoduchým rozhraním. |
+| **Bitcoinmat** | 4 %–10 % | Okamžitě | Jen pro menší hotovostní částky; vysoký poplatek. |
+| **P2P od neznámých osob** | Zdánlivě 0 % | Různá; riziko blokace | **Nedoporučujeme:** častá příčina AML blokace bankovního účtu. |
+
+Před každou transakcí si zkontrolujte aktuální tržní cenu na stránce [cena Bitcoinu v korunách (CZK)](/cs/cena-bitcoinu/) a porovnejte náklady ve [srovnání českých kryptosměnáren a burz](/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/).
+
+## 🏦 Krok 3. Počítejte s Travel Rule a bankovním compliance
+
+V celé EU platí pravidlo **Travel Rule**: při výběru kryptoměn z burzy na vlastní nehostovanou peněženku může burza požadovat ověření, že adresu skutečně ovládáte. Limity a postup vysvětluje náš [průvodce Travel Rule](/cs/clanky/travel-rule-vlastni-penezenky-cesko-2026/). Pro vklady a výběry fiat měn používejte vždy výhradně vlastní bankovní účet. Podrobnosti najdete v průvodci [České banky a převody z kryptoburz (2026–2027)](/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
+
+## 🔐 Krok 4. Bezpečná úschova a daňová evidence
+
+1. **Dlouhodobé úspory nedržte na burze.** Po nákupu přesuňte hlavní část na [hardwarovou peněženku](/cs/clanky/krypto-penezenka/) (seed frázi zálohujte offline na papír nebo kov).
+2. **Používejte FIDO2 / passkey** místo SMS ověřování.
+3. **Uchovávejte datum a pořizovací cenu každého nákupu.** V Česku platí osvobození od daně při držení déle než **3 roky** (do limitu 40 mil. Kč) nebo při ročních příjmech z prodeje do **100 000 Kč**. Výpočet si snadno ověříte v [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+
+*Článek má informativní charakter a nepředstavuje investiční ani daňové poradenství.*
+
+## Zdroje
+
+- Česká národní banka (ČNB — regulace MiCA): https://www.cnb.cz/
+- ESMA (Markets in Crypto-Assets Regulation): https://www.esma.europa.eu/
+- Finanční správa ČR: https://financnisprava.gov.cz/
+
+---
+
+## Kybernetický útok na vnitro a Finanční správu: výpadek eDokladů a lekce pro držitele kryptoměn
+URL: https://cryptoczechia.com/cs/clanky/kyberneticky-utok-mv-cr-financni-sprava-edoklady-krypto-bezpecnost/ | Category: bezpecnost | Updated: 2026-12-11
+
+Ve čtvrtek **10. prosince 2026** zasáhla českou státní digitální infrastrukturu dvojice kybernetických incidentů. Odpoledne nejprve preventivně omezila přístup ke svým webům **Finanční správa ČR** a v podvečer přijalo mimořádná opatření **Ministerstvo vnitra (MV ČR)**. Dočasné odpojení klíčových systémů vnitra spustilo dominový efekt: kromě stránek ministerstva, Policie ČR a hasičů přestaly fungovat také **Portál občana**, **Portál veřejné správy** a aplikace **eDoklady**.
+
+Pro držitele kryptoměn má incident praktickou stránku. Připomíná zranitelnost centralizovaných přístupových bran a otevírá prostor pro druhou, nebezpečnější vlnu: cílený phishing zaměřený na BankID, osobní doklady a finanční účty.
+
+> **Hlavní:** 10. prosince zasáhly kyberútoky Finanční správu a Ministerstvo vnitra, Portál občana a eDoklady dočasně nefungovaly. Tísňové linky 158, 112 a 150 fungovaly dál. V příštích dvou až třech dnech čekejte podvodné SMS a e-maily „po výpadku“.
+
+## Časová osa 10. prosince: co se přesně stalo
+
+Podle oficiálních prohlášení dotčených úřadů a zpravodajství českých médií (Seznam Zprávy, Novinky.cz, Ekonomický deník, ČT24) měla událost širší rozsah než izolovaný výpadek jednoho portálu:
+
+| Čas (Praha) | Instituce / služba | Co se stalo |
+|---|---|---|
+| Kolem 14:30 | **Finanční správa ČR** | Úřad oznámil kybernetický útok a preventivně omezil přístupnost všech svých webových stránek. Později provoz obnovil s upozorněním na možné dílčí výpadky při dokončovacích pracích. |
+| Kolem 18:00 | **Ministerstvo vnitra ČR** | Vnitro zavedlo mimořádná bezpečnostní opatření a kvůli probíhajícímu útoku dočasně odpojilo vybrané systémy. Nedostupné zůstaly weby MV ČR, Policie ČR i Hasičského záchranného sboru (HZS). |
+| Večer 10. 12. | **DIA (Portál občana, eDoklady)** | Digitální a informační agentura potvrdila, že kvůli napojení na infrastrukturu vnitra došlo k výpadku Portálu občana, Portálu veřejné správy a aplikace eDoklady. |
+| Večer 10. 12. | **Tísňové linky a NÚKIB** | Policie i hasiči ujistili, že tísňové linky (**158, 112, 150**) ani výkon služby omezeny nebyly. **NÚKIB** potvrdil součinnost s vnitrem, probíhající incident však ze zákona nekomentuje. |
+
+Přesný vektor útoku ani případné dopady úřady v době zveřejnění nespecifikovaly. Nejde přitom o ojedinělou událost: výpadek Portálu občana a eDokladů zasáhl uživatele už na přelomu listopadu a prosince 2026 a v letech 2022 i 2023 čelily české státní weby opakovaným DDoS útokům.
+
+## Proč výpadek státních systémů souvisí s bezpečností kryptoměn
+
+Na první pohled se může zdát, že nedostupnost webu policie nebo finančního úřadu s trhem Bitcoinu nesouvisí. V každodenní praxi v Česku se však státní digitální identita a správa kryptoaktiv potkávají ve třech citlivých bodech.
+
+### 1. Jediný bod selhání (Single Point of Failure)
+
+Večerní odstávka ukázala klasickou slabinu centralizované architektury: odpojení jedné vrstvy u Ministerstva vnitra okamžitě vyřadilo z provozu i navázané občanské služby včetně digitální občanky.
+
+Ve světě kryptoměn platí stejná logika. Pokud investor spoléhá na jedinou centralizovanou burzu, jedno cloudové úložiště pro daňové podklady a SMS ověřování na jediném telefonu, jediný incident nebo blokace mu odřízne přístup ke všemu. Základem odolnosti je oddělení vrstev: dlouhodobé úspory na hardwarové peněžence a provozní zůstatky pouze u regulovaných poskytovatelů. Možnosti shrnuje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/).
+
+### 2. Druhá vlna hrozby: phishing pod záminkou „obnovení přístupu“
+
+Bezpečnostní praxe z Česka dlouhodobě ukazuje, že pro běžné uživatele bývají nejrizikovější následující dva až tři dny po medializovaném výpadku. Útočníci využívají aktuální zprávy a rozesílají podvodné SMS či e-maily jménem **Portálu občana**, **eDokladů** nebo **Finanční správy** s výzvou k „opětovnému ověření přes BankID“. Jak takové zprávy poznat, ukazuje návod [podvodné SMS: jak je poznat](/cs/clanky/podvodne-sms-jak-je-poznat/).
+
+Jakmile oběť odevzdá přihlašovací údaje k BankID nebo kopii dokladu, podvodníci získávají cestu nejen k bankovnímu účtu, ale i k převzetí účtů na kryptoburzách nebo k podvodnému KYC. Jak sofistikovaně dnes podvodníci maskují krypto-scamy, jsme nedávno popsali v analýze [falešné aplikace Polymtrade v App Store](/cs/clanky/polymtrade-falesna-aplikace-app-store/).
+
+### 3. Daňové podklady před sezónou 2026/2027
+
+Útok na Finanční správu přichází krátce před začátkem daňového období a v době náběhu evropského reportingu kryptoaktiv (DAC8). Výpadek úředních portálů připomíná, že exporty obchodů a výpočty daňového základu se vyplatí uchovávat lokálně v šifrovaném archivu a nenechávat vše na poslední den před termínem.
+
+## Praktický checklist: co udělat hned teď
+
+1. **Neklikejte na odkazy v SMS a e-mailech o „odblokování eDokladů“ či „kontrole Finanční správy“.** Státní instituce neposílají odkazy na urgentní přihlášení přes BankID. Stav služeb ověřujte výhradně přes oficiální kanály MV ČR, DIA a Finanční správy.
+2. **Mějte u sebe fyzický doklad.** Dokud eDoklady závisejí na dostupnosti centrálních systémů, zůstává plastový občanský průkaz nebo průkaz o pobytu spolehlivou zálohou.
+3. **Oddělte krypto účty od běžné komunikace.** Používejte vyhrazený e-mail, hardwarový klíč (FIDO2 / passkey) místo SMS kódů a dlouhodobé držení kryptoměn přesuňte mimo burzy.
+4. **Ověřujte oprávnění krypto poskytovatelů.** V Česku mohou krypto služby legálně nabízet pouze subjekty s licencí dle nařízení MiCA. Aktuální seznam najdete v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/), postup popisuje návod [jak ověřit licenci kryptoslužby](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+5. **Zálohujte si historii transakcí za rok 2026.** Stáhněte si CSV výpisy z burz do lokálního šifrovaného úložiště a předem si orientačně spočítejte povinnosti v [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+
+*Článek má informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
+
+## Zdroje
+
+- Ministerstvo vnitra ČR (oficiální portál): https://mv.gov.cz/
+- Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB): https://nukib.gov.cz/
+- Digitální a informační agentura (DIA: Portál občana, eDoklady): https://www.dia.gov.cz/
+- Finanční správa ČR: https://financnisprava.gov.cz/
+- Seznam Zprávy, zpravodajství k výpadku MV ČR a eDokladů (10. 12. 2026): https://www.seznamzpravy.cz/
+- Novinky.cz, zprávy k útokům na Finanční správu a MV ČR (10. 12. 2026): https://
+
+---
+
+## Vlastní držení Bitcoinu vs spotové ETP/ETF v Česku (2026–2027): 5leté náklady, daně a rizika protistrany
+URL: https://cryptoczechia.com/cs/clanky/vlastni-drzeni-bitcoinu-vs-etf-etp-naklady-a-dane-v-cesku-2026/ | Category: trhy | Updated: 2026-12-11
+
+Karel ze Smíchova drží 0,5 BTC na hardwarové peněžence od roku 2021. V roce 2026 chce polovinu prodat a přidat ji na byt. Jeho kamarád šel jinou cestou a koupil přes brokera spotové bitcoinové ETP. Oba „mají bitcoin“, ale platí jiné poplatky, nesou jiná rizika a řídí se jinými daňovými pravidly.
+
+> **Hlavní:** Bitcoinové ETP se kupuje levně, ale strhává roční poplatek (TER) a obvykle i směnu Kč na eura. Vlastní držení stojí pár tisíc korun za hardwarovou peněženku a pak skoro nic, jenže ztracená seed fráze znamená ztracené mince. Kryptoměny i cenné papíry mohou být po třech letech osvobozené; strop 40 milionů Kč platí jen pro kryptoměny.
+
+## Ve zkratce
+
+| | Spotové bitcoinové ETP | Vlastní držení |
+| :--- | :--- | :--- |
+| Co vlastníte | Cenný papír: nárok vůči emitentovi | Mince a jejich klíče |
+| Vstupní náklad | Poplatek brokerovi (0–50 Kč) | Hardwarová peněženka (4 000–6 000 Kč) |
+| Průběžný náklad | TER 0,15–1,49 % ročně | Síťové poplatky při převodech |
+| Obchodní hodiny | Hodiny burzy, pracovní dny | 24/7 |
+| Hlavní riziko | Krach emitenta nebo custodiana | Ztracená nebo ukradená seed fráze |
+
+## ⚖️ Co říká zákon, jednoduše
+
+Bitcoinové ETP je cenný papír. Kupujete ho přes účet pro cenné papíry stejně jako akcii a broker po vás chce doklad totožnosti a dotazník vhodnosti podle MiFID II. Emitent drží bitcoiny u custodiana, například Coinbase Prime nebo BitGo. Vy máte nárok vůči emitentovi, ne samotné mince. Když emitent nebo custodian zkrachuje, stáváte se věřitelem.
+
+U vlastního držení máte soukromé klíče u sebe. Nikdo vám mince nezmrazí ani nezablokuje, ale nikdo vám je ani neobnoví. Pokud kupujete bitcoin přímo, burza nebo směnárna, která vám ho prodává, potřebuje licenci MiCA; ověříte ji v [seznamu licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+
+MiCA nemění národní daňové zákony. Ani pojištění vkladů tu nepomůže: kryje bankovní vklady do 100 000 EUR, ne ETP a ne kryptoměny.
+
+## 💸 Náklady na pět let u 500 000 Kč
+
+**ETP.** Vezměme produkt s TER 0,50 % a brokera, který mění koruny na eura se spreadem 0,75 %. TER se strhává z fondu každý den, takže ho na žádném výpisu neuvidíte, ale ročně dělá asi 2 500 Kč, tedy 12 500 Kč za pět let při stejné ceně. Směna měny stojí asi 3 750 Kč při nákupu a zhruba stejně při prodeji zpět do korun. Dohromady je to asi **20 000 Kč za pět let**, bez poplatků brokerovi.
+
+**Vlastní držení.** Hardwarová peněženka jako Trezor nebo Ledger stojí jednorázově asi 4 000–6 000 Kč. Běžný převod na blockchainu stojí asi 50–200 Kč, takže při střídmém používání vyjdou síťové poplatky za pět let zhruba na 2 000–5 000 Kč. K tomu obchodní poplatek při nákupu (asi 0,1–0,5 %, tedy 500–2 500 Kč). Celkem asi **6 500–13 500 Kč za pět let**.
+
+| Pět let, 500 000 Kč, stejná cena | Spotové ETP | Vlastní držení |
+| :--- | :--- | :--- |
+| Vstup | 0–50 Kč poplatek | 4 000–6 000 Kč peněženka |
+| Nákup | ~3 750 Kč spread | 500–2 500 Kč poplatek |
+| Držení | ~12 500 Kč TER | 2 000–5 000 Kč síťové poplatky |
+| Prodej do Kč | ~3 750 Kč spread | podle platformy |
+| **Celkem** | **~20 000 Kč** | **~6 500–13 500 Kč** |
+
+Poplatek ETP roste s hodnotou pozice, peněženka je jednorázový výdaj. Čím déle a čím víc držíte, tím víc z pohledu poplatků vychází vlastní držení.
+
+Vlastní držení má jeden skrytý náklad na údržbu: konsolidaci UTXO. Každá příchozí platba vytvoří v peněžence samostatnou „minci“ (UTXO). Když jich nasbíráte hodně drobných a utratíte je najednou v době přetížené sítě, poplatek může dosáhnout stovek korun i víc. Držitelé ETP tohle neřeší.
+
+%%facts: 0,15–1,49 %|poplatek ETP (TER) ročně; 4 000–6 000 Kč|hardwarová peněženka, jednorázově; 3 roky|časový test; 40 mil. Kč|strop jen pro krypto%%
+
+## 🧾 Daně v Česku: kryptoměny vs cenné papíry
+
+Od 15. února 2025 fyzická osoba neplatí daň z prodeje kryptoměn ve dvou případech, jak podrobně vysvětluje náš [průvodce daněmi z kryptoměn](/cs/clanky/dane-z-kryptomen-2026/):
+
+- **Hodnotový test:** úhrn příjmů z prodeje kryptoměn nepřesáhne 100 000 Kč za rok (tokeny elektronických peněz jako USDC nebo EURC se nepočítají).
+- **Časový test:** mince jste drželi déle než tři roky. Osvobozený příjem podle tohoto testu má strop 40 milionů Kč za rok.
+
+Zdanitelný zisk se daní jako ostatní příjem sazbou 15 %, nebo 23 % z části základu daně nad hranicí pro vyšší sazbu. Kdy vám uplynou tři roky, spočítá [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+
+Bitcoinové ETP se daní jako cenný papír, ne jako kryptoměna. Cenné papíry mají vlastní tříletý časový test i vlastní hodnotový test 100 000 Kč a od 1. ledna 2026 se na ně strop 40 milionů Kč už nevztahuje. Pro většinu drobných investorů tak po třech letech vychází daň stejně.
+
+Skutečný rozdíl je v papírování: broker pošle roční přehled, u vlastního držení si data a ceny nákupů v korunách evidujete sami. Pozor také na to, že směna jedné kryptoměny za jinou na burze může tříletou lhůtu spustit znovu.
+
+## ⏰ Likvidita: víkendy a propady
+
+ETP se obchoduje jen v obchodních hodinách burzy v pracovní dny (na Xetře 9:00–17:30). Když bitcoin spadne v sobotu, cena ETP stojí až do pondělního rána a může otevřít výrazně níž. Bitcoin samotný se obchoduje nepřetržitě, i když výplata na český bankovní účet může trvat pracovní den i déle.
+
+## Pět chyb, které Čechy stojí peníze
+
+1. **Ignorování směnného spreadu.** Většina ETP je v eurech a většina úspor v korunách. Banky si za směnu často berou 1–2 %, takže u 500 000 Kč můžete ztratit 5 000–10 000 Kč dřív, než se cena vůbec pohne. Pomůže vícuměnový účet s nízkým spreadem.
+2. **Zapomenutá konsolidace UTXO.** Mnoho drobných vkladů prodraží jeden velký prodej v přetížené síti.
+3. **ETP jako bankovní vklad.** Pojištění vkladů se na ně nevztahuje. Když emitent zkrachuje, vymáhání může trvat roky.
+4. **Záměna daňových pravidel.** Strop 40 milionů Kč platí pro kryptoměny, ne pro cenné papíry. Bez evidence dat a cen nákupů časový test neprokážete.
+5. **Slabá záloha seed fráze.** Seed fráze v počítači, v cloudové poznámce nebo na USB disku je zásadní chyba. Uchovávejte ji offline, ideálně na kovu a na více místech. Základy shrnuje náš průvodce [krypto peněženkou](/cs/clanky/krypto-penezenka/) a článek [jak funguje seed fráze z 12 slov](/cs/clanky/seed-fraze-12-slov-jak-funguje/).
+
+## Co dělat, když se něco pokazí
+
+**Spor s brokerem nebo poskytovatelem ETP.** Shromážděte výpisy, pokyny k obchodům a veškerou korespondenci a nejdřív si písemně stěžujte u brokera. Pokud to nepomůže, ověřte, zda spor může řešit finanční arbitr, nebo se obraťte na ČNB, po
+
+---
+
+## Falešný Polymarket v App Store: aplikace „Polymtrade“ krade vklady v USDT
+URL: https://cryptoczechia.com/cs/clanky/polymtrade-falesna-aplikace-app-store/ | Category: bezpecnost | Updated: 2026-12-10
+
+V oficiálním App Store se objevila aplikace **„Polymtrade: Prediction Trading“** (vývojář „Polymtrade“), která do detailu kopíruje známou predikční platformu Polymarket: trhy, design i způsob sázení. S Polymarketem nemá nic společného. Jejím jediným účelem je vylákat z uživatelů vklady v kryptoměnách.
+
+> **Hlavní:** Polymtrade bere vklady jen v USDT, ukáže falešnou „výhru“ a nikdy nevyplatí. Podobné falešné Polymarkety se objevují od října 2026. Pokud jste už zaplatili, aplikaci si nechte jako důkaz a jděte na policii.
+
+![Plakát s varováním: Polymtrade je falešná kopie Polymarketu v App Store](img:polymtrade-scam-poster "Polymtrade napodobuje Polymarket: ukáže „výhru“ a vysoký zůstatek, ale výběr nepustí.")
+
+## 🎭 Jak schéma funguje
+
+1. Aplikace je v oficiálním App Store a působí důvěryhodně: hodnocení, ikona, stránka v obchodě.
+2. K vkladu nabízí jen kryptoměnu (USDT) na adresu, kterou ukáže přímo v aplikaci.
+3. Po vkladu připíše falešný zůstatek a „výhru“, která má přesvědčit k dalším vkladům.
+4. Výběr nejde provést. Časem aplikace přestane fungovat a otevírá se jen jako bílá obrazovka.
+
+Peníze z takových adres se obvykle okamžitě přeposílají dál a míchají s dalšími toky, takže je bez zásahu úřadů prakticky nejde dohledat ani vrátit.
+
+## Není to první případ
+
+- **Recorded Future (říjen–listopad 2026):** tři ruskojazyčné skupiny prodávají hotové falešné weby „pod Polymarket a Kalshi“. Sázky jsou zmanipulované, výběr blokují falešné poplatky a „kontroly“, falešné KYC sbírá fotky pasů a selfie. Domén je přes 100.
+- **4. prosince 2026:** výzkumník @Malwarehunterr odhalil síť polyhub.pro a rapix.cc — falešné „Polymarkety“ se stejným kódem. Vklady v 15 mincích a sítích, falešné KYC a „výběr“, který místo odeslání chce další vklad.
+- **Sophos (CryptoRom):** falešné obchodní aplikace Ace Pro a MBM_BitScan prošly kontrolou a dostaly se do oficiálního App Store. Při kontrole ukazovaly neškodný web, po schválení se přepnuly na podvodné rozhraní.
+- **ScamSniffer / GACS, 5. prosince 2026:** polymarket-bonus.netlify.app — potvrzený drainer pod značkou Polymarket s kritickým rizikem 90/100.
+
+![Infografika: jak podvod Polymtrade funguje, podobné případy a jak se nenechat napálit](img:polymtrade-scam-infographic "Jak podvod funguje, podobné kauzy a čtyři pravidla, jak se mu vyhnout.")
+
+## 🔍 Jak takový podvod poznat předem
+
+- **Název se liší o jedno písmeno.** Polymtrade ≠ Polymarket. Podvodníci spoléhají na rychlé čtení.
+- **Vklad jen v kryptu na adresu v aplikaci.** Legitimní platformy takhle vklady pro evropské uživatele neberou.
+- **„Výhra“ a rostoucí zůstatek bez možnosti výběru.** Klasický průběh: malý výběr někdy pustí, velký nikdy.
+- **Pár hodnocení, nový vývojář, žádné webové stránky ani licence.** U finanční aplikace si vždy ověřte provozovatele, například v [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/), který vedeme na CryptoCzechia.
+- **Aplikace je v oficiálním obchodě ≠ je bezpečná.** Kontrola Applu tenhle klon pustila do App Store; důvěra v obchod není ověření vývojáře. Jak na to krok za krokem, ukazuje náš návod [jak ověřit licenci kryptoslužby podle MiCA](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+
+## Už jste vklad poslali? Jednejte hned
+
+1. Aplikaci **nemazat** je to důkaz. Udělejte screenshoty všeho.
+2. Zapište si hash transakce a adresu příjemce (najdete v peněžence nebo na platformě, odkud jste posílali).
+3. Nahlaste aplikaci v App Store a přes reportaproblem.apple.com.
+4. Napište skutečné platformě, za kterou se aplikace vydává: potvrzení o neexistenci vztahu se hodí policii i bance.
+5. Podejte trestní oznámení na Policii ČR a požádejte o zajištění prostředků u Tetheru. USDT umí vydavatel zmrazit na žádost orgánů činných v trestním řízení, bez oznámení ale návrat prakticky neexistuje.
+
+Další časté triky a první kroky po ztrátě shrnuje náš průvodce [kryptopodvody: jak je poznat](/cs/clanky/kryptopodvody-jak-je-poznat/).
+
+CryptoCzechia ověřuje, kdo smí v Česku legálně nabízet krypto služby. Mrkněte do našeho [registru](/cs/licencovane-kryptosluzby/), než někam pošlete první korunu. Nebo první USDT.
+
+## Zdroje
+
+- Recorded Future, falešné predikční trhy (říjen–listopad 2026): https://airiskwire.com/cases/LR-2026-0288
+- Přehled kampaně: https://infrastack.ai/live/CMP-202611-wo3xz2?v=1794107874-7
+- Síť polyhub.pro a rapix.cc (4. 12. 2026): https://scammers.com/scams/researcher-polyhub-pro-and-rapix-cc-fake-polymarket-style-pr-c3a8b4
+- Sophos, aplikace Ace Pro a MBM_BitScan v App Store: https://www.infosecurity-magazine.com/news/crypto-scam-apps-found-apple-app/
+- ScamSniffer / GACS, polymarket-bonus.netlify.app: https://gacs.app/scam/scamsniffer-polymarket-bonus-netlify-app-2d87ad
+
+---
+
+## Český bankovní účet pro cizince a zahraniční převody (2026–2027): poplatky, SEPA/SWIFT, AML a blokace
+URL: https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/ | Category: praha | Updated: 2026-12-10
+
+Pro cizince v Česku dnes výběr banky nezávisí jen na úrocích nebo mobilní aplikaci. Rozhoduje také to, jak rychle se dostanete ke svým penězům, když banka začne prověřovat jejich původ. Banky uplatňují pravidla proti praní peněz (AML) podle zákona č. 253/2008 Sb. pod dohledem České národní banky (ČNB) a podezřelé obchody hlásí Finančnímu analytickému úřadu (FAÚ).
+
+Nejvíc se to týká lidí s příjmy ze zahraničí nebo z kryptoměn. Banky stále častěji uplatňují takzvaný de-risking: ukončí vztah s klientem, aniž by k tomu bylo potřeba soudní řízení.
+
+Blokace účtu uprostřed týdne může znamenat výpadek příjmu, nezaplacený nájem nebo zastavené podnikání. Kdo rozumí rozdílu mezi SEPA a SWIFT a umí doložit původ peněz (Source of Funds, SOF), ušetří tisíce korun a týdny čekání.
+
+> **Hlavní:** Převody v eurech přes SEPA stojí málo, převody SWIFT a směna EUR/CZK za bankovní marži 2,5–3,9 % stojí výrazně víc. Peníze z kryptoburz banky prověřují důkladněji, proto si schovávejte celou stopu obchodů. Když banka účet zablokuje, odpovězte písemně, včas a s doklady.
+
+## Právní rámec v ČR (2026–2027)
+
+Základem každého bankovního vztahu v České republice je zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu (ZAML). Banka je podle § 2 ZAML takzvanou povinnou osobou a odpovídá za hlášení podezřelých obchodů Finančnímu analytickému úřadu (FAÚ).
+
+### Klíčové právní mezníky a povinnosti
+
+1.  **Identifikace klienta (KYC):** Podle § 4 ZAML musí banka provést identifikaci před založením účtu. Pro občany EU stačí platný občanský průkaz nebo cestovní pas. Pro občany třetích zemí je nezbytné povolení k přechodnému pobytu (visa type D) nebo trvalý pobyt. Samotná turistická víza (type C) banky pro trvalé účty obvykle odmítají kvůli riziku krátkodobého pobytu.
+2.  **Povinnost hlášení (STR):** Banky musí hlásit podezřelé transakce Finančnímu analytickému úřadu do 24 hodin od zjištění. Pokud vaše transakce spustí algoritmus (např. rychlý tok velkých částek, časté převody z jurisdikcí s vysokým rizikem), může dojít k předběžnému pozastavení operací (§ 10 ZAML) ještě před vyšetřením.
+3.  **Seznam rizikových třetích zemí:** ČNB pravidelně aktualizuje seznamy. Transakce s těmito zeměmi podléhají „posílené péči“ (Enhanced Due Diligence), což prodlužuje dobu ověření zdrojů prostředků na týdny.
+4.  **Daňová přiznání a AML propojení:** Finanční správa ČR (Finanční úřad) má přístup k datům z bankovního registru. Nesoulad mezi deklarovaným příjmem OSVČ a obraty na účtě je primárním spouštěčem AML šetření.
+
+### Dokumentace podle statusu pobytu
+
+*   **Občané EU/EEA:** Občanský průkaz/pas + doklad o adrese trvalého pobytu v ČR (výpis z evidence obyvatel).
+*   **Dlouhodobé vízum (Type D):** Cestovní pas + rozhodnutí o povolení k přechodnému pobytu + potvrzení o zápisu do evidence obyvatel.
+*   **Zaměstnanecká karta:** Cestovní pas + rozhodnutí o udělení zaměstnanecké karty + smlouva o práci (pro ověření příjmu).
+*   **OSVČ (Živnostenské oprávnění):** Kromě výše uvedeného také výpis z živnostenského rejstříku a často doklad o posledním daňovém přiznání.
+
+## Přehled regulace, poplatků a limitů
+
+Následující tabulka shrnuje klíčové parametry, na které se musíte zaměřit při výběru banky a nastavení převodů. Čísla jsou založena na průměrných tržních podmínkách v roce 2026.
+
+| Parametr | Detail / Limit | Právní základ / Poznámka |
+| :--- | :--- | :--- |
+| **Identifikace (KYC)** | Nutná pro založení účtu | § 4 ZAML č. 253/2008 Sb. |
+| **Hlášení podezřelé transakce** | Do 24 hodin po zjištění | § 10 ZAML, FAÚ |
+| **SEPA převod (Standard)** | 1 pracovní den | Nařízení EU 260/2012 |
+| **SEPA Instant (SCT Inst)** | Do 10 sekund, 24/7 | Limit 100 000 EUR na transakci |
+| **SWIFT marže (Spread)** | 1,5 % – 3,9 % nad tržním kurzem | Skrytý náklad, nevybírá se zvlášť |
+| **Poplatek za SWIFT OUR** | 150 – 400 Kč / transakce | Platí odesílatel všechny poplatky |
+| **Minimální obrat pro AML check** | Individuální, často >50 000 Kč | Banky používají interní skóre rizika |
+| **Doba vyřízení SOF (Source of Funds)** | 3 – 14 pracovních dnů | Závisí na komplexnosti zdroje |
+| **Daňová přiléhavost** | Roční přiznání k dani z příjmů | Zákon č. 586/1992 Sb. |
+
+Tato data slouží jako referenční bod pro plánování. Každá banka má vlastní interní směrnice, které mohou být přísnější než zákonné minimum. Dál najdete srovnání typů účtů, skryté poplatky při převodech a postup pro případ blokace.
+
+## Praktický postup: Otevření účtu a ověření totožnosti (KYC/AML)
+
+Otevření účtu se u cizinců řídí zákonem č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu (dále jen „ZAML“). Banky v roce 2026/2027 aplikují automatizované skeny, které okamžitě blokovají transakce s nesouladem mezi deklarovaným účelem a skutečným tokem peněz.
+
+### Krok za krokem: Dokumentace podle statusu
+
+Úspěch otevření účtu závisí na přesné klasifikaci vašeho pobytového titulu. Banky rozlišují mezi občany EU a třetích zemí s odlišnou mírou rizika.
+
+1.  **Občané EU/EEA:**
+    *   **Požadavek:** Platný občanský průkaz nebo cestovní pas.
+    *   **Důkaz o adrese:** Pokud nemáte trvalý pobyt v ČR, banky vyžadují potvrzení o dočasné adrese (registrace u cizinecké policie do 30 dnů) nebo fakturu za energie/telekomunikace na vaši adresu starší 3 měsíců.
+    *   **Poznámka:** Bez trvalého pobytu mohou některé banky odepřít přístup k některým produktům nebo požadovat vyšší počáteční vklad.
+
+2.  **Občané mimo EU (DLU – dlouhodobé vízum / Zaměstnanecká karta):**
+    *   **Požadavek:** Cestovní pas s platným vízem D (DLU) nebo platná zaměstnanecká karta.
+    *   **Potvrzení o zaměstnání:** Pracovní smlouva nebo potvrzení od zaměstnavatele. Pokud jste OSVČ, živnostenský list a poslední daňové přiznání.
+    *   **Důkaz o zázemí:** Výpis z bankovního účtu z domovské země za posledních 3–6 měsíců, prokazující finanční stabilitu.
+
+3.  **Důvod otevření účtu:**
+    *   Banka musí znát účel. Běžné účty jsou pro mzdy a běžné výdaje. Účty pro investice nebo podnikání vyžadují zvláštní schválení a často vyšší počáteční vklad (min. 10 000–50 000 CZK).
+
+### Finanční matice: Skutečné náklady na převody a konverze
+
+Při výběru banky nesledujte pouze měsíční paušál za vedení účtu. Skutečnou cenu určují skryté náklady na konverzi měny a poplatky za převody. Následující tabulka porovnává reálné scenáře pro cizince, kteří pravidelně přijímají mzdu v EUR a platí v CZK.
+
+| Scénář | Banka A (Tradiční) | Banka B (Digitální
+
+---
+
+## 4 česká čísla pro vaši peněženku v roce 2027: mzda 24 900 Kč, Lítačka 4 750 Kč, limit 40 mil. Kč na krypto a pokuta 50 Kč/den
+URL: https://cryptoczechia.com/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/ | Category: praha | Updated: 2026-12-10
+
+**Většina lidí v Česku si nových zákonných limitů všimne až ve chvíli, kdy přijde vyšší faktura nebo dopis z úřadu.** Tady jsou čtyři čísla, která v roce 2027 začnou platit nebo platí dál, a co znamenají pro váš rozpočet.
+
+%%facts: 24 900 Kč|minimální mzda od 1. 1. 2027; 4 750 Kč|plánovaná roční Lítačka; 40 mil. Kč|strop časového testu u krypta; 50 Kč/den|pokuta za pozdní vyúčtování%%
+
+## 1. Minimální mzda od 1. 1. 2027 stoupá na 24 900 Kč: koho všeho se to dotkne?
+
+Růst z 22 400 Kč na **24 900 Kč hrubého** (148,30 Kč/hod) neovlivňuje jen zaměstnance na minimu. Automaticky zvedá minimální zdravotní pojištění pro OBZP i navázané hranice pro daňové slevy a odvody. Srovnejte si dopad v naší [Live kalkulačce nákladů na život v Praze 2027](/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/).
+
+## 2. Roční Lítačka v Praze: vyplatí se prodloužit před zdražením na 4 750 Kč?
+
+Vedení Prahy představilo plán zvednout roční kupón z 3 650 Kč na **4 750 Kč** (+30 %, tedy +1 100 Kč) od jara 2027. Včasné prodloužení před změnou tarifu zafixuje původní cenu na celý další rok.
+
+## 3. Proč limit 40 milionů Kč u kryptoměn v roce 2027 stále platí?
+
+Zatímco u tradičních cenných papírů byl roční strop 40 milionů Kč zrušen, **u kryptoměn zůstává zachován** společně s **3letým časovým testem** a ročním limitem hrubých příjmů **100 000 Kč**. Dobu držby si ověříte v [kalkulačce časového testu](/cs/kalkulacka-casoveho-testu/). Jaké výpisy mít připravené pro Finanční správu, shrnuje [daňová kontrola kryptoměn a doklady 2026](/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
+
+## 4. Vyúčtování služeb v nájmu: kdy máte nárok na pokutu 50 Kč za den?
+
+Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování do **30. dubna** a vrátit přeplatek nejpozději do 4 měsíců od doručení (mnoho smluv počítá s **31. červencem**). Při prodlení vzniká nárok na pokutu **50 Kč/den**. Podrobný návod najdete v článku [vyúčtování služeb v nájmu 2026](/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/) a v přehledu [5 peněžních pastí v Česku 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
+
+*Upozornění: Informační přehled platných českých zákonů a návrhů tarifů; nejde o právní, daňové ani investiční poradenství.*
+
+## Zdroje
+
+- [MPSV: Minimální mzda 2027](https://www.mpsv.cz/)
+- [PID: Tarify Lítačka](https://pid.cz/)
+- [Finanční správa ČR](https://www.financnisprava.cz/)
+- [Zákon č. 67/2013 Sb. o službách spojených s užíváním bytů](https://www.zakonyprolidi.cz/cs/2013-67)
+
+---
+
+## Obchodní seance Bitcoinu (2026): jak Tokio, Londýn a New York tvarují likviditu a intradenní volatilitu
+URL: https://cryptoczechia.com/cs/clanky/bitcoin-obchodni-seance-tokio-londyn-new-york-2026/ | Category: trhy | Updated: 2026-12-09
+
+**Přestože bitcoinová síť funguje 24 hodin denně, 365 dní v roce, skutečná tržní likvidita není v průběhu dne ani zdaleka rovnoměrná.** Institucionální obchodní stoly, tvůrci trhu, regulované derivátové trhy i americké spotové bitcoinové ETF se řídí tradičním finančním kalendářem. Vytvářejí tak pravidelné vlny v hloubce knihy objednávek, spreadech i intradenní volatilitě.
+
+> **Hlavní:** Na americkou pracovní dobu připadá 40 až 50 % denního spotového objemu BTC, nejvíc při překryvu Londýna a New Yorku (14:30–17:30 SEČ). O víkendech hloubka trhu do 1 % od ceny běžně klesá o 20 až 35 %.
+
+![Světové burzovní hodiny zobrazující Tokio, Londýn a New York nad grafem likvidity Bitcoinu](img:btc-sessions-liquidity-2026 "I na nepřetržitém trhu 24/7 kulminuje objem obchodů a hloubka knihy objednávek při překryvu londýnské a newyorské seance. Ilustrační foto.")
+
+## Proč nepřetržitý trh Bitcoinu kopíruje tradiční obchodní seance?
+
+Spotový trh Bitcoinu sice nikdy nezavírá, ale kapitál, který pohybuje velkými objemy, zůstává navázán na bankovní zúčtování, pracovní dobu compliance oddělení a rizikové limity akciových trhů. Analýzy mikrostruktury trhu od Kaiko a Amberdata dlouhodobě ukazují, že **40 až 50 % denního globálního objemu BTC** připadá na americkou pracovní dobu, zejména na **otevření amerických akcií (15:30 SEČ)** a **překryv Londýna s New Yorkem**.
+
+Tento rytmus stojí na třech strukturálních mechanismech:
+- **Bankovní platební systémy:** Institucionální převody přes Fedwire, SEPA a asijské bankovní sítě probíhají v lokální pracovní době, takže arbitráž i rebalancování portfolií se soustředí právě do těchto oken.
+- **Korelace napříč aktivy:** Algoritmické systémy zajišťují Bitcoin proti futures na index Nasdaq-100, výnosům amerických dluhopisů a dolarovému indexu (DXY), což vyvolává okamžité přecenění při zveřejnění makrodat v **14:30 SEČ (08:30 ET)**.
+- **Vypořádání spotových ETF:** Autorizovaní účastníci zajišťují denní přítoky a odtoky amerických spotových ETF kolem otevření burz v USA a při výpočtu referenční ceny mezi **21:00 a 22:00 SEČ**.
+
+## 🕒 Jaké jsou obchodní hodiny Bitcoinu v UTC a v českém čase (SEČ)?
+
+Protože se letní a zimní čas v Evropě a USA mění v různých týdnech, analytici sledují seance v UTC a převádějí je na lokální čas. Tabulka níže shrnuje hlavní okna likvidity v **UTC** a **středoevropském zimním čase (SEČ / CET, UTC+1)**.
+
+| Seance / okno | Čas v UTC | Český čas (SEČ, zima) | Typický profil likvidity a volatility |
+| --- | --- | --- | --- |
+| **Tokio / Asie-Pacifik** | 00:00 – 09:00 | 01:00 – 10:00 | Střední hloubka trhu; užší cenová pásma mimo asijská makrodata |
+| **Londýn / Evropa** | 08:00 – 16:30 | 09:00 – 17:30 | Rostoucí institucionální toky; evropská makrodata a FX zajištění |
+| **Překryv Londýn – New York** | 13:30 – 16:30 | 14:30 – 17:30 | **Nejvyšší denní objem**, nejhlubší 1% knihy objednávek, prudké makro reakce |
+| **Otevření USA a ETF fixing** | 14:30 – 21:00 | 15:30 – 22:00 | Největší intradenní rozpětí; špička ETF zajištění mezi 21:00–22:00 SEČ |
+| **Víkendové okno (So–Ne)** | 22:00 Pá – 22:00 Ne | 23:00 Pá – 23:00 Ne | **O 20–35 % mělčí hloubka trhu**; širší spready a vyšší skluz ceny |
+
+%%facts: 40–50 %|denního objemu BTC v americké pracovní době; 14:30–17:30|překryv Londýn – New York (SEČ); 16:00 ET|fixing referenční ceny ETF; 20–35 %|mělčí kniha objednávek o víkendu%%
+
+## 🇺🇸 Jak ovlivňují volatilitu Bitcoinu hodiny vypořádání amerických ETF?
+
+Od spuštění amerických spotových bitcoinových ETF v roce 2024 a jejich růstu na desítky miliard dolarů do roku 2026 se v mikrostruktuře trhu vyprofilovaly dva klíčové časy:
+
+1. **Otevření amerického akciového trhu (14:30 UTC / 15:30 SEČ):** Vyrovnávají se noční cenové mezery mezi regulovanými americkými futures, předobchodní fází ETF a globálním spotovým trhem, což pravidelně přináší jeden z nejprudších 15minutových nárůstů realizované volatility během dne.
+2. **Hodina referenčního fixingu (20:00–21:00 UTC / 21:00–22:00 SEČ):** Emitenti spotových ETF stanovují denní čistou hodnotu aktiv (NAV) podle regulovaných referenčních sazeb v **16:00 ET**. Zajišťovací obchody kolem této hodiny dočasně zvedají spotový obrat i ve chvíli, kdy jsou evropské trhy již zavřené.
+
+Pokud se v těchto přechodových oknech nahromadí pákové pozice na derivátech, cenové výkyvy mohou rychle vyvolat kaskády nucených uzávěr. Mechanismus popisují naše analýzy [páka a likvidace na krypto trzích](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/) a prosincová zpráva o [likvidacích při poklesu Bitcoinu pod 42 000 dolarů](/cs/clanky/bitcoin-pod-42000-likvidace-4-prosince/). Pojmy jako páka, likvidace nebo skluz vysvětluje náš [kryptoslovník](/cs/slovnik/).
+
+## 📉 Proč o víkendech a mezi seancemi vznikají prudší cenové knoty?
+
+Jakmile v pátek večer zavřou tradiční trhy v Londýně a New Yorku, regulované bitcoinové futures pozastaví obchodování až do nedělních **23:00 UTC (00:00 SEČ)** a institucionální tvůrci trhu snižují otevřené zásoby. Výsledkem je, že **1% hloubka trhu** (objem čekajících nákupních a prodejních příkazů do 1 % od střední ceny) o víkendech běžně klesá o **20 až 35 %**.
+
+Mělčí kniha objednávek znamená, že stejně velký tržní příkaz způsobí v neděli ráno výrazně větší cenový skluz než ve středu odpoledne. Podobně širší spready se pravidelně objevují v klidové zóně mezi závěrem New Yorku a otevřením Tokia (**21:00–00:00 UTC**). Tyto výkyvy v korunách a eurech můžete sledovat na naší stránce [aktuální cena bitcoinu](/cs/cena-bitcoinu/). Základy fungování samotné bitcoinové sítě shrnuje náš úvodní průvodce [co je Bitcoin a jak funguje](/cs/clanky/co-je-bitcoin/).
+
+*Tento článek má pouze vzdělávací a informativní charakter a nepředstavuje investiční poradenství ani obchodní doporučení.*
+
+**K tématu:** [co doopravdy hýbe cenou bitcoinu: 8 sil trhu](/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/).
+
+## Zdroje
+
+- [Kaiko Research: Analýzy mikrostruktury a intradenní likvidity Bitcoinu](https://research.kaiko.com/)
+- [Banka pro mezinárodní platby (BIS): Mikrostruktura a fragmentace krypto trhů](https://www.bis.org/)
+- [Komise pro cenné papíry USA (SEC): Metodika referenčních sazeb spotových bitcoinových ETP](https://www.sec.gov/)
+- [Evropská centrální banka (ECB): Analýza tržní struktury a likvidity digitálních aktiv](https://www.ecb.europa.eu/)
+
+---
+
+## Ověřená krypto data v roce 2026: jak poznat reálný obchodní obrat od wash tradingu a falešných výsledků
+URL: https://cryptoczechia.com/cs/clanky/overena-krypto-data-obrat-vysledky-metriky-2026/ | Category: trhy | Updated: 2026-12-09
+
+**Na trzích s digitálními aktivy patří uváděné objemy obchodů a virální screenshoty zisků k nejčastěji zkreslovaným údajům a bez jasné metodiky je běžný čtenář od reality téměř nerozezná.** Recenzovaná studie americké organizace National Bureau of Economic Research (NBER) zjistila, že na neregulovaných platformách tvoří umělý *wash trading* v průměru přes 70 % vykazovaného spotového obratu, zatímco vytržené grafy výsledků systematicky zamlčují propady, poplatky i ztrátová období.
+
+![Finanční analytik kontrolující aktuální tržní obrat, časová razítka a hloubku knihy objednávek](img:market-data-volume-2026 "Institucionální audit dat ověřuje přesná časová razítka, hloubku knihy objednávek a výsledky po započtení poplatků místo neověřených screenshotů. Ilustrační foto.")
+
+## 🔎 Jak poznat reálný spotový a derivátový obrat od wash tradingu?
+
+*Wash trading* znamená, že stejný subjekt, nebo interní bot obchodní platformy, opakovaně nakupuje a prodává aktivum sám sobě, aby vytvořil iluzi vysokého obratu. Protože kryptotrh nemá jednotnou konsolidovanou pásku jako regulované akciové burzy, samotné číslo „24h objem“ bez kontextu nic nedokazuje.
+
+Analytici tržních dat oddělují skutečnou likviditu od umělého obratu pomocí tří křížových kontrol:
+
+- **Poměr hloubky knihy objednávek k obratu:** Skutečný trh s denním obratem 500 milionů dolarů má hlubokou knihu čekajících objednávek v pásmu 1–2 % od střední ceny. Obrovský vykazovaný obrat při tenké knize objednávek a širokém spreadu je typickým znakem wash tradingu.
+- **Rozdělení velikosti obchodů (Benfordův zákon):** Reálné objednávky se přirozeně shlukují kolem kulatých částek (např. 100 USD, 1 000 USD, 0,1 BTC). Syntetičtí boti často generují rovnoměrně náhodné velikosti obchodů v pravidelných intervalech i v nočních hodinách.
+- **Soulad s otevřeným zájmem (open interest) u derivátů:** U perpetual futures se reálné skoky objemu propisují do změn otevřeného zájmu, sazeb financování a globálních referenčních cen, nikoli do izolovaných tisků bez dopadu na zbytek trhu.
+
+## Proč neověřené „screenshoty zisků“ a zpětné testy klamou čtenáře?
+
+Obrázky s nápisem „+340 % ROE“ na sociálních sítích jsou udělané tak, aby skryly riziko. Zkreslují realitu třemi základními způsoby:
+
+1. **Zkreslení výběrem (survivorship bias):** Autor může otevřít deset vysoce pákových pozic na různých účtech, zveřejnit jedinou ziskovou kartičku a zbylých devět zlikvidovaných účtů smazat.
+2. **Nerealizované ROE vs. celkový kapitál:** Zisk +200 % na 20násobné páce při riskování 1 % účtu znamená pro celé portfolio jen +2 %, přičemž jediná likvidace smaže týdny drobných zisků. Rizika pákového obchodování rozebírá náš článek [páka a likvidace na krypto trzích](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/).
+3. **Přeučení zpětných testů (overfitting):** Historické simulace doladěné na minulá data bez započtení poplatků a skluzu ceny ukazují hladkou křivku, která v reálném provozu okamžitě selhává.
+
+Pokud se neověřené sliby výsledků spojí s placenými „VIP skupinami“ nebo garancí výnosu, často jde o přímý podvod. Přehled varovných signálů najdete v průvodci [kryptopodvody v Česku: jak je poznat](/cs/clanky/kryptopodvody-jak-je-poznat/) a oprávnění každé služby v EU si ověříte podle návodu [jak ověřit licenci kryptoslužby podle MiCA](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+
+## 📊 Jakých 5 institucionálních metrik dokazuje, že čísla jsou reálná?
+
+Podle standardů **Global Investment Performance Standards (GIPS)** a evropských pravidel integrity trhu **MiCA** se důvěryhodnost tržních dat a deklarovaných výsledků posuzuje podle pěti ověřitelných metrik:
+
+| Institucionální metrika | Co skutečně prokazuje | Typický varovný signál | Ověřitelný standard |
+| --- | --- | --- | --- |
+| **1. Reálný obrat a hloubka** | Trh dokáže absorbovat pokyny bez deformace | Vysoký 24h objem při mělké 1% hloubce knihy | Křížová kontrola s referenčními indexy a 1–2% hloubkou |
+| **2. Out-of-sample testování** | Metodika funguje na dosud neviděných datech | Parametry vyladěné jen na minulém býčím trhu | Walk-forward validace nebo živá auditovaná historie |
+| **3. Maximální propad (MDD)** | Největší ztráta od vrcholu ke dnu | Ukazování celkového výnosu bez 50%+ propadů | Kompletní kapitálová křivka včetně doby zotavení |
+| **4. Po poplatcích a skluzu** | Realistický výsledek po tržních nákladech | Teoretické plnění za středovou cenu s 0% poplatky | Započtení poplatků, sazeb financování a reálného spreadu |
+| **5. Aktuálnost a časová razítka** | Kurzy a záznamy jsou čerstvé a nezměněné | Zastaralá data v mezipaměti nebo oříznuté obrázky | Časová razítka UTC (ISO-8601), latence feedu, neměnné logy |
+
+## Proč je v roce 2026 klíčová aktuálnost dat (data freshness)?
+
+Na rychle se měnících trzích zkresluje i minutové zpoždění kurzu nebo tabulka uložená v mezipaměti ze včerejška reálné náklady na spread, likvidační úrovně i rozdíly mezi trhy. Než jakémukoli krypto přehledu uvěříte, zkontrolujte tři znaky čerstvosti: viditelné **časové razítko v UTC**, transparentní **zdroj a metodiku agregace** a jasné odlišení **živých dat** od denních uzávěrek. Živé kurzy v korunách ukazuje naše stránka [kurzy kryptoměn](/cs/kurzy-kryptomen/) a poplatky do jakéhokoli výnosu vrátí [kalkulačka zisku z kryptoměn](/cs/kalkulacka-zisku-kryptomeny/).
+
+*Tento článek má pouze vzdělávací a informativní charakter a nepředstavuje investiční poradenství ani finanční doporučení.*
+
+## Zdroje
+
+- [NBER Working Paper 30783: Crypto Wash Trading (Cong, Li, Tang, Yang)](https://www.nber.org/papers/w30783)
+- [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
+- [Evropský orgán pro cenné papíry a trhy (ESMA): Pravidla integrity trhu MiCA](https://www.esma.europa.eu/)
+- [Kaiko Research: Metodika měření tržních dat a likvidity](https://research.kaiko.com/)
+
+---
+
+## Podvody přes QR kód, address poisoning a falešný bankéř v Česku (2026): varování Policie ČR a ČBA a 5bodová kontrola před platbou
+URL: https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/ | Category: bezpecnost | Updated: 2026-12-09
+
+**Podle České bankovní asociace (ČBA) a Policie ČR zůstává sociální inženýrství a přesměrování plateb i v roce 2026 hlavní příčinou finančních ztrát v Česku.** Útočníci nelámou bankovní šifrování. Zneužívají běžné návyky: rychlé naskenování **QR platby**, zkopírování adresy z historie kryptopeněženky nebo důvěru v naléhavý hovor, na jehož displeji svítí skutečné číslo banky či policie.
+
+> **Hlavní:** QR kód slouží k placení, nikdy k přijetí vratky. Address poisoning funguje jen tehdy, když adresu zkopírujete z historie, proto kontrolujte všechny znaky. Žádná banka ani policie po vás nikdy nebude chtít převod na „záchranný účet“.
+
+![Chytrý telefon skenující QR kód pro platbu vedle hardwarové peněženky a bezpečnostního varování](img:qr-scam-cz-2026 "Nikdy neskenujte QR kód pro přijetí vrácené platby a u kryptoměn vždy kontrolujte celou adresu před podpisem. Ilustrační foto.")
+
+## Jak fungují podvody s QR kódy, address poisoning a falešným bankéřem?
+
+Tři konkrétní scénáře stojí za většinou případů kybernetických podvodů, před kterými opakovaně varují Policie ČR, ČBA i Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB):
+
+| Typ podvodu | Jak útok probíhá | Varovné signály Policie ČR / ČBA | Okamžitá obrana |
+| :--- | :--- | :--- | :--- |
+| **Podvodný QR kód (Quishing / QR Platba)** | Přelepený QR kód na parkomatu či faktuře, případně bazarový QR kód „pro vrácení peněz“, který zadá odchozí platbu nebo otevře falešnou BankID | Požadavek naskenovat QR kód pro **přijetí** peněz; odkaz nevede na oficiální doménu banky | V aplikaci vždy zkontrolujte číslo účtu, částku a příjemce; QR kód slouží k placení, ne k příjmu |
+| **Address poisoning (Kryptoměny)** | Útočník pošle nulovou či drobnou transakci z adresy, která má shodných prvních 4–6 a posledních 4–6 znaků jako vaše nedávná protistrana | Nevyžádaná nulová/mikro transakce v historii; uživatel kopíruje adresu z historie místo adresáře | Kontrolujte **celý řetězec** adresy; posílejte jen na uložené adresy v adresáři |
+| **Falešný bankéř / policista (Vishing)** | Volající napodobí číslo české banky či Policie ČR, tvrdí, že si na vás někdo vzal úvěr, a navádí na „záchranný účet“ nebo do bitcoinmatu | Časový nátlak, zákaz mluvit na pobočce, žádost o potvrzení BankID či instalaci vzdálené správy | Okamžitě zavěste a zavolejte zpět na oficiální linku z rubu platební karty |
+
+## 🔐 Proč je address poisoning pro držitele kryptoměn tak nebezpečný?
+
+Na veřejných blockchainech sledují automatizovaní boti odchozí platby v reálném čase. Během několika sekund po vaší transakci útočník vygeneruje podobnou adresu se stejnými počátečními a koncovými znaky a odešle z ní nulovou nebo nepatrnou transakci na vaši peněženku, takže se podvržená adresa objeví na vrcholu vaší historie.
+
+Pokud při dalším převodu adresu zkopírujete z historie a zkontrolujete jen začátek a konec, odešlete peníze nevratně útočníkovi. Základy bezpečné správy vlastních klíčů najdete v článcích [jak funguje 12slovná seed fráze](/cs/clanky/seed-fraze-12-slov-jak-funguje/) a [kryptopodvody v Česku: jak je poznat](/cs/clanky/kryptopodvody-jak-je-poznat/).
+
+## Jaké signály u falešných hovorů z banky zdůrazňují Policie ČR a ČBA?
+
+Policie ČR a Česká bankovní asociace zdůrazňují dvě nekompromisní pravidla:
+
+- **Žádná česká banka, Česká národní banka (ČNB) ani Policie ČR po vás nikdy nebude chtít převod peněz na „záchranný účet“**, výběr hotovosti a vklad do bitcoinmatu ani instalaci programů pro vzdálený přístup (AnyDesk, TeamViewer).
+- **Číslo volajícího lze podvrhnout (spoofing).** I když displej ukazuje pravou infolinku vaší banky nebo policejní stanice, jakýkoli nečekaný hovor vyžadující okamžité potvrzení platby či přihlášení přes BankID považujte za podvod.
+
+Pokud vás volající nebo SMS navádí na „investiční platformu“ či „vymáhání krypta“, ověřte si subjekt v [registru varování ČNB](/cs/clanky/cnb-registr-varovani/) a v [seznamu licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/) a přečtěte si návod [jak poznat podvodné SMS v Česku](/cs/clanky/podvodne-sms-jak-je-poznat/).
+
+## ✅ Jaký 5bodový checklist projít před potvrzením každé platby?
+
+Než klepnete na potvrdit v mobilním bankovnictví nebo na [hardwarové peněžence](/cs/clanky/krypto-penezenka/), ověřte pět věcí:
+
+1. **Zkontrolujte celou adresu:** U kryptoměn porovnejte **všechny znaky** (včetně prostřední části) na displeji hardwarové peněženky s uloženým adresářem. Nikdy nekopírujte adresu z příchozí historie.
+2. **Prověřte dekódovanou QR platbu:** V bankovní aplikaci vždy zkontrolujte číslo účtu, kód banky, částku v CZK a název příjemce. Pamatujte: **QR kód slouží k odeslání peněz, nikdy k přijetí vratky.**
+3. **Přerušte časový nátlak:** Při alarmujícím hovoru od „bankéře“ nebo „kriminalisty“ zavěste, počkejte 30 sekund a vytočte oficiální číslo ze zadní strany své karty.
+4. **Nikomu nedávejte kódy ani vzdálený přístup:** Nikdy nečtěte SMS/BankID kódy, nevkládejte 12- či 24slovnou seed frázi na web a neinstalujte sdílení obrazovky.
+5. **Pošlete nejprve testovací částku:** U vyšších blockchainových převodů odešlete nejprve malou zkušební částku, ověřte její doručení jiným kanálem a teprve poté pošlete zbytek.
+
+## 🚨 Co dělat okamžitě, pokud jste se v Česku stali obětí podvodu?
+
+U bankovních převodů rozhodují minuty: okamžitě volejte **nonstop linku své banky**, zablokujte karty i mobilní bankovnictví a požádejte o pokus o stažení platby. Následně podvod nahlaste **Policii ČR (linka 158)** a přineste všechny důkazy: telefonní čísla, časy hovorů, snímky obrazovky, čísla účtů i hashe blockchainových transakcí (**TXID**).
+
+*Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
+
+## Zdroje
+
+- [Policie ČR: Kyberkriminalita a varování před falešnými bankéři](https://www.policie.cz/clanek/kyberkriminalita.aspx)
+- [Česká bankovní asociace (ČBA): Kybertest a pravidla bezpečného bankovnictví](https://cbaonline.cz/)
+- [Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB): Veřejná varování](https://nukib.gov.cz/)
+- [Česká národní banka (ČNB): Ochrana spotřebitele a upozornění na nelicencované subjekty](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+
+---
+
+## Devět velkých firem podpořilo kvantovou obranu Bitcoinu
+URL: https://cryptoczechia.com/cs/clanky/kvantova-obrana-bitcoinu-instituce-podpora/ | Category: bezpecnost | Updated: 2026-12-08
+
+**Bitcoin Security Consortium 7. prosince 2026 na síti X oznámilo, že jeho členové podporují snahu vývojářů Bitcoinu o postkvantové podpisy.**
+
+Podle serveru Decrypt prohlášení podepsalo **devět firem**:
+
+- Anchorage Digital
+- ARK Invest
+- BlackRock
+- Block
+- Blockstream
+- Coinbase
+- Fidelity Digital Assets
+- Galaxy
+- Strategy
+
+Je to pokračování prohlášení vývojářů z 3. prosince, o kterém jsme psali v článku [Vývojáři Bitcoinu slibují postkvantovou ochranu do ledna 2027](article:btc-pq-plan).
+
+> **Hlavní:** Devět firem z Bitcoin Security Consortium podpořilo snahu vývojářů o postkvantové podpisy. Vývojáři slíbili koncepty návrhů do konce ledna 2027; změny ale vyžadují souhlas sítě.
+
+## Co konsorcium slíbilo
+
+Podle Decryptu se členové zavázali „pomoci financovat, revidovat a testovat“ návrhy. Slíbili také technické a kryptografické kapacity pro „rychlé zavedení všech změn, které získají konsenzus“ v celém ekosystému.
+
+Server The Block uvádí stejné závazky: financování, revize a testování, úpravu vlastních systémů kvůli kompatibilitě a pomoc při nasazení změn, jakmile získají konsenzus. Devět firem v textu The Block figuruje jako členové konsorcia a není tam uvedeno, které z nich prohlášení podepsaly.
+
+Prohlášení podporuje prioritu vývojářů, ne konkrétní technické řešení.
+
+Podle The Block Michael Saylor řekl, že podporuje vývoj nových bezpečnostních možností, ale „nepodporuje žádný konkrétní návrh, fork protokolu ani opatření ke zmrazení stávajících mincí“.
+
+Podle The Block zazněl i opačný tón: Elon Musk v neděli řekl, že Bitcoin má na řešení možných kryptografických slabin „spoustu času“. Jednotný postoj tedy v oboru neexistuje, shoduje se jen na tom, že se o postkvantových podpisech má začít jednat.
+
+## Na čem vývojáři pracují
+
+Podpořený plán zveřejnilo 3. prosince devět vývojářů včetně Pietera Wuilleho, Matta Coralla a Antoina Poinsota. Podepsali se jako jednotlivci, ne za žádný projekt.
+
+Podle Decryptu slíbili do konce **ledna 2027** koncepty návrhů:
+
+- postkvantové schéma podpisů,
+- jeho zapojení do skriptů Bitcoinu,
+- alespoň jeden nový typ výstupu.
+
+Uvedli, že o žádných konkrétních útocích nevědí, ale „čas jednat je teď“.
+
+Decrypt ani Fortune nezmiňují číslo BIP pro tento plán a konkrétní podpisové schéma zatím nebylo pojmenováno. Změny v Bitcoinu vyžadují souhlas sítě a ten zatím neexistuje.
+
+Za pozornost stojí i to, co prohlášení neobsahuje:
+
+- neurčuje žádný termín nasazení,
+- nezavazuje členy k nákupu ani prodeji,
+- nic nemění na pravidlech sítě.
+
+Rozhodovat o změnách budou nadále uživatelé a provozovatelé uzlů, nikoli konsorcium. Podpora velkých firem práci urychlí, souhlas sítě ale nenahradí.
+
+## Klíčová fakta
+
+| Údaj | Co uvádějí zdroje |
+|---|---|
+| Oznámení | 7. prosince 2026 na síti X (The Block, Fortune, Decrypt) |
+| Kdo | Bitcoin Security Consortium: devět výše uvedených firem |
+| Závazek | Pomoci financovat, revidovat a testovat návrhy; dát k dispozici technické a kryptografické kapacity |
+| Co se podporuje | Prioritu postkvantových podpisů, ne konkrétní řešení |
+| Termín vývojářů | Koncepty návrhů do konce ledna 2027 |
+| Stav | Zatím jen koncepty; přijetí vyžaduje konsenzus sítě |
+
+## Výhrada ke zdrojům
+
+Fortune napsal, že prohlášení konsorcia zatím jednotlivě nepotvrdilo všech devět členů. Fortune také připomíná, že konsorcium v červenci slíbilo **15 milionů dolarů** na tři roky na výzkum a vývoj bezpečnosti Bitcoinu.
+
+Decrypt dodává, že BlackRock, Coinbase a Strategy se dříve zavázaly k 15 milionům dolarů na kvantovou ochranu Bitcoinu. Oba servery popisují peníze trochu jinak, proto netvrdíme, kdo kolik platí.
+
+Podle Fortune vzrostl bitcoin v pondělí asi o **3 %** na zhruba **47 700 dolarů**, po víkendovém minimu kolem 41 000 dolarů. Aktuální cenu najdete na stránce [kurz bitcoinu](/cs/cena-bitcoinu/).
+
+Jak na první vlnu paniky reagovali lidé z oboru, shrnuje článek [Kvantová hrozba pro bitcoin: jak krypto odpovědělo na paniku](article:quantum-panic-answer). Základy vysvětlují texty [Kvantový počítač a bitcoin: humbuk, část 1](/cs/clanky/kvantovy-pocitac-a-bitcoin-humbuk-cast-1/) a [Postkvantová kryptografie jednoduše, část 2](/cs/clanky/postkvantova-kryptografie-jednoduse-cast-2/).
+
+## 🛡️ Co má dělat držitel v Česku
+
+> **Co dělat:** Nic neodkladného. Zprávu, která nabízí „přesun mincí na kvantově bezpečnou adresu“ a žádá o obnovovací frázi, berte jako podvod.
+
+Nový typ adresy, na který by se dalo přejít, zatím neexistuje: vývojáři slíbili koncepty, ne hotový software. Žádný z článků nevyzývá držitele, aby mince teď přesouvali.
+
+Žádný z článků neuvádí, které typy adres jsou nejvíce vystaveny. Koncept BIP-360, o kterém jsme psali v prvním článku, se týká dlouho odhalených veřejných klíčů; je to stále koncept a v síti není aktivní.
+
+Praktické riziko jsou teď podvodníci se zprávami jako v rámečku výše. Jak seed fráze funguje, vysvětluje článek [12slovná seed fráze](article:seed-fraze), další triky popisuje průvodce [kryptopodvody v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/). Ekonomiku hypotetického útoku rozebírá text [Kolik by stálo prolomení jednoho klíče Bitcoinu](article:key-break-cost).
+
+Jde o informaci, ne o investiční doporučení.
+
+## 👀 Co sledovat dál
+
+- **Konec ledna 2027.** Termín vývojářů pro koncepty návrhů.
+- **Zda členové potvrdí závazek jednotlivě.** Fortune uvedl, že to v době vzniku textu neudělali.
+- **Číslo BIP nebo pojmenované podpisové schéma.** Zatím nebylo zveřejněno.
+
+## Zdroje
+
+- [Decrypt: Morning Minute: The Institutions Back Bitcoin's Quantum Defense Plan](https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan)
+- [The Block: BlackRock, Coinbase and Strategy back Bitcoin developers' quantum security push](https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113)
+- [Fortune: Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity](https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/)
+
+---
+
+## Podvodné SMS: jak je poznat a co dělat, když kliknete
+URL: https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/ | Category: bezpecnost | Updated: 2026-12-07
+
+**Podvodnou SMS poznáte podle dvou věcí: chce, abyste hned kliknuli na odkaz, a něco po vás požaduje — platbu, přihlášení nebo údaje z karty.** Skutečná banka, pošta ani úřad to po SMS nedělají.
+
+Znáte to: v pondělí ráno vám pípne telefon. „Váš balík nelze doručit, doplaťte 28 Kč.“ Zrovna něco čekáte, tak zprávu otevřete. Právě na tohle podvodníci sázejí. Tahle příručka vám pomůže rozhodnout za deset sekund a řekne, co dělat, když už se to stalo.
+
+## 📱 Jak poznat podvodnou SMS za 10 sekund
+
+Projděte čtyři věci. Stačí, když sedí jedna.
+
+1. **Odesílatel.** Číslo nebo jméno odesílatele může napodobit banku, úřad nebo doručovací firmu, píše policie. Proto se dívejte hlavně na to, co zpráva po vás chce.
+2. **Doména odkazu.** Podívejte se, kam odkaz vede. ČSOB upozorňuje, že podvodné zprávy neobsahují správnou adresu odkazu, často se od ní liší jen v maličkostech. Pokud z odkazu nepoznáte, na jaké stránky vás zavede, neklikejte (rada policie).
+3. **Naléhavost.** „Do 24 hodin“, „poslední upozornění“, „váš účet bude zablokován“. Podle ČSOB jsou podvodné zprávy psané tak, aby vzbuzovaly naléhavost, strach nebo zvědavost.
+4. **Žádost o platbu nebo údaje.** Drobný poplatek, „ověření karty“, PIN, kód z SMS. Chce-li po vás někdo PIN, je to podle ČSOB určitě podvod.
+
+Pátý signál: zvláštní čeština. Policie uvádí, že chyby ve zprávě mohou ukazovat na strojový překlad.
+
+## Podvodná SMS od pošty nebo kurýra
+
+Nejčastější scénář. Zpráva tvrdí, že balík nelze doručit, chybí podpis nebo adresa a je třeba „doplatit“ malou částku. Česká pošta na svém webu uvádí, že **nikdy nepožaduje zadání platebních, přihlašovacích ani osobních údajů** prostřednictvím odkazů v e-mailech, SMS nebo zprávách na sociálních sítích. Stav zásilky radí zkontrolovat samostatně na jejím webu nebo v mobilní aplikaci.
+
+Konkrétní vlny, které pošta popisuje, jsme rozebrali v článku [Vánoční podvody 2026](article:xmas-scams-2026): SMS z 1. října o „chybějícím podpisu“ nebo SMS z 7. října o balíku na celnici s doplatkem 220,99 EUR. Podezřelé e-maily můžete poslat na spam@cpost.cz, adresu uvádí sama pošta.
+
+Totéž platí pro každý e-shop a každého dopravce: pod jejich jménem může psát kdokoli. Policie shrnuje, že banky, úřady ani poskytovatelé doručovacích služeb po vás nikdy nebudou chtít osobní informace.
+
+## SMS od banky
+
+Typická verze: „Zaznamenali jsme přihlášení z nového zařízení, potvrďte přes odkaz.“ Odkaz vede na napodobeninu internetového bankovnictví.
+
+Co banky samy říkají:
+
+- **Česká spořitelna:** žádná skutečná instituce po vás kvůli vrácení peněz nebude chtít všechna čísla z karty ani přístupové údaje do George. Pokud vám vrací peníze, stačí jí číslo účtu. Podezřelé SMS, e-maily i nahrávky hovorů banka přijímá na podvody@csas.cz.
+- **ČSOB:** instituce s klienty touto cestou zpravidla nejednají. Při autorizaci platby si podle banky přečtěte, co potvrzujete, a při podezření komunikaci ukončete.
+
+Do bankovnictví se přihlaste sami přes aplikaci nebo ručně zadanou adresu, ne přes odkaz ze zprávy. Pokud si nejste jistí, zavolejte na číslo z oficiálního webu banky nebo z platební karty. Jak se podvodníci vydávají za banku po telefonu nebo přes QR kódy, popisujeme v článku [o podvodech s QR kódy a podvržením adresy](/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/).
+
+## 🚨 SMS o exekuci, soudu nebo pokutě
+
+Hrozba funguje, protože nikdo nechce mít dluh. Exekutorská komora ČR varovala před SMS, které upozorňují na neuhrazený dluh (v jejím příkladu 7 300 Kč) a posílají na weby s názvem začínajícím „exekuceinfo“. Komora žádá, aby lidé tyto stránky nenavštěvovali. Jediným oficiálním rejstříkem exekucí je podle ní Centrální evidence exekucí na ceecr.cz.
+
+Podobně policie popsala SMS vydávající se za ČSSZ: „na vašem účtu je k dispozici výplata“, s odkazem na falešný web. Oběť přišla o 150 tisíc korun. Policejní věta, kterou stojí za to si pamatovat: žádná instituce v České republice po vás nikdy nebude chtít osobní informace prostřednictvím SMS zprávy.
+
+Dluh si ověřte jen v oficiální evidenci, ne přes odkaz ze zprávy.
+
+## SMS od operátora (O2, T-Mobile, Vodafone)
+
+Zpráva o „konci platnosti SIM“, „nezaplaceném vyúčtování“ nebo „nové hlasové schránce“. Odkaz vede na napodobeninu platební brány.
+
+O2 na své podpoře radí: žádný odkaz z podezřelé zprávy neotvírejte a nevyužívejte kontakty z ní. Seriózní organizace podle O2 zpravidla o osobní údaje přes SMS nežádají.
+
+Dobré vědět: operátoři přijímají falešné SMS na **čísle 7726**. Postup je níže.
+
+## „Mami, mám nové číslo“
+
+Přijde SMS nebo zpráva na WhatsApp z neznámého čísla: „Ahoj mami, spadl mi telefon, mám nové číslo.“ Za chvíli následuje prosba o zaplacení faktury. Policie Libereckého kraje cituje zprávu: „Mami, spadl mi telefon do dřezu a nefunguje, potřebuju, abys mi co nejdříve zaplatila tři faktury.“ Podvodník se podle policie vyhýbá hovoru, třeba s tím, že nový přístroj nemá funkční mikrofon.
+
+Rada policie: nic neuspěchejte, ověřte odesílatele zavoláním na původní číslo nebo přes jiného příbuzného a než pošlete peníze, zavolejte na 158.
+
+## Kdo údajně píše, co chce a jak to ověřit
+
+| Kdo údajně píše | Co chce | Jak ověřit |
+|---|---|---|
+| Pošta, kurýr | „Doplatek“ přes odkaz | Stav zásilky v oficiální aplikaci nebo na webu dopravce |
+| E-shop | Potvrzení objednávky, platba | Přihlášení v e-shopu přes ručně zadanou adresu |
+| Banka | Potvrzení „nového zařízení“, kód | Aplikace banky, číslo z karty |
+| Operátor | Zaplacení vyúčtování, platnost SIM | Aplikace nebo web operátora |
+| Exekutor, soud, ČSSZ | Úhrada dluhu, pokuty, přihlášení | Centrální evidence exekucí na ceecr.cz, oficiální web úřadu |
+| „Dítě“ z nového čísla | Peníze na fakturu | Zavolat na původní číslo |
+
+## ✅ Co udělat hned
+
+- **Kliknuli jste, ale nic nezadali:** nic dál nevyplňujte, zprávu nahlaste a smažte. Pro jistotu změňte heslo do bankovnictví přímo v aplikaci, ne přes odkaz.
+- **Zadali jste přihlašovací údaje nebo kartu:** okamžitě volejte banku a požádejte o zablokování karty i přístupu. Vodafone radí kontaktovat banku neprodleně a říct jí, co se stalo.
+- **Zaplatili jste:** banka je první hovor, hned potom linka 158. Čas rozhoduje. Podrobnosti jsou v článku [Vánoční podvody 2026](article:xmas-scams-2026).
+- **Uschovejte důkazy:** snímky zprávy i webu, číslo odesílatele, potvrzení o platbě.
+- **Změňte hesla** všude, kde je používáte, nejdřív k e-mailu (tak to doporučuje T-Mobile), a zapněte dvoufázové ověření.
+- **Neplaťte další „poplatky“** za vrácení peněz.
+- **Škodu oznamte** Policii ČR a bance.
+
+---
+
+## Kdo drží bitcoiny Trump Media: co říkají dokumenty, co tvrdí Anchorage a co ukazuje blockchain
+URL: https://cryptoczechia.com/cs/clanky/trump-media-kdo-drzi-bitcoiny-kustod/ | Category: trhy | Updated: 2026-12-06
+
+**Dne 4. prosince 2026 Anchorage Digital sdělila CoinDesku, že pro Trump Media nikdy nedržela bitcoin, ačkoli ji společnost uvedla jako kustoda v oznámeních podaných u SEC.** Je to důležité, protože kustod rozhoduje o tom, čí mince leží na které adrese a kdo s nimi může nakládat (jak se úschova liší od vlastní peněženky, vysvětluje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/)). Část bitcoinů společnosti je nyní zastavena u půjček za 450 milionů dolarů, takže otázka, kde mince jsou a komu patří, přímo souvisí s tím, co se stane při poklesu ceny (viz [lekce o páce a likvidacích](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/)). Jde o firmu, nikoli o osobní peníze Donalda Trumpa.
+
+Souvislosti: [margin call u bitcoinové půjčky](article:trump-media-margin-call) a [první data trackerů o přesunu 575,5 BTC](article:trump-media-onchain-custody). Tady vše skládáme do jedné posloupnosti.
+
+## Co společnost napsala v roce 2025
+
+Zpráva z 27. května 2025 o navýšení kapitálu zhruba o 2,5 miliardy dolarů (příloha podání u SEC) uvádí: „Crypto.com a Anchorage Digital zajistí úschovu bitcoinové rezervy Trump Media.“ Podle CoinDesku zpráva z 30. května o uzavření obchodu tuto větu zopakovala slovo od slova a 18 měsíců nebyla opravena.
+
+## Co říká Anchorage
+
+Mluvčí Anchorage Digital, federálně licencované americké kryptobanky, řekl CoinDesku: „Zmínky o Anchorage Digital jako o kustodovi Trump Media jsou nepřesné.“ Dodal, že firma byla v oznámeních z května 2025 uvedena, ale „předpokládaný vztah nikdy nevznikl“. Trump Media na dotazy CoinDesku k úschově neodpověděla.
+
+## Co říkají dokumenty z roku 2026
+
+Obě smlouvy o půjčce jsou datovány 29. listopadu 2026: 250 milionů dolarů od součásti Coinbase a 200 milionů od pobočky Blockchain.com. Formulář 8-K ukazuje zásadní rozdíl:
+
+- u půjčky Coinbase společnost poskytla trvalé zástavní právo prvního pořadí k části bitcoinů, mince tedy zůstávají jejím majetkem pod zástavou;
+- u půjčky Blockchain.com byly bitcoiny převedeny na věřitele „outright title transfer“, tedy s plným převodem vlastnictví, a věřitel k nim podal předběžné prohlášení UCC-1.
+
+Samostatného kustoda 8-K nejmenuje: služby úschovy mohou poskytovat věřitelé nebo jejich spřízněné osoby. Podle CoinDesku smlouva jako kustoda uvádí Blockchain.com (Cayman) Limited na základě rámcové smlouvy o úschově z 13. května 2026 a věřitel smí zastavené bitcoiny prodat nebo půjčit dál bez souhlasu dlužníka. To je o rok později než zprávy, v nichž figurovala Anchorage.
+
+## Co ukazuje blockchain
+
+Podle CoinDesku šlo o dva listopadové převody zhruba 4 259 BTC z adres připisovaných Trump Media na jedinou adresu Crypto.com, na kterou společnost posílala i v květnu a srpnu. Blockchain ukazuje, kam mince dorazily, ale ne za jakých podmínek jsou na té adrese drženy.
+
+Později 4. prosince trackery (Lookonchain s odkazem na data Arkham) ohlásily přesun 575,5 BTC (asi 27,7 milionu dolarů). 150 BTC šlo na vkladovou adresu Binance a 425,5 BTC na neoznačenou adresu. Přiřazení adres společnosti je označení Arkham. Transakce ukazují trasu, ne důvod: může jít o prodej, zástavu i přesun mezi úložišti.
+
+Cenový kontext: podle CoinDesku bitcoin v pátek večer klesl pod 44 000 dolarů, kdežto při sjednání půjček stál kolem 60 000. Aktuální kurz najdete na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
+
+## Co je známo a co neví nikdo
+
+**Známo:**
+
+- zpráva z 27. května 2025 uváděla Crypto.com a Anchorage Digital jako kustody;
+- Anchorage to veřejně označila za nepřesné;
+- podle 8-K je část bitcoinů zastavena a u půjčky Blockchain.com byla převedena na věřitele;
+- bitcoiny společnosti se přesouvaly mezi adresami, které jí trackery připisují.
+
+**Nejasné:**
+
+- proč společnost uvedla Anchorage, když vztah neexistoval, a proč větu neopravila;
+- kdo právě teď drží nezastavenou část bitcoinů;
+- co znamenají převody ze 4. prosince: prodej, doplnění zástavy, nebo interní přesun;
+- zda byla po margin callu doplněna zástava: převod 25 milionů dolarů uvedl jen Reuters s odkazem na jediný zdroj a Blockchain.com odmítla komentář.
+
+## Co dál
+
+Prozatímní generální ředitel Kevin McGurn řekl, že společnost bude „aktivně hledat příležitosti přeměnit nezastavené bitcoiny na hotovost“ (CNBC, 3. prosince). Výroční zpráva, kterou CoinDesk očekává počátkem příštího roku, může kustody poprvé jmenovat přímo. Do té doby odpověď na otázku „kdo drží“ stojí na jednotlivých dokumentech a datech blockchainu.
+
+![Regály se servery v datovém centru](img:server-room-blue "Mince existují jako záznamy v blockchainu; kdo drží klíče k adresám společnosti, dokumenty neříkají.")
+
+Není to investiční doporučení ani předpověď.
+
+## Zdroje
+
+- [CoinDesk: Anchorage říká, že nikdy nebyla kustodem bitcoinu Trump Media (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)
+- [SEC EDGAR: zpráva Trump Media z 27. května 2025, příloha 99.1 k 8-K](https://www.sec.gov/Archives/edgar/data/1849635/000114036125020420/ef20049689_ex99-1.htm)
+- [SEC EDGAR: Trump Media & Technology Group, formulář 8-K o půjčkách](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
+- [CNBC: Coinbase a Blockchain.com půjčily Trump Media 450 milionů dolarů (3. prosince 2026)](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html)
+- [CoinDesk: Trump Media údajně dostala margin call u půjčky 200 milionů dolarů (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan)
+- [Lookonchain: Trump Media přesunula 575,5 BTC, 150 BTC na vkladovou adresu Binance](https://m.lookonchain.com/feeds/84718)
+
+---
+
+## Falešná podpora kryptoburzy: jak připravili 50 klientů o 6 milionů dolarů
+URL: https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/ | Category: bezpecnost | Updated: 2026-12-06
+
+**Federální prokuratoři v New Yorku 3. prosince 2026 zveřejnili obžalobu 21letého muže z Bronxu: podle vyšetřovatelů se on a komplicové vydávali za podporu burzy Coinbase a připravili více než 50 klientů o víc než 6 milionů dolarů.** Informoval o tom 5. prosince Cointelegraph. Obviněný není odsouzen a platí presumpce neviny.
+
+> **Hlavní:** „Podpora“ nepotřebuje hacknout burzu, stačí přesvědčivá zpráva a časový tlak. Skutečná podpora nikdy nechce převod krypta ani seed frázi. Pokud už peníze odešly, volejte banku a policii na 158.
+
+Proč se to týká Česka: schéma nevyžaduje hacknutí burzy a nezáleží na zemi. Stačí přesvědčivý telefonát, SMS nebo e-mail. Podobné triky popisují i česká policie a ČNB a klientem mezinárodní burzy může být kdokoli v Česku.
+
+## Co o případu víme
+
+Podle prokuratury, jak ji převyprávěly Cointelegraph a další média, oběti dostávaly e-mail, SMS i automatický hovor, že jejich účtu něco hrozí nebo že je už napaden. „Podpora“ pak požadovala okamžitou „ochranu“ prostředků.
+
+Fungovaly dva scénáře:
+
+- část klientů přesvědčili, aby převedli krypto na „bezpečnou“ peněženku, kterou ve skutečnosti ovládali podvodníci;
+- jiným poslali odkaz na falešný web burzy a vyžádali [seed frázi](article:seed-fraze), po které peněženku vyprázdnili.
+
+Uloupené peníze se podle obžaloby proháněly řetězcem převodů a dělily mezi účastníky. Případ vyšetřují FBI a americký daňový úřad (IRS-CI). Hlavní obvinění z podvodu elektronickými prostředky i z praní špinavých peněz hrozí až 20 lety vězení.
+
+Obviněného zadrželi v Allentownu v Pensylvánii. Případ projednává federální soud jižního okresu New York. Prokurátor tohoto okresu podle crypto.news uvedl, že schéma zasáhlo klienty „z celé země“. Vedoucí newyorské pobočky FBI řekl, že obviněný „ukradl identity, důvěru a miliony dolarů nic netušícím lidem“.
+
+Samotná burza podle crypto.news uvádí, že skuteční pracovníci podpory nikdy nežádají klienty o převod kryptoměny na novou peněženku.
+
+## 📞 Jak „falešná podpora“ funguje
+
+Scénář je téměř vždy stejný:
+
+1. **Poplach.** Přijde zpráva: „podezřelé přihlášení“, „účet je ohrožen“, „odešla velká částka“.
+2. **Spěch.** Chtějí, abyste jednali hned, „dokud není pozdě“.
+3. **Důvěra.** Volající zná vaše jméno, e-mail nebo poslední operace a číslo na displeji vypadá věrohodně.
+4. **Akce.** Máte převést prostředky na „zabezpečenou“ peněženku, zadat seed frázi, nadiktovat kód z SMS nebo nainstalovat program pro vzdálený přístup.
+5. **Zmizení.** Převod v blockchainu nejde vrátit a volající zmizí.
+
+Česká policie popsala podobný případ s „bankéři“: ženě postupně volali „pracovníci banky“ a „policista“, přesvědčili ji k výběru hotovosti a přes QR kódy vložila přes 100 000 Kč do [bitcoinmatu](article:atm) údajně kvůli ochraně úspor.
+
+## Proč to funguje
+
+Podvodníci nehackují techniku, tlačí na člověka. Strach o peníze během minut vypne obvyklou opatrnost a profesionální tón a „bezpečnostní“ slovník vyvolají pocit, že vás skutečně chrání. ČNB ve svém varování zdůrazňuje stejnou logiku: pachatelé vytvářejí časový tlak a chtějí, abyste peníze „zabezpečili“.
+
+U kryptoměn je to obzvlášť nebezpečné. Bankovní platbu se někdy podaří zablokovat, než dorazí příjemci, ale převod v blockchainu je nevratný. Obrana proto stojí na jednom pravidle: rozhodujete vy sami, a ne v okamžiku hovoru.
+
+## 🚨 Jak poznat falešnou podporu
+
+- Volají nebo píšou vám první a nic jste neobjednali.
+- Mluví o „napadení“ a tlačí na okamžitou akci.
+- Chtějí, abyste **převedli** kryptoměnu na „bezpečnou“ adresu.
+- Žádají seed frázi, heslo, kód z SMS nebo jednorázový kód.
+- Chtějí instalaci programu pro vzdálený přístup do telefonu či počítače.
+- Odkaz vede na web, jehož adresa se jen podobá té pravé.
+- Číslo na displeji vypadá věrohodně, jenže policie upozorňuje, že čísla, odesílatele SMS i e-maily lze podvrhnout.
+
+Pokud sedí byť jediný bod, hovor ukončete. Seed frázi nesmí znát nikdo, ani skutečná podpora: víc v článku o tom, [jak funguje peněženka](article:wallet).
+
+## ✅ Jak se chránit předem
+
+- Do účtu vstupujte jen přes uloženou záložku nebo aplikaci, ne přes odkazy ze zpráv.
+- Při každém zadávání údajů kontrolujte doménu přihlašovací stránky, což doporučuje i policie.
+- Seed frázi uchovávejte offline a nikomu ji neukazujte. U větších částek se hodí [hardwarová peněženka](/cs/clanky/krypto-penezenka/).
+- Nikomu, komu nevěříte, nedávejte vzdálený přístup do počítače ani telefonu.
+- Sledujte internetové bankovnictví a pozorně čtěte zprávy banky.
+- Než pošlete peníze jakékoli kryptoslužbě, ověřte ji v [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+
+## Co dělat, když jste už volali nebo poslali peníze
+
+**Pokud jste jen volali.** Zavěste, nic nezadávejte ani neinstalujte. Číslo banky či burzy hledejte jen na jejich oficiálních webech a v aplikaci, ne ve zprávě, kterou vám poslali. Pak sami otevřete aplikaci burzy přes záložku a zkontrolujte účet. Pokud zazněla seed fráze nebo heslo, ihned vytvořte novou peněženku a zbytek prostředků tam přesuňte: stará se považuje za kompromitovanou.
+
+**Pokud peníze odešly z banky nebo do bitcoinmatu.** Podle doporučení ČNB okamžitě kontaktujte banku a požádejte o zablokování platebních prostředků, poté případ nahlaste policii.
+
+**Oznámení policii.** Volejte linku **158** a uschovejte důkazy: telefonní čísla, snímky obrazovky, adresy peněženek, hashe transakcí.
+
+**Pokud jste poslali krypto.** Vrátit ho je technicky obtížné, ale údaje o transakci policie potřebuje.
+
+Obecný přehled scénářů v Česku a varovných signálů najdete v článku [o kryptopodvodech v Česku](article:podvody). Nová varování sbíráme v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
+
+## Zdroje
+
+- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (5. prosince 2026)](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
+- [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
+- [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
+- [ČNB: Podvodníci zkoušejí nové triky, ochraňte své peníze! (10. září 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
+- [Policie ČR: Podvodníci vymýšlejí stále nové způsoby, jak si přijít k penězům](https://archiv.policie.gov.cz/clanek/podvodnici-vymysli-stale-nove-zpusoby-jak-si-prijit-k-penezum.aspx)
+
+---
+
+## Ethereum Foundation varuje před křivkou BN254: ohrožuje SNARK systémy, ale běžný ETH a síť L1 jsou v bezpečí
+URL: https://cryptoczechia.com/cs/clanky/ethereum-foundation-varovani-krivka-bn254-bezpecnost-2026/ | Category: bezpecnost | Updated: 2026-12-06
+
+**Výzkumníci Ethereum Foundation Justin Drake a Antonio Sanso 6. prosince 2026 zveřejnili bezpečnostní varování: eliptická křivka BN254 musí být nově považována za nezabezpečenou, a to i proti klasickým (nekvantovým) útočníkům.** Varování se týká systémů založených na SNARK důkazech nad BN254 — nikoli základní vrstvy Etherea.
+
+## Je ohrožena hlavní síť Ethereum (L1) nebo běžný ETH v peněžence?
+
+Ne. Ethereum Foundation výslovně uvádí, že **Ethereum L1 není v ohrožení** a ETH ani tokeny uložené v běžných peněženkách nejsou zasaženy a nevyžadují žádnou akci. Problém se týká výhradně protokolů, rollupů, mostů a soukromých nástrojů, které pro své SNARK důkazy spoléhají na křivku BN254.
+
+## Co by měli udělat uživatelé protokolů využívajících BN254?
+
+Ethereum Foundation doporučuje uživatelům Tornado Cash v příštích týdnech **v klidu a bez paniky vybrat prostředky** (jeden výběr na každý vklad). Pro bezpečný postup uvádí čtyři pravidla:
+
+- **Vybírejte na vlastní peněženku**, nad kterou máte plnou kontrolu.
+- **Pro zachování soukromí použijte pro každý výběr novou adresu.**
+- **Nikdy s nikým nesdílejte svou poznámku (note)** — je to klíč k vašemu vkladu a žádná legitimní služba si ji nevyžádá.
+- **Pozor na falešné weby a „záchranné služby“:** poznámku zadávejte pouze do ověřeného rozhraní, kterému důvěřujete.
+
+Na křivce BN254 jsou závislá i další řešení pro soukromí, například **RAILGUN** a **Privacy Pools**. Jejich uživatelé by měli sledovat oficiální pokyny příslušných týmů. Vývojáři rollupů, mostů a aplikací využívajících BN254 důkazy na libovolném blockchainu mají přezkoumat svou vícevrstvou ochranu (*defence in depth*); většina aplikací na Ethereu však zůstává nedotčena.
+
+Pokud si chcete ověřit základy bezpečné úschovy kryptoměn, podívejte se na náš průvodce [hardwarová vs. úschovní peněženka](article:wallet) a přehled [nejčastějších kryptopodvodů v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/). Triky s podvrženými adresami a QR kódy popisujeme v článku [Podvody s QR kódem a address poisoning](/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/), všechna varování najdete v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
+
+*Tento článek má pouze informativní charakter a nepředstavuje investiční ani právní poradenství.*
+
+## Zdroje
+
+- [Ethereum Foundation Blog: A security warning about the BN254 curve (6. 12. 2026, Justin Drake & Antonio Sanso)](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
+
+---
+
+## Bitcoin se vrátil nad 47 000 dolarů (+13,9 % za 24 hodin): jak dlouho odraz vydrží?
+URL: https://cryptoczechia.com/cs/clanky/bitcoin-zpet-nad-47000-dolaru-odraz-6-prosince-2026/ | Category: trhy | Updated: 2026-12-06
+
+**Bitcoin se v neděli 6. prosince 2026 odpoledne vrátil nad hranici 47 000 dolarů (47 001 USD), což znamená růst o 13,92 % (+5 743 USD) za posledních 24 hodin.** Denní rozpětí sahalo od minima 41 093 dolarů po maximum 47 008 dolarů. Po prudkém výprodeji z předchozích dnů jde o nejsilnější jednodenní odraz tohoto týdne.
+
+## Vydrží odraz bitcoinu nad 47 000 dolarů?
+
+Krátkodobý odraz o téměř 14 % za jediný den sám o sobě neznamená návrat býčího trendu. Velkou část pohybu vyvolalo nucené uzavírání krátkých pozic (short squeeze) po předchozím pádu, zatímco na makroekonomické straně trh stále čeká na klíčové rozhodnutí centrálních bank v polovině prosince.
+
+## Co mluví pro další růst a co proti
+
+- **Pro odraz:** Po dvoutýdenním výprodeji se vyčistila část [pákových pozic](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/) a v pásmu 41 000–43 000 dolarů se objevila silná spotová poptávka.
+- **Proti přílišnému optimismu:** Pokud cena roste hlavně na uzavírání shortů bez příchodu nového dlouhodobého kapitálu, prudké odrazy se často vracejí k otestování nižších úrovní.
+- **Makro faktor v prosinci:** Podle japonské agentury Kyodo informovala Bank of Japan vládu o plánu zvýšit základní úrokovou sazbu z 1,25 % na 1,5 % na zasedání 17.–18. prosince. Dražší jen tradičně vytváří tlak na riziková aktiva.
+
+Aktuální cenu bitcoinu v českých korunách můžete kdykoli zkontrolovat na naší stránce [cena bitcoinu v Kč](/cs/cena-bitcoinu/) nebo v přehledu [kurzů kryptoměn](/cs/kurzy-kryptomen/). Pokud zvažujete prodej nebo nákup v Česku, připomínáme ověření poskytovatele v [registru licencí MiCA](/cs/licencovane-kryptosluzby/) a pravidla v [daňové kalkulačce](/cs/kalkulacka-dane-z-kryptomen/).
+
+## Otevřená otázka redakce
+
+**Jak tento pohyb čtete vy?** Jde podle vás o začátek návratu nad 50 000 dolarů, nebo jen o krátký technický odraz před další vlnou volatility před zasedáním Bank of Japan? Napište svůj pohled do diskuse v našem Telegram kanálu [@crypto_czechi](https://t.me/crypto_czechi).
+
+*Tento text má pouze informativní charakter a není investičním doporučením.*
+
+## Zdroje
+
+- [CoinGecko: aktuální data a tržní kapitalizace bitcoinu](https://www.coingecko.com/en/coins/bitcoin)
+- [Kyodo News: zprávy k měnové politice Bank of Japan](https://english.kyodonews.net/)
+
+---
+
+## 5 peněžních pastí v Česku v roce 2026: směnárny, kauce, bankomaty, platby kartou a daně — jak se bránit podle zákona
+URL: https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/ | Category: praha | Updated: 2026-12-06
+
+**V Česku většina lidí nepřichází o peníze jen kvůli podvodníkům, ale kvůli legálním, avšak nevýhodným podmínkám, na které stačí včas říct ne.** Níže je pět konkrétních situací, od směnáren v centru Prahy přes nájemní kauce až po daňové limity v roce 2026, a co na ně říká český zákon.
+
+> **Hlavní:** Od směny hotovosti do 1 000 eur lze odstoupit do 3 hodin. Kauce na byt nesmí přesáhnout trojnásobek měsíčního nájemného. V bankomatu i u terminálu plaťte v korunách a přepočet odmítněte.
+
+![Směnárna v centru Prahy a doklad o směně s českými korunami](img:cz-traps-exchange "Doklad o směně si vždy schovejte: při nevýhodném kurzu dává zákon 3 hodiny na odstoupení od transakce. Ilustrační foto.")
+
+%%facts: 3 hodiny|na odstoupení od směny; 1 000 eur|limit pro odstoupení; 3 nájmy|nejvyšší kauce; 14 dní|vrácení zboží z e-shopu; 100 000 Kč|hodnotový test u krypta%%
+
+## 1. Směnárny v Praze: jak získat peníze zpět do 3 hodin?
+
+Podle zákona o směnárenské činnosti (č. 277/2013 Sb.) máte v Česku [právo odstoupit od směny](article:smenarna-kurz) do **3 hodin** od provedení transakce až do ekvivalentu **1 000 eur**, a to bez udání důvodu. Stačí se vrátit do téže provozovny s dokladem o směně a vrácenými penězi; směnárna musí směnu stornovat a vrátit vám původní částku.
+
+Na co si dát pozor předem:
+- Sledujte sloupec **WE BUY (nákup)**, pokud dáváte eura nebo dolary a chcete koruny.
+- Pokud směnárna odmítne odstoupení uznat, sepište na místě písemnou reklamaci a podejte podnět České národní bance (ČNB). Podrobný postup najdete v našem průvodci [odstoupení ve směnárně do 3 hodin](/cs/clanky/smenarna-praha-nevyhodny-kurz-odstoupeni-3-hodiny/).
+
+## 💳 2. Bankomaty a terminály: proč vždy odmítnout „přepočet do vaší měny“ (DCC)?
+
+Když vybíráte v českém bankomatu zahraniční kartou (nebo platíte českou kartou v cizině), obrazovka často nabídne přepočet „s garantovaným kurzem“ (tzv. **Dynamic Currency Conversion, DCC**). Téměř vždy jde o přirážku 5–12 % oproti kurzu vaší banky. Férový kurz ČNB si ověříte v našem [převodníku měn](/cs/prevodnik-men/).
+
+Pravidlo je jediné: **vždy zvolte platbu nebo výběr v místní měně (v Česku v CZK, bez přepočtu / „Continue without conversion“)**. U samotných bankomatů navíc vždy zkontrolujte, zda provozovatel neúčtuje vlastní poplatek za výběr (tzv. surcharge), který musí být zobrazen před potvrzením transakce.
+
+![Nájemní smlouva, klíče od bytu a české koruny na stole v Praze](img:cz-traps-rent "Kauce u nájmu bytu v Česku nesmí přesáhnout trojnásobek měsíčního nájemného. Ilustrační foto.")
+
+## 🏠 3. Kauce na byt v Česku: kdy je požadavek majitele nezákonný?
+
+Podle § 2254 občanského zákoníku nesmí jistota (kauce) u nájmu bytu přesáhnout **trojnásobek měsíčního nájemného** (bez záloh na energie a služby). Pokud po vás pronajímatel chce čtyři nájmy nebo kombinuje kauci se smluvní pokutou tak, že součet překročí trojnásobek nájemného, jde o ujednání v rozporu se zákonem.
+
+Co se v praxi nejčastěji přehlíží:
+- Při skončení nájmu máte podle zákona právo na vrácení kauce i na **úroky z kauce** alespoň v zákonné výši, pokud smlouva nestanoví jinou férovou sazbu.
+- Nikdy neposílejte kauci ani rezervační poplatek předem „majiteli v zahraničí“ bez prohlídky bytu a ověření vlastnictví v katastru nemovitostí. Přehled ověřených portálů máme v průvodci [kde hledat bydlení v Česku](/cs/clanky/kde-hledat-bydleni-realitni-weby/).
+
+## 4. Falešné e-shopy a vrácení zboží: 14 dní ze zákona
+
+Při nákupu přes internet v Česku a EU máte standardně **14 dnů od převzetí zboží** na odstoupení od smlouvy bez udání důvodu (§ 1829 občanského zákoníku). Obchodník musí vrátit peníze nejpozději do 14 dnů od odstoupení (nejdříve však po vrácení zboží nebo prokázání jeho odeslání).
+
+Pokud narazíte na e-shop bez IČO, bez reálné adresy nebo s požadavkem platby výhradně předem na cizí účet, zkontrolujte ho před platbou v seznamu rizikových e-shopů České obchodní inspekce (ČOI). Více detailů k vracení zboží najdete v článku [vrácení dárků do 14 dnů](/cs/clanky/vraceni-darku-po-vanocich-14-dni-prava/).
+
+![České koruny, pero a formulář daňového přiznání na pracovním stole](img:cz-traps-tax "Od února 2025 platí v Česku pro kryptoaktiva 3letý časový test a roční limit 100 000 Kč. Ilustrační foto.")
+
+## 5. Daň z kryptoměn v Česku 2026: kdy platit nemusíte a kdy ano?
+
+Od 15. února 2025 platí v Česku pro fyzické osoby dvě jasná pravidla osvobození příjmů z prodeje kryptoaktiv:
+- **Hodnotový test:** celkové hrubé příjmy (nikoli zisk) z prodeje kryptoaktiv za kalendářní rok nepřesáhnou **100 000 Kč**.
+- **Časový test:** kryptoaktivum držíte déle než **3 roky** před prodejem (osvobozené příjmy z kryptoaktiv mají roční strop 40 milionů Kč). Přesné datum, kdy vaše mince test splní, spočítá [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+
+Pozor: osvobození se nevztahuje na elektronické peněžní tokeny (e-money tokens) a pro uplatnění výdajů potřebujete průkaznou evidenci nákupů a prodejů. Orientační výpočet si můžete udělat v naší [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/) a podrobnosti najít v průvodci [danění kryptoměn v Česku 2026](/cs/clanky/dane-z-kryptomen-2026/).
+
+*Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
+
+## Zdroje
+
+- [e-Sbírka: Zákon č. 277/2013 Sb., o směnárenské činnosti](https://www.e-sbirka.cz/sb/2013/277)
+- [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 1829, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
+- [Česká národní banka: Směnárenská činnost a práva klientů](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+- [Česká obchodní inspekce: Rizikové e-shopy](https://www.coi.cz/pro-spotrebitele/rizikove-e-shopy/)
+- [Finanční správa ČR: Daň z příjmů fyzických osob](https://www.financnisprava.cz/)
+
+---
+
+## ARK Cathie Woodové koupila 3. prosince krypto akcie a bitcoinové ETF za téměř 37 milionů dolarů: co a v jakých fondech
+URL: https://cryptoczechia.com/cs/clanky/ark-nakupuje-krypto-akcie-bitcoin-etf-propad-3-prosince/ | Category: trhy | Updated: 2026-12-06
+
+**Fondy ARK Invest Cathie Woodové koupily 3. prosince 2026 akcie dvou kryptofirem a bitcoinové ETF zhruba za 36,8 milionu dolarů a prodaly akcie Cloudflare za 21,7 milionu.** ARK zveřejnila obchody 4. prosince, kdy bitcoin klesl pod 50 000 dolarů. Pro čtenáře je to ukázka, jak se v panice chová velký profesionální hráč, nikoli tip, co dělat s vlastními penězi.
+
+> **Hlavní:** ARK koupila akcie Coinbase a Circle (každé zhruba za 13 milionů dolarů) a bitcoinové ETF ARKB (10,7 milionu) a prodala Cloudflare za 21,7 milionu. Sama ARK takové obchody vysvětluje pravidelným vyvažováním. Další den bitcoin klesl ještě níž.
+
+## 🛒 Co se koupilo a prodalo
+
+Čísla vycházejí z denních oznámení ARK o obchodech, jak je přepočítaly The Block a Decrypt.
+
+- **Akcie Coinbase**: zhruba 134 400 akcií za přibližně 13 milionů dolarů, přes fondy ARKK a ARKF. Podle CoinDesku jde o největší nákup od 10. července.
+- **Akcie Circle** (emitent stablecoinu USDC): zhruba 285 800 akcií za přibližně 13 milionů dolarů, přes stejné dva fondy. Největší nákup od 7. srpna.
+- **ARK 21Shares Bitcoin ETF (ARKB)**: zhruba 612 100 podílů za přibližně 10,7 milionu dolarů, přes ARKW a ARKF. Podle CoinDesku první nákup ARKB od 3. února a největší od roku 2024.
+
+Fondy prodávaly akcie Cloudflare za 21,7 milionu dolarů: 46 159 akcií přes ARKK, 8 070 přes ARKW a 3 754 přes ARKF. Decrypt dodává prodeje Palantiru za 7,2 milionu, CrowdStrike za 4,4 milionu a Rubriku za 3 miliony dolarů.
+
+![Budova Newyorské burzy cenných papírů na Wall Street](img:nyse-flag "Newyorská burza cenných papírů. Velké fondy hlásí obchody na konci dne, obraz je tedy vidět se zpožděním.")
+
+## 📉 V který den to bylo
+
+Nákupy připadly na čtvrtek 3. prosince. Ten den akcie Coinbase uzavřely na 97,38 dolaru (minus 9,9 %) a akcie Circle na 45,61 dolaru (minus 9,5 %). Cloudflare naopak vzrostla o 13,2 % na 373,65 dolaru, a právě tu ARK prodávala.
+
+%%facts: −9,9 %|Coinbase 3. prosince; −9,5 %|Circle; +13,2 %|Cloudflare; 6,2 mld. USD|odliv ze spotových bitcoinových ETF v listopadu%%
+
+Následující den, 4. prosince, spadl bitcoin pod 50 000 dolarů. Co následovalo, popisujeme v textu [bitcoin pod 42 000: likvidace 4. prosince](article:btc-42k-crash), cenu o den později najdete v [přehledu kurzu z 5. prosince](article:kurz-20261205) a dnešní kurz na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
+
+Pozadí podle Decryptu: americké spotové bitcoinové ETF měly v listopadu rekordní odliv 6,2 miliardy dolarů a ve čtvrtek z nich odteklo dalších zhruba 716 milionů. ARKB je v tomto obrazu příliv, ne odliv.
+
+## Co se dělo kolem
+
+Podle CoinDesku bitcoin klesl na 51 000 dolarů, nejníže za více než dva roky. Spouštěčem byla výzva americké Národní bezpečnostní agentury k rychlejšímu přechodu na postkvantové šifrování, která zesílila obavy, že kryptografii chránící digitální aktiva hrozí nebezpečí dříve. Jak souvisejí kvantové počítače s bitcoinem, vysvětluje [první část rozboru o kvantovém šumu](article:quantum-noise-p1).
+
+The Block s odkazem na Glassnode píše, že bitcoin se poprvé od března 2023 dotkl „realizované ceny“ kolem 51 000 dolarů. Je to ukazatel, který analytici počítají z dat na blockchainu jako průměrnou cenu, za kterou se mince naposledy přesunuly.
+
+Případ Cloudflare The Block spojuje s kritikou jejího šéfa: vyzýval k urychlenému přechodu na postkvantové standardy, zatímco Paul Walsh namítl, že hardware potřebný pro útok „neexistuje“.
+
+## Proč ARK nakupuje při poklesu a jak to číst
+
+The Block cituje vysvětlení samotné ARK: fondy pravidelně vyvažují portfolia, aby podíl jedné akcie nepřesáhl 10 % fondu. Přesně tak vypadá prodej zdražené Cloudflare a nákup zlevněných titulů: část peněz se přesunula z toho, co zdražilo, k tomu, co spadlo.
+
+Cathie Woodová na X napsala: „Cathartic and important moment for Bitcoin!“ (podle Decryptu). Je to její hodnocení, ne cílová cena.
+
+## ⚠️ Co to znamená pro drobného investora v Česku
+
+Na co pamatovat (základy shrnuje článek [co je bitcoin](article:beginner)):
+
+- **ARK neví, kde je dno.** Nákup 3. prosince neznamená obrat ceny: další den bitcoin klesl ještě níže.
+- **Fond a soukromá osoba hrají podle jiných pravidel.** Fond musí držet strukturu portfolia a může čekat roky, vy ty peníze můžete potřebovat za půl roku. Pokud zvažujete ETF místo vlastního držení mincí, podívejte se na [srovnání nákladů a daní](/cs/clanky/vlastni-drzeni-bitcoinu-vs-etf-etp-naklady-a-dane-v-cesku-2026/).
+- **Krypto akcie nesou dvojí riziko.** Ovlivňuje je cena bitcoinu i výsledky samotné firmy, proto za jediný den klesly zhruba o 10 %.
+- **Jediný nákup za den není signál.** Je to jeden údaj ve výkazu, ne předpověď. Pokud krypto kupujete, opírejte se o svůj horizont, o částku, kterou jste ochotni ztratit, a o daňové dopady v Česku, o kterých jsme psali v článku [daně z kryptoměn v Česku 2026](article:dane). Časový test i limit 100 000 Kč za vás spočítá [kalkulačka daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+- **Volatilita nezmizela.** Ethereum ve stejný den zlevnilo zhruba o 11 % na 1 488 dolarů (The Block). Delší sérii poklesů jsme rozebírali v článku [bitcoin klesá osm týdnů v řadě podle Glassnode](article:btc-8weeks).
+
+Toto není investiční doporučení ani předpověď: shrnujeme zveřejněné obchody.
+
+## Zdroje
+
+- [Decrypt: ARK Cathie Woodové kupuje krypto akcie a bitcoinové ETF za 37 milionů dolarů (4. prosince 2026)](https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf)
+- [CoinDesk: ARK nakupuje při propadu, největší nákupy Coinbase a Circle za několik měsíců (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months)
+- [The Block: ARK prodává Cloudflare za 21,7 milionu a kupuje Coinbase a Circle po 13 milionech (4. prosince 2026)](https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140)
+- Titulní foto: Mike Peel, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange,_Wall_Street_1.jpg)
+- Foto v textu: Balon Greyjoy, CC0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Flag.jpg)
+
+---
+
+## Kvantový počítač a bitcoin: odkud se vzal humbuk kolem „prolomení šifrování“ (Část 1)
+URL: https://cryptoczechia.com/cs/clanky/kvantovy-pocitac-a-bitcoin-humbuk-cast-1/ | Category: bezpecnost | Updated: 2026-12-06
+
+**Celý týden se ve skupinových chatech opakuje totéž: „bitcoin padá, umělá inteligence prolomila šifrování, je konec“. Nic veřejně prolomeno není: americké úřady 2. prosince výslovně napsaly, že nedávné objevy nepředstavují „bezprostřední a rozsáhlou hrozbu“ pro kryptografii, ale vyzvaly všechny, aby s přechodem na novou ochranu pospíšili.**
+
+> **Hlavní:** nic veřejně prolomeno není a americké úřady nevidí „bezprostřední a rozsáhlou hrozbu“, přesto chtějí rychlejší přechod na postkvantové šifry. Zhruba třetina všech bitcoinů leží na adresách s odhaleným veřejným klíčem a největší číslo, které Shorův algoritmus v laboratoři rozložil, je 21.
+
+Zní to rozporuplně a právě z toho ten rozruch pramení. Zpravodajská služba říká „okamžitě zrychlit“, tytéž úřady zároveň říkají „žádná panika“. Níže: co se stalo, koho se to týká a co je zatím jen zvěst.
+
+## 🚨 Co se stalo 1.–3. prosince
+
+Jako první přišlo varování NSA. Začátkem týdne, 1.–2. prosince, agentura vydala materiál „Immediate Actions to Push Toward Post-Quantum“. Vlastníkům a provozovatelům systémů národní bezpečnosti USA v něm doporučuje „okamžitě zrychlit“ přechod na postkvantovou kryptografii, tedy šifry, které neprolomí ani budoucí kvantový počítač.
+
+Dne 2. prosince následovalo společné prohlášení Úřadu národního kybernetického koordinátora, NSA a CISA. Klíčová věta: nedávné pokroky „nepředstavují bezprostřední a rozsáhlou hrozbu“ pro používanou kryptografii. Téhož dne vydalo devět firem (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI a Oracle) společné prohlášení: podporují doporučení americké vlády a vyzývají k urychlení migrace „co nejdříve“.
+
+Krátce předtím, 30. listopadu, zveřejnila Anthropic čtyři práce o kryptografii založené na mřížkách a jejich formální ověření v systému Lean 4: 132 hlavních tvrzení. Je to teoretický výsledek, kvantový algoritmus pro některé úlohy typu Module-LWE, na nichž stojí standardy ML-KEM a ML-DSA. Algoritmus je asymptotický a při reálných velikostech klíčů nefunguje. RSA se práce netýkají. Podrobnosti jsme rozebírali v článku [Anthropic a mřížky: co je dokázáno](article:mrizky).
+
+Dne 3. prosince se ozval NIST: práci Anthropic prostudoval, ke svým postkvantovým standardům má „stále důvěru“ a žádá rychlejší migraci, nejdřív u nejrizikovějších systémů. Chystá také přísnější harmonogram vyřazování zranitelného šifrování, datum ale neuvedl.
+
+## 🧠 Proč kolem toho takový rozruch
+
+Důvody jsou tři a sčítají se.
+
+První: umělá inteligence se naučila matematiku. Společné prohlášení úřadů uvádí, že špičkové modely už řeší úlohy, které dřív nikdo nevyřešil. Práce Anthropic navíc ověřil program, nejen lidé.
+
+Druhý: část zjištění není veřejná. NSA píše, že přední AI firmy „odpovědně zpřístupnily“ vládě své nedávné objevy, které se týkají „některých dnes používaných kryptografických systémů“. Které, úřady neřekly. Hodnocení „hrozba není bezprostřední“ vzniklo po konzultacích s firmami a technické detaily ven nepronikly. Když existuje uzavřené „něco“ a chybí podrobnosti, lidé si domyslí to nejhorší.
+
+Třetí: „sbírej teď, dešifruj později“ (harvest now, decrypt later). V tiskové zprávě NSA stojí, že protivníci už sbírají šifrované informace, aby je dešifrovali, až to bude možné. K takovému odposlechu kvantový počítač dnes nepotřebují. Zachycený provoz prostě leží a čeká. U státních tajemství, zdravotních údajů a dlouhých obchodních smluv je to skutečný problém, proto se spěchá.
+
+Bývalý ředitel NSA pro kybernetickou bezpečnost Rob Joyce to shrnul zhruba takto: lidé z úředních dokumentů čtou příliš mnoho a poslouchají dohady, jde o „strategickou výzvu k mobilizaci, nikoli taktickou nouzi“. Jeho rada: varování vyslechnout a vydat se směrem ke kvantové odolnosti, ale nerušit si kvůli tomu večery a víkendy.
+
+## Komu hrozí něco kromě bitcoinu
+
+Nejdřív oddělme dvě věci. První: dostatečně velký kvantový počítač, který pomocí Shorova algoritmu láme RSA, výměnu klíčů Diffie-Hellman a eliptické křivky. Dost velký takový stroj dnes neexistuje. Druhá: hypotetický nový matematický útok, klasický nebo nalezený umělou inteligencí. Zatím jde o zvěsti. Symetrické šifrování typu AES a hashe nejsou cílem Shorova algoritmu, takže věta „AES je mrtvý“ neplatí.
+
+**Ethereum a další mince.** Plán Vitalika Buterina (únor 2026) jmenuje čtyři části zranitelné vůči kvantovým útokům: podpisy BLS v konsenzu, závazky KZG, účty s ECDSA a systémy důkazů s nulovou znalostí. Řešení: podpisy založené na hashích v „Lean consensus“ a abstrakce účtů EIP-8141. „Lean Ethereum“ míří zhruba na rok 2029 a tým Ethereum Foundation tvrdí, že kvantový počítač schopný útoku není blízko. Ostatní mince na ECDSA nebo Ed25519 jsou principiálně vystaveny stejně.
+
+**HTTPS.** Výměna klíčů v prohlížečích už běží na hybridním schématu X25519MLKEM768: Chrome a Edge od verze 131, Firefox od 132, Safari 26. Podle Cloudflare z 3. prosince používá postkvantovou dohodu o klíčích 73 % připojení skutečných lidí a termín plného přechodu firma posunula z roku 2029 na 2027. Slabé místo jsou certifikáty: zatím jsou klasické, postkvantové se plánují na první čtvrtletí 2027.
+
+**Banky a karty.** Riziko je omezené. Podle bílé knihy Mastercard (2025) stojí ochrana čipových karet EMV na symetrické kryptografii. RSA se používá u části ověřování dat terminálu, ne k vytváření symetrických klíčů, takže „sbírej a dešifruj později“ se na EMV nevztahuje. Migrace EMV na jiné algoritmy se čeká kolem roku 2030. Europol od roku 2024 vede Quantum Safe Financial Forum.
+
+**Messengery.** Signal používá PQXDH (ML-KEM plus X25519) a od 2. října 2025 také „trojitou západku“ SPQR. V iMessage funguje postkvantový protokol PQ3 od února 2024 (iOS 17.4). Ověřování totožnosti je v obou zatím klasické.
+
+## ⚛️ A co bitcoin
+
+Podpisy bitcoinu stojí na eliptických křivkách, tedy přesně na tom, co teoreticky láme Shorův algoritmus. Rozhodující otázka zní, u kterých mincí je veřejný klíč už vidět celému světu. Klíč se odhalí ve chvíli, kdy z adresy utratíte, a ve starých formátech (P2PK) je vidět od začátku.
+
+Podle odhadů výzkumníků leží zhruba třetina všech bitcoinů na adresách s odhaleným veřejným klíčem. Project Eleven napočítal asi 6,9 milionu BTC (přibližně 33 %): 1,72 milionu v P2PK, 0,20 milionu v Taprootu a 4,99 milionu na opakovaně používaných adresách. Chaincode Labs v květnu 2025 uváděla 6,26 milionu (31,1 %), Glassnode 6,04 milionu (30,2 %). Čísla závisí na metodě počítání, proto je poctivější psát „zhruba třetina“. Asi 1,1 milionu ze starých mincí v P2PK se připisuje Satoshimu.
+
+Pro mě
+
+---
+
+## Postkvantová kryptografie jednoduše: co se stalo se zámky internetu (Část 2)
+URL: https://cryptoczechia.com/cs/clanky/postkvantova-kryptografie-jednoduse-cast-2/ | Category: bezpecnost | Updated: 2026-12-06
+
+**Pokaždé, když otevřete banku nebo messenger, prohlížeč tiše zamkne spojení zámkem z matematiky, a začátkem prosince začaly americké úřady mluvit o tom, že je čas tyhle zámky vyměnit.** Zní to znepokojivě, ale internet se nezhroutil.
+
+> **Hlavní:** Žádný šifrovací algoritmus nebyl veřejně prolomen a americké úřady píšou, že nedávné pokroky nepředstavují bezprostřední a rozsáhlou hrozbu. Prohlížeče, Signal i iMessage už postkvantovou ochranu používají. Podpisy bitcoinu jsou zatím klasické, návrhy vývojářů mají přijít do konce ledna 2027.
+
+Rozbor vychází z videa studia Bl4ckSheepzStudio (Instagram @bl4cksheepzstudio). Převyprávěli jsme ho vlastními slovy a doplnili o detaily pro čtenáře z Česka.
+
+První část: [proč je kolem toho takový povyk a koho se to týká](article:quantum-noise-p1)
+
+## 🔐 Co se stalo na začátku týdne
+
+Ve dnech 1.–2. prosince americká Národní bezpečnostní agentura (NSA) vyzvala provozovatele nejcitlivějších státních systémů, aby „okamžitě urychlili“ přechod na šifrování nové generace. Dne 2. prosince vyšlo společné prohlášení devíti technologických firem: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI a Oracle. Podpořily doporučení úřadů a vyzvaly k přechodu „co nejdříve“.
+
+První myšlenka každého čtenáře: takže šifrování někdo prolomil. Ne. Veřejně nebyl ukázán jediný prolomený algoritmus ani jediný napadený systém. Změnilo se něco jiného, o tom níže. Nejdřív je potřeba pochopit, co vůbec chrání vaše konverzace a platby.
+
+![Kvantový počítač IBM Q System One](img:ibm-quantum "Kvantový počítač IBM Q System One. Foto: IBM Research, CC BY 2.0")
+
+## 🧮 Zámek z matematiky
+
+Šifrování stojí na úloze, která má snadné „tam“ a protivné „zpátky“. Vynásobit 61 krát 53 zvládnete z hlavy, vyjde 3233. A teď obráceně: která dvě čísla dají dohromady 3233? Tady už se musí zkoušet.
+
+Zkuste to sami, zabere to pár minut. Vezměte papír a rozložte 3233 na dva činitele. Pak větší číslo: 8633. Pokud jste to vzdali, odpověď je 89 × 97. Ověřit ji lze za vteřinu, ale hledat od nuly trvá dlouho.
+
+Teď si představte číslo ne o čtyřech cifrách, ale o více než šesti stech. Přesně taková čísla jsou ve skutečných zámcích: modul RSA-2048 má asi 617 číslic. Vynásobit dvě velká prvočísla je pro počítač hračka, ale z jejich součinu je zpět vyloupnout dnešní stroje v rozumném čase nedokážou. Na tom stojí banka, e-mail, messengery a téměř každý web s „https“.
+
+## Jeden klíč zamyká, druhý odemyká
+
+Teď k tomu, jak se zámek používá. Řekněme, že posíláte slovo „Hello“. Zařízení vezme veřejný klíč příjemce (v našem učebnicovém příkladu 3233), zprávu jím zamkne a do sítě odejde něco jako „x7#qP…“. Otevřít ji může jen držitel soukromého klíče, tedy ten, kdo zná rozklad 61 × 53.
+
+Veřejný klíč můžete vyvěsit na plakát: umí jen zamykat. Soukromý klíč zařízení majitele nikdy neopustí a na tom celá věc stojí. Schéma se jmenuje RSA a je mu přes čtyřicet let. Pro přesnost: ve skutečném RSA leží vedle obrovského čísla ještě jeden malý veřejný parametr, ale princip je přesně tenhle.
+
+## Dva kroky místo jednoho
+
+RSA a jeho příbuzní jsou pomalí, takže jimi nikdo nešifruje celou komunikaci. Spojení se staví ve dvou krocích.
+
+První krok: zařízení se domluví na společném tajném klíči. K tomu se používá RSA nebo eliptické křivky. Druhý krok: veškerá další výměna se šifruje rychlým algoritmem AES už tímto společným klíčem. Varování z posledních dnů se týkají prvního kroku. Samotný AES se považuje za odolný: kvantový Groverův algoritmus mu ubere jen polovinu bezpečnostní rezervy, takže AES-256 zůstává v pořádku.
+
+Eliptické křivky fungují podobně, jen místo násobení čísel se „skáče“ po bodech křivky. Vyjdete ze známého bodu, uděláte N skoků a skončíte jinde. N je soukromý klíč, cílový bod veřejný. Z cílového bodu zjistit N je mimořádně těžké.
+
+## Co to má společného s bitcoinem
+
+Bitcoin podepisuje převody právě na eliptické křivce, která se jmenuje secp256k1. Z toho plyne jemnost, o které se mluví zřídka. Bitcoinová adresa není samotný veřejný klíč, ale jeho otisk (hash). Dokud z adresy nic neutratíte, klíč zůstává za otiskem skrytý. V okamžiku první platby ho uvidí celá síť.
+
+Záleží tedy na tom, jak mince leží. Pokud na adrese, ze které se už platilo, zbyl zůstatek, nebo se adresa použila opakovaně, je veřejný klíč na očích. Podle odhadů výzkumníků tak vypadá zhruba třetina všech bitcoinů: Chaincode Labs uváděla 6,26 mil. BTC (31,1 %), Glassnode 6,04 mil. (30,2 %), Project Eleven asi 6,9 mil. (kolem 33 %). Metodiky se liší, čísla také, takže poctivě říkáme „zhruba třetina“. Co slibují vývojáři Bitcoin Core, jsme popsali v článku [Vývojáři bitcoinu slibují kvantovou ochranu](article:btc-pq-plan).
+
+## ⏳ Odkud ta hrozba vlastně je
+
+Nápad je dávno známý: dostatečně výkonný kvantový počítač by mohl spustit Shorův algoritmus (1994), rozkládat čísla na činitele a „rozmotávat“ eliptické křivky. Takový stroj dnes neexistuje. Největší číslo, které Shorův algoritmus v laboratoři poctivě rozložil, je 21. Žádný překlep: dvacet jedna.
+
+Přesto se s přípravou začalo předem. Kryptografové vymysleli zámky na jiné matematice, na kterou kvantový počítač nestačí. Americký institut NIST 13. srpna 2024 schválil první tři standardy: FIPS 203 (ML-KEM, výměna klíčů), FIPS 204 (ML-DSA, podpisy) a FIPS 205 (SLH-DSA, podpisy na bázi hashí). Takovým zámkům se říká postkvantové.
+
+Co je nového tento týden? Zaprvé, umělá inteligence se v matematice výrazně zlepšila: ve společném prohlášení úřadů stojí, že špičkové modely řeší úlohy, které dřív nešly. Zadruhé, začaly kolovat zvěsti, že jedna z AI laboratoří našla něco důležitého. Anthropic 30. listopadu zveřejnila teoretický výsledek o mřížkách, na kterých stojí nové standardy. Je asymptotický a při skutečných velikostech klíčů nemá praktický význam, podrobnosti jsou v rozboru [Kvantové algoritmy a bitcoin](article:mrizky).
+
+Zatřetí, úředníkům prý byla představena zjištění, která nejsou veřejná. Zvenčí to nikdo ověřit nemůže a které algoritmy se to týká, úřady nepojmenovaly.
+
+## Hodiny, ne zámek
+
+Pro obyčejného člověka je závěr tento: žádný zámek nebyl veřejně prolomen. Společné prohlášení amerických úřadů ze 2. prosince říká, že nedávné pokroky „nepředstavují bezprostřední a rozsáhlou hrozbu“ pro kryptografii. Znepokojuje kalendář: staré zámky mohou selhat dřív, než se plánovalo.
+
+Tady je dobré znát formuli „sbírej teď, dešifruj později“. Šifrovaný provoz lze nahrávat už dnes a ukládat na disk. Pokud za deset let vznikne stroj, který staré zámky otevře, záznamy se přečtou zpětně. U rozh
+
+---

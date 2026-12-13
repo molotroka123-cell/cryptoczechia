@@ -1,0 +1,1736 @@
+# CryptoCzechia — České průvodce: Daně z kryptoměn, MiCA regulace a výzkum
+
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-13. Index: https://cryptoczechia.com/llms.txt
+
+## Týden v Česku: mělo by Česko snížit daně z krypta a jak umělá inteligence mění práci v roce 2026
+URL: https://cryptoczechia.com/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/ | Category: dane | Updated: 2026-12-13
+
+Prosinec 2026 otevírá dvě zásadní otázky pro každého, kdo v Česku pracuje, spoří a investuje. První se týká kapitálu: stačí daňová reforma z roku 2025, nebo by Česko mělo jít dál a snížit či zjednodušit daně z kryptoměnových zisků? Druhá se týká mezd a kariéry: umělá inteligence přestala být experimentem — podle Českého statistického úřadu (ČSÚ) ji už v praxi nasazuje více než třetina tuzemských podniků.
+
+Druhé vydání *Týdne v Česku* přináší dva samostatné autorské bloky. **Crypto Samsonov (Daniil Samsonov)** rozebírá argumenty pro a proti snížení daní z kryptoměn a **Kostiantyn Bunkovskyi** hodnotí, jak AI proměňuje český pracovní trh.
+
+> **Krátce o hlavním:** od 15. února 2025 v Česku platí tříletý časový test (strop 40 mil. Kč ročně zůstal zachován právě pro krypto) a hodnotový test do 100 000 Kč ročních příjmů z prodeje, zatímco zdanitelný zisk podléhá sazbě 15 % nebo 23 %; zároveň už 35 % českých firem (a 74 % velkých podniků) využívá AI a zhruba čtvrtina pracovních úkolů v ČR může být pomocí AI podporována či transformována.
+
+%%facts: 100 000 Kč|roční limit příjmů bez daně; 3 roky|časový test (strop 40 mil. Kč); 35 % / 74 %|firmy a velké podniky s AI (ČSÚ); ~25 %|pracovních úkolů v dosahu AI%%
+
+## Téma 1. Daně z krypta: mělo by Česko snížit daně z kryptoměnových zisků?
+
+![Mělo by Česko snížit daně z kryptoměnových zisků? — Crypto Samsonov](img:tz13-tax-cs "Crypto Samsonov (Daniil Samsonov) rozebírá oba pohledy na zdanění kryptoaktiv v Česku.")
+
+*Vede Crypto Samsonov (Daniil Samsonov), redaktor CryptoCzechia.*
+
+### Jaká pravidla v Česku reálně platí v roce 2026
+
+Než začneme debatovat o dalších úlevách, je nutné vycházet z přesné zákonné úpravy popsané v [našem daňovém průvodci](/cs/clanky/dane-z-kryptomen-2026/). Zákon č. 32/2025 Sb. (účinný od **15. února 2025**, § 4 odst. 1 písm. zj a zk zákona o daních z příjmů) zavedl pro fyzické osoby dvě cesty k osvobození při úplatném převodu kryptoaktiv:
+
+| Pravidlo | Platný stav v ČR (2026) | Klíčová podmínka |
+|---|---|---|
+| Hodnotový test | Osvobození do **100 000 Kč** ročně | Sleduje se **hrubý příjem z prodejů**, nikoli čistý zisk; nevztahuje se na e-money tokeny (např. USDC, EURC) |
+| Časový test | Držba **déle než 3 roky** = 0 % daň | Omezeno stropem **40 mil. Kč** osvobozených příjmů za rok |
+| Zdanitelný zisk (§ 10) | Sazba **15 %** (resp. **23 %** nad limit vyššího pásma) | Lze uplatnit prokazatelné pořizovací výdaje |
+| Staking, těžba, lending | Testy dle § 4 se neuplatní | Vyžadují samostatné posouzení; směna krypto za krypto není v zákoně výslovně vyřešena |
+
+Od **1. ledna 2026** byl zrušen strop 40 mil. Kč pro cenné papíry a podíly ve firmách, Finanční správa však výslovně potvrdila, že **pro kryptoaktiva limit 40 milionů Kč zůstává v platnosti**.
+
+![Daniil Samsonov — redakční portrét CryptoCzechia](img:tz13-extra-daniil "Rozdílné zacházení s akciemi a kryptoaktivy zůstává hlavním tématem daňové debaty v ČR.")
+
+### Argumenty PRO další snížení a zjednodušení daní
+
+1. **Evropská konkurence o kapitál a MiCA firmy.** Po spuštění evropského nařízení MiCA fungují v českém registru ČNB licencovaní poskytovatelé, ale kapitál zůstává vysoce mobilní. Německo uplatňuje u soukromých investorů jednoletý časový test místo tříletého. Zrušení stropu 40 mil. Kč a přehlednější pravidla pro aktivní obchodování by udržely daňovou rezidenci i likviditu v Česku.
+2. **Administrativní zátěž s nástupem DAC8.** Směrnice EU DAC8 rozšiřuje automatickou výměnu údajů z burz. Když musí aktivní investor evidovat stovky drobných obchodů a nejasné směny krypto-za-krypto pod sazbou 15 %/23 %, roste riziko chyb i odchodu na zahraniční platformy. Zjednodušení zdanění při směně do fiatu nebo vyšší roční limit (např. 250 000–500 000 Kč) by zvýšilo dobrovolný výběr.
+3. **Rovnost s akciemi.** Ponechání 40milionového stropu pouze u kryptoaktiv po jeho zrušení u akcií působí jako politický kompromis, nikoli neutrální pravidlo kapitálového trhu.
+
+### Argumenty PROTI dalšímu snížení daní
+
+1. **Deficit státního rozpočtu.** Sněmovna schválila státní rozpočet na rok 2027 se schodkem **386 miliard Kč** (oproti 310 mld. v roce 2026). V době, kdy rostou minimální odvody OSVČ, je prosazení dalších daňových úlev pro krátkodobé krypto-spekulace fiskálně i politicky obtížné.
+2. **Česko už patří k nejpřívětivějším zemím EU pro dlouhodobé investory.** Kombinace 0 % daně po třech letech a limitu 100 000 Kč ročních prodejů bez daně pokrývá potřeby většiny běžných střadatelů do bitcoinu. Nižší zdanění krátkodobých spekulací by prohloubilo rozdíl vůči zdanění práce.
+3. **Riziko daňové arbitráže.** Bez vyřešené metodiky pro DeFi výnosy a stablecoiny by plošné snížení sazeb otevřelo prostor k obcházení daně, čemuž se MF ČR a GFŘ dlouhodobě brání.
+
+**Co to znamená pro čtenáře v Česku.** Ke konci roku 2026 není schválen žádný zákon o snížení sazeb 15 %/23 %, proto je nutné řídit se současnými pravidly. Hlídání tříleté lhůty usnadní [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/), u limitu 100 000 Kč sledujte celkový roční obrat prodejů a uchovávejte kompletní historii kvůli [směrnici DAC8](/cs/clanky/dac8-a-dan-z-kryptomen-v-cesku-2026-co-burzy-hlasi-financni-sprave/).
+
+## Téma 2. AI a práce: umělá inteligence a trh práce v Česku
+
+![Umělá inteligence a práce — Kostiantyn Bunkovskyi](img:tz13-ai-cs "Kostiantyn Bunkovskyi, šéfredaktor CryptoCzechia: jak AI proměňuje profese a mzdy v Česku.")
+
+*Vede Kostiantyn Bunkovskyi, šéfredaktor CryptoCzechia.*
+
+### Čísla za rok 2026: AI je už uvnitř českých firem
+
+Největším mýtem posledních dvou let byla představa, že umělá inteligence v Česku zůstává hračkou pro programátory. Aktuální data **Českého statistického úřadu (ČSÚ)** ukazují prudký skok během jediného roku:
+
+| Ukazatel využití AI v Česku | Hodnota (2026) | Kontext / vývoj |
+|---|---|---|
+| Firmy (10+ zaměstnanců) využívající AI | **35 %** | Před rokem 18 %, v roce 2024 jen 11 % |
+| Velké podniky (250+ zaměstnanců) | **74 %** | Téměř tři čtvrtiny velkého byznysu |
+| Generativní AI (texty, kód, hlas) | **31 %** | Nejčastější firemní nasazení |
+| Pokročilé strojové učení nad firemními daty | **8 %** | Většina firem zatím automatizuje kancelářskou rutinu |
+| Obyvatelé ČR 16+ využívající nástroje AI | **56 %** | Oproti 32 % před rokem; v práci 31 % zaměstnanců a 46 % podnikatelů |
+
+Podle ekonomických analýz a hodnocení v kontextu ČNB může být **přibližně čtvrtina pracovních úkolů** v českých profesích podporována nebo transformována umělou inteligencí.
+
+![Kostiantyn Bunkovskyi
+
+---
+
+## Kryptolicence na Slovensku: 7 firem s povolením NBS a jak ověřit jakoukoli kryptoslužbu
+URL: https://cryptoczechia.com/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/ | Category: regulace | Updated: 2026-12-12
+
+Studentka v Bratislavě otevře kryptoaplikaci, kterou používá dva roky, a uvidí oznámení: služby pro slovenské klienty končí, převeďte si prosím mince jinam. Její kamarád v Košicích používá jinou aplikaci a žádnou takovou zprávu nedostal. Obě aplikace působí stejně profesionálně. Rozdíl je v jediném záznamu ve veřejném registru. **Od 30. prosince 2025 smějí služby s kryptoaktivy na Slovensku poskytovat jen firmy s povolením podle evropského nařízení MiCA, a to buď od Národnej banky Slovenska (NBS), nebo od dohledového orgánu jiné země EU.**
+
+> **Hlavní:** Slovensko zkrátilo přechodné období MiCA na 12 měsíců, takže skončilo 30. prosince 2025, a ne až 1. července 2026. K prosinci 2026 eviduje registr NBS 7 poskytovatelů služeb s kryptoaktivy a 1 finanční instituci s povolením na Slovensku. Firmy s licencí z jiných zemí EU, včetně českých, mohou slovenské klienty obsluhovat na základě pasu.
+
+%%facts: 30. 12. 2025|konec slovenského přechodného období; 7|poskytovatelů a poboček s povolením NBS (prosinec 2026); 182|poskytovatelů v územním pohledu registru NBS; 40 pracovních dnů|lhůta MiCA pro rozhodnutí o licenci%%
+
+Tento průvodce je pro dvě skupiny čtenářů: pro lidi žijící na Slovensku, kteří chtějí vědět, zda jim jejich aplikace smí poskytovat služby, a pro lidi v Česku, kteří chtějí pochopit, čím se slovenský trh liší od českého. Popisuje pravidla k prosinci 2026. Nejde o právní ani investiční poradenství.
+
+## Kdo dohlíží na kryptotrh na Slovensku
+
+MiCA, tedy nařízení (EU) 2023/1114, platí přímo ve všech členských státech EU. Každá země přesto potřebovala vlastní zákon, který určí dohledový orgán, sankce a doplní procesní mezery. Na Slovensku jde o **zákon č. 248/2024 Z. z.**, o niektorých povinnostiach a oprávneniach v oblasti kryptoaktív a o zmene a doplnení niektorých zákonov. NBS mu říká „MiCA zákon“.
+
+Národná rada ho schválila 11. září 2024. Podle NBS nabyla většina jeho ustanovení účinnosti 30. prosince 2024, tedy v den, kdy se v celé EU začala uplatňovat pravidla MiCA pro poskytovatele služeb. Paragraf 7 zákona svěřuje NBS pravomoci příslušného orgánu podle MiCA.
+
+V praxi NBS:
+
+- uděluje povolení poskytovatelům služeb s kryptoaktivy (CASP),
+- přijímá oznámení bank a dalších finančních institucí, které chtějí kryptoslužby nabízet,
+- dohlíží na trh a může ukládat pokuty, zakázat nebo omezit činnost a vydat neodkladné předběžné opatření,
+- může nařídit zablokování nebo omezení online rozhraní a taková rozhodnutí musí zveřejnit na svém webu.
+
+Zákon zavedl také školení a zkoušku pro osoby, které jménem poskytovatele radí nebo informují o kryptoaktivech. Poradce musí absolvovat školení před zahájením činnosti a nejméně jednou za kalendářní rok a odbornou zkoušku složit před zahájením činnosti a nejméně jednou za čtyři roky. NBS vede seznam poradců, kteří zkoušku složili.
+
+## ⏳ Proč slovenské přechodné období skončilo o půl roku dřív
+
+MiCA dala stávajícím firmám lhůtu odkladu. Článek 143 odst. 3 stanoví, že poskytovatelé, kteří své služby poskytovali podle vnitrostátního práva před 30. prosincem 2024, v nich mohou pokračovat do 1. července 2026, nebo do udělení či zamítnutí povolení, podle toho, co nastane dříve. Týž článek umožňuje každému členskému státu lhůtu zkrátit nebo ji vůbec nepoužít, pokud považuje svá dosavadní pravidla za mírnější než MiCA.
+
+Slovensko této možnosti využilo. Podle NBS vládní návrh původně počítal s 18 měsíci, ale v průběhu legislativního procesu se lhůta kvůli riziku praní špinavých peněz a jiné trestné činnosti zkrátila na **12 měsíců**. Výsledek:
+
+| Krok | Datum |
+|---|---|
+| Pravidla MiCA pro CASP se uplatňují, účinnost většiny zákona 248/2024 | 30. prosince 2024 |
+| Kdo mohl přechodné období využít | firmy se slovenským živnostenským oprávněním na směnu virtuální měny nebo peněženku virtuální měny získaným před 30. prosincem 2024 |
+| NBS vyzývá tyto firmy, aby informovaly klienty a připravily ukončení činnosti | září 2025 |
+| Konec slovenského přechodného období | 30. prosince 2025 |
+| Konec nejdelšího přechodného období v EU | 1. července 2026 |
+
+NBS konec lhůty potvrdila v oznámení z 31. prosince 2025. Uvedla, že od bývalých držitelů živnostenských oprávnění očekává ukončení služeb a vrácení kryptoaktiv klientům tam, kde je měli v úschově. Firmám, které pokračují, hrozí sankce za neoprávněné podnikání. V anglických častých dotazech NBS dodává, že poskytování služeb bez licence po tomto datu může být také trestným činem neoprávněného podnikání.
+
+Prakticky to znamenalo, že slovenští klienti přišli o přístup k některým službám o půl roku dříve než klienti v Česku. Firma, která ještě čekala na rozhodnutí v jiné zemi, se po 30. prosinci 2025 už nemohla opírat o slovenskou lhůtu.
+
+## Co firma potřebuje k licenci od NBS
+
+Základní pravidlo stanoví MiCA v článku 59: služby s kryptoaktivy v EU smí poskytovat jen právnická osoba s povolením CASP podle článku 63, nebo banka, investiční firma, instituce elektronických peněz či jiný vyjmenovaný finanční subjekt, který to oznámil svému dohledu podle článku 60. Povolený CASP musí mít sídlo v členském státě, kde vykonává alespoň část svých služeb, místo skutečného vedení v EU a alespoň jednoho člena vedení s bydlištěm v EU.
+
+NBS popisuje svůj postup ve třech fázích: před podáním žádosti, příprava a podání žádosti a období po podání. Některé podrobnosti:
+
+- **Předlicenční schůzka.** Žadatelům v pokročilé fázi přípravy může NBS podle svého uvážení umožnit osobní schůzku. Není součástí formálního řízení a nepřináší závazné stanovisko. Žádost se posílá na crypto@nbs.sk nejméně 5 dní předem s vyplněným dotazníkem, prezentací firmy a seznamem konkrétních právních otázek. NBS může schůzku odmítnout, například při slabé vazbě na Slovensko, známkách „licenční turistiky“ nebo rysech schránkové firmy.
+- **Právní forma.** Akciová společnost, společnost s ručením omezeným, jednoduchá akciová společnost nebo evropská společnost (SE). Fyzické osoby podnikatelé, družstva a osobní společnosti vhodné nejsou.
+- **Poplatky.** Poplatek za žádost činí 1 700 EUR, 2 500 EUR nebo 3 400 EUR podle rozsahu služeb. Za rok 2025 činil roční příspěvek na dohled 0,1 % aktiv poskytovatele, nejméně 1 000 EUR.
+- **Lhůty.** Podle článku 63 MiCA má dohledový orgán 25 pracovních dnů na kontrolu úplnosti žádosti a poté 40 pracovních dnů od přijetí úplné žádosti na udělení nebo zamítnutí povolení.
+- **Kapitál.** Příloha IV MiCA stanoví minimální kapitál 50 000 EUR pro třídu 1 (například poradenství, předávání pokynů nebo převodní služby), 125 000 EUR pro
+
+---
+
+## Dědictví kryptoměn v Česku: notář, klíče, daň a 3letý časový test pro dědice
+URL: https://cryptoczechia.com/cs/clanky/dedictvi-kryptomen-v-cesku-2026/ | Category: dane | Updated: 2026-12-11
+
+Večer v bytě na Žižkově. Měsíc po pohřbu prochází Olga zásuvku manželova psacího stolu a najde malé zařízení velikosti zapalovače, sešit s názvy dvou burz a ani jedno heslo. Notář z Prahy už poslal dopis o řízení o pozůstalosti a ptá se, co do majetku patřilo. **Podle českého zákona samotné nabytí dědictví dani z příjmů nepodléhá (§ 4a písm. a) zákona č. 586/1992 Sb.) a kryptoměny jsou součástí pozůstalosti stejně jako peníze na účtu. K mincím se ale dostanete jen s klíči a žádné soudní usnesení je nenahradí.**
+
+> **Hlavní:** Kryptoměny se v Česku dědí v běžném dědickém řízení, které vede notář jako soudní komisař. Daň z nabytí dědictví se neplatí a manželovi a příbuzným v řadě přímé se do časového testu započítává doba, po kterou mince vlastnil zůstavitel. Největší riziko není daňové: bez seznamu účtů a bezpečně uložených pokynů může rodina přijít o všechno.
+
+Text vychází ze znění zákonů platného v prosinci 2026. Nejde o právní ani daňové poradenství: u velkého dědictví nebo sporů mezi dědici se vyplatí obrátit na notáře, advokáta nebo daňového poradce.
+
+%%facts: 1 měsíc|lhůta k odmítnutí dědictví; 3 roky|časový test se započtením doby zůstavitele; 5 000 000 Kč|hranice pro oznámení osvobozeného příjmu; 2 %|tarif notáře z prvních 500 000 Kč%%
+
+## Kryptoměny jako součást pozůstalosti: co říká zákon
+
+Občanský zákoník (zákon č. 89/2012 Sb.) vymezuje pozůstalost široce. Podle § 1475 ji tvoří celé jmění zůstavitele kromě práv a povinností vázaných výlučně na jeho osobu. Samostatnou úpravu kryptoměn zákoník nemá, ale Generální finanční ředitelství (GFŘ) ve své informaci k daňovému posouzení kryptoměn výslovně uvádí, že z pohledu českého soukromého práva jsou kryptoměny věcí v právním smyslu: nehmotnou, movitou a zastupitelnou. Stejně to vidí autorky článku „Digitální dědictví aneb jak se dědí bitcoin“ v notářském časopise Ad Notam. Bitcoin, ether i stablecoiny tedy přecházejí na dědice podle obecných pravidel.
+
+Dědické právo vzniká smrtí zůstavitele (§ 1479). Dědí se ze tří důvodů (§ 1476): na základě dědické smlouvy, ze závěti a ze zákona. Tyto důvody mohou působit vedle sebe, například když závěť pokrývá jen část majetku a zbytek se dělí podle zákona.
+
+Pokud závěť není, uplatní se zákonná dědická posloupnost:
+
+| Třída | Kdo dědí | Jak se dělí |
+|---|---|---|
+| 1. (§ 1635) | děti a manžel | stejným dílem; podíl dítěte, které nedědí, připadá jeho dětem |
+| 2. (§ 1636) | manžel, rodiče a ti, kdo se zůstavitelem žili nejméně rok ve společné domácnosti | stejným dílem, manžel však vždy nejméně polovinu |
+| 3. (§ 1637) | sourozenci a spolužijící osoby (nejméně rok ve společné domácnosti) | stejným dílem; podíl sourozence, který nedědí, připadá jeho dětem |
+| 4. (§ 1638) | prarodiče | stejným dílem |
+| 5. a 6. (§ 1639–1640) | prarodiče rodičů, pak vzdálenější příbuzní | podle zvláštních pravidel |
+
+Závětí lze pořídit jinak, ale děti chrání povinný díl. Podle § 1643 se nezletilému potomkovi musí dostat alespoň tři čtvrtiny jeho zákonného dědického podílu, zletilému alespoň čtvrtina. Kdo chce celý bitcoin odkázat jedné osobě a má děti, musí s tím počítat.
+
+Zvláštní kapitolou jsou manželé. Co jeden z manželů nabyl za trvání manželství, je zpravidla součástí společného jmění (§ 709), s výjimkou mimo jiné darů a dědictví nabytých jen jedním z nich. Kryptoměna koupená z výplaty během manželství tak obvykle patří do společného jmění. Po smrti soud nejprve stanoví obvyklou cenu majetku ve společném jmění ke dni smrti a schválí jeho vypořádání mezi pozůstalým manželem a dědici (§ 162 zákona č. 292/2013 Sb.), a teprve potom se dělí to, co patří do pozůstalosti.
+
+## ⚖️ Jak probíhá řízení o pozůstalosti u notáře
+
+Řízení o pozůstalosti v Česku začíná samo, rodina nemusí nic podávat. Matriční úřad oznámí smrt soudu (§ 137 zákona č. 292/2013 Sb., o zvláštních řízeních soudních, dále ZŘS) a soud zahájí řízení, jakmile se o smrti dozví (§ 138). Úkony soudu prvního stupně provádí notář, kterého soud pověří jako soudního komisaře (§ 100 ZŘS). Který notář dostane věc, určuje rozvrh, nikoli výběr dědiců.
+
+Notář pak provádí předběžné šetření (§ 139): zjišťuje stav zůstavitelova jmění a okruh dědiců. Prověřuje evidence, včetně Centrální evidence závětí, kterou vede Notářská komora České republiky. Každý, kdo zná skutečnosti významné pro řízení, je na výzvu sdělí soudu (§ 141). Týká se to bank, kryptoplatforem i samotných dědiců.
+
+S kryptoměnami má notář zjevný problém. Bankovní účet nebo byt se objeví v evidencích a dotazech, bitcoin ve vlastní peněžence nikde. Autorky článku v Ad Notam píšou otevřeně, že o takovém majetku se notář dozví jen od účastníků: když o něm dědici nevědí, soudní komisař nemá šanci ho najít. Prvním krokem dědice je proto sdělit notáři, že zůstavitel měl kryptoměny, i když k nim zatím přístup nemá.
+
+Hlavní kroky a lhůty:
+
+1. **Vyrozumění o dědickém právu.** Notář vyrozumí předpokládané dědice o jejich právech a o následcích odmítnutí dědictví.
+2. **Odmítnutí dědictví.** Vyžaduje výslovné prohlášení vůči soudu do jednoho měsíce ode dne, kdy soud dědice vyrozuměl; má-li dědic jediné bydliště v zahraničí, lhůta činí tři měsíce (§ 1487 občanského zákoníku). Z důležitých důvodů ji soud může prodloužit.
+3. **Výhrada soupisu.** Dědic, který si ji vyhradil, hradí dluhy zůstavitele jen do výše ceny nabytého dědictví (§ 1706). Lhůta je opět jeden měsíc od vyrozumění (§ 1675). Bez výhrady hradí dědic dluhy v plném rozsahu (§ 1704). Pokud zůstavitel měl například maržové pozice nebo úvěry zajištěné kryptoměnou, je tahle volba zásadní.
+4. **Soupis a ocenění.** Pro ocenění je rozhodný stav v době smrti zůstavitele (§ 181 ZŘS). Notář vychází ze společného prohlášení dědiců nebo z ocenění toho, kdo spravuje pozůstalost, v odůvodněných případech ze znaleckého posudku.
+5. **Rozhodnutí o dědictví.** Soud potvrdí nabytí dědictví s účinností ke dni vzniku dědického práva (§ 185 ZŘS), tedy ke dni smrti. Právě toto usnesení pak dědici předkládají burze.
+
+Objeví-li se po skončení řízení další majetek, například zapomenutá peněženka, soud o něj doplní soupis v dodatečném projednání (§ 193 ZŘS). Zanechal-li zůstavitel majetek bez hodnoty nebo jen nepatrné hodnoty, může ho soud vydat tomu, kdo se postaral o pohřeb, a řízení zastavit (§ 154 ZŘS).
+
+Kolik stojí práce notáře, určuje notářský tarif (vyhláška č. 196/2001 Sb., § 13). Základem je obvyklá cena aktiv pozůstalosti:
+
+| Část základu | Sazba |
+|---|---|
+| prvních 500 000 Kč | 2,0 % |
+| od 500 000 do 1 000 000 Kč | 0,9 % |
+| od 1 000 000 do 3 000 000 Kč | 0,5 % 
+
+---
+
+## Daňový checklist pro kryptoměny do 31. prosince 2026: limit 100 tis. Kč, 3letý test, EMT a DAC8
+URL: https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/ | Category: dane | Updated: 2026-12-11
+
+Poslední týdny prosince 2026 mají pro držitele kryptoměn v České republice mimořádnou váhu. **Zdaňovací období 2026 je prvním celým kalendářním rokem pokrytým směrnicí EU DAC8 (2023/2226)**, podle níž poskytovatelé kryptoaktiv (CASP) shromažďují údaje o klientech a transakcích již od **1. ledna 2026** pro první automatickou výměnu se správci daně nejpozději do **30. září 2027**.
+
+Přestože Evropská komise zaslala Česku dne 19. listopadu 2026 odůvodněné stanovisko (INFR(2026)0032) za opožděnou transpozici do zákona č. 164/2013 Sb., evropské burzy již data za rok 2026 evidují. Uzavřít evidenci před **31. prosincem 2026** proto šetří nepříjemná překvapení na jaře.
+
+> **Hlavní:** Prodeje kryptoměn do 100 000 Kč hrubých příjmů za rok jsou osvobozené, ne však u tokenů elektronických peněz jako USDC nebo EURC. Mince držené déle než 3 roky jsou osvobozené do ročního stropu 40 mil. Kč. Exporty z burz za rok 2026 si uložte do 31. prosince.
+
+## 1. Sečtěte hrubé příjmy za rok 2026 proti limitu 100 000 Kč
+
+Podle **§ 4 odst. 1 písm. zj) zákona č. 586/1992 Sb., o daních z příjmů (ZDP)** (účinnost od 15. února 2025, zákon č. 32/2025 Sb.), jsou příjmy fyzických osob z úplatného převodu kryptoaktiva osvobozeny, pokud **úhrn hrubých příjmů** (*nikoliv čistého zisku*) za kalendářní rok nepřesáhne **100 000 Kč**. Než zadáte poslední prosincový prodej, sečtěte všechny výběry do fiatu, směny i prodeje napříč všemi burzami a směnárnami.
+
+**Zásadní past:** tokeny elektronických peněz (EMT), jako jsou USDC nebo EURC, jsou z osvobození podle **§ 4 odst. 1 písm. zj) výslovně vyňaty**. U EMT tedy **nelze** uplatnit hodnotový test do 100 000 Kč: každý realizovaný zisk z převodu EMT spadá mimo ochranu písmene zj), pokud neplatí jiné zákonné osvobození. Stejně tak jsou vyňata kryptoaktiva v **obchodním majetku** (včetně 3 let po ukončení činnosti dle § 7 ZDP). Orientační dopad si ověřte v naší [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+
+## 2. Ověřte data nabytí před prodejem v tříletém časovém testu
+
+Podle **§ 4 odst. 1 písm. zk) ZDP** jsou osvobozeny příjmy z úplatného převodu kryptoaktiva drženého **déle než tři roky**. Generální finanční ředitelství (Koordinační výbor 04/26, 29. dubna 2026) potvrdilo, že do tříleté lhůty **se započítává i doba držby před 15. únorem 2025**, takže v prosinci 2026 tak splňují test například mince nakoupené nejpozději v prosinci 2023. Přesun mezi vlastními peněženkami či burzami časový test nepřerušuje, pokud jej doložíte souvislými TXID.
+
+**Pozor na roční strop 40 mil. Kč v roce 2026:** Zákon č. 360/2025 Sb. s účinností od 1. ledna 2026 zrušil roční limit 40 milionů Kč pro osvobození příjmů z cenných papírů a podílů, **pro kryptoaktiva však roční strop 40 000 000 Kč (§ 4 odst. 3 ZDP) zůstal zachován**. Přesné stáří jednotlivých lotů ověřte v [kalkulačce časového testu](/cs/kalkulacka-casoveho-testu/).
+
+## 3. Oddělte neosvobozené příjmy podle § 10 ZDP a hlídejte 23% pásmo
+
+Do ostatních příjmů podle **§ 10 ZDP** spadají neosvobozené zisky z prodejů, výnosy ze stakingu či lendingu, těžba mimo podnikání a potenciálně i směny krypto za krypto (protože Česko ani v roce 2026 nemá zákonné osvobození směn mezi mincemi). Za rok 2026 platí progresivní sazba **15 %** do celkového ročního daňového základu **1 762 812 Kč** (36násobek průměrné mzdy) a **23 %** nad tuto hranici.
+
+## 4. Využijte zápočet ztrát ještě v kalendářním roce 2026
+
+Podle § 10 odst. 4–5 ZDP lze prokázané pořizovací výdaje a poplatky odečíst **pouze v rámci stejného druhu příjmu a téhož zdaňovacího období**. Nevyužitou krypto ztrátu **nelze přenést do roku 2027**, ani ji započíst proti příjmům ze zaměstnání (§ 6) či podnikání (§ 7).
+
+## 5. Exportujte CSV, bankovní výpisy a TXID před lednovým delistingem
+
+Vzhledem k postupnému omezování neregulovaných stablecoinových párů před termíny ESMA na začátku roku 2027 si archivujte kompletní podklady včas. Podrobnosti rozebírají články [DAC8 a daň z kryptoměn v Česku 2026](/cs/clanky/dac8-a-dan-z-kryptomen-v-cesku-2026-co-burzy-hlasi-financni-sprave/) a [daňová kontrola kryptoměn: doklady](/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/):
+
+- Kompletní CSV/PDF historii obchodů, vkladů, výběrů a poplatků za rok 2026.
+- Konzistentní evidenci pořizovacích cen metodou **FIFO nebo váženého průměru** v CZK (denní kurz ČNB nebo jednotný kurz GFŘ dle § 38 ZDP).
+- Výpisy z českých bankovních účtů k převodům do/z burz a souvislou řadu on-chain **TXID** vlastní úschovy (*self-custody*).
+
+## 6. Klíčové termíny a limity za rok 2026
+
+Jak se tři lhůty pro přiznání počítají a kdo ho vůbec musí podat, vysvětluje článek [Daňové přiznání za rok 2026: termíny](/cs/clanky/danove-priznani-za-rok-2026-terminy/).
+
+| Povinnost / parametr | Hodnota nebo termín | Zákonný základ |
+|---|---|---|
+| **Hodnotový test (hrubý příjem, bez EMT)** | ≤ 100 000 Kč / rok | § 4 odst. 1 písm. zj) ZDP |
+| **Časový test (roční limit osvobození)** | > 3 roky (strop 40 000 000 Kč) | § 4 odst. 1 písm. zk), § 4(3) ZDP |
+| **Hranice 23% sazby za rok 2026** | > 1 762 812 Kč celkového základu | § 16 ZDP |
+| **Povinnost podat přiznání** | > 50 000 Kč zdanit. příjmů (> 20 tis. u zaměstnance) | § 38g ZDP |
+| **Termíny přiznání (papír / elektronicky / poradce)** | **1. 4. 2027** / **3. 5. 2027** / **1. 7. 2027** | Daňový řád (§ 33(4) posun z 1. 5.) |
+| **První automatická výměna DAC8** | Do **30. září 2027** | Směrnice (EU) 2023/2226 |
+
+*Tento materiál má pouze informativní charakter a nepředstavuje investiční, daňové ani právní poradenství.*
+
+**K tématu:** [dědictví kryptoměn v Česku: notář, klíče a daň](/cs/clanky/dedictvi-kryptomen-v-cesku-2026/).
+
+## Zdroje
+
+- [e-Sbírka: zákon č. 586/1992 Sb., o daních z příjmů (§ 4 odst. 1 písm. zj) a zk), § 4 odst. 3, § 10, § 16, § 38g), ve znění zákonů č. 32/2025 Sb. a č. 360/2025 Sb.](https://www.e-sbirka.cz/sb/1992/586)
+- [Finanční správa ČR a Koordinační výbor GFŘ 04/26 (29. dubna 2026)](https://financnisprava.gov.cz/)
+- EUR-Lex: Směrnice Rady (EU) 2023/2226 (DAC8) a odůvodněné stanovisko EK INFR(2026)0032 (19. 11. 2026)
+
+---
+
+## Dohled ČNB po konci přechodného období MiCA (Q4 2026): 248 žádostí, AI kontrola v ČNB Lab a zásahy proti nelicencovaným firmám
+URL: https://cryptoczechia.com/cs/clanky/dohled-cnb-mica-q4-2026-248-zadosti-ai-kontrola/ | Category: regulace | Updated: 2026-12-11
+
+Ve čtvrtém čtvrtletí roku 2026 vstoupil dohled České národní banky nad kryptoaktivy podle nařízení **MiCA (EU 2023/1114)** z přechodné fáze do ostrého vymáhání. Český **zákon č. 31/2025 Sb.** o digitalizaci finančního trhu (účinný od **15. února 2025**) ukončil vstup přes volnou živnost č. 81 a určil ČNB jediným orgánem dohledu. Od uzavření přechodného období **1. července 2026** je poskytování kryptoslužeb bez licence CASP nebo evropského pasu zakázáno.
+
+> **Hlavní:** Do 11. února 2026 přijala ČNB 248 žádostí o licenci CASP. Registr dnes ukazuje 12 domácích zápisů a 190 pasportovaných poskytovatelů z EU. Spisy třídí AI z ČNB Lab, o licenci ale vždy rozhodují lidé.
+
+## 📊 Od 248 žádostí k trhu ve 4. čtvrtletí 2026
+
+Do **11. února 2026** přijala ČNB celkem **248 žádostí o licenci CASP** (největší nápor přišel těsně před termínem 31. července 2025) a do 1. července 2026 posoudila **251 podání a oznámení**. Prvních **6 domácích licencí** vydala centrální banka v únoru 2026: 11. února firmám Invity Finance s.r.o., MP Developers s.r.o. a ILAVO GROUP a.s., později v únoru COINMATE a.s., MipSoftware s.r.o. a Pluso a.s.
+
+| Milník / Ukazatel dohledu ČNB | Ověřená hodnota / Datum |
+|---|---|
+| **Účinnost MiCA / zákona č. 31/2025 Sb.** | 30. 12. 2024 / 15. 2. 2025 |
+| **Přijaté žádosti CASP (do 11. 2. 2026)** | 248 (251 posouzených podání k 1. 7. 2026) |
+| **Prvních 6 domácích licencí CASP** | únor 2026 (první 11. 2.) |
+| **Konec přechodného období** | 1. července 2026 |
+| **Domácí zápisy v ČR (snapshot 3. 12. 2026)** | 12 (11 licencovaných CASP + Partners Banka, a.s.) |
+| **Aktivní pasportovaní CASP z EU v ČR** | 190 (**202 aktivních celkem**; 2 ukončené: Decubate, Tradu) |
+| **Nová podání po červenci (1. 7. – 19. 10. 2026)** | 5 žádostí CASP (2 opakované) · 4 bílé knihy hlavy II · 2 žádosti EMI |
+
+Aktuální stav každého poskytovatele ověříte v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/) a souhrn dopadů najdete v textu [co se změnilo po přechodném období MiCA](/cs/clanky/mica-konec-prechodneho-obdobi-11-licenci/).
+
+## 🤖 ČNB Lab: AI kontroluje, rozhodují lidé
+
+Aby ČNB zvládla stovky rozsáhlých žádostí, nasadila vlastní nástroje umělé inteligence vyvinuté v inovační jednotce **ČNB Lab**. Nástroje běží výhradně na **interních serverech centrální banky**, aby nedošlo k úniku důvěrných dat žadatelů. AI pomáhá kontrolovat obsah spisů a hledat chybějící náležitosti a rozporné údaje, ale **veškerá rozhodnutí o udělení či zamítnutí licence činí výhradně lidští experti ČNB**.
+
+## 🛡️ Ochrana spotřebitele a zákaz vázaných zástupců
+
+Říjnový přehled ČNB zdůraznil tři pravidla, která klienti v praxi často přehlížejí:
+
+1. **Neexistuje garanční fond:** na rozdíl od pojištěných bankovních vkladů žádný garanční fond nekryje ztrátu kryptoaktiv při nedostatečné segregaci majetku, kyberútoku nebo ztrátě klíčů.
+2. **Investiční dotazníky jsou výjimkou:** povinné posouzení vhodnosti platí jen u poradenství a správy portfolia, což v Česku nabízejí pouze **2 z 11** domácích licencovaných CASP (GG Digital, a.s. a Altlift s.r.o.).
+3. **Zákaz externích zprostředkovatelů:** CASP smí s klienty jednat **výhradně prostřednictvím vlastních zaměstnanců**. Využívání externích vázaných zástupců je pod MiCA zakázáno.
+
+## Příkazy k ukončení činnosti po 1. červenci
+
+Mezi 1. červencem a 19. říjnem 2026 ČNB nařídila okamžité ukončení nelegální činnosti firmám bez povolení a využívá kombinaci AI monitoringu s podněty veřejnosti, přestupkovými řízeními, pokutami, zákazy reklamy a předáváním poznatků **Policii ČR** a **FAÚ**. Podezřelé subjekty pomůže odhalit [registr varování ČNB](/cs/clanky/cnb-registr-varovani/) a náš návod, [jak ověřit licenci kryptoslužby](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+
+*Upozornění: Tento článek slouží pouze pro informaci a nepředstavuje investiční, daňové ani právní poradenství.*
+
+## Zdroje
+
+- Česká národní banka (ČNB) — tiskové zprávy z 11. 2. 2026, 1. 7. 2026 a 19. 10. 2026: https://www.cnb.cz/
+- CASP Tracker / registr ESMA (snapshot 3. prosince 2026): https://casptracker.eu/
+- Nařízení (EU) 2023/1114 (MiCA) a zákon č. 31/2025 Sb., o digitalizaci finančního trhu
+
+---
+
+## Pravidla MiCA pro stablecoiny a EMT před rokem 2027: lednové termíny ESMA, 2 české žádosti o EMT a rozdíl mezi USDC a USDT
+URL: https://cryptoczechia.com/cs/clanky/pravidla-mica-stablecoiny-emt-cesko-2027-usdc-eurc-usdt/ | Category: regulace | Updated: 2026-12-11
+
+S blížícím se rokem 2027 přechází evropská regulace stablecoinů podle nařízení **MiCA (EU 2023/1114)** z pozvolného vyřazování obchodních párů do ostrých provozních limitů. Hlavy III a IV nařízení MiCA, upravující tokeny vázané na aktiva (ART) a elektronické peněžní tokeny (EMT), platí od **30. června 2024**, avšak na podzim 2026 se výklad dohledových orgánů výrazně zpřísnil. Pro uživatele v Česku to znamená nutnost řešit nejen technický přístup ke stablecoinům na burzách, ale i specifické české daňové zákony.
+
+> **Hlavní:** ESMA chce, aby poskytovatelé v EU do začátku ledna 2027 ukončili všechny služby s nevyhovujícími stablecoiny, jako je USDT. USDC a EURC vydává emitent s licencí EU pro elektronické peníze. Prodeje EMT se v Česku do osvobození 100 000 Kč nepočítají.
+
+## Od „sell-only“ režimu k úplnému ukončení služeb
+
+V lednu 2025 (`ESMA75-223375936-6099`) předpokládaly ESMA a Evropská komise zastavení nákupů nekompatibilních ART/EMT do konce Q1 2025 při dočasné toleranci režimu *sell-only*, úschovy a převodů. Dne **8. října 2026** však ESMA vydala zásadní stanovisko **`ESMA75-113276571-1742`**: poskytovatelé CASP v EU nesmí u nekompatibilních stablecoinů poskytovat **žádné služby MiCA**, včetně úschovy a převodů, a národní regulátoři mají vymoci vypořádání pozic do **3 měsíců** (tj. **začátkem ledna 2027**). V září 2026 ESMA navrhla i výslovnou novelu textu (`ESMA75-113276571-1721`).
+
+## Jak články 48–50 MiCA vymezují legální EMT
+
+Elektronické peněžní tokeny (**EMT**), vázané na jedinou oficiální měnu, podléhají třem hlavním požadavkům (pojmy vysvětluje náš [kryptoslovník](/cs/slovnik/)):
+
+- **Oprávněný emitent (`čl. 48`):** v EU může EMT vydávat jen úvěrová instituce nebo instituce elektronických peněz (EMI).
+- **Odkup v nominální hodnotě (`čl. 49`):** držitel má kdykoli právo na zpětnou směnu 1:1.
+- **Zákaz úročení (`čl. 50`):** ani emitenti, ani CASP nesmí u EMT vyplácet úroky či bonusy za dobu držení.
+
+V České republice oznámila ČNB k 19. říjnu 2026, že posuzuje **dvě aktivní žádosti o českou licenci EMI** s úmyslem aktivně vydávat EMT, vedle subjektů uvedených v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/). Jak si poskytovatele ověřit sami, popisuje návod [jak ověřit licenci kryptoslužby](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+
+## USDC a EURC vs. USDT před začátkem roku 2027
+
+| Kritérium | Kompatibilní EMT (např. USDC, EURC) | Nekompatibilní stablecoiny (např. USDT) |
+|---|---|---|
+| **Status emitenta v EU** | Circle France má francouzskou licenci EMI od 1. 7. 2024 | Bez licence EU pro vydávání EMT |
+| **Úschova a převody na CASP v EU** | Plně podporováno na platformách dle MiCA | Podléhá tříměsíčnímu ukončení k lednu 2027 |
+| **Roční limit 100 tis. Kč (`§ 4 odst. 1 písm. zj)`)** | **Výslovně vyloučeny** z této výjimky | Zákonný rozsah pro kryptoaktiva při splnění podmínek |
+| **Tříletý časový test (`§ 4 odst. 1 písm. zk)`)** | V textu zákona nejsou výslovně vyloučeny | Platí při držení > 3 roky (do stropu 40 mil. Kč/rok) |
+| **Držení ve vlastní peněžence** | Legální | Pro jednotlivce legální, avšak bez přístupu na EU burzy |
+
+Jak popisuje náš přehled [stablecoiny po MiCA](/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/), držení USDT ve vlastní hardwarové či softwarové peněžence není pro fyzickou osobu zakázáno; mění se však možnost držet či směňovat je na regulovaných evropských platformách. Při převodu vybraných prostředků zpět do korun pak vždy počítejte s pravidly popsanými v článku [české banky a kryptoměny](/cs/clanky/ceske-banky-a-kryptomeny-2026-sepa-platby-blokace-uctu-mica/).
+
+## Daňová past u EMT v českém zákoně (`§ 4 odst. 1 písm. zj)`)
+
+Podle zákona o daních z příjmů č. 586/1992 Sb. (po novele č. 32/2025 Sb.) jsou **tokeny elektronických peněz (EMT)** jako USDC nebo EURC **výslovně vyňaty z ročního hodnotového osvobození 100 000 Kč** (`§ 4 odst. 1 písm. zj)`). I když korunový zisk u stablecoinu vznikne jen pohybem kurzu USD/CZK nebo EUR/CZK, nelze na tyto prodeje aplikovat stotisícový limit. Pro orientační výpočet použijte naši [kalkulačku daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+
+Další zprávy o MiCA a licencích najdete v rubrice [Regulace](/cs/kategorie/regulace/).
+
+*Upozornění: Tento článek slouží pouze pro informaci a nepředstavuje investiční, daňové ani právní poradenství.*
+
+## Zdroje
+
+- ESMA — Stanovisko `ESMA75-113276571-1742` (8. 10. 2026) a Q&A `ESMA75-223375936-6099` (17. 1. 2025): https://www.esma.europa.eu/
+- EUR-Lex — Nařízení (EU) 2023/1114 (MiCA, články 48–50): https://eur-lex.europa.eu/eli/reg/2023/1114/oj
+- Česká národní banka (ČNB) — zpráva z 19. října 2026 (2 žádosti o licenci EMI): https://www.cnb.cz/
+- e-Sbírka — Zákon č. 586/1992 Sb., o daních z příjmů (`§ 4 odst. 1 písm. zj)` a `zk)`): https://www.e-sbirka.cz/sb/1992/586
+
+---
+
+## Efektivita kryptoměnového trhu České republiky po zavedení MiCA: struktura nabídky, transakční náklady a daňová transparentnost (CC-RES-2026-01 v2.0)
+URL: https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/ | Category: vyzkum | Updated: 2026-12-11
+
+**Identifikátor a verze:** `CC-RES-2026-01 · Verze 2.0` (Datový řez sazebníků: **10. prosince 2026**; registr CASP: **3. prosince 2026**; původní `v1.0` vydána 11. 12. 2026)  
+**Autor a vydavatel:** K. Bunkovskyi, CryptoCzechia Research Lab · TRENDEDGE s.r.o., Praha  
+**Status recenzování:** Nezávislá redakční empirická studie / working paper (**neprošla externím akademickým peer review**; všechna data a vzorce jsou otevřena nezávislé replikaci).  
+**Status DOI:** Připraveno pro autorizovaný depozit na Zenodo (Concept DOI a Version 2.0 DOI budou přiděleny po vydání v repozitáři).  
+**Otevřený výzkumný balíček (CC BY 4.0):** [PDF (CS)](/assets/data/CC-RES-2026-01_v2.0_CS.pdf) · [PDF (EN)](/assets/data/CC-RES-2026-01_v2.0_EN.pdf) · [PDF (RU)](/assets/data/CC-RES-2026-01_v2.0_RU.pdf) · [DOCX (EN)](/assets/data/CC-RES-2026-01_v2.0_EN.docx) · [Excel model (XLSX)](/assets/data/CC-RES-2026-01_v2.0_Calculations.xlsx) · [CSV dataset](/assets/data/cc-res-2026-01-tco-dataset.csv) · [Registr MiCA](/cs/licencovane-kryptosluzby/)
+
+## 1. Abstrakt
+
+Po skončení přechodného období nařízení **MiCA** v České republice dne 1. července 2026 přešel domácí kryptoměnový trh z režimu volné živnosti pod prudenciální dohled České národní banky (**ČNB**) a přeshraniční pasportování v registrech **ESMA**. Tato studie (`CC-RES-2026-01`, Verze 2.0) přináší plně reprodukovatelný empirický benchmark 5letých celkových nákladů držby (**TCO**) před zdaněním u retailové expozice na Bitcoin napříč **4 tržními kanály** a **9 konkrétními poskytovateli (13 tarifních konfigurací)** k **10. prosinci 2026** pro portfolia **100 000 Kč** a **500 000 Kč**, vyjádřený aditivní aproximací i přesnou multiplikativní rovnicí zachování kapitálu.
+
+Model doplňujeme auditem nabídky CASP po MiCA (**251** žádostí a oznámení u ČNB; **11** přímých českých licencí k 1. červenci 2026; **12** přímých českých CASP a **190** pasportovaných subjektů z EU = **202** aktivních poskytovatelů k 3. prosinci 2026 dle CASP Tracker / ESMA) a právní analýzou zdanění kryptoměn v ČR 2026 včetně **DAC8**.
+
+Při **100 000 Kč** způsobují fixní náklady hardwarové peněženky (1 990 Kč), že regulovaná evropská spotová Bitcoin ETP (**1,97 %** multiplikativní TCO u CoinShares) jsou levnější než burzovní self-custody (**3,38 %** Coinbase Maker; **3,64 %** Kraken Maker; **3,66 %** Coinmate Maker), s poměrem **8,01×** vůči pražským bitcoinmatům (**15,78 %**). Při **500 000 Kč** vítězí Maker self-custody na Coinbase Advanced EU (**1,55 %**; poměr **9,01×** proti **13,96 %** u bitcoinmatů), zatímco při Taker exekuci (**2,05 %–2,60 %**) zůstávají nejlevnějším kanálem nízkonákladová ETP (**1,97 %**; poměr **7,09×**).
+
+## 2. Výzkumné otázky
+
+1. **RQ1 (Struktura nabídky):** Jak je po 1. červenci 2026 rozdělena legální retailová nabídka kryptoaktiv v ČR mezi tuzemské CASP licencované ČNB a pasportované subjekty z EU?
+2. **RQ2 (Rozptyl 5letého TCO):** Jaké jsou přesné reprodukovatelné 5leté náklady TCO před zdaněním u evropských Bitcoin ETP, licencovaných burz se self-custody, českých směnáren a hotovostních bitcoinmatů při 100 000 Kč a 500 000 Kč?
+3. **RQ3 (Práh fixních nákladů a typ příkazu):** Při jaké velikosti portfolia přestávají fixní náklady self-custody převažovat nad průběžným TER u MiFID II ETP a jak pořadí mění exekuce Maker vs. Taker?
+4. **RQ4 (Daňová a reportovací asymetrie):** Jak pravidla zákona o daních z příjmů pro rok 2026 (limit 100 000 Kč, zrušení stropu 40 mil. Kč pro cenné papíry při zachování u krypta, DAC8) ovlivňují efektivitu kanálů?
+
+## 3. Přehled literatury
+
+Empirická literatura o mikrostruktuře kryptotrhů (Makarov & Schoar, 2020; BIS, 2023) ukazuje výrazně vyšší rozptyl poplatků a spreadů než na tradičních akciových trzích. Retailoví investoři často podceňují celkové náklady držby, protože spready, obousměrné měnové konverze, síťové poplatky a cena hardwarové peněženky bývají prezentovány odděleně. Verze 2.0 studie `CC-RES-2026-01` spojuje auditovaná data registrů ČNB/ESMA s otevřeným, vzorcově ověřitelným modelem TCO v českých korunách.
+
+## 4. Regulatorní rámec (MiCA, ČNB, ESMA a AML)
+
+Podle nařízení (EU) 2023/1114 (MiCA) skončilo české přechodné období **1. července 2026**. Podle oficiálních údajů ČNB vyřídil regulátor **251 žádostí a oznámení**, přičemž k 1. červenci 2026 získalo přímé české povolení **11 tuzemských subjektů**.
+
+Počet přímých licencí ČNB však nepředstavuje celkovou legální nabídku v ČR. Jak konkrétního poskytovatele ověřit, popisuje náš návod [jak ověřit licenci kryptoslužby](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/). Díky evropskému pasportování mohou v Česku působit i CASP licencovaní v jiném státě EU a notifikovaní přes ESMA. Podle datového řezu dočasného registru ESMA od projektu [CASP Tracker](https://casptracker.eu) (**CC BY 4.0**, `lastDataUpdate: 2026-12-03`):
+
+- **12 přímých českých CASP** (11 subjektů licencovaných do 30. června 2026 — mj. *COINMATE a.s.*, *MP Developers s.r.o.* [Anycoin], *Simple Coin s.r.o.*, *Invity Finance s.r.o.*, *wBTCb.cz, s.r.o.* — plus *Partners Banka, a.s.* s povolením z 29. července 2026).
+- **190 aktivních pasportovaných CASP z EU** notifikovaných pro ČR (např. Kraken, Coinbase).
+- **Celkem 202 aktivních CASP** obsluhujících ČR k 3. prosinci 2026 (vyjma 2 záznamů s datem ukončení). Viz náš [registr MiCA](/cs/licencovane-kryptosluzby/) a [sledování registru MiCA](/cs/vyzkum/registr-mica/).
+
+U hotovostních bitcoinmatů ukládá AML zákon č. 253/2008 Sb. (FAÚ) a nařízení (EU) 2023/1113 (TFR) povinnou identifikaci klienta (KYC) nad **1 000 EUR** (~25 000 Kč).
+
+## 5. Metodika sběru dat
+
+Veškeré sazebníky a spready byly zaznamenány k jednotnému datu řezu **10. prosince 2026** z oficiálních retailových ceníků Tier 1 a dokumentů KID:
+
+- **Obousměrná konverze FX (`2 × f_fx`):** U EUR kanálů probíhá konverze dvakrát (CZK→EUR při nákupu a EUR→CZK při prodeji): `2 × 0,20 % = 0,40 %` pro SEPA EUR burzy a `2 × 0,30 % = 0,60 %` pro EUR brokery (`0,00 %` pro přímé CZK kanály).
+- **Obousměrný síťový poplatek Bitcoin (`2 × C_net`):** Výběr na hardwarovou peněženku a návrat při prodeji činí `2 × 150 Kč = 300 Kč` (`0 Kč` u ETP).
+- **Hardwarová peněženka (`C_hw`):** `1 990 Kč` (Trezor Safe 3; `0 Kč` u ETP), tedy `+1,99 %` při 100 tis. Kč a `+0,40 %` při 500 tis. Kč.
+- **Fixní poplatek za výběr fiatu (`C_exit`):** Zahrnuje poplatek Coinmate `75 Kč` při výběru CZK (`0 Kč` u ostatních).
+
+## 6. Výběr vzorku
+
+Vzorek pokrývá **4 kanály** a **9 konkrétních poskytovatelů (13 tarifních řádků)**:
+
+1. **Evropská spo
+
+---
+
+## DAC8 a daň z kryptoměn v Česku za rok 2026: co burzy nahlásí Finanční správě a jak se připravit
+URL: https://cryptoczechia.com/cs/clanky/dac8-a-dan-z-kryptomen-v-cesku-2026-co-burzy-hlasi-financni-sprave/ | Category: dane | Updated: 2026-12-11
+
+Rok 2026 přináší českým držitelům kryptoměn dvě změny najednou. Zákon o daních z příjmů dává jasná **osvobození od daně (časový test 3 roky a hodnotový test 100 000 Kč)** a zároveň vstoupila do praxe evropská směrnice **DAC8** ([slovník](/cs/slovnik/)), která zavádí automatickou výměnu údajů o kryptoobchodech mezi burzami a finančními úřady v EU.
+
+## 📤 Co přesně burzy sbírají a předávají Finanční správě ČR
+
+Směrnice **DAC8** ukládá poskytovatelům služeb souvisejících s kryptoaktivy (CASP) sbírat údaje za **zdaňovací období 2026** pro následné automatické hlášení daňovým správám (v ČR **Finanční správě**):
+
+- **Identifikace klienta:** jméno, adresa, datum narození, daňové identifikační číslo a daňová rezidence.
+- **Roční souhrny transakcí:** celkové objemy nákupů a prodejů za fiat (CZK, EUR, USD), krypto-krypto směn a vybraných převodů na externí peněženky.
+- **Identifikace poskytovatele:** název a licence burzy či směnárny.
+
+DAC8 nezavádí novou daň, ale finanční úřad uvidí vaše souhrny. Pokud splňujete podmínky osvobození, potřebujete mít doložitelnou historii nákupů. Jak vypadaly první dva měsíce DAC8, popisuje článek [DAC8 v Česku po dvou měsících](/cs/clanky/dac8-cesko-dva-mesice/).
+
+## Kdy je daň z kryptoměn v Česku 0 %
+
+| Test | Podmínka osvobození (0 %) | Na co si dát pozor |
+|---|---|---|
+| **Hodnotový test** | Celkové **příjmy** (nikoli zisk!) z prodeje kryptoaktiv za rok nepřesáhnou **100 000 Kč**. | Nevztahuje se na tokeny elektronických peněz (EMT — část regulovaných stablecoinů). |
+| **Časový test (3 roky)** | Mezi nákupem a prodejem konkrétního kryptoaktiva uplynuly **více než 3 roky**. | Roční strop **40 mil. Kč** (od roku 2026 jen pro kryptoaktiva, u cenných papírů zrušen). |
+
+Pokud osvobození nevyužijete, zdaňuje se zisk (příjmy mínus prokazatelné pořizovací náklady a poplatky) sazbou **15 %** (případně **23 %** nad zákonný limit základu daně). Svou situaci si můžete orientačně spočítat v naší [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/), jednotlivou minci prověří [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+
+## ✅ 4 kroky přípravy do konce prosince 2026
+
+1. **Stáhněte si kompletní CSV exporty za rok 2026** ze všech burz a směnáren do lokálního šifrovaného archivu.
+2. **Doložte datum nákupu u starších mincí** přesouvaných mezi burzou a hardwarovou peněženkou: bez toho tříletý test neobhájíte. Potřebné doklady shrnuje náš [checklist pro daňovou kontrolu](/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
+3. **Zkontrolujte údaje o daňové rezidenci** v profilech na burzách, aby nedošlo k chybným reportům do jiného státu EU.
+4. **Používejte licencované platformy:** aktuální seznam najdete v [registru MiCA](/cs/licencovane-kryptosluzby/) a živé ceny na stránce [cena bitcoinu v korunách](/cs/cena-bitcoinu/).
+
+*Článek má informativní charakter a nenahrazuje individuální daňové poradenství. U vyšších částek nebo složitějších operací (DeFi, staking, deriváty) se poraďte s daňovým poradcem.*
+
+## Zdroje
+
+- [Finanční správa ČR](https://financnisprava.gov.cz/)
+- [Ministerstvo financí ČR](https://www.mfcr.cz/)
+- [Směrnice Rady (EU) 2023/2226 (DAC8), EUR-Lex](https://eur-lex.europa.eu/)
+
+---
+
+## Daňové slevy a odpočty v Česku (2026–2027): jak legálně ušetřit 30 000 až 80 000 Kč ročně
+URL: https://cryptoczechia.com/cs/clanky/danove-slevy-a-odpocty-v-cesku-2026-2027-kompletni-prehled/ | Category: dane | Updated: 2026-12-10
+
+## Proč na detailech záleží v letech 2026–2027
+
+Po novelách zákona o daních z příjmů (zákon č. 586/1992 Sb., ZDP) z takzvaného konsolidačního balíčku mají mnohé daňové slevy přísné podmínky. Sleva na manžela nebo manželku například nově závisí na příjmovém limitu a na péči o malé dítě.
+
+U průměrného zaměstnance mohou nevyužité slevy a odpočty dosáhnout 30 000 až 80 000 Kč ročně, které zůstanou státu, místo aby se vrátily jako přeplatek.
+
+Tento průvodce shrnuje legální způsoby, jak daň snížit, a doklady, které finanční úřad očekává. Ať jste zaměstnanec s hypotékou, nebo OSVČ, rozdíl mezi přeplatkem a doplatkem často rozhodují papíry odevzdané před termíny 15. února a 1. dubna.
+
+> **Hlavní:** Slevy snižují samotnou daň, odpočty snižují základ daně. Základní sleva na poplatníka činí 30 840 Kč ročně, sleva na děti 15 204, 22 320 a 27 840 Kč na první, druhé a třetí dítě. Penzijní spoření, DIP a životní pojištění sdílejí jeden limit odpočtu 48 000 Kč.
+
+## ⚖️ Právní rámec: zákon o daních z příjmů
+
+Základem je zákon č. 586/1992 Sb., o daních z příjmů. Odpočty (nezdanitelné části základu daně) snižují základ daně, slevy na dani snižují přímo vypočtenou daň. Záměna obou mechanismů vede k chybám ve výpočtu, které finanční úřad doměří i s úrokem podle daňového řádu (zákon č. 280/2009 Sb.).
+
+### Sleva na manžela po konsolidačním balíčku
+
+Sleva na manžela nebo manželku ve výši 24 840 Kč ročně náleží jen tehdy, když vlastní příjem manžela nebo manželky nepřesáhne 68 000 Kč za rok a když s vámi v domácnosti žije dítě mladší tří let. Příjem nad limitem nárok ruší úplně.
+
+### Úroky z hypotéky
+
+Odpočet úroků z úvěru na bydlení zůstává silným nástrojem, má ale strop. U smluv uzavřených od roku 2021 lze odečíst nejvýše 150 000 Kč ročně, u starších smluv 300 000 Kč. Podmínkou je, že nemovitost slouží k vašemu bydlení.
+
+### Pojištění, penzijní spoření a dary
+
+Příspěvky na doplňkové penzijní spoření (DPS), dlouhodobý investiční produkt (DIP) a životní pojištění lze odečíst dohromady až do 48 000 Kč ročně. Každý bezpříspěvkový odběr krve se počítá jako dar v hodnotě 3 000 Kč, který lze odečíst ze základu daně. Dary registrovaným neziskovým organizacím lze odečíst až do 15 % základu daně, s potvrzením od obdarované organizace.
+
+### Přehled hlavních čísel
+
+| Sleva / odpočet | Maximum za rok | Hlavní podmínka |
+| :--- | :--- | :--- |
+| **Sleva na poplatníka** | 30 840 Kč | Každý poplatník |
+| **Sleva na manžela/manželku** | 24 840 Kč | Příjem manžela < 68 000 Kč + dítě < 3 roky |
+| **Sleva na dítě / daňový bonus** | 15 204 / 22 320 / 27 840 Kč | 1. / 2. / 3. a každé další dítě |
+| **Úroky z hypotéky** | 150 000 Kč (smlouvy od 2021) / 300 000 Kč (starší) | Vlastní bydlení |
+| **DPS, DIP, životní pojištění** | 48 000 Kč dohromady | Splňující smlouvy |
+| **Darování krve** | 3 000 Kč za odběr | Počítá se jako dar; potvrzení |
+| **Dary na charitu** | 15 % základu daně | Registrovaní příjemci; potvrzení |
+
+Zaměstnanci mohou do 15. února požádat zaměstnavatele o roční zúčtování; vlastní přiznání se podává do 1. dubna v listinné podobě, elektronicky zhruba o měsíc později.
+
+*Poznámka: Částky se mohou změnit novelou zákona. Před podáním je ověřte u finančního úřadu.*
+
+## Sleva na poplatníka a na manžela v praxi
+
+Základní sleva na poplatníka podle § 35ba ZDP činí 30 840 Kč ročně, tedy 2 570 Kč měsíčně. Není automatická: zaměstnanec ji uplatní u zaměstnavatele, OSVČ v daňovém přiznání.
+
+Pokud vám zaměstnavatel sráží daň bez uplatnění slevy, půjčujete státu bezúročně až do vyřízení přiznání. Řešením je podepsat u zaměstnavatele *Prohlášení poplatníka daně z příjmů fyzických osob ze závislé činnosti* na začátku roku nebo hned, jak se změní vaše situace. Kdo má dva zaměstnavatele, podepisuje prohlášení jen u jednoho.
+
+### Sleva na manžela krok za krokem
+
+1. **Ověření statusu:** Manželé uzavřeli manželství, žijí ve společné domácnosti a pečují o dítě mladší tří let.
+2. **Výpočet příjmu:** Zjistěte vlastní příjem manžela za celý rok. U OSVČ se počítá příjem po odečtení výdajů, například paušálních 40 %.
+3. **Kontrola limitu:** Pokud výsledek přesáhne 68 000 Kč, sleva nenáleží vůbec. Poměrné krácení neexistuje.
+
+**Modelový příklad:**
+*   **Situace:** Jan je zaměstnanec. Jeho žena Eva pracuje na částečný úvazek jako OSVČ a stará se o jejich dvouleté dítě.
+*   **Příjem Evy:** 75 000 Kč.
+*   **Výdaje:** Paušál 40 % = 30 000 Kč.
+*   **Základ:** 75 000 − 30 000 = 45 000 Kč.
+*   **Výsledek:** 45 000 Kč je pod limitem 68 000 Kč, Jan si slevu uplatní.
+*   **Úspora:** 24 840 Kč ročně.
+
+## Úroky z hypotéky, pojištění a dary
+
+**Úroky z hypotéky.** Pro úvěry sjednané od 1. 1. 2021 platí strop 150 000 Kč ročně, pro starší 300 000 Kč. Odečíst lze jen úroky, ne splátky jistiny. Potřebujete roční potvrzení banky o zaplacených úrocích.
+
+**Modelový příklad:** Hypotéka 3 000 000 Kč s úrokem 5,5 % znamená zaplacené úroky 165 000 Kč za rok. U smlouvy z roku 2021 a později lze odečíst 150 000 Kč, zbylých 15 000 Kč propadá. Při sazbě 15 % to dělá úsporu 22 500 Kč.
+
+**DPS, DIP a životní pojištění.** Limit 48 000 Kč je společný. Jde o odpočet ze základu, takže skutečná úspora závisí na sazbě daně (15 % nebo 23 %). Kdo zaplatí 30 000 Kč na DPS a 20 000 Kč na životní pojištění, překročí limit o 2 000 Kč a ty už neodečte.
+
+**Darování krve.** Každý bezpříspěvkový odběr krve nebo plazmy se počítá jako dar v hodnotě 3 000 Kč. Potřebujete potvrzení od transfuzní stanice.
+
+| Strategie | Roční náklad | Snížení základu | Úspora daně (15 %) | Čistý přínos |
+| :--- | :--- | :--- | :--- | :--- |
+| **Sleva na poplatníka** | 0 Kč | – (přímá sleva) | 30 840 Kč | 30 840 Kč |
+| **Sleva na manžela** | 0 Kč | – (přímá sleva) | 24 840 Kč | 24 840 Kč |
+| **Úroky z hypotéky** | ~165 000 Kč úroků | 150 000 Kč | 22 500 Kč | −142 500 Kč |
+| **DIP/DPS** | 48 000 Kč | 48 000 Kč | 7 200 Kč | −40 800 Kč (peníze zůstávají vaše) |
+| **Darování krve** | 0 Kč | 3 000 Kč za odběr | 450 Kč za odběr | 450 Kč |
+
+%%facts: 30 840 Kč|sleva na poplatníka; 24 840 Kč|sleva na manžela; 48 000 Kč|DPS, DIP a pojištění; 150 000 Kč|strop úroků z hypotéky%%
+
+Nejvýhodnější jsou slevy na poplatníka a na manžela, protože nevyžadují žádný výdaj. Odpočty u hypotéky a pojištění předpokládají, že peníze nejprve zaplatíte.
+
+## ⚠️ Pět nejdražších chyb
+
+### 1. Chybná sleva na manžela
+
+Limit 68 000 Kč se vztahuje na veškerý vlastní příjem manžela, včetně brigády na DPP nebo DPČ či příjmu z pronájmu. Zároveň musí v domácnosti žít dítě mladší tří let. Při překročení limitu přijdete o 24 840 Kč, a to celých.
+
+
+---
+
+## Registr MiCA pro Česko, prosinec 2026: co se změnilo
+URL: https://cryptoczechia.com/cs/clanky/registr-mica-cesko-prosinec-2026/ | Category: regulace | Updated: 2026-12-09
+
+Mezi daty registru z 25. listopadu 2026 a 3. prosince 2026 vzrostl počet záznamů v naší kopii registru MiCA, které slouží Česku, z 201 na 202, celý registr pak z 412 na 420 záznamů. Jediný přírůstek, který se týká Česka, je lotyšská firma; žádné české povolení nepřibylo ani neubylo a nikomu nebyl odebrán pas do Česka.
+
+Čísla pocházejí ze dvou snímků téhož datového souboru. První je soubor, ze kterého byl 1. prosince sestaven náš [sledovač registru](/cs/vyzkum/registr-mica/) (data registru z 25. listopadu). Druhý je aktualizace, kterou CASP Tracker zveřejnil 4. prosince (data registru ze 3. prosince). Obojí jsou kopie prozatímního registru ESMA, ne oficiální registr.
+
+## 📋 Co se změnilo pro Česko
+
+| Subjekt | Domovský stát | Regulátor | Změna | Datum v datech |
+|---|---|---|---|---|
+| Depa (Depa LV SIA) | Lotyšsko | Latvijas Banka | Nový v registru. Slouží Česku přes evropský pas. Služby: úschova, směna za peníze, směna krypto za krypto, provádění pokynů, předávání pokynů, převody | Povolení 2. 12. 2026 |
+| VAAC Technology B.V. (vedeno jako „VAAC Technology B.V. / RGLTD / Cashify") | Nizozemsko | Netherlands Authority for the Financial Markets (AFM) | Přejmenováno z „Ari10 / Ari10 NL / WEB3 Technology B.V. / RGLTD Cashify". Stejný LEI i datum povolení, počítáme tedy jednu firmu, ne přírůstek a úbytek | Povolení 12. 2. 2026; záznam aktualizován 3. 12. 2026 |
+| FF Digital (FF Digital EOOD) | Bulharsko | Financial Supervision Commission (FSC) | Změnila se registrovaná adresa; služby a pasy beze změny | Záznam aktualizován 3. 12. 2026 |
+| RELAI (RELAI EU SASU) | Francie | Autorité des Marchés Financiers (AMF) | Seznam pasů se rozšířil o Island a Norsko. Česko na něm už bylo | V datech není nové datum záznamu |
+
+To je úplný výčet změn u záznamů sloužících Česku. V číslech:
+
+- **Povolení v Česku (domovský stát CZ):** před 12, po 12. Žádná nová povolení, žádné odebrané.
+- **Firmy z EU s pasem do Česka:** před 189, po 190. Jedna nová firma (Depa), žádná odebraná, žádná nevyřadila Česko ze svého seznamu pasů.
+- **Změny služeb** u záznamů sloužících Česku: žádné.
+- **Záznamy s datem ukončení** sloužící Česku: před 2, po 2.
+
+V celém registru přibylo 9 záznamů a 1 ubyl. Osm jsou skutečně nové firmy: Depa (Lotyšsko), tři v Německu a po jedné ve Španělsku, Francii, Dánsku a Bulharsku. Devátý přidaný a jediný odebraný záznam je výše popsané přejmenování VAAC/Ari10. Sedm nových firem mimo tabulku podle svých seznamů pasů Česku neslouží.
+
+## Srovnání s 11 licencemi ČNB
+
+Česká národní banka v [tiskové zprávě z 19. října 2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi) uvedla, že v Česku působí 11 poskytovatelů kryptoaktivových služeb, kterým udělila povolení. Souvislosti jsme popsali v článku [Pět měsíců po konci přechodného období MiCA](article:mica-konec).
+
+Naše kopie registru vede **12** záznamů s českým povolením. Jedenáct z nich má datum povolení nejpozději 1. července 2026. Dvanáctý, Partners Banka, a.s., je datován 29. července 2026 a je veden s jedinou službou, předáváním pokynů. Registr neuvádí, na jakém základě se firma objevila, takže nelze říct, zda rozdíl jedné firmy plyne z tohoto záznamu, z časového rozdílu, nebo ze způsobu počítání ČNB. Čísla si neodporují, odpovídají na mírně odlišné otázky; směrodatný zůstává oficiální seznam ČNB. České záznamy přehledně ukazuje náš [seznam licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+
+Mnohem vyšší číslo, 202, zahrnuje firmy povolené jinde v EU, které Česko oznámily přes evropský pas. Roste hlavně s licencemi udělenými v zahraničí, ne s rozhodnutími ČNB. Jak libovolnou firmu ověřit sami, popisuje článek [Jak ověřit licenci kryptoslužby podle MiCA](article:licence); pohled z druhé strany nabízí [jak získat licenci CASP v Česku](article:casp-licence-cz).
+
+## 📊 Stav registru k 4. prosinci
+
+Z 202 záznamů sloužících Česku je 12 českých a 190 s pasem. Deset domovských států s nejvíce záznamy sloužícími Česku:
+
+| Domovský stát | Záznamy sloužící Česku |
+|---|---|
+| Nizozemsko | 22 |
+| Kypr | 20 |
+| Malta | 18 |
+| Francie | 17 |
+| Německo | 15 |
+| Lotyšsko | 13 |
+| Lucembursko | 13 |
+| Česko | 12 |
+| Rakousko | 11 |
+| Irsko | 10 |
+
+Lotyšsko stouplo s Depou z 12 na 13 záznamů. V celém registru je s velkým odstupem první Německo se 135 vedenými záznamy, následují Francie (37), Nizozemsko (29), Kypr (25) a Malta (24); Česko má 12.
+
+Podle služeb se 202 záznamů sloužících Česku dělí takto (jeden záznam může nabízet více služeb): úschova 162, převody 156, směna za peníze 144, směna krypto za krypto 120, provádění pokynů 103, předávání pokynů 58, správa portfolia 28, umisťování 24, poradenství 20, obchodní platforma 19. Depa přidala jedničku do šesti služeb.
+
+Samotná kopie registru roste plynule. Historie změn CASP Tracker ukazuje 361 záznamů k 1. říjnu, 389 k 30. říjnu, 406 ke 23. listopadu, 412 k 28. listopadu a 420 ke 4. prosinci.
+
+## 🔍 Metodika
+
+**Zdroje.** Data registru jsou prozatímní registr MiCA orgánu ESMA ve verzi, kterou zveřejňuje a čistí [CASP Tracker](https://casptracker.eu) pod licencí CC BY 4.0; historie změn je v jeho [veřejném repozitáři](https://github.com/CASP-Tracker/mica-register-data). Oficiálním zdrojem je [stránka ESMA o MiCA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica). Počet českých povolení uvádíme podle výše citované tiskové zprávy ČNB.
+
+**Snímky.** Starý: soubor CASP Tracker, který náš web vygeneroval 1. prosince 2026, s daty registru aktualizovanými 25. listopadu (412 záznamů). Nový: soubor CASP Tracker vygenerovaný 4. prosince 2026, s daty registru aktualizovanými 3. prosince (420 záznamů). CASP Tracker slučuje řádky, které znovu uvádějí tentýž subjekt, proto je jeho číslo 420 o něco nižší než 423 řádků v souboru ESMA.
+
+**Co znamená „slouží Česku".** Záznam, jehož domovský stát je CZ nebo jehož seznam pasů obsahuje CZ a který nemá datum ukončení.
+
+**Jak se rozdíl počítá.** Záznamy se párují podle identifikátoru. Vypíšou se přidané a odebrané záznamy; přidaný a odebraný záznam se stejným LEI bereme jako jednu přejmenovanou firmu. U záznamů sloužících Česku, které jsou v obou souborech, porovnáváme služby, seznamy pasů, data ukončení a adresu. Data v tabulce jsou převzata beze změny z registru: datum povolení u nových záznamů, datum aktualizace záznamu u změn.
+
+**Jak to zopakovat.** Aktuální če
+
+---
+
+## Daňová kontrola kryptoměn v Česku 2026: jaké doklady vyžaduje Finanční správa pro 3letý test, limit 100 000 Kč a FIFO
+URL: https://cryptoczechia.com/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/ | Category: dane | Updated: 2026-12-09
+
+**Podle § 92 daňového řádu (zákon č. 280/2009 Sb.) nese důkazní břemeno při daňovém řízení vždy poplatník.** Od 15. února 2025 mohou fyzické osoby v Česku využívat **3letý časový test** a **hodnotový limit 100 000 Kč** podle zákona č. 32/2025 Sb. Zároveň od 1. ledna 2026 běží sběr dat pro evropskou směrnici **DAC8**; co burzy hlásí, rozebírá článek [DAC8 a daň z kryptoměn](/cs/clanky/dac8-a-dan-z-kryptomen-v-cesku-2026-co-burzy-hlasi-financni-sprave/).
+
+Pokud vám **Finanční správa** pošle výzvu k odstranění pochybností nebo zahájí daňovou kontrolu, osvobození i uplatněné výdaje obhájíte jedině kompletními podklady.
+
+> **Hlavní:** Při daňové kontrole nesete důkazní břemeno vy. Ke každému nároku mějte doklady o nákupu, úplné CSV výpisy, TXID a bankovní výpisy. Doklady k 3letému testu je v praxi nutné uchovávat 6 až 10 let.
+
+![Složka s daňovým přiznáním, vytištěnou evidencí transakcí, bankovními výpisy a českými korunami](img:crypto-tax-audit-cz-2026 "Finanční správa posuzuje osvobození i pořizovací výdaje výhradně podle datovaných prvotních dokladů. Ilustrační foto.")
+
+## 📄 Jaké doklady vyžaduje Finanční správa při kontrole kryptoměn?
+
+Správci daně nestačí orientační snímek obrazovky ani souhrnný zůstatek v aplikaci. Pro prokázání osvobození podle § 4 zákona o daních z příjmů (**č. 586/1992 Sb.**) nebo zdanitelného zisku podle § 10 (sazba 15 %, případně 23 % nad zákonný limit) je nutné uchovávat pět základních okruhů dokumentů:
+
+| Daňový nárok / položka | Přesné doklady, které Finanční správa vyžaduje | Doporučená doba archivace |
+| :--- | :--- | :--- |
+| **3letý časový test** (§ 4 odst. 1 písm. zk) | Původní doklad o nákupu + návazné on-chain TXID / záznamy převodů dokazující držbu přes 3 roky | **Minimálně 6–7 let** od nákupu (držba + 3letá lhůta po přiznání) |
+| **Hodnotový test 100 000 Kč** (§ 4 odst. 1 písm. zj) | Celoroční CSV/PDF výpisy ze všech CASP prokazující **hrubé příjmy** (nikoli zisk) do 100 000 Kč | **Minimálně 3 roky** od lhůty pro podání přiznání |
+| **Výpočet FIFO / výdajů** (§ 10) | Chronologická evidence (FIFO nebo vážený průměr) s přepočtem do CZK denním kurzem ČNB či jednotným kurzem (§ 38) | **Minimálně 3 roky** od lhůty (až 10 let při kontrole) |
+| **Bankovní SEPA / CZK stopa** | Výpisy z českého bankovního účtu s odchozími vklady na CASP a příchozími výběry odpovídajícími prodejům | **Minimálně 5–10 let** (potřebné i pro AML kontrolu banky) |
+| **Vyloučená aktiva a staking** | Samostatná evidence elektronických peněžních tokenů (mimo limit 100 000 Kč) a odměn ze stakingu | **Minimálně 3–6 let** |
+
+V praxi poplatníci nejčastěji chybují ve dvou bodech:
+- **Hrubý příjem, ne zisk:** limit 100 000 Kč se počítá z celkových příjmů z prodejů a směn (včetně směn krypto za krypto), nikoli z čistého zisku.
+- **Chybějící pořizovací cena:** pokud nedoložíte nákupní výdaje, může správce daně výdaje neuznat a zdanit celý hrubý příjem z prodeje.
+
+Kompletní přehled sazeb a podmínek najdete v našem průvodci [daně z kryptoměn v Česku 2026](/cs/clanky/dane-z-kryptomen-2026/).
+
+## Jak prokázat 3letý časový test při přesunech na vlastní peněženku?
+
+Přesun kryptoaktiv z licencované platformy (CASP) na hardwarovou peněženku a po letech zpět **nepřerušuje 3letý časový test**, pokud prokážete nepřetržité vlastnictví. Archivujte proto:
+- Původní potvrzení o nákupu s datem, množstvím a cenou.
+- Hash transakce (**TXID**) výběru na vaši vlastní adresu i případné mezikroky mezi vlastními adresami.
+- Vkladový TXID zpět na platformu a potvrzení o konečném prodeji.
+
+Bez doložené návaznosti převodů může finanční úřad zpochybnit, že prodané jednotky jsou totožné s jednotkami nakoupenými před více než 36 měsíci. Pamatujte také, že osvobozené příjmy z kryptoaktiv podle časového testu mají roční strop **40 milionů Kč** (u cenných papírů byl od roku 2026 zrušen) a **elektronické peněžní tokeny (EMT)** jsou vyloučeny z limitu 100 000 Kč. Den, kdy u jednotlivých nákupů test uplyne, ukáže [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+
+## Jak správně doložit metodu FIFO a přepočet kurzem ČNB?
+
+Pro přiřazení nákupních cen k prodejům lze konzistentně použít metodu **FIFO** (First-In, First-Out) nebo vážený aritmetický průměr. Zvolenou metodu držte v rámci celého zdaňovacího období a každou transakci přepočtěte do korun pomocí:
+- **Denního kurzu ČNB** ke dni uskutečnění transakce, nebo
+- **Jednotného kurzu** vyhlašovaného Generálním finančním ředitelstvím (GFŘ) po skončení roku podle § 38 zákona č. 586/1992 Sb.
+
+Orientační výpočet si snadno ověříte v naší [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/) a přesné řádky formuláře popisuje návod [jak vyplnit daňové přiznání z kryptoměn](/cs/clanky/priznani-k-dani-z-kryptomen-navod/).
+
+## ⏳ Jak dlouho musíte v Česku uchovávat daňové doklady ke kryptoměnám?
+
+Podle **§ 148 daňového řádu (č. 280/2009 Sb.)** trvá základní lhůta pro stanovení daně **3 roky** od posledního dne řádné lhůty pro podání přiznání (1. dubna, 1. května elektronicky, případně 1. července s daňovým poradcem). Je ale nutné počítat se dvěma prodlouženími:
+- Zahájení daňové kontroly, podání dodatečného přiznání nebo výzva správce daně lhůtu prodlužuje či staví, maximálně však na **10 let** od původní lhůty.
+- U **3letého časového testu** musíte mít doklad o nákupu po celou dobu držby **plus** minimálně 3 roky po roce prodeje (v praxi tedy **6 až 10 let**).
+
+Na konci každého kalendářního roku si stáhněte kompletní CSV a PDF výpisy a uložte je offline: jednotlivé platformy mohou ukončit činnost nebo omezit dostupnost starší historie dříve, než vyprší zákonná lhůta Finanční správy.
+
+Další průvodce, termíny a kalkulačky najdete v rubrice [Daně](/cs/kategorie/dane/).
+
+*Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
+
+**K tématu:** [dědictví kryptoměn v Česku: notář, klíče a daň](/cs/clanky/dedictvi-kryptomen-v-cesku-2026/).
+
+## Zdroje
+
+- [e-Sbírka: Zákon č. 586/1992 Sb., o daních z příjmů (§ 4, § 10, § 38)](https://www.e-sbirka.cz/sb/1992/586)
+- [e-Sbírka: Zákon č. 32/2025 Sb. (osvobození kryptoaktiv od 15. 2. 2025)](https://www.e-sbirka.cz/sb/2025/32)
+- [e-Sbírka: Zákon č. 280/2009 Sb., daňový řád (§ 92, § 148)](https://www.e-sbirka.cz/sb/2009/280)
+- [Finanční správa ČR: Jednotné kurzy a daň z příjmů fyzických osob](https://www.financnisprava.cz/)
+- [EUR-Lex: Směrnice Rady (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+
+---
+
+## Travel Rule v Česku 2026 a vlastní peněženky: co se děje nad 1 000 eur, jak ověřují CASP a jak kontrolují ČNB a FAÚ
+URL: https://cryptoczechia.com/cs/clanky/travel-rule-vlastni-penezenky-cesko-2026/ | Category: regulace | Updated: 2026-12-09
+
+**Od 30. prosince 2024 platí v Česku i celé Evropské unii nařízení (EU) 2023/1113, známé jako Travel Rule.** V roce 2026, kdy je v plném provozu licencování podle nařízení MiCA, se čeští uživatelé při převodech mezi licencovanými poskytovateli služeb souvisejících s kryptoaktivy (CASP) a vlastními (self-hosted) peněženkami běžně setkávají s ověřováním identity a vlastnictví adresy u částek nad **1 000 eur**.
+
+> **Hlavní:** Travel Rule vlastní peněženky nezakazuje. Nad 1 000 eur musí licencovaný poskytovatel ověřit, že peněženka patří vám, obvykle podpisem zprávy nebo malým testovacím převodem. Banka se pak při výběru peněz ptá, odkud pocházejí.
+
+![Hardwarová peněženka vedle kontrolního seznamu pravidel EU a českých korun](img:travel-rule-cz-2026 "Podle nařízení (EU) 2023/1113 vyžadují převody nad 1 000 eur zapojující vlastní peněženku ověření jejího vlastnictví či kontroly. Ilustrační foto.")
+
+## 🇪🇺 Co je evropské Travel Rule a jak platí v Česku?
+
+Travel Rule (nařízení Evropského parlamentu a Rady (EU) 2023/1113 o informacích doprovázejících převody peněžních prostředků a některých kryptoaktiv) přenáší pravidla sledovatelnosti bankovních plateb do světa kryptoaktiv. V českém prostředí navazuje na nařízení MiCA a český AML zákon (**zákon č. 253/2008 Sb.**).
+
+Zásadní upřesnění: Travel Rule **nezakazuje vlastní (nekustodiální) peněženky**, například [hardwarové](/cs/clanky/krypto-penezenka/) nebo mobilní peněženky, a nevztahuje se ani na přímé převody mezi dvěma vlastními adresami (P2P). Dopadá na situace, kdy převod odesílá nebo přijímá alespoň jeden regulovaný poskytovatel (CASP).
+
+## 🔑 Co se přesně děje při překročení limitu 1 000 eur u vlastní peněženky?
+
+Rozsah povinností se liší podle toho, zda spolu komunikují dva regulovaní poskytovatelé, nebo zda jedna strana používá vlastní peněženku. Podle článků 14 a 16 nařízení (EU) 2023/1113 a pokynů Evropského orgánu pro bankovnictví (**EBA/GL/2024/11**) platí v roce 2026 tato pravidla:
+
+| Typ převodu | Limit | Údaje shromažďované CASP | Povinné ověření vlastnictví peněženky? |
+| :--- | :--- | :--- | :--- |
+| CASP ↔ CASP | **0 €** (každý převod) | Jméno odesílatele i příjemce, DLT adresy/účty, identifikátor/adresa | Ověřeno přes KYC u obou poskytovatelů |
+| CASP ↔ vlastní peněženka | **Do 1 000 €** | Jméno odesílatele a příjemce, DLT adresa, posouzení rizik | Ne (pokud nevyvstanou AML rizika) |
+| CASP ↔ vlastní peněženka | **Nad 1 000 €** (jednorázově i propojeně) | Plné údaje o stranách převodu + důkaz kontroly nad adresou | **Ano, povinné před připsáním či uvolněním** |
+| Vlastní ↔ vlastní (P2P) | Mimo působnost | Žádné podle Travel Rule | Nevztahuje se |
+
+Pokud jednotlivý vklad nebo výběr, případně série propojených převodů, přesáhne **1 000 eur**, musí poskytovatel před dokončením transakce ověřit, že danou vlastní adresu skutečně vlastní nebo ovládá jeho klient. Podle metodiky **EBA/GL/2024/11** se v praxi nejčastěji používají dva postupy:
+- **Kryptografický podpis zprávy:** jednorázový podpis ověřovacího textu privátním klíčem vaší hardwarové či softwarové peněženky.
+- **Satoshi test (mikroplatba):** odeslání přesně určené minimální částky z ověřované adresy na adresu poskytovatele ve stanoveném časovém okně.
+
+Pokud klient ověření nedokončí nebo odmítne, musí CASP převod podle svých AML postupů pozastavit, zamítnout nebo vrátit odesílateli.
+
+## Jaké údaje sbírají poskytovatelé (CASP) a české banky?
+
+U každého převodu mezi dvěma CASP musí odesílající služba předat jméno odesílatele, blockchainovou adresu nebo číslo účtu a alespoň jeden doplňující identifikátor (adresu bydliště, číslo osobního dokladu, klientské ID nebo datum a místo narození) spolu se jménem a adresou příjemce.
+
+Když následně převedete peníze v CZK nebo EUR na účet v české bance, banka uplatňuje identifikaci a kontrolu klienta podle **zákona č. 253/2008 Sb.** Banky samy neprovádějí kryptografický podpis peněženky, ale standardně vyžadují:
+- **Původ z regulované služby:** ověření, že odesílající platforma má platné oprávnění podle MiCA (postup najdete v článku [jak ověřit licenci kryptoslužby podle MiCA](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/) a náš [seznam licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/)).
+- **Doklad o původu prostředků:** výpisy nákupů, potvrzení o výběrech a návaznost na daňovou evidenci u příchozí SEPA platby.
+
+Praktický přehled chování tuzemských bank popisujeme v průvodci [české banky a kryptoměny 2026: SEPA platby a AML kontroly](/cs/clanky/ceske-banky-a-kryptomeny-2026-sepa-platby-blokace-uctu-mica/).
+
+## 🏛️ Jak Travel Rule v Česku vymáhají ČNB a FAÚ?
+
+Dohled v České republice je rozdělen mezi dvě instituce:
+- **Česká národní banka (ČNB):** uděluje licence CASP a dohlíží na banky i poskytovatele kryptoaktiv, včetně technické připravenosti jejich systémů pro Travel Rule a ověřování vlastních peněženek.
+- **Finanční analytický úřad (FAÚ):** přijímá oznámení podezřelých obchodů (OPO) a ukládá sankce podle zákona č. 253/2008 Sb. Za závažná nebo systémová porušení AML povinností mohou pokuty dosáhnout až **130 milionů Kč** (u finančních institucí až 10 % ročního obratu).
+
+Od roku 2026 navíc běží souběžně i sběr dat pro daňovou směrnici **DAC8**, podrobnosti najdete v přehledu [DAC8 v Česku](/cs/clanky/dac8-cesko-dva-mesice/). Ukládání potvrzení o vlastnictví peněženky a výpisů transakcí tak šetří čas jak při převodech, tak při komunikaci s bankou. Pojmy jako CASP nebo DLT adresa vysvětluje náš [slovník](/cs/slovnik/).
+
+*Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
+
+## Zdroje
+
+- [EUR-Lex: Nařízení (EU) 2023/1113 o informacích doprovázejících převody peněžních prostředků a některých kryptoaktiv](https://eur-lex.europa.eu/eli/reg/2023/1113/oj)
+- [Evropský orgán pro bankovnictví (EBA): Pokyny k Travel Rule (EBA/GL/2024/11)](https://www.eba.europa.eu/publications-and-media/press-releases/eba-issues-travel-rule-guidance-tackle-money-laundering-and-terrorist-financing-transfers-funds-and)
+- [e-Sbírka: Zákon č. 253/2008 Sb. (AML zákon)](https://e-sbirka.gov.cz/sb/2008/253)
+- [Česká národní banka (ČNB): Dohled nad finančním trhem](https://www.cnb.cz/cs/dohled-financni-trh/)
+- [Finanční analytický úřad (FAÚ): AML/CFT informace](https://fau.gov.cz/)
+
+---
+
+## Zmrazený účet kvůli sankcím: co rozhodl Ústavní soud a co dělat
+URL: https://cryptoczechia.com/cs/clanky/zmrazeny-ucet-sankce-ustavni-soud-co-delat/ | Category: regulace | Updated: 2026-12-08
+
+**Ústavní soud usnesením z 12. listopadu 2026 (sp. zn. III. ÚS 2941/26) odmítl jako zjevně neopodstatněnou stížnost ruského státního podniku, kterému Finanční analytický úřad zmrazil peníze na účtu u Raiffeisenbank; média o rozhodnutí informovala 7. prosince 2026.**
+
+Případ se týká subjektu zařazeného na vnitrostátní sankční seznam, ne běžných klientů bank. Přesto se po zprávě ptá hodně lidí: kdy banka účet zmrazí, kdo o tom rozhoduje a co mohou dělat lidé s ruským nebo běloruským pasem, kteří v Česku žijí a platí.
+
+*Obecná informace, ne právní poradenství. Při konkrétním problému se obraťte na advokáta nebo na Finanční analytický úřad.*
+
+> **Hlavní:** Ústavní soud odmítl stížnost podniku, kterému FAÚ zmrazil peníze u Raiffeisenbank. Zmrazení se týká osob na sankčním seznamu, ruské nebo běloruské občanství samo o sobě účet nezmrazuje.
+
+## Shrnutí
+
+| Položka | Údaj |
+|---|---|
+| Rozhodnutí | usnesení Ústavního soudu III. ÚS 2941/26 ze dne 12. 11. 2026 |
+| Stěžovatel | Federální státní unitární podnik „Podnik pro správu majetku v zahraničí“ Kanceláře prezidenta Ruské federace |
+| Co bylo zmrazeno | peněžní prostředky na účtu u Raiffeisenbank, a. s. (částka v rozhodnutí uvedena není) |
+| Kdo zmrazil | Finanční analytický úřad (FAÚ), rozhodnutí z 15. 10. 2024; potvrdilo ministerstvo financí |
+| Právní základ | § 12 odst. 1 písm. a) zákona č. 69/2006 Sb., usnesení vlády č. 869 z 15. 11. 2023, nařízení Rady (EU) č. 269/2014 |
+| Výsledek | stížnost odmítnuta jako zjevně neopodstatněná, odvolání není přípustné |
+
+## Co se stalo
+
+Vláda zařadila podnik na vnitrostátní sankční seznam usnesením č. 869 z 15. listopadu 2023. Podle citace v rozhodnutí Ústavního soudu usnesení uvádí, že jde o státní podnik, který příspěvky do státního rozpočtu Ruské federace a správou jejího majetku v zahraničí materiálně a finančně podporuje vládu Ruské federace.
+
+FAÚ pak **15. října 2024** rozhodl, že na peníze na bankovním účtu podniku u Raiffeisenbank se vztahují mezinárodní sankce, a zakázal bance, podniku i Ruské federaci s nimi jakkoli pohybovat nebo nakládat. Pak následovalo:
+
+- Ministerstvo financí rozhodnutí 5. února 2025 potvrdilo.
+- Žalobu zamítl Městský soud v Praze (30. března 2026).
+- Kasační stížnost zamítl Nejvyšší správní soud (30. července 2026).
+- Ústavní stížnost rozhodl senát ve složení Jan Svatoň, Milan Hulmák a Daniela Zemanová.
+
+Zprávu 7. prosince převzaly [Novinky](https://www.novinky.cz/clanek/domaci-ustavni-soud-odmitl-stiznost-ruskeho-podniku-pro-spravu-majetku-v-zahranici-40612371), [České noviny (ČTK)](https://www.ceskenoviny.cz/zpravy/us-odmitl-stiznost-ruskeho-podniku-kvuli-zmrazeni-penez-na-ceskem-uctu/2911861) i [Seznam Zprávy](https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-soud-odmitl-stiznost-ruskeho-podniku-kvuli-zmrazeni-penez-na-ceskem-uctu-322346).
+
+## ⚖️ Co soud napsal
+
+Podnik tvrdil, že zmrazení zasáhlo jeho vlastnické právo nepřiměřeně a že úřady měly zvážit mírnější opatření. Namítal také, že systém výjimek nefunguje včas.
+
+Ústavní soud odpověděl, že argumentace stěžovatele „se míjí s podstatou sankčních opatření“. Podle soudu „povaha činnosti stěžovatele (tj. jeho bezprostřední napojení na Ruskou federaci a možné financování ruské agrese na Ukrajině) tak, jak ji státní orgány hodnotily, potvrzuje důvodnost aplikace majetkových sankcí“.
+
+Opatření státu podle něj musí být vykládána tak, aby účinně bránila obcházení sankcí, a správní uvážení nelze použít způsobem, jaký podnik požadoval.
+
+K výjimkám soud uvedl, že jakékoli zmírnění majetkových restrikcí lze provést definovanými výjimkami z unijního práva a že podnik má zákonné prostředky, jak o uvolnění části prostředků požádat. Pomalé rozhodování o jednotlivých žádostech je podle soudu samostatná otázka, kterou lze řešit žalobou na nečinnost.
+
+## 🧊 Jak zmrazení funguje
+
+Zákon č. 69/2006 Sb. o provádění mezinárodních sankcí (aktuální znění od **1. 1. 2026**) zahrnuje do mezinárodních sankcí mimo jiné opatření EU a rozhodnutí vlády o zařazení na vnitrostátní sankční seznam (§ 2).
+
+FAÚ může podle § 12 odst. 1 písm. a) rozhodnout o omezení nebo zákazu nakládání s majetkem, na který se sankce vztahují. Odvolání proti takovému rozhodnutí nemá odkladný účinek (§ 12 odst. 7).
+
+FAÚ vysvětluje, že zmrazení znamená zajištění majetku proti zpřístupnění sankcionované osobě. Trvá, dokud je opatření v platnosti nebo dokud osoba nezmizí ze seznamu, a nejde o zabavení: vlastnictví na nikoho nepřechází. Zmrazen může být i majetek subjektů, které sankcionované osoby vlastní nebo ovládají.
+
+## Co musí udělat banka
+
+Kdo se hodnověrně dozví, že u něj leží majetek podléhající sankcím, musí to bez zbytečného odkladu oznámit FAÚ (§ 10 odst. 1) a nesmí s majetkem nakládat jinak než kvůli jeho ochraně (§ 11 odst. 1). O dalším postupu pak rozhoduje FAÚ. Kdo u sebe majetek má nebo o něm ví, musí na výzvu úřadu sdělit informace a předložit doklady (§ 12 odst. 11).
+
+## Co z toho plyne pro běžné obyvatele
+
+Podle FAÚ lze majetek zpřístupnit nebo znepřístupnit konkrétní osobě, která je uvedena na sankčním seznamu EU, OSN nebo České republiky.
+
+> **Pozor:** Samotné ruské nebo běloruské občanství neznamená, že je účet zmrazen.
+
+Jak české banky prověřují zahraniční klienty obecně, popisuje náš [průvodce českým bankovním účtem pro cizince](/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/).
+
+Některá unijní pravidla ve finančních službách ale pracují i se státní příslušností nebo bydlištěm. FAÚ je rozebírá například u článku 5b nařízení (EU) č. 833/2014. Platné znění a výjimky si ověřte v konsolidovaném textu na EUR-Lex.
+
+Jak zkontrolovat seznamy: FAÚ doporučuje pro prověření nástroj [Sankční mapa EU](https://www.sanctionsmap.eu/). Informace o českém režimu a odkazy na seznamy jsou na [stránce FAÚ o mezinárodních sankcích](https://www.fau.gov.cz/cs/rozcestnik/mezinarodni-sankce).
+
+Zmrazit účet může i falešná shoda jmen. V takovém případě se podle FAÚ lze obrátit na úřad, který může rozhodnout podle § 12 zákona. Neoprávněné zařazení na seznam EU se řeší žádostí o vynětí Radě EU nebo žalobou k Tribunálu EU.
+
+## ✅ Co dělat, když je účet zablokovaný nebo banka chce doklady
+
+- Zeptejte se banky, zda jde o sankční shodu, nebo o běžnou AML kontrolu. Postup je jiný.
+- Při AML kontrole doložte původ peněz: výpisy, smlouvy, daňová přiznání. Přehled najdete v [našem článku o bankách a AML](article:czech-banks-crypto-2026).
+- Při sankční shodě banka oznamuje FAÚ a sama účet uvolnit nemůže. Pište FAÚ a uveďte, že jde o záměnu, pokud tomu tak je.
+
+
+---
+
+## Licence MiCA v Česku: jak získat povolení CASP od ČNB
+URL: https://cryptoczechia.com/cs/clanky/licence-casp-mica-cesko-jak-ziskat/ | Category: regulace | Updated: 2026-12-09
+
+Od 1. července 2026 už neplatí žádné přechodné období: firma, která chce nabízet kryptoslužby klientům v Česku, potřebuje **povolení CASP** podle evropského nařízení o trzích kryptoaktiv (MiCA), nebo musí jít o finanční instituci, která své záměry oznámila dohledovému orgánu. Tento průvodce je pro firmy, které chtějí získat české povolení. Pokud jste zákazník a chcete ověřit poskytovatele, přečtěte si [Jak ověřit licenci kryptoslužby podle MiCA](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+
+*Obecné informace, nikoli právní poradenství. Před podáním žádosti se poraďte s advokátem, který se vyzná v regulaci finančního trhu, a s Českou národní bankou (ČNB).*
+
+## Shrnutí
+
+| Požadavek | Článek MiCA | Hodnota |
+|---|---|---|
+| Povolení k poskytování kryptoslužeb | čl. 59 | Ano, pokud nejde o finanční instituci s oznámením podle čl. 60 |
+| Příslušný orgán v Česku | čl. 62 odst. 1 | ČNB, zákon č. 31/2025 Sb. |
+| Sídlo a řízení | čl. 59 odst. 2 | Sídlo v členském státě EU, kde poskytujete část služeb; skutečné řízení v EU; aspoň jeden člen vedení s bydlištěm v EU |
+| Minimální obezřetnostní záruky | čl. 67, příloha IV | 50 000 / 125 000 / 150 000 EUR, nebo čtvrtina fixních režijních nákladů, podle toho, co je vyšší |
+| Kontrola úplnosti žádosti | čl. 63 odst. 2 | 25 pracovních dnů od přijetí |
+| Posouzení úplné žádosti | čl. 63 odst. 9 | 40 pracovních dnů |
+| Možné přerušení lhůty kvůli doplnění | čl. 63 odst. 12 | nejvýše 20 pracovních dnů |
+| Zahájení služeb v jiném státě | čl. 65 | od sdělení ČNB, nejpozději 15. kalendářní den |
+
+## Právní základ
+
+Pravidla pro povolování obsahuje **nařízení (EU) 2023/1114 (MiCA)**, hlava V. Nařízení platí přímo, proto v Česku neexistuje samostatný „zákon o trhu s kryptoaktivy“. Doplňuje je **zákon č. 31/2025 Sb.**, o implementaci předpisů Evropské unie v oblasti digitalizace finančního trhu. Nabyl účinnosti 15. února 2025, dohled svěřuje ČNB (část třetí) a ČNB podle něj vede veřejné seznamy poskytovatelů služeb souvisejících s kryptoaktivy.
+
+## Kdo potřebuje povolení CASP
+
+MiCA zakazuje poskytovat kryptoslužby v Unii, pokud poskytovatel není povolený CASP nebo subjekt oprávněný podle článku 60 (čl. 59 odst. 1). Definice v čl. 3 odst. 1 bodu 16 zahrnuje deset služeb:
+
+- úschova a správa kryptoaktiv na účet klientů,
+- provozování obchodní platformy,
+- směna kryptoaktiv za peněžní prostředky,
+- směna kryptoaktiv za jiná kryptoaktiva,
+- provádění pokynů na účet klientů,
+- umísťování kryptoaktiv,
+- přijímání a předávání pokynů,
+- poradenství týkající se kryptoaktiv,
+- obhospodařování portfolia kryptoaktiv,
+- převody kryptoaktiv na účet klientů.
+
+Úvěrové instituce, centrální depozitáře (jen pro úschovu), investiční podniky, provozovatelé trhu, instituce elektronických peněz, správcovské společnosti SKIPCP a správci alternativních investičních fondů o povolení CASP nežádají. Podle čl. 60 oznamují záměr domovskému orgánu nejméně **40 pracovních dnů** před zahájením služby.
+
+## Jak získat licenci CASP v Česku
+
+**1. Domovský stát.** Povolení uděluje orgán státu, kde žádáte. Podle čl. 59 odst. 2 potřebujete sídlo v členském státě, kde poskytujete aspoň část služeb, skutečné řízení v Unii a aspoň jednoho člena vedení s bydlištěm v Unii.
+
+**2. Rozsah služeb.** Povolení přesně vymezuje, které služby smíte poskytovat (čl. 59 odst. 6). Pozdější rozšíření vyžaduje žádost o rozšíření a aktualizaci údajů podle čl. 62 (čl. 59 odst. 8).
+
+**3. Podklady podle čl. 62.** Žádost obsahuje mimo jiné:
+
+- identifikaci žadatele, právní formu a stanovy,
+- program činnosti, včetně toho, kde a jak budou služby nabízeny,
+- doklad o splnění obezřetnostních záruk podle čl. 67,
+- popis řídicího systému a doklady o dobré pověsti, znalostech a zkušenostech vedení,
+- totožnost akcionářů s kvalifikovanou účastí a doklady o jejich dobré pověsti,
+- vnitřní kontroly, řízení rizik, postupy proti praní peněz a plán kontinuity činnosti,
+- technickou dokumentaci IT systémů a její popis srozumitelným jazykem,
+- postup oddělení majetku a peněz klientů a vyřizování stížností,
+- politiky podle služeb: úschova, pravidla obchodní platformy a odhalování zneužívání trhu, obchodní politika a metodika stanovení cen u směny, politika provádění pokynů, doklady o odborné způsobilosti poradců a obhospodařovatelů, popis převodů,
+- druh kryptoaktiv, ke kterým se služby vztahují.
+
+Podle ČNB obsah žádosti upravuje čl. 62 odst. 2 a 3 a nařízení Komise v přenesené pravomoci (EU) 2025/305; standardní formuláře a vzory stanoví prováděcí nařízení Komise (EU) 2025/306.
+
+**4. Podání u ČNB.** Kontaktní místo pro žádosti podle čl. 62 (dokument ze 4. března 2026): Česká národní banka, Senovážná 3, 115 03 Praha 1, e-mail podatelna@cnb.cz, ID datové schránky 8tgaiej, telefon 224 411 111. Žádosti přijímá odbor cenných papírů a dohledu obchodníků s cennými papíry, sekce dohledu nad finančním trhem II.
+
+**5. Poplatek.** Stránka ČNB uvádí mezi právními předpisy zákon o správních poplatcích (č. 634/2004 Sb.). Aktuální výši pro váš případ si ověřte u ČNB před podáním.
+
+**6. Trvalé plnění podmínek.** Podmínky povolení musíte splňovat po celou dobu (čl. 59 odst. 4). Povolení se odejme, pokud ho do 12 měsíců nevyužijete (čl. 64 odst. 1 písm. a)).
+
+## Minimální kapitál poskytovatele kryptoslužeb
+
+Článek 67 vyžaduje obezřetnostní záruky ve výši alespoň **vyšší** z dvou částek: minimálního kapitálu z přílohy IV pro vaši třídu služeb, nebo **jedné čtvrtiny fixních režijních nákladů** za předchozí rok. Firma, která podniká méně než rok, použije fixní náklady předpokládané na prvních dvanáct měsíců podle žádosti.
+
+| Třída | Služby (kumulativně) | Minimální kapitál |
+|---|---|---|
+| Třída 1 | provádění pokynů, umísťování, převody, přijímání a předávání pokynů, poradenství, obhospodařování portfolia | 50 000 EUR |
+| Třída 2 | vše z třídy 1 plus úschova, směna za peněžní prostředky, směna za jiná kryptoaktiva | 125 000 EUR |
+| Třída 3 | vše z třídy 2 plus provozování obchodní platformy | 150 000 EUR |
+
+Záruky mohou mít formu vlastních zdrojů (položky kmenového kapitálu tier 1 po odpočtech) nebo pojistné smlouvy pokrývající území Unie, kde služby poskytujete, případně srovnatelné záruky, nebo jejich kombinace (čl. 67 odst. 4).
+
+## Jak dlouho trvá povolovací řízení u ČNB
+
+Zákonné lhůty podle čl. 63:
+
+1. **Do 5 pracovních dnů** ČNB písemně potvrdí přijetí žádosti.
+2. **Do 25 pracovních dnů** posoudí úplnost. Chybí-li údaje, stanoví lhůtu k doplnění; pokud zůstane žádost neúplná, může ji odmítnout posuzovat.
+3. **Do 40 pracovních dnů** od úpln
+
+---
+
+## Pojištění vkladů v Česku: 100 000 eur, lhůta výplaty a co dělat, když banka zkrachuje
+URL: https://cryptoczechia.com/cs/clanky/pojisteni-vkladu-v-cesku-100-000-eur-co-kdyz-banka-zkrachuje/ | Category: regulace | Updated: 2026-12-08
+
+Večerní zprávy, titulek o potížích nějaké banky a první myšlenka nejde k politice, ale k vlastnímu účtu: kolik mých peněz mi vrátí a kdy. V Česku na to existuje přesná odpověď a je zapsaná v zákoně.
+
+Vklady v českých bankách jsou pojištěny do výše ekvivalentu 100 000 EUR na jednoho klienta v jedné bance. Pojištěno je 100 % vkladu včetně úroků. Pokud banka nedokáže plnit své závazky, výplatu zajišťuje Garanční systém finančního trhu (GSFT) a musí ji zahájit do 7 pracovních dnů.
+
+*Jde o obecné informace, nikoli o finanční poradenství.*
+
+## Stručně: jak pojištění vkladů funguje
+
+| Otázka | Odpověď |
+|---|---|
+| Kdo vyplácí | Garanční systém finančního trhu (GSFT) |
+| Limit | ekvivalent 100 000 EUR, vklad i úroky dohromady |
+| Na koho se počítá | na jednoho klienta v jedné bance |
+| Začátek výplaty | nejpozději do 7 pracovních dnů od rozhodného dne |
+| V jaké měně se platí | v měně státu, kde je účet veden: u českého účtu v korunách |
+| Společný účet | podíly jsou stejné, pokud není doloženo jinak |
+| Doba výplaty | výplata probíhá 3 roky od zahájení |
+| Nad limit | ve výjimečných případech až o dalších 100 000 EUR, jen fyzické osoby |
+
+## Co je pojištěno
+
+Pojištění se týká vkladů občanů i firem. Jde o běžné i termínované účty v korunách nebo v cizí měně. Součástí jsou i vklady ve stavebních spořitelnách se sídlem v České republice.
+
+Vkladem se rozumí peněžní prostředky svěřené bance, družstevní záložně nebo stavební spořitelně, které představují závazek vůči vkladateli na jejich výplatu. Účet v dolarech je pojištěn také, jen se vyplácí v korunách: GSFT platí v měně státu, kde je účet veden.
+
+## Co pojištěno není
+
+Pojištění vkladů se nevztahuje na:
+
+- dluhopisy, akcie, podílové listy, směnky a jiné cenné papíry;
+- vklady bank, družstevních záložen, obchodníků s cennými papíry a dalších finančních institucí;
+- vklady státu včetně zastupitelských úřadů cizích států;
+- podřízené dluhy, které může instituce zčásti zahrnout do svého kapitálu;
+- důchodové spoření, doplňkové penzijní spoření a životní pojištění;
+- prostředky vložené do investičních nástrojů v rámci dlouhodobého investičního produktu (DIP);
+- předplacené platební karty nespojené s žádným účtem, vydané ve formě elektronických peněz.
+
+Prakticky: když vám banka nabídne produkt s lákavým názvem, zjistěte, zda peníze leží na účtu, nebo jsou investovány do cenných papírů. Podle toho se pozná, zda se na ně pojištění vztahuje.
+
+## Jak se počítá limit
+
+Limit 100 000 EUR platí na jednoho klienta v jedné bance. Všechny vaše vklady v této bance se sčítají: běžný účet, termínovaný vklad i spořicí účet. Úroky se zahrnují k rozhodnému dni.
+
+Částka v eurech se přepočítá na koruny kurzem České národní banky vyhlášeným pro rozhodný den. GSFT na svých stránkách uvádí příklad: při kurzu 25 Kč za euro je limit 2 500 000 Kč. Je to ilustrace výpočtu, nikoli dnešní kurz.
+
+Máte-li účty ve dvou různých bankách, každá banka má limit zvlášť. Máte-li v jedné bance běžný i spořicí účet, limit je jeden pro oba.
+
+### Společné účty
+
+Je-li vklad veden pro dva a více spolumajitelů, má se za to, že jejich podíly jsou stejné. Pokud majitelé doložili jiné rozdělení a je zaznamenáno v evidenci banky, platí to.
+
+## Kdy pojištění zabere
+
+Pojistná událost nastane ve dvou případech: Česká národní banka oznámí, že banka není schopna dostát svým závazkům, nebo soud prohlásí úpadek banky. Rozhodným dnem je den, kdy GSFT obdržel písemné oznámení České národní banky. Od něj se počítá 7 pracovních dnů.
+
+Výplata se neomezuje na jediný den: probíhá po dobu 3 let od zahájení.
+
+K 7. prosinci 2026 GSFT na svém webu uvádí, že aktuálně neprobíhají žádné výplaty náhrad vkladů. Poslední dokončená výplata se týkala Sberbank CZ a probíhala od 9. 3. 2022 do 10. 3. 2025.
+
+## Jak peníze získat
+
+Základní náhradu, tedy částku do limitu, lze získat několika způsoby. Podle stránky GSFT zajišťuje výplatu vyplácející banka, v současnosti Komerční banka:
+
+- online: ověřit totožnost přes bankovní identitu nebo klíč KB a zadat číslo účtu; takto se peníze posílají jen na účty vedené v České republice;
+- osobně: na vybraných pobočkách vyplácející banky s platným průkazem totožnosti (občanský průkaz, pas, povolení k pobytu);
+- poštou nebo datovou schránkou: zaslat formulář „Žádost o převod plnění“;
+- přes zástupce: na základě úředně ověřené plné moci.
+
+Právnickým osobám se vyplácí pouze bezhotovostně. Podnikatelé navíc potřebují výpis z živnostenského rejstříku a dědicové doklad o nabytí pohledávky.
+
+Po ověření si vyberete účet pro převod nebo na pobočce hotovost. Aktuální termíny a podmínky každé výplaty zveřejňuje GSFT na stránce „Probíhající výplaty“.
+
+## Co s částkou nad limit
+
+Peníze, které limit nepokryl, je potřeba nárokovat v rámci likvidace nebo insolvenčního řízení. Kolik se podaří získat, záleží na konkrétním případu: obecné pravidlo neexistuje.
+
+Existuje i zvláštní případ, zvýšená náhrada. Může limit přesáhnout nejvýše o dalších 100 000 EUR a přísluší jen fyzickým osobám. Zákon takové situace vymezuje, například vyplacení vypořádání dědictví nebo peníze z prodeje bytu či domu. Časová podmínka: částka musí být na účet připsána nejdéle 3 měsíce před rozhodným dnem.
+
+Písemná žádost o výplatu zvýšené náhrady musí GSFT dojít do 2 měsíců od rozhodného dne. Rozhodnutí následuje do 4 měsíců. K žádosti se přikládají doklady, například soudní rozhodnutí nebo potvrzení pojišťovny. Formulář najdete na webu GSFT.
+
+Proto: prodali jste byt nebo jste zdědili? Uschovejte smlouvu, výpis s přijatou platbou a usnesení o dědictví.
+
+## Pobočky zahraničních bank
+
+Banky ze zemí Evropské unie, které v Česku působí přes pobočku, jsou pojištěny v zemi sídla. Vklady v pobočkách bank ze zemí mimo EU jsou součástí českého systému za stejných podmínek jako vklady v českých bankách. Jak je na tom vaše banka, zjistíte v seznamu „Pojištěné instituce“ na webu GSFT.
+
+Seznam zahrnuje banky se sídlem v Česku, stavební spořitelny, družstevní záložny a pobočky zahraničních bank. Nejste-li si jistí, kde je účet veden, najděte identifikaci banky ve smlouvě a porovnejte ji se seznamem.
+
+## Tři příklady výpočtu
+
+Čísla níže jsou smyšlená pro ilustraci a počítají se kurzem z příkladu GSFT, 25 Kč za euro, tedy s limitem 2 500 000 Kč.
+
+- V jedné bance leží 1 200 000 Kč na běžném účtu a 1 500 000 Kč na termínovaném vkladu. Dohromady 2 700 000 Kč, tedy o 200 000 Kč víc než limit. Těchto 200 000 Kč se do výplaty z pojištění nezapočítá.
+- V jedné bance 1 500 000 Kč na běžném účtu a 1 500 000 Kč v jiné bance. Každá banka má svůj limit a
+
+---
+
+## Daňové přiznání, nebo roční zúčtování: co má udělat zaměstnanec za rok 2026
+URL: https://cryptoczechia.com/cs/clanky/danove-priznani-nebo-rocni-zuctovani-zamestnanec-2026/ | Category: dane | Updated: 2026-12-08
+
+Konec roku. Mzdová účetní připomíná prohlášení, v pracovním chatu se někdo ptá, jestli letos podávat přiznání, a vy si nejste jistí, jestli jste v lednu vůbec něco podepsali. Odpověď záleží na třech věcech: kolik jste měli zaměstnavatelů, jestli jste u nich podepsali prohlášení k dani a jestli jste měli ještě jiné příjmy.
+
+Pokud jste celý rok 2026 pobírali mzdu od jednoho zaměstnavatele nebo postupně od několika, u každého z nich jste podepsali prohlášení a jiné příjmy vám nepřesáhly 20 000 Kč, daňové přiznání za rok 2026 podávat nemusíte. Místo něj můžete nejpozději do 15. února 2027 požádat posledního zaměstnavatele o roční zúčtování záloh. Je to pondělí.
+
+*Jde o obecné informace, nikoli o daňové poradenství. V nestandardních případech se obraťte na daňového poradce nebo na finanční úřad.*
+
+## Stručně: co dělat ve vaší situaci
+
+| Vaše situace v roce 2026 | Přiznání | Co udělat a do kdy |
+|---|---|---|
+| Jeden zaměstnavatel nebo několik postupně, prohlášení podepsané u každého, ostatní příjmy do 20 000 Kč | není povinné | lze požádat posledního zaměstnavatele o roční zúčtování do 15. 2. 2027 |
+| Ostatní příjmy nad 20 000 Kč (pronájem, prodej majetku, podnikání) | povinné | podat samostatně, lhůty v [článku o přiznání za rok 2026](article:priznani-2026) |
+| Prohlášení k dani zaměstnavateli nepodepsáno | povinné, roční zúčtování nebude | podat samostatně |
+| Část roku v paušálním režimu a daň za rok se nerovná paušální dani | povinné | podat samostatně |
+| Nerezident, který uplatňuje slevy (například na manžela nebo dítě) nebo odpočty | povinné | podat samostatně |
+| Podáváte přiznání dobrovolně, například jste zmeškali 15. únor | vaše právo | roční zúčtování se pak neprovádí |
+
+Podklad: § 38g a § 38ch zákona č. 586/1992 Sb., o daních z příjmů, v platném znění od 1. srpna 2026, a vysvětlení Finanční správy.
+
+## Komu přiznání odpadá
+
+Zákon to říká takto: daňové přiznání není povinen podat poplatník, který má příjmy ze závislé činnosti pouze od jednoho plátce daně nebo postupně od více plátců. Podmínky jsou dvě. První: u všech těchto plátců učinil na příslušné zdaňovací období prohlášení k dani. Druhá: kromě osvobozených příjmů a příjmů zdaněných srážkou nemá jiné příjmy podle § 7 až 10 zákona (podnikání, pronájem, kapitálový majetek a ostatní) vyšší než 20 000 Kč.
+
+Slovo „postupně“ si zapamatujte. Pokud jste v červnu změnili práci, je to váš případ: zúčtování provede poslední zaměstnavatel na základě dokladů od předchozích. Pokud pobíráte dvě mzdy současně, vzorec ze zákona na vás přímo nepasuje a svou situaci je lépe ověřit na finančním úřadě. Finanční správa zvlášť uvádí, že příjem z DPP u druhého zaměstnavatele sám o sobě nebrání žádosti o roční zúčtování.
+
+Obecné pravidlo povinného přiznání zní dnes takto: roční příjmy podléhající dani přesáhly 50 000 Kč. Zaměstnance s jednou mzdou a podepsaným prohlášením chrání výjimka výše, takže se na něj tento limit nevztahuje.
+
+## 🧾 Co je roční zúčtování a jak o ně požádat
+
+Zaměstnavatel vám během roku srážel zálohy na daň a každý měsíc zohledňoval slevu na poplatníka. Základní sleva na poplatníka činí pro rok 2026 30 840 Kč. Na konci roku se sražené zálohy porovnají s daní, která by vyšla za celý rok, a rozdíl se vrací.
+
+Postup podle § 38ch zákona vypadá takto:
+
+1. Do 15. února 2027 podáte poslednímu zaměstnavateli písemnou žádost o roční zúčtování. Finanční správa uvádí tiskopis MFin 5457/B; pro rok 2025 platil vzor č. 4, aktuální vzor si ověřte na webu Finanční správy.
+2. Ve stejném termínu předáte zaměstnavateli doklady od všech předchozích zaměstnavatelů za rok 2026. Pokud je do 15. února nepředložíte, zaměstnavatel zúčtování neprovede.
+3. Zaměstnavatel daň vypočte a zúčtování provede nejpozději do 31. března 2027. Je to středa.
+4. Přeplatek vrátí nejpozději při zúčtování mzdy za březen, pokud celkově přesahuje 50 Kč. Toto pravidlo platí pro ty, kdo neuplatňují daňové zvýhodnění na děti. U zvýhodnění na děti se postupuje podle § 35d zákona.
+5. Vyjde-li nedoplatek, ze mzdy se vám nesráží. Zákon to říká přímo: nedoplatek se poplatníkovi nesráží.
+
+Předchozí zaměstnavatel je povinen na vaši žádost vystavit doklad o souhrnných údajích za období, kdy vám vyplácel mzdu, a to nejpozději do deseti dnů od podání žádosti (§ 38j zákona). Požádejte o něj hned po odchodu, ne až v únoru.
+
+Zvláštní pravidlo platí pro nové okolnosti, které zakládají nárok na slevu nebo daňové zvýhodnění. Prokázat je zaměstnavateli musíte nejpozději do konce kalendářního měsíce, v němž nastaly, při nástupu do práce do 30 dnů. Narodí-li se dítě, máte na doložení 30 dní po narození (§ 38k zákona). Zaměstnavatel přihlédne k dokladům od měsíce následujícího po tom, v němž mu je předložíte.
+
+Roční zúčtování se provádí jen tomu, kdo přiznání nepodává a ani nemá povinnost ho podat. Pokud přiznání podáte, zaměstnavatel zúčtování neprovede.
+
+## Jaké doklady budete potřebovat
+
+K odpočtům od základu daně potřebuje zaměstnavatel potvrzení. Podle § 38l zákona jde například o:
+
+- potvrzení příjemce daru o výši a účelu daru;
+- smlouvu o úvěru a každoroční potvrzení banky nebo stavební spořitelny o zaplacených úrocích z hypotéky nebo úvěru na bydlení za uplynulý rok.
+
+Seznam v zákoně je delší a závisí na druhu odpočtu. Dokud je prosinec, ověřte si svůj druh odpočtu v zákoně nebo u zaměstnavatele. Všechny slevy a odpočty shrnuje náš [přehled daňových slev a odpočtů](/cs/clanky/danove-slevy-a-odpocty-v-cesku-2026-2027-kompletni-prehled/).
+
+## Kdy přiznání podat musíte
+
+Ze zákona a z vysvětlení Finanční správy vyplývají tyto případy:
+
+- máte jiné příjmy nad 20 000 Kč, například z pronájmu bytu, prodeje majetku nebo podnikání;
+- prohlášení k dani není podepsáno: podle Finanční správy platí, že pokud není u DPP prohlášení podepsáno, roční zúčtování nelze provést a přiznání se podat musí;
+- vyplatili vám mzdu za minulá léta, která se nepovažovala za váš příjem v roce výplaty;
+- v roce 2026 jste byli v paušálním režimu a daň za rok se nerovná paušální dani;
+- jste nerezident a uplatňujete slevy podle § 35ba odst. 1 písm. b) až e), daňové zvýhodnění nebo nezdanitelnou část základu daně;
+- zaměstnavatel oznámil finančnímu úřadu nedoplatek na dani vzniklý vaším zaviněním.
+
+S kryptoaktivy je to samostatná kapitola: příjem z prodeje může spadat pod osvobození, ale nemusí. Jak to ověřit a kam to zapsat, popisujeme v textech [daně z kryptoměn v Česku](article:dane) a [jak uvést krypto v přiznání](article:priznani); tříletý test i limit 100 000 Kč za vás ověří [kalkulačka daně z kryptoměn](/cs/ka
+
+---
+
+## Co se mění od 1. ledna 2027: 11 změn pro vaši peněženku
+URL: https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/ | Category: dane | Updated: 2026-12-12
+
+Představte si obyčejné lednové ráno 2027. Na stole leží výplatní páska, v e-mailu připomínka, že první záloha živnostníka je splatná do dvacátého, a na benzince si vzpomenete, dokdy vám platí dálniční známka. Všechno to spojuje jediný den: 1. ledna 2027.
+
+Níže jsou jen změny, které už jsou zapsané v zákoně, nařízení vlády nebo v oficiálním rozhodnutí. Co se teprve projednává, je v krátké sekci na konci.
+
+> **Hlavní:** Od 1. 1. 2027 stoupá minimální mzda na 24 900 Kč měsíčně, paušální daň v prvním pásmu na 9 661 Kč a základní výměra důchodu na 5 170 Kč. Roční dálniční známka zůstává za 2 570 Kč.
+
+| Co se mění | V roce 2026 | Od 1. 1. 2027 | Koho se týká |
+|---|---|---|---|
+| Minimální mzda | 22 400 Kč měsíčně, 134,40 Kč za hodinu | 24 900 Kč měsíčně, 148,30 Kč za hodinu | zaměstnanci |
+| Paušální daň, 1. pásmo | 9 162 Kč měsíčně | 9 661 Kč měsíčně | OSVČ v paušálním režimu |
+| Minimální záloha na zdravotní pojištění | 3 306 Kč | 3 488 Kč | OSVČ mimo paušál |
+| Základní výměra důchodu | 4 900 Kč | 5 170 Kč, procentní výměra +0,2 % | důchodci |
+| Roční dálniční známka | 2 570 Kč | 2 570 Kč, jednodenní nahrazena 24hodinovou | řidiči |
+| Regulovaná složka elektřiny (nízké napětí) | úroveň 2026 | v průměru +2,8 % | domácnosti |
+| Regulovaná složka plynu | úroveň 2026 | v průměru +3,6 % | domácnosti |
+| Sleva na studenta | neuplatňuje se | 4 020 Kč ročně | studenti do 26 let, kteří platí daň |
+| Školkovné | neuplatňuje se | až 24 900 Kč na dítě ročně | rodiče dětí ve školce |
+| Hranice pro nemocenské pojištění u DPP | 12 000 Kč | 12 500 Kč | pracující na dohodu |
+| EET 2.0 | není | start 1. ledna | podnikatelé s pokladnou |
+
+## 💶 Minimální mzda: o 2 500 Kč hrubého víc
+
+Ministerstvo práce a sociálních věcí vyhlásilo pro rok 2027 **minimální mzdu 24 900 Kč měsíčně a 148,30 Kč za hodinu** při čtyřicetihodinovém týdnu ([sdělení MPSV č. 171/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-171)). V roce 2026 je to 22 400 Kč a 134,40 Kč ([č. 356/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-356)).
+
+Pro člověka na minimálce to znamená **o 2 500 Kč hrubého měsíčně víc** (24 900 − 22 400), tedy zhruba o 11 %. Na hodině je rozdíl 13,90 Kč.
+
+Kolik z toho zbude po odvodech, závisí na daních a pojistném. Princip čisté mzdy na datech roku 2026 jsme rozebírali v textu o [minimální a průměrné mzdě](/cs/clanky/minimalni-prumerna-mzda-2026-cisty-plat/).
+
+## Paušální daň: o 499 Kč měsíčně víc
+
+V prvním pásmu paušální daně (jedna měsíční platba živnostníka místo samostatných záloh) stoupá záloha z 9 162 Kč (tolik se platí v roce 2026 po zpětném červencovém snížení) na **9 661 Kč měsíčně**. Rozdíl je 499 Kč měsíčně, za rok 5 988 Kč. Rozpadá se takto:
+
+- 317 Kč jde na důchodové pojištění (5 756 → 6 073 Kč),
+- 182 Kč na zdravotní (3 306 → 3 488 Kč),
+- daňová část zůstává 100 Kč ([Finanční správa](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)).
+
+Druhé a třetí pásmo se nemění: 16 745 a 27 139 Kč. První lednová platba musí být na účtu finančního úřadu nejpozději **20. ledna 2027**.
+
+> **Termín:** Kdo chce změnit pásmo, vstoupit do režimu nebo z něj vystoupit, má čas do pondělí **11. ledna 2027**. Formuláře úřad zveřejní 10. prosince 2026 ([tisková zpráva](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)).
+
+## OSVČ mimo paušál: zdravotní záloha 3 488 Kč
+
+Minimální měsíční záloha OSVČ na zdravotní pojištění činí pro rok 2027 **3 488 Kč**: tolik činí zdravotní složka platby v 1. pásmu podle Finanční správy ([Finanční správa](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)). V roce 2026 to je 3 306 Kč ([VZP](https://www.vzp.cz/platci/informace/osvc/zalohy-na-pojistne/minimalni-vyse-zaloh)). Rozdíl je 182 Kč měsíčně, 2 184 Kč za rok.
+
+Kdo má v bance trvalý příkaz na minimum, měl by ho upravit od lednové zálohy.
+
+## Důchody: základní výměra o 270 Kč výš
+
+Nařízení vlády č. 177/2026 Sb. zvyšuje základní výměru na **5 170 Kč**, tedy o 270 Kč, a procentní výměru o 0,2 % ([zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-177)). Průměrný starobní důchod podle MPSV vzroste na 22 196 Kč ([MPSV](https://mpsv.gov.cz/vlada-schvalila-valorizaci-duchodu-prumerny-duchod-vzroste-na-22-196-korun-k-tomu-duchodci-obdrzi-jednorazove-2-000-korun-navic)).
+
+Nařízení je ze dne 21. září 2026 a účinnosti nabývá 1. ledna 2027. Přidání má dvě části: pevných 270 Kč k základní výměře a 0,2 % k procentní.
+
+## Dálniční známka: cena stejná, pravidla jiná
+
+Zákon č. 221/2026 Sb. zapisuje ceny přímo do textu a ruší automatickou valorizaci. Pro rok 2027 platí tyto ceny ([zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-221)):
+
+- **rok 2 570 Kč**
+- **30 dnů 480 Kč**
+- **10 dnů 300 Kč**
+- **24 hodin 230 Kč**
+
+Ministerstvo dopravy uvádí, že ceny zůstávají na úrovni letošního roku ([md.gov.cz](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Poslanecka-snemovna-schvalila-zmrazeni-cen-dalnicn)).
+
+Jednodenní známka se mění na 24hodinovou a platí 24 hodin od data nákupu. Protože je ceník teď přímo v zákoně, k jakémukoli zdražení by bylo potřeba zákon změnit.
+
+## Elektřina a plyn: roste jen regulovaná část
+
+Energetický regulační úřad vydal 30. listopadu 2026 ceny na rok 2027. Regulovaná část pro domácnosti na nízkém napětí **vzroste v průměru o 2,8 %**, u plynu pro domácnosti a maloodběratele **o 3,6 %**.
+
+Příspěvek na podporované zdroje (POZE) zůstává pro odběratele nulový, celou podporu platí stát ([ERÚ](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)).
+
+Dopad na fakturu závisí na regionu, sazbě a spotřebě. Modelový příklad: pokud regulovaná část vaší měsíční platby za elektřinu činí 1 000 Kč, průměrný nárůst je zhruba 28 Kč. Cenu samotné energie určuje dodavatel.
+
+## 🎓 Slevy na studenta a školkovné
+
+Zákon č. 180/2026 Sb. přidává do daně z příjmů dvě slevy, poprvé za zdaňovací období 2027 ([zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-180)):
+
+- **Sleva na studenta:** 4 020 Kč ročně (335 Kč měsíčně), dokud se poplatník soustavně připravuje na povolání, nejdéle do 26 let, u prezenčního doktorského studia do 28 let.
+- **Školkovné:** sleva se rovná prokázaným výdajům na školku, nejvýše však minimální mzdě na dítě. Pro rok 2027 je to 24 900 Kč.
+
+O termínech přiznání za rok 2026 píšeme v přehledu [daňové přiznání za rok 2026](/cs/clanky/danove-priznani-za-rok-2026-te
+
+---
+
+## České banky a kryptoměny v roce 2026: SEPA platby, proč banky blokují účty a jak předejít potížím
+URL: https://cryptoczechia.com/cs/clanky/ceske-banky-a-kryptomeny-2026-sepa-platby-blokace-uctu-mica/ | Category: regulace | Updated: 2026-12-08
+
+**V Česku žádný zákon nezakazuje posílat peníze z běžného bankovního účtu na licencovanou kryptoslužbu ani přijímat výnosy z prodeje kryptoaktiv zpět na účet.** Každá banka však podléhá zákonu proti praní špinavých peněz (č. 253/2008 Sb., AML) a posuzuje rizikovost plateb individuálně, proto může u větších nebo neobvyklých převodů požádat o doložení původu prostředků.
+
+## 🏦 Blokují české banky platby spojené s kryptoměnami v roce 2026?
+
+České banky platby plošně nezakazují, ale od 1. července 2026 (po skončení přechodného období MiCA) rozlišují, zda druhá strana drží evropskou licenci CASP. Převody k neregulovaným subjektům mimo EU nebo neobvyklé příchozí částky bez doložené historie častěji spouštějí automatickou AML kontrolu.
+
+## Jaké dokumenty si banka může vyžádat při AML kontrole?
+
+Pokud banka pozdrží příchozí převod z prodeje kryptoměn nebo se dotáže na původ peněz, obvykle stačí předložit přehlednou dokumentaci:
+
+- **Výpis z bankovního účtu** prokazující původní vklad peněz (ze mzdy, podnikání nebo úspor).
+- **Historii nákupů a prodejů** (export z účtu u licencovaného poskytovatele v CSV/PDF).
+- **Potvrzení o licenci protistrany**: zda má poskytovatel oprávnění v [registru licencovaných kryptoslužeb MiCA](/cs/licencovane-kryptosluzby/) (návod: [jak ověřit licenci MiCA](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/)).
+- **Daňové přiznání**, pokud jste příjmy z kryptoaktiv v minulých letech danili (viz náš návod [jak uvést kryptoměny v daňovém přiznání](/cs/clanky/priznani-k-dani-z-kryptomen-navod/)).
+
+## 🛡️ Jak snížit riziko zbytečného zdržení nebo blokace účtu?
+
+Nejjednodušší prevencí je **posílat i přijímat peníze výhradně na vlastní účet vedený na vaše jméno** a vyhnout se převodům od neznámých třetích osob (např. při neověřeném P2P prodeji). Před větším výběrem v řádu stovek tisíc korun je rozumné mít předem připravený export transakcí a zkontrolovat případnou daňovou povinnost v naší [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+
+Od 1. července 2026 smějí kryptoslužby nabízet jen firmy s povolením nebo řádným oznámením; čísla shrnuje [náš článek o konci přechodného období MiCA](article:mica-konec).
+
+*Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
+
+**K tématu:** [jakou banku vybrat v Česku: srovnání 10 bank podle poplatků](/cs/clanky/jakou-banku-vybrat-v-cesku-2027-ucty-poplatky-karty-prevody/).
+
+## Zdroje
+
+- [e-Sbírka: Zákon č. 253/2008 Sb. (AML zákon)](https://www.e-sbirka.cz/sb/2008/253)
+- [EUR-Lex: Nařízení (EU) 2023/1114 (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
+- [Česká národní banka: Dohled nad finančním trhem a seznamy subjektů](https://www.cnb.cz/cs/dohled-financni-trh/)
+
+---
+
+## Daně z kryptoměn pro OSVČ a s.r.o. v Česku (2026–2027): paušální daň, účetnictví a DPH
+URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-osvc-sro-cesko-2026-2027-ucetnictvi/ | Category: dane | Updated: 2026-12-11
+
+Kolik daně z kryptoměn zaplatíte, v Česku rozhoduje hranice mezi soukromým investováním a podnikáním. Běžná fyzická osoba může využít osvobození podle zákona o daních z příjmů (č. 586/1992 Sb., ZDP). Jakmile ale kryptoměny vstoupí do **obchodního majetku** nebo s nimi soustavně podnikáte, osvobození končí.
+
+Níže jsou pravidla pro roky 2026 a 2027 pro soukromé držení (§ 10), režim OSVČ (§ 7 a *paušální daň*) a společnost s ručením omezeným (s.r.o.).
+
+> **Hlavní:** Soukromý držitel může využít limit 100 000 Kč a tříletý časový test. Kryptoměny v obchodním majetku o obojí přicházejí, a to ještě 3 roky po skončení podnikání. OSVČ v paušálním režimu nesmí mít neosvobozené vedlejší příjmy nad 50 000 Kč ročně a s.r.o. platí 21 % bez osvobození.
+
+%%facts: 100 000 Kč|hodnotový test za rok; 3 roky|časový test; 50 000 Kč|strop vedlejších příjmů u paušálu; 21 %|daň s.r.o.%%
+
+## 👤 Fyzická osoba (§ 10 ZDP): limity a progresivní sazba
+
+Soukromý držitel mimo podnikání zdaňuje neosvobozené příjmy v § 10 ZDP sazbou **15 %**, nad 36násobek průměrné mzdy sazbou **23 %** (hranice je **1 762 812 Kč** za rok 2026 a **1 859 868 Kč** za rok 2027).
+
+Osvobození mají dvě hlavní cesty (podrobnosti v průvodci [daně z kryptoměn v ČR 2026](/cs/clanky/dane-z-kryptomen-2026/)):
+- **Hodnotový test (§ 4(1)(zj)):** osvobozeno při **hrubém úhrnu příjmů** do **100 000 Kč** ročně. **Výslovně se netýká tokenů elektronických peněz (EMT)**, jako jsou USDC či EURC.
+- **Časový test (§ 4(1)(zk), § 4(3)):** osvobozeno při držbě **delší než 3 roky**, s ročním stropem **40 milionů Kč**, který pro kryptoaktiva zůstal zachován i poté, co jej zákon č. 360/2025 Sb. od ledna 2026 zrušil u akcií.
+
+## 💼 OSVČ (§ 7 ZDP) a past limitu 50 000 Kč u paušální daně
+
+Pokud OSVČ přijímá kryptoměny jako úhradu za fakturované zboží či služby nebo obchoduje soustavně jako podnikatel, jde o příjem podle **§ 7 ZDP** oceňovaný kurzem ČNB ke dni přijetí platby. Kryptoaktiva, která jsou nebo byla součástí **obchodního majetku**, jsou **vyloučena** z limitu 100 000 Kč i tříletého testu. Toto omezení trvá ještě **3 roky po skončení podnikání** dle § 7.
+
+Řada živnostníků využívá **paušální daň** (§ 2a a § 7a ZDP, limit obratu 2 mil. Kč/rok):
+- **Měsíční zálohy 2026:** I. pásmo **9 162 Kč**, II. pásmo **16 745 Kč**, III. pásmo **27 139 Kč**.
+- **Měsíční zálohy 2027:** I. pásmo roste na **9 661 Kč**, II. a III. pásmo zůstávají beze změny. Oznámení ke vstupu či změně pro rok 2027 je nutné podat do **11. ledna 2027**, první lednová platba je splatná **20. ledna 2027**.
+
+**Pozor na strop 50 000 Kč vedlejších příjmů:** Poplatník v paušálním režimu nesmí mít v kalendářním roce souhrn hrubých **neosvobozených** příjmů podle §§ 7(1)(d), 8, 9 a 10 vyšší než **50 000 Kč**. Kryptoměnové příjmy řádně **osvobozené** dle § 4(1)(zj) nebo zk) se do tohoto stropu nepočítají.
+
+Naopak **neosvobozené** soukromé prodeje (např. obchody s EMT jako USDC/EURC, krátkodobé prodeje nad rámec 100tisícového limitu nebo výnosy ze stakingu) se započítávají v **hrubé výši** a překročení 50 000 Kč nárok na paušální daň pro daný rok ruší. Scénáře si ověřte v [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+
+## 🏢 Česká s.r.o.: 21% daň a zásoby „svého druhu“
+
+Společnost s ručením omezeným (s.r.o.) podléhá rovné **21% dani z příjmů právnických osob (DPPO)** podle § 21 ZDP a osobní osvobození nemůže využít.
+
+Podle zákona o účetnictví č. 563/1991 Sb., vyhlášky č. 500/2002 Sb. a sdělení Ministerstva financí ČR se digitální měny neúčtují jako peníze ani cizí měny, ale jako **zásoby „svého druhu“**:
+- Oceňují se výhradně v **historické pořizovací ceně** v Kč.
+- **Neúčtují se kurzové rozdíly** (účty 563/663) ani přecenění na reálnou hodnotu směrem nahoru.
+- Pokles tržní ceny pod pořizovací k 31. prosinci se zachytí účetní **opravnou položkou**, která však zpravidla **není daňově uznatelná** až do okamžiku prodeje či úbytku.
+- Úbytek při prodeji se oceňuje metodou FIFO nebo váženým průměrem; postup pro soukromé přiznání shrnuje [návod k daňovému přiznání](/cs/clanky/priznani-k-dani-z-kryptomen-navod/).
+
+## DPH: dopad rozsudku *Hedqvist*
+
+Podle rozsudku Soudního dvora EU *Hedqvist* (C-264/14, 22. října 2015) a zákona o DPH č. 235/2004 Sb. (§ 51 odst. 1 písm. c) a § 54 odst. 1 písm. i)) je čistá směna fiat měny za kryptoměnu a zpět **osvobozena od DPH bez nároku na odpočet**. Pokud však podnikatel přijímá kryptoměnu za standardní zdanitelné zboží či služby, DPH se odvádí běžným způsobem v Kč ke dni uskutečnění zdanitelného plnění (DUZP).
+
+| Kritérium | Fyzická osoba (§ 10 ZDP) | OSVČ (§ 7 / *paušální daň*) | Společnost s.r.o. (DPPO) |
+|---|---|---|---|
+| **Sazba daně** | 15 % / 23 % progresivně | Pevná měsíční platba nebo 15 % / 23 % | Rovná **21 % DPPO** |
+| **Osvobození** | ≤ 100 tis. Kč (bez EMT); > 3 roky (max. 40 mil.) | **Žádné** u obch. majetku; **50 tis. Kč** limit neosvob. §§ 8–10 | **Žádné** |
+| **Evidence / účetnictví** | Evidence nákupů (FIFO / průměr) | Daňová evidence / sledování limitů paušálu | Podvojné účetnictví: **zásoby „svého druhu“** |
+| **Ocenění ke konci roku** | Zdanění až při realizaci | Kurz ČNB ke dni přijetí / fakturace | Historická cena v Kč; bez kurzových rozdílů |
+| **DPH** | Mimo předmět DPH (soukromě) | Směna osvobozena (*Hedqvist*); zboží v Kč k DUZP | Směna osvobozena; zboží/služby v Kč k DUZP |
+
+Další úpravy platné od nového roku shrnuje přehled [změny od 1. ledna 2027](/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
+
+*Upozornění: Tento materiál má pouze informativní charakter a nepředstavuje daňové, účetní, právní ani investiční poradenství.*
+
+## Zdroje
+
+- e-Sbírka: Zákon č. 586/1992 Sb., o daních z příjmů (§ 2a, § 4(1)(zj)–(zk), § 4(3), § 7, § 7a, § 10, § 16, § 21): https://www.e-sbirka.cz/sb/1992/586
+- Zákon č. 563/1991 Sb., o účetnictví, vyhláška č. 500/2002 Sb. a sdělení MF ČR k účtování digitálních měn
+- Zákon č. 235/2004 Sb., o DPH (§ 51, § 54) a rozsudek SDEU C-264/14 (*Hedqvist*)
+
+---
+
+## České banky a převody z kryptoburz (2026–2027): AML kontroly, SEPA a jak předejít blokaci účtu
+URL: https://cryptoczechia.com/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/ | Category: regulace | Updated: 2026-12-11
+
+Pro většinu držitelů kryptoměn v Česku není největší otázkou, jak Bitcoin koupit, ale jak **bezpečně převést peníze přes českou banku**. Po skončení přechodného období nařízení **MiCA** (1. července 2026) a zpřísnění bankovního dohledu jsou pravidla čitelnější: banky neblokují klienty za samotné slovo „krypto“, ale přísně hlídají nelicencované platformy a nejasný původ prostředků.
+
+> **Hlavní:** Banky dnes nejdřív zkoumají, zda má burza licenci CASP. Blokace nejčastěji způsobí P2P platby od cizích lidí a odlišné jméno odesílatele. Vybírejte na účet na vlastní jméno a mějte připravené čtyři doklady o původu peněz.
+
+## Co se v českých bankách změnilo po MiCA
+
+Ještě před rokem nahlížela řada compliance oddělení na jakýkoli kryptopřevod se stejnou nedůvěrou. Dnes rozhoduje především **status poskytovatele (CASP)** v registru ČNB nebo evropském registru ESMA.
+
+- **Převody od licencovaných CASP** (českých či s evropským pasem MiCA) procházejí standardním screeningem výrazně hladčeji, pokud jméno majitele účtu na burze odpovídá majiteli bankovního účtu.
+- **P2P převody od cizích fyzických osob** zůstávají nejčastějším důvodem okamžité blokace účtu podle zákona proti praní špinavých peněz (AML, č. 253/2008 Sb.). Banka vidí příchozí platbu od neznámé osoby a účet preventivně pozastaví. Jiný druh blokace, kvůli sankcím, rozebírá článek [zmrazený účet a sankce: co rozhodl Ústavní soud](/cs/clanky/zmrazeny-ucet-sankce-ustavni-soud-co-delat/).
+- **Převody z offshore burz bez evropské licence** bankovní brány stále častěji automaticky odmítají nebo posílají k manuální kontrole.
+
+## 🚩 5 nejčastějších spouštěčů AML kontroly
+
+| Spouštěč | Proč banka reaguje | Jak riziko snížit |
+|---|---|---|
+| **P2P směna s cizím účtem** | Nelze doložit původ peněz protistrany; vysoké riziko podvodných řetězců. | Využívat pouze přímé SEPA/CZK převody z licencovaných burz na vlastní jméno. |
+| **Skokový nárůst obratu** | Na běžný účet náhle dorazí částka několikanásobně převyšující běžný příjem. | U většího výběru předem informovat bankéře a mít připravené doklady. |
+| **Dělení částky (structuring)** | Série menších převodů těsně pod limity vypadá jako snaha obejít monitoring. | Poslat jeden transparentní převod s doložitelnou historií. |
+| **Odlišné jméno odesílatele** | Platba dorazí z účtu příbuzného, známého nebo cizí firmy. | Převádět fiat výhradně mezi účty vedenými na stejnou osobu. |
+| **Offshore platforma bez MiCA** | Zvýšené regulatorní a sankční riziko. | Ověřit provozovatele předem v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/). |
+
+## 📁 Jaké doklady mít připravené před výběrem
+
+Pokud banka zašle výzvu k **prokázání původu finančních prostředků**, lhůta bývá 5 až 14 dní. Připravte si složku předem:
+
+1. **Původní fiat vstup:** bankovní výpis dokládající, odkud pocházely peníze při prvotním nákupu kryptoměn (mzda, příjmy OSVČ, prodej majetku).
+2. **Kompletní historie obchodů z burzy (CSV/PDF):** výpis vkladů, nákupů, prodejů a výběrů.
+3. **Potvrzení vlastnictví účtu:** výpis nebo potvrzení z licencované burzy se jménem a dokončeným KYC.
+4. **Daňové posouzení:** pokud spadáte pod tříletý časový test (do 40 mil. Kč) nebo hodnotový test do 100 000 Kč ročně, přiložte přehled. Orientační výpočet si uděláte v naší [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/). Kam zdanitelný příjem v přiznání patří, vysvětluje návod [přiznání k dani z kryptoměn](/cs/clanky/priznani-k-dani-z-kryptomen-navod/).
+
+## Bezpečný postup výběru do CZK nebo EUR
+
+1. Ověřte licenci CASP u ČNB / ESMA v [registru MiCA](/cs/licencovane-kryptosluzby/).
+2. Porovnejte celkové poplatky a spready ve [srovnání českých kryptosměnáren a burz](/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/).
+3. Zvolte přímý **SEPA převod v EUR** nebo tuzemský **CZK převod** výhradně na vlastní účet.
+4. Uložte si PDF potvrzení a CSV historii lokálně. Ochrání vás při kontrole banky i finančního úřadu.
+
+Jste v Česku jako cizinec? Náš průvodce [český bankovní účet pro cizince](/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/) vysvětluje SEPA, SWIFT a AML kontroly u zahraničních převodů.
+
+*Článek má informativní charakter a nepředstavuje právní, bankovní ani investiční poradenství.*
+
+**K tématu:** [jakou banku vybrat v Česku: srovnání 10 bank podle poplatků](/cs/clanky/jakou-banku-vybrat-v-cesku-2027-ucty-poplatky-karty-prevody/).
+
+## Zdroje
+
+- Česká národní banka (ČNB — dohled a registr CASP): https://www.cnb.cz/
+- Finanční analytický úřad (FAÚ — AML zákon č. 253/2008 Sb.): https://fau.gov.cz/
+- ESMA MiCA Interim Register: https://www.esma.europa.eu/
+
+---
+
+## DAC8: Brusel dal Česku dva měsíce. Co to znamená pro držitele kryptoměn
+URL: https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/ | Category: dane | Updated: 2026-12-01
+
+**DAC8** je evropská směrnice, která zavádí automatické hlášení kryptotransakcí daňovým úřadům. Jde o unijní verzi standardu OECD známého jako CARF (Crypto-Asset Reporting Framework). Pravidla se vztahují na transakce **od 1. ledna 2026** a první výměna údajů mezi daňovými správami členských států má proběhnout do **30. září 2027**.
+
+> **Hlavní:** Komise dala Česku dva měsíce na plné převzetí DAC8. Platformy sbírají údaje o klientech od 1. ledna 2026 a daňová pravidla pro drobné investory zůstávají stejná.
+
+## Co se stalo 19. listopadu
+
+Evropská komise poslala Česku a Španělsku **odůvodněné stanovisko**, protože směrnici DAC8 dosud plně nepřevzaly do svých zákonů (u Česka jde o řízení INFR(2026)0032). Obě země mají **dva měsíce** na nápravu. Jinak může Komise věc předat Soudnímu dvoru EU.
+
+Už v lednu 2026 poradenská společnost Grant Thornton upozorňovala, že unijní pravidla platí, ale český prováděcí zákon zatím schválen nebyl. Finanční správa přitom opakovaně uváděla, že povinnosti se uplatní od 1. ledna 2026 a detaily se mohou v legislativním procesu ještě změnit.
+
+## 📋 Co platformy sbírají
+
+Poskytovatelé služeb s kryptoaktivy zjišťují o každém klientovi:
+
+- jméno a adresu,
+- daňovou rezidenci a daňové identifikační číslo,
+- údaje o transakcích: směny kryptoměn za koruny či eura, směny mezi kryptoměnami a převody, s ročními součty podle aktiva a typu transakce.
+
+Za nesplnění povinností hrozí platformám vysoké pokuty, v krajním případě i zákaz činnosti.
+
+## Týká se to i vás?
+
+Ano, i když Česko směrnici převzalo pozdě. Pokud používáte platformu z jiného státu EU, ta vaše údaje nahlásí **svému** daňovému úřadu a ten je pošle do Česka. Prakticky to znamená, že příjmy z prodeje kryptoměn, které nesplní podmínky osvobození, už nebude snadné „přehlédnout“.
+
+Pro drobné investory se nic nemění na samotných daňových pravidlech: prodej po více než **3 letech** držení nebo příjmy do **100 000 Kč** ročně zůstávají osvobozené. Podrobnosti najdete v našem [průvodci daněmi z kryptoměn](article:dane). Novinkou je, že úřad bude mít data k dispozici.
+
+## ✅ Co udělat už teď
+
+1. Uchovávejte výpisy z burz a peněženek, hlavně datum a cenu nákupu: rozhodují o časovém testu i o výdajích. Kdy který nákup splní tříletou lhůtu, spočítá [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+2. Sledujte roční součet příjmů z prodejů kvůli limitu 100 000 Kč. Daň nad tímto limitem odhadne [kalkulačka daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+3. U vyšších částek se poraďte s daňovým poradcem.
+
+Co stihnout do konce roku, shrnuje náš [daňový checklist ke kryptoměnám do 31. prosince 2026](/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/).
+
+## Časté otázky
+
+### Od kdy se kryptotransakce hlásí?
+
+Sběr údajů se týká transakcí od 1. ledna 2026. První výměna mezi daňovými správami EU je naplánovaná do 30. září 2027.
+
+### Musím sám něco hlásit podle DAC8?
+
+DAC8 ukládá povinnosti platformám, ne jednotlivcům. Vaše vlastní povinnost přiznat zdanitelný příjem v [daňovém přiznání](article:priznani) se nemění.
+
+## Zdroje
+
+- [crypto.news: EU gives Czechia and Spain two months to act on DAC8](https://crypto.news/eu-dac8-czechia-spain-crypto-tax-reporting/)
+- [Grant Thornton: DAC 8 — new obligation for crypto platforms and their users in 2026](https://www.grantthornton.cz/en/news/dac-8-new-obligation-for-crypto-platforms-and-their-users-in-2026/)
+- [ARROWS: MiCA, DAC8, DORA and Travel Rule — 2026 compliance for Czech crypto exchanges](https://arws.cz/news-at-arrows/mica-dac8-dora-and-travel-rule)
+- [Wikipedia: Directive on Administrative Co-operation in the field of Taxation](https://en.wikipedia.org/wiki/Directive_on_Administrative_Co-operation_in_the_field_of_Taxation_(2011/16))
+
+---
+
+## Pět měsíců po konci přechodného období MiCA: licenci v Česku má 11 firem
+URL: https://cryptoczechia.com/cs/clanky/mica-konec-prechodneho-obdobi-11-licenci/ | Category: regulace | Updated: 2026-12-09
+
+Evropské nařízení o trzích kryptoaktiv **MiCA** se na poskytovatele kryptoslužeb vztahuje od 30. prosince 2024. Česko využilo nejdelší možné **přechodné období**: firmy, které podnikaly na živnostenský list, mohly fungovat až do **1. července 2026**, pokud včas požádaly o povolení. Toto období skončilo a od léta platí jednoduché pravidlo: kryptoslužby smí v Česku nabízet jen ten, kdo má povolení podle MiCA.
+
+> **Hlavní:** Od 1. července 2026 smějí kryptoslužby v Česku nabízet jen firmy s povolením podle MiCA. ČNB posoudila 251 žádostí a oznámení, nejvíc v EU, a k 1. červenci 2026 mělo povolení 11 firem.
+
+## 📊 Čísla ČNB
+
+%%facts: 251|žádostí a oznámení; 204|podáno v přechodném období; 11|firem s povolením k 1. 7. 2026; 5|nových žádostí po termínu%%
+
+- Česká národní banka posoudila **251 žádostí** a oznámení — nejvíc ze všech států EU. Z nich 204 bylo podáno během přechodného období.
+- Prvních **šest licencí** udělila ČNB v únoru 2026, k 1. červenci 2026 měla povolení **11 firem**.
+- Podle tiskové zprávy ČNB z **19. října 2026** přišlo po konci přechodného období **pět nových žádostí**, z toho dvě opakované. ČNB také evidovala čtyři řádná oznámení bílých knih kryptoaktiv.
+
+„Přechodné období skončilo, část firem musela trh opustit, riziko pro investory ale nezmizelo“, uvedla ČNB.
+
+## Co museli udělat ti bez licence
+
+Firma, která povolení nezískala, musí podle ČNB činnost v Česku ukončit, převést kryptoaktiva a peníze klientů k licencovanému poskytovateli nebo do [peněženek](article:wallet), které klient sám ovládá, a až do konce plnit povinnosti proti praní peněz. Proti firmám, které kryptoaktiva nabízejí bez splnění podmínek MiCA, může ČNB zahájit přestupkové řízení.
+
+Služby dál smějí poskytovat i firmy s povolením z **jiného státu EU** (tzv. pas) a regulované finanční instituce, které se ČNB oznámily podle článku 60 MiCA — například banky.
+
+## ✅ Jak poznat legálního poskytovatele
+
+1. Ověřte firmu v **registru ČNB** nebo v registru **ESMA**. Postup krok za krokem popisujeme v článku [Jak ověřit licenci kryptoslužby podle MiCA](article:licence) a firmy s povolením přehledně ukazuje náš [seznam licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+2. Dejte si pozor na firmy, které se na povolení ČNB **odvolávají neoprávněně** — [ČNB před nimi výslovně varuje](article:cnbwarn).
+3. Licence neznamená záruku zisku ani pojištění vkladů. Chrání vás hlavně tím, že firma podléhá dohledu.
+
+Pojmy jako MiCA nebo stablecoin vysvětluje náš [kryptoslovník](/cs/slovnik/). Licencování ovlivnilo i trh se stablecoiny ([co se změnilo u USDT, USDC a EURC](article:stablecoiny)) a přístup bank ke kryptoplatbám ([české banky a krypto v roce 2026](article:czech-banks-crypto-2026)). Prakticky platformy porovnává naše [srovnání burz pro české uživatele](article:cex-srovnani-cz).
+
+Jak se registr změnil za poslední týden a kolik firem nyní slouží Česku, ukazuje náš [přehled registru MiCA za prosinec 2026](article:mica-report-2026-12).
+
+## Časté otázky
+
+### Kolik firem má v Česku licenci podle MiCA?
+
+K 1. červenci 2026 udělila ČNB povolení 11 subjektům. Aktuální seznam je vždy v registru ČNB a ESMA.
+
+### Mohu dál používat zahraniční burzu?
+
+Ano, pokud má povolení podle MiCA z jiného státu EU a službu v Česku poskytuje na základě evropského pasu. Ověřte ji v registru ESMA.
+
+### Odkdy musí kryptofirmy v Česku mít licenci MiCA?
+
+Od 1. července 2026, kdy skončilo přechodné období.
+
+### Co se stane s klienty firmy bez licence?
+
+Firma musí v Česku ukončit činnost a převést kryptoaktiva a peníze klientů k licencovanému poskytovateli nebo do peněženek, které klient sám ovládá.
+
+## Zdroje
+
+- [ČNB: MiCA — tři měsíce po konci přechodného období pro CASP (19. 10. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [ČNB: MiCA — ČNB udělila kryptolicenci 11 subjektům](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [CMS Expert Guide to Crypto Regulation: Czech Republic](https://cms.law/en/int/expert-guides/cms-expert-guide-to-crypto-regulation/czech-republic)
+
+---
+
+## Daně z kryptoměn v Česku: časový test, hodnotový test a limit 40 milionů
+URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Category: dane | Updated: 2026-12-09
+
+Ještě na začátku roku 2025 bylo zdanění kryptoměn v Česku pro drobné investory nepříjemné: prodej bitcoinu nebo jiného kryptoaktiva se u fyzických osob daňově posuzoval přísněji než prodej akcií a žádné osvobození po delší době držení neexistovalo. To se změnilo novelou zákona o daních z příjmů, která je součástí zákona č. 32/2025 Sb. Novela byla vyhlášena ve Sbírce zákonů 14. února 2025 a daňová část nabyla účinnosti hned následující den, tedy **15. února 2025**.
+
+> **Hlavní:** Od 15. února 2025 fyzické osoby neplatí daň z prodeje kryptoměn, pokud příjmy z prodejů za rok nepřesáhnou 100 000 Kč, nebo pokud kryptoaktivum držely déle než 3 roky. Osvobozený příjem podle časového testu má strop 40 milionů Kč ročně.
+
+Tento článek shrnuje, jak pravidla fungují k 30. listopadu 2026, opírá se o text zákona a o stanovisko, které Generální finanční ředitelství (GFŘ) odsouhlasilo s Komorou daňových poradců. Nejde o daňové poradenství. U vyšších částek nebo složitějších situací se vyplatí poradit s daňovým poradcem.
+
+## ⚖️ Dvě cesty k osvobození
+
+Novela doplnila do § 4 odst. 1 zákona o daních z příjmů dvě nová písmena. Obě se týkají **fyzických osob** a příjmů z **úplatného převodu kryptoaktiva**, tedy typicky prodeje za koruny nebo eura.
+
+### Hodnotový test: do 100 000 Kč ročně
+
+Podle písmene zj) jsou od daně osvobozeny příjmy z úplatného převodu kryptoaktiva, pokud jejich úhrn u poplatníka **nepřesáhne ve zdaňovacím období 100 000 Kč**. Důležité detaily:
+
+- Rozhoduje **příjem**, ne zisk. Prodáte-li během roku kryptoměny celkem za 120 000 Kč, limit jste překročili, i kdybyste na nich vydělali jen pár tisíc.
+- Osvobození se **nevztahuje na elektronické peněžní tokeny** (e-money tokeny, EMT). To jsou stablecoiny navázané na jednu oficiální měnu, například EURC nebo USDC.
+- Osvobození se netýká kryptoaktiv, která jsou nebo byla zahrnuta do obchodního majetku (a to ještě 3 roky po ukončení podnikatelské činnosti), ani příjmů z kapitálového majetku.
+
+### Časový test: držení déle než 3 roky
+
+Podle písmene zk) je osvobozen příjem z úplatného převodu kryptoaktiva, pokud doba mezi jeho nabytím a převodem **přesáhne 3 roky**. Zákon k tomu přidává několik pravidel:
+
+- U kryptoaktiva zděděného po příbuzném v řadě přímé nebo po manželovi se tříletá lhůta zkracuje o dobu, po kterou ho vlastnil zůstavitel.
+- Lhůta se nepřerušuje při **sloučení nebo splynutí** kryptoaktiv a ani tehdy, když **vydavatel vymění** kryptoaktivum za jiné (typicky migrace tokenu).
+- Osvobození se nevztahuje na prodeje sjednané dopředu, tedy na příjem z budoucího převodu uskutečněného v době do 3 let od nabytí, i kdyby se smlouva formálně uzavřela až později.
+- Ani zde neplatí osvobození pro kryptoaktiva v obchodním majetku.
+
+Na rozdíl od hodnotového testu zákon u časového testu e-money tokeny výslovně nevylučuje. Kdy tříletá lhůta uplyne u každého vašeho nákupu, spočítá [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/). Orientační výši daně u zdanitelného prodeje odhadne [kalkulačka daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+
+%%facts: 100 000 Kč|hodnotový test za rok; 3 roky|časový test; 40 mil. Kč|strop osvobození; 15. 2. 2025|účinnost pravidel%%
+
+## 💰 Strop 40 milionů korun
+
+Časový test má horní hranici. Podle § 4 odst. 3 zákona platí, že pokud úhrn osvobozených příjmů přesáhne **40 000 000 Kč** za zdaňovací období, příjem není osvobozen v poměrné části, která tento limit převyšuje.
+
+Za rok 2025 byl limit společný pro kryptoaktiva, cenné papíry a obchodní podíly. **Od 1. ledna 2026 se u cenných papírů a obchodních podílů limit ruší**, ale jak uvedla [Finanční správa](https://www.financnisprava.cz/) ve svém přehledu daňových novinek: „U kryptoaktiv se limit 40 milionů korun nemění." Pro drtivou většinu drobných investorů je tento strop teoretický, u velkých držitelů ale může rozhodovat o desítkách milionů.
+
+## Co potvrdila Finanční správa
+
+Protože novela vznikla jako poslanecký pozměňovací návrh a neobsahuje žádná přechodná ustanovení, vyvolala praktické otázky. Část z nich vyřešil příspěvek projednaný na koordinačním výboru s Komorou daňových poradců 29. dubna 2026. GFŘ vyjádřilo se závěry předkladatelů souhlas. Shrnutí:
+
+1. **Co je kryptoaktivum.** Pro účely osvobození se vychází z definice v nařízení MiCA: digitální zachycení hodnoty nebo práva, které lze převádět a ukládat elektronicky pomocí technologie distribuovaného registru nebo podobné technologie. Podle příspěvku však osvobození nelze vztahovat na všechna kryptoaktiva „v jejich nejširším technickém či pojmovém pojetí", ale jen na ta, která odpovídají regulatornímu rámci MiCA.
+2. **Starší nákupy se počítají.** Do tříleté lhůty se započítává i doba držení před 15. únorem 2025. Kdo koupil bitcoin v roce 2020 a prodal ho v květnu 2025, splnil časový test.
+3. **Rok 2025 je rozdělený.** Do limitu 100 000 Kč se za rok 2025 počítají jen příjmy realizované od 15. února 2025. Příjmy z prodejů do 14. února 2025 jsou zdanitelné podle § 10 zákona (s možností uplatnit související výdaje).
+4. **Limit 40 milionů se nekrátí.** I když nová pravidla platila v roce 2025 jen část roku, limit 40 milionů se za rok 2025 nepřepočítává.
+5. **Žádná „tržní hodnota k 31. 12. 2024".** U cenných papírů lze v některých případech uplatnit jako výdaj reálnou hodnotu k 31. 12. 2024. U kryptoaktiv tato možnost podle příspěvku neexistuje: při překročení limitu se uplatní jen standardní výdaje.
+
+GFŘ zároveň uvedlo, že komplexní materiál ke kryptoměnám připravuje společná pracovní skupina. Další výkladové otázky tedy zatím nejsou uzavřené.
+
+## Co když osvobození nesplníte
+
+Pokud prodej nesplní ani jeden test, příjem se zdaňuje jako **ostatní příjem podle § 10** zákona o daních z příjmů. Od příjmů lze odečíst prokazatelné výdaje, typicky pořizovací cenu prodaných kryptoaktiv. Výsledek se zdaňuje sazbou daně z příjmů fyzických osob, tedy 15 %, případně 23 % u části základu daně nad zákonnou hranici pro vyšší sazbu.
+
+Samostatnou kapitolou jsou **příjmy, které nejsou prodejem**: odměny ze stakingu, úroky z půjčování kryptoměn nebo těžba. Ty se testy z § 4 odst. 1 písm. zj) a zk) neřídí, protože nejde o úplatný převod. Jak je správně zatřídit, závisí na konkrétní situaci, a právě tady je rada daňového poradce nejcennější.
+
+## Otevřená otázka: směna krypto za krypto
+
+Zákon výslovně neříká, zda je směna jednoho kryptoaktiva za jiné (například BTC za ETH) „úplatným převodem", ani jak pak počítat příjem. Z textu zákona plyne jen to, že výměna provedená **vydavatelem** tříletou lhůtu nepřerušuj
+
+---
+
+## Daňové přiznání za rok 2026: termíny a typické chyby cizince v Česku
+URL: https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/ | Category: dane | Updated: 2026-12-05
+
+Daňové přiznání za příjmy roku 2026 se podává v roce 2027. Oficiální data pro tuto sezónu [Finanční správa](https://www.financnisprava.cz/) k 5. prosinci 2026 ještě nezveřejnila, proto je níže nejdřív pravidlo a pak výpočet termínů podle něj. Pravidlo je stejné jako pro rok 2025: **tři měsíce po konci roku, čtyři měsíce při elektronickém podání a šest měsíců při podání přes daňového poradce nebo advokáta.**
+
+*Jde o obecné informace, ne o daňové poradenství. Ve složitějších případech, zejména u příjmů ze zahraničí, se vyplatí poradit s daňovým poradcem.*
+
+## Stručně
+
+- **Kdo podává:** podle Finanční správy musí přiznání podat každý, jehož roční příjmy přesáhnou 50 000 Kč, a také ten, kdo má daňovou ztrátu (§ 38g zákona o daních z příjmů).
+- **Lhůty podle pravidla:** tři měsíce, čtyři měsíce elektronicky, šest měsíců přes poradce. Pro rok 2025 to bylo 1. dubna, 4. května a 1. července 2026.
+- **Daň je splatná v poslední den lhůty pro podání.** Kdo podá 1. dubna, platí také do 1. dubna.
+- **Zpoždění o více než 5 pracovních dnů:** pokuta 0,05 % daně za každý den, nejvýše 5 % daně, resp. 300 000 Kč. Pokud nedosáhne 1 000 Kč, neplatí se.
+
+## Kdo musí přiznání podat?
+
+Finanční správa v obecných informacích k dani z příjmů fyzických osob uvádí, že přiznání musí podat každý, jehož roční příjmy přesáhnou **50 000 Kč**. Podat je nutné i při daňové ztrátě, a to i když jsou příjmy pod hranicí.
+
+Zaměstnanec přiznání podávat nemusí, pokud podepsal každému zaměstnavateli prohlášení k dani a nemá jiné příjmy přesahující 20 000 Kč. Kdo pracuje u jednoho zaměstnavatele a má jen mzdu, tím obvykle končí; podrobnosti v článku [přiznání, nebo roční zúčtování](/cs/clanky/danove-priznani-nebo-rocni-zuctovani-zamestnanec-2026/). Pokud přibude druhý zdroj příjmů, například pronájem bytu nebo prodej kryptoaktiv, ověřte podmínky zvlášť.
+
+## Rezident, nebo nerezident: od čeho začít
+
+Zákon o daních z příjmů (§ 2) rozlišuje dvě skupiny poplatníků. **Daňový rezident** má v Česku bydliště nebo se zde obvykle zdržuje. Rezident podléhá dani z příjmů ze zdrojů v Česku i v zahraničí. **Nerezident** platí daň jen z příjmů ze zdrojů na území Česka.
+
+„Obvykle se zdržovat“ zákon vymezuje dobou: alespoň **183 dnů v kalendářním roce**, souvisle nebo v několika obdobích, přičemž se počítá každý započatý den. Kdo je v Česku jen za účelem studia nebo léčení, je nerezident, i když tu pobývá delší dobu. Zákon také počítá s tím, že status může ovlivnit mezinárodní smlouva.
+
+Praktický závěr: status je třeba posuzovat zvlášť za každý rok, ne podle povolení k pobytu. Pokud jste se přestěhovali v polovině roku 2026 nebo často cestujete mezi státy, spočítejte dny a ověřte, zda mezi Českem a vaší zemí existuje smlouva o zamezení dvojího zdanění.
+
+Podle Finanční správy musí nerezident podat přiznání, pokud chce uplatnit slevy na dani podle § 35ba odst. 1 písm. b) až e), daňové zvýhodnění na děti nebo nezdanitelnou část základu daně. Kolik jednotlivé slevy dělají, shrnuje náš [přehled daňových slev a odpočtů](/cs/clanky/danove-slevy-a-odpocty-v-cesku-2026-2027-kompletni-prehled/). Rezidenti EU a EHP je mohou uplatnit, pokud alespoň 90 % jejich celkových příjmů plyne ze zdrojů v Česku; zahraniční příjmy se dokládají potvrzením zahraničního správce daně.
+
+## 📅 Jaké jsou lhůty a jak spočítat termíny roku 2027
+
+Finanční správa zveřejnila pro zdaňovací období 2025 tři lhůty:
+
+- **1. dubna 2026**: základní tříměsíční lhůta (listinné podání);
+- **4. května 2026**: čtyři měsíce při elektronickém podání;
+- **1. července 2026**: šest měsíců při podání přes daňového poradce nebo advokáta (stejně pro ty, kdo mají povinný audit účetní závěrky).
+
+Pro období 2026 taková oficiální publikace zatím není, proto jde o **výpočet podle téhož pravidla, ne o vyhlášená data**. Základní lhůta končí 1. dubna 2027 (čtvrtek). Čtyři měsíce končí 1. května 2027, což je sobota. Podle daňového řádu (§ 33 odst. 4) platí, že připadne-li poslední den lhůty na sobotu, neděli nebo svátek, je posledním dnem nejblíže následující pracovní den, tedy **pondělí 3. května 2027**. Šest měsíců končí 1. července 2027 (čtvrtek). Před podáním si data ověřte na webu Finanční správy.
+
+Důležitý detail z tiskových zpráv Finanční správy: kdo podá přiznání v základní lhůtě, například elektronicky 1. dubna, musí do 1. dubna také zaplatit daň. Později platí jen ti, kdo využili delší lhůtu. Po základní lhůtě už listinné přiznání nelze podat, zůstává elektronické podání.
+
+Potřebujete-li více času, správce daně může na žádost prodloužit lhůtu pro podání řádného daňového přiznání až o 3 měsíce. Pokud jsou příjmy zdaňované v zahraničí, lze v odůvodněných případech na žádost prodloužit lhůtu až na 10 měsíců po skončení zdaňovacího období (§ 36 odst. 4 daňového řádu).
+
+## ⏰ Co hrozí za zpoždění?
+
+Finanční správa uvádí tyto důsledky:
+
+- přiznání podané **o více než 5 pracovních dnů** po lhůtě: pokuta **0,05 % stanovené daně za každý den prodlení**;
+- horní hranice je **5 % stanovené daně, resp. 300 000 Kč**;
+- pokud pokuta nedosáhne **1 000 Kč**, neplatí se;
+- pokud přiznání nepodáte ani po výzvě správce daně nebo je podáte až po lhůtě z výzvy, pokuta se stanoví v horní hranici, nejméně 500 Kč;
+- při pozdní úhradě daně se od **čtvrtého dne po splatnosti** účtuje úrok z prodlení; Finanční správa uváděla sazbu 11,5 % ročně, může se měnit.
+
+## ⚠️ Typické chyby
+
+1. **Domnívat se, že splatnost daně je později než lhůta pro podání.** Daň z přiznání je splatná v poslední den lhůty pro podání.
+2. **Neurčit daňovou rezidenci.** Rezident uvádí i zahraniční příjmy. Posuzujte každý rok zvlášť, podle dnů pobytu.
+3. **Zapomenout na druhý zdroj příjmů.** Výjimka pro zaměstnance neplatí, pokud nebylo podáno prohlášení k dani nebo existují jiné příjmy přesahující 20 000 Kč.
+4. **Podat sken papírového formuláře.** Podle Finanční správy sken ve formátu PDF nebo JPG nestačí a nelze jej uznat jako řádné podání; elektronické přiznání musí být v předepsaném formátu XML.
+5. **Nechat podání na poslední den.** Finanční správa upozorňuje, že v posledních dnech může být portál [MOJE daně](https://adisspr.mfcr.cz/) přetížený. Portál pomáhá s vyplněním a upozorní na formální chyby či chybějící přílohy, datová schránka s vyplněním formuláře nepomůže.
+6. **Nezjistit, jak platit bez českého rodného čísla.** Cizinci bez rodného čísla dostanou od správce daně náhradní identifikátor (VČP) pro platbu.
+7. **Spoléhat na vratku, aniž byste zkontrolovali dluhy.** Přeplatek se nejdřív použije na úhradu nedoplatků a vrácen může být, jen poku
+
+---
+
+## Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP
+URL: https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/ | Category: regulace | Updated: 2026-12-09
+
+Do léta 2026 stačilo v Česku k provozování kryptosměnárny živnostenské oprávnění. To je minulost. Evropské nařízení o trzích kryptoaktiv, známé pod zkratkou **MiCA** (nařízení (EU) 2023/1114), zavedlo pro poskytovatele služeb s kryptoaktivy povinnou licenci a **1. července 2026** skončilo poslední přechodné období. Od té doby smí kryptoaktivní služby v EU nabízet jen ten, kdo má povolení od dohledového orgánu některého členského státu, případně banka či jiná finanční instituce, která svůj záměr řádně oznámila.
+
+Pro běžného uživatele to znamená jednoduchou otázku, kterou by si měl položit před každou registrací: **Má tahle firma licenci?** Odpověď lze najít během několika minut ve veřejných registrech.
+
+## Hlavní fakta
+
+| Otázka | Odpověď |
+|---|---|
+| Nařízení | MiCA, nařízení (EU) 2023/1114 |
+| Licence povinná od | 1. července 2026 (konec přechodného období) |
+| Český dohled | Česká národní banka (ČNB) podle zákona č. 31/2025 Sb. |
+| Posouzené žádosti k 1. 7. 2026 | 251 |
+| Povolení udělená k 1. 7. 2026 | 11 subjektům |
+| Kde ověřit českou firmu | Seznamy regulovaných subjektů ČNB (JERRS) |
+| Kde ověřit firmu z jiného státu EU | prozatímní registr MiCA u ESMA |
+| Horní hranice pokuty za služby bez povolení | přes 100 milionů korun (podle ČNB) |
+
+## Kdo potřebuje licenci
+
+MiCA označuje poskytovatele služeb s kryptoaktivy zkratkou **CASP** (crypto-asset service provider). Licenci potřebují mimo jiné:
+
+- burzy a obchodní platformy pro kryptoaktiva,
+- směnárny a aplikace, které mění kryptoměny za peníze nebo za jiné kryptoměny,
+- správci, kteří pro klienty uschovávají kryptoaktiva nebo jejich klíče,
+- poskytovatelé investičního poradenství a správy portfolia v kryptoaktivech,
+- služby převodu kryptoaktiv jménem klientů.
+
+Licenci uděluje v Česku **Česká národní banka**. Dohled podle MiCA jí svěřil zákon č. 31/2025 Sb., o digitalizaci finančního trhu. Firma s licencí z jiného státu EU může v Česku působit na základě tzv. jednotného pasu, a naopak česká firma s licencí může po oznámení působit v dalších zemích EU.
+
+## Jak skončilo přechodné období
+
+Původní české přechodné období bylo užší, než MiCA umožňovala. Mohly ho využít jen firmy, které k 29. prosinci 2024 měly živnostenské oprávnění pro „poskytování služeb spojených s virtuálním aktivem“ a které nejpozději **31. července 2025** požádaly ČNB o povolení. Ty směly pokračovat do rozhodnutí, nejdéle však do 1. července 2026.
+
+ČNB do 1. července 2026 posoudila **251 žádostí** včetně oznámení existujících finančních institucí; podle ČNB šlo o nejvyšší počet v celé EU. Povolení k tomu datu udělila **11 subjektům**. Mnoho žádostí bylo podle ČNB obsahově nedostatečných, část žadatelů neměla prokazatelnou historii nebo používala virtuální sídla.
+
+Ve zprávě z října 2026 ČNB uvedla, že od [konce přechodného období](article:mica-konec) obdržela pět nových žádostí a že v Česku působí 11 domácích licencovaných poskytovatelů.
+
+Konec přechodného období se dotkl i velkých hráčů. ČNB v tiskové zprávě z 1. července 2026 uvedla, že Binance požádala o licenci řeckého regulátora, ale potřebné povolení včas nezískala, a proto musí od 1. července ukončit poskytování služeb s kryptoaktivy v celé EU včetně Česka.
+
+## 🔍 Návod: ověření ve třech krocích
+
+### 1. Zjistěte, s kým přesně uzavíráte smlouvu
+
+Značka aplikace a právnická osoba nejsou totéž. Mezinárodní skupiny mají často více společností a ochranu podle MiCA poskytuje jen konkrétní subjekt v EU, který povolení drží, ne jiné firmy ze skupiny ani subjekty mimo EU. Název smluvní strany najdete v obchodních podmínkách, obvykle v úvodu nebo v patičce webu.
+
+### 2. Vyhledejte ji v seznamu ČNB (JERRS)
+
+ČNB vede **Seznamy regulovaných a registrovaných subjektů finančního trhu**, zkráceně JERRS (dostupné z adresy cnb.cz/cnb/jerrs). Pro kryptoaktiva jsou relevantní zejména:
+
+- seznam poskytovatelů služeb s kryptoaktivy s povolením podle čl. 62 MiCA (domácí CASP),
+- seznam finančních institucí, které poskytování služeb oznámily podle čl. 60 MiCA,
+- seznam zahraničních poskytovatelů, kteří mohou v Česku působit.
+
+Hledejte podle názvu nebo IČO. ČNB upozorňuje, že nově licencovaný subjekt se do seznamu zapíše až poté, co rozhodnutí nabude právní moci. Pro rychlou orientaci slouží i náš [přehled licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/), kde jsou povolené firmy pohromadě.
+
+### 3. Ověřte zahraniční firmu v registru ESMA
+
+Evropský orgán pro cenné papíry a trhy (**ESMA**) vede **prozatímní registr MiCA** (Interim MiCA Register). Ten má podobu souborů CSV ke stažení na stránce ESMA věnované MiCA a obsahuje mimo jiné seznam poskytovatelů služeb (CASP), vydavatelů stablecoinů, bílé knihy a také seznam **subjektů, které služby poskytují bez povolení**. U každého poskytovatele najdete domovský stát, dohledový orgán, identifikátor LEI, web a seznam států, kam služby „pasportuje“. Pokud tam chybí Česko, firma vám pravděpodobně nesmí služby nabízet.
+
+## ⚠️ Licence neznamená bezpečnou investici
+
+ČNB to opakuje v každé tiskové zprávě: povolení se týká **poskytovatele**, ne kryptoaktiva, které si u něj koupíte. Licence znamená, že firma musí plnit požadavky na řízení, kapitál, oddělení majetku klientů nebo vyřizování stížností. Neznamená, že bitcoin nebo jakýkoli token nemůže prudce ztratit na hodnotě. Jak uvedla ČNB: „Obezřetnost, dostatek informací a důkladné porozumění investici zůstávají i nadále nejlepší ochranou.“
+
+Stejná logika platí na trhu se stablecoiny: viz [co MiCA změnila u USDT, USDC a EURC](article:stablecoiny). Jak se licencované platformy liší v praxi, ukazuje naše [srovnání burz pro české uživatele](article:cex-srovnani-cz).
+
+## Co dělat, když vaše služba licenci nemá
+
+Podle upozornění ČNB z 15. června 2026 musí poskytovatelé bez povolení ukončit činnost, informovat klienty a převést jejich kryptoaktiva a peníze k licencovanému poskytovateli nebo do peněženky pod kontrolou klienta. Pokud jste klientem takové služby:
+
+1. sledujte komunikaci poskytovatele o ukončení činnosti,
+2. převeďte prostředky k licencovanému poskytovateli nebo do vlastní peněženky (ověřte si předem, že k ní máte [zálohu obnovovací fráze](article:seed-fraze); možnosti vysvětluje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/)),
+3. pokud máte podezření, že někdo poskytuje služby bez povolení, můžete to oznámit ČNB přes její elektronický formulář. Přehled varování ČNB a návod, jak je dohledat, shrnuje článek [ČNB registr a varování ČNB](article:cnbwarn).
+
+Za poskytování služeb bez povolení hrozí podle ČNB poku
+
+---
+
+## Daňové přiznání a kryptoměny: kam co napsat, termíny a evidence
+URL: https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/ | Category: dane | Updated: 2026-12-02
+
+Článek [Daně z kryptoměn v Česku](article:dane) vysvětluje, **kdy** je prodej kryptoaktiv od daně osvobozen. Tento návod navazuje a řeší praktickou otázku: **když osvobození nevyjde, kam se příjem v daňovém přiznání zapíše a na co si dát pozor.** Vychází výhradně z formulářů a informací Finanční správy a ze zákonů. Není to daňové poradenství; u vyšších částek nebo nejasných situací se vyplatí daňový poradce.
+
+> **Hlavní:** Neosvobozené prodeje kryptoměn jsou u soukromých osob ostatním příjmem podle § 10 a patří do Přílohy č. 2. Odečíst lze prokazatelnou pořizovací cenu, ale jen do výše příjmu. Hodnotu je nutné přepočíst na koruny k okamžiku každé transakce.
+
+%%facts: 3 roky|časový test; 100 000 Kč|hodnotový test za rok; 50 000 Kč|příjmy, od kterých se podává přiznání; 40 mil. Kč|strop%%
+
+## 1. Nejdřív zjistěte, zda se vás povinnost týká 📋
+
+Postup má tři kroky:
+
+1. **Rozdělte prodeje na osvobozené a neosvobozené.** Příjmy osvobozené podle časového testu (držení déle než 3 roky) nebo hodnotového testu (úhrn příjmů do 100 000 Kč za rok) se do základu daně nezahrnují. Kdy nákup splní tři roky, ukáže [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/). Podrobnosti, výjimky pro stablecoiny typu e-money token a strop 40 milionů najdete v [přehledu daní z kryptoměn](article:dane).
+2. **Spočítejte příjem z neosvobozených prodejů.** Rozhoduje cena, za kterou jste kryptoaktiva prodali (příjem), ne zisk.
+3. **Ověřte povinnost podat přiznání.** Finanční správa na stránce Obecné informace uvádí, že přiznání musí podat ten, jehož roční příjmy předmět daně přesáhly 50 000 Kč, a také poplatník, který vykazuje daňovou ztrátu. Příjmy od daně osvobozené se do tohoto součtu nepočítají (tak to uvádí i starší informace GFŘ ke kryptoměnám z roku 2022, která tehdy pracovala s jinou hranicí). Zda se na vás konkrétně povinnost vztahuje, si ověřte, zejména pokud máte i jiné příjmy.
+
+## 2. Kam se příjem zapisuje: Příloha č. 2
+
+Pokud nejde o podnikání, jsou příjmy z prodeje kryptoměn podle informace GFŘ **ostatním příjmem podle § 10** zákona o daních z příjmů. (Kdo kryptoměny prodává soustavně jako podnikatel, spadá pod § 7 a situace je jiná; to tento návod neřeší.)
+
+Ostatní příjmy se vyplňují v **Příloze č. 2** k tiskopisu Přiznání k dani z příjmů fyzických osob, v oddílu *Výpočet dílčího základu daně z ostatních příjmů (§ 10 zákona)*. Pro zdaňovací období 2025 jde o tiskopis 25 5405/P2, vzor č. 21. Tabulka má sloupce:
+
+- **Druh příjmů** — před slovním popisem se uvádí předepsané písmeno (např. C – prodej movitých věcí, F – jiné ostatní příjmy),
+- **Příjmy**,
+- **Výdaje**,
+- **Rozdíl** (příjmy minus výdaje),
+- **Kód** (například „z“ pro příjmy ze zdrojů v zahraničí).
+
+Pokyny k formuláři říkají tři důležité věci:
+
+- **Každý druh příjmů se uvádí samostatně.** Prodej kryptoměn tedy nesměšujte například s prodejem nemovitosti.
+- **Ztrátu z jednoho druhu příjmů nelze započítat proti jinému.** Pokud jsou výdaje u druhu příjmů vyšší než příjem, k rozdílu se podle § 10 odst. 4 zákona nepřihlíží; do řádku 208 se výdaje počítají maximálně do výše příjmů.
+- **Souhrn se přenáší dál.** Řádek 209 (dílčí základ daně z ostatních příjmů, tedy ř. 207 minus ř. 208) se převádí do řádku 40 základní části přiznání.
+
+Jaké písmeno druhu příjmu je pro kryptoaktiva „správné“, formulářové pokyny výslovně neuvádějí. GFŘ v informaci z roku 2022 označuje kryptoměny za věc nehmotnou, movitou a zastupitelnou. Volbu popisu proto raději konzultujte s poradcem nebo finančním úřadem.
+
+## 3. Výdaje: co si lze odečíst 🧾
+
+Podle informace GFŘ je u ostatních příjmů daňovým výdajem podle § 10 odst. 5 zákona **cena, za kterou poplatník věc prokazatelně nabyl**. U věci nabyté bezúplatně (dar, dědictví) je výdajem cena určená podle zákona o oceňování majetku ke dni nabytí. Výdaje lze uplatnit **jen do výše příjmu**.
+
+Praktický důsledek: pořizovací cenu musíte umět **doložit** (výpis z burzy, bankovní převod). Zákon ani pokyny k formuláři neurčují metodu pro případ, že jste kupovali v několika dávkách za různé ceny. U takové situace je vhodné zvolit důsledný, zdokumentovaný postup a ověřit ho s poradcem.
+
+## 4. Přepočet na koruny
+
+Podle informace GFŘ musí být v okamžiku transakce hodnota vyjádřena v korunách. Protože kryptoměny nejsou v kurzovním lístku ČNB, použije se **přepočet přes třetí měnu**: například kurz bitcoinu v USD na konkrétní burze se převede na Kč. Příjmy ze zahraničí se podle pokynů k Příloze č. 2 uvádějí přepočtené na koruny. Uložte si, který zdroj kurzu a jaké datum jste použili.
+
+## 5. Co dalšího GFŘ k transakcím uvádí
+
+Informace GFŘ pochází z roku 2022, tedy z doby před novelou z února 2025, proto ji čtěte opatrně:
+
+- **Těžba** sama o sobě zdanitelný příjem nezakládá; zdanitelným příjmem je až zpeněžení vytěžených mincí nebo jejich směna za zboží či služby.
+- **Placení kryptoměnou za zboží nebo služby** je směna nepeněžních plnění a zdanitelný příjem vzniká oběma stranám.
+- **Směna kryptoměny za jinou kryptoměnu** je v téže informaci zdaňována obdobně. Tato informace ale předchází zavedení osvobození z roku 2025 a oficiální materiály uvedené ve Zdrojích aktualizovaný výklad směn podle nové úpravy neobsahují. Postupujte obezřetně.
+
+## 6. Lhůty a způsob podání 📅
+
+Finanční správa uvádí pro zdaňovací období 2025 tyto lhůty:
+
+- **do 1. 4. 2026** — základní tříměsíční lhůta (papírové podání),
+- **do 4. 5. 2026** — čtyřměsíční lhůta pro přiznání podané elektronicky,
+- **do 1. 7. 2026** — šestiměsíční lhůta pro daňového poradce a advokáta (poradce může podat i do základní lhůty).
+
+Daň vypočtená v přiznání je splatná **v poslední den lhůty stanovené pro podání přiznání**. Termíny pro další zdaňovací období se řídí stejným principem; data pro přiznání za rok 2026 shrnuje článek [Daňové přiznání za rok 2026: termíny](/cs/clanky/danove-priznani-za-rok-2026-terminy/), oficiální přehled je na webu Finanční správy. Elektronicky se přiznání podává datovou zprávou, například s ověřením způsobem, kterým se lze přihlásit do datové schránky. Tiskopis lze vytisknout na portálu MOJE daně.
+
+## 7. Evidence, která se vyplatí
+
+- exporty historie obchodů z každé burzy a peněženky,
+- bankovní výpisy k nákupům a prodejům,
+- poznámka o zdroji kurzu a datu použitém při přepočtu,
+- seznam převodů mezi vlastními peněženkami.
+
+Co může finanční úřad chtít při kontrole, shrnuje náš [checklist dokladů pro daňovou kontrolu](/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
+
+Se směrnicí DAC8 se navíc zvyšuje množství dat, které o transakcích mají finan
+
+---
