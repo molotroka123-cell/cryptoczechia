@@ -6,7 +6,7 @@
   <description>Independent news and guides on crypto in the Czech Republic: MiCA and ČNB regulation, crypto tax, security, markets and Prague's bitcoin scene.</description><language>en</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link></image>
-  <lastBuildDate>Sun, 13 Dec 2026 08:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 01:43:12 +0100</lastBuildDate>
   <item><title>Week in Czechia: should Czechia cut crypto profit taxes and how AI is reshaping Czech jobs in 2026</title><link>https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/</guid>
     <pubDate>Sun, 13 Dec 2026 01:43:12 +0100</pubDate><category>Tax</category>
@@ -198,7 +198,7 @@
     <pubDate>Tue, 08 Dec 2026 11:42:10 +0100</pubDate><category>Regulation</category>
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-casp-licence-cz.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>How to get a MiCA / CASP crypto license in the Czech Republic (2026): ČNB application process, €50k–€150k capital, fees, 25+40-day timeline, VASP transition &amp; EU passporting.</description></item>
+    <description>Crypto license in the Czech Republic: how to get a CASP licence under MiCA, capital of EUR 50,000 to 150,000, ČNB timeline, application and EU passporting.</description></item>
   <item><title>Deposit Insurance in Czechia: EUR 100,000, the Payout Deadline and What to Do if a Bank Fails</title><link>https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/</guid>
     <pubDate>Tue, 08 Dec 2026 02:16:37 +0100</pubDate><category>Regulation</category>
@@ -444,13 +444,13 @@
     <pubDate>Tue, 01 Dec 2026 17:32:38 +0100</pubDate><category>Regulation</category>
     <dc:creator>Editorial team CryptoCzechia</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-mica-konec.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>After the 1 July 2026 MiCA deadline, the ČNB reviewed 251 applications and licensed 11 Czech crypto firms. Full list, EU passporting rules &amp; how new CASP applicants qualify.</description></item>
+    <description>MiCA licence in the Czech Republic: since 1 July 2026 only authorised firms may offer crypto services. The CNB assessed 251 applications and licensed 11.</description></item>
   <item><title>A year of bitcoin at the Czech National Bank: what we know about the $1 million test portfolio</title><link>https://cryptoczechia.com/articles/cnb-bitcoin-test-portfolio-one-year/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/cnb-bitcoin-test-portfolio-one-year/</guid>
     <pubDate>Tue, 01 Dec 2026 17:32:38 +0100</pubDate><category>Markets</category>
     <dc:creator>Editorial team CryptoCzechia</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-cnb-portfolio.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>One year after the Czech National Bank bought its $1 million Bitcoin test portfolio (Nov 2025): what the ČNB actually tested, why it is not FX reserves, and what comes next.</description></item>
+    <description>Did the Czech National Bank buy bitcoin? In November 2025 it bought a $1 million test portfolio. What it tests, why it is no reserve and the 2026 downturn.</description></item>
   <item><title>Anthropic published formal proofs about lattice cryptography. Do they threaten bitcoin?</title><link>https://cryptoczechia.com/articles/anthropic-lattice-proofs-quantum-bitcoin/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/anthropic-lattice-proofs-quantum-bitcoin/</guid>
     <pubDate>Tue, 01 Dec 2026 17:32:38 +0100</pubDate><category>Security</category>
@@ -474,7 +474,7 @@
     <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Regulation</category>
     <dc:creator>Editorial team CryptoCzechia</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-licence.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>Step-by-step check to verify if any crypto exchange or app holds a valid Czech ČNB or EU MiCA license (2026). Search our live CASP register &amp; spot unlicensed scams.</description></item>
+    <description>Check in minutes whether a crypto exchange or app is licensed under MiCA: the ČNB lists (JERRS) and the ESMA register. Mandatory since 1 July 2026.</description></item>
   <item><title>Stablecoins in the EU after MiCA: why USDT is disappearing and what USDC and EURC mean</title><link>https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/</guid>
     <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Markets</category>

@@ -711,9 +711,7 @@ A false name match can also freeze an account. In that case, according to FAÚ, 
 ---
 
 ## Crypto licence in the Czech Republic: how to get a CASP licence under MiCA from the ČNB
-URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Category: regulace | Updated: 2026-12-13
-
-> **Looking to verify a licensed exchange instead?** Check all 11 Czech ČNB-authorised firms and EU-passported providers in our [live Czech MiCA CASP Register](/licensed-crypto-providers/) or track Czech 3-year tax exemptions with the [Crypto Time-Test Calculator](/crypto-time-test-calculator/).
+URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Category: regulace | Updated: 2026-12-09
 
 Since 1 July 2026 there is no grandfathering left: a company that wants to offer crypto-asset services to clients in Czechia needs a **CASP licence** under the EU Markets in Crypto-Assets Regulation (MiCA), or must be a financial institution that has notified its supervisor. This guide is for firms that want to obtain a Czech licence. If you are a customer checking a provider, go to [How to check a crypto licence under MiCA](/articles/how-to-check-crypto-licence-mica/) instead.
 
@@ -778,7 +776,11 @@ Article 62(3) adds evidence on management and shareholders, including the absenc
 
 **5. Fees.** The ČNB's page names the Act on Administrative Fees (No. 634/2004 Coll.) among its legal bases. Check the amount that applies to your case with the ČNB before filing.
 
-**6. Keep meeting the conditions.** You must meet the conditions of the authorisation at all times (Art. 59(4)). It is withdrawn if you do not use it within 12 months (Art. 64(1)
+**6. Keep meeting the conditions.** You must meet the conditions of the authorisation at all times (Art. 59(4)). It is withdrawn if you do not use it within 12 months (Art. 64(1)(a)). Changes in the management body must be reported to the ČNB without delay.
+
+## Minimum capital for a crypto-asset service provider
+
+Article 67 requires prudential safeguards of at least the **higher** of two amounts: the minimum capital from Annex IV for your class of services, or **one quart
 
 ---
 
@@ -1236,9 +1238,7 @@ DAC8 places obligations on platforms, not individuals. Your own duty to declare 
 ---
 
 ## Five months after the MiCA transition ended: 11 firms hold a Czech licence
-URL: https://cryptoczechia.com/articles/mica-transition-over-11-licences/ | Category: regulace | Updated: 2026-12-13
-
-> **Need the live searchable list or B2B application steps?** Browse the [Czech MiCA Register & Open CSV](/licensed-crypto-providers/) or read how companies apply for a [MiCA / CASP license in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+URL: https://cryptoczechia.com/articles/mica-transition-over-11-licences/ | Category: regulace | Updated: 2026-12-09
 
 The EU **Markets in Crypto-Assets (MiCA)** regulation has applied to crypto service providers since 30 December 2024. Czechia used the longest possible **transitional period**: firms operating under a trade licence could continue until **1 July 2026** if they applied for authorisation in time. That period is over, and since the summer a simple rule applies: only firms authorised under MiCA may offer crypto services in Czechia.
 
@@ -1426,9 +1426,7 @@ The Financial Administration states:
 ---
 
 ## How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register
-URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Category: regulace | Updated: 2026-12-13
-
-> **Applying for a Czech crypto license as a company?** See our complete B2B guide to getting a [MiCA / CASP license in the Czech Republic from the ČNB](/articles/mica-casp-licence-czech-republic-how-to-get/) (capital, fees, timeline & Act No. 31/2025 Sb.).
+URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Category: regulace | Updated: 2026-12-09
 
 Until the summer of 2026, a trade licence was all it took to run a crypto exchange office in the Czech Republic. Not any more. The EU regulation on markets in crypto-assets, known as **MiCA** (Regulation (EU) 2023/1114), introduced a mandatory licence for crypto-asset service providers, and the last transitional period ended on **1 July 2026**.
 
@@ -1497,7 +1495,9 @@ The European Securities and Markets Authority (**ESMA**) maintains the **Interim
 
 The ČNB repeats this in every press release: the authorisation relates to the **provider**, not to the crypto-asset you buy from it. A licence means the firm must meet requirements on governance, capital, segregation of client assets and complaints handling. It does not mean that bitcoin or any token cannot lose value sharply. As the ČNB put it: "Prudence, sufficient information and a thorough understanding of the investment remain the best protection."
 
-The same logic run
+The same logic runs through the stablecoin market: see [what MiCA changed for USDT, USDC and EURC](article:stablecoiny). To see how licensed platforms differ in practice, read our [comparison of exchanges for Czech users](article:cex-srovnani-cz).
+
+## What to do if your servic
 
 ---
 
