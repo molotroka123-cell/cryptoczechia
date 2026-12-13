@@ -766,7 +766,7 @@ U modelového nákupu za **50 000 Kč** (při srovnání s tržní cenou na str�
 | Kanál nákupu za 50 000 Kč | Přímý poplatek | Skrytý spread / FX marže | Reálný náklad v Kč | Hodnocení |
 |---|---:|---:|---:|---|
 | **Licencovaná burza (SEPA EUR z eurového účtu)** | 0,2 % (100 Kč) | 0,2 %–0,4 % | **~200–300 Kč** | Nejvyšší efektivita |
-| **Česká online směnárna (CASP, CZK)** | 0,8 %–1,5 % | 0,5 %–1,0 % | **~750–1 250 Kč** | Rychlé a jednoduché v CZK |
+| **Česká online směnárna (CASP, CZK)** | 0,8 %–1,5 % | 0,5 %–1,0 % | **~650–1 250 Kč** | Rychlé a jednoduché v CZK |
 | **Nákup platební kartou v aplikaci** | 2,0 %–3,5 % | 1,5 %–2,5 % | **~1 750–3 000 Kč** | Drahé pro vyšší částky |
 | **Bitcoinmat (hotovost)** | 4,0 %–7,0 % | 1,5 %–3,0 % | **~3 000–5 000 Kč** | Nejméně výhodné |
 
@@ -1490,7 +1490,7 @@ U bankovních převodů rozhodují minuty: okamžitě volejte **nonstop linku sv
 
 ---
 
-## Vyúčtování služeb a energií v nájmu 2026: termín 30. dubna, vrácení do 31. července a pokuta 50 Kč za den
+## Vyúčtování služeb a energií v nájmu 2026: termín 30. dubna, vrácení přeplatku do 4 měsíců a pokuta 50 Kč za den
 URL: https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/ | Category: praha | Updated: 2026-12-09
 
 **Měsíční zálohy na služby a energie v nájemním bytě jsou pouze předběžné: pronajímatel je musí každý rok vyúčtovat podle skutečných faktur a vrátit případný přeplatek.** Pokud termín nestihne nebo pošle neúplný papír bez podkladů, zákon č. 67/2013 Sb. dává nájemníkům jasné lhůty, právo na kontrolu faktur i nárok na denní pokutu.
@@ -1756,7 +1756,7 @@ Projděte čtyři věci. Stačí, když sedí jedna.
 3. **Naléhavost.** „Do 24 hodin“, „poslední upozornění“, „váš účet bude zablokován“. Podle ČSOB jsou podvodné zprávy psané tak, aby vzbuzovaly naléhavost, strach nebo zvědavost.
 4. **Žádost o platbu nebo údaje.** Drobný poplatek, „ověření karty“, PIN, kód z SMS. Chce-li po vás někdo PIN, je to podle ČSOB určitě podvod.
 
-Pátý signál: zvláštní čeština. Policie uvádí, že chyby ve zprávě mohou ukazovat na strojový překlad.
+Další signál: zvláštní čeština. Policie uvádí, že chyby ve zprávě mohou ukazovat na strojový překlad.
 
 ## Podvodná SMS od pošty nebo kurýra
 
@@ -1818,7 +1818,7 @@ Rada policie: nic neuspěchejte, ověřte odesílatele zavoláním na původní 
 - **Uschovejte důkazy:** snímky zprávy i webu, číslo odesílatele, potvrzení o platbě.
 - **Změňte hesla** všude, kde je používáte, nejdřív k e-mailu (tak to doporučuje T-Mobile), a zapněte dvoufázové ověření.
 - **Neplaťte další „poplatky“** za vrácení peněz.
-- **Škodu oznamte** Policii ČR a bance.
+- **Škodu oznamte** Policii ČR a bance
 
 ---
 
@@ -1958,7 +1958,7 @@ Další praktické návody pro život ve městě najdete v rubrice [Praha](/cs/k
 
 ### Kolik stojí pokuta za jízdu načerno v pražské MHD (PID) v roce 2026?
 
-Základní přirážka k jízdnému činí 1 500 Kč, ale při zaplacení na místě nebo do 15 kalendářních dnů klesá na zvýhodněných 1 000 Kč (případně 50 Kč při dodatečném prokázání platného kuponu Lítačka).
+Základní přirážka k jízdnému činí 2 000 Kč, ale při zaplacení na místě klesá na 1 200 Kč a při zaplacení do 15 kalendářních dnů na 1 500 Kč (případně 50 Kč při dodatečném prokázání platného kuponu Lítačka).
 
 ### Co dělat, když jsem měl platnou Lítačku, ale neukázal ji revizorovi?
 

@@ -536,7 +536,7 @@ For a **CZK 50,000** purchase compared against live spot prices on our [Bitcoin 
 | Purchase Rail (CZK 50,000) | Explicit Fee | Hidden Spread / FX Markup | Total Real Cost (CZK) | Verdict |
 |---|---:|---:|---:|---|
 | **Licensed Exchange (EUR SEPA from multi-currency account)** | 0.2% (100 CZK) | 0.2%–0.4% | **~200–300 CZK** | Most efficient |
-| **Czech Online Broker (CASP, direct CZK)** | 0.8%–1.5% | 0.5%–1.0% | **~750–1,250 CZK** | Fast & simple in CZK |
+| **Czech Online Broker (CASP, direct CZK)** | 0.8%–1.5% | 0.5%–1.0% | **~650–1,250 CZK** | Fast & simple in CZK |
 | **Bank Card Purchase in App** | 2.0%–3.5% | 1.5%–2.5% | **~1,750–3,000 CZK** | Expensive |
 | **Bitcoin ATM (Cash)** | 4.0%–7.0% | 1.5%–3.0% | **~3,000–5,000 CZK** | Highest markup |
 
@@ -1109,7 +1109,7 @@ Thinner order books mean the exact same market order produces significantly larg
 
 ---
 
-## Czech apartment utilities settlement (vyúčtování) in 2026: April 30 deadline, July 31 refunds and the CZK 50/day penalty
+## Czech apartment utilities settlement (vyúčtování) in 2026: April 30 deadline, refunds within 4 months and the CZK 50/day penalty
 URL: https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/ | Category: praha | Updated: 2026-12-09
 
 **In the Czech Republic, monthly utility advances (*zálohy na služby*) are only estimates: every year your landlord must reconcile them against actual building invoices and refund any overpayment.** If your landlord misses the statutory deadline or sends an incomplete breakdown, Act No. 67/2013 Coll. gives tenants clear deadlines, inspection rights, and a daily late penalty.

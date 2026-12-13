@@ -4691,7 +4691,7 @@ Projděte čtyři věci. Stačí, když sedí jedna.
 3. **Naléhavost.** „Do 24 hodin“, „poslední upozornění“, „váš účet bude zablokován“. Podle ČSOB jsou podvodné zprávy psané tak, aby vzbuzovaly naléhavost, strach nebo zvědavost.
 4. **Žádost o platbu nebo údaje.** Drobný poplatek, „ověření karty“, PIN, kód z SMS. Chce-li po vás někdo PIN, je to podle ČSOB určitě podvod.
 
-Pátý signál: zvláštní čeština. Policie uvádí, že chyby ve zprávě mohou ukazovat na strojový překlad.
+Další signál: zvláštní čeština. Policie uvádí, že chyby ve zprávě mohou ukazovat na strojový překlad.
 
 ## Podvodná SMS od pošty nebo kurýra
 
@@ -7689,7 +7689,7 @@ URL: https://cryptoczechia.com/ru/stati/moshennicheskie-sms-v-chehii-kak-raspozn
 3. **Срочность.** «В течение 24 часов», «последнее напоминание», «счёт будет заблокирован». По словам ČSOB, такие сообщения пишут так, чтобы вызвать спешку, страх или любопытство.
 4. **Просьба заплатить или назвать данные.** Небольшой сбор, «проверка карты», PIN, код из SMS. Если кто-то просит PIN, это точно мошенничество, говорит ČSOB.
 
-Пятый признак: странный язык. Полиция отмечает, что ошибки в тексте могут указывать на машинный перевод.
+Ещё один признак: странный язык. Полиция отмечает, что ошибки в тексте могут указывать на машинный перевод.
 
 ## Мошенническое SMS от почты или курьера
 
