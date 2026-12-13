@@ -991,7 +991,9 @@ The owner of the property applies to FAÚ, preferably through the office's data 
 ---
 
 ### Crypto licence in the Czech Republic: how to get a CASP licence under MiCA from the ČNB
-URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Published: 2026-12-08 | Updated: 2026-12-09
+URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Published: 2026-12-08 | Updated: 2026-12-13
+
+> **Looking to verify a licensed exchange instead?** Check all 11 Czech ČNB-authorised firms and EU-passported providers in our [live Czech MiCA CASP Register](/licensed-crypto-providers/) or track Czech 3-year tax exemptions with the [Crypto Time-Test Calculator](/crypto-time-test-calculator/).
 
 Since 1 July 2026 there is no grandfathering left: a company that wants to offer crypto-asset services to clients in Czechia needs a **CASP licence** under the EU Markets in Crypto-Assets Regulation (MiCA), or must be a financial institution that has notified its supervisor. This guide is for firms that want to obtain a Czech licence. If you are a customer checking a provider, go to [How to check a crypto licence under MiCA](/articles/how-to-check-crypto-licence-mica/) instead.
 
@@ -2128,7 +2130,9 @@ By bank transfer or online banking, in cash at a Financial Administration office
 ---
 
 ### How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register
-URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Published: 2026-11-30 | Updated: 2026-12-09
+URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Published: 2026-11-30 | Updated: 2026-12-13
+
+> **Applying for a Czech crypto license as a company?** See our complete B2B guide to getting a [MiCA / CASP license in the Czech Republic from the ČNB](/articles/mica-casp-licence-czech-republic-how-to-get/) (capital, fees, timeline & Act No. 31/2025 Sb.).
 
 Until the summer of 2026, a trade licence was all it took to run a crypto exchange office in the Czech Republic. Not any more. The EU regulation on markets in crypto-assets, known as **MiCA** (Regulation (EU) 2023/1114), introduced a mandatory licence for crypto-asset service providers, and the last transitional period ended on **1 July 2026**.
 
@@ -7758,7 +7762,7 @@ Policie ČR в декабре 2025 года отмечала: перед Рож�
 ---
 
 ### Сид-фраза из 12 слов: как она устроена и почему её не подобрать
-URL: https://cryptoczechia.com/ru/stati/seed-fraza-12-slov-kak-rabotaet/ | Published: 2026-12-03 | Updated: 2026-12-03
+URL: https://cryptoczechia.com/ru/stati/seed-fraza-12-slov-kak-rabotaet/ | Published: 2026-12-03 | Updated: 2026-12-13
 
 Резервная копия биткоин-кошелька — это 12 или 24 слова на листке бумаги. Кто знает слова, тот владеет деньгами, и восстановить доступ без них нельзя. За этой простотой стоит аккуратная криптография, а её авторы работали в Праге. Разбираем, как устроена сид-фраза, по тексту самого стандарта.
 
