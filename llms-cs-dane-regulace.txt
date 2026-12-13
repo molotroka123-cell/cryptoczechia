@@ -2,18 +2,18 @@
 
 > Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-13. Index: https://cryptoczechia.com/llms.txt
 
-## Týden v Česku: mělo by Česko snížit daně z krypta a jak umělá inteligence mění práci v roce 2026
+## Týden v Česku: mělo by Česko snížit daně z kryptoměnových zisků a jak umělá inteligence mění práci v roce 2026
 URL: https://cryptoczechia.com/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/ | Category: dane | Updated: 2026-12-13
 
 Prosinec 2026 otevírá dvě zásadní otázky pro každého, kdo v Česku pracuje, spoří a investuje. První se týká kapitálu: stačí daňová reforma z roku 2025, nebo by Česko mělo jít dál a snížit či zjednodušit daně z kryptoměnových zisků? Druhá se týká mezd a kariéry: umělá inteligence přestala být experimentem — podle Českého statistického úřadu (ČSÚ) ji už v praxi nasazuje více než třetina tuzemských podniků.
 
-Druhé vydání *Týdne v Česku* přináší dva samostatné autorské bloky. **Crypto Samsonov (Daniil Samsonov)** rozebírá argumenty pro a proti snížení daní z kryptoměn a **Kostiantyn Bunkovskyi** hodnotí, jak AI proměňuje český pracovní trh.
+V tomto vydání *Týdne v Česku* jsou dvě samostatná témata, každé s vlastním redaktorem. **Crypto Samsonov (Daniil Samsonov)** rozebírá argumenty pro a proti snížení daní z kryptoměn a **Kostiantyn Bunkovskyi** hodnotí, jak AI proměňuje český pracovní trh.
 
-> **Krátce o hlavním:** od 15. února 2025 v Česku platí tříletý časový test (strop 40 mil. Kč ročně zůstal zachován právě pro krypto) a hodnotový test do 100 000 Kč ročních příjmů z prodeje, zatímco zdanitelný zisk podléhá sazbě 15 % nebo 23 %; zároveň už 35 % českých firem (a 74 % velkých podniků) využívá AI a zhruba čtvrtina pracovních úkolů v ČR může být pomocí AI podporována či transformována.
+> **Stručně o hlavním:** od 15. února 2025 v Česku platí tříletý časový test (strop 40 mil. Kč ročně zůstal zachován právě pro krypto) a hodnotový test do 100 000 Kč ročních příjmů z prodeje, zatímco zdanitelný zisk podléhá sazbě 15 % nebo 23 %; zároveň už 35 % českých firem (a 74 % velkých podniků) využívá AI a zhruba čtvrtina pracovních úkolů v ČR podle odhadů ekonomů a ČNB může být pomocí AI podporována či transformována.
 
 %%facts: 100 000 Kč|roční limit příjmů bez daně; 3 roky|časový test (strop 40 mil. Kč); 35 % / 74 %|firmy a velké podniky s AI (ČSÚ); ~25 %|pracovních úkolů v dosahu AI%%
 
-## Téma 1. Daně z krypta: mělo by Česko snížit daně z kryptoměnových zisků?
+## Téma 1. Daně z kryptoměn: mělo by Česko snížit daně z kryptoměnových zisků?
 
 ![Mělo by Česko snížit daně z kryptoměnových zisků? — Crypto Samsonov](img:tz13-tax-cs "Crypto Samsonov (Daniil Samsonov) rozebírá oba pohledy na zdanění kryptoaktiv v Česku.")
 
@@ -21,32 +21,32 @@ Druhé vydání *Týdne v Česku* přináší dva samostatné autorské bloky. *
 
 ### Jaká pravidla v Česku reálně platí v roce 2026
 
-Než začneme debatovat o dalších úlevách, je nutné vycházet z přesné zákonné úpravy popsané v [našem daňovém průvodci](/cs/clanky/dane-z-kryptomen-2026/). Zákon č. 32/2025 Sb. (účinný od **15. února 2025**, § 4 odst. 1 písm. zj a zk zákona o daních z příjmů) zavedl pro fyzické osoby dvě cesty k osvobození při úplatném převodu kryptoaktiv:
+Než začneme debatovat o dalších úlevách, je nutné vycházet z přesné zákonné úpravy popsané v [našem daňovém průvodci](/cs/clanky/dane-z-kryptomen-2026/). Zákon č. 32/2025 Sb. (účinný od **15. února 2025**, § 4 odst. 1 písm. zj) a zk) zákona o daních z příjmů) zavedl pro fyzické osoby dvě cesty k osvobození při úplatném převodu kryptoaktiv:
 
 | Pravidlo | Platný stav v ČR (2026) | Klíčová podmínka |
 |---|---|---|
-| Hodnotový test | Osvobození do **100 000 Kč** ročně | Sleduje se **hrubý příjem z prodejů**, nikoli čistý zisk; nevztahuje se na e-money tokeny (např. USDC, EURC) |
+| Hodnotový test | Osvobození do **100 000 Kč** ročně | Sleduje se **hrubý příjem z prodejů**, nikoli čistý zisk; nevztahuje se na stablecoiny typu EMT (např. USDC, EURC) |
 | Časový test | Držba **déle než 3 roky** = 0 % daň | Omezeno stropem **40 mil. Kč** osvobozených příjmů za rok |
-| Zdanitelný zisk (§ 10) | Sazba **15 %** (resp. **23 %** nad limit vyššího pásma) | Lze uplatnit prokazatelné pořizovací výdaje |
+| Zdanitelný zisk (§ 10) | Sazba **15 %** (resp. **23 %** nad hranicí vyššího pásma) | Lze uplatnit prokazatelné pořizovací výdaje |
 | Staking, těžba, lending | Testy dle § 4 se neuplatní | Vyžadují samostatné posouzení; směna krypto za krypto není v zákoně výslovně vyřešena |
 
-Od **1. ledna 2026** byl zrušen strop 40 mil. Kč pro cenné papíry a podíly ve firmách, Finanční správa však výslovně potvrdila, že **pro kryptoaktiva limit 40 milionů Kč zůstává v platnosti**.
+Od **1. ledna 2026** byl zrušen strop 40 mil. Kč pro cenné papíry a podíly ve firmách, Finanční správa však oficiálně potvrdila, že **pro kryptoaktiva limit 40 milionů Kč zůstává v platnosti**.
 
 ![Daniil Samsonov — redakční portrét CryptoCzechia](img:tz13-extra-daniil "Rozdílné zacházení s akciemi a kryptoaktivy zůstává hlavním tématem daňové debaty v ČR.")
 
 ### Argumenty PRO další snížení a zjednodušení daní
 
-1. **Evropská konkurence o kapitál a MiCA firmy.** Po spuštění evropského nařízení MiCA fungují v českém registru ČNB licencovaní poskytovatelé, ale kapitál zůstává vysoce mobilní. Německo uplatňuje u soukromých investorů jednoletý časový test místo tříletého. Zrušení stropu 40 mil. Kč a přehlednější pravidla pro aktivní obchodování by udržely daňovou rezidenci i likviditu v Česku.
-2. **Administrativní zátěž s nástupem DAC8.** Směrnice EU DAC8 rozšiřuje automatickou výměnu údajů z burz. Když musí aktivní investor evidovat stovky drobných obchodů a nejasné směny krypto-za-krypto pod sazbou 15 %/23 %, roste riziko chyb i odchodu na zahraniční platformy. Zjednodušení zdanění při směně do fiatu nebo vyšší roční limit (např. 250 000–500 000 Kč) by zvýšilo dobrovolný výběr.
-3. **Rovnost s akciemi.** Ponechání 40milionového stropu pouze u kryptoaktiv po jeho zrušení u akcií působí jako politický kompromis, nikoli neutrální pravidlo kapitálového trhu.
+1. **Konkurence o kapitál a firmy podle MiCA v EU.** Po spuštění evropského nařízení MiCA fungují v českém registru ČNB licencovaní poskytovatelé, ale kapitál zůstává vysoce mobilní. Německo uplatňuje u soukromých investorů jednoletý časový test místo tříletého. Mírnější podmínky pro krátkodobé obchodování a zrušení stropu 40 mil. Kč by udržely daňové rezidenty i likviditu v Česku.
+2. **Administrativní zátěž s nástupem DAC8.** Směrnice EU DAC8 rozšiřuje automatickou výměnu údajů z burz. Když musí aktivní investor evidovat stovky drobných obchodů a nejasné směny krypto-za-krypto pod sazbou 15 %/23 %, mnozí buď odcházejí do šedé zóny, nebo legální tuzemské služby přestanou používat úplně. Jednoduchá jednotná daň při výběru do fiat měny nebo vyšší limit osvobození (např. 250 000–500 000 Kč) by zvýšily dobrovolné plnění povinností.
+3. **Rovnost s akciemi.** Ponechání 40milionového stropu pouze u kryptoaktiv po jeho zrušení u akcií působí jako politický kompromis, nikoli jako ekonomická logika. Sjednocení pravidel pro všechna investiční aktiva by tento nesoulad odstranilo.
 
 ### Argumenty PROTI dalšímu snížení daní
 
-1. **Deficit státního rozpočtu.** Sněmovna schválila státní rozpočet na rok 2027 se schodkem **386 miliard Kč** (oproti 310 mld. v roce 2026). V době, kdy rostou minimální odvody OSVČ, je prosazení dalších daňových úlev pro krátkodobé krypto-spekulace fiskálně i politicky obtížné.
-2. **Česko už patří k nejpřívětivějším zemím EU pro dlouhodobé investory.** Kombinace 0 % daně po třech letech a limitu 100 000 Kč ročních prodejů bez daně pokrývá potřeby většiny běžných střadatelů do bitcoinu. Nižší zdanění krátkodobých spekulací by prohloubilo rozdíl vůči zdanění práce.
-3. **Riziko daňové arbitráže.** Bez vyřešené metodiky pro DeFi výnosy a stablecoiny by plošné snížení sazeb otevřelo prostor k obcházení daně, čemuž se MF ČR a GFŘ dlouhodobě brání.
+1. **Deficit státního rozpočtu.** Sněmovna schválila státní rozpočet na rok 2027 se schodkem **386 miliard Kč** (oproti 310 mld. v roce 2026). V době, kdy vláda hledá příjmy a zvyšuje minimální odvody OSVČ, je prosazení dalších daňových úlev pro krátkodobé krypto-spekulace fiskálně i politicky obtížné.
+2. **Česko už patří k nejpřívětivějším zemím EU pro dlouhodobé investory.** Kombinace 0 % daně po třech letech a limitu příjmů 100 000 Kč ročně bez daňového přiznání pokrývá potřeby většiny běžných držitelů bitcoinu. Nižší sazba u krátkodobých spekulací by mohla vytvořit nerovnováhu vůči zdanění běžné mzdy (kde je spolu s pojistným efektivní zátěž výrazně vyšší než 15 %).
+3. **Riziko daňové arbitráže.** Bez jasných pravidel pro stablecoiny (EMT) a výnosy z DeFi by prudké snížení sazeb otevřelo prostor pro daňovou arbitráž, což Ministerstvo financí a GFŘ kategoricky odmítají.
 
-**Co to znamená pro čtenáře v Česku.** Ke konci roku 2026 není schválen žádný zákon o snížení sazeb 15 %/23 %, proto je nutné řídit se současnými pravidly. Hlídání tříleté lhůty usnadní [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/), u limitu 100 000 Kč sledujte celkový roční obrat prodejů a uchovávejte kompletní historii kvůli [směrnici DAC8](/cs/clanky/dac8-a-dan-z-kryptomen-v-cesku-2026-co-burzy-hlasi-financni-sprave/).
+**Co to znamená pro čtenáře v Česku.** Ke konci roku 2026 není schválen žádný zákon o dalším snížení sazeb 15 %/23 %, finance je proto třeba plánovat přísně podle současných pravidel. Pokud nakupujete dlouhodobě, ověřte data nákupů v [kalkulačce časového testu](/cs/kalkulacka-casoveho-testu/), nepřekračujte omylem limit příjmů 100 000 Kč za kalendářní rok a uchovávejte kompletní historii obchodů pro případ dotazů v rámci [směrnici DAC8](/cs/clanky/dac8-a-dan-z-kryptomen-v-cesku-2026-co-burzy-hlasi-financni-sprave/).
 
 ## Téma 2. AI a práce: umělá inteligence a trh práce v Česku
 
@@ -56,19 +56,14 @@ Od **1. ledna 2026** byl zrušen strop 40 mil. Kč pro cenné papíry a podíly 
 
 ### Čísla za rok 2026: AI je už uvnitř českých firem
 
-Největším mýtem posledních dvou let byla představa, že umělá inteligence v Česku zůstává hračkou pro programátory. Aktuální data **Českého statistického úřadu (ČSÚ)** ukazují prudký skok během jediného roku:
+Největším mýtem posledních dvou let byla představa, že neuronové sítě v Česku zůstávají hračkou pro IT specialisty. Aktuální data **Českého statistického úřadu (ČSÚ)** ukazují prudký skok během jediného roku:
 
 | Ukazatel využití AI v Česku | Hodnota (2026) | Kontext / vývoj |
 |---|---|---|
 | Firmy (10+ zaměstnanců) využívající AI | **35 %** | Před rokem 18 %, v roce 2024 jen 11 % |
 | Velké podniky (250+ zaměstnanců) | **74 %** | Téměř tři čtvrtiny velkého byznysu |
 | Generativní AI (texty, kód, hlas) | **31 %** | Nejčastější firemní nasazení |
-| Pokročilé strojové učení nad firemními daty | **8 %** | Většina firem zatím automatizuje kancelářskou rutinu |
-| Obyvatelé ČR 16+ využívající nástroje AI | **56 %** | Oproti 32 % před rokem; v práci 31 % zaměstnanců a 46 % podnikatelů |
-
-Podle ekonomických analýz a hodnocení v kontextu ČNB může být **přibližně čtvrtina pracovních úkolů** v českých profesích podporována nebo transformována umělou inteligencí.
-
-![Kostiantyn Bunkovskyi
+| Hluboké strojové učení nad firemn
 
 ---
 

@@ -219,11 +219,11 @@ URL: https://cryptoczechia.com/articles/week-in-czechia-12-december-2026-bitcoin
 
 On Saturday 5 December, bitcoin dropped over the weekend to $40,800, and by the following Saturday it was worth more than a million crowns again. On Wednesday the US Federal Reserve raised its rate, on Thursday the Czech Statistical Office published November inflation, and Prague councillors asked the government for the power to limit Airbnb. All of that happened in a single week.
 
-We are trying a new format: one big issue, three stories, each with its own editor. **Daniil Samsonov** covers markets, **Kostiantyn Bunkovskyi** covers money and government decisions, and **Roman Belkov** covers housing and mortgages. The issue was put together and designed by **Elle Ceškova**.
+We are trying a new format: one big issue, three stories, each with its own editor. **Daniil Samsonov** covers markets, **Kostiantyn Bunkovskyi** covers money and government decisions, and **Roman Belkov** covers housing and mortgages. The issue was put together and designed by **Elle Češková**.
 
 > **The week in brief:** bitcoin has regained about 10% in crowns since the evening of 5 December after falling to a nearly three-year low; Czech inflation in November was 2.4%, the same as in October; the ČNB decides the fate of its 4% rate on Thursday 17 December; the average mortgage rate in December is 5.81% instead of 5.96%.
 
-%%facts: 1.08 million CZK|bitcoin on the evening of 12 Dec; 2.4%|November inflation; 17.12|ČNB and ECB meetings; 5.81%|Hypoindex, December%%
+%%facts: 1.08 million CZK|bitcoin on the evening of 12 Dec; 2.4%|November inflation; 17 Dec|ČNB and ECB meetings; 5.81%|Hypoindex, December%%
 
 ## Story 1. Markets: a weekend crash and a rebound of about 10%
 
@@ -235,9 +235,9 @@ We are trying a new format: one big issue, three stories, each with its own edit
 
 On Friday 4 December, during the day, bitcoin was worth about $51,000. By Saturday 5 December the price had fallen to roughly $40,800, a drop of about 20% (data from CoinGecko and Cointelegraph). According to Cointelegraph, that is the lowest level in almost three years and about 68% below the all-time high of $126,200 that bitcoin reached in October 2025 ([Cointelegraph, 7 Dec 2026](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week)).
 
-The sell-off was driven by forced closures of leveraged positions: according to CoinDesk, $5.6 billion of futures positions were liquidated on Saturday and again on Sunday ([CoinDesk, 7 Dec 2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)). The sources do not name a single cause of the crash. This week the market discussed the bitcoin quantum-protection plan a lot, which we covered separately: [nine large companies have backed quantum protection for bitcoin](/articles/bitcoin-quantum-defense-plan-institutions-back/).
+The sell-off was driven by forced liquidations of leveraged positions: according to CoinDesk, $5.6 billion of futures positions were liquidated on Saturday and again on Sunday ([CoinDesk, 7 Dec 2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)). The sources do not name a single cause of the crash. This week the market discussed the bitcoin quantum-protection plan a lot, which we covered separately: [nine large companies have backed quantum protection for bitcoin](/articles/bitcoin-quantum-defense-plan-institutions-back/).
 
-Big holders behaved differently. Strategy bought another 500 BTC at an average price of $48,270, while the UK's Smarter Web sold 805 BTC and repaid a Coinbase credit line (CoinDesk, same source).
+Big holders behaved differently. Strategy bought another 500 BTC at an average price of $48,270, while the UK's Smarter Web sold 805 BTC and repaid a Coinbase credit line (CoinDesk, as above).
 
 ### Money flowed out of ETFs
 
@@ -245,11 +245,11 @@ The funds did not help the price either. In the five trading days to 4 December,
 
 ### The Fed raised its rate
 
-On Wednesday 9 December, the US Federal Reserve voted unanimously, 12 to 0, to raise its rate range by 0.25 percentage points, to 4-4.25% ([Federal Reserve, 9 Dec 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)). The market had expected it: as early as Monday, CoinDesk wrote that a 25 basis point rise was already priced in. Despite the hike, by Saturday evening bitcoin was worth more than a week earlier.
+On Wednesday 9 December, the US Federal Reserve voted unanimously, 12 to 0, to raise its rate range by 0.25 percentage points, to 4–4.25% ([Federal Reserve, 9 Dec 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)). The market had expected it: as early as Monday, CoinDesk wrote that a 25 basis point rise was already priced in. Despite the hike, by Saturday evening bitcoin was worth more than a week earlier.
 
 ### Where we are now
 
-| Asset | 12 Dec, about 19:30 Prague time | Since 20:00 on 5.12, in CZK |
+| Asset | 12 Dec, about 19:30 Prague time | Since 20:00 on 5 Dec, in CZK |
 |---|---|---|
 | Bitcoin | 1,082,870 CZK ($47,686) | about +10% |
 | Ethereum | 33,128 CZK ($1,459) | about +10% |
@@ -267,13 +267,13 @@ Prices are from CoinGecko on Saturday evening; the exchange rates are the ČNB f
 
 ### Inflation did not accelerate
 
-On Thursday 10 December, the Czech Statistical Office (ČSÚ) published its November figures: prices rose 2.4% over the year, exactly as in October. Month on month, consumer prices even fell by 0.3% ([ČSÚ, 10 Dec 2026](https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026)).
+On Thursday 10 December, the Czech Statistical Office (ČSÚ) published its November figures: prices rose 2.4% year on year, exactly as in October. Month on month, consumer prices even fell by 0.3% ([ČSÚ, 10 Dec 2026](https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026)).
 
-The main reason is petrol and diesel. Fuel got 8.5% cheaper over the month, although it is still 22.1% more expensive than a year ago (in October it was +35.6%). Services rose 4.7% over the year, goods only 0.8%. In other words, services, from hairdressers to restaurants, are getting more expensive noticeably faster than goods in shops. The Czech National Bank summed up the figures in a short headline, "Inflaci v listopadu brzdily pohonné hmoty" ("Fuel held down inflation in November") ([ČNB](https://www.cnb.cz/cs/)).
+The main reason is petrol and diesel. Fuel prices fell 8.5% over the month, although fuel is still 22.1% more expensive than a year ago (in October it was +35.6%). Services rose 4.7% over the year, goods only 0.8%. In other words, services, from hairdressers to restaurants, are getting more expensive noticeably faster than goods in shops. The Czech National Bank summed up the figures in a short headline, "Inflaci v listopadu brzdily pohonné hmoty" ("Fuel held down inflation in November") ([ČNB](https://www.cnb.cz/cs/)).
 
 ### Thursday 17 December: the last meeting of the year
 
-On 5 November the ČNB board voted 4 to 3 to raise the key rate by 0.25 pp to 4% ([ČNB](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1793865600000/?tab=statement)). The next monetary policy meeting is on Thursday 17 December, and the decision will be announced at 14:30 ([ČNB](https://www.cnb.cz/cs/cnb-news/kalendar/Jednani-bankovni-rady-menovepoliticke-jednani-00015)). The European Central Bank will announce its decision the same
+On 5 November the ČNB board voted 4 to 3 to raise the key rate by 0.25 pp to 4% ([ČNB](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1793865600000/?tab=statement)). The next monetary policy meeting is on Thursday 17 December, and the decision will be announced at 14:30 ([ČNB](https://www.cnb.cz/cs/cnb-news/kalendar/Jednani-bankovni-rady-menovepoliticke-jednani-00015)). The European Central Bank will announce its decision the 
 
 ---
 

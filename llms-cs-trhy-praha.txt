@@ -225,9 +225,9 @@ URL: https://cryptoczechia.com/cs/clanky/tyden-v-cesku-12-prosince-2026-bitcoin-
 
 V sobotu 5. prosince se bitcoin během víkendu propadl na 40 800 dolarů a o týden později už zase stál přes milion korun. Ve středu americký Federální rezervní systém zvýšil sazbu, ve čtvrtek Český statistický úřad zveřejnil listopadovou inflaci a pražští zastupitelé požádali vládu o právo omezovat Airbnb. To všechno se stalo za jediný týden.
 
-Zkoušíme nový formát: jedno velké vydání, tři témata, každé s vlastním redaktorem. **Daniil Samsonov** se věnuje trhům, **Kostiantyn Bunkovskyi** penězům a rozhodnutím úřadů, **Roman Belkov** bydlení a hypotékám. Vydání připravila a graficky upravila **Elle Ceškova**.
+Zkoušíme nový formát: jedno velké vydání, tři témata, každé s vlastním redaktorem. **Daniil Samsonov** se věnuje trhům, **Kostiantyn Bunkovskyi** penězům a rozhodnutím úřadů, **Roman Belkov** bydlení a hypotékám. Vydání připravila a graficky upravila **Elle Češková**.
 
-> **Hlavní věci týdne:** bitcoin od večera 5. prosince získal v korunách zpět asi 10 % po pádu na minimum za téměř tři roky; inflace v Česku v listopadu 2,4 %, stejně jako v říjnu; ČNB rozhoduje o sazbě 4 % ve čtvrtek 17. prosince; průměrná sazba hypoték v prosinci 5,81 % místo 5,96 %.
+> **Nejdůležitější za týden:** bitcoin od večera 5. prosince získal v korunách zpět asi 10 % po pádu na minimum za téměř tři roky; inflace v Česku v listopadu 2,4 %, stejně jako v říjnu; ČNB rozhoduje o sazbě 4 % ve čtvrtek 17. prosince; průměrná sazba hypoték v prosinci 5,81 % místo 5,96 %.
 
 %%facts: 1,08 mil. Kč|bitcoin večer 12.12.; 2,4 %|inflace v listopadu; 17.12.|zasedání ČNB a ECB; 5,81 %|Hypoindex, prosinec%%
 
@@ -239,9 +239,9 @@ Zkoušíme nový formát: jedno velké vydání, tři témata, každé s vlastn�
 
 ### Co se stalo
 
-V pátek 4. prosince přes den stál bitcoin kolem 51 000 dolarů. Do soboty 5. prosince cena klesla zhruba na 40 800 dolarů, tedy zhruba o 20 % (data CoinGecko a Cointelegraph). Podle Cointelegraphu je to nejnižší úroveň za téměř tři roky a zhruba o 68 % méně než historické maximum 126 200 dolarů z října 2025 ([Cointelegraph, 7.12.2026](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week)).
+V pátek 4. prosince přes den stál bitcoin kolem 51 000 dolarů. Do soboty 5. prosince cena klesla asi na 40 800 dolarů, tedy asi o 20 % (data CoinGecko a Cointelegraph). Podle Cointelegraphu je to nejnižší úroveň za téměř tři roky a zhruba o 68 % pod historickým maximem 126 200 dolarů z října 2025 ([Cointelegraph, 7.12.2026](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week)).
 
-Výprodej podnítilo nucené uzavírání pák: podle propočtů CoinDesku bylo na futures v sobotu i v neděli zlikvidováno po 5,6 mld. dolarů ([CoinDesk, 7.12.2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)). Jednu příčinu propadu zdroje neuvádějí. Tento týden trh hodně řešil plán kvantové ochrany bitcoinu, o kterém jsme psali zvlášť: [devět velkých firem podpořilo kvantovou obranu bitcoinu](/cs/clanky/kvantova-obrana-bitcoinu-instituce-podpora/).
+Výprodej podnítilo nucené uzavírání pákových pozic: podle propočtů CoinDesku bylo na futures v sobotu i v neděli zlikvidováno po 5,6 mld. dolarů ([CoinDesk, 7.12.2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)). Zdroje jednotnou příčinu propadu neuvádějí. Tento týden trh hodně řešil plán kvantové ochrany bitcoinu, o kterém jsme psali zvlášť: [devět velkých firem podpořilo kvantovou obranu bitcoinu](/cs/clanky/kvantova-obrana-bitcoinu-instituce-podpora/).
 
 Velcí držitelé se zachovali různě. Společnost Strategy dokoupila 500 BTC za průměrnou cenu 48 270 dolarů, zatímco britská Smarter Web prodala 805 BTC a splatila úvěrovou linku u Coinbase (CoinDesk, tamtéž).
 
@@ -251,7 +251,7 @@ Ani fondy ceně nepomáhaly. Za pět obchodních dnů do 4. prosince odteklo z a
 
 ### Fed zvýšil sazbu
 
-Ve středu 9. prosince Federální rezervní systém USA jednomyslně, 12 hlasy z 12, zvýšil pásmo sazby o 0,25 p. b. na 4–4,25 % ([Federal Reserve, 9.12.2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)). Trh s tímto rozhodnutím počítal předem: už v pondělí CoinDesk psal, že zvýšení o 25 bazických bodů je v cenách zahrnuto. Navzdory zvýšení sazby byl bitcoin v sobotu večer hodnotnější než o týden dříve.
+Ve středu 9. prosince Federální rezervní systém USA jednomyslně, 12 hlasy z 12, zvýšil pásmo sazby o 0,25 p. b. na 4–4,25 % ([Federal Reserve, 9.12.2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)). Trh s tímto rozhodnutím počítal předem: už v pondělí CoinDesk psal, že zvýšení o 25 bazických bodů je v cenách zahrnuto. Navzdory zvýšení sazby stál bitcoin v sobotu večer víc než o týden dříve.
 
 ### Kde jsme teď
 
@@ -275,7 +275,7 @@ Ceny podle CoinGecka na sobotní večer, kurz podle fixingu ČNB ([kurzovní lí
 
 Ve čtvrtek 10. prosince zveřejnil Český statistický úřad (ČSÚ) data za listopad: ceny meziročně vzrostly o 2,4 %, přesně jako v říjnu. Za měsíc spotřebitelské ceny dokonce klesly o 0,3 % ([ČSÚ, 10.12.2026](https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026)).
 
-Hlavním důvodem je benzin a nafta. Pohonné hmoty za měsíc zlevnily o 8,5 %, i když meziročně jsou stále dražší o 22,1 % (v říjnu to bylo +35,6 %). Služby meziročně zdražily o 4,7 %, zboží jen o 0,8 %. Znamená to, že služby, od kadeřníka po restauraci, zdražují znatelně rychleji než zboží v obchodě. Česká národní banka čísla stručně okomentovala titulkem «Inflaci v listopadu brzdily pohonné hmoty» ([ČNB](https://www.cnb.cz/cs/)).
+Hlavním důvodem je benzin a nafta. Pohonné hmoty za měsíc zlevnily o 8,5 %, i když meziročně jsou stále dražší o 22,1 % (v říjnu to bylo +35,6 %). Služby meziročně zdražily o 4,7 %, zboží jen o 0,8 %. Znamená to, že služby, od kadeřníka po restauraci, zdražují znatelně rychleji než zboží v obchodě. Česká národní banka čísla stručně okomentovala titulkem „Inflaci v listopadu brzdily pohonné hmoty“ ([ČNB](https://www.cnb.cz/cs/)).
 
 ### Čtvrtek 17. prosince: poslední zasedání roku
 
@@ -285,7 +285,7 @@ Proč se to týká každého: na sazbě ČNB závisejí úroky z hypoték a úv�
 
 ### Web ČNB funguje jen z Česka a Slovenska
 
-Od 11. prosince ČNB omezila přístup ke svému webu a dalším systémům: «Přístupy k webu a dalším systémům ČNB jsou do odvolání omezeny pouze na Českou republiku a Slovensko» ([ČNB](https://www.cnb.cz/cs/)). Do odvolání se tedy web ote
+Od 11. prosince ČNB omezila přístup ke svému webu a dalším systémům: „Přístupy k webu a dalším systémům ČNB jsou do odvolání omezeny pouze na Českou republiku a Slovensko“ ([ČNB](https://www.cnb.cz/cs/)). Do odvolání se tedy web
 
 ---
 

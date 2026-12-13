@@ -5,13 +5,13 @@
 ## Week in Czechia: should Czechia cut crypto profit taxes and how AI is reshaping Czech jobs in 2026
 URL: https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/ | Category: dane | Updated: 2026-12-13
 
-December 2026 puts two major questions in front of everyone earning, saving and investing in the Czech Republic. First, personal capital: did the 2025 crypto tax reform go far enough, or should Czechia cut taxes further for active investors? Second, careers and wages: artificial intelligence is no longer an experiment — according to the Czech Statistical Office (ČSÚ), more than one-third of Czech companies already deploy AI in daily operations.
+December 2026 puts two major questions in front of everyone who lives, works and invests in Czechia. First, personal capital: is the 2025 tax reform enough for crypto, or should Czechia go further and simplify the rules for active investors? Second, careers and wages: artificial intelligence is no longer an experiment — according to the Czech Statistical Office (ČSÚ), more than a third of Czech companies already use it.
 
-This second issue of *Week in Czechia* pairs two standalone features, each led by its own editor. **Crypto Samsonov (Daniil Samsonov)** weighs the case for and against lowering Czech crypto taxes, and **Kostiantyn Bunkovskyi** examines how AI is reshaping jobs and salaries across Czechia.
+This issue of *Week in Czechia* has two standalone stories, each with its own editor. **Crypto Samsonov (Daniil Samsonov)** looks at the pros and cons of lowering taxes on crypto profits in Czechia, and **Kostiantyn Bunkovskyi** looks at how AI is reshaping the Czech labour market.
 
-> **In brief:** since 15 February 2025, Czech individuals have had a three-year holding exemption (with a 40 million CZK annual cap retained specifically for crypto) and a 100,000 CZK annual gross proceeds threshold, while taxable gains face 15% or 23% income tax; meanwhile 35% of Czech companies — and 74% of large enterprises — use AI in 2026, with around a quarter of work tasks across Czech professions exposed to AI support or transformation.
+> **In brief:** since 15 February 2025, Czechia has had a three-year holding test (with the 40 million CZK annual cap kept specifically for crypto) and a value test of 100,000 CZK in annual sales proceeds, while taxable profit is taxed at 15% or 23%; meanwhile 35% of Czech companies, and 74% of large ones, use AI, and according to economists and the ČNB around a quarter of work tasks in the country can be transformed with AI.
 
-%%facts: 100,000 CZK|annual gross proceeds threshold; 3 years|holding test (40M CZK cap); 35% / 74%|Czech firms & large enterprises using AI (ČSÚ); ~25%|work tasks exposed to AI transformation%%
+%%facts: 100,000 CZK|annual proceeds threshold, tax-free; 3 years|holding test (40M CZK cap); 35% / 74%|Czech firms & large enterprises using AI (ČSÚ); ~25%|work tasks exposed to AI transformation%%
 
 ## Story 1. Crypto taxes: should Czechia lower taxes on crypto profits?
 
@@ -19,34 +19,34 @@ This second issue of *Week in Czechia* pairs two standalone features, each led b
 
 *Hosted by Crypto Samsonov (Daniil Samsonov), editor at CryptoCzechia.*
 
-### The actual legal framework in 2026
+### What the law says today
 
-Before debating further tax cuts, it helps to anchor the exact rules from [our complete Czech crypto tax guide](/articles/crypto-tax-czech-republic-2026/). Under Act No. 32/2025 Sb. (in force since **15 February 2025**, § 4(1)(zj) and (zk) of the Income Tax Act), Czech individuals have two exemptions for paid transfers of cryptoassets:
+Before debating further tax cuts, it helps to fix the actual framework from [our detailed tax guide](/articles/crypto-tax-czech-republic-2026/). Under Act No. 32/2025 Sb. (in force since **15 February 2025**, § 4(1)(zj) and (zk) of the Income Tax Act), private individuals have two tax exemptions for paid transfers of cryptoassets:
 
 | Rule | Current Czech law (2026) | Key caveat |
 |---|---|---|
-| Value test (*hodnotový test*) | Tax-exempt up to **100,000 CZK** per year | Measured on **total gross sales proceeds**, not net profit; excludes e-money stablecoins (EMT such as USDC, EURC) |
+| Value test (*hodnotový test*) | Tax-exempt up to **100,000 CZK** per year | Measured on **total gross sales proceeds**, not net profit; does not apply to EMT stablecoins (e.g. USDC, EURC) |
 | Time test (*časový test*) | Holding **longer than 3 years** = 0% tax | Subject to a **40 million CZK** annual cap on exempt proceeds |
-| Taxable profit (§ 10) | **15%** PIT (or **23%** above the top-bracket threshold) | Documented acquisition costs are deductible |
-| Staking, mining, lending | § 4 exemptions do not apply | Separate income classification required; crypto-to-crypto swaps remain explicitly unresolved in statute |
+| Taxable profit (§ 10) | **15%** income tax (or **23%** above the higher-rate threshold) | Documented acquisition costs are deductible |
+| Staking, mining, lending | § 4 exemptions do not apply | Income must be tracked separately; crypto-to-crypto swaps are not expressly addressed in the law |
 
-On **1 January 2026**, Czechia abolished the 40 million CZK exemption cap for shares and company stakes, yet the Czech Financial Administration (*Finanční správa*) confirmed that **the 40 million CZK cap remains unchanged for cryptoassets**.
+On **1 January 2026**, Czechia abolished the 40 million CZK exemption cap for shares and company stakes, yet the Czech Financial Administration (*Finanční správa*) officially confirmed that **the 40 million CZK cap remains unchanged for cryptoassets**.
 
-![Daniil Samsonov — CryptoCzechia editorial portrait](img:tz13-extra-daniil "The asymmetry between equities and cryptoassets remains one of the sharpest talking points on the Czech market.")
+![Daniil Samsonov — CryptoCzechia editorial portrait](img:tz13-extra-daniil "The asymmetry between equities and cryptoassets remains the main point of dispute in Czechia.")
 
-### The case FOR lowering and simplifying crypto taxes
+### Arguments FOR cutting and simplifying taxes further
 
-1. **European competition for capital and MiCA businesses.** With the EU MiCA framework active and licensed providers operating in the ČNB register, capital remains mobile across borders. Germany applies a one-year private holding period rather than three. Removing the 40M CZK crypto cap and easing short-term compliance would keep high-value investors and tax residency anchored in Czechia.
-2. **Compliance friction under DAC8.** EU Directive DAC8 expands automatic exchange reporting to tax authorities. When active traders have to reconcile hundreds of micro-trades and ambiguous crypto-to-crypto swaps under 15%/23% tax rules, administrative friction pushes activity abroad or into grey areas. A cleaner fiat-offramp rule or a higher annual proceeds threshold (e.g. 250,000–500,000 CZK) could raise voluntary compliance.
-3. **Parity with traditional equities.** Keeping the 40M CZK ceiling on long-term bitcoin holdings while removing it for equities creates a policy distortion rather than a neutral capital-markets rule.
+1. **Competition for capital and MiCA businesses in the EU.** Since the EU MiCA regulation took effect, licensed providers operate in the ČNB register, but retail and large capital is mobile. In Germany the holding period for private investors is one year, not three. Softer rules for short-term trading and removing the 40M CZK cap would keep tax residents and liquidity in Czechia.
+2. **High administrative cost under DAC8.** The EU's DAC8 directive strengthens automatic data exchange with exchanges. When an active trader has to account for every micro-trade and a disputed BTC-to-ETH swap under the threat of an additional 15%/23% assessment, many either slip into a grey area or stop using legal local services altogether. A simple flat tax on cash-outs to fiat or a higher exemption threshold (e.g. 250,000–500,000 CZK) would raise voluntary compliance.
+3. **Removing the inequality with shares.** Abolishing the 40M CZK cap for securities from 2026 while keeping the same cap for bitcoin looks like a political compromise rather than economic logic. Aligning the rules for all investment assets would remove the distortion.
 
-### The case AGAINST cutting crypto taxes further
+### Arguments AGAINST cutting taxes
 
-1. **Fiscal pressure on the state budget.** The Chamber of Deputies passed the 2027 Czech state budget with a **386 billion CZK deficit** (up from 310 billion CZK in 2026). At a moment when minimum social and health contributions for the self-employed (OSVČ) are rising, extra tax breaks for short-term crypto speculation are politically and fiscally hard to justify.
-2. **Czechia is already one of the EU's most favourable jurisdictions for long-term holders.** Combining 0% tax after three years with a 100,000 CZK annual small-sales exemption already shields the vast majority of retail bitcoin savers. Cutting short-term trading taxes below standard labour taxation would widen the gap with salaried workers.
-3. **Tax-base leakage risks.** Without clear statutory rules for DeFi yields and e-money tokens, broad rate cuts invite tax arbitrage that the Ministry of Finance and GFŘ want to prevent.
+1. **The state budget deficit.** The 2027 state budget was approved with a **386 billion CZK deficit** (against 310 billion in 2026). With the government looking for revenue and raising minimum contributions for OSVČ (the self-employed), extra tax breaks for speculative crypto trading are politically and fiscally vulnerable.
+2. **Czechia is already among the most comfortable EU countries for long-term investors.** The combination of 0% tax after three years and up to 100,000 CZK of sales a year without a tax return fully covers the needs of most ordinary bitcoin holders. A lower rate on short-term speculation could create an imbalance against the taxation of ordinary salaries (where, with insurance contributions, the effective burden is well above 15%).
+3. **Risk of eroding the tax base.** Without clear rules for stablecoins (EMT) and DeFi income, a sharp rate cut opens room for tax arbitrage, which the Ministry of Finance and the General Financial Directorate (GFŘ) categorically oppose.
 
-**What this means for readers in Czechia.** No new law cutting the 15%/23% brackets has been enacted as of December 2026, so financial planning must follow current rules. Track every acquisition date in [our three-year time-test calculator](/crypto-time-test-calculator/), watch the 100,000 CZK gross sales ceiling carefully, and keep full exchange logs ahead of [DAC8 reporting](/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/).
+**What this means for readers in Czechia.** As of the end of 2026, no law has been passed to cut the 15%/23% rates further, so plan your finances strictly under the current rules. If you buy for the long term, check your purchase dates in the [three-year time-test calculator](/crypto-time-test-calculator/), do not accidentally exceed the 100,000 CZK sales limit in a calendar year, and keep a complete history of your trades in case of queries under [DAC8](/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/).
 
 ## Story 2. AI & jobs: artificial intelligence and work in Czechia
 
@@ -56,12 +56,9 @@ On **1 January 2026**, Czechia abolished the 40 million CZK exemption cap for sh
 
 ### The 2026 data: AI has moved inside Czech enterprises
 
-The biggest misconception of the last two years was treating AI as a side toy for developers. Official data from the **Czech Statistical Office (ČSÚ)** shows a sharp inflection in just twelve months:
+The biggest myth of the last two years was that neural networks in Czechia are just a toy for IT people. Official data from the **Czech Statistical Office (ČSÚ)** shows a sharp turn within a single year:
 
-| AI adoption indicator in Czechia | 2026 figure | Context / trajectory |
-|---|---|---|
-| Companies (10+ employees) using AI | **35%** | Up from 18% a year earlier and 11% in 2024 |
-| Large enterprises (250+ employees) | **7
+| AI adoption indica
 
 ---
 
