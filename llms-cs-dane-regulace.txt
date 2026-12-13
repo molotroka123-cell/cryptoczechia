@@ -127,7 +127,7 @@ Příklad. Tomáš vkládal šest let po sobě 48 000 Kč a pak naléhavě potř
 
 ---
 
-## Kryptolicence na Slovensku: 7 firem s povolením NBS a jak ověřit jakoukoli kryptoslužbu
+## Kryptolicence na Slovensku: 6 firem s povolením NBS a jak ověřit jakoukoli kryptoslužbu
 URL: https://cryptoczechia.com/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/ | Category: regulace | Updated: 2026-12-12
 
 Studentka v Bratislavě otevře kryptoaplikaci, kterou používá dva roky, a uvidí oznámení: služby pro slovenské klienty končí, převeďte si prosím mince jinam. Její kamarád v Košicích používá jinou aplikaci a žádnou takovou zprávu nedostal. Obě aplikace působí stejně profesionálně. Rozdíl je v jediném záznamu ve veřejném registru. **Od 30. prosince 2025 smějí služby s kryptoaktivy na Slovensku poskytovat jen firmy s povolením podle evropského nařízení MiCA, a to buď od Národnej banky Slovenska (NBS), nebo od dohledového orgánu jiné země EU.**

@@ -1094,7 +1094,7 @@ When leveraged derivatives positioning is crowded during these transition window
 
 ## 📉 Why do weekends and Asian off-hours see sharper price wicks?
 
-When New York and London traditional markets close on Friday evening, regulated Bitcoin futures pause until Sunday **23:00 UTC (00:00 CET)**, and institutional market makers reduce inventory exposure. As a result, **1% market depth** (the dollar value of resting bids and asks within 1% of the mid-price) routinely falls by **20% to 35%** over weekends.
+Regulated Bitcoin futures on CME have traded around the clock since 29 May 2026, with a short weekday maintenance break and a two-hour weekend window ([CME Group](https://investor.cmegroup.com/news-releases/news-release-details/cme-group-launch-247-cryptocurrency-futures-and-options-trading)). Still, when New York and London traditional markets close on Friday evening, institutional market makers reduce inventory exposure. As a result, **1% market depth** (the dollar value of resting bids and asks within 1% of the mid-price) routinely falls by **20% to 35%** over weekends.
 
 Thinner order books mean the exact same market order produces significantly larger price slippage on a Sunday morning than on a Wednesday afternoon. Similarly, the quiet transition between the US close and the Tokyo open (**21:00–00:00 UTC**) often shows wider bid-ask spreads. You can follow these swings in CZK and EUR on our [live bitcoin price page](/bitcoin-price/). Readers new to how Bitcoin settlement differs from traditional markets can review our foundational guide on [what Bitcoin is and how its network operates](/articles/what-is-bitcoin/).
 
@@ -1104,8 +1104,7 @@ Thinner order books mean the exact same market order produces significantly larg
 
 - [Kaiko Research: Bitcoin Market Microstructure & Intraday Liquidity Reports](https://research.kaiko.com/)
 - [Bank for International Settlements (BIS): Crypto Market Microstructure & Fragmentation](https://www.bis.org/)
-- [U.S. Securities and Exchange Commission (SEC): Spot Bitcoin ETP Filings & Reference Rate Methodology](https://www.sec.gov/)
-- [European Central Bank (ECB): Market Structure & Digital Asset Liquidity Analysis](https://www.ecb.europa.eu/)
+- [U.S. Securities and Exchange Commission (SEC): Spot Bitcoin ETP Filings & Ref
 
 ---
 

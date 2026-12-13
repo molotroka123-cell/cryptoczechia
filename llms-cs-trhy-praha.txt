@@ -1360,7 +1360,7 @@ Pokud se v těchto přechodových oknech nahromadí pákové pozice na deriváte
 
 ## 📉 Proč o víkendech a mezi seancemi vznikají prudší cenové knoty?
 
-Jakmile v pátek večer zavřou tradiční trhy v Londýně a New Yorku, regulované bitcoinové futures pozastaví obchodování až do nedělních **23:00 UTC (00:00 SEČ)** a institucionální tvůrci trhu snižují otevřené zásoby. Výsledkem je, že **1% hloubka trhu** (objem čekajících nákupních a prodejních příkazů do 1 % od střední ceny) o víkendech běžně klesá o **20 až 35 %**.
+Regulované bitcoinové futures na CME se od 29. května 2026 obchodují nepřetržitě, s krátkou údržbou ve všední dny a dvouhodinovou pauzou o víkendu ([CME Group](https://investor.cmegroup.com/news-releases/news-release-details/cme-group-launch-247-cryptocurrency-futures-and-options-trading)). Když ale v pátek večer zavřou tradiční trhy v Londýně a New Yorku, institucionální tvůrci trhu snižují otevřené zásoby. Výsledkem je, že **1% hloubka trhu** (objem čekajících nákupních a prodejních příkazů do 1 % od střední ceny) o víkendech běžně klesá o **20 až 35 %**.
 
 Mělčí kniha objednávek znamená, že stejně velký tržní příkaz způsobí v neděli ráno výrazně větší cenový skluz než ve středu odpoledne. Podobně širší spready se pravidelně objevují v klidové zóně mezi závěrem New Yorku a otevřením Tokia (**21:00–00:00 UTC**). Tyto výkyvy v korunách a eurech můžete sledovat na naší stránce [aktuální cena bitcoinu](/cs/cena-bitcoinu/). Základy fungování samotné bitcoinové sítě shrnuje náš úvodní průvodce [co je Bitcoin a jak funguje](/cs/clanky/co-je-bitcoin/).
 
@@ -1373,7 +1373,7 @@ Mělčí kniha objednávek znamená, že stejně velký tržní příkaz způsob
 - [Kaiko Research: Analýzy mikrostruktury a intradenní likvidity Bitcoinu](https://research.kaiko.com/)
 - [Banka pro mezinárodní platby (BIS): Mikrostruktura a fragmentace krypto trhů](https://www.bis.org/)
 - [Komise pro cenné papíry USA (SEC): Metodika referenčních sazeb spotových bitcoinových ETP](https://www.sec.gov/)
-- [Evropská centrální banka (ECB): Analýza tržní struktury a likvidity digitálních aktiv](https://www.ecb.europa.eu/)
+- [Evropská centrální banka (ECB): Analýza tržní struktury a likvidity digitálních aktiv](https://www.e
 
 ---
 

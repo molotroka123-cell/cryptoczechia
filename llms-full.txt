@@ -441,7 +441,7 @@ It depends on the annual total of sales and the holding period; see the checklis
 
 ---
 
-### Crypto licence in Slovakia: 7 NBS-authorised firms and how to check any crypto service
+### Crypto licence in Slovakia: 6 NBS-authorised firms and how to check any crypto service
 URL: https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/ | Published: 2026-12-12 | Updated: 2026-12-12
 
 A student in Bratislava opens the crypto app she has used for two years and sees a banner: services for Slovak customers are being wound down, please move your coins. Her friend in Košice uses a different app and gets no such message. Both apps look equally professional. The difference is a single entry in a public register. **Since 30 December 2025, only firms holding an authorisation under the EU's MiCA regulation may provide crypto-asset services in Slovakia, either from Národná banka Slovenska (NBS) or from a supervisor in another EU country.**
@@ -3565,7 +3565,7 @@ Záleží na ročním úhrnu prodejů a době držení; viz kontrolní seznam v�
 
 ---
 
-### Kryptolicence na Slovensku: 7 firem s povolením NBS a jak ověřit jakoukoli kryptoslužbu
+### Kryptolicence na Slovensku: 6 firem s povolením NBS a jak ověřit jakoukoli kryptoslužbu
 URL: https://cryptoczechia.com/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/ | Published: 2026-12-12 | Updated: 2026-12-12
 
 Studentka v Bratislavě otevře kryptoaplikaci, kterou používá dva roky, a uvidí oznámení: služby pro slovenské klienty končí, převeďte si prosím mince jinam. Její kamarád v Košicích používá jinou aplikaci a žádnou takovou zprávu nedostal. Obě aplikace působí stejně profesionálně. Rozdíl je v jediném záznamu ve veřejném registru. **Od 30. prosince 2025 smějí služby s kryptoaktivy na Slovensku poskytovat jen firmy s povolením podle evropského nařízení MiCA, a to buď od Národnej banky Slovenska (NBS), nebo od dohledového orgánu jiné země EU.**
@@ -6695,14 +6695,14 @@ Bitcoin.org предупреждает: цена биткоина «может �
 
 ---
 
-### Криптолицензия в Словакии (MiCA CASP): 7 компаний в реестре NBS и как проверить любой сервис
+### Криптолицензия в Словакии (MiCA CASP): 6 компаний с лицензией NBS и как проверить любой сервис
 URL: https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-reestr-nbs/ | Published: 2026-12-12 | Updated: 2026-12-13
 
 **Проверено: 13.12.2026 (источники: реестр NBS `subjekty.nbs.sk`, закон № 248/2024 Z. z., файл ESMA от 10.12.2026).** С 30 декабря 2025 года предоставлять услуги с криптоактивами в Словакии могут только компании с разрешением MiCA от Национального банка Словакии (NBS) либо от регулятора другой страны ЕС с оформленным паспортом. Нелицензированная работа грозит штрафом от 5 млн евро или уголовной ответственностью.
 
 > **Главное:** Словакия сократила переходный период MiCA до 12 месяцев — он завершился **30 декабря 2025 года**, а не 1 июля 2026-го, как в Чехии. По данным на декабрь 2026 года в реестре NBS числятся **7 поставщиков криптоуслуг (CASP)** и 1 финансовый институт (Tatra banka), а в территориальном списке с учётом паспортов ЕС — **182 компании**.
 
-%%facts: 30.12.2025|конец переходного периода в Словакии; 7|лицензированных CASP в реестре NBS; 182|компании в территориальном списке NBS; 40 раб. дней|срок решения по лицензии MiCA%%
+%%facts: 30.12.2025|конец переходного периода в Словакии; 7|CASP и филиалов в реестре NBS; 182|компании в территориальном списке NBS; 40 раб. дней|срок решения по лицензии MiCA%%
 
 ## Кто регулирует криптовалюты в Словакии
 

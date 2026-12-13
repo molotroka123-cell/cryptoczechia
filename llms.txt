@@ -42,7 +42,7 @@ Latest update: 13 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Guides (English)
 ### Regulation
-- [Crypto licence in Slovakia: 7 NBS-authorised firms and how to check any crypto service](https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/): How crypto firms get a MiCA licence in Slovakia, why the transition ended on 30.12.2025, and how to check a provider in the NBS and ESMA registers.
+- [Crypto licence in Slovakia: 6 NBS-authorised firms and how to check any crypto service](https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/): How crypto firms get a MiCA licence in Slovakia, why the transition ended on 30.12.2025, and how to check a provider in the NBS and ESMA registers.
 - [MiCA register for Czechia, December 2026: what changed](https://cryptoczechia.com/articles/mica-register-czech-republic-december-2026/): MiCA register for Czechia: entries serving Czechia rose from 201 to 202 between 25 Nov and 3 Dec 2026. Every change in a table, counts by country and service.
 - [Bank account frozen in Czechia over sanctions: what the Constitutional Court decided](https://cryptoczechia.com/articles/bank-account-frozen-czechia-sanctions-what-to-do/): Bank account frozen over sanctions in Czechia: the Constitutional Court rejected a Russian enterprise's complaint. How freezing works and what to do.
 - [Crypto licence in the Czech Republic: how to get a CASP licence under MiCA from the ČNB](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/): How to get a MiCA / CASP crypto license in the Czech Republic (2026): ČNB application process, €50k–€150k capital, fees, 25+40-day timeline, VASP transition & EU passporting.
@@ -143,7 +143,7 @@ Latest update: 13 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Průvodci (čeština)
 ### Regulace
-- [Kryptolicence na Slovensku: 7 firem s povolením NBS a jak ověřit jakoukoli kryptoslužbu](https://cryptoczechia.com/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/): Jak kryptofirmy získávají licenci MiCA na Slovensku, proč přechodné období skončilo 30. 12. 2025 a jak ověřit poskytovatele v registru NBS a ESMA.
+- [Kryptolicence na Slovensku: 6 firem s povolením NBS a jak ověřit jakoukoli kryptoslužbu](https://cryptoczechia.com/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/): Jak kryptofirmy získávají licenci MiCA na Slovensku, proč přechodné období skončilo 30. 12. 2025 a jak ověřit poskytovatele v registru NBS a ESMA.
 - [Registr MiCA pro Česko, prosinec 2026: co se změnilo](https://cryptoczechia.com/cs/clanky/registr-mica-cesko-prosinec-2026/): Mezi daty registru z 25. listopadu a 3. prosince 2026 stoupl počet záznamů pro Česko z 201 na 202. Tabulka všech změn, počty podle zemí a služeb a metodika.
 - [Zmrazený účet kvůli sankcím: co rozhodl Ústavní soud a co dělat](https://cryptoczechia.com/cs/clanky/zmrazeny-ucet-sankce-ustavni-soud-co-delat/): Zmrazený účet kvůli sankcím: Ústavní soud odmítl stížnost ruského podniku. Jak zmrazení funguje, role FAÚ, výjimky a co dělat, když banka chce doklady.
 - [Licence MiCA v Česku: jak získat povolení CASP od ČNB](https://cryptoczechia.com/cs/clanky/licence-casp-mica-cesko-jak-ziskat/): Licence MiCA v Česku: kdo potřebuje povolení CASP, minimální kapitál 50 000 až 150 000 EUR, lhůty ČNB, obsah žádosti a pasportizace v rámci EU.
@@ -247,7 +247,7 @@ Latest update: 13 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Гиды (русский)
 ### Регулирование
-- [Криптолицензия в Словакии (MiCA CASP): 7 компаний в реестре NBS и как проверить любой сервис](https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-reestr-nbs/): Как криптокомпании получают лицензию MiCA в Словакии, почему переходный период закончился 30.12.2025 и как за 5 минут проверить сервис в реестрах NBS и ESMA.
+- [Криптолицензия в Словакии (MiCA CASP): 6 компаний с лицензией NBS и как проверить любой сервис](https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-reestr-nbs/): Как криптокомпании получают лицензию MiCA в Словакии, почему переходный период закончился 30.12.2025 и как за 5 минут проверить сервис в реестрах NBS и ESMA.
 - [Реестр MiCA для Чехии, декабрь 2026: что изменилось](https://cryptoczechia.com/ru/stati/reestr-mica-chehiya-dekabr-2026/): Реестр MiCA для Чехии: с 25 ноября по 3 декабря 2026 года число записей выросло с 201 до 202. Все изменения в таблице, разбивка по странам и услугам.
 - [Заморозили счёт в Чехии из-за санкций: что решил Конституционный суд и что делать](https://cryptoczechia.com/ru/stati/zamorozili-schet-v-chehii-sankcii-chto-delat/): Заморозили счёт в Чехии из-за санкций? Конституционный суд отверг жалобу российского предприятия. Как работает заморозка и что делать, если банк просит бумаги.
 - [Лицензия MiCA в Чехии: как компании получить разрешение CASP в ЧНБ](https://cryptoczechia.com/ru/stati/licenziya-casp-mica-chehiya-kak-poluchit/): Лицензия MiCA в Чехии: кому нужно разрешение CASP, минимальный капитал от 50 000 до 150 000 евро, сроки ЧНБ, состав заявки и паспортизация в ЕС.

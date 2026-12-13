@@ -116,7 +116,7 @@ The ČNB (Czech National Bank) keeps a public list of providers, and its composi
 
 ---
 
-## Crypto licence in Slovakia: 7 NBS-authorised firms and how to check any crypto service
+## Crypto licence in Slovakia: 6 NBS-authorised firms and how to check any crypto service
 URL: https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/ | Category: regulace | Updated: 2026-12-12
 
 A student in Bratislava opens the crypto app she has used for two years and sees a banner: services for Slovak customers are being wound down, please move your coins. Her friend in Košice uses a different app and gets no such message. Both apps look equally professional. The difference is a single entry in a public register. **Since 30 December 2025, only firms holding an authorisation under the EU's MiCA regulation may provide crypto-asset services in Slovakia, either from Národná banka Slovenska (NBS) or from a supervisor in another EU country.**
