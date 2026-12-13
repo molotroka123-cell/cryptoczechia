@@ -225,8 +225,6 @@ We are trying a new format: one big issue, three stories, each with its own edit
 
 %%facts: 1.08 million CZK|bitcoin on the evening of 12 Dec; 2.4%|November inflation; 17.12|ČNB and ECB meetings; 5.81%|Hypoindex, December%%
 
-%%video: podcast-roman|Dobrý den, jsem Roman Belkov z CryptoCzechia. Hypoteční sazby poprvé po osmi měsících klesly na 5,81 procenta. Praha chce regulovat Airbnb. A ve čtvrtek 17. prosince rozhoduje ČNB.|Good day, I am Roman Belkov from CryptoCzechia. Mortgage rates fell for the first time in eight months, to 5.81%. Prague wants to regulate Airbnb. And on Thursday 17 December the ČNB decides.%%
-
 ## Story 1. Markets: a weekend crash and a rebound of about 10%
 
 ![Daniil Samsonov, markets editor at CryptoCzechia](img:tri-temy-daniil "Daniil Samsonov, editor of the markets and bitcoin section.")
@@ -275,7 +273,7 @@ The main reason is petrol and diesel. Fuel got 8.5% cheaper over the month, alth
 
 ### Thursday 17 December: the last meeting of the year
 
-On 5 November the ČNB board voted 4 to 3 to raise the key rate by 0.25 pp t
+On 5 November the ČNB board voted 4 to 3 to raise the key rate by 0.25 pp to 4% ([ČNB](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1793865600000/?tab=statement)). The next monetary policy meeting is on Thursday 17 December, and the decision will be announced at 14:30 ([ČNB](https://www.cnb.cz/cs/cnb-news/kalendar/Jednani-bankovni-rady-menovepoliticke-jednani-00015)). The European Central Bank will announce its decision the same
 
 ---
 

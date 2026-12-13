@@ -231,8 +231,6 @@ Zkoušíme nový formát: jedno velké vydání, tři témata, každé s vlastn�
 
 %%facts: 1,08 mil. Kč|bitcoin večer 12.12.; 2,4 %|inflace v listopadu; 17.12.|zasedání ČNB a ECB; 5,81 %|Hypoindex, prosinec%%
 
-%%video: podcast-roman|Dobrý den, jsem Roman Belkov z CryptoCzechia. Hypoteční sazby poprvé po osmi měsících klesly na 5,81 procenta. Praha chce regulovat Airbnb. A ve čtvrtek 17. prosince rozhoduje ČNB.|%%
-
 ## Téma 1. Trhy: víkendový propad a odraz asi o 10 %
 
 ![Daniil Samsonov, redaktor sekce o trzích CryptoCzechia](img:tri-temy-daniil "Daniil Samsonov, redaktor sekce o trzích a bitcoinu.")
@@ -287,7 +285,7 @@ Proč se to týká každého: na sazbě ČNB závisejí úroky z hypoték a úv�
 
 ### Web ČNB funguje jen z Česka a Slovenska
 
-Od 11. prosince ČNB omez
+Od 11. prosince ČNB omezila přístup ke svému webu a dalším systémům: «Přístupy k webu a dalším systémům ČNB jsou do odvolání omezeny pouze na Českou republiku a Slovensko» ([ČNB](https://www.cnb.cz/cs/)). Do odvolání se tedy web ote
 
 ---
 

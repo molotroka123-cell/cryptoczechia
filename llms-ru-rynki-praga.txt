@@ -229,8 +229,6 @@ URL: https://cryptoczechia.com/ru/stati/nedelya-v-chehii-12-dekabrya-2026-bitkoi
 
 %%facts: 1,08 млн Kč|биткоин вечером 12.12; 2,4 %|инфляция в ноябре; 17.12|заседание ČNB и ЕЦБ; 5,81 %|Hypoindex, декабрь%%
 
-%%video: podcast-roman|Dobrý den, jsem Roman Belkov z CryptoCzechia. Hypoteční sazby poprvé po osmi měsících klesly na 5,81 procenta. Praha chce regulovat Airbnb. A ve čtvrtek 17. prosince rozhoduje ČNB.|Добрый день, я Роман Белков из CryptoCzechia. Ипотечные ставки впервые за восемь месяцев снизились, до 5,81 %. Прага хочет регулировать Airbnb. А в четверг 17 декабря решение принимает ČNB.%%
-
 ## Тема 1. Рынки: обвал выходных и отскок около 10 %
 
 ![Даниил Самсонов, редактор раздела о рынках CryptoCzechia](img:tri-temy-daniil "Даниил Самсонов, редактор раздела о рынках и биткоине.")
@@ -279,7 +277,9 @@ URL: https://cryptoczechia.com/ru/stati/nedelya-v-chehii-12-dekabrya-2026-bitkoi
 
 ### Четверг 17 декабря: последнее заседание года
 
-5 ноября банковский совет ČNB четырьмя голосами против трёх поднял основную ставку на 0,25 п. п., до 4 % ([ČNB](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1793865600000/?tab=statement)). Следующее заседание по денежной политике пройдёт в четверг 17 декабря, решение объявят в 14:30 ([ČNB](https://www.cnb.cz/cs/cnb-news/kalendar/
+5 ноября банковский совет ČNB четырьмя голосами против трёх поднял основную ставку на 0,25 п. п., до 4 % ([ČNB](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1793865600000/?tab=statement)). Следующее заседание по денежной политике пройдёт в четверг 17 декабря, решение объявят в 14:30 ([ČNB](https://www.cnb.cz/cs/cnb-news/kalendar/Jednani-bankovni-rady-menovepoliticke-jednani-00015)). В тот же день своё решение объявит и Европейский центральный банк ([ECB](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html)).
+
+Почему это касается каждого: от ставки ČNB зависят проценты по ипотекам и кредитам, доходность сберегательных счетов и курс кроны. Прогнозов мы не даём, решение станет известно 17 декабря, и мы напи
 
 ---
 
