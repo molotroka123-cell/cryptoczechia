@@ -62,6 +62,60 @@ The biggest myth of the last two years was that neural networks in Czechia are j
 
 ---
 
+## Special issue 3: a 48,000 CZK DIP deduction, tax on staking and parking in Prague
+URL: https://cryptoczechia.com/articles/issue-2-dip-staking-parking-prague-2026/ | Category: dane | Updated: 2026-12-13
+
+The second half of December in Czechia always goes the same way: the accountants ask for certificates, colleagues work out whose tax will come back in January, and somebody in the chat writes that «we should have put 48 thousand into a DIP back in November». This issue has three stories, each with its own editor.
+
+**Daniil Samsonov** goes through the DIP and the question of whether it can hold Bitcoin. **Kostiantyn Bunkovskyi** explains when staking rewards and airdrops are taxed. **Roman Belkov** shows how to avoid a fine and a tow in Prague.
+
+> **In short:** the DIP deduction is up to 48,000 CZK a year, which means up to 7,200 CZK of tax at a 15% rate, but the money can be withdrawn without losing the relief only after 120 months and not before the calendar year of your 60th birthday. Staking rewards and airdrops can count as income on the day they arrive, and the exemptions (100,000 CZK a year and three years of holding) apply only to a sale. In Prague the colour of the zone decides who can park and for how long: a visitor pays up to 80 CZK an hour, and a resident's first-car permit costs 1,200 CZK a year (600 in sub-zones).
+
+%%facts: 48,000 CZK|annual DIP deduction; 100,000 CZK|annual sales-proceeds threshold for crypto (excluding stablecoins); 1,200 CZK|resident permit for a first car, per year (600 in sub-zones); 3,800 CZK|full towing, maximum%%
+
+## Story 1. Money: the 48,000 CZK DIP deduction, a 10-year lock-in and Bitcoin ETPs
+
+![Daniil Samsonov, analytics and crypto markets editor at CryptoCzechia](img:editorial-daniil-swiss "Daniil Samsonov, analytics and crypto markets editor.")
+
+*Led by Daniil Samsonov, analytics and crypto markets editor.*
+
+### What a DIP is
+
+**A DIP (dlouhodobý investiční produkt, long-term investment product) is a contract with a provider, inside which you buy securities and funds.** The state lets you deduct contributions of up to 48,000 CZK a year from your tax base. The condition is strict: without losing the relief, the money can be withdrawn only after 120 calendar months and not before the calendar year in which you turn 60. Both conditions apply together. If you are 32 now, you cannot get around the year of your 60th birthday, even if you open a DIP today.
+
+The product is described in [Act No. 256/2004 Sb.](https://www.zakonyprolidi.cz/cs/2004-256) (§ 134g–134k), and the conditions of tax support are in [Act No. 586/1992 Sb.](https://www.zakonyprolidi.cz/cs/1992-586) on income tax. Legally, a DIP is not a separate account or a separate fund but a service. One DIP can have only one provider, and it must come from a closed list: a bank, a savings and credit cooperative, a securities dealer, an investment company, a self-managed investment fund, or a foreign entity with similar activities that is permitted to operate in Czechia.
+
+### How the deduction is calculated
+
+Under § 15 of the Income Tax Act, contributions to retirement savings products and to long-term care insurance are deducted from the base up to 48,000 CZK per tax period. Securities that you have transferred into the DIP also count as a contribution.
+
+- **A deduction from the base, not from the tax.** At a 15% rate the saving is 7,200 CZK. On the part of the base taxed at 23% (above 36 times the average wage), the same contribution saves 11,040 CZK.
+- **The limit is shared** by DPS (doplňkové penzijní spoření, supplementary pension savings), life insurance, long-term care insurance and the DIP. If you have already paid 30,000 CZK into life insurance, 18,000 CZK remains for the DIP. For DPS, only the part of the contribution above the amount that earns the maximum state contribution is deductible (§ 15 para. 7); check this with the fund.
+- **You can put in more.** Above 48,000 CZK there is no tax benefit, while the withdrawal restrictions apply to all the money paid in.
+- **You need a certificate.** Keep the contract and the provider's certificate for your tax return or for your employer's annual settlement.
+
+Example. Olga earns 55,000 CZK a month in Prague, at a 15% rate. She pays 4,000 CZK a month into a DIP, 48,000 CZK over the year. Her base falls by that amount, her tax by 7,200 CZK, and the contribution effectively costs her 40,800 CZK. This is not a profit: the money stays in the DIP, and Olga keeps the benefit only if she holds out until the required period and age.
+
+### The employer's contribution
+
+Under § 6 of the Act, an employer's contribution to such products is exempt from tax up to 50,000 CZK a year. The amount is shared across all products, not set for each one separately. It is not linked to your personal deduction: 48,000 CZK and 50,000 CZK exist in parallel.
+
+The employer is not obliged to pay into a DIP and cannot choose the provider for you. A product does not count as tax-supported if the contract gives the money to the employer itself on the employee's death. If the relief is lost, the employee must tell the employer by the end of the calendar month.
+
+### What happens on early withdrawal
+
+The Act names exceptions in which the relief is not clawed back: third-degree disability; termination of the product because the provider leaves the market, provided you put the money into another such product within a month; the death of the owner; payment for the provider's services.
+
+In all other cases there is a «return of tax support» (návrat daňové podpory). This is not a penalty but a recalculation: everything you deducted over the previous 10 tax periods becomes your income under § 10. If the employer paid in, the exempt amounts become income under § 6. The same mechanism is triggered when the product ends without a payout, when the assets pass to another person, or when **income inside the DIP is paid out of it**: dividends or interest withdrawn to a personal account count as a breach. The provider must warn you in writing and obtain your statement that you know the consequences. But you are the one who clicks «I know».
+
+Example. Tomáš paid in 48,000 CZK for six years running and then urgently needed the money. 6 × 48,000 = 288,000 CZK becomes his income under § 10, and tax at 15% comes to 43,200 CZK. That is exactly the saving he got over six years (6 × 7,200). On top come fees and possibly a loss, if he had to sell during a fall.
+
+### Who offers a DIP
+
+The ČNB (Czech National Bank) keeps a public list of providers, and its composition changes, so open the current list on the ČNB website before signing a contract. According to the [Eligot review of 6 December 2026]
+
+---
+
 ## Crypto licence in Slovakia: 7 NBS-authorised firms and how to check any crypto service
 URL: https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/ | Category: regulace | Updated: 2026-12-12
 

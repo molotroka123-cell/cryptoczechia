@@ -67,6 +67,66 @@ Největším mýtem posledních dvou let byla představa, že neuronové sítě 
 
 ---
 
+## Speciální vydání 3: DIP s odpočtem 48 000 Kč, daň ze stakingu a parkování v Praze
+URL: https://cryptoczechia.com/cs/clanky/vydani-2-dip-staking-parkovani-praha-2026/ | Category: dane | Updated: 2026-12-13
+
+Druhá polovina prosince v Česku vypadá pokaždé stejně: účetní žádá potvrzení, kolegové počítají, komu se v lednu vrátí daň, a v chatu se někdo ozve, že „mělo se v listopadu hodit 48 tisíc do DIPu“. V tomto vydání jsou tři témata a každé má svého redaktora.
+
+**Daniil Samsonov** rozebírá DIP a otázku, zda v něm lze držet bitcoin. **Kostiantyn Bunkovskyi** vysvětluje, kdy se platí daň ze stakingu a airdropů. **Roman Belkov** ukazuje, jak se v Praze vyhnout pokutě a odtahu.
+
+> **Hlavní:** odpočet u DIP je až 48 000 Kč ročně, tedy až 7 200 Kč na dani při sazbě 15 %, ale bez ztráty výhody lze peníze vybrat až po 120 měsících a ne dřív než v kalendářním roce 60. narozenin. Odměny ze stakingu a airdropy mohou být příjmem už v den připsání, a osvobození (100 000 Kč ročně a tři roky držení) se týkají jen prodeje. V Praze o tom, kdo a jak dlouho smí stát, rozhoduje barva zóny: host platí až 80 Kč za hodinu, první auto rezidenta stojí na rok 1 200 Kč (v podzónách 600).
+
+%%facts: 48 000 Kč|roční odpočet u DIP; 100 000 Kč|roční hranice tržby z prodeje krypta (mimo stablecoiny); 1 200 Kč|oprávnění rezidenta na první auto, rok (v podzónách 600); 3 800 Kč|plný odtah, maximum%%
+
+## Téma 1. Peníze: odpočet 48 000 Kč u DIP, 10 let zámku a bitcoinové ETP
+
+![Daniil Samsonov, redaktor analytiky a kryptotrhů CryptoCzechia](img:editorial-daniil-swiss "Daniil Samsonov, redaktor analytiky a kryptotrhů.")
+
+*Vede Daniil Samsonov, redaktor analytiky a kryptotrhů.*
+
+### Co je DIP
+
+**DIP (dlouhodobý investiční produkt) je smlouva s poskytovatelem, uvnitř které nakupujete cenné papíry a fondy.** Stát dovoluje odečíst příspěvky do 48 000 Kč ročně od základu daně. Podmínka je tvrdá: bez ztráty výhody lze peníze vybírat až po 120 kalendářních měsících a nejdříve v kalendářním roce, ve kterém vám bude 60 let. Obě podmínky platí zároveň. Je-li vám dnes 32, kalendářním rokem 60. narozenin neprojdete, ani když DIP otevřete dnes.
+
+Produkt popisuje [zákon č. 256/2004 Sb.](https://www.zakonyprolidi.cz/cs/2004-256) (§ 134g až 134k), podmínky daňové podpory [zákon č. 586/1992 Sb.](https://www.zakonyprolidi.cz/cs/1992-586) o daních z příjmů. Právně DIP není samostatný účet ani samostatný fond, ale služba. Jeden DIP může mít jen jednoho poskytovatele a ten musí patřit do uzavřeného výčtu: banka, spořitelní a úvěrní družstvo, obchodník s cennými papíry, investiční společnost, samosprávný investiční fond nebo zahraniční osoba s obdobnou činností oprávněná poskytovat služby v Česku.
+
+### Jak se počítá odpočet
+
+Podle § 15 zákona o daních z příjmů lze od základu daně odečíst příspěvky na produkty spoření na stáří a na pojištění dlouhodobé péče nejvýše do 48 000 Kč za zdaňovací období. Za příspěvek se považují i cenné papíry, které jste vložili na DIP.
+
+- **Je to odpočet ze základu, ne z daně.** Při sazbě 15 % je úspora 7 200 Kč. Na části základu se sazbou 23 % (nad 36násobkem průměrné mzdy) je úspora při stejném příspěvku 11 040 Kč.
+- **Limit je společný** pro DPS, životní pojištění, pojištění dlouhodobé péče a DIP. Pokud jste už zaplatili 30 000 Kč na životní pojištění, zbývá na DIP 18 000 Kč. U DPS se odečítá jen část příspěvku nad částkou, která dává nejvyšší státní příspěvek (§ 15 odst. 7), to si upřesněte u fondu.
+- **Vložit lze víc.** Nad 48 000 Kč už daňová výhoda není, ale omezení výběru platí na všechny vložené peníze.
+- **Potřebujete doklad.** Uschovejte smlouvu a potvrzení poskytovatele pro daňové přiznání nebo pro roční zúčtování u zaměstnavatele.
+
+Příklad. Olga vydělává v Praze 55 000 Kč měsíčně, sazba 15 %. Do DIP vkládá po 4 000 Kč měsíčně, za rok 48 000 Kč. Základ se o tuto částku sníží, daň o 7 200 Kč, a vklad ji reálně stojí 40 800 Kč. Není to zisk: peníze zůstávají v DIP a výhodu si Olga ponechá, jen když splní podmínky doby a věku.
+
+### Příspěvek zaměstnavatele
+
+Podle § 6 zákona je od daně osvobozen příspěvek zaměstnavatele na takové produkty do 50 000 Kč ročně. Částka je společná pro všechny produkty, ne za každý zvlášť. S vaším osobním odpočtem nesouvisí: 48 000 Kč a 50 000 Kč existují vedle sebe.
+
+Zaměstnavatel nemusí na DIP přispívat a poskytovatele za vás vybírat nesmí. Produkt se nepovažuje za daňově podporovaný, pokud se podle smlouvy při smrti zaměstnance vyplatí peníze samotnému zaměstnavateli. Pokud výhoda zanikla, musí to zaměstnanec oznámit zaměstnavateli do konce kalendářního měsíce.
+
+### Co se stane při předčasném výběru
+
+Zákon vyjmenovává výjimky, při nichž se výhoda nevrací: invalidita třetího stupně; zánik produktu v souvislosti se zánikem poskytovatele, pokud do jednoho měsíce vložíte peníze na jiný stejný produkt; smrt majitele; úplata poskytovateli za jeho služby.
+
+Ve všech ostatních případech nastane „navrácení daňové podpory“. Nejde o pokutu, ale o přepočet: vše, co jste odečetli za předchozích 10 zdaňovacích období, se stává vaším příjmem podle § 10. Pokud přispíval zaměstnavatel, osvobozené částky se stávají příjmem podle § 6. Stejný mechanismus se spustí, když produkt zanikne bez výplaty, majetek se odepíše jiné osobě nebo **dojde k vyplacení výnosů mimo DIP**: dividendy nebo úroky vyvedené na osobní účet se počítají jako porušení. Poskytovatel vás musí upozornit na trvalém nosiči dat a získat vaše prohlášení, že o následcích víte. Ale „vím“ musíte kliknout sami.
+
+Příklad. Tomáš vkládal šest let po sobě 48 000 Kč a pak naléhavě potřeboval peníze. 6 × 48 000 = 288 000 Kč se stává jeho příjmem podle § 10, daň při sazbě 15 % činí 43 200 Kč. To je přesně úspora, kterou za šest let získal (6 × 7 200). K tomu poplatky a případně ztráta, pokud musel prodávat na poklesu.
+
+### Kdo nabízí DIP
+
+ČNB vede veřejný seznam poskytovatelů a jeho složení se mění, proto před smlouvou otevřete aktuální seznam na webu ČNB. Podle [přehledu Eligot ze 6. prosince 2026](https://www.fintag.cz/2026/12/06/dlouhodoby-investicni-produkt-eligot-proveril-39-nabidek/) bylo v registru k 5. prosinci 38 poskytovatelů, 34 tuzemských a 4 zahraniční. Je mezi nimi devět bank: Banka CREDITAS, Česká spořitelna, ČSOB, Fio banka, J&T Banka, Komerční banka, MONETA Money Bank, Raiffeisenbank a UniCredit Bank. Ostatní jsou obchodníci s cennými papíry a platformy, například Patria Finance, Portu a Edward (WOOD Retail Investments), Direct Fondee, Partners Securities.
+
+| Typ | Co obvykle lze | Příklady |
+|---|---|---|
+| Fondy poskytovatele | Podílové fondy, omezený výběr | Komerční banka, MONETA, UniCredit Bank, ČSOB |
+| Akcie a ETF přímo | Cenné papíry vybíráte sami | Česká spořitelna, Fio banka, Raiffeisenbank, J&T Banka |
+| Hotová 
+
+---
+
 ## Kryptolicence na Slovensku: 7 firem s povolením NBS a jak ověřit jakoukoli kryptoslužbu
 URL: https://cryptoczechia.com/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/ | Category: regulace | Updated: 2026-12-12
 
