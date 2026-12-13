@@ -440,6 +440,20 @@ Pokud osvobození nevyužijete, zdaňuje se zisk (příjmy mínus prokazatelné 
 
 *Článek má informativní charakter a nenahrazuje individuální daňové poradenství. U vyšších částek nebo složitějších operací (DeFi, staking, deriváty) se poraďte s daňovým poradcem.*
 
+## Časté otázky
+
+### Co přesně burzy hlásí Finanční správě podle směrnice DAC8?
+
+Poskytovatelé kryptoaktiv v EU (CASP) shromažďují identifikační údaje klienta (včetně DIČ/rodného čísla) a roční souhrny nákupů, prodejů za fiat, směn krypto-za-krypto a převodů.
+
+### Vztahuje se DAC8 i na vlastní hardwarové peněženky?
+
+Samotná hardwarová peněženka hlášení neposílá, ale burza může evidovat převody mezi burzovním účtem a externí adresou uživatele.
+
+### Ruší DAC8 tříletý časový test nebo limit 100 000 Kč?
+
+Ne. DAC8 mění rozsah hlášení a daňové transparentnosti, nikoli samotné osvobození z § 4 odst. 1 písm. zj) a zk) zákona o daních z příjmů.
+
 ## Zdroje
 
 - [Finanční správa ČR](https://financnisprava.gov.cz/)
@@ -1202,6 +1216,20 @@ Od 1. července 2026 smějí kryptoslužby nabízet jen firmy s povolením nebo 
 *Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
 
 **K tématu:** [jakou banku vybrat v Česku: srovnání 10 bank podle poplatků](/cs/clanky/jakou-banku-vybrat-v-cesku-2027-ucty-poplatky-karty-prevody/).
+
+## Časté otázky
+
+### Mohou české banky zablokovat účet kvůli převodům z kryptoburz?
+
+Banky postupují podle AML zákona (č. 253/2008 Sb.) a při nejasném původu prostředků mohou vyžádat doložení historie nákupů nebo převod dočasně pozastavit.
+
+### Jak snížit riziko AML blokace při výběru z kryptoburzy do české banky?
+
+Používejte licencované burzy z registru MiCA, posílejte peníze výhradně na účet vedený na vaše jméno a uchovávejte výpisy transakcí i původní bankovní platby za nákup.
+
+### Je výhodnější posílat CZK nebo EUR přes SEPA?
+
+Záleží na bance a burze: české směnárny s lokálním účtem (např. Coinmate, Anycoin) umožňují rychlé CZK převody, zatímco u evropských burz bývá nejlevnější okamžitá SEPA platba v EUR.
 
 ## Zdroje
 

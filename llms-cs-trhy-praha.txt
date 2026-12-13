@@ -1801,6 +1801,20 @@ Pozor: osvobození se nevztahuje na elektronické peněžní tokeny (e-money tok
 
 *Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
 
+## Časté otázky
+
+### Do kdy mohu odstoupit od nevýhodné směny ve směnárně v Praze?
+
+Podle zákona o směnárenské činnosti máte právo odstoupit od směny do 3 hodin od transakce až do ekvivalentu 1 000 EUR.
+
+### Jak vysokou kauci může pronajímatel v Česku maximálně požadovat?
+
+Občanský zákoník (§ 2254) omezuje jistotu (kauci) a smluvní pokuty dohromady maximálně na trojnásobek měsíčního nájemného.
+
+### Proč v českých bankomatech vždy odmítat volbu DCC (přepočet měny)?
+
+Funkce DCC účtuje nevýhodný kurz provozovatele bankomatu s přirážkou často 5–12 %; vždy volte zúčtování v místní měně (CZK bez konverze).
+
 ## Zdroje
 
 - [e-Sbírka: Zákon č. 277/2013 Sb., o směnárenské činnosti](https://www.e-sbirka.cz/sb/2013/277)
