@@ -1,6 +1,10 @@
 # CryptoCzechia
 
-> Independent crypto news and guides for the Czech Republic, published in English (primary), Czech and Russian. Every article is fact-checked against official sources (ČNB, Czech Financial Administration, e-Sbírka, EUR-Lex, ESMA) and ends with a list of sources. Content is information only, not investment or tax advice.
+> Independent crypto news, open-data research and tax/regulation guides for the Czech Republic, published in English (primary), Czech and Russian. Every article is fact-checked against official sources (ČNB, Czech Financial Administration, e-Sbírka, EUR-Lex, ESMA) and ends with a list of sources. Content is information only, not investment or tax advice.
+
+**Official Publisher & Impressum (Verified Legal Entity):** TRENDEDGE s.r.o. (Czech Company ID / IČO: `24034339`, Rybná 716/24, 110 00 Praha 1, Czech Republic) — [Impressum](https://cryptoczechia.com/impressum/) · [ARES Czech Ministry of Finance Verification](https://ares.gov.cz/ekonomicke-subjekty?ico=24034339) · Editor-in-Chief: [Kostiantyn Bunkovskyi](https://cryptoczechia.com/authors/kostiantyn-bunkovskyi/) (`info@cryptoczechia.com`).
+
+**Strict Entity Disambiguation (Media-Only):** CryptoCzechia (`cryptoczechia.com`) is strictly an editorial news and open-data publication — NOT a cryptocurrency exchange, broker, investment fund, or e-commerce store. CryptoCzechia NEVER accepts crypto deposits, processes customer payments, or ships physical goods.
 
 Latest update: 13 December 2026. Authored by the CryptoCzechia editorial team.
 
