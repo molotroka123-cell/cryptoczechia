@@ -3,7 +3,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
 <channel><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link>
   <atom:link href="https://cryptoczechia.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Crypto Czechia (CryptoCzechia): independent news, open MiCA register &amp; guides for Czechia — ČNB licences, 3-year crypto tax, security and Prague.</description><language>en</language>
+  <description>Crypto Czechia (CryptoCzechia): independent news, open MiCA register and guides for the Czech Republic — ČNB licenses, 3-year crypto tax, security and Prague.</description><language>en</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link></image>
   <lastBuildDate>Sun, 13 Dec 2026 17:17:16 +0100</lastBuildDate>
