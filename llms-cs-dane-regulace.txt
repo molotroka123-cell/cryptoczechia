@@ -1762,3 +1762,44 @@ Co může finanční úřad chtít při kontrole, shrnuje náš [checklist dokla
 Se směrnicí DAC8 se navíc zvyšuje množství dat, které o transakcích mají finan
 
 ---
+
+## Daně z kryptoměn a MiCA 2026–2027: srovnání Česka, Slovenska a Polska
+URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko-2026/ | Category: dane | Updated: 2026-12-13
+
+**Přímá odpověď:** Ve střední Evropě má v letech 2026–2027 nejvýhodnější režim pro dlouhodobé držitele **Česko** (**0 % daň po 3 letech** do ročního limitu hrubých příjmů 40 mil. Kč + **0 % do 100 000 Kč** ročně podle zákona č. 32/2025 Sb.). **Polsko** uplatňuje rovnou sazbu **19 % (PIT-38)** bez časového testu, ale krypto-krypto směny nedaní. **Slovensko** má nejvyšší zátěž (**19 %–25 % daň z příjmu + 14 %–15 % zdravotní pojištění** bez časového testu).
+
+> **Nové vydání magazínu:** Přečtěte si [Týden v Česku — Vydání 02 (Mělo by Česko snížit daně z krypta? + AI a práce)](/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/) a ověřte poskytovatele v našem [Živém registru MiCA ČNB (CSV)](/cs/vyzkum/registr-mica/).
+
+## 1. Srovnávací tabulka: Česko vs Slovensko vs Polsko (2026–2027)
+
+| Parametr | Česko (ČR) | Slovensko (SR) | Polsko (PL) |
+|---|---|---|---|
+| **Časový test (osvobození)** | **0 % po >3 letech** (limit 40 mil. Kč/rok) | **Neexistuje** | **Neexistuje** |
+| **Hodnotový test** | **0 % do 100 000 Kč/rok** (bez EMT stablecoinů) | **Neexistuje** | **Neexistuje** |
+| **Standardní sazba FO** | **15 % / 23 %** (§ 10 ZDP) | **19 % / 25 % + 14 %–15 % ZP** (efektivně 33 %–40 %) | **19 % rovná** (PIT-38, bez ZP) |
+| **Směna krypto za krypto** | Zdanitelná událost | Zdanitelná událost | **Daňově neutrální** (daní se až výstup do fiatu/zboží) |
+| **Dohled MiCA** | **ČNB** (11 schválených českých CASP z 251 žádostí) | **NBS** + EU passporting | **KNF** + EU passporting |
+| **Reportování DAC8** | **Aktivní od 2026** | **Aktivní od 2026** | **Aktivní od 2026** |
+
+## 2. Česko: nejlepší podmínky pro holdery i jasný registr ČNB
+
+Česko zavedlo časový a hodnotový test zákonem č. 32/2025 Sb., i když pro rok 2026 zůstal 40milionový strop u krypta (u akcií byl zrušen). Spočítejte si svůj test v naší [Kalkulačce 3letého časového testu](/cs/kalkulacka-casoveho-testu/) nebo projděte [kompletní návod k licenci MiCA od ČNB](/cs/clanky/licence-casp-mica-cesko-jak-ziskat/).
+
+## 3. Slovensko a Polsko v éře MiCA a DAC8
+
+Na Slovensku od roku 2026 platí plné zdanění bez časového testu a dohled **NBS** (viz náš [přehled MiCA na Slovensku](/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/)). V Polsku aktivní obchodníci těží z toho, že směna BTC za ETH či stablecoin nevyvolává daň až do převodu na PLN/EUR (PIT-38, 19 %). Ve všech třech zemích ale od roku 2026 startuje automatická výměna dat z burz podle směrnice **DAC8**.
+
+## Časté otázky
+
+### Kde jsou v roce 2026 nejnižší daně z kryptoměn: v Česku, na Slovensku nebo v Polsku?
+Pro dlouhodobé investory (>3 roky) a menší prodeje (do 100 000 Kč ročně) jasně vyhrává **Česko s 0 % daní**. Pro aktivní tradery, kteří často přelévají mince mezi sebou bez výběru do fiatu, je výhodná polská daňová neutralita krypto-krypto směn.
+
+### Platí česká licence MiCA od ČNB i na Slovensku a v Polsku?
+Ano. Díky evropskému pasu (passportingu) podle nařízení **MiCA (EU 2023/1114)** může subjekt s licencí ČNB poskytovat krypto služby i klientům na Slovensku a v Polsku po jednoduché notifikaci regulátorovi.
+
+## Zdroje
+- Zákon č. 32/2025 Sb. a zákon č. 586/1992 Sb., o daních z příjmů (ČR)
+- ČNB — Registr poskytovatelů služeb souvisejících s kryptoaktivy (MiCA, prosinec 2026)
+- NBS (Slovensko) & Ustawa o PIT Art. 30b (Polsko) & směrnice EU DAC8
+
+---

@@ -1573,3 +1573,60 @@ The tax calculated in the return is due **on the last day of the filing period**
 - a note of the ex
 
 ---
+
+## Czechia vs Slovakia vs Poland: Crypto Taxes & MiCA Licensing Compared (2026–2027)
+URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/ | Category: dane | Updated: 2026-12-13
+
+**Direct answer:** Among Central Europe's three core EU markets in 2026–2027, **Czechia** is the most favorable jurisdiction for long-term individual crypto holders (**0% tax after 3 years** up to 40M CZK/year, plus **0% up to 100,000 CZK** annual proceeds under Act No. 32/2025 Sb.), **Poland** offers simplicity with a **flat 19% PIT-38** and no health insurance surcharge (zero holding exemption), while **Slovakia** carries the highest effective burden (**19%–25% income tax plus 14%–15% health contributions** with no time-test exemption). Under **EU MiCA**, all three states rely on national CASP licensing (ČNB, NBS, KNF) plus cross-border EU passporting.
+
+> **New in CryptoCzechia Magazine:** Read [Week in Czechia — Issue 02 (Should Czechia Cut Crypto Taxes? & AI Jobs)](/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/) and verify any licensed provider in our [Live Czech MiCA CASP Register & Open CSV](/licensed-crypto-providers/).
+
+## 1. Side-by-side comparison: Czechia vs Slovakia vs Poland (2026–2027)
+
+| Parameter | Czechia (CZ) | Slovakia (SK) | Poland (PL) |
+|---|---|---|---|
+| **Long-term holding exemption** | **0% after >3 years** (capped at 40M CZK/yr gross proceeds) | **None** | **None** |
+| **Small-sales exemption** | **0% up to 100,000 CZK/yr** gross proceeds (excludes EMT stablecoins) | **None** (standard tax applies) | **None** (crypto-to-crypto swaps exempt until fiat/goods) |
+| **Standard personal rate** | **15% / 23%** (§ 10 ZDP) | **19% / 25%** + **14%–15% health levy** (33%–40% effective) | **19% flat** (PIT-38, no health levy) |
+| **Crypto-to-crypto swaps** | Taxable disposal | Taxable disposal | **Tax-neutral** (taxed only on fiat/goods/services exit) |
+| **MiCA regulator** | **ČNB** (Czech National Bank) | **NBS** (National Bank of Slovakia) | **KNF** (Polish Financial Supervision Authority) |
+| **MiCA CASP status (Dec 2026)** | **11 ČNB-licensed Czech CASPs** out of 251 applications | NBS authorization + EU passporting | KNF regime + EU passported CASPs |
+| **EU DAC8 exchange reporting** | **Active (2026)** | **Active (2026)** | **Active (2026)** |
+
+## 2. Czechia: Europe's clearest holding incentive, plus 11 ČNB-licensed CASPs
+
+Czechia's Act No. 32/2025 Sb. put crypto on a clear statutory footing alongside securities, though one gap remains: Parliament lifted the 40 million CZK annual cap for equities from 2026 while keeping it for cryptoassets. For everyday investors selling under 100,000 CZK per year — or holding Bitcoin for more than three years — Czechia beats both Slovakia and Poland by a wide margin.
+
+- Calculate your exact holding dates with our [Czech 3-Year Crypto Time-Test Calculator](/crypto-time-test-calculator/).
+- B2B founders comparing licensing hubs can inspect our [MiCA / CASP License Czech Republic Guide (2026)](/articles/mica-casp-licence-czech-republic-how-to-get/).
+
+## 3. Slovakia: High retail tax burden vs NBS MiCA clarity
+
+Slovakia repealed its earlier proposed 7% reduced crypto tax before it took effect. In 2026, individual crypto gains remain subject to progressive income tax (**19% / 25%**) plus mandatory health insurance contributions, pushing total effective tax well above **33%**. On the regulatory side, the National Bank of Slovakia (**NBS**) processes CASP applications alongside EU passported firms — see our [Slovak MiCA CASP License & NBS Guide](/articles/crypto-licence-slovakia-mica-casp-nbs-register/).
+
+## 4. Poland: Tax-neutral crypto-to-crypto swaps and 19% PIT-38
+
+Poland offers no holding-period exemption, meaning even a 5-year Bitcoin position pays **19% flat PIT-38** when sold for PLN, EUR, goods, or services. However, Poland has one major structural advantage for active traders: **crypto-to-crypto swaps (including BTC ↔ USDC/ETH) are tax-neutral**, and documented purchase costs can be carried forward indefinitely on PIT-38 until an exit to fiat occurs.
+
+## 5. What EU DAC8 changes across CZ, SK, and PL from 2026
+
+All three Visegrád jurisdictions are bound by **EU Directive DAC8**, requiring MiCA-licensed exchanges serving Czech, Slovak, and Polish residents to automatically collect and exchange annual transaction reports with local tax authorities (`Finanční správa`, `Finančná správa SR`, `KAS`). Unreported off-ramp gaps are closing rapidly across all three countries.
+
+## Frequently asked questions
+
+### Which country has the lowest crypto tax in 2026: Czechia, Slovakia, or Poland?
+For long-term holders (>3 years) or small investors (≤100,000 CZK annual proceeds), **Czechia** has the lowest tax at **0%**. For active traders rebalancing frequently between tokens without cashing out to fiat, **Poland's** tax-neutral crypto-to-crypto rule and flat 19% PIT-38 can be more practical than Czechia's 15%/23% per-swap rule.
+
+### Can a MiCA CASP licensed in Czechia serve clients in Slovakia and Poland?
+Yes. Under **EU Regulation 2023/1114 (MiCA)**, a CASP authorized by the Czech National Bank (ČNB) can notify its home regulator and passport services across all EU/EEA member states, including Slovakia and Poland, without obtaining a separate local license.
+
+### Do Czech, Slovak, and Polish tax offices receive crypto exchange data in 2026?
+Yes. EU **DAC8** mandates automatic reporting of user identities and crypto transactions by licensed CASPs to tax authorities across Czechia, Slovakia, and Poland.
+
+## Sources
+- Act No. 32/2025 Sb. (Czech Republic) amending Income Taxes Act No. 586/1992 Sb.
+- Czech National Bank (ČNB) — Register of Crypto-Asset Service Providers (MiCA, Dec 2026)
+- National Bank of Slovakia (NBS) — MiCA CASP Supervision Portal
+- Polish Personal Income Tax Act (Ustawa o PIT, Art. 30b — PIT-38) & EU Directive (EU) 2023/2226 (DAC8)
+
+---
