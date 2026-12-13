@@ -121,6 +121,7 @@ Latest update: 13 December 2026. Authored by the CryptoCzechia editorial team.
 - [A year of bitcoin at the Czech National Bank: what we know about the $1 million test portfolio](https://cryptoczechia.com/articles/cnb-bitcoin-test-portfolio-one-year/): One year after the Czech National Bank bought its $1 million Bitcoin test portfolio (Nov 2025): what the ČNB actually tested, why it is not FX reserves, and what comes next.
 - [Anthropic published formal proofs about lattice cryptography. Do they threaten bitcoin?](https://cryptoczechia.com/articles/anthropic-lattice-proofs-quantum-bitcoin/): On 30 November 2026 Anthropic released four papers on lattice problems with proofs checked in Lean 4. Why they are no practical attack and spare bitcoin.
 - [Leverage and liquidations: what November 2026 taught small traders](https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/): In November 2026 billions in leveraged crypto positions were liquidated. How liquidation works, what 5× or 10× leverage survives and why 99% wins can lose.
+- [Czech inflation at 2.4%: what is getting pricier and what it means for your money](https://cryptoczechia.com/articles/czech-inflation-november-2026-what-is-getting-pricier/): Czech inflation in November 2026 was 2.4% (ČSÚ). What got more and less expensive, why services outpace goods, and what it means for rent, savings and the ČNB rate decision on 17 December.
 - [Market updates](https://cryptoczechia.com/market-updates/): short daily market updates, one page instead of a line per day
 
 ## Nástroje (čeština)
@@ -222,6 +223,7 @@ Latest update: 13 December 2026. Authored by the CryptoCzechia editorial team.
 - [Rok s bitcoinem v ČNB: co víme o testovacím portfoliu za milion dolarů](https://cryptoczechia.com/cs/clanky/cnb-bitcoin-testovaci-portfolio-rok/): ČNB v listopadu 2025 poprvé nakoupila digitální aktiva: testovací portfolio za 1 milion USD s bitcoinem. Co testuje, proč nejde o rezervy a dopad propadu.
 - [Anthropic zveřejnil formální důkazy o mřížkové kryptografii. Ohrožují bitcoin?](https://cryptoczechia.com/cs/clanky/anthropic-mrizky-kvantove-algoritmy-bitcoin/): Anthropic zveřejnil 30. listopadu 2026 čtyři práce o mřížkových problémech s důkazy ověřenými v Lean 4. Proč nejde o praktický útok a netýká se bitcoinu.
 - [Páka a likvidace: co listopad 2026 naučil drobné tradery](https://cryptoczechia.com/cs/clanky/paka-a-likvidace-lekce-z-listopadu/): V listopadu 2026 byly zlikvidovány pákové kryptopozice za miliardy dolarů. Jak likvidace funguje, kolik snese páka 5× či 10× a proč 99 % výher není zisk.
+- [Inflace v Česku 2,4 %: co zdražuje a co to znamená pro vaše peníze](https://cryptoczechia.com/cs/clanky/inflace-v-cesku-listopad-2026-co-zdrazuje/): Inflace v Česku v listopadu 2026 byla 2,4 % (ČSÚ). Co zdražilo a zlevnilo, proč služby rostou rychleji než zboží a co to znamená pro nájem, úspory a sazbu ČNB 17. prosince.
 - [Aktualizace kurzů](https://cryptoczechia.com/cs/aktualizace-kurzu/): krátké denní aktualizace trhu na jedné stránce
 
 ## Инструменты (русский)
@@ -323,6 +325,7 @@ Latest update: 13 December 2026. Authored by the CryptoCzechia editorial team.
 - [Год с биткоином в ЧНБ: что известно о тестовом портфеле на миллион долларов](https://cryptoczechia.com/ru/stati/cnb-bitkoin-testovyi-portfel-god/): ЧНБ в ноябре 2025 года впервые купил цифровые активы: тестовый портфель на 1 млн долларов с биткоином. Что тестируется и почему это не резервы.
 - [Anthropic опубликовал формальные доказательства о решёточной криптографии. Угрожает ли это биткоину?](https://cryptoczechia.com/ru/stati/anthropic-reshetki-kvantovye-algoritmy-bitkoin/): Anthropic 30 ноября 2026 года выложил четыре работы о решёточных задачах с доказательствами в Lean 4. Почему это не практическая атака и биткоин цел.
 - [Плечо и ликвидации: чему ноябрь 2026 научил частных трейдеров](https://cryptoczechia.com/ru/stati/plecho-i-likvidacii-uroki-noyabrya/): В ноябре 2026 года ликвидировали позиции с плечом на миллиарды долларов. Как работает ликвидация, что выдерживает плечо 5× и 10× и почему 99 % побед не прибыль.
+- [Инфляция в Чехии 2,4 %: что дорожает и что это значит для ваших денег](https://cryptoczechia.com/ru/stati/inflyaciya-v-chehii-noyabr-2026-chto-dorozhaet/): Инфляция в Чехии в ноябре 2026 года 2,4 % (ČSÚ). Что подорожало и подешевело, почему услуги растут быстрее товаров, как это касается аренды, сбережений и ставки ČNB 17 декабря.
 - [Обновление курсов](https://cryptoczechia.com/ru/obnovlenie-kursov/): короткие ежедневные обновления рынка на одной странице
 
 ## Modular AI Reference Shards (100–200 KB each, recommended for RAG)
