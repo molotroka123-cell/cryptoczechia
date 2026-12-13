@@ -1587,7 +1587,7 @@ URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-
 | **Standard personal rate** | **15% / 23%** (§ 10 ZDP) | **19% / 25%** + **14%–15% health levy** (33%–40% effective) | **19% flat** (PIT-38, no health levy) |
 | **Crypto-to-crypto swaps** | Taxable disposal | Taxable disposal | **Tax-neutral** (taxed only on fiat/goods/services exit) |
 | **MiCA regulator** | **ČNB** (Czech National Bank) | **NBS** (National Bank of Slovakia) | **KNF** (Polish Financial Supervision Authority) |
-| **MiCA CASP status (Dec 2026)** | **11 ČNB-licensed Czech CASPs** out of 251 applications | NBS authorization + EU passporting | KNF regime + EU passported CASPs |
+| **MiCA CASP status (Dec 2026)** | **12 ČNB-licensed Czech CASPs** (11 by 1 July 2026 + Partners Banka on 29 July; 251 applications) | NBS authorization + EU passporting | KNF regime + EU passported CASPs |
 | **EU DAC8 exchange reporting** | **Active (2026)** | **Active (2026)** | **Active (2026)** |
 
 ## 2. Czechia: Europe's clearest holding incentive, plus 11 ČNB-licensed CASPs

@@ -917,6 +917,140 @@ Under Czech Act No. 67/2013 Coll., landlords must deliver the annual utility set
 
 ---
 
+## Landlord raising your rent in Czechia? The cap is 20% in three years, and you get two months to answer
+URL: https://cryptoczechia.com/articles/rent-increase-czech-republic-2026-how-much-can-a-landlord-raise/ | Category: praha | Updated: 2026-12-09
+
+A landlord in Czechia cannot raise the rent with a text message. If the lease says nothing about increases, the law only lets the landlord **propose** a new amount in writing, no sooner than 12 months after the last increase and by no more than 20% over three years. Whether you agree is up to you. The rules are in Section 2249 of the Civil Code (Act No. 89/2012 Coll.).
+
+%%facts: 20%|cap on all increases over three years; 12 months|minimum gap between increases; 2 months|for the tenant to reply in writing; 3rd month|new rent is due from then if you agree%%
+
+> **The short version.** Read your lease first. If it contains a clause on yearly increases, that clause applies and the 20% cap does not. If it has no such clause, the landlord must send a written proposal with the new amount and show that the price is usual for your area. Silence is not consent. Refusing is not a reason to end your lease, but the landlord may go to court.
+
+## Start with the lease
+
+The law covers three situations.
+
+- **The lease regulates increases.** The parties may agree on a yearly rent increase under Section 2248. Most often this is an inflation clause. The lease then applies, and the 20% cap does not.
+- **The lease expressly rules increases out.** The landlord cannot ask for a new amount during the lease.
+- **The lease is silent.** Section 2249 applies. The rest of this guide is about it.
+
+A separate case is agreement: you both accept a new amount and sign an addendum. That is an ordinary agreement, and the 20% cap does not cover it either. So read any addendum before signing, because a signature is consent.
+
+## 📜 What Section 2249 allows
+
+The landlord may propose an increase up to the **comparable rent usual in the given place**. Four conditions apply together.
+
+1. **Written form.** The law does not recognise a spoken proposal or a chat message.
+2. **Not sooner than 12 months** after the last increase. An earlier proposal is disregarded.
+3. **No more than 20% over three years.** Every increase in the past three years counts towards the cap.
+4. **Amount and proof.** The proposal must state the new rent and show that the conditions are met. Otherwise it is also disregarded.
+
+An example. The rent is CZK 20,000 a month and has not changed for three years. The most that can be proposed under this section is CZK 24,000, and only if comparable flats in your area really are let for that money.
+
+![Apartment buildings on Jeseniova street in Prague's Žižkov district](img:najem-zizkov)
+
+## How the landlord proves the "usual" rent
+
+Government Regulation No. 453/2013 Coll. sets out how comparable rent is determined. The property site Realita kroku, in an analysis dated 23 October 2026, names two common ways: an expert opinion, or evidence of at least three comparable rents. The comparison covers location, size and layout, technical condition, equipment and the terms of the lease.
+
+Another point from the same analysis: prices in listings are not proven comparable rent. A listing shows what someone is asking, not what a flat was actually let for.
+
+For orientation: according to the Deloitte Rent Index for the third quarter of 2026, the average asking rent is CZK 476 per square metre a month in Prague, CZK 421 in Brno and CZK 352 across the country. More on prices and portals is in our guide to [where to look for housing in Czechia](article:bydleni-weby).
+
+## ⏳ Deadlines: what happens after the letter
+
+| What happened | What it means |
+|---|---|
+| You agreed | The new rent is due from the third calendar month after you received the proposal |
+| You did not agree in writing within two months | The landlord may go to court within the next three months |
+| The landlord filed a court petition | The court sets the rent usual for the place and time. It applies from the day the petition was filed |
+| The landlord did not go to court within three months | The rent stays the same. A new proposal is possible under the same rules |
+
+Silence is not consent: the law requires the tenant's consent in writing.
+
+## What a tenant should do, step by step
+
+1. **Check the lease.** Does it regulate increases or rule them out?
+2. **Check the dates.** When the rent last went up and how much it has risen in three years.
+3. **Check the letter.** Does it state the new amount and prove the comparable rent?
+4. **Reply in writing.** If you disagree, give the reason: fewer than 12 months have passed, the 20% cap is exceeded, the price is above the usual level, or the proof is missing.
+5. **Keep paying the current rent** on time, and keep the correspondence and proof of delivery.
+6. **Negotiate.** Nothing in the law stops you agreeing on less than the landlord proposed.
+
+![A row of mailboxes in the corridor of an apartment building](img:najem-schranky)
+
+## Can you be given notice for refusing?
+
+Refusing an increase is not, by itself, a ground for termination. The Realita kroku analysis describes it the same way. The landlord's route when a tenant disagrees is the court, not notice.
+
+Keep the length of your lease in mind, though. With a fixed-term lease, the landlord does not have to renew on the same terms once the term ends. Talks about a new lease are not a one-sided increase, and the 20% cap does not cover them. Where else tenants lose money, for example on the deposit, is covered in [5 money traps in Czechia 2026](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/). How a lease ends and which notice periods apply is in our guide to [ending a lease](article:vypoved-z-najmu).
+
+## Inflation clauses: what to look for
+
+If your lease provides for a yearly increase by inflation, check the wording. According to the Realita kroku analysis, a clear clause states:
+
+- which index is used;
+- for which period;
+- from when the increase applies;
+- whether the landlord must send a notice;
+- how the amount is rounded;
+- what happens if inflation is zero or negative.
+
+The landlord cannot pick a more favourable Czech Statistical Office figure than the one named in the lease. In decision 26 Cdo 1670/2018 the Supreme Court treated an inflation clause as an agreement of the parties on rent increases.
+
+## A separate case: building works
+
+After works that permanently improve the flat or the building, or that bring lasting energy or water savings, Section 2250 applies. The landlord and tenants may agree on an increase of up to 10% of the reasonably incurred costs per year. That needs the consent of tenants of at least two thirds of the flats in the buildi
+
+---
+
+## Cost of living in Prague 2027 (Live Calculator): real rents, 24,900 CZK minimum wage, Lítačka hike & savings hacks
+URL: https://cryptoczechia.com/articles/cost-of-living-in-prague-2027-live-budget-calculator/ | Category: praha | Updated: 2026-12-09
+
+**Living in Prague in 2027 is no longer "cheap Central Europe": a realistic single-person budget for a 1+kk apartment sits around 35,000 to 39,000 CZK per month, while Prague's average gross salary reached 64,140 CZK in Q3 2026.** Use the **Live Interactive Calculator** above to plug in your own rent, net income, food spend and savings hacks, then compare the result in CZK, EUR and BTC in real time.
+
+## 🏠 How much does life in Prague actually cost in 2027?
+
+Below is the verified baseline built from Czech Statistical Office (ČSÚ) wage reports, Prague rental market medians, and municipal transport proposals for 2027:
+
+| Expense / Benchmark | 2026 Baseline | 2027 Outlook / Change | Source / Note |
+| :--- | :--- | :--- | :--- |
+| **Czech Minimum Wage (gross)** | 22,400 CZK/mo | **24,900 CZK/mo** (+11.2%) | Effective Jan 1, 2027 (148.30 CZK/hr) |
+| **Czech Average Wage (gross)** | 50,463 CZK/mo | ~53,000+ CZK/mo | ČSÚ Q3 2026 national average |
+| **Prague Average Wage (gross)** | **64,140 CZK/mo** | ~67,000+ CZK/mo | ČSÚ Q3 2026 Prague average (~50k net) |
+| **1+kk Studio Rent (Prague)** | 16,000–19,000 CZK | **~18,600 CZK median** | Excluding utilities |
+| **2+kk Apartment Rent (Prague)** | 23,000–28,000 CZK | **~25,000 CZK median** | Excluding utilities |
+| **Utilities & Energy Advances** | ~4,500 CZK/mo | **~4,500 CZK/mo** | Subject to annual *vyúčtování* |
+| **Prague PID Lítačka (Annual)** | 3,650 CZK/yr | **4,750 CZK/yr** (planned) | +1,100 CZK (+30%) proposed for spring 2027 |
+
+What net pay those gross wages mean is worked out in our guide to the [Czech minimum and average wage 2026](/articles/czech-minimum-average-wage-2026-net-pay/), and the other money rules changing on 1 January are listed in [what changes in Czechia from January 2027](/articles/what-changes-in-czechia-from-january-2027-money/).
+
+## 🚋 Why is the 2027 Prague transport & rent squeeze catching people off guard?
+
+Two everyday bills are shifting simultaneously heading into 2027:
+
+1. **Annual Lítačka pass jump:** After years at 3,650 CZK per year (10 CZK/day), Prague's municipal coalition has proposed raising the annual public transport pass to **4,750 CZK** starting spring 2027. Buying or renewing an annual coupon before the tariff change locks in the lower rate.
+2. **Hidden rental utility overcharges:** Tenants often focus on headline rent and ignore monthly *zálohy* (advances). Under Czech Act No. 67/2013 Coll., landlords must deliver an itemized utility settlement (*vyúčtování*) by April 30 and refund overpayments by July 31. See our full [Czech rent utilities settlement (vyúčtování) 2026 guide](/articles/czech-rent-utilities-settlement-vyuctovani-2026/).
+
+## 💡 How can you save up to 8,500 CZK per month legally in Prague?
+
+Tick the five switches inside the interactive calculator above to see the immediate impact on your annual surplus:
+
+- **Always decline ATM/card DCC conversion:** Choosing "Continue without conversion" (charged in CZK) avoids 5%–12% hidden markups.
+- **Verify landlords and exchange offices:** Check property ownership for free in the Czech Land Registry ([how to check a landlord in ČÚZK](/articles/how-to-check-landlord-czech-land-registry-cuzk-free/)) and remember the [3-hour currency exchange cancellation right](article:smenarna-kurz) in our [5 hidden money traps in Czechia guide](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/).
+- **Understand tax-free long-term savings:** If you allocate part of your monthly surplus into digital assets, Czech law provides a **3-year holding time test** and a **100,000 CZK** annual gross sales exemption. Review the exact documentation rules in our [Czech crypto tax audit proof checklist 2026](/articles/czech-crypto-tax-audit-proof-checklist-2026/).
+
+*Disclaimer: This article and its interactive budget calculator are for informational and educational planning only and do not constitute financial, tax, or investment advice.*
+
+## Sources
+
+- [Czech Statistical Office (ČSÚ): Average Wages Q3 2026](https://csu.gov.cz/)
+- [Ministry of Labour and Social Affairs (MPSV): Minimum Wage 2027](https://www.mpsv.cz/)
+- [Prague Integrated Transport (PID): Lítačka Fares](https://pid.cz/)
+- [Czech National Bank (ČNB): Consumer Protection](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+
+---
+
 ## Tokyo, London and New York trading sessions in Bitcoin (2026): how global liquidity windows shape intraday volatility
 URL: https://cryptoczechia.com/articles/bitcoin-tokyo-london-new-york-sessions-liquidity-2026/ | Category: trhy | Updated: 2026-12-09
 
@@ -972,6 +1106,61 @@ Thinner order books mean the exact same market order produces significantly larg
 - [Bank for International Settlements (BIS): Crypto Market Microstructure & Fragmentation](https://www.bis.org/)
 - [U.S. Securities and Exchange Commission (SEC): Spot Bitcoin ETP Filings & Reference Rate Methodology](https://www.sec.gov/)
 - [European Central Bank (ECB): Market Structure & Digital Asset Liquidity Analysis](https://www.ecb.europa.eu/)
+
+---
+
+## Czech apartment utilities settlement (vyúčtování) in 2026: April 30 deadline, July 31 refunds and the CZK 50/day penalty
+URL: https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/ | Category: praha | Updated: 2026-12-09
+
+**In the Czech Republic, monthly utility advances (*zálohy na služby*) are only estimates: every year your landlord must reconcile them against actual building invoices and refund any overpayment.** If your landlord misses the statutory deadline or sends an incomplete breakdown, Act No. 67/2013 Coll. gives tenants clear deadlines, inspection rights, and a daily late penalty.
+
+%%facts: April 30|settlement deadline; 4 months|to refund an overpayment; 30 days|to request invoices or object; CZK 50/day|late penalty%%
+
+![Czech apartment utility settlement statement, radiator meter and CZK banknotes on a desk](img:cz-utility-bills-2026 "Under Act No. 67/2013 Coll., landlords must deliver annual utility settlements within four months of the billing period end. Illustrative photo.")
+
+## What is the statutory deadline for vyúčtování in Czechia?
+
+Under Section 7(1) of **Act No. 67/2013 Coll.** (the Czech Act on Services Connected with the Use of Flats), a landlord must deliver the written annual settlement (*vyúčtování služeb*) no later than **4 months after the end of the billing period**. Because almost all Czech residential buildings use the calendar year (1 January to 31 December), the statutory deadline for delivering the settlement is **April 30**.
+
+Czech Supreme Court case law (*Nejvyšší soud ČR*) confirms that a settlement is legally delivered only when it is **formal, itemized, and free of material defects**. A one-line email saying "you owe CZK 8,000" without total building costs, allocation keys, meter readings, and the sum of advances paid does not stop the clock.
+
+## When must the landlord refund your utility overpayment?
+
+Once the settlement is properly delivered, both parties must settle any overpayment (*přeplatek*) or underpayment (*nedoplatek*) within the contractually agreed timeframe, and **at the latest within 4 months of delivery** (Section 7(3) of Act No. 67/2013 Coll.).
+
+In practice, many Prague leases and homeowners' association (SVJ) rules set a **July 31** refund benchmark. It matches the 4-month statutory ceiling when statements are issued by March 31, and a standard 3-month contractual window after an April 30 delivery. If your landlord delivers on April 30 and the contract specifies no shorter period, the absolute legal cutoff for the bank transfer is **August 31**.
+
+| Statutory milestone | Legal deadline | Legal basis (Act No. 67/2013 Coll.) | Practical impact |
+| --- | --- | --- | --- |
+| Delivery of annual *vyúčtování* | **April 30** (4 months after Dec 31) | § 7(1) | Must be itemized and defect-free |
+| Request to inspect source invoices | **Within 30 days** of delivery | § 8(1) | Landlord has 30 days to provide copies |
+| Filing written objections (*námitky*) | **Within 30 days** of delivery or inspection | § 8(2) | Landlord must reply within 30 days |
+| Refund of overpayment (*přeplatek*) | **July 31** (contractual/March delivery) to **Aug 31** max | § 7(3) | Max 4 months from proper delivery |
+| Statutory late penalty (*pokuta*) | **CZK 50 per day** of delay | § 13(1)–(2) | Applies to late delivery, ignored objections, or unpaid refunds |
+
+## How does the CZK 50/day landlord late penalty work?
+
+Under **Section 13 of Act No. 67/2013 Coll.**, if a landlord fails to deliver a proper *vyúčtování* by April 30, fails to provide supporting invoices within 30 days of your request, or ignores your written objections past the 30-day response limit, they owe you a statutory penalty (*pokuta za prodlení*).
+
+Unless the lease validly specifies a lower daily rate, the default statutory penalty is **CZK 50 for every single day of delay**. Over 60 days, that equals **CZK 3,000**; over six months, more than **CZK 9,000**. Keep two nuances in mind:
+
+- The penalty does not apply if the landlord proves the delay was caused by circumstances outside their control (for example, the building's SVJ failed to supply the master statement on time, and the landlord actively pursued it).
+- You must formally **claim the penalty in writing** (ideally via registered letter with acknowledgment of receipt, *doporučený dopis s dodejkou*, or a Czech data box, *datová schránka*).
+
+Before signing or renewing a Czech lease, it is also worth checking your deposit cap and landlord ownership. See our guides on [5 hidden money traps in Czechia including rent deposits](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/) and [how to verify your landlord in the Czech Land Registry for free](/articles/how-to-check-landlord-czech-land-registry-cuzk-free/). How this penalty fits with other money changes next year is in our [2027 money checklist](/articles/4-czech-money-numbers-changing-in-2027-checklist/).
+
+## How can tenants dispute overcharges in a Czech utility bill?
+
+Never simply refuse to pay without filing a written objection, and never wait past the 30-day window. Follow this four-step procedure:
+
+1. **Check what is legally billable:** Under Act No. 67/2013 Coll., landlords can bill water, heating, hot water, elevator operation, common-area lighting, cleaning, and waste collection. They **cannot** pass on the building's repair fund (*fond oprav*), property insurance, property tax, or SVJ administration fees as utility services.
+2. **Demand source documents within 30 days (§ 8(1)):** Send a written request to inspect the building's SVJ master settlement, energy supplier invoices, and individual meter logs. The landlord must make them available within 30 days.
+3. **Submit formal written objections (*námitky*) within 30 days (§ 8(2)):** Specify every disputed line item (wrong heating allocation ratio, missing advance payment, or illegally included *fond oprav*). Submitting valid objections pauses the due date of the disputed portion until the landlord resolves them.
+4. **Preserve proof if you are moving out:** If your lease ends mid-year, record all water, gas, and electricity meter serial numbers and readings in the handover protocol (*předávací protokol*). For notice periods and handover rules, see [ending a lease in Czechia and notice templates](/articles/ending-a-lease-in-czechia-notice-template/).
+
+## Can a landlord avoid vyúčtování by charging a flat-rate fee?
+
+Only in limited cases. Under Section 9 of Act No. 67/2013 Coll., a landlord and tenant may agree on a flat-rate service payment (*paušální platba*) with no annual reconciliation, **except** that for leases concluded for **more than 24 months** (or indefinite leases), heating and centralized hot water **cannot** be inc
 
 ---
 
@@ -1182,6 +1371,162 @@ This is information, not investment advice.
 
 ---
 
+## Prague Student Discount Guide 2026: 22 Legal Ways to Save
+URL: https://cryptoczechia.com/articles/prague-student-money-saving-guide-2026/ | Category: praha | Updated: 2026-12-08
+
+Late December, a queue at the Prague transport company counter. A student holds an ISIC card that says "31. 12." and asks whether a coupon for the next six months can be bought now, while the card is still valid. The tariff answers in plain words, and the answer is not the one most people hope for. It also shows where the discount is real.
+
+Below are 22 ways to pay less, from the student public transport coupon to the ISIC card, all allowed by tariffs, laws and price lists, with prices from official pages as of 7 December 2026.
+
+> **Key points:** A student aged 18–26 pays 130 CZK for a 30-day PID coupon instead of 550 CZK, a saving of 420 CZK. An ISIC ordered online costs 400 CZK digital, and from tax year 2027 the student tax credit is 4,020 CZK a year.
+
+| Tip | What it saves | Condition |
+|---|---|---|
+| 1. Student coupon on PID | 420 CZK a month, 1,120 a quarter, 2,370 a year | 18–26, full-time study |
+| 2. Quarterly or annual coupon | 30 CZK vs three months, 280 CZK vs twelve | annual starts 15 Aug – 1 Nov |
+| 3. Buying 1 to 60 days ahead | purchase order, not a discount | coupon cannot outlast entitlement |
+| 4. Last paper coupon | up to 420 CZK | counter, entitlement +29 days |
+| 5. Outer-zone coupons | 480 CZK over 10 months | 50 %, start 15 Aug – 1 Nov |
+| 6. App and single tickets | 4 CZK per 90-minute ticket | coupon wins from the third ticket |
+| 7. Trains | half the 2nd-class fare | 18–26, ISIC or student card |
+| 8. ISIC | 400 CZK digital card | valid to 31 Dec of next year |
+| 9. Card after studies | partner discounts until expiry | transport discounts end |
+| 10. Canteens | student price at another university | card, deposit 50–200 CZK |
+| 11. Dorm bed | about 4,000 CZK vs 9,520 CZK a month | Charles University, deadlines |
+| 12. Housing scholarship | from about 750 CZK a month | address outside Prague |
+| 13. State-paid health insurance | the full premium | up to 26, report in 8 days |
+| 14. Student tax credit | 4,020 CZK a year | tax year 2027 |
+| 15. DPP under 12,000 CZK | no sickness insurance | up to 300 hours a year |
+| 16. Work without a permit | no permit needed | full-time study, accredited |
+| 17. Fee-free account | 0 CZK maintenance | up to 26 |
+| 18. Microsoft 365, GitHub, JetBrains | free licences | verified student |
+| 19. Libraries | 50 and 60 CZK a year | registration |
+| 20. Museums, galleries | 100–110 CZK a ticket | under 26, ISIC |
+| 21. National Theatre | 50 %, tickets 200–350 CZK | under 26 |
+| 22. Youth mobile plan | 12 GB for 490–495 CZK | age up to 26 |
+
+## 🚇 Prague public transport for students: coupons, trains, airport
+
+### 1. Lítačka student: the student public transport coupon
+
+Students aged 18–26 in full-time study (prezenční forma) pay **130 CZK for 30 days, 360 CZK for 90 days and 1,280 CZK for 365 days** for a student coupon (the lítačka) valid in zones P, 0 and B. The adult coupon costs 550, 1,480 and 3,650 CZK ([PID tariff 2026](https://pid.cz/wp-content/uploads/system/tarif_spp_historie/Tarif_PID_2026-01-01_komplet_d1_d2_d3.pdf)). You save **420 CZK a month, 1,120 CZK a quarter, 2,370 CZK a year**.
+
+The entitlement starts on your 18th birthday and ends when studies end or are interrupted, at the latest the day before your 26th birthday. Proof: a valid ISIC or a school confirmation.
+
+The catch: only season coupons are discounted. A single ticket in Prague costs a student the full price, 39 CZK for 30 minutes and 50 CZK for 90 minutes.
+
+### 2. Student public transport pass: the longest coupon your document allows
+
+The quarterly coupon (360 CZK) beats three monthly ones (390 CZK) by 30 CZK. The annual one (1,280 CZK) beats twelve monthly coupons (1,560 CZK) by 280 CZK and four quarterly ones (1,440 CZK) by 160 CZK. A student annual coupon can start only from **15 August to 1 November**, so the next window opens in August 2027.
+
+### 3. Prague public transport pass for students: buying ahead and what the tariff allows
+
+The idea of stocking up on coupons while the ISIC is valid meets three rules:
+
+- A coupon can be bought "v období jeden až šedesát dnů před začátkem platnosti", 1 to 60 days before it starts, and never backdated.
+- The entitlement must cover the whole coupon: "Nárok na slevu musí trvat a být doložen po celou dobu časové platnosti kupónu požadovaného cestujícím při nákupu. V opačném případě je cestujícímu vydán pouze kupón o takové časové délce, aby jeho platnost končila nejpozději v den, kdy má cestující ještě nárok na slevu."
+- The card must last long enough: "Platnost tohoto průkazu nebo prolongační známky ISIC nesmí být nižší než platnost jízdního dokladu (kupónu)".
+
+Result: no stock for months after your status ends. You can buy the next coupon up to 60 days ahead and an annual one in autumn.
+
+> **Practical step:** If your card expires on 31 December, renew it first (tip 8).
+
+The tariff has no separate sentence on a coupon when studies end mid-way; the unused part of a Prague coupon can be refunded if at least 16 days remain, for 60 CZK, otherwise the carrier decides.
+
+### 4. The last paper coupon after your student status ends: 29 extra days
+
+The same article has an exception in your favour: "V případě jízdních dokladů vydaných z Jízdenkového programu je povoleno, aby platnost kupónu byla ukončena i po dni konce nároku na slevu, přičemž platnost tohoto konečného kupónu musí končit nejpozději 29 dní od posledního dne platnosti nároku na slevu."
+
+It concerns paper coupons from the counter, not electronic ones. Saving against an adult 30-day coupon: 550 − 130 = **420 CZK**. Your ISIC or confirmation must be valid on the day of purchase; confirm details at the counter.
+
+### 5. Student coupons for the outer zones: BUS+VLAK
+
+For one outer zone, the electronic student coupon (50 % of the full price) costs **237 CZK a month, 600 CZK a quarter, 1,890 CZK for 10 months**. Ten monthly ones would cost 2,370 CZK, so you save 480 CZK. Students get no annual version, and the start is limited to 15 August – 1 November.
+
+### 6. Prague public transport tickets: the app, single tickets and the airport
+
+In the app a Prague ticket costs 36 and 46 CZK (30 and 90 minutes), on paper 39 and 50 CZK. The 130 CZK coupon beats 90-minute tickets from the third one, and a 24-hour ticket (150 CZK) costs more than the monthly coupon.
+
+Region tickets are half price: five zones for 90 minutes cost 32 CZK instead of 65 CZK. The Airport Express (AE) has no student fare, costs 200 CZK and does not accept PID coupons.
+
+### 7. Student train discounts: 
+
+---
+
+## Ending a lease in Czechia (výpověď z nájmu): notice periods, rules and a template for 2026
+URL: https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-template/ | Category: praha | Updated: 2026-12-08
+
+You have found another flat, the move is a few weeks away and the lease is still running. Is telling the landlord by phone enough? No, a call does not count. And one day's difference in delivery can cost you a whole extra month of rent.
+
+**A tenant can end an open-ended flat lease at any time without giving a reason, with three months' notice** ([§ 2231 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89#p2231)). The notice (Czech: výpověď) must be in writing and must reach the landlord. If the landlord gives notice and does not tell the tenant about the right to a court review, the notice is invalid.
+
+The notice has to be in Czech, so the template below is in Czech.
+
+## 📄 Who can give notice, and when
+
+An open-ended lease ends by notice from either side. For real estate the notice period is three months and no reason is needed (§ 2231). That applies to the tenant. A landlord, by contrast, is tied to a list of statutory reasons, covered below.
+
+A fixed-term lease is stricter. The tenant may give notice only if the circumstances both sides clearly relied on when signing have changed so much that staying cannot reasonably be expected (§ 2287). Otherwise agree an end in writing with the landlord.
+
+| Who | Lease type | Reason | Notice period |
+|---|---|---|---|
+| Tenant | open-ended | none needed (§ 2231) | 3 months |
+| Tenant | fixed-term | changed circumstances (§ 2287) | not stated in § 2287 |
+| Landlord | fixed and open-ended | reasons in § 2288(1) | 3 months |
+| Landlord | open-ended only | reasons in § 2288(2) | 3 months |
+| Landlord | both | particularly serious breach (§ 2291) | none |
+
+If a fixed-term lease runs out and the tenant stays at least three months without the landlord asking in writing for the flat back, the lease is deemed renewed for the same period, at most two years (§ 2285).
+
+## ⏳ How the three months are counted
+
+The period does not run from the day you write or post the notice. It starts on the first day of the calendar month after the notice reaches the other side ([§ 2286(1)](https://www.zakonyprolidi.cz/cs/2012-89#p2286)).
+
+Example: the landlord receives the notice on 15 January. The period starts on 1 February and the lease ends on 30 April. If it arrived on 2 February, the lease would run until 31 May. So send it before the end of the month and keep proof of delivery.
+
+The notice must be in writing and must arrive. In practice that means registered mail with a delivery receipt, hand delivery against a signature, or a data box (datová schránka). A plain e-mail carries the risk that the landlord denies receiving it.
+
+## Step by step: from day 0 to handing over the keys
+
+Example: the notice of an open-ended lease reaches the landlord on 15 January ("day 0").
+
+| Date | What happens | Basis |
+|---|---|---|
+| before 15 Jan | You write and sign the notice and send it by registered mail with a receipt | § 2286(1) |
+| 15 Jan (day 0) | The notice reaches the landlord, the receipt proves it | § 2286(1) |
+| 16 Jan to 31 Jan | The notice period is not running yet, the lease continues unchanged | § 2286(1) |
+| 1 Feb | The three-month period starts | § 2286(1) |
+| Feb to Apr | The lease continues; you arrange handover and the deposit | contract |
+| 30 Apr | Last day of the lease: you hand back the flat and the keys | § 2292 |
+
+The lease lasts until the end of the period, so rent under the contract is still due even if you have moved out. Delivery day matters: a notice delivered on 31 January ends the lease on 30 April, one delivered on 1 February ends it on 31 May. One day's delay costs a whole extra month.
+
+The law only says the notice must "reach" the other side. If the landlord deliberately prevents that, for example by refusing the letter, [§ 570(1)](https://www.zakonyprolidi.cz/cs/2012-89#p570) treats it as delivered. Still keep proof: a receipt, a signature on your copy or a data box confirmation.
+
+![A hand holding house keys on a house-shaped keyring next to a door lock](img:najem-klice "The lease ends on the last day of the notice period, and that is the day the landlord must get the keys. Illustrative photo.")
+
+## Common mistakes when ending a lease
+
+- **A phone call only.** The law requires written form and a signature ([§ 561(1)](https://www.zakonyprolidi.cz/cs/2012-89#p561)). A call is not a notice, a chat message is weak evidence.
+- **E-mail only.** Under [§ 562(1)](https://www.zakonyprolidi.cz/cs/2012-89#p562) written form is also met by electronic means if the content can be captured and the person acting identified. The law does not rule e-mail out, but it is the weakest proof, because the landlord can claim nothing arrived.
+- **A landlord's notice without the court-review instruction.** Without it the notice is invalid (§ 2286(2)). Check also that a reason is stated (§ 2288(3)).
+- **Immediate notice without a request to fix the problem.** The landlord must describe the breach and ask the tenant beforehand to put it right, otherwise the notice is disregarded (§ 2291(3)).
+- **Stopping rent and counting on the deposit.** The deposit comes back only when the lease ends, with debts offset (§ 2254(2)), and three months of unpaid rent justifies the landlord's immediate notice (§ 2291(2)).
+
+## When no notice period applies
+
+For landlords this is § 2291: if the tenant breaches a duty in a particularly serious way, the landlord can end the lease without a notice period and demand the flat back without undue delay, at the latest within one month after the lease ends. Examples in the law: three months or more of unpaid rent and service charges, serious or irreparable damage to the flat or building, other serious damage or nuisance, and using the flat for another purpose than agreed.
+
+The general rule in [§ 2232](https://www.zakonyprolidi.cz/cs/2012-89#p2232) gives the tenant the same right: if the landlord breaches duties in a particularly serious way and causes considerable harm, the lease can be ended without notice. Immediate notice needs a provable reason, so keep photos, messages and written requests to fix the problem.
+
+For defects the tenant is not responsible for, [§ 2266](https://www.zakonyprolidi.cz/cs/2012-89#p2266) allows notice without a period if the landlord does not fix them even within an additional deadline and this is a gross breach. Report the defect in writing first.
+
+## Landlord's reasons and court review
+
+A landlord cannot end a flat lease whenever they like. [§ 2288](https://www.zakonyprolidi.cz/cs/2012-89#p2288) sets out two gro
+
+---
+
 ## Scam SMS in Czechia: how to spot them and what to do if you clicked
 URL: https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/ | Category: bezpecnost | Updated: 2026-12-07
 
@@ -1256,6 +1601,73 @@ Police advice: do not rush, verify the sender by calling the original number or 
 - **Report the loss** to the Czech police and to your bank.
 
 For fake bankers, "safe ac
+
+---
+
+## How to check a landlord and apartment ownership for free in the Czech Land Registry (ČÚZK) in 2 minutes
+URL: https://cryptoczechia.com/articles/how-to-check-landlord-czech-land-registry-cuzk-free/ | Category: praha | Updated: 2026-12-07
+
+**In the Czech Republic, anyone can check online, for free and without registration, who legally owns a specific apartment or building.** The official Czech Land Registry portal (**nahlizenidokn.cuzk.cz**) takes two minutes to use and immediately exposes fake "overseas landlords" and unauthorised subleases before you send a single crown.
+
+## 🔍 How do I check apartment ownership in the Czech Land Registry for free?
+
+Go to the official [ČÚZK Land Registry Lookup (nahlizenidokn.cuzk.cz)](https://nahlizenidokn.cuzk.cz/), choose **Search Building** (*Vyhledat budovu*) or **Search Unit** (*Vyhledat jednotku*), and enter the city, street and house/unit number. After solving the simple verification code, the title deed (*List vlastnictví*) displays the legal owner's name or housing cooperative.
+
+## What red flags should you check before paying a deposit?
+
+- **Name match:** the landlord's name on the lease (and on their photo ID) must match the owner listed in ČÚZK. If someone else is signing, ask for a notarised power of attorney or written consent from the owner for subletting.
+- **Cooperative flat (*družstevní byt*):** if the listed owner is a housing cooperative (*bytové družstvo*), ask for the cooperative's written approval of the sublease.
+- **Restrictions (*Omezení vlastnického práva*):** check for active enforcement proceedings (*exekuce*) or foreclosure notices, which can put your tenancy at risk.
+
+Other tricks to watch for when you send money, such as swapped QR payment codes and fake calls from "the bank", are covered in our guide to [QR, address-poisoning and fake bank scams](/articles/qr-address-poisoning-bank-scams-czechia-2026/). More warnings are collected in our [security section](/category/security/).
+
+## 💰 What is the legal rent deposit limit in the Czech Republic?
+
+Under Section 2254 of the Czech Civil Code, a residential security deposit (*kauce*) cannot exceed **three months' base rent** (excluding utility advances), and you are legally entitled to statutory interest when the deposit is returned. For trusted rental portals and other everyday rules, see [where to find housing in the Czech Republic](/articles/where-to-find-housing-czech-republic-property-websites/) and [5 hidden money traps in Czechia (2026)](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/). If you are still setting up an account to pay rent from, see [Czech bank accounts for foreigners](/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/).
+
+*This article is for information only and does not constitute legal advice.*
+
+## Sources
+
+- [ČÚZK: Official Czech Land Registry Public Lookup](https://nahlizenidokn.cuzk.cz/)
+- [e-Sbírka: Czech Civil Code Act No. 89/2012 Coll. (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
+
+---
+
+## Prague public transport fines (PID) in 2026: on-the-spot discount, forgotten Lítačka and inspector rules
+URL: https://cryptoczechia.com/articles/prague-public-transport-fine-pid-2026-amount-discount-litacka/ | Category: praha | Updated: 2026-12-07
+
+**Ticket inspectors from the Prague Public Transit Company (DPP) check metro stations, trams, buses and ferries across Prague all day, including night lines.** Knowing the exact PID surcharge rules and how PID Lítačka activation works helps both residents and visitors avoid unnecessary fines.
+
+%%facts: CZK 2,000|fine in Prague; CZK 1,200|paid on the spot; CZK 1,500|paid within 15 days%%
+
+## How much is the fine for riding without a valid ticket in Prague?
+
+According to the PID overview valid from 1 January 2026, the surcharge for travelling without a valid ticket within Prague (zones P, 0, B) is **CZK 2,000**. Paid on the spot to the inspector it is **CZK 1,200**; paid within 15 calendar days of the penalty it is **CZK 1,500** ([PID: Fines](https://pid.cz/jizdne-a-tarif/pokuty/)).
+
+In the outer zones and on sections to and from Prague, where IDSK inspectors check tickets, the rates are CZK 2,500, CZK 1,500 on the spot and CZK 2,000 within 15 days. The binding text is the PID Tariff and the Contractual Conditions of Carriage.
+
+## What if I have a valid Lítačka pass but could not show it?
+
+If you hold a valid long-term pass in **PID Lítačka** (card or mobile app) but could not present it during inspection (for example, due to a dead phone battery), the inspector will issue an inspection report. You can present proof of your valid pass at the DPP surcharge office within **15 calendar days** to pay only a small administrative fee instead of the full surcharge. The annual Lítačka price may change too: see the planned 2027 price in our [2027 money checklist](/articles/4-czech-money-numbers-changing-in-2027-checklist/).
+
+## How to avoid an accidental fine in Prague metro and trams?
+
+- **Activate mobile tickets before boarding:** tickets purchased in the PID Lítačka app have a short activation delay (typically 1–2 minutes). Do not cross the metro ticket line until the ticket shows as active.
+- **Validate paper tickets immediately** in the yellow stamping machine at the metro entrance or upon boarding a tram or bus.
+- **Verify the inspector's badge:** DPP inspectors must show their official metal badge and ID card on request and always issue a receipt for any payment.
+
+For current ticket prices and zones, see our [Prague metro ticket guide](/articles/prague-metro-ticket-prices-how-to-buy/), and for other everyday rules in Czechia check [5 hidden money traps in Czechia (2026)](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/).
+
+*This article is for information only. Always verify current surcharges and tariff rules directly on the official DPP and PID websites.*
+
+More practical guides to life in the city are in our [Prague section](/category/prague/).
+
+## Sources
+
+- [DPP (Prague Public Transit Company): Ticket Inspection and Fines](https://www.dpp.cz/en/fares/ticket-inspection)
+- [Prague Integrated Transport (PID): Tariff and Conditions](https://pid.cz/en/tariff/)
+- [PID Lítačka: Official Portal and Mobile App](https://www.pidlitacka.cz/)
 
 ---
 
@@ -1661,424 +2073,5 @@ For an ordinary person the bottom line is this: no lock has been publicly broken
 This is where "harvest now, decrypt later" comes in. Encrypted traffic can be recorded today and stored. If a machine that can open old locks appears in ten years, the recordings can be read after the fact. For state secrets, medical data and long-lived business secrets it is serious, which is why browsers moved key exchange to the new scheme first.
 
 Rob Joyce, former NSA director of cybersecurity, put it this way: "This is a strat
-
----
-
-## Quantum computer and bitcoin: where the "encryption is broken" noise came from (Part 1)
-URL: https://cryptoczechia.com/articles/quantum-computer-bitcoin-why-the-noise-part-1/ | Category: bezpecnost | Updated: 2026-12-06
-
-**All week the same message has been bouncing around group chats: "bitcoin is dropping, AI broke encryption, it is over". Nothing has been publicly broken: on 2 December US agencies wrote in plain words that the recent discoveries do not present an "immediate and widespread threat" to cryptography, while asking everyone to move faster to the new protection.**
-
-> **Key points:** nothing has been publicly broken, and US agencies see no "immediate and widespread threat", yet they want a faster move to post-quantum ciphers. About a third of all bitcoin sits in addresses with an exposed public key, while the largest number Shor's algorithm has factored in a lab is 21.
-
-That sounds contradictory, and that is where the noise comes from. The NSA says "immediately accelerate", the same agencies say "no panic". Here is what actually happened, who is really affected and what is still rumour.
-
-## 🚨 What happened on 1-3 December
-
-The NSA warning came first. At the start of the week (1-2 December) the agency released an advisory titled "Immediate Actions to Push Toward Post-Quantum". It tells owners and operators of US national security systems to "immediately accelerate" the move to post-quantum cryptography, meaning ciphers that even a future quantum computer should not break.
-
-On 2 December the Office of the National Cyber Director, the NSA and CISA issued a joint statement. The key line: recent advances "do not present an immediate and widespread threat" to the cryptography in use. The same day nine companies (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle) published a shared statement backing the US government guidance and urging migration "as soon as possible".
-
-Shortly before, on 30 November, Anthropic released four lattice-cryptography papers with a Lean 4 formal verification: 132 main statements. The result is theoretical, a quantum algorithm for some Module-LWE problems, the math under the ML-KEM and ML-DSA standards. It is asymptotic and does not work at real key sizes. The papers are not about RSA. We covered the details in [Anthropic and lattices: what was proved](article:mrizky).
-
-On 3 December NIST weighed in: it reviewed Anthropic's work, "remains confident" in its post-quantum standards and urges faster migration, starting with the highest-risk systems. It also plans a tougher retirement timeline for vulnerable encryption, no date yet.
-
-## 🧠 Why everyone is so loud about it
-
-There are three reasons, and they stack.
-
-First, AI got good at math. The joint agency statement notes that frontier models have solved problems that were previously open. Anthropic's papers were checked by a program, not only by people.
-
-Second, some findings are not public. The NSA says leading AI companies "responsibly disclosed" recent discoveries to the government, discoveries that affect "some cryptographic systems currently in use". The agencies did not say which ones. The "no immediate threat" assessment rests on consultation with the companies, and no technical details came out. When there is a closed "something" and no details, people fill in the worst case.
-
-Third, "harvest now, decrypt later". The NSA release says adversaries are already collecting encrypted information to decrypt once the capabilities become available. That kind of collection needs no quantum computer today. For state secrets, health data and long-lived commercial contracts it is a real problem, which is why the push is on.
-
-Rob Joyce, a former NSA director of cybersecurity, put it roughly like this: people are reading too much into the government advisories and listening to conjecture, and this is "a strategic call to arms, not a tactical emergency". Heed it, but keep your evening plans.
-
-## Who is exposed besides bitcoin
-
-Two threats need to be kept apart. One is a large quantum computer running Shor's algorithm, which breaks RSA, Diffie-Hellman key exchange and elliptic curves. No machine that big exists today. The other is a hypothetical new mathematical attack, classical or found by AI. So far that is rumour. Symmetric encryption such as AES and hash functions are not Shor's target, so "AES is dead" is wrong.
-
-**Ethereum and other coins.** Vitalik Buterin's roadmap (February 2026) lists four quantum-vulnerable parts: BLS signatures in consensus, KZG commitments, ECDSA user accounts and zero-knowledge proof systems. The plan is hash-based signatures in "Lean consensus" and account abstraction through EIP-8141. "Lean Ethereum" targets about 2029, and the Ethereum Foundation team says a quantum computer able to attack is not imminent. Other coins on ECDSA or Ed25519 are exposed in principle in the same way.
-
-**HTTPS.** Key exchange in browsers already uses the hybrid X25519MLKEM768 scheme: Chrome and Edge from version 131, Firefox from 132, Safari 26. According to Cloudflare on 3 December, 73% of human connections already use post-quantum key agreement, and the company moved its full-migration deadline from 2029 to 2027. The weak spot is certificates: they are still classical, with post-quantum ones planned for the first quarter of 2027.
-
-**Banks and cards.** The risk is limited. According to a 2025 Mastercard white paper, fraud protection on EMV chip cards relies on symmetric cryptography. RSA is used in some terminal data authentication but not to establish symmetric keys, so "harvest now, decrypt later" does not apply to EMV. Migration of EMV to other algorithms is expected around 2030.
-
-**Messengers.** Signal uses PQXDH (ML-KEM plus X25519) and, since 2 October 2025, the SPQR "Triple Ratchet". iMessage has had the post-quantum PQ3 protocol since February 2024 (iOS 17.4). Authentication in both is still classical.
-
-## ⚛️ What about bitcoin
-
-Bitcoin signatures rest on elliptic curves, exactly what Shor's algorithm threatens in theory. The key question is which coins have a visible public key. A key is revealed when you spend from an address, and in old formats (P2PK) it is visible from the start.
-
-By researchers' estimates, roughly a third of all bitcoin sits in addresses with an exposed public key. Project Eleven counted about 6.9 million BTC (around 33%): 1.72 million in P2PK, 0.20 million in Taproot and 4.99 million in reused addresses. Chaincode Labs in May 2025 gave 6.26 million (31.1%), Glassnode 6.04 million (30.2%). The numbers depend on the counting method. About 1.1 million of the old P2PK coins are attributed to Satoshi.
-
-For scale: the largest number Shor's algorithm has fact
-
----
-
-## Christmas scams in Czechia 2026: fake e-shops, courier SMS and bazaar fraud — how to spot them
-URL: https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/ | Category: bezpecnost | Updated: 2026-12-05
-
-**On 30 November 2026 Česká pošta warned about an e-mail claiming a parcel is waiting and that you must pay 647 CZK "via a link".** Such messages arrive right now, when people really are expecting gifts and do not stop to question a delivery notice.
-
-> **Key points:** Before Christmas the most common traps are fake parcel SMS and e-mails, fake e-shops and bazaar "buyers" asking for card details. The ČNB runs no "safe accounts", and neither the police nor a bank will ask for a payment through a bitcoin ATM. If you have already paid, call your bank at once, then the police on 158.
-
-Scammers invent nothing new. They use haste, low prices and trust in familiar brands. Below are seven schemes from official warnings by [Policie ČR](https://www.policie.cz/), the [ČOI](https://www.coi.gov.cz/), the [ČNB](https://www.cnb.cz/) and carriers, a checklist and the steps after a payment.
-
-## 📦 1. SMS or e-mail "about a parcel" with a link
-
-In December 2025 Policie ČR noted that before Christmas fake e-mails and SMS "from Česká pošta" or couriers become more common. They ask you to "complete personal data" or "pay postage". The link leads to a fake page that harvests card details.
-
-Česká pošta lists specific waves on its website: an SMS of 7 October 2026 about a parcel held at customs with a 220.99 EUR payment, an SMS of 1 October about a "missing signature" and an e-mail of 12 October about a "debt" of 3,000 CZK for local delivery. The post office stresses it is not the author of these messages.
-
-Carriers say the same. PPL never asks for surcharges (only cash on delivery you ordered is paid) and its SMS come from the sender "PPL" with a link to ppl.cz. A link outside the official domain is a clear sign of fraud. More warning signs are collected in [Scam SMS in Czechia: how to spot them](/articles/scam-sms-czechia-how-to-spot/).
-
-## 2. A fake e-shop with prices that are too low
-
-Police advise watching for suspiciously low prices and checking reviews, contacts and the exact web address. A shop with no contacts or no terms and conditions is a warning in itself.
-
-The Czech Trade Inspection (ČOI) keeps a list called "Rizikové e-shopy" (risky e-shops). It includes sites with no operator contact, non-EU operators that break legal duties, and shops that draw many complaints. The newest entry on the list is dated 1 December 2026. The ČOI also stresses that a shop missing from the list is not guaranteed safe.
-
-## 3. A fake buyer on a bazaar
-
-On Vinted, Bazoš or Facebook Marketplace a "buyer" contacts you and asks for your payment card details. Policie ČR advises never entering passwords or card data, meaning the PIN and CVC, anywhere.
-
-Police also describe a 2022 case from Děčín: a woman shared her account and card details in a marketplace chat, the fraudster got into her internet banking and tried to send 160,000 CZK in total. The bank blocked the account in time.
-
-## 4. A fake seller: payment in advance
-
-The other side: a "seller" offers goods at a good price and asks for a deposit. Police advise never paying in advance, checking the seller's phone and address, and opening a cash-on-delivery parcel before accepting it. Police also warn about parcels nobody ordered and different goods inside.
-
-## 🏦 5. The fake banker and the "safe account"
-
-On 5 May 2026 the ČNB reminded the public that it runs no "safe accounts". Fraudsters misuse the name of the ČNB and its staff, send forged documents and claim your account is at risk. Some tell victims not to cooperate with bank staff when withdrawing cash.
-
-According to the ČNB, its employees never contact people about fraud, never ask you to withdraw money, move it to a "safe account" or install remote-access software. Police add that neither they nor a bank will ever ask for a payment through a bitcoin ATM. More in [Crypto scams in Czechia](article:podvody).
-
-## 6. "Investments" with a celebrity in the ad
-
-On 12 February 2026 the ČNB warned about a fake report imitating a news programme that used the likeness of the governor and the prime minister to promote an investment platform. The photos were AI-generated and the aim was to steal passwords and card details.
-
-Beware of ads where a famous person promises quick profit, and of counters such as "7 places left". Check any firm offering financial services in the ČNB database of regulated entities. See [ČNB register and warnings](article:cnbwarn) and [How to check a crypto service licence](article:licence).
-
-## 7. A message from "Delivery Service" in a chat app
-
-Police in Štětí handled the case of a woman who got a message from "Delivery Service" in a messaging app demanding a fee for document processing and a "tracking chip" for a parcel from abroad. She paid and the fraudster demanded further "transport" fees. Her bank stopped the second transfer.
-
-## Checklist: how to spot a scam
-
-- The message is unexpected and rushes you ("within 24 hours", "last places").
-- It wants payment or card data through a link in an SMS or e-mail.
-- The sender is an ordinary number and the link is not the official domain of the carrier or bank.
-- The price is far below other shops and the site has no contacts or terms.
-- It asks for a deposit to an unknown account or data not needed for a sale.
-- A "bank", "police" or "ČNB" caller demands a transfer to a "safe account" or cash into a bitcoin ATM.
-- Someone asks for an SMS authorisation code, a QR code or remote access to your phone or computer (see [QR, address-poisoning and fake bank scams](/articles/qr-address-poisoning-bank-scams-czechia-2026/)).
-
-## How to check an e-shop
-
-1. Search the domain in the risky e-shops list at coi.gov.cz.
-2. Enter the operator's company ID (IČO) in the ARES register (ares.gov.cz) and compare name and address.
-3. Read the terms and conditions and complaints procedure, and check the contacts.
-4. With an unknown seller choose cash on delivery or a card with a set limit.
-
-## 🚨 What to do if you have already paid
-
-1. **Call your bank at once.** Ask it to block the card or account and to try to recall the payment. Minutes matter.
-2. **Call the police on 158** and report the fraud. Keep the SMS, e-mails, links and payment confirmation.
-3. **Change passwords** if you entered them on a fake page and switch on two-factor authentication.
-4. **A dispute with a shop** goes to the ČOI if it is a real shop that did not deliver or sent defective goods.
-5. **Do not pay further "fees".** In the Štětí case the fraudster demanded more after the first payment; the bank st
-
----
-
-## What would it cost to break one Bitcoin key if the AI-attack rumour were true? A Ledger executive's estimate
-URL: https://cryptoczechia.com/articles/how-much-would-it-cost-to-break-one-bitcoin-key-ai-rumour/ | Category: bezpecnost | Updated: 2026-12-05
-
-**Ledger chief technology officer Charles Guillemet wrote on X that the rumour of an AI attack on Bitcoin's cryptography remains a rumour, and compared the cost of such an attack with what could be stolen: according to ChainCatcher on 5 December 2026, the attack would cost roughly 80 times more than the haul.** It is one expert's estimate, assuming the rumour is true. Nobody has demonstrated the attack itself.
-
-## What the rumour says
-
-According to Guillemet, rumours from more reliable sources, including cryptographer Alfred Menezes and Ethereum researcher Justin Drake, suggest that AI may have found a more efficient way to break cryptography like Bitcoin's, without the heavy preparatory work that was previously required. Guillemet stresses that it is still a rumour.
-
-Drake wrote on X that a "mathematical superintelligence found an improved classical attack on the elliptic-curve discrete logarithm"; no quantum computer is needed. He called his figures "speculative estimates", and the attack's running time has not been published. According to Anycoin, he puts the strength of the secp256k1 curve at roughly 85 bits instead of 128.
-
-The gist of the rumour: an algorithm has supposedly been found that cuts a key's protection from about 128 to about 85 bits; nobody has shown proof. No AI lab or agency has confirmed an attack. A joint statement from the NSA, CISA and the Office of the National Cyber Director on 2 December said recent advances do not pose an "immediate and widespread threat". Cryptographer Jonas Nick called the evidence of a break of 256-bit curves "very thin".
-
-## Terms in one line each
-
-- **Bit of security.** A measure of key strength: 128 bits means on the order of 2^128 attempts. Each bit doubles the work.
-- **GPU-hour.** One graphics card running for one hour; the unit in which rented computing is counted.
-- **ASIC.** A chip built for one task, like mining hardware. Faster and more efficient than a graphics card, but costly to design and make.
-- **Elliptic curves.** The mathematics behind Bitcoin signatures (the secp256k1 curve). A signature proves ownership of coins without revealing the private key.
-
-## 🧮 The arithmetic
-
-If strength fell from 128 to about 85 bits, the attack would become 2^43 times cheaper, roughly 8.8 trillion times. But 85 bits is still a huge number.
-
-A detailed calculation has circulated in Telegram channels; media reports give only the conclusion: the attack would cost about 80 times more than the haul. Here is the arithmetic of that calculation.
-
-- **Renting GPUs.** About 2,000 billion GPU-hours at roughly $0.43 per hour, close to real cloud rates, comes to about $860 billion for a single key.
-- **The haul.** The richest address with an exposed public key is, by the same calculation, worth about $11 billion.
-- **Comparison.** 860 / 11 is about 78, hence "roughly 80 times".
-- **Special chips.** Electricity alone would cost $1.5-15 billion by the calculation: the upper end is above the haul, the lower end close to it. That excludes the cost of the chips, so one cannot conclude that the attack pays off on ASICs. The figures are rough, and the algorithm itself does not yet exist publicly.
-
-## Worth keeping in mind
-
-- The rumour is unproven: nobody has shown the algorithm or a broken key.
-- This is one expert's "if the rumour is true" estimate, not a measurement.
-- It covers the cost of breaking one key. With optimisation the attack could get cheaper, but that is also an assumption.
-- Many addresses expose their public key, and whether the richest would be targeted depends on the algorithm.
-
-## 🛡️ What it means for a holder
-
-There is no reason to panic. Drake himself writes that holders with under $10 million need not do anything yet, and advises large custodians to prepare a migration over weeks or months.
-
-For an ordinary person, basic hygiene applies: do not type a [recovery phrase](/articles/seed-phrase-12-words-how-it-works/) on other people's sites, do not pay for "wallet protection against quantum attacks" (a typical [crypto scam](/articles/crypto-scams-czech-republic/)), and do not reuse one receiving address, since the public key is revealed on first spend. Our [wallet guide](/articles/hardware-wallet-guide/) compares hardware and custodial storage. This is not investment advice.
-
-Related: [the P = BQP rumour](article:bqp-rumour), [how the market answered the quantum panic](article:quantum-panic-answer), [what Bitcoin developers propose](article:btc-pq-plan).
-
-## FAQ
-
-### Is Bitcoin broken?
-
-No. The attack has not been published or confirmed by any lab or agency.
-
-### Where does "80 times" come from?
-
-From ChainCatcher's headline comparing attack cost with the haul: about $860 billion against about $11 billion, roughly 78 times.
-
-### Should I change anything now?
-
-According to Drake, smaller holders need not yet. He advises large custodians to prepare a migration.
-
-## Sources
-
-- [ChainCatcher: Ledger CTO on attack cost versus haul (5 Dec 2026)](https://www.chaincatcher.com/en/article/2310606)
-- [Unchained: Drake says AI found an improved attack on Bitcoin's curve, "do not panic" (3 Dec 2026)](https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/)
-- [Anycoin: mathematical superintelligence finds classical attack on elliptic curves (3 Dec 2026)](https://anycoin.news/news/bitcoin/mathematical-superintelligence-finds-classical-attack-on-elliptic-curves/)
-- [The Synthesis AI: The Smaller Curve (4 Dec 2026)](https://thesynthesisai.substack.com/p/the-smaller-curve)
-- [F Balance: a rumor, a sandbox escape and a fake shop (Guillemet on rumours, 25 November)](https://fbalance.substack.com/p/a-rumor-a-sandbox-escape-and-a-fake)
-
----
-
-## AI hacking tool ARTEX: what we know about CIA, FBI breaches
-URL: https://cryptoczechia.com/articles/china-linked-hackers-ai-tool-artex-cia-fbi/ | Category: bezpecnost | Updated: 2026-12-08
-
-**US officials suspect that hackers tied to China used an AI-powered tool called ARTEX to break into several government systems, including networks used by the CIA and FBI, according to the New York Times.** The paper reported it on Friday, 4 December, citing US officials; Reuters said it could not independently verify the report. Neither the attackers' identity nor how much data was taken has been officially confirmed.
-
-## What is confirmed and what is not
-
-- **Source:** the New York Times, citing unnamed US officials, describes suspected intrusions at several agencies, including networks used by the CIA and FBI and systems of the Agriculture Department.
-- **Reactions:** the CIA and CISA declined to comment. The FBI and the Agriculture Department did not respond to media requests, and the White House and the Chinese Embassy did not immediately respond to Reuters. An embassy spokesman, Liu Chang, later called the allegations "politically motivated disinformation" and said Beijing opposes using cybersecurity issues to smear China.
-- **Unclear:** it is not publicly known what was taken or who was behind the activity. US media report that officials have not determined whether particularly sensitive information was obtained.
-- **The CIA system:** on 24 November the AP, citing an anonymous source, reported a breach of an unclassified CIA system used to analyse open-source intelligence, saying no classified information was involved and the issue had been resolved.
-
-## 🤖 What is ARTEX
-
-The most detailed documented description comes from the FBI. In a FLASH alert dated 13 November, the bureau describes ARTEX as an open-source, large-language-model-driven platform that threat actors have "weaponized" to automate several phases of intrusions, from reconnaissance to data exfiltration. The FBI says various actors have used it since at least August 2026, and that some intrusions went from initial targeting to privileged access in under three hours.
-
-More from the same document:
-
-- ARTEX does not ship its own AI model; it plugs into outside models, including ones from Anthropic and OpenAI as well as Chinese and open-source models. In attacker-controlled instances the FBI found Chinese models most common.
-- The original developer published it on GitHub in July and took it down on 8 October after reports of abuse. Copies and derivatives still circulate.
-- In early November researchers counted more than 1,600 publicly exposed ARTEX consoles.
-- Described cases include attacks on South Korean financial institutions that exposed personal data of about 67,000 people.
-
-One caveat: according to news outlets that cite it, the FBI alert does not link ARTEX to the government breaches or attribute them to China. Microsoft reported, per the same outlets, that a China-aligned group used the tool against hundreds of organisations, but that does not establish that the same group was behind the US agency intrusions.
-
-## 🛡️ Why it matters for ordinary readers
-
-The FBI warns that the tool lets people with little technical skill run complex attacks and leaves defenders less time to react. It tends to target overlooked edges of networks: partner and supplier portals, mobile back ends, forgotten legacy services. For organisations the bureau recommends, among other things, not exposing management interfaces to the internet, using zero-trust access, and rotating exposed credentials.
-
-There is also a dispute about the AI labs themselves. The Financial Times, as relayed by Reuters, reported that Anthropic and OpenAI models remain vulnerable to sophisticated attacks by state-backed hackers, citing unspecified security reviews. Anthropic said the assessments were made by RAND, which had no access to its systems, and that it limits what it shares publicly about its security controls so they are harder to exploit. OpenAI and RAND did not immediately comment, according to Reuters.
-
-It connects to a theme we have already covered: on 2 December the US National Cyber Director, the NSA and CISA issued a joint statement saying recent AI advances "do not present an immediate and widespread threat" to current cryptography. We covered the market reaction in [Quantum threat to bitcoin](article:quantum-panic-answer). The agency intrusions, however, do not involve broken encryption; they involve automated hunting for weaknesses in ordinary systems.
-
-For the everyday side of such attacks, see [How to spot crypto scams](/articles/crypto-scams-czech-republic/) and, on protecting your own keys, our [crypto wallet guide](/articles/hardware-wallet-guide/). Closer to home, the [cyberattack on the Czech Interior Ministry and tax office](/articles/czech-interior-ministry-tax-office-cyberattack-crypto-security-lessons/) shows how state systems in Czechia are hit, and all our warnings are collected in the [security section](/category/security/).
-
-ARTEX plugs into outside models, open-source ones included; Amazon's newly released open-weights [Ergo](article:ergo) is one more model of that kind that anyone can download.
-
-We will update this piece if US authorities formally attribute the intrusions to a specific actor.
-
-## Sources
-
-- [Reuters via The Times of Israel: China-linked hackers reportedly use AI to breach US agencies (5 December 2026)](https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/)
-- [Reuters via The Korea Times: China-linked hackers used AI to breach US agencies, NYT reports (5 December 2026)](https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports)
-- [FBI FLASH-20261113-001: Threat Overview of ARTEX Autonomous Penetration Testing Framework (13 November 2026)](https://www.ic3.gov/CSA/2026/261113.pdf)
-- [The National News Desk: Who hacked US agencies? (4 December 2026)](https://abc45.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions)
-- [AP via KSL: An unclassified CIA system was breached in a cyberattack (24 November 2026)](https://www.ksl.com/article/51647949/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says)
-- [The Register: NSA pushes post-quantum cryptography (2 December 2026)](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
-
----
-
-## Parent of a US crypto exchange gets conditional approval for a national trust bank
-URL: https://cryptoczechia.com/articles/crypto-exchange-parent-conditional-us-trust-bank-approval/ | Category: trhy | Updated: 2026-12-05
-
-**The US Office of the Comptroller of the Currency (OCC) has granted conditional approval to charter Payward National Trust Company, a national trust bank planned by Payward, Inc., the parent company of the crypto exchange Kraken.** CoinDesk reported it on 4 December 2026, and the company's own release is dated 5 December. The approval is conditional: there is no final decision yet and the bank is not operating.
-
-## What was approved
-
-According to the Payward release, the company, based in Cheyenne, Wyoming, would use the new bank to provide fiduciary custody and related services, mainly for digital assets. It is aimed at institutional clients and individuals who want regulated, bank-level custody. Payward applied in May 2026.
-
-Neither the release nor CoinDesk lists the conditions. Before launch Payward must meet the OCC's pre-opening requirements and obtain final approval. No launch date has been given. For Czech clients nothing changes for now: Kraken serves Czechia through its Irish MiCA entity, as our [crypto exchange comparison](/articles/crypto-exchanges-compared-czech-users-2026/) shows, and any provider can be checked in the [list of licensed crypto providers](/licensed-crypto-providers/).
-
-## Why a second bank
-
-The company already has a Wyoming-chartered bank, which received a limited master account at the Federal Reserve in March. Co-CEO Arjun Sethi says in the release that clients need different charters and none fits all of them. The national trust bank would operate under OCC supervision alongside the Wyoming one.
-
-## Industry context
-
-CoinDesk notes that the OCC gave final approval to another large US crypto firm's national trust company in November and to Ripple's national trust bank in October; Agora received preliminary conditional approval in September. Separately, by the same account, Payward agreed in October to buy Lithuania's Saldo Bank (closing expected in 2027, subject to regulatory approval).
-
-## What is unknown
-
-- which conditions the OCC attached and by when they must be met;
-- when a final decision will come;
-- how the bank will change terms for clients: neither the release nor CoinDesk says.
-
-This is not investment advice or a forecast.
-
-## Sources
-
-- [CoinDesk: crypto exchange parent wins conditional approval for a US national trust charter (4 December 2026)](https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank)
-- [Payward release (Business Wire, mirrored by 01net.it): Payward receives conditional approval to charter Payward National Trust Company (5 December 2026)](https://www.01net.it/payward-receives-conditional-approval-to-charter-payward-national-trust-company/)
-
----
-
-## Trump Media: 575.5 BTC moves seen by trackers and a dispute over its custodian
-URL: https://cryptoczechia.com/articles/trump-media-575-btc-anchorage-custodian-dispute/ | Category: trhy | Updated: 2026-12-05
-
-**On Friday 4 December, blockchain trackers recorded 575.5 bitcoin leaving a wallet they attribute to Trump Media, and custody firm Anchorage said it never held the company's bitcoin, although the company's SEC-filed announcements name it.** The coin movements are a tracker observation, not a statement by the company. This concerns the company, not Donald Trump's personal finances. For the background, see our piece on the [margin call on its bitcoin loan](article:trump-media-margin-call).
-
-## What the trackers see
-
-According to Arkham data cited by CryptoNews and also reported by Lookonchain and Onchain Lens, a wallet Arkham attributes to Trump Media sent:
-
-- at 22:18 Prague time, 150 BTC to an address Arkham labels a deposit address of the exchange Binance;
-- at 22:50, 425.5 BTC to a second address Arkham does not link to any entity; the same sender had put about 481.3 BTC there the day before;
-- at 00:42 on 5 December, 467.001 BTC to the same unnamed address.
-
-The first two transfers total 575.5 BTC (about $27.7 million), with bitcoin trading below $48,000 at that moment ([live bitcoin price](/bitcoin-price/)). The link to the company is Arkham's own labelling. The transactions show where coins went, not whether they were sold, posted as collateral or liquidated by a lender. A sale through an exchange remains an inference.
-
-## 🏦 The custodian dispute
-
-CoinDesk reports that an Anchorage spokesperson called references to it as Trump Media's custody provider "inaccurate" and said the "contemplated relationship never materialized." The company's announcements of 27 and 30 May 2025 said Crypto.com and Anchorage Digital would provide custody for its bitcoin treasury; the line was never corrected.
-
-The new loan agreement names Blockchain.com (Cayman) Limited as custodian under a master custody agreement dated 13 May 2026, and the lender may sell or lend the pledged bitcoin without the borrower's consent. CoinDesk also found two November transfers of about 4,259 BTC from addresses attributed to Trump Media to a single address of that same exchange on the public ledger.
-
-## ✅ Confirmed and not confirmed
-
-**Confirmed by documents:** the wording of the May 2025 announcements; the loan terms and the custodian named in the agreement.
-
-**Stated:** Anchorage's account that the relationship never began (via CoinDesk).
-
-**Not confirmed:** ownership of the addresses (Arkham's labelling), the reason for the transfers, and the margin call and $25 million payment (a single Reuters source; the lender declined to comment).
-
-Trump Media has not commented. CoinDesk says the company's annual report, expected early next year, may name its custodians for the first time. Our follow-up [who holds Trump Media's bitcoin](/articles/trump-media-who-holds-bitcoin-custodian/) goes through the documents and the blockchain data in more detail.
-
-For private holders the lesson is simpler: whoever holds the keys controls the coins. Our [hardware wallet guide](/articles/hardware-wallet-guide/) explains how to keep them yourself.
-
-## Sources
-
-- [CoinDesk: Anchorage says it was never Trump Media's bitcoin custodian (4 December 2026)](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)
-- [CryptoNews: Trump Media-linked wallet moves more than 1,000 bitcoin (4 December 2026)](https://cryptonews.net/news/bitcoin/33853522/)
-- [Lookonchain: Trump Media moves 575.5 BTC](https://m.lookonchain.com/feeds/84718)
-- [ChainCatcher: Onchain Lens data on 575.5 BTC (5 December 2026)](https://www.chaincatcher.com/en/article/2310421)
-- [CoinDesk: bitcoin's plunge raises liquidation risk for Trump Media's $200 million loan (4 December 2026)](https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan)
-
----
-
-## Bitcoin fell below $42,000: what is known about the liquidations and why the numbers differ
-URL: https://cryptoczechia.com/articles/bitcoin-below-42000-liquidations-4-december/ | Category: trhy | Updated: 2026-12-05
-
-**On the evening and night of 4 December 2026 bitcoin fell below $42,000; at 02:31 Prague time on 5 December it traded near $44,200, about 16% lower than a day earlier.** Below are the price levels with times and the liquidation estimates from several sources. This is not a forecast or advice.
-
-## Price levels
-
-- During 4 December bitcoin dropped below $46,000 for the first time since 2024, CoinDesk reports: about $45,876, down 13% over 24 hours. By the same account it gave back all gains since the US spot ETFs launched on 11 January 2024.
-- At 00:05 Prague time on the largest exchange (Binance), the spot BTC/USDT candle touched $42,000.00 and the futures contract $41,689.50, according to Live Bitcoin News citing exchange data. The candle closed at $42,964.16.
-- At 00:37 Prague time, FXStreet put the price at $45,800 (down 14% over 24 hours).
-- CoinMarketCap shows a 24-hour low of $41,949 and a high of $52,582; the 24-hour change is -16.3%.
-
-## Liquidations: why the sums differ
-
-There is no single figure because trackers count different periods and venues. If the terms are new to you, our [crypto glossary](/glossary/) explains leverage and liquidation in plain words.
-
-- FXStreet, citing Coinglass: about $1.82 billion of bitcoin positions liquidated over 24 hours; the day before, per the same data, long bitcoin positions lost $1.9 billion.
-- liquidation.lol (via Live Bitcoin News): about $962.4 million in bitcoin over the 24 hours to 00:00 UTC on 5 December, of which $825.2 million were longs. The largest single liquidation was $52.4 million at 00:07 Prague time.
-- The Block, citing CoinGlass, wrote on Thursday that at least $2 billion across the whole crypto derivatives market was liquidated in 24 hours.
-
-Posts claiming $1.9 billion was liquidated within 30 minutes are not backed by any of the trackers above.
-
-## Causes cited
-
-CoinDesk links the drop to fears about bitcoin's cryptography amid quantum and AI news, and to a wider sell-off: the Nasdaq fell about 2% and the S&P 500 about 1%. It also reports that the CMC Fear and Greed Index fell to 4, its lowest in more than three years, and that Deribit's 30-day implied-volatility index (DVOL) rose to 95.6 from 45.6 two days earlier.
-
-US spot bitcoin ETFs saw net outflows of $715.6 million on Thursday after a $190.2 million inflow the day before, according to SoSoValue (via FXStreet).
-
-## What remains unconfirmed
-
-The sources do not name one cause for the fall. Liquidation figures differ between trackers and may be revised. See also our [rate note for 5 December](article:kurz-20261205), the [explainer on leverage and liquidations](article:paka) and what happened next: [bitcoin back above $47,000 on 6 December](/articles/bitcoin-rebounds-above-47000-dollars-6-december-2026/). The live chart is on our [bitcoin price page](/bitcoin-price/).
-
-## Sources
-
-- [CoinDesk: bitcoin falls below $46,000 (4 December 2026)](https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years)
-- [Live Bitcoin News: bitcoin crashes to $42,000 (5 December 2026)](https://www.livebitcoinnews.com/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/)
-- [FXStreet: Crypto Today (4 December 2026, 23:37 GMT)](https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-extend-losses-amid-lingering-quantum-fears-202612042337)
-- [The Block: bitcoin plunges 15% as liquidations top $2 billion (3 December 2026)](https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627)
-- [CoinMarketCap: bitcoin page](https://coinmarketcap.com/currencies/bitcoin/)
-
----
-
-## Unconfirmed: the rumour that OpenAI proved P = BQP. What it means and why there is no confirmation yet
-URL: https://cryptoczechia.com/articles/rumour-openai-p-bqp-shkreli-unconfirmed/ | Category: bezpecnost | Updated: 2026-12-05
-
-**This is an unconfirmed rumour, not news of broken encryption: on 4 December 2026 Martin Shkreli wrote on X that OpenAI had supposedly told the US intelligence community about a proof that P = BQP.** He cited unnamed sources. At the time of writing there is no paper, no preprint and no independent verification, and OpenAI has issued no formal statement confirming it; an OpenAI researcher has publicly said the company has not achieved this result.
-
-> **Updated 5 December:** an OpenAI researcher has denied the rumour; no paper, algorithm or official confirmation has appeared. Added the market reaction, background on Shor's algorithm and NIST's post-quantum standards, and a short FAQ.
-
-## What exactly was claimed
-
-According to the Digg summary and OfficeChai's account, Shkreli posted news-feed-style headlines and said they had appeared on the Godel Terminal feed. One reads "OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES". Further, per the same accounts, he called the algorithm "galactic, but not expected to stay" that way, wrote that most cryptography would be affected and that current systems would not "weather the storm", and that NSA and NIST actions could soften the impact. Later he added that the P-256 curve has a "practical break", again citing sources.
-
-Rumours about P = BQP had been circulating on social media since late November: OfficeChai dates them to around 26 November, and Andrew Curran, quoted by the Digg aggregator, writes of rumours "for the last two weeks". Curran himself offers no confirmation. The rumours followed a 26 November blog post by the computer scientist Scott Aaronson, who, as quoted by Ben Recht, wrote that he was "virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells" in cryptography. He did not say what they were.
-
-## What happened after the first version
-
-- **A denial from inside OpenAI.** On Friday 4 December the former OpenAI researcher Will Depue wrote that senior people at the company had told him the claim was not true, and asked people to wait for verification. OpenAI researcher Dan Roberts replied that he could confirm the company has not achieved this result. Source: MLQ.ai, which cites Roberts's post on X, and PANews. This is an individual researcher's post, not a formal company statement, and Depue's account is second-hand.
-- **No paper, no algorithm.** There is no preprint or published algorithm, and neither NIST nor the White House has commented on the rumour itself.
-- **The official statement predates the rumour.** On 2 December the Office of the National Cyber Director, the NSA and CISA published a joint statement. It says recent advances in AI do not present "an immediate and widespread threat" to the cryptography in use today, and urges faster work on post-quantum readiness. The same day OpenAI signed a joint statement with Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft and Oracle supporting migration to NIST's post-quantum standards. Neither mentions P = BQP.
-
-## What P = BQP means in plain words
-
-- **P** is the set of problems an ordinary computer solves quickly.
-- **BQP** is the set of problems a quantum computer solves quickly.
-
-P is known to sit inside BQP. P = BQP would mean that whatever a quantum computer does quickly, an ordinary computer could also do quickly, given the right algorithm. That would reach Shor's algorithm, which on a large enough quantum computer breaks RSA and elliptic-curve signatures. The wait for large quantum hardware would stop being a protection, because the attack could in principle run on ordinary machines.
-
-But neither the equality nor the inequality has been proved. Most complexity theorists expect P ≠ BQP, which is why a claimed proof of the opposite would be huge, and why it needs a proof rather than a headline.
-
-Two clarifications. This is **not** "P versus NP": how BQP relates to NP is itself unknown, per Wikipedia's article on BQP. And a proof would be a mathematical result; turning it into an attack on real systems is a separate step that might need enormous resources or might not be possible at all.
-
-## Background: Shor's algorithm and the new standards
-
-Peter Shor published his quantum algorithm in 1994. It finds the prime factors of a number and solves the discrete logarithm problem, which is why RSA and elliptic-curve schemes would be breakable on a large, error-free quantum computer. According to Wikipedia, as of 2026 laboratories have demonstrated it only on very small numbers, the largest cited being 21.
-
-On 13 August 2024 NIST finalised its first three post-quantum standards: FIPS 203 (ML-KEM, for key exchange), FIPS 204 (ML-DSA, for signatures) and FIPS 205 (SLH-DSA, a backup signature scheme built on a different approach). These are the standards the 2 December statements point to.
-
-## What "galactic algorithm" means
-
-The term describes an algorithm that works on paper but has constants so large that it cannot be run in practice. Note that a "galactic" algorithm sits uneasily with a "practical break" of P-256. Either the break is feasible or the algorithm is too large to run, and the sources do not explain how both can hold.
-
-## What it would and would not touch
-
-- **P-256 is not bitcoin's curve.** Bitcoin uses secp256k1. This is no reason for comfort, only a correction of fact: a real result of this kind would concern elliptic curves in general.
-- **Hashing** (SHA-256, mining) is a different matter, and P = BQP alone does not explain how to attack it.
-- **Post-quantum lattice schemes** are not known to fall to quantum algorithms, so "P = BQP" alone would not break them. More on lattices: [what Anthropic published](article:mrizky). On the market reaction to the quantum alarm: [how crypto answered the panic](article:quantum-panic-answer). On the developers' plans: [post-quantum proposals by the end of January 2027](article:btc-pq-plan).
-- **Where bitcoin's public keys are visible.** Per the Bitcoin Wiki, old pay-to-public-key outputs, which include many early mining rewards, contain the public key itself. Hashed address types show only a hash until coins are spent, but spending reveals the key, and once one output of a reused address is spent the key is known for the rest. This is why using an address only once matters. How a wallet backup works: [the 12-word seed phrase](article:seed-fraze).
-
-Cryptographer Ian Miers, per OfficeChai, noted that a proof of P = BQP would not necessarily show how to break enc
 
 ---

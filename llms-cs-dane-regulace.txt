@@ -1773,7 +1773,7 @@ URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko
 | **Hodnotový test** | **0 % do 100 000 Kč/rok** (bez EMT stablecoinů) | **Neexistuje** | **Neexistuje** |
 | **Standardní sazba FO** | **15 % / 23 %** (§ 10 ZDP) | **19 % / 25 % + 14 %–15 % ZP** (efektivně 33 %–40 %) | **19 % rovná** (PIT-38, bez ZP) |
 | **Směna krypto za krypto** | Zdanitelná událost | Zdanitelná událost | **Daňově neutrální** (daní se až výstup do fiatu/zboží) |
-| **Dohled MiCA** | **ČNB** (11 schválených českých CASP z 251 žádostí) | **NBS** + EU passporting | **KNF** + EU passporting |
+| **Dohled MiCA** | **ČNB** (12 schválených českých CASP z 251 žádostí — 11 k 1. 7. 2026 + Partners Banka 29. 7.) | **NBS** + EU passporting | **KNF** + EU passporting |
 | **Reportování DAC8** | **Aktivní od 2026** | **Aktivní od 2026** | **Aktivní od 2026** |
 
 ## 2. Česko: nejlepší podmínky pro holdery i jasný registr ČNB

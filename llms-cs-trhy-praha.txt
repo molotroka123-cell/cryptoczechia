@@ -1177,6 +1177,146 @@ Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtován�
 
 ---
 
+## Pronajímatel zvyšuje nájem? Má strop 20 % za tři roky a vy dva měsíce na odpověď
+URL: https://cryptoczechia.com/cs/clanky/zvyseni-najemneho-2026-o-kolik-muze-pronajimatel-zvysit-najem/ | Category: praha | Updated: 2026-12-09
+
+Pronajímatel bytu nemůže zvýšit nájemné jednou zprávou v telefonu. Pokud smlouva zvyšování neřeší, zákon mu dovoluje jen písemně **navrhnout** novou částku, nejdřív po 12 měsících a nejvýš o 20 % za tři roky. Zda budete souhlasit, je na vás. Pravidla jsou v § 2249 občanského zákoníku (zákon č. 89/2012 Sb.).
+
+%%facts: 20 %|strop všech zvýšení za tři roky; 12 měsíců|nejkratší odstup mezi zvýšeními; 2 měsíce|má nájemce na písemnou odpověď; 3. měsíc|od něj se při souhlasu platí nová částka%%
+
+> **To hlavní za minutu.** Nejdřív otevřete smlouvu. Je-li v ní ujednání o každoročním zvyšování, platí ono, a ne limit 20 %. Pokud tam není, musí pronajímatel poslat písemný návrh s novou částkou a doložit, že je taková cena v místě obvyklá. Mlčení není souhlas. Za odmítnutí vám nelze dát výpověď, pronajímatel se ale může obrátit na soud.
+
+## Nejdřív se podívejte do smlouvy
+
+Zákon rozlišuje tři situace.
+
+- **Smlouva zvyšování upravuje.** Strany si mohou ujednat každoroční zvyšování nájemného, dovoluje to § 2248. Nejčastěji jde o inflační doložku. Pak platí smlouva a limit 20 % se na ni nevztahuje.
+- **Smlouva zvyšování výslovně vylučuje.** Pronajímatel nemůže po dobu nájmu novou částku požadovat.
+- **Smlouva o zvyšování mlčí.** Použije se § 2249. O něm je zbytek článku.
+
+Zvláštní případ je dohoda: oba souhlasíte s novou částkou a podepíšete dodatek. To je běžné ujednání a limit 20 % se na něj také nevztahuje. Dodatek proto nepodepisujte bez přečtení, podpis znamená souhlas.
+
+## 📜 Co přesně dovoluje § 2249
+
+Pronajímatel může navrhnout zvýšení až do výše **srovnatelného nájemného obvyklého v daném místě**. Současně musí být splněny čtyři podmínky.
+
+1. **Písemná forma.** Ústní návrh ani zprávu v chatu zákon neuznává.
+2. **Nejdřív po 12 měsících** od posledního zvýšení. K dřívějšímu návrhu se nepřihlíží.
+3. **Nejvýš 20 % za tři roky.** Do limitu se počítají i všechna zvýšení za poslední tři roky.
+4. **Částka a doložení.** Návrh musí obsahovat novou výši nájemného a doložit splnění podmínek. Jinak se k němu také nepřihlíží.
+
+Příklad. Nájemné 20 000 Kč měsíčně, tři roky se neměnilo. Nejvýš lze podle tohoto paragrafu navrhnout 24 000 Kč, a to jen tehdy, pokud se srovnatelné byty ve vaší lokalitě za takovou cenu skutečně pronajímají.
+
+![Činžovní domy v Jeseniově ulici na pražském Žižkově](img:najem-zizkov)
+
+## Jak pronajímatel dokládá „obvyklé“ nájemné
+
+Způsob zjištění srovnatelného nájemného upravuje nařízení vlády č. 453/2013 Sb. Odborný web Realita kroku v rozboru z 23. října 2026 uvádí dva obvyklé způsoby: znalecký posudek, nebo doložení nejméně tří srovnatelných nájmů. Porovnává se poloha, velikost a dispozice, technický stav, vybavení a podmínky smlouvy.
+
+Další detail z téhož rozboru: ceny z inzerátů nejsou doložené srovnatelné nájemné. V inzerátu je cena, kterou někdo požaduje, ne ta, za kterou se byt opravdu pronajal.
+
+Pro orientaci: podle Deloitte Rent Indexu za třetí čtvrtletí 2026 činí průměrné nabídkové nájemné v Praze 476 Kč za metr čtvereční měsíčně, v Brně 421 Kč a v celé zemi 352 Kč. Více o cenách a portálech najdete v přehledu [kde hledat bydlení v Česku](article:bydleni-weby).
+
+## ⏳ Lhůty: co se děje po doručení návrhu
+
+| Co se stalo | Co to znamená |
+|---|---|
+| Souhlasili jste | Nové nájemné platíte od třetího kalendářního měsíce po dojití návrhu |
+| Do dvou měsíců jste písemně nesouhlasili | Pronajímatel se může v dalších třech měsících obrátit na soud |
+| Pronajímatel podal návrh k soudu | Soud určí nájemné obvyklé v místě a čase. Platí ode dne podání návrhu |
+| Pronajímatel do tří měsíců k soudu nešel | Nájemné zůstává stejné. Nový návrh je možný podle stejných pravidel |
+
+Mlčení není souhlas: zákon od nájemce vyžaduje souhlas písemný.
+
+## Co má nájemce udělat: postup
+
+1. **Zkontrolujte smlouvu.** Je v ní ujednání o zvyšování, nebo jeho vyloučení?
+2. **Zkontrolujte data.** Kdy se nájemné naposledy zvýšilo a o kolik vzrostlo za tři roky.
+3. **Zkontrolujte dopis.** Je v něm nová částka a doložení srovnatelného nájemného?
+4. **Odpovězte písemně.** Pokud nesouhlasíte, uveďte důvod: neuplynulo 12 měsíců, limit 20 % je překročen, cena je vyšší než obvyklá, chybí doložení.
+5. **Dál plaťte dosavadní nájemné** včas a uschovejte korespondenci i doklady o doručení.
+6. **Jednejte.** Zákon nebrání dohodě na nižší částce, než jakou pronajímatel navrhl.
+
+![Řada poštovních schránek na chodbě bytového domu](img:najem-schranky)
+
+## Může přijít výpověď za odmítnutí?
+
+Samotné odmítnutí zvýšení není důvodem k výpovědi. Tak to popisuje i rozbor webu Realita kroku. Cestou pronajímatele při nesouhlasu nájemce je soud, ne výpověď.
+
+Pamatujte ale na dobu nájmu. U nájmu na dobu určitou nemusí pronajímatel po jejím uplynutí smlouvu prodloužit za stejných podmínek. Jednání o nové smlouvě už není jednostranné zvýšení a limit 20 % se na ně nevztahuje. Kde dalšími způsoby nájemci přicházejí o peníze, třeba u kauce, shrnuje článek [5 peněžních pastí v Česku 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/). Jak nájem končí a jaké jsou lhůty, popisuje náš článek [o výpovědi z nájmu](article:vypoved-z-najmu).
+
+## Inflační doložka: na co se dívat
+
+Pokud smlouva obsahuje každoroční zvyšování o inflaci, zkontrolujte znění. Podle rozboru webu Realita kroku má srozumitelná doložka určovat:
+
+- jaký index se použije;
+- za jaké období;
+- od kdy zvýšení platí;
+- zda musí pronajímatel poslat oznámení;
+- jak se částka zaokrouhluje;
+- co se stane při nulové nebo záporné inflaci.
+
+Pronajímatel si nemůže vybrat pro sebe výhodnější údaj Českého statistického úřadu, než jaký je ve smlouvě. Nejvyšší soud v rozhodnutí 26 Cdo 1670/2018 posuzoval inflační doložku právě jako ujednání stran o zvyšování nájemného.
+
+## Zvláštní případ: stavební úpravy
+
+Po úpravách, které trvale zlepšují byt nebo dům anebo přinášejí trvalé úspory energie či vody, se použije § 2250. Pronajímatel a nájemci se mohou dohodnout na zvýšení až o 10 % účelně vynaložených nákladů ročně. Je k tomu potřeba souhlas nájemců nejméně dvou třetin bytů v domě. Bez takové dohody zákon připouští zvýšení o 3,5 % nákladů ročně, jsou-li splněny další podmínky.
+
+## Lze nájemné také snížit?
+
+Ano. Čtvrtý odstavec § 2249 dává stejné právo nájemci: můžete písemně navrhnout snížení nájemného na úroveň obvyklou ve vaší lokalitě. Lhůty a postup jsou stejné: dva měsíce na odpověď pronajímatele, poté tři měsíce na návrh k soudu.
+
+Která čísla pro nájem a rodinný rozpočet se mění s novým rokem, najdete v přehledu [4 česká finanční pravidla 2027](/cs/clanky/4-
+
+---
+
+## Náklady na život v Praze 2027 (Live kalkulačka): nájmy, minimální mzda 24 900 Kč, zdražení Lítačky a úspory
+URL: https://cryptoczechia.com/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/ | Category: praha | Updated: 2026-12-09
+
+**Život v Praze v roce 2027 vyžaduje u jednotlivce v bytě 1+kk reálný rozpočet kolem 35 000 až 39 000 Kč měsíčně, zatímco průměrná hrubá mzda v hlavním městě dosáhla ve 3. čtvrtletí 2026 úrovně 64 140 Kč.** V **interaktivní Live kalkulačce** výše si můžete nastavit vlastní bydlení, čistou mzdu, výdaje na jídlo i úsporné návyky a okamžitě vidět měsíční přebytek v Kč, EUR i přepočtu na BTC.
+
+## 🏠 Kolik skutečně stojí život v Praze v roce 2027?
+
+Přehled vychází z oficiálních dat Českého statistického úřadu (ČSÚ), mediánů pražských nájmů a návrhů městských tarifů pro rok 2027:
+
+| Položka / ukazatel | Stav 2026 | Výhled / změna 2027 | Zdroj / poznámka |
+| :--- | :--- | :--- | :--- |
+| **Minimální mzda ČR (hrubá)** | 22 400 Kč/měs | **24 900 Kč/měs** (+11,2 %) | Platí od 1. 1. 2027 (148,30 Kč/hod) |
+| **Průměrná mzda ČR (hrubá)** | 50 463 Kč/měs | ~53 000+ Kč/měs | ČSÚ, 3. čtvrtletí 2026 |
+| **Průměrná mzda Praha (hrubá)** | **64 140 Kč/měs** | ~67 000+ Kč/měs | ČSÚ, 3. čtvrtletí 2026 (~50 tis. čistého) |
+| **Nájem 1+kk v Praze** | 16 000–19 000 Kč | **medián ~18 600 Kč** | Bez poplatků a energií |
+| **Nájem 2+kk v Praze** | 23 000–28 000 Kč | **medián ~25 000 Kč** | Bez poplatků a energií |
+| **Zálohy na služby a energie** | ~4 500 Kč/měs | **~4 500 Kč/měs** | Podléhá ročnímu vyúčtování |
+| **Roční Lítačka (PID Praha)** | 3 650 Kč/rok | **4 750 Kč/rok** (plán) | Nárůst o 1 100 Kč (+30 %) od jara 2027 |
+
+Kolik z hrubé mzdy zbude čistého, počítáme v článku [minimální a průměrná mzda 2026](/cs/clanky/minimalni-prumerna-mzda-2026-cisty-plat/), další změny od 1. ledna shrnuje přehled [co se mění od 1. ledna 2027](/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
+
+## 🚋 Co nejvíce mění pražský rozpočet na přelomu let 2026 a 2027?
+
+1. **Plánované zdražení roční Lítačky:** Po letech na ceně 3 650 Kč ročně představilo vedení města plán zvýšit roční kupón na **4 750 Kč** od jara 2027. Kdo si prodlouží roční kupón včas před změnou tarifu, ušetří 1 100 Kč.
+2. **Skryté přeplatky na energiích a službách:** Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování nejpozději do 30. dubna a vrátit přeplatek do 31. července. Podrobný postup a lhůty najdete v našem průvodci [vyúčtování služeb v nájmu 2026](/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/).
+
+## 💡 Jak v Praze legálně ušetřit až 8 500 Kč měsíčně?
+
+Zaškrtněte jednotlivé body přímo v kalkulačce nahoře:
+
+- **Odmítejte DCC konverzi v bankomatech a terminálech:** Vždy volte platbu v lokální měně (CZK), vyhnete se skryté přirážce 5–12 %.
+- **Ověřujte pronajímatele i směnárny:** Vlastníka bytu si zkontrolujete zdarma v katastru ([jak ověřit pronajímatele v ČÚZK](/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/)) a na nevýhodnou směnárnu platí [3hodinové právo odstoupení](article:smenarna-kurz), viz [5 skrytých finančních pastí v ČR 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
+- **Myslete na daňová pravidla při odkládání úspor:** Pokud část měsíčního přebytku ukládáte do digitálních aktiv, v ČR platí **3letý časový test** a limit příjmů **100 000 Kč** ročně, viz [daňová kontrola kryptoměn a doklady 2026](/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
+
+*Upozornění: Článek i interaktivní kalkulačka slouží pouze pro informační plánování rozpočtu a nepředstavují finanční, daňové ani investiční poradenství.*
+
+**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
+
+## Zdroje
+
+- [Český statistický úřad (ČSÚ): Průměrné mzdy 3. čtvrtletí 2026](https://csu.gov.cz/)
+- [Ministerstvo práce a sociálních věcí (MPSV): Minimální mzda 2027](https://www.mpsv.cz/)
+- [Pražská integrovaná doprava (PID): Ceník Lítačka](https://pid.cz/)
+- [Česká národní banka (ČNB): Ochrana spotřebitele](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+
+---
+
 ## Obchodní seance Bitcoinu (2026): jak Tokio, Londýn a New York tvarují likviditu a intradenní volatilitu
 URL: https://cryptoczechia.com/cs/clanky/bitcoin-obchodni-seance-tokio-londyn-new-york-2026/ | Category: trhy | Updated: 2026-12-09
 
@@ -1350,6 +1490,74 @@ U bankovních převodů rozhodují minuty: okamžitě volejte **nonstop linku sv
 
 ---
 
+## Vyúčtování služeb a energií v nájmu 2026: termín 30. dubna, vrácení do 31. července a pokuta 50 Kč za den
+URL: https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/ | Category: praha | Updated: 2026-12-09
+
+**Měsíční zálohy na služby a energie v nájemním bytě jsou pouze předběžné: pronajímatel je musí každý rok vyúčtovat podle skutečných faktur a vrátit případný přeplatek.** Pokud termín nestihne nebo pošle neúplný papír bez podkladů, zákon č. 67/2013 Sb. dává nájemníkům jasné lhůty, právo na kontrolu faktur i nárok na denní pokutu.
+
+%%facts: 30. dubna|termín doručení vyúčtování; 4 měsíce|na vrácení přeplatku; 30 dnů|na podklady a námitky; 50 Kč/den|pokuta za prodlení%%
+
+![Vyúčtování služeb v nájemním bytě, měřič tepla a české koruny na pracovním stole](img:cz-utility-bills-2026 "Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování služeb nejpozději do 4 měsíců od konce zúčtovacího období. Ilustrační foto.")
+
+## Do kdy musí pronajímatel doručit vyúčtování služeb?
+
+Podle § 7 odst. 1 **zákona č. 67/2013 Sb.** (zákon o službách) musí poskytovatel služeb doručit písemné vyúčtování nejpozději **do 4 měsíců od skončení zúčtovacího období**. Protože u drtivé většiny bytových domů v Česku kopíruje zúčtovací období kalendářní rok (1. ledna až 31. prosince), zákonný termín pro doručení vyúčtování připadá na **30. dubna**.
+
+Z judikatury Nejvyššího soudu ČR: za doručené se považuje pouze **řádné a bezvadné vyúčtování**. Jednoduchý e-mail s větou „doplaťte 8 000 Kč“ bez rozpisu celkových nákladů domu, způsobu rozúčtování, stavů měřidel a součtu zaplacených záloh zákonnou povinnost nesplňuje a lhůtu prodlení nezastavuje.
+
+## Kdy musí pronajímatel vrátit přeplatek za služby?
+
+Finanční vyrovnání přeplatku nebo nedoplatku musí proběhnout ve smluvně dohodnuté lhůtě, **nejpozději však do 4 měsíců ode dne doručení vyúčtování** (§ 7 odst. 3 zákona č. 67/2013 Sb.).
+
+V praxi mnoho nájemních smluv a stanov SVJ pracuje s hranicí **31. července**. Ta přesně odpovídá 4měsíčnímu zákonnému stropu při doručení vyúčtování do konce března, případně běžné tříměsíční smluvní lhůtě po doručení na konci dubna. Pokud pronajímatel doručí řádné vyúčtování až 30. dubna a smlouva nestanoví kratší lhůtu, nejzazší zákonný termín pro připsání přeplatku je **31. srpna**.
+
+| Zákonný milník | Lhůta | Paragraf (zák. č. 67/2013 Sb.) | Praktický dopad |
+| --- | --- | --- | --- |
+| Doručení ročního vyúčtování | **30. dubna** (4 měsíce po 31. 12.) | § 7 odst. 1 | Musí být přehledné a bez vad |
+| Žádost o nahlédnutí do podkladů | **Do 30 dnů** od doručení | § 8 odst. 1 | Pronajímatel má 30 dnů na předložení |
+| Podání písemných námitek | **Do 30 dnů** od doručení / podkladů | § 8 odst. 2 | Pronajímatel musí vyřídit do 30 dnů |
+| Vrácení přeplatku | **31. července** (smluvní / březnové) až **31. srpna** | § 7 odst. 3 | Nejpozději do 4 měsíců od doručení |
+| Pokuta za prodlení | **50 Kč za každý den** prodlení | § 13 odst. 1–2 | Platí pro pozdní dodání i nevyřízené námitky |
+
+## Jak funguje pokuta 50 Kč za den prodlení pronajímatele?
+
+Podle **§ 13 zákona č. 67/2013 Sb.** vzniká nájemníkovi nárok na pokutu za prodlení, pokud pronajímatel nedoručí řádné vyúčtování do 30. dubna, nepředloží na žádost podklady do 30 dnů nebo v 30denní lhůtě nevyřídí písemné námitky.
+
+Pokud si strany ve smlouvě platně nesjednaly nižší částku, činí zákonná výše pokuty **50 Kč za každý započatý den prodlení**. Při dvouměsíčním zpoždění jde o **3 000 Kč**, po půl roce o více než **9 000 Kč**. Pozor na dvě pravidla:
+
+- Pokuta nevzniká, pokud pronajímatel prokáže, že prodlení nezavinil (například SVJ včas nedodalo vyúčtování pro dům a pronajímatel ho prokazatelně urgoval).
+- Nárok na pokutu je nutné **písemně uplatnit**, ideálně doporučeným dopisem s dodejkou nebo přes datovou schránku.
+
+Před podpisem nebo prodloužením nájmu se vyplatí pohlídat také zákonný limit kauce a skutečné vlastnictví bytu. Podrobnosti najdete v článcích [5 peněžních pastí v Česku včetně kauce na byt](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/) a [jak ověřit majitele bytu v katastru nemovitostí zdarma](/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/). Jak tahle pokuta zapadá do dalších peněžních změn příštího roku, ukazuje [checklist českých čísel na rok 2027](/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/).
+
+## Jak správně reklamovat chyby a přeplatky ve vyúčtování?
+
+Nedoplatek nikdy neignorujte bez písemné reakce, ale zároveň nepropásněte 30denní lhůtu pro námitky. Osvědčený postup má čtyři kroky:
+
+1. **Zkontrolujte, co do služeb nepatří:** Do vyúčtování lze zahrnout dodávku tepla, teplé a studené vody, odvoz odpadu, provoz výtahu, osvětlení a úklid společných prostor. Pronajímatel naopak **nesmí** nájemníkovi účtovat **fond oprav**, pojištění domu, daň z nemovitých věcí ani odměny výboru SVJ.
+2. **Požádejte o podklady do 30 dnů (§ 8 odst. 1):** Písemně vyžádejte vyúčtování od SVJ, faktury dodavatelů energií a odečty měřidel. Pronajímatel je musí zpřístupnit nejpozději do 30 dnů.
+3. **Podejte písemné námitky do 30 dnů (§ 8 odst. 2):** Konkrétně uveďte každou spornou položku (např. chybějící zaplacenou zálohu, nesprávný přepočet tepla nebo nepovolený fond oprav). Řádně podané námitky odkládají splatnost sporné části až do jejich vyřízení.
+4. **Při stěhování vždy sepište stavy měřidel:** Pokud nájem končí v průběhu roku, zapište výrobní čísla a stavy všech měřidel do předávacího protokolu. Vzory a lhůty pro ukončení smlouvy popisuje náš průvodce [výpověď z nájmu bytu: vzor a lhůty](/cs/clanky/vypoved-z-najmu-vzor-lhuty/).
+
+## Může pronajímatel nahradit vyúčtování paušální platbou?
+
+Jen za přísných podmínek. Podle § 9 zákona č. 67/2013 Sb. lze sjednat paušální platbu bez ročního vyúčtování, avšak u nájmů uzavřených na dobu **delší než 24 měsíců** (nebo na dobu neurčitou) nelze do paušálu zahrnout dodávku tepla a centralizované teplé vody. Tyto položky se musí vždy řádně rozúčtovat podle skutečné spotřeby.
+
+*Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
+
+Další praktické návody pro život ve městě najdete v rubrice [Praha](/cs/kategorie/praha/).
+
+**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
+
+## Zdroje
+
+- [e-Sbírka: Zákon č. 67/2013 Sb., o službách spojených s užíváním bytů (§ 7, § 8, § 9, § 13)](https://www.e-sbirka.cz/sb/2013/67)
+- [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 2247, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
+- [Ministerstvo pro místní rozvoj ČR (MMR): Bytová politika a rozúčtování služeb](https://mmr.gov.cz/cs/ministerstvo/bytova-politika)
+- [Č
+
+---
+
 ## Devět velkých firem podpořilo kvantovou obranu Bitcoinu
 URL: https://cryptoczechia.com/cs/clanky/kvantova-obrana-bitcoinu-instituce-podpora/ | Category: bezpecnost | Updated: 2026-12-08
 
@@ -1452,6 +1660,86 @@ Jde o informaci, ne o investiční doporučení.
 
 ---
 
+## Studentské slevy v Praze: 22 způsobů, jak ušetřit v roce 2026
+URL: https://cryptoczechia.com/cs/clanky/studentske-slevy-praha-jak-usetrit-2026/ | Category: praha | Updated: 2026-12-12
+
+Konec prosince, fronta u přepážky Dopravního podniku hl. m. Prahy. Student drží kartu ISIC s datem 31. 12. a ptá se, jestli si může koupit kupón na půl roku dopředu, dokud karta platí. Tarif odpovídá přímo a odpověď není úplně ta, kterou by čekal. Z tarifu je ale vidět, kde je sleva skutečná.
+
+Níže je 22 studentských slev a způsobů, jak platit méně, od lítačky pro studenty po slevu na studenta, a všechny dovolují tarify, zákony a ceníky. Uvádíme jen ceny a pravidla z oficiálních stránek k 7. prosinci 2026. Na konci je seznam kroků „30 dní před koncem statusu“.
+
+> **Hlavní:** Student 18–26 let platí za kupón PID 130 Kč na 30 dní místo 550 Kč, tedy o 420 Kč méně. ISIC online stojí 400 Kč (plast +100 Kč; pro kupón PID je potřeba plastová karta nebo potvrzení o studiu) a od zdaňovacího období 2027 je sleva na studenta 4 020 Kč ročně.
+
+| Tip | Kolik ušetříte | Podmínka |
+|---|---|---|
+| 1. Studentský kupón PID | 420 Kč měsíčně, 1 120 Kč za čtvrtletí, 2 370 Kč za rok | 18–26 let, prezenční studium |
+| 2. Čtvrtletní nebo roční kupón | 30 Kč proti třem měsícům, 280 Kč proti dvanácti | roční začíná 15. 8.–1. 11. |
+| 3. Nákup 1 až 60 dní předem | pořadí nákupu, ne sleva | kupón nesmí přesáhnout nárok na slevu |
+| 4. Poslední papírový kupón | až 420 Kč | přepážka, nárok +29 dní |
+| 5. Kupóny pro vnější pásma | 480 Kč za 10 měsíců | 50 %, start 15. 8.–1. 11. |
+| 6. Aplikace a jednotlivé jízdenky | 4 Kč na jízdence 90 minut | kupón vyhrává od třetí jízdenky |
+| 7. Vlaky 50 % | polovina ceny 2. třídy | 18–26 let, ISIC nebo průkaz |
+| 8. ISIC: nákup a prodloužení | 400 Kč za digitální kartu, pro kupón PID plast +100 Kč | platnost do 31. 12. dalšího roku |
+| 9. Karta po studiu | slevy partnerů do konce platnosti | dopravní slevy zanikají |
+| 10. Menzy | studentská cena i v cizí škole | karta a záloha 50–200 Kč |
+| 11. Kolej | asi 4 000 Kč měsíčně proti 9 520 Kč za 20 m² | student UK, termíny |
+| 12. Ubytovací stipendium | od asi 750 Kč měsíčně | trvalý pobyt mimo Prahu |
+| 13. Zdravotní pojištění od státu | celé pojistné | do 26 let, hlášení do 8 dnů |
+| 14. Sleva na studenta | 4 020 Kč ročně | zdaňovací období 2027 |
+| 15. DPP pod 12 000 Kč | bez nemocenského pojištění | do 300 hodin ročně |
+| 16. Práce bez povolení | povolení není třeba | prezenční studium, akreditovaný program |
+| 17. Účet bez poplatků | 0 Kč za vedení | do 26 let |
+| 18. Microsoft 365, GitHub, JetBrains | bezplatné licence | ověřený student |
+| 19. Knihovny | 50 Kč a 60 Kč ročně | registrace |
+| 20. Muzea a galerie | 100–110 Kč na vstupence | do 26 let, ISIC |
+| 21. Národní divadlo | 50 % a vstupenky za 200–350 Kč | do 26 let |
+| 22. Tarif pro mladé | 12 GB za 490–495 Kč | věk do 26 let |
+
+## 🚇 Lítačka pro studenty: kupón PID, vlaky, letiště
+
+### 1. Lítačka student: cena studentského kupónu PID
+
+Studenti 18–26 let v prezenčním studiu platí za studentský kupón PID (lítačku) pro pásma P, 0 a B **130 Kč na 30 dní, 360 Kč na 90 dní a 1 280 Kč na 365 dní**. Občanský kupón stojí 550, 1 480 a 3 650 Kč ([Tarif PID 2026](https://pid.cz/wp-content/uploads/system/tarif_spp_historie/Tarif_PID_2026-01-01_komplet_d1_d2_d3.pdf)). Rozdíl je **420 Kč měsíčně, 1 120 Kč za čtvrtletí a 2 370 Kč za rok**.
+
+Nárok začíná v den 18. narozenin a „končí ukončením nebo přerušením studia, nejpozději však dnem předcházejícím dni 26. narozenin“. Prokazujete ho platným ISIC nebo potvrzením o studiu. Háček: sleva platí jen pro časové kupóny. Za jednotlivou jízdenku v Praze student platí plnou cenu, tedy 39 Kč na 30 minut a 50 Kč na 90 minut. Pásma a ceny jízdenek jsou na pid.cz.
+
+### 2. Lítačka student na rok: nejdelší kupón, který váš doklad dovolí
+
+Čtvrtletní kupón za 360 Kč je o 30 Kč levnější než tři měsíční (390 Kč). Roční za 1 280 Kč je o 280 Kč levnější než dvanáct měsíčních (1 560 Kč) a o 160 Kč než čtyři čtvrtletní (1 440 Kč). Studentský roční kupón ale nelze začít kdykoli: začátek platnosti je omezen na období **15. srpna až 1. listopadu**. Nejbližší okno tedy přijde v srpnu 2027.
+
+### 3. Kupón PID pro studenty: nákup předem a co tarif dovoluje
+
+Nápad „koupit si co nejvíc kupónů dopředu, dokud ISIC platí“ narazí na tři pravidla.
+
+- Kupón si koupíte „v období jeden až šedesát dnů před začátkem platnosti“ a zpětně se neprodává.
+- Nárok na slevu musí pokrýt celý kupón: „Nárok na slevu musí trvat a být doložen po celou dobu časové platnosti kupónu požadovaného cestujícím při nákupu. V opačném případě je cestujícímu vydán pouze kupón o takové časové délce, aby jeho platnost končila nejpozději v den, kdy má cestující ještě nárok na slevu.“
+- Karta musí platit dost dlouho: „Platnost tohoto průkazu nebo prolongační známky ISIC nesmí být nižší než platnost jízdního dokladu (kupónu)“.
+
+Výsledek: zásoba na měsíce po konci statusu nejde. Jde koupit navazující kupón nejvýš 60 dní předem a roční kupón na podzim.
+
+> **Praktický krok:** Pokud karta končí 31. prosince, nejdřív ji prodlužte (tip 8).
+
+Co se stane s kupónem, když studium skončí uprostřed jeho platnosti, tarif zvláštní větou neřeší; nevyužitou část kupónu pro Prahu lze vrátit, zbývá-li nejméně 16 dnů, za 60 Kč, jinak rozhoduje dopravce.
+
+### 4. Studentský kupón po konci studia: poslední papírový kupón, 29 dní navíc
+
+Stejný článek tarifu má výjimku ve váš prospěch: „V případě jízdních dokladů vydaných z Jízdenkového programu je povoleno, aby platnost kupónu byla ukončena i po dni konce nároku na slevu, přičemž platnost tohoto konečného kupónu musí končit nejpozději 29 dní od posledního dne platnosti nároku na slevu.“
+
+Týká se papírových kupónů z přepážky, ne elektronických. Úspora proti občanskému kupónu na 30 dní: 550 − 130 = **420 Kč**. V den nákupu musí ISIC nebo potvrzení ještě platit; postup ověřte na přepážce.
+
+### 5. Studentský kupón na vnější pásma: BUS+VLAK
+
+Pro jedno vnější pásmo stojí studentský elektronický kupón (50 % plné ceny) **237 Kč měsíčně, 600 Kč čtvrtletně a 1 890 Kč na 10 měsíců**. Deset měsíčních by vyšlo na 2 370 Kč, desetiměsíční je o 480 Kč levnější. Roční studentům nevydávají a začátek je omezen na 15. srpna až 1. listopadu.
+
+### 6. Studentská jízdenka v Praze: aplikace, jednotlivé jízdenky a letiště
+
+V aplikaci stojí jízdenka v Praze 36 a 46 Kč (30 a 90 minut), na papíře 39 a 50 Kč. Kupón za 130 Kč se vyplatí už od třetí jízdenky na 90 minut a 24hodinová jízdenka (150 Kč) stojí víc než měsíční kupón.
+
+V regionu platí studenti polovinu: pět pásem na 90 minut stojí 32 Kč místo 65 Kč. Letištní linka AE studentskou slevu nemá, stojí 200 Kč a kupóny PID neuznává.
+
+### 7. Studen
+
+---
+
 ## Podvodné SMS: jak je poznat a co dělat, když kliknete
 URL: https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/ | Category: bezpecnost | Updated: 2026-12-07
 
@@ -1534,6 +1822,160 @@ Rada policie: nic neuspěchejte, ověřte odesílatele zavoláním na původní 
 
 ---
 
+## Výpověď z nájmu: vzor, lhůty a pravidla 2026
+URL: https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/ | Category: praha | Updated: 2026-12-08
+
+Našli jste jiný byt, stěhování je za dveřmi a nájemní smlouva vám pořád visí na krku. Stačí zavolat majiteli, že končíte? Ne, telefonát nestačí. A jeden den rozdílu v doručení může znamenat celý měsíc nájmu navíc.
+
+**Nájemce může nájem bytu na dobu neurčitou vypovědět kdykoli a bez udání důvodu, výpovědní doba je tři měsíce** ([§ 2231 občanského zákoníku](https://www.zakonyprolidi.cz/cs/2012-89#p2231)). Výpověď musí být písemná a musí majiteli dojít. Když výpověď dává pronajímatel a nepoučí nájemce o právu na přezkoumání soudem, je neplatná.
+
+Níže jsou lhůty, výjimky, postup od doručení po předání klíčů, kauce, chyby, odpovědi na časté dotazy a hotový vzor v češtině.
+
+## 📄 Kdo může vypovědět nájem a kdy
+
+U nájmu na dobu neurčitou skončí nájem výpovědí jedné ze stran. U nemovité věci je výpovědní doba tříměsíční a výpověď nemusí být odůvodněná (§ 2231). To platí pro nájemce. Pronajímatel bytu je vázaný zákonnými důvody, o nich dál.
+
+Nájem na dobu určitou je přísnější. Nájemce ho může vypovědět, jen když se změnily okolnosti, z nichž strany při podpisu zjevně vycházely, a to natolik, že po něm nelze rozumně chtít, aby v nájmu pokračoval (§ 2287). Jinak je rozumné dohodnout se s pronajímatelem na ukončení písemně.
+
+| Kdo | Typ nájmu | Důvod | Výpovědní doba |
+|---|---|---|---|
+| Nájemce | neurčitá doba | není potřeba (§ 2231) | 3 měsíce |
+| Nájemce | určitá doba | změna okolností (§ 2287) | v § 2287 neuvedena |
+| Pronajímatel | určitá i neurčitá | důvody z § 2288 odst. 1 | 3 měsíce |
+| Pronajímatel | jen neurčitá | důvody z § 2288 odst. 2 | 3 měsíce |
+| Pronajímatel | obě | zvlášť závažné porušení (§ 2291) | žádná |
+
+Když nájem na dobu určitou doběhne a nájemce v bytě zůstane aspoň tři měsíce, aniž by ho pronajímatel písemně vyzval k odchodu, platí, že se nájem obnovil na stejnou dobu, nejvýše na dva roky (§ 2285).
+
+## ⏳ Jak se počítá tříměsíční výpovědní doba
+
+Výpovědní doba neběží ode dne, kdy výpověď napíšete nebo odešlete. Běží od prvního dne kalendářního měsíce, který následuje po doručení výpovědi druhé straně ([§ 2286 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p2286)).
+
+Příklad: výpověď dojde pronajímateli 15. ledna. Doba začne 1. února a nájem skončí 30. dubna. Kdyby dorazila 2. února, skončil by nájem až 31. května. Proto se vyplatí poslat ji před koncem měsíce a mít důkaz o doručení.
+
+Výpověď vyžaduje písemnou formu a musí dojít druhé straně. Prakticky jde o doporučený dopis s dodejkou, osobní předání proti podpisu nebo datovou schránku. U obyčejného e-mailu je riziko, že pronajímatel popře, že jej dostal.
+
+## Krok za krokem: od dne 0 po předání klíčů
+
+Nejběžnější případ: nájemce vypovídá nájem na dobu neurčitou a výpověď dojde pronajímateli 15. ledna. Den doručení je „den 0“, podle něj se všechno počítá.
+
+| Datum | Co se děje | Opora |
+|---|---|---|
+| před 15. 1. | Zkontrolujete smlouvu, napíšete výpověď, podepíšete ji a pošlete doporučeně s dodejkou nebo předáte proti podpisu | § 2286 odst. 1 |
+| 15. 1. (den 0) | Výpověď dojde pronajímateli, dodejka nebo podpis to dokládají | § 2286 odst. 1 |
+| 16. 1. až 31. 1. | Výpovědní doba ještě neběží, nájem platí beze změny | § 2286 odst. 1 |
+| 1. 2. | Začíná tříměsíční výpovědní doba | § 2286 odst. 1 |
+| únor až duben | Nájem trvá dál, domlouváte předání, odečty měřidel a vrácení kauce | smlouva |
+| 30. 4. | Poslední den nájmu: odevzdáte byt a předáte klíče | § 2292 |
+
+Nájem trvá do konce výpovědní doby, takže nájemné se podle smlouvy platí dál, i když v bytě už nebydlíte. Jak moc záleží na dni doručení, ukazuje srovnání: výpověď doručená 31. ledna skončí nájem 30. dubna, výpověď doručená o jediný den později, 1. února, ho prodlouží až do 31. května. Jeden den zpoždění tedy znamená celý měsíc nájemného navíc.
+
+Zákon říká jen, že výpověď musí „dojít“. Když si pronajímatel doručení vědomě maří, například dopis nepřebírá, platí podle [§ 570 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p570) i tak, že řádně došla. Přesto si nechte doručení doložit dodejkou, podpisem na kopii nebo potvrzením z datové schránky.
+
+Když výpověď dává pronajímatel, osa je podobná. Nájemce má navíc dva měsíce ode dne doručení na návrh k soudu (§ 2290).
+
+![Klíče od bytu s přívěskem ve tvaru domku v ruce u zámku dveří](img:najem-klice "Nájem končí posledním dnem výpovědní doby. V ten den musí pronajímatel dostat klíče. Ilustrační foto.")
+
+## Nejčastější chyby při výpovědi
+
+Většina sporů vzniká kvůli formalitám, ne kvůli zákonu.
+
+- **Výpověď jen po telefonu.** Zákon vyžaduje písemnou formu a podpis jednajícího ([§ 561 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p561)). Telefonát jako výpověď nestačí a zpráva v komunikátoru je v lepším případě slabý důkaz. Jistotu dává podepsaný papír.
+- **Jen e-mail.** Písemná forma je podle [§ 562 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p562) zachována i při jednání elektronickými prostředky, pokud lze zachytit obsah a určit, kdo jednal. Zákon e-mail tedy nevylučuje, ale v praxi je to nejslabší důkaz, protože pronajímatel může tvrdit, že nic nepřišlo. Bezpečnější je doporučený dopis nebo datová schránka.
+- **Špatný odhad začátku lhůty.** Počítat tři měsíce od dne odeslání je nejběžnější omyl. Rozhoduje doručení a začíná se prvním dnem následujícího měsíce (§ 2286 odst. 1).
+- **Výpověď od pronajímatele bez poučení o soudu.** Pronajímatel musí nájemce poučit o právu vznést námitky a navrhnout přezkoumání soudem. Bez poučení je výpověď neplatná (§ 2286 odst. 2). Zkontrolujte také, zda je ve výpovědi uveden důvod (§ 2288 odst. 3).
+- **Okamžitá výpověď bez výzvy k nápravě.** Pronajímatel, který vypovídá bez výpovědní doby, musí ve výpovědi popsat porušení a před doručením vyzvat nájemce k nápravě v přiměřené lhůtě. Jinak se k výpovědi nepřihlíží (§ 2291 odst. 3).
+- **Přestanete platit a čekáte, že to pokryje kauce.** Kauce se vrací až při skončení nájmu a pronajímatel si z ní započte dluhy (§ 2254 odst. 2). Neplacení za tři měsíce a více je navíc důvodem pro okamžitou výpověď od pronajímatele (§ 2291 odst. 2).
+
+## Kdy jde vypovědět bez výpovědní doby
+
+Pro pronajímatele je to § 2291: pokud nájemce poruší povinnost zvlášť závažným způsobem, může nájem vypovědět bez výpovědní doby a požadovat odevzdání bytu bez zbytečného odkladu, nejpozději do jednoho měsíce od skončení nájmu. Zákon jako příklad uvádí neplacení nájemného a záloh na služby za dobu alespoň tří měsíců, závažné či nenapravitelné poškozování bytu nebo domu, jiné závažné škody či obtíže a užívání bytu k jinému účelu, než bylo ujednáno.
+
+Obecné pra
+
+---
+
+## Jak zdarma ověřit majitele bytu v katastru nemovitostí (ČÚZK) za 2 minuty, než pošlete kauci
+URL: https://cryptoczechia.com/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/ | Category: praha | Updated: 2026-12-07
+
+**V Česku si může kdokoli zdarma, online a bez registrace ověřit, komu skutečně patří konkrétní byt nebo dům.** Stačí k tomu oficiální portál Českého úřadu zeměměřického a katastrálního (**nahlizenidokn.cuzk.cz**). Dvouminutová kontrola před zaplacením kauce spolehlivě odhalí falešné „majitele v zahraničí“ i neoprávněný podnájem.
+
+## 🔍 Jak ověřit majitele bytu v katastru nemovitostí zdarma?
+
+Otevřete veřejný portál [Nahlížení do katastru nemovitostí (ČÚZK)](https://nahlizenidokn.cuzk.cz/), zvolte **Vyhledat budovu** nebo **Vyhledat jednotku**, zadejte obec, ulici a číslo popisné (případně číslo bytu). Po opsání ověřovacího kódu se ihned zobrazí list vlastnictví (LV) se jménem skutečného vlastníka nebo bytového družstva.
+
+## Na co si dát v katastru pozor před podpisem nájemní smlouvy?
+
+- **Shoda jména na smlouvě:** jméno pronajímatele na smlouvě (a na jeho občanském průkazu či pasu) musí odpovídat vlastníkovi v katastru. Pokud byt pronajímá jiná osoba, požadujte úředně ověřenou plnou moc nebo písemný souhlas vlastníka s podnájmem.
+- **Družstevní byt:** pokud je v katastru jako vlastník uvedeno bytové družstvo, jde o podnájem družstevního bytu. V takovém případě vyžadujte písemný souhlas družstva.
+- **Omezení vlastnického práva (plomba / exekuce):** všimněte si sekce *Omezení vlastnického práva*. Aktivní exekuce nebo dražba bytu znamená riziko pro stabilitu vašeho nájmu.
+
+Na další triky při posílání peněz, třeba podvržený QR kód k platbě nebo falešný hovor „z banky“, upozorňuje náš návod [podvody s QR kódem, address poisoning a falešný bankéř](/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/). Další varování najdete v rubrice [bezpečnost](/cs/kategorie/bezpecnost/).
+
+## 💰 Kolik může činit kauce na byt v Česku podle zákona?
+
+Podle § 2254 občanského zákoníku nesmí jistota (kauce) u nájmu bytu přesáhnout **trojnásobek měsíčního nájemného** (bez záloh na energie) a při skončení nájmu máte právo na její vrácení včetně zákonných úroků. Více o právech nájemníků a ověřených portálech najdete v našich průvodcích [kde hledat bydlení v Česku](/cs/clanky/kde-hledat-bydleni-realitni-weby/) a [5 peněžních pastí v Česku 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/). Pokud si teprve zakládáte účet, ze kterého budete platit nájem, pomůže článek [český bankovní účet pro cizince](/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/).
+
+*Tento článek má pouze informativní charakter a nepředstavuje právní poradenství.*
+
+**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
+
+## Zdroje
+
+- [ČÚZK: Nahlížení do katastru nemovitostí (oficiální veřejný portál)](https://nahlizenidokn.cuzk.cz/)
+- [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
+
+---
+
+## Pokuta v MHD Praha (PID) v roce 2026: kolik zaplatíte na místě, sleva do 15 dnů a jak funguje Lítačka
+URL: https://cryptoczechia.com/cs/clanky/pokuta-v-mhd-praha-pid-2026-vyse-sleva-15-dni-litacka/ | Category: praha | Updated: 2026-12-07
+
+**V pražské MHD (PID: metro, tramvaje, autobusy a přívozy) kontrolují revizoři Dopravního podniku hl. m. Prahy (DPP) jízdní doklady po celý den včetně nočních linek.** Znalost pravidel přirážky k jízdnému a aplikace PID Lítačka ušetří zbytečné náklady jak rezidentům, tak návštěvníkům Prahy.
+
+%%facts: 2 000 Kč|pokuta v Praze; 1 200 Kč|při platbě na místě; 1 500 Kč|při platbě do 15 dnů%%
+
+## Kolik činí pokuta za jízdu načerno v Praze?
+
+Podle přehledu PID platného k 1. 1. 2026 činí přirážka za jízdu bez platného jízdního dokladu na území Prahy (pásma P, 0, B) **2 000 Kč**. Při zaplacení na místě revizorovi je to **1 200 Kč**, při zaplacení do 15 kalendářních dnů od udělení postihu **1 500 Kč** ([PID: Pokuty](https://pid.cz/jizdne-a-tarif/pokuty/)). Ve vnějších pásmech a na úsecích do Prahy a z Prahy, kde kontroluje IDSK, jsou sazby 2 500 Kč, 1 500 Kč na místě a 2 000 Kč do 15 dnů. Závazný je text Tarifu PID a Smluvních přepravních podmínek.
+
+## Co dělat, když mám platnou Lítačku, ale neukázal jsem ji revizorovi?
+
+Pokud máte platný dlouhodobý kupón v systému **PID Lítačka** (na kartě nebo v mobilní aplikaci), ale v okamžiku kontroly jste ho nemohli předložit (např. vybitý telefon), nepanikařte. Revizor vystaví zápis o provedené přepravní kontrole a vy můžete do **15 kalendářních dnů** doložit platnost kupónu v doplatkové pokladně DPP. V takovém případě platíte pouze sníženou administrativní přirážku (řádově desítky korun podle aktuálního ceníku DPP). Cena ročního kupónu se ale může změnit: plán na rok 2027 shrnuje náš [checklist českých čísel na rok 2027](/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/).
+
+## Jak se vyhnout zbytečné pokutě v pražském metru a tramvajích?
+
+- **Jízdenku v aplikaci PID Lítačka aktivujte včas:** po nákupu v aplikaci běží krátká ochranná lhůta (obvykle 1–2 minuty), než začne jízdenka platit. Nevstupujte do přepravního prostoru metra dřív, než je jízdenka aktivní.
+- **Papírovou jízdenku vždy označte** ve žlutém označovači při vstupu do metra nebo ihned po nástupu do tramvaje/autobusu.
+- **Při kontrole chtějte vidět služební odznak revizora** a vždy si vyžádejte doklad o zaplacení pokuty (revizor je povinen se prokázat odznakem a služebním průkazem).
+
+Přehled aktuálních cen jízdenek a pásem najdete v našem průvodci [jízdenka na metro v Praze: ceny a jak koupit](/cs/clanky/jizdenka-na-metro-v-praze-ceny-jak-koupit/), a pokud řešíte další každodenní výdaje v Česku, podívejte se na [5 peněžních pastí v Česku 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
+
+*Tento článek má pouze informativní charakter. Aktuální výši přirážek a tarifů vždy ověřujte přímo v oficiálním ceníku DPP a PID.*
+
+Další praktické návody pro život ve městě najdete v rubrice [Praha](/cs/kategorie/praha/).
+
+## Časté otázky
+
+### Kolik stojí pokuta za jízdu načerno v pražské MHD (PID) v roce 2026?
+
+Základní přirážka k jízdnému činí 1 500 Kč, ale při zaplacení na místě nebo do 15 kalendářních dnů klesá na zvýhodněných 1 000 Kč (případně 50 Kč při dodatečném prokázání platného kuponu Lítačka).
+
+### Co dělat, když jsem měl platnou Lítačku, ale neukázal ji revizorovi?
+
+Do 15 dnů se dostavte do doplatkové pokladny DPP (Na Bojišti) s platným kuponem a dokladem — pokuta se sníží na administrativní poplatek 50 Kč.
+
+### Musí revizor v Praze prokázat svou totožnost?
+
+Ano, kontrolor DPP se musí při kontrole prokázat služebním odznakem a na vyžádání i služebním průkazem.
+
+## Zdroje
+
+- [Dopravní podnik hl. m. Prahy (DPP): Přepravní kontrola a pokuty](https://www.dpp.cz/jizdne/prepravni-kontrola)
+- [Pražská integrovaná doprava (PID): Tarif a smluvní přepravní podmínky](https://pid.cz/tarif/)
+- [PID Lítačka: oficiální portál a mobilní aplikace](https://www.pidlitacka.cz/)
+
+---
+
 ## Kdo drží bitcoiny Trump Media: co říkají dokumenty, co tvrdí Anchorage a co ukazuje blockchain
 URL: https://cryptoczechia.com/cs/clanky/trump-media-kdo-drzi-bitcoiny-kustod/ | Category: trhy | Updated: 2026-12-06
 
@@ -1598,410 +2040,5 @@ Není to investiční doporučení ani předpověď.
 - [CNBC: Coinbase a Blockchain.com půjčily Trump Media 450 milionů dolarů (3. prosince 2026)](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html)
 - [CoinDesk: Trump Media údajně dostala margin call u půjčky 200 milionů dolarů (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan)
 - [Lookonchain: Trump Media přesunula 575,5 BTC, 150 BTC na vkladovou adresu Binance](https://m.lookonchain.com/feeds/84718)
-
----
-
-## Falešná podpora kryptoburzy: jak připravili 50 klientů o 6 milionů dolarů
-URL: https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/ | Category: bezpecnost | Updated: 2026-12-06
-
-**Federální prokuratoři v New Yorku 3. prosince 2026 zveřejnili obžalobu 21letého muže z Bronxu: podle vyšetřovatelů se on a komplicové vydávali za podporu burzy Coinbase a připravili více než 50 klientů o víc než 6 milionů dolarů.** Informoval o tom 5. prosince Cointelegraph. Obviněný není odsouzen a platí presumpce neviny.
-
-> **Hlavní:** „Podpora“ nepotřebuje hacknout burzu, stačí přesvědčivá zpráva a časový tlak. Skutečná podpora nikdy nechce převod krypta ani seed frázi. Pokud už peníze odešly, volejte banku a policii na 158.
-
-Proč se to týká Česka: schéma nevyžaduje hacknutí burzy a nezáleží na zemi. Stačí přesvědčivý telefonát, SMS nebo e-mail. Podobné triky popisují i česká policie a ČNB a klientem mezinárodní burzy může být kdokoli v Česku.
-
-## Co o případu víme
-
-Podle prokuratury, jak ji převyprávěly Cointelegraph a další média, oběti dostávaly e-mail, SMS i automatický hovor, že jejich účtu něco hrozí nebo že je už napaden. „Podpora“ pak požadovala okamžitou „ochranu“ prostředků.
-
-Fungovaly dva scénáře:
-
-- část klientů přesvědčili, aby převedli krypto na „bezpečnou“ peněženku, kterou ve skutečnosti ovládali podvodníci;
-- jiným poslali odkaz na falešný web burzy a vyžádali [seed frázi](article:seed-fraze), po které peněženku vyprázdnili.
-
-Uloupené peníze se podle obžaloby proháněly řetězcem převodů a dělily mezi účastníky. Případ vyšetřují FBI a americký daňový úřad (IRS-CI). Hlavní obvinění z podvodu elektronickými prostředky i z praní špinavých peněz hrozí až 20 lety vězení.
-
-Obviněného zadrželi v Allentownu v Pensylvánii. Případ projednává federální soud jižního okresu New York. Prokurátor tohoto okresu podle crypto.news uvedl, že schéma zasáhlo klienty „z celé země“. Vedoucí newyorské pobočky FBI řekl, že obviněný „ukradl identity, důvěru a miliony dolarů nic netušícím lidem“.
-
-Samotná burza podle crypto.news uvádí, že skuteční pracovníci podpory nikdy nežádají klienty o převod kryptoměny na novou peněženku.
-
-## 📞 Jak „falešná podpora“ funguje
-
-Scénář je téměř vždy stejný:
-
-1. **Poplach.** Přijde zpráva: „podezřelé přihlášení“, „účet je ohrožen“, „odešla velká částka“.
-2. **Spěch.** Chtějí, abyste jednali hned, „dokud není pozdě“.
-3. **Důvěra.** Volající zná vaše jméno, e-mail nebo poslední operace a číslo na displeji vypadá věrohodně.
-4. **Akce.** Máte převést prostředky na „zabezpečenou“ peněženku, zadat seed frázi, nadiktovat kód z SMS nebo nainstalovat program pro vzdálený přístup.
-5. **Zmizení.** Převod v blockchainu nejde vrátit a volající zmizí.
-
-Česká policie popsala podobný případ s „bankéři“: ženě postupně volali „pracovníci banky“ a „policista“, přesvědčili ji k výběru hotovosti a přes QR kódy vložila přes 100 000 Kč do [bitcoinmatu](article:atm) údajně kvůli ochraně úspor.
-
-## Proč to funguje
-
-Podvodníci nehackují techniku, tlačí na člověka. Strach o peníze během minut vypne obvyklou opatrnost a profesionální tón a „bezpečnostní“ slovník vyvolají pocit, že vás skutečně chrání. ČNB ve svém varování zdůrazňuje stejnou logiku: pachatelé vytvářejí časový tlak a chtějí, abyste peníze „zabezpečili“.
-
-U kryptoměn je to obzvlášť nebezpečné. Bankovní platbu se někdy podaří zablokovat, než dorazí příjemci, ale převod v blockchainu je nevratný. Obrana proto stojí na jednom pravidle: rozhodujete vy sami, a ne v okamžiku hovoru.
-
-## 🚨 Jak poznat falešnou podporu
-
-- Volají nebo píšou vám první a nic jste neobjednali.
-- Mluví o „napadení“ a tlačí na okamžitou akci.
-- Chtějí, abyste **převedli** kryptoměnu na „bezpečnou“ adresu.
-- Žádají seed frázi, heslo, kód z SMS nebo jednorázový kód.
-- Chtějí instalaci programu pro vzdálený přístup do telefonu či počítače.
-- Odkaz vede na web, jehož adresa se jen podobá té pravé.
-- Číslo na displeji vypadá věrohodně, jenže policie upozorňuje, že čísla, odesílatele SMS i e-maily lze podvrhnout.
-
-Pokud sedí byť jediný bod, hovor ukončete. Seed frázi nesmí znát nikdo, ani skutečná podpora: víc v článku o tom, [jak funguje peněženka](article:wallet).
-
-## ✅ Jak se chránit předem
-
-- Do účtu vstupujte jen přes uloženou záložku nebo aplikaci, ne přes odkazy ze zpráv.
-- Při každém zadávání údajů kontrolujte doménu přihlašovací stránky, což doporučuje i policie.
-- Seed frázi uchovávejte offline a nikomu ji neukazujte. U větších částek se hodí [hardwarová peněženka](/cs/clanky/krypto-penezenka/).
-- Nikomu, komu nevěříte, nedávejte vzdálený přístup do počítače ani telefonu.
-- Sledujte internetové bankovnictví a pozorně čtěte zprávy banky.
-- Než pošlete peníze jakékoli kryptoslužbě, ověřte ji v [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
-
-## Co dělat, když jste už volali nebo poslali peníze
-
-**Pokud jste jen volali.** Zavěste, nic nezadávejte ani neinstalujte. Číslo banky či burzy hledejte jen na jejich oficiálních webech a v aplikaci, ne ve zprávě, kterou vám poslali. Pak sami otevřete aplikaci burzy přes záložku a zkontrolujte účet. Pokud zazněla seed fráze nebo heslo, ihned vytvořte novou peněženku a zbytek prostředků tam přesuňte: stará se považuje za kompromitovanou.
-
-**Pokud peníze odešly z banky nebo do bitcoinmatu.** Podle doporučení ČNB okamžitě kontaktujte banku a požádejte o zablokování platebních prostředků, poté případ nahlaste policii.
-
-**Oznámení policii.** Volejte linku **158** a uschovejte důkazy: telefonní čísla, snímky obrazovky, adresy peněženek, hashe transakcí.
-
-**Pokud jste poslali krypto.** Vrátit ho je technicky obtížné, ale údaje o transakci policie potřebuje.
-
-Obecný přehled scénářů v Česku a varovných signálů najdete v článku [o kryptopodvodech v Česku](article:podvody). Nová varování sbíráme v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
-
-## Zdroje
-
-- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (5. prosince 2026)](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
-- [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
-- [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
-- [ČNB: Podvodníci zkoušejí nové triky, ochraňte své peníze! (10. září 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
-- [Policie ČR: Podvodníci vymýšlejí stále nové způsoby, jak si přijít k penězům](https://archiv.policie.gov.cz/clanek/podvodnici-vymysli-stale-nove-zpusoby-jak-si-prijit-k-penezum.aspx)
-
----
-
-## Ethereum Foundation varuje před křivkou BN254: ohrožuje SNARK systémy, ale běžný ETH a síť L1 jsou v bezpečí
-URL: https://cryptoczechia.com/cs/clanky/ethereum-foundation-varovani-krivka-bn254-bezpecnost-2026/ | Category: bezpecnost | Updated: 2026-12-06
-
-**Výzkumníci Ethereum Foundation Justin Drake a Antonio Sanso 6. prosince 2026 zveřejnili bezpečnostní varování: eliptická křivka BN254 musí být nově považována za nezabezpečenou, a to i proti klasickým (nekvantovým) útočníkům.** Varování se týká systémů založených na SNARK důkazech nad BN254 — nikoli základní vrstvy Etherea.
-
-## Je ohrožena hlavní síť Ethereum (L1) nebo běžný ETH v peněžence?
-
-Ne. Ethereum Foundation výslovně uvádí, že **Ethereum L1 není v ohrožení** a ETH ani tokeny uložené v běžných peněženkách nejsou zasaženy a nevyžadují žádnou akci. Problém se týká výhradně protokolů, rollupů, mostů a soukromých nástrojů, které pro své SNARK důkazy spoléhají na křivku BN254.
-
-## Co by měli udělat uživatelé protokolů využívajících BN254?
-
-Ethereum Foundation doporučuje uživatelům Tornado Cash v příštích týdnech **v klidu a bez paniky vybrat prostředky** (jeden výběr na každý vklad). Pro bezpečný postup uvádí čtyři pravidla:
-
-- **Vybírejte na vlastní peněženku**, nad kterou máte plnou kontrolu.
-- **Pro zachování soukromí použijte pro každý výběr novou adresu.**
-- **Nikdy s nikým nesdílejte svou poznámku (note)** — je to klíč k vašemu vkladu a žádná legitimní služba si ji nevyžádá.
-- **Pozor na falešné weby a „záchranné služby“:** poznámku zadávejte pouze do ověřeného rozhraní, kterému důvěřujete.
-
-Na křivce BN254 jsou závislá i další řešení pro soukromí, například **RAILGUN** a **Privacy Pools**. Jejich uživatelé by měli sledovat oficiální pokyny příslušných týmů. Vývojáři rollupů, mostů a aplikací využívajících BN254 důkazy na libovolném blockchainu mají přezkoumat svou vícevrstvou ochranu (*defence in depth*); většina aplikací na Ethereu však zůstává nedotčena.
-
-Pokud si chcete ověřit základy bezpečné úschovy kryptoměn, podívejte se na náš průvodce [hardwarová vs. úschovní peněženka](article:wallet) a přehled [nejčastějších kryptopodvodů v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/). Triky s podvrženými adresami a QR kódy popisujeme v článku [Podvody s QR kódem a address poisoning](/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/), všechna varování najdete v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
-
-*Tento článek má pouze informativní charakter a nepředstavuje investiční ani právní poradenství.*
-
-## Zdroje
-
-- [Ethereum Foundation Blog: A security warning about the BN254 curve (6. 12. 2026, Justin Drake & Antonio Sanso)](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
-
----
-
-## Bitcoin se vrátil nad 47 000 dolarů (+13,9 % za 24 hodin): jak dlouho odraz vydrží?
-URL: https://cryptoczechia.com/cs/clanky/bitcoin-zpet-nad-47000-dolaru-odraz-6-prosince-2026/ | Category: trhy | Updated: 2026-12-06
-
-**Bitcoin se v neděli 6. prosince 2026 odpoledne vrátil nad hranici 47 000 dolarů (47 001 USD), což znamená růst o 13,92 % (+5 743 USD) za posledních 24 hodin.** Denní rozpětí sahalo od minima 41 093 dolarů po maximum 47 008 dolarů. Po prudkém výprodeji z předchozích dnů jde o nejsilnější jednodenní odraz tohoto týdne.
-
-## Vydrží odraz bitcoinu nad 47 000 dolarů?
-
-Krátkodobý odraz o téměř 14 % za jediný den sám o sobě neznamená návrat býčího trendu. Velkou část pohybu vyvolalo nucené uzavírání krátkých pozic (short squeeze) po předchozím pádu, zatímco na makroekonomické straně trh stále čeká na klíčové rozhodnutí centrálních bank v polovině prosince.
-
-## Co mluví pro další růst a co proti
-
-- **Pro odraz:** Po dvoutýdenním výprodeji se vyčistila část [pákových pozic](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/) a v pásmu 41 000–43 000 dolarů se objevila silná spotová poptávka.
-- **Proti přílišnému optimismu:** Pokud cena roste hlavně na uzavírání shortů bez příchodu nového dlouhodobého kapitálu, prudké odrazy se často vracejí k otestování nižších úrovní.
-- **Makro faktor v prosinci:** Podle japonské agentury Kyodo informovala Bank of Japan vládu o plánu zvýšit základní úrokovou sazbu z 1,25 % na 1,5 % na zasedání 17.–18. prosince. Dražší jen tradičně vytváří tlak na riziková aktiva.
-
-Aktuální cenu bitcoinu v českých korunách můžete kdykoli zkontrolovat na naší stránce [cena bitcoinu v Kč](/cs/cena-bitcoinu/) nebo v přehledu [kurzů kryptoměn](/cs/kurzy-kryptomen/). Pokud zvažujete prodej nebo nákup v Česku, připomínáme ověření poskytovatele v [registru licencí MiCA](/cs/licencovane-kryptosluzby/) a pravidla v [daňové kalkulačce](/cs/kalkulacka-dane-z-kryptomen/).
-
-## Otevřená otázka redakce
-
-**Jak tento pohyb čtete vy?** Jde podle vás o začátek návratu nad 50 000 dolarů, nebo jen o krátký technický odraz před další vlnou volatility před zasedáním Bank of Japan? Napište svůj pohled do diskuse v našem Telegram kanálu [@crypto_czechi](https://t.me/crypto_czechi).
-
-*Tento text má pouze informativní charakter a není investičním doporučením.*
-
-## Zdroje
-
-- [CoinGecko: aktuální data a tržní kapitalizace bitcoinu](https://www.coingecko.com/en/coins/bitcoin)
-- [Kyodo News: zprávy k měnové politice Bank of Japan](https://english.kyodonews.net/)
-
----
-
-## 5 peněžních pastí v Česku v roce 2026: směnárny, kauce, bankomaty, platby kartou a daně — jak se bránit podle zákona
-URL: https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/ | Category: praha | Updated: 2026-12-06
-
-**V Česku většina lidí nepřichází o peníze jen kvůli podvodníkům, ale kvůli legálním, avšak nevýhodným podmínkám, na které stačí včas říct ne.** Níže je pět konkrétních situací, od směnáren v centru Prahy přes nájemní kauce až po daňové limity v roce 2026, a co na ně říká český zákon.
-
-> **Hlavní:** Od směny hotovosti do 1 000 eur lze odstoupit do 3 hodin. Kauce na byt nesmí přesáhnout trojnásobek měsíčního nájemného. V bankomatu i u terminálu plaťte v korunách a přepočet odmítněte.
-
-![Směnárna v centru Prahy a doklad o směně s českými korunami](img:cz-traps-exchange "Doklad o směně si vždy schovejte: při nevýhodném kurzu dává zákon 3 hodiny na odstoupení od transakce. Ilustrační foto.")
-
-%%facts: 3 hodiny|na odstoupení od směny; 1 000 eur|limit pro odstoupení; 3 nájmy|nejvyšší kauce; 14 dní|vrácení zboží z e-shopu; 100 000 Kč|hodnotový test u krypta%%
-
-## 1. Směnárny v Praze: jak získat peníze zpět do 3 hodin?
-
-Podle zákona o směnárenské činnosti (č. 277/2013 Sb.) máte v Česku [právo odstoupit od směny](article:smenarna-kurz) do **3 hodin** od provedení transakce až do ekvivalentu **1 000 eur**, a to bez udání důvodu. Stačí se vrátit do téže provozovny s dokladem o směně a vrácenými penězi; směnárna musí směnu stornovat a vrátit vám původní částku.
-
-Na co si dát pozor předem:
-- Sledujte sloupec **WE BUY (nákup)**, pokud dáváte eura nebo dolary a chcete koruny.
-- Pokud směnárna odmítne odstoupení uznat, sepište na místě písemnou reklamaci a podejte podnět České národní bance (ČNB). Podrobný postup najdete v našem průvodci [odstoupení ve směnárně do 3 hodin](/cs/clanky/smenarna-praha-nevyhodny-kurz-odstoupeni-3-hodiny/).
-
-## 💳 2. Bankomaty a terminály: proč vždy odmítnout „přepočet do vaší měny“ (DCC)?
-
-Když vybíráte v českém bankomatu zahraniční kartou (nebo platíte českou kartou v cizině), obrazovka často nabídne přepočet „s garantovaným kurzem“ (tzv. **Dynamic Currency Conversion, DCC**). Téměř vždy jde o přirážku 5–12 % oproti kurzu vaší banky. Férový kurz ČNB si ověříte v našem [převodníku měn](/cs/prevodnik-men/).
-
-Pravidlo je jediné: **vždy zvolte platbu nebo výběr v místní měně (v Česku v CZK, bez přepočtu / „Continue without conversion“)**. U samotných bankomatů navíc vždy zkontrolujte, zda provozovatel neúčtuje vlastní poplatek za výběr (tzv. surcharge), který musí být zobrazen před potvrzením transakce.
-
-![Nájemní smlouva, klíče od bytu a české koruny na stole v Praze](img:cz-traps-rent "Kauce u nájmu bytu v Česku nesmí přesáhnout trojnásobek měsíčního nájemného. Ilustrační foto.")
-
-## 🏠 3. Kauce na byt v Česku: kdy je požadavek majitele nezákonný?
-
-Podle § 2254 občanského zákoníku nesmí jistota (kauce) u nájmu bytu přesáhnout **trojnásobek měsíčního nájemného** (bez záloh na energie a služby). Pokud po vás pronajímatel chce čtyři nájmy nebo kombinuje kauci se smluvní pokutou tak, že součet překročí trojnásobek nájemného, jde o ujednání v rozporu se zákonem.
-
-Co se v praxi nejčastěji přehlíží:
-- Při skončení nájmu máte podle zákona právo na vrácení kauce i na **úroky z kauce** alespoň v zákonné výši, pokud smlouva nestanoví jinou férovou sazbu.
-- Nikdy neposílejte kauci ani rezervační poplatek předem „majiteli v zahraničí“ bez prohlídky bytu a ověření vlastnictví v katastru nemovitostí. Přehled ověřených portálů máme v průvodci [kde hledat bydlení v Česku](/cs/clanky/kde-hledat-bydleni-realitni-weby/).
-
-## 4. Falešné e-shopy a vrácení zboží: 14 dní ze zákona
-
-Při nákupu přes internet v Česku a EU máte standardně **14 dnů od převzetí zboží** na odstoupení od smlouvy bez udání důvodu (§ 1829 občanského zákoníku). Obchodník musí vrátit peníze nejpozději do 14 dnů od odstoupení (nejdříve však po vrácení zboží nebo prokázání jeho odeslání).
-
-Pokud narazíte na e-shop bez IČO, bez reálné adresy nebo s požadavkem platby výhradně předem na cizí účet, zkontrolujte ho před platbou v seznamu rizikových e-shopů České obchodní inspekce (ČOI). Více detailů k vracení zboží najdete v článku [vrácení dárků do 14 dnů](/cs/clanky/vraceni-darku-po-vanocich-14-dni-prava/).
-
-![České koruny, pero a formulář daňového přiznání na pracovním stole](img:cz-traps-tax "Od února 2025 platí v Česku pro kryptoaktiva 3letý časový test a roční limit 100 000 Kč. Ilustrační foto.")
-
-## 5. Daň z kryptoměn v Česku 2026: kdy platit nemusíte a kdy ano?
-
-Od 15. února 2025 platí v Česku pro fyzické osoby dvě jasná pravidla osvobození příjmů z prodeje kryptoaktiv:
-- **Hodnotový test:** celkové hrubé příjmy (nikoli zisk) z prodeje kryptoaktiv za kalendářní rok nepřesáhnou **100 000 Kč**.
-- **Časový test:** kryptoaktivum držíte déle než **3 roky** před prodejem (osvobozené příjmy z kryptoaktiv mají roční strop 40 milionů Kč). Přesné datum, kdy vaše mince test splní, spočítá [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
-
-Pozor: osvobození se nevztahuje na elektronické peněžní tokeny (e-money tokens) a pro uplatnění výdajů potřebujete průkaznou evidenci nákupů a prodejů. Orientační výpočet si můžete udělat v naší [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/) a podrobnosti najít v průvodci [danění kryptoměn v Česku 2026](/cs/clanky/dane-z-kryptomen-2026/).
-
-*Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
-
-## Časté otázky
-
-### Do kdy mohu odstoupit od nevýhodné směny ve směnárně v Praze?
-
-Podle zákona o směnárenské činnosti máte právo odstoupit od směny do 3 hodin od transakce až do ekvivalentu 1 000 EUR.
-
-### Jak vysokou kauci může pronajímatel v Česku maximálně požadovat?
-
-Občanský zákoník (§ 2254) omezuje jistotu (kauci) a smluvní pokuty dohromady maximálně na trojnásobek měsíčního nájemného.
-
-### Proč v českých bankomatech vždy odmítat volbu DCC (přepočet měny)?
-
-Funkce DCC účtuje nevýhodný kurz provozovatele bankomatu s přirážkou často 5–12 %; vždy volte zúčtování v místní měně (CZK bez konverze).
-
-## Zdroje
-
-- [e-Sbírka: Zákon č. 277/2013 Sb., o směnárenské činnosti](https://www.e-sbirka.cz/sb/2013/277)
-- [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 1829, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
-- [Česká národní banka: Směnárenská činnost a práva klientů](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
-- [Česká obchodní inspekce: Rizikové e-shopy](https://www.coi.cz/pro-spotrebitele/rizikove-e-shopy/)
-- [Finanční správa ČR: Daň z příjmů fyzických osob](https://www.financnisprava.cz/)
-
----
-
-## ARK Cathie Woodové koupila 3. prosince krypto akcie a bitcoinové ETF za téměř 37 milionů dolarů: co a v jakých fondech
-URL: https://cryptoczechia.com/cs/clanky/ark-nakupuje-krypto-akcie-bitcoin-etf-propad-3-prosince/ | Category: trhy | Updated: 2026-12-06
-
-**Fondy ARK Invest Cathie Woodové koupily 3. prosince 2026 akcie dvou kryptofirem a bitcoinové ETF zhruba za 36,8 milionu dolarů a prodaly akcie Cloudflare za 21,7 milionu.** ARK zveřejnila obchody 4. prosince, kdy bitcoin klesl pod 50 000 dolarů. Pro čtenáře je to ukázka, jak se v panice chová velký profesionální hráč, nikoli tip, co dělat s vlastními penězi.
-
-> **Hlavní:** ARK koupila akcie Coinbase a Circle (každé zhruba za 13 milionů dolarů) a bitcoinové ETF ARKB (10,7 milionu) a prodala Cloudflare za 21,7 milionu. Sama ARK takové obchody vysvětluje pravidelným vyvažováním. Další den bitcoin klesl ještě níž.
-
-## 🛒 Co se koupilo a prodalo
-
-Čísla vycházejí z denních oznámení ARK o obchodech, jak je přepočítaly The Block a Decrypt.
-
-- **Akcie Coinbase**: zhruba 134 400 akcií za přibližně 13 milionů dolarů, přes fondy ARKK a ARKF. Podle CoinDesku jde o největší nákup od 10. července.
-- **Akcie Circle** (emitent stablecoinu USDC): zhruba 285 800 akcií za přibližně 13 milionů dolarů, přes stejné dva fondy. Největší nákup od 7. srpna.
-- **ARK 21Shares Bitcoin ETF (ARKB)**: zhruba 612 100 podílů za přibližně 10,7 milionu dolarů, přes ARKW a ARKF. Podle CoinDesku první nákup ARKB od 3. února a největší od roku 2024.
-
-Fondy prodávaly akcie Cloudflare za 21,7 milionu dolarů: 46 159 akcií přes ARKK, 8 070 přes ARKW a 3 754 přes ARKF. Decrypt dodává prodeje Palantiru za 7,2 milionu, CrowdStrike za 4,4 milionu a Rubriku za 3 miliony dolarů.
-
-![Budova Newyorské burzy cenných papírů na Wall Street](img:nyse-flag "Newyorská burza cenných papírů. Velké fondy hlásí obchody na konci dne, obraz je tedy vidět se zpožděním.")
-
-## 📉 V který den to bylo
-
-Nákupy připadly na čtvrtek 3. prosince. Ten den akcie Coinbase uzavřely na 97,38 dolaru (minus 9,9 %) a akcie Circle na 45,61 dolaru (minus 9,5 %). Cloudflare naopak vzrostla o 13,2 % na 373,65 dolaru, a právě tu ARK prodávala.
-
-%%facts: −9,9 %|Coinbase 3. prosince; −9,5 %|Circle; +13,2 %|Cloudflare; 6,2 mld. USD|odliv ze spotových bitcoinových ETF v listopadu%%
-
-Následující den, 4. prosince, spadl bitcoin pod 50 000 dolarů. Co následovalo, popisujeme v textu [bitcoin pod 42 000: likvidace 4. prosince](article:btc-42k-crash), cenu o den později najdete v [přehledu kurzu z 5. prosince](article:kurz-20261205) a dnešní kurz na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
-
-Pozadí podle Decryptu: americké spotové bitcoinové ETF měly v listopadu rekordní odliv 6,2 miliardy dolarů a ve čtvrtek z nich odteklo dalších zhruba 716 milionů. ARKB je v tomto obrazu příliv, ne odliv.
-
-## Co se dělo kolem
-
-Podle CoinDesku bitcoin klesl na 51 000 dolarů, nejníže za více než dva roky. Spouštěčem byla výzva americké Národní bezpečnostní agentury k rychlejšímu přechodu na postkvantové šifrování, která zesílila obavy, že kryptografii chránící digitální aktiva hrozí nebezpečí dříve. Jak souvisejí kvantové počítače s bitcoinem, vysvětluje [první část rozboru o kvantovém šumu](article:quantum-noise-p1).
-
-The Block s odkazem na Glassnode píše, že bitcoin se poprvé od března 2023 dotkl „realizované ceny“ kolem 51 000 dolarů. Je to ukazatel, který analytici počítají z dat na blockchainu jako průměrnou cenu, za kterou se mince naposledy přesunuly.
-
-Případ Cloudflare The Block spojuje s kritikou jejího šéfa: vyzýval k urychlenému přechodu na postkvantové standardy, zatímco Paul Walsh namítl, že hardware potřebný pro útok „neexistuje“.
-
-## Proč ARK nakupuje při poklesu a jak to číst
-
-The Block cituje vysvětlení samotné ARK: fondy pravidelně vyvažují portfolia, aby podíl jedné akcie nepřesáhl 10 % fondu. Přesně tak vypadá prodej zdražené Cloudflare a nákup zlevněných titulů: část peněz se přesunula z toho, co zdražilo, k tomu, co spadlo.
-
-Cathie Woodová na X napsala: „Cathartic and important moment for Bitcoin!“ (podle Decryptu). Je to její hodnocení, ne cílová cena.
-
-## ⚠️ Co to znamená pro drobného investora v Česku
-
-Na co pamatovat (základy shrnuje článek [co je bitcoin](article:beginner)):
-
-- **ARK neví, kde je dno.** Nákup 3. prosince neznamená obrat ceny: další den bitcoin klesl ještě níže.
-- **Fond a soukromá osoba hrají podle jiných pravidel.** Fond musí držet strukturu portfolia a může čekat roky, vy ty peníze můžete potřebovat za půl roku. Pokud zvažujete ETF místo vlastního držení mincí, podívejte se na [srovnání nákladů a daní](/cs/clanky/vlastni-drzeni-bitcoinu-vs-etf-etp-naklady-a-dane-v-cesku-2026/).
-- **Krypto akcie nesou dvojí riziko.** Ovlivňuje je cena bitcoinu i výsledky samotné firmy, proto za jediný den klesly zhruba o 10 %.
-- **Jediný nákup za den není signál.** Je to jeden údaj ve výkazu, ne předpověď. Pokud krypto kupujete, opírejte se o svůj horizont, o částku, kterou jste ochotni ztratit, a o daňové dopady v Česku, o kterých jsme psali v článku [daně z kryptoměn v Česku 2026](article:dane). Časový test i limit 100 000 Kč za vás spočítá [kalkulačka daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
-- **Volatilita nezmizela.** Ethereum ve stejný den zlevnilo zhruba o 11 % na 1 488 dolarů (The Block). Delší sérii poklesů jsme rozebírali v článku [bitcoin klesá osm týdnů v řadě podle Glassnode](article:btc-8weeks).
-
-Toto není investiční doporučení ani předpověď: shrnujeme zveřejněné obchody.
-
-## Zdroje
-
-- [Decrypt: ARK Cathie Woodové kupuje krypto akcie a bitcoinové ETF za 37 milionů dolarů (4. prosince 2026)](https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf)
-- [CoinDesk: ARK nakupuje při propadu, největší nákupy Coinbase a Circle za několik měsíců (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months)
-- [The Block: ARK prodává Cloudflare za 21,7 milionu a kupuje Coinbase a Circle po 13 milionech (4. prosince 2026)](https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140)
-- Titulní foto: Mike Peel, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange,_Wall_Street_1.jpg)
-- Foto v textu: Balon Greyjoy, CC0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Flag.jpg)
-
----
-
-## Kvantový počítač a bitcoin: odkud se vzal humbuk kolem „prolomení šifrování“ (Část 1)
-URL: https://cryptoczechia.com/cs/clanky/kvantovy-pocitac-a-bitcoin-humbuk-cast-1/ | Category: bezpecnost | Updated: 2026-12-06
-
-**Celý týden se ve skupinových chatech opakuje totéž: „bitcoin padá, umělá inteligence prolomila šifrování, je konec“. Nic veřejně prolomeno není: americké úřady 2. prosince výslovně napsaly, že nedávné objevy nepředstavují „bezprostřední a rozsáhlou hrozbu“ pro kryptografii, ale vyzvaly všechny, aby s přechodem na novou ochranu pospíšili.**
-
-> **Hlavní:** nic veřejně prolomeno není a americké úřady nevidí „bezprostřední a rozsáhlou hrozbu“, přesto chtějí rychlejší přechod na postkvantové šifry. Zhruba třetina všech bitcoinů leží na adresách s odhaleným veřejným klíčem a největší číslo, které Shorův algoritmus v laboratoři rozložil, je 21.
-
-Zní to rozporuplně a právě z toho ten rozruch pramení. Zpravodajská služba říká „okamžitě zrychlit“, tytéž úřady zároveň říkají „žádná panika“. Níže: co se stalo, koho se to týká a co je zatím jen zvěst.
-
-## 🚨 Co se stalo 1.–3. prosince
-
-Jako první přišlo varování NSA. Začátkem týdne, 1.–2. prosince, agentura vydala materiál „Immediate Actions to Push Toward Post-Quantum“. Vlastníkům a provozovatelům systémů národní bezpečnosti USA v něm doporučuje „okamžitě zrychlit“ přechod na postkvantovou kryptografii, tedy šifry, které neprolomí ani budoucí kvantový počítač.
-
-Dne 2. prosince následovalo společné prohlášení Úřadu národního kybernetického koordinátora, NSA a CISA. Klíčová věta: nedávné pokroky „nepředstavují bezprostřední a rozsáhlou hrozbu“ pro používanou kryptografii. Téhož dne vydalo devět firem (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI a Oracle) společné prohlášení: podporují doporučení americké vlády a vyzývají k urychlení migrace „co nejdříve“.
-
-Krátce předtím, 30. listopadu, zveřejnila Anthropic čtyři práce o kryptografii založené na mřížkách a jejich formální ověření v systému Lean 4: 132 hlavních tvrzení. Je to teoretický výsledek, kvantový algoritmus pro některé úlohy typu Module-LWE, na nichž stojí standardy ML-KEM a ML-DSA. Algoritmus je asymptotický a při reálných velikostech klíčů nefunguje. RSA se práce netýkají. Podrobnosti jsme rozebírali v článku [Anthropic a mřížky: co je dokázáno](article:mrizky).
-
-Dne 3. prosince se ozval NIST: práci Anthropic prostudoval, ke svým postkvantovým standardům má „stále důvěru“ a žádá rychlejší migraci, nejdřív u nejrizikovějších systémů. Chystá také přísnější harmonogram vyřazování zranitelného šifrování, datum ale neuvedl.
-
-## 🧠 Proč kolem toho takový rozruch
-
-Důvody jsou tři a sčítají se.
-
-První: umělá inteligence se naučila matematiku. Společné prohlášení úřadů uvádí, že špičkové modely už řeší úlohy, které dřív nikdo nevyřešil. Práce Anthropic navíc ověřil program, nejen lidé.
-
-Druhý: část zjištění není veřejná. NSA píše, že přední AI firmy „odpovědně zpřístupnily“ vládě své nedávné objevy, které se týkají „některých dnes používaných kryptografických systémů“. Které, úřady neřekly. Hodnocení „hrozba není bezprostřední“ vzniklo po konzultacích s firmami a technické detaily ven nepronikly. Když existuje uzavřené „něco“ a chybí podrobnosti, lidé si domyslí to nejhorší.
-
-Třetí: „sbírej teď, dešifruj později“ (harvest now, decrypt later). V tiskové zprávě NSA stojí, že protivníci už sbírají šifrované informace, aby je dešifrovali, až to bude možné. K takovému odposlechu kvantový počítač dnes nepotřebují. Zachycený provoz prostě leží a čeká. U státních tajemství, zdravotních údajů a dlouhých obchodních smluv je to skutečný problém, proto se spěchá.
-
-Bývalý ředitel NSA pro kybernetickou bezpečnost Rob Joyce to shrnul zhruba takto: lidé z úředních dokumentů čtou příliš mnoho a poslouchají dohady, jde o „strategickou výzvu k mobilizaci, nikoli taktickou nouzi“. Jeho rada: varování vyslechnout a vydat se směrem ke kvantové odolnosti, ale nerušit si kvůli tomu večery a víkendy.
-
-## Komu hrozí něco kromě bitcoinu
-
-Nejdřív oddělme dvě věci. První: dostatečně velký kvantový počítač, který pomocí Shorova algoritmu láme RSA, výměnu klíčů Diffie-Hellman a eliptické křivky. Dost velký takový stroj dnes neexistuje. Druhá: hypotetický nový matematický útok, klasický nebo nalezený umělou inteligencí. Zatím jde o zvěsti. Symetrické šifrování typu AES a hashe nejsou cílem Shorova algoritmu, takže věta „AES je mrtvý“ neplatí.
-
-**Ethereum a další mince.** Plán Vitalika Buterina (únor 2026) jmenuje čtyři části zranitelné vůči kvantovým útokům: podpisy BLS v konsenzu, závazky KZG, účty s ECDSA a systémy důkazů s nulovou znalostí. Řešení: podpisy založené na hashích v „Lean consensus“ a abstrakce účtů EIP-8141. „Lean Ethereum“ míří zhruba na rok 2029 a tým Ethereum Foundation tvrdí, že kvantový počítač schopný útoku není blízko. Ostatní mince na ECDSA nebo Ed25519 jsou principiálně vystaveny stejně.
-
-**HTTPS.** Výměna klíčů v prohlížečích už běží na hybridním schématu X25519MLKEM768: Chrome a Edge od verze 131, Firefox od 132, Safari 26. Podle Cloudflare z 3. prosince používá postkvantovou dohodu o klíčích 73 % připojení skutečných lidí a termín plného přechodu firma posunula z roku 2029 na 2027. Slabé místo jsou certifikáty: zatím jsou klasické, postkvantové se plánují na první čtvrtletí 2027.
-
-**Banky a karty.** Riziko je omezené. Podle bílé knihy Mastercard (2025) stojí ochrana čipových karet EMV na symetrické kryptografii. RSA se používá u části ověřování dat terminálu, ne k vytváření symetrických klíčů, takže „sbírej a dešifruj později“ se na EMV nevztahuje. Migrace EMV na jiné algoritmy se čeká kolem roku 2030. Europol od roku 2024 vede Quantum Safe Financial Forum.
-
-**Messengery.** Signal používá PQXDH (ML-KEM plus X25519) a od 2. října 2025 také „trojitou západku“ SPQR. V iMessage funguje postkvantový protokol PQ3 od února 2024 (iOS 17.4). Ověřování totožnosti je v obou zatím klasické.
-
-## ⚛️ A co bitcoin
-
-Podpisy bitcoinu stojí na eliptických křivkách, tedy přesně na tom, co teoreticky láme Shorův algoritmus. Rozhodující otázka zní, u kterých mincí je veřejný klíč už vidět celému světu. Klíč se odhalí ve chvíli, kdy z adresy utratíte, a ve starých formátech (P2PK) je vidět od začátku.
-
-Podle odhadů výzkumníků leží zhruba třetina všech bitcoinů na adresách s odhaleným veřejným klíčem. Project Eleven napočítal asi 6,9 milionu BTC (přibližně 33 %): 1,72 milionu v P2PK, 0,20 milionu v Taprootu a 4,99 milionu na opakovaně používaných adresách. Chaincode Labs v květnu 2025 uváděla 6,26 milionu (31,1 %), Glassnode 6,04 milionu (30,2 %). Čísla závisí na metodě počítání, proto je poctivější psát „zhruba třetina“. Asi 1,1 milionu ze starých mincí v P2PK se připisuje Satoshimu.
-
-Pro mě
-
----
-
-## Postkvantová kryptografie jednoduše: co se stalo se zámky internetu (Část 2)
-URL: https://cryptoczechia.com/cs/clanky/postkvantova-kryptografie-jednoduse-cast-2/ | Category: bezpecnost | Updated: 2026-12-06
-
-**Pokaždé, když otevřete banku nebo messenger, prohlížeč tiše zamkne spojení zámkem z matematiky, a začátkem prosince začaly americké úřady mluvit o tom, že je čas tyhle zámky vyměnit.** Zní to znepokojivě, ale internet se nezhroutil.
-
-> **Hlavní:** Žádný šifrovací algoritmus nebyl veřejně prolomen a americké úřady píšou, že nedávné pokroky nepředstavují bezprostřední a rozsáhlou hrozbu. Prohlížeče, Signal i iMessage už postkvantovou ochranu používají. Podpisy bitcoinu jsou zatím klasické, návrhy vývojářů mají přijít do konce ledna 2027.
-
-Rozbor vychází z videa studia Bl4ckSheepzStudio (Instagram @bl4cksheepzstudio). Převyprávěli jsme ho vlastními slovy a doplnili o detaily pro čtenáře z Česka.
-
-První část: [proč je kolem toho takový povyk a koho se to týká](article:quantum-noise-p1)
-
-## 🔐 Co se stalo na začátku týdne
-
-Ve dnech 1.–2. prosince americká Národní bezpečnostní agentura (NSA) vyzvala provozovatele nejcitlivějších státních systémů, aby „okamžitě urychlili“ přechod na šifrování nové generace. Dne 2. prosince vyšlo společné prohlášení devíti technologických firem: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI a Oracle. Podpořily doporučení úřadů a vyzvaly k přechodu „co nejdříve“.
-
-První myšlenka každého čtenáře: takže šifrování někdo prolomil. Ne. Veřejně nebyl ukázán jediný prolomený algoritmus ani jediný napadený systém. Změnilo se něco jiného, o tom níže. Nejdřív je potřeba pochopit, co vůbec chrání vaše konverzace a platby.
-
-![Kvantový počítač IBM Q System One](img:ibm-quantum "Kvantový počítač IBM Q System One. Foto: IBM Research, CC BY 2.0")
-
-## 🧮 Zámek z matematiky
-
-Šifrování stojí na úloze, která má snadné „tam“ a protivné „zpátky“. Vynásobit 61 krát 53 zvládnete z hlavy, vyjde 3233. A teď obráceně: která dvě čísla dají dohromady 3233? Tady už se musí zkoušet.
-
-Zkuste to sami, zabere to pár minut. Vezměte papír a rozložte 3233 na dva činitele. Pak větší číslo: 8633. Pokud jste to vzdali, odpověď je 89 × 97. Ověřit ji lze za vteřinu, ale hledat od nuly trvá dlouho.
-
-Teď si představte číslo ne o čtyřech cifrách, ale o více než šesti stech. Přesně taková čísla jsou ve skutečných zámcích: modul RSA-2048 má asi 617 číslic. Vynásobit dvě velká prvočísla je pro počítač hračka, ale z jejich součinu je zpět vyloupnout dnešní stroje v rozumném čase nedokážou. Na tom stojí banka, e-mail, messengery a téměř každý web s „https“.
-
-## Jeden klíč zamyká, druhý odemyká
-
-Teď k tomu, jak se zámek používá. Řekněme, že posíláte slovo „Hello“. Zařízení vezme veřejný klíč příjemce (v našem učebnicovém příkladu 3233), zprávu jím zamkne a do sítě odejde něco jako „x7#qP…“. Otevřít ji může jen držitel soukromého klíče, tedy ten, kdo zná rozklad 61 × 53.
-
-Veřejný klíč můžete vyvěsit na plakát: umí jen zamykat. Soukromý klíč zařízení majitele nikdy neopustí a na tom celá věc stojí. Schéma se jmenuje RSA a je mu přes čtyřicet let. Pro přesnost: ve skutečném RSA leží vedle obrovského čísla ještě jeden malý veřejný parametr, ale princip je přesně tenhle.
-
-## Dva kroky místo jednoho
-
-RSA a jeho příbuzní jsou pomalí, takže jimi nikdo nešifruje celou komunikaci. Spojení se staví ve dvou krocích.
-
-První krok: zařízení se domluví na společném tajném klíči. K tomu se používá RSA nebo eliptické křivky. Druhý krok: veškerá další výměna se šifruje rychlým algoritmem AES už tímto společným klíčem. Varování z posledních dnů se týkají prvního kroku. Samotný AES se považuje za odolný: kvantový Groverův algoritmus mu ubere jen polovinu bezpečnostní rezervy, takže AES-256 zůstává v pořádku.
-
-Eliptické křivky fungují podobně, jen místo násobení čísel se „skáče“ po bodech křivky. Vyjdete ze známého bodu, uděláte N skoků a skončíte jinde. N je soukromý klíč, cílový bod veřejný. Z cílového bodu zjistit N je mimořádně těžké.
-
-## Co to má společného s bitcoinem
-
-Bitcoin podepisuje převody právě na eliptické křivce, která se jmenuje secp256k1. Z toho plyne jemnost, o které se mluví zřídka. Bitcoinová adresa není samotný veřejný klíč, ale jeho otisk (hash). Dokud z adresy nic neutratíte, klíč zůstává za otiskem skrytý. V okamžiku první platby ho uvidí celá síť.
-
-Záleží tedy na tom, jak mince leží. Pokud na adrese, ze které se už platilo, zbyl zůstatek, nebo se adresa použila opakovaně, je veřejný klíč na očích. Podle odhadů výzkumníků tak vypadá zhruba třetina všech bitcoinů: Chaincode Labs uváděla 6,26 mil. BTC (31,1 %), Glassnode 6,04 mil. (30,2 %), Project Eleven asi 6,9 mil. (kolem 33 %). Metodiky se liší, čísla také, takže poctivě říkáme „zhruba třetina“. Co slibují vývojáři Bitcoin Core, jsme popsali v článku [Vývojáři bitcoinu slibují kvantovou ochranu](article:btc-pq-plan).
-
-## ⏳ Odkud ta hrozba vlastně je
-
-Nápad je dávno známý: dostatečně výkonný kvantový počítač by mohl spustit Shorův algoritmus (1994), rozkládat čísla na činitele a „rozmotávat“ eliptické křivky. Takový stroj dnes neexistuje. Největší číslo, které Shorův algoritmus v laboratoři poctivě rozložil, je 21. Žádný překlep: dvacet jedna.
-
-Přesto se s přípravou začalo předem. Kryptografové vymysleli zámky na jiné matematice, na kterou kvantový počítač nestačí. Americký institut NIST 13. srpna 2024 schválil první tři standardy: FIPS 203 (ML-KEM, výměna klíčů), FIPS 204 (ML-DSA, podpisy) a FIPS 205 (SLH-DSA, podpisy na bázi hashí). Takovým zámkům se říká postkvantové.
-
-Co je nového tento týden? Zaprvé, umělá inteligence se v matematice výrazně zlepšila: ve společném prohlášení úřadů stojí, že špičkové modely řeší úlohy, které dřív nešly. Zadruhé, začaly kolovat zvěsti, že jedna z AI laboratoří našla něco důležitého. Anthropic 30. listopadu zveřejnila teoretický výsledek o mřížkách, na kterých stojí nové standardy. Je asymptotický a při skutečných velikostech klíčů nemá praktický význam, podrobnosti jsou v rozboru [Kvantové algoritmy a bitcoin](article:mrizky).
-
-Zatřetí, úředníkům prý byla představena zjištění, která nejsou veřejná. Zvenčí to nikdo ověřit nemůže a které algoritmy se to týká, úřady nepojmenovaly.
-
-## Hodiny, ne zámek
-
-Pro obyčejného člověka je závěr tento: žádný zámek nebyl veřejně prolomen. Společné prohlášení amerických úřadů ze 2. prosince říká, že nedávné pokroky „nepředstavují bezprostřední a rozsáhlou hrozbu“ pro kryptografii. Znepokojuje kalendář: staré zámky mohou selhat dřív, než se plánovalo.
-
-Tady je dobré znát formuli „sbírej teď, dešifruj později“. Šifrovaný provoz lze nahrávat už dnes a ukládat na disk. Pokud za deset let vznikne stroj, který staré zámky otevře, záznamy se přečtou zpětně. U rozh
 
 ---
