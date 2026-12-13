@@ -75,7 +75,7 @@ The second half of December in Czechia always goes the same way: the accountants
 
 ## Story 1. Money: the 48,000 CZK DIP deduction, a 10-year lock-in and Bitcoin ETPs
 
-![Daniil Samsonov, analytics and crypto markets editor at CryptoCzechia](img:editorial-daniil-swiss "Daniil Samsonov, analytics and crypto markets editor.")
+![Daniil Samsonov, analytics and crypto markets editor at CryptoCzechia](img:iss3-en-t1 "Daniil Samsonov, analytics and crypto markets editor.")
 
 *Led by Daniil Samsonov, analytics and crypto markets editor.*
 
@@ -112,7 +112,7 @@ Example. Tomáš paid in 48,000 CZK for six years running and then urgently need
 
 ### Who offers a DIP
 
-The ČNB (Czech National Bank) keeps a public list of providers, and its composition changes, so open the current list on the ČNB website before signing a contract. According to the [Eligot review of 6 December 2026]
+The ČNB (Czech National Bank) keeps a public list of providers, and its composition changes, so open the current list on the ČNB website before signing a contract. According to the [Eligot review of 6 December 2026](https://www
 
 ---
 

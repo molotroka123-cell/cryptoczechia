@@ -73,7 +73,7 @@ URL: https://cryptoczechia.com/ru/stati/vypusk-2-dip-steyking-parkovka-praga-202
 
 ## Тема 1. Деньги: вычет 48 000 Kč по DIP, 10 лет блокировки и биткоин-ETP
 
-![Даниил Самсонов, редактор раздела о рынках CryptoCzechia](img:editorial-daniil-swiss "Даниил Самсонов, редактор раздела о рынках и деньгах.")
+![Даниил Самсонов, редактор раздела о рынках CryptoCzechia](img:iss3-ru-t1 "Даниил Самсонов, редактор раздела о рынках и деньгах.")
 
 *Ведёт Даниил Самсонов, редактор раздела о рынках.*
 
@@ -114,7 +114,8 @@ URL: https://cryptoczechia.com/ru/stati/vypusk-2-dip-steyking-parkovka-praga-202
 
 | Тип | Что обычно можно | Примеры |
 |---|---|---|
-| Фонды поставщика | Паевые фонды, выбор ограничен | Komerční banka, MONETA, UniCredit Ba
+| Фонды поставщика | Паевые фонды, выбор ограничен | Komerční banka, MONETA, UniCredit Bank, ČSOB |
+|
 
 ---
 

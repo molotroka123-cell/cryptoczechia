@@ -80,7 +80,7 @@ Druhá polovina prosince v Česku vypadá pokaždé stejně: účetní žádá p
 
 ## Téma 1. Peníze: odpočet 48 000 Kč u DIP, 10 let zámku a bitcoinové ETP
 
-![Daniil Samsonov, redaktor analytiky a kryptotrhů CryptoCzechia](img:editorial-daniil-swiss "Daniil Samsonov, redaktor analytiky a kryptotrhů.")
+![Daniil Samsonov, redaktor analytiky a kryptotrhů CryptoCzechia](img:iss3-cs-t1 "Daniil Samsonov, redaktor analytiky a kryptotrhů.")
 
 *Vede Daniil Samsonov, redaktor analytiky a kryptotrhů.*
 
@@ -123,7 +123,7 @@ Příklad. Tomáš vkládal šest let po sobě 48 000 Kč a pak naléhavě potř
 |---|---|---|
 | Fondy poskytovatele | Podílové fondy, omezený výběr | Komerční banka, MONETA, UniCredit Bank, ČSOB |
 | Akcie a ETF přímo | Cenné papíry vybíráte sami | Česká spořitelna, Fio banka, Raiffeisenbank, J&T Banka |
-| Hotová 
+| Hotová ETF portfoli
 
 ---
 
