@@ -2,7 +2,7 @@
 
 > Independent crypto news and guides for the Czech Republic, published in English (primary), Czech and Russian. Every article is fact-checked against official sources (ČNB, Czech Financial Administration, e-Sbírka, EUR-Lex, ESMA) and ends with a list of sources. Content is information only, not investment or tax advice.
 
-Latest update: 12 December 2026. Authored by the CryptoCzechia editorial team.
+Latest update: 13 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Original Research & Open Datasets (CC BY 4.0)
 - [Czech MiCA CASP Register Tracker (EN)](https://cryptoczechia.com/research/mica-register-tracker/): verified ČNB & EU-passported crypto service providers in Czechia
@@ -54,6 +54,7 @@ Latest update: 12 December 2026. Authored by the CryptoCzechia editorial team.
 - [How to Check if a Broker Is Regulated: CNB Register and Warnings](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/): How to check whether a broker or crypto firm is regulated in Czechia: CNB warnings, the JERRS and ESMA MiCA registers and what to do after a crypto scam.
 
 ## News (English)
+- [Week in Czechia: should Czechia cut crypto profit taxes and how AI is reshaping Czech jobs in 2026](https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/): Two big stories in one CryptoCzechia issue: should Czechia lower taxes on crypto profits (3-year test, 100,000 CZK proceeds threshold, 15%/23% rates, 40M CZK cap) and how AI is transforming the Czech labour market (ČSÚ & ČNB data).
 - [Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not](https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/): Reuters, citing one source, says Trump Media paid $25 million on a margin call for a $200 million bitcoin-backed loan. No filing confirms it yet.
 - [50 BTC from 2009 on the move: the "Satoshi" label is being called fake. What the blockchain shows](https://cryptoczechia.com/articles/50-btc-from-2009-on-the-move-is-it-satoshi-blockchain/): On 5 December 2026, 50 BTC mined in 2009 moved. Outlets say the "Satoshi" label on the address is fake after an Arkham hack. What the chain shows.
 - [Week in Czechia: bitcoin after the crash, inflation at 2.4% and the first fall in mortgage rates in 8 months](https://cryptoczechia.com/articles/week-in-czechia-12-december-2026-bitcoin-inflation-mortgages/): Three stories of the week from the CryptoCzechia desk: bitcoin's crash and rebound, November inflation of 2.4% and the ČNB meeting on 17 December, lower mortgage rates and new housing rules.
@@ -148,6 +149,7 @@ Latest update: 12 December 2026. Authored by the CryptoCzechia editorial team.
 - [ČNB registr a varování ČNB: jak ověřit firmu před investicí](https://cryptoczechia.com/cs/clanky/cnb-registr-varovani/): Kde najdete varování ČNB před firmami bez licence, jak ověřit firmu v registru JERRS a v registru ESMA a co dělat, když jste se stali obětí kryptopodvodu.
 
 ## Zprávy (čeština)
+- [Týden v Česku: mělo by Česko snížit daně z krypta a jak umělá inteligence mění práci v roce 2026](https://cryptoczechia.com/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/): Dvě hlavní témata vydání CryptoCzechia: debata o zdanění kryptoměnových zisků v Česku (3letý časový test, limit 100 000 Kč, sazby 15 % a 23 %, strop 40 mil. Kč) a dopad AI na český trh práce podle dat ČSÚ a ČNB.
 - [Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne](https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/): Podle jednoho zdroje Reuters poslala Trump Media 25 milionů dolarů na margin call u půjčky 200 milionů zajištěné bitcoinem. Podání u SEC to nepotvrzuje.
 - [50 BTC z roku 2009 v pohybu: štítek „Satoshi“ je označován za falešný. Co ukazuje blockchain](https://cryptoczechia.com/cs/clanky/50-btc-z-roku-2009-v-pohybu-satoshi-blockchain/): 5. prosince 2026 se pohnulo 50 BTC vytěžených v roce 2009. Štítek „Satoshi“ u adresy je podle médií falešný, Arkham prý mluví o hacku. Co je ověřeno.
 - [Týden v Česku: bitcoin po propadu, inflace 2,4 % a první pokles sazeb hypoték po osmi měsících](https://cryptoczechia.com/cs/clanky/tyden-v-cesku-12-prosince-2026-bitcoin-inflace-hypoteky/): Tři témata týdne od redakce CryptoCzechia: propad a odraz bitcoinu, listopadová inflace 2,4 % a zasedání ČNB 17. prosince, pokles sazeb hypoték a nová pravidla pro bydlení.
@@ -244,6 +246,7 @@ Latest update: 12 December 2026. Authored by the CryptoCzechia editorial team.
 - [Как проверить лицензию брокера в Чехии: реестр и предупреждения ЧНБ](https://cryptoczechia.com/ru/stati/preduprezhdeniya-cnb-proverit-licenziyu/): Где искать предупреждения ЧНБ о фирмах без лицензии, как проверить лицензию брокера в реестрах JERRS и ESMA и что делать, если вас обманули.
 
 ## Новости (русский)
+- [Неделя в Чехии: должна ли Чехия снизить налоги на криптоприбыль и как ИИ меняет работу в 2026 году](https://cryptoczechia.com/ru/stati/nedelya-v-chehii-13-dekabrya-2026-nalogi-na-kriptu-i-ii-rabota/): Две главные темы недели от редакции CryptoCzechia: дискуссия о налогах на криптовалюту в Чехии (3-летний тест, порог 100 000 Kč, ставки 15 % и 23 %, потолок 40 млн) и влияние ИИ на чешский рынок труда по данным ČSÚ и ČNB.
 - [Trump Media перевела 25 млн долларов на margin call по биткоин-займу на 200 млн: что известно и что нет](https://cryptoczechia.com/ru/stati/trump-media-margin-call-25-mln-bitkoin-zaim/): По данным одного источника Reuters, Trump Media перевела 25 млн долларов на margin call по займу в 200 млн под залог биткоина. В документах SEC этого нет.
 - [50 BTC из 2009 года пришли в движение: метку «Сатоши» называют ложной. Что видно в блокчейне](https://cryptoczechia.com/ru/stati/50-btc-2009-goda-v-dvizhenii-satoshi-blokchein/): 5 декабря 2026 сдвинулись 50 BTC, добытые в 2009 году. Метку «Сатоши» у адреса называют ложной: Arkham, по сообщениям, говорит о взломе. Что проверено.
 - [Неделя в Чехии: биткоин после обвала, инфляция 2,4 % и первое за 8 месяцев снижение ставок по ипотеке](https://cryptoczechia.com/ru/stati/nedelya-v-chehii-12-dekabrya-2026-bitkoin-inflyaciya-ipoteki/): Три темы недели от редакции CryptoCzechia: обвал и отскок биткоина, инфляция в ноябре 2,4 % и заседание ČNB 17 декабря, снижение ставок по ипотеке и новые правила для жилья.
