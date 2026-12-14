@@ -1,0 +1,7 @@
+(function(){if(!document.body.classList.contains("xmas"))return;if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){Array.prototype.forEach.call(document.querySelectorAll(".xm-ed-loop"),function(v){v.removeAttribute("autoplay");v.pause();});return;}
+var c=document.createElement("canvas"),x=c.getContext("2d");if(!x)return;c.className="xmas-snow";c.setAttribute("aria-hidden","true");document.body.appendChild(c);var W,H,D,F=[],N,run=true,last=0;function size(){D=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0);N=W<700?26:46;while(F.length<N)F.push(flake(true));F.length=N;}
+function flake(any){return{x:Math.random()*W,y:any?Math.random()*H:-8,r:1+Math.random()*2.6,v:14+Math.random()*26,s:Math.random()*6.28,w:.4+Math.random()*.8};}
+function col(){var t=document.documentElement.getAttribute("data-theme");return t==="dark"?"rgba(255,255,255,.75)":"rgba(120,150,190,.55)";}
+function tick(t){if(!run)return;var dt=Math.min((t-last)/1000||0,.05);last=t;x.clearRect(0,0,W,H);x.fillStyle=col();x.beginPath();for(var i=0;i<F.length;i++){var f=F[i];f.y+=f.v*dt;f.s+=f.w*dt;f.x+=Math.sin(f.s)*12*dt;if(f.y>H+6)F[i]=f=flake(false);x.moveTo(f.x+f.r,f.y);x.arc(f.x,f.y,f.r,0,6.283);}
+x.fill();requestAnimationFrame(tick);}
+addEventListener("resize",size);document.addEventListener("visibilitychange",function(){run=!document.hidden;if(run){last=performance.now();requestAnimationFrame(tick);}});size();requestAnimationFrame(tick);})();
