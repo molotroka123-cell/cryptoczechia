@@ -63,7 +63,7 @@ The biggest myth of the last two years was that neural networks in Czechia are j
 ---
 
 ## Special issue 3: a 48,000 CZK DIP deduction, tax on staking and parking in Prague
-URL: https://cryptoczechia.com/articles/issue-2-dip-staking-parking-prague-2026/ | Category: dane | Updated: 2026-12-13
+URL: https://cryptoczechia.com/articles/special-issue-3-dip-staking-parking-prague-2026/ | Category: dane | Updated: 2026-12-13
 
 The second half of December in Czechia always goes the same way: the accountants ask for certificates, colleagues work out whose tax will come back in January, and somebody in the chat writes that «we should have put 48 thousand into a DIP back in November». This issue has three stories, each with its own editor.
 
