@@ -214,6 +214,67 @@ The data show no direct link. P2PK outputs store the public key right on the blo
 
 ---
 
+## Special issue 4: who holds your bitcoin after MiCA, and what 165,000 Prague flats really mean
+URL: https://cryptoczechia.com/articles/issue-3-crypto-custody-165000-flats-2026/ | Category: trhy | Updated: 2026-12-14
+
+Monday, 14 December. This issue has three stories, and one question runs through all of them: who is responsible for my money, and how do I check? Daniil Samsonov explains what the MiCA licence did and did not deliver. Kostiantyn Bunkovskyi gives a checklist for vetting a service. Roman Belkov looks at the record figure for Prague's housing market and at buying a flat with crypto income.
+
+> **Key takeaway:** By 1 July 2026 ČNB (the Czech National Bank) had issued 11 crypto-service authorisations, but a licence is not a compensation scheme: if a provider fails to return your coins, there is no safety net. Income from disposing of crypto-assets (other than EMTs, electronic money tokens) is exempt if the annual total does not exceed 100,000 CZK. According to an analysis by the developer Central Group, projects for 165,000 flats are being prepared in Prague, and about half of them are still in permitting procedures.
+
+%%facts: 11|authorisations issued by ČNB by 1 July 2026; 100,000 CZK|annual limit for exempt income from crypto-asset disposals (excluding EMT); 165,000|flats in preparation in Prague; 186,700 CZK/m²|asking price of new-builds per Deloitte, Q3 2026%%
+
+## Story 1. Markets: who holds your coins after MiCA and what a crypto card costs
+
+![Daniil Samsonov, analytics and crypto markets editor at CryptoCzechia](img:iss4-en-t1 "Daniil Samsonov, analytics and crypto markets editor at CryptoCzechia.")
+
+*Led by Daniil Samsonov, analytics and crypto markets editor.*
+
+### What changed on 1 July
+
+You keep bitcoin on an exchange or in an app. If the service stops, will you get your coins out? Since 1 July 2026, checking a provider's status has been a mandatory first step: without a CASP (crypto-asset service provider) authorisation, a company may not offer these services.
+
+On 15 June ČNB [warned](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/) that the MiCA (Markets in Crypto-Assets Regulation) transitional period would end on 1 July. From that date, crypto services may be offered only by companies with a CASP authorisation from ČNB or from a regulator in another EU country. Banks, investment firms and other financial institutions may also do so if they have notified their supervisor. Providers without authorisation must wind down, warn their clients in advance and transfer client assets. ČNB advises clients to check which legal entity they are actually dealing with.
+
+On 1 July ČNB [announced](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/) 11 authorisations. By that date it had assessed 251 applications and notifications. The figure of 11 covers Czech authorisations only. Companies licensed in another EU country may also serve Czech clients, which is why the Czech list alone is not enough.
+
+On 19 October ČNB [added](https://www.cnb.cz/en/cnb-news/press-releases/MiCA-Three-months-after-the-transitional-period-for-crypto-asset-service-providers-ends-new-applications-are-up-but-the-risks-of-investing-in-crypto-assets-remain/) that five new CASP applications had arrived since 1 July, two of them resubmissions. The bank continues its supervision and acts against those operating without authorisation. As of that date, 11 CASPs were authorised in Czechia.
+
+| Date | Event | What it means for the client |
+|---|---|---|
+| 15 June 2026 | ČNB warned of the end of the transitional period | Providers without authorisation wind down; access restrictions and asset transfers are possible |
+| 1 July 2026 | End of the transitional period, 11 authorisations | Check the specific legal entity and the services it is authorised for, not the brand |
+| 19 October 2026 | 5 new applications, supervision continues | Check the provider's status on the day you transfer |
+
+### A licence is not insurance
+
+"Licensed" is easy to read as "your money is protected". The two are different things.
+
+**What MiCA requires of a custodian** ([Regulation 2023/1114](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114), Articles 70 and 75):
+
+- a written agreement with the client describing duties and liability;
+- a register of positions in each client's name;
+- client assets kept separate from the provider's own, with the provider's creditors unable to claim them;
+- the provider may not use your assets for its own purposes;
+- for loss of assets, or of access to them, caused by an incident for which the provider is responsible, the provider is liable up to the market value of the assets at the time of loss.
+
+Czech [Act No. 31/2025 Coll.](https://www.zakonyprolidi.cz/cs/2025-31) (§ 4) adds that assets handed to a provider cannot be seized for the provider's debts, and that in its bankruptcy the administrator must return them to the client.
+
+**What is missing.** According to [ESMA's warning](https://www.esma.europa.eu/sites/default/files/2024-12/ESMA35-1872330276-1971_Warning_on_crypto-assets.pdf), clients of crypto providers have no compensation scheme comparable to the one for investors: if a provider cannot return the coins, there is no "safety net". The [joint warning of the ESAs](https://www.esma.europa.eu/sites/default/files/2025-10/Joint_ESAs_revised_warning_on_crypto-assets.pdf) (the three European supervisory authorities) from 2025 says the same: MiCA protection is narrower than for traditional financial products, and you will not get compensation schemes. ČNB separately states that neither authorisation nor supervision removes investment risk.
+
+If a firm is not regulated in the EU at all, there may be no protection under European rules, and if there is any, it is weaker than the European one (ESAs). Two more caveats from the same documents. A company may be authorised for only some services, so look at exactly which services are permitted. And the app's brand may differ from the legal entity you sign the contract with.
+
+### Your own wallet or a service
+
+| Criterion | The service holds the keys | You hold the keys |
+|---|---|---|
+| Who controls access | The provider or its contractor | You |
+| If something goes wrong | The contract, a register of positions in your name, the provider's liability under MiCA | Losing your private keys means irreversible loss of access and ownership (ESAs) |
+| What to do | Ask who legally holds the assets and how they are segregated | Update your devices, use unique passwords, do not log in to accounts over open Wi-Fi (ESAs) |
+
+If a service has no li
+
+---
+
 ## Week in Czechia: bitcoin after the crash, inflation at 2.4% and the first fall in mortgage rates in 8 months
 URL: https://cryptoczechia.com/articles/week-in-czechia-12-december-2026-bitcoin-inflation-mortgages/ | Category: trhy | Updated: 2026-12-12
 
@@ -2005,72 +2066,5 @@ This is not investment advice or a forecast: we retell published trades.
 - [The Block: ARK sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle (4 December 2026)](https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140)
 - Cover photo: Mike Peel, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange,_Wall_Street_1.jpg)
 - Photo in text: Balon Greyjoy, CC0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Flag.jpg)
-
----
-
-## Post-quantum cryptography explained: what is happening to the locks of the internet (Part 2)
-URL: https://cryptoczechia.com/articles/post-quantum-cryptography-explained-part-2/ | Category: bezpecnost | Updated: 2026-12-06
-
-**Every time you open your bank or a messenger, your browser quietly locks the connection with a lock made of maths, and at the start of December US agencies began saying those locks need replacing.** It sounds alarming, but the internet has not broken.
-
-> **Key points:** No encryption algorithm has been publicly broken, and US agencies say recent advances are not an immediate, widespread threat. Browsers, Signal and iMessage already use post-quantum protection. Bitcoin signatures are still classical; developers promise proposals by the end of January 2027.
-
-This explainer is based on a video by Bl4ckSheepzStudio (Instagram @bl4cksheepzstudio). We retold it in our own words and added details for readers in Czechia.
-
-Part 1: [why everyone is so loud and who is at risk](article:quantum-noise-p1)
-
-## 🔐 What happened at the start of the week
-
-On 1–2 December the US National Security Agency told owners of the most sensitive government systems to "immediately accelerate" the move to next-generation encryption. On 2 December nine tech companies issued a joint statement: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle. They backed the government guidance and urged migration "as soon as possible".
-
-The obvious thought is that someone broke encryption. No broken algorithm and no compromised system has been shown in public. Start with what protects your chats and payments in the first place.
-
-![IBM Q System One quantum computer](img:ibm-quantum "IBM Q System One quantum computer. Photo: IBM Research, CC BY 2.0")
-
-## 🧮 A lock made of maths
-
-Encryption rests on a problem with an easy way forward and a miserable way back. Multiplying 61 by 53 can be done in your head: 3233. Now the other direction: which two numbers multiply to 3233? Here you have to start trying.
-
-Try it on paper: split 3233 into two factors. Then a bigger one: 8633. If you gave up, the answer is 89 × 97. Checking it takes a second, finding it from scratch takes a while.
-
-Now imagine a number with more than six hundred digits. That is what real locks use: an RSA-2048 modulus has about 617. Multiplying two huge primes is nothing for a computer, but going back from the product is beyond today's machines in any reasonable time. Banks, email, messengers and nearly every https site stand on that.
-
-## One key locks, another unlocks
-
-Say you send the word "Hello". Your device takes the recipient's public key (3233 in our textbook example), locks the message with it, and something like "x7#qP…" goes out onto the network. Only the owner of the private key can open it, meaning the one who knows the split 61 × 53.
-
-The public key can be printed on a poster: it can only lock. The private key never leaves its owner's device, and the whole scheme depends on that. It is called RSA and it is over forty years old.
-
-## Two steps, not one
-
-RSA and its relatives are slow, so nobody encrypts a whole conversation with them. A connection is built in two steps:
-
-Step one: the devices agree on a shared secret key, using RSA or elliptic curves. Step two: everything after that is encrypted with the fast AES algorithm using that shared key. The warnings of recent days concern step one. AES itself is regarded as sturdy: the quantum Grover algorithm only halves its safety margin, so AES-256 remains a fine choice.
-
-Elliptic curves work similarly, except you "hop" between points on a curve: start from a known point, make N hops, land on another. N is the private key, the end point the public one, and recovering N is extremely hard.
-
-## What this has to do with bitcoin
-
-Bitcoin signs transfers on an elliptic curve called secp256k1. That leads to a subtlety people rarely mention. A bitcoin address is not the public key itself but a fingerprint (hash) of it. As long as you have not spent from an address, the key stays hidden behind the fingerprint. At the moment of the first spend, the whole network sees it.
-
-So how coins sit matters. If an address that has already paid still holds a balance, or an address was reused, the public key is out in the open. Researchers' estimates put roughly a third of all bitcoin in that state: Chaincode Labs gave 6.26 million BTC (31.1%), Glassnode 6.04 million (30.2%), Project Eleven about 6.9 million (around 33%). Methods differ, so "roughly a third" is the honest phrase. What Bitcoin Core developers promise to propose is covered in [Bitcoin developers promise quantum protection](article:btc-pq-plan).
-
-## ⏳ Where the threat comes from
-
-The idea has been known for a long time: a sufficiently powerful quantum computer could run Shor's algorithm (1994), split numbers into factors and "unwind" elliptic curves. No such machine exists today. The largest number Shor's algorithm has genuinely factored in a lab is 21.
-
-Preparation started early all the same. Cryptographers designed locks on different maths. On 13 August 2024 the US institute NIST approved the first three standards: FIPS 203 (ML-KEM, key exchange), FIPS 204 (ML-DSA, signatures) and FIPS 205 (SLH-DSA, hash-based signatures). Locks like these are called post-quantum.
-
-What is new this week? First, AI has become seriously good at maths: the agencies' joint statement says frontier models have solved problems that were previously open. Second, rumours spread that an AI lab found something important. On 30 November Anthropic published a theoretical result about lattices, the structures under the new standards. It is asymptotic and has no practical consequences at real key sizes; details are in [Quantum algorithms and bitcoin](article:mrizky).
-
-Third, officials were reportedly briefed on findings that are not public. Nobody outside can check that, and the agencies have not named the algorithms.
-
-## The clock, not the lock
-
-For an ordinary person the bottom line is this: no lock has been publicly broken. The joint statement of US agencies of 2 December says recent advances "do not present an immediate and widespread threat" to cryptography. What worries people is the calendar: old locks may fail sooner than planned.
-
-This is where "harvest now, decrypt later" comes in. Encrypted traffic can be recorded today and stored. If a machine that can open old locks appears in ten years, the recordings can be read after the fact. For state secrets, medical data and long-lived business secrets it is serious, which is why browsers moved key exchange to the new scheme first.
-
-Rob Joyce, former NSA director of cybersecurity, put it this way: "This is a strat
 
 ---

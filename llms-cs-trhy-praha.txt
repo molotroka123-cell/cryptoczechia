@@ -220,6 +220,73 @@ Dne 3. prosince podle [CoinDesku](https://www.coindesk.com/markets/2026/12/03/fo
 
 ---
 
+## Speciální vydání 4: u koho leží váš bitcoin po MiCA a co ve skutečnosti znamená 165 tisíc bytů v Praze
+URL: https://cryptoczechia.com/cs/clanky/vydani-3-uschova-bitcoinu-165-tisic-bytu-2026/ | Category: trhy | Updated: 2026-12-14
+
+Pondělí 14. prosince. V tomto vydání jsou tři témata a spojuje je jedna otázka: „Kdo odpovídá za moje peníze a jak si to ověřit?“ Daniil Samsonov vysvětluje, co licence MiCA přinesla a co ne. Kostiantyn Bunkovskyi nabízí kontrolní seznam pro ověření služby. Roman Belkov rozebírá rekordní číslo pražského trhu s bydlením a koupi bytu z příjmů z kryptoměn.
+
+> **Hlavní body:** K 1. červenci 2026 ČNB udělila 11 povolení ke kryptoslužbám, ale licence nenahrazuje kompenzační schéma: pokud poskytovatel mince nevrátí, žádná „záchranná síť“ neexistuje. Příjmy z převodu kryptoaktiv (kromě EMT) jsou osvobozeny, pokud jejich úhrn za rok nepřesáhne 100 000 Kč. Podle analýzy developera Central Group se v Praze připravují projekty na 165 000 bytů a zhruba polovina z nich je stále v povolovacích řízeních.
+
+%%facts: 11|povolení udělila ČNB k 1. červenci 2026; 100 000 Kč|roční limit osvobození příjmů z převodu kryptoaktiv (mimo EMT); 165 000|bytů v přípravě v Praze; 186 700 Kč/m²|nabídková cena novostaveb podle Deloitte, 3. čtvrtletí 2026%%
+
+## Téma 1. Trhy: u koho leží vaše mince po MiCA a kolik stojí krypto karta
+
+![Daniil Samsonov, redaktor analytiky a kryptotrhů CryptoCzechia](img:iss4-cs-t1 "Daniil Samsonov, redaktor analytiky a kryptotrhů CryptoCzechia.")
+
+*Vede Daniil Samsonov, redaktor analytiky a kryptotrhů.*
+
+### Co se změnilo 1. července
+
+Držíte bitcoin na burze nebo v aplikaci. Když služba skončí, dostanete své mince zpět? Od 1. července 2026 je ověření stavu poskytovatele nutným prvním krokem: bez povolení CASP takové služby poskytovat nelze.
+
+ČNB 15. června [upozornila](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/), že 1. července končí přechodné období podle MiCA. Od tohoto data smějí kryptoslužby poskytovat jen společnosti s povolením CASP od ČNB nebo od dohledového orgánu jiného státu EU. Mohou je poskytovat také banky, investiční společnosti a další finanční instituce, pokud o tom informovaly svůj dohledový orgán. Poskytovatelé bez povolení musí činnost ukončit, předem varovat klienty a převést klientská aktiva. Klientům ČNB radí ověřit si, s jakou konkrétní právnickou osobou jednají.
+
+ČNB 1. července [oznámila](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/) 11 udělených povolení. K tomuto datu posoudila 251 žádostí a oznámení. Číslo 11 se týká jen českých povolení. Společnosti s licencí jiného státu EU smějí obsluhovat české klienty také, proto samotný český seznam nestačí.
+
+ČNB 19. října [doplnila](https://www.cnb.cz/en/cnb-news/press-releases/MiCA-Three-months-after-the-transitional-period-for-crypto-asset-service-providers-ends-new-applications-are-up-but-the-risks-of-investing-in-crypto-assets-remain/): po 1. červenci přišlo pět nových žádostí o status CASP, dvě z nich opakované. Banka dál vykonává dohled a postupuje proti těm, kdo působí bez povolení. K tomuto datu bylo v Česku autorizováno 11 CASP.
+
+| Datum | Událost | Co to znamená pro klienta |
+|---|---|---|
+| 15. 6. 2026 | ČNB upozornila na konec přechodného období | Poskytovatelé bez povolení ukončují činnost, možná jsou omezení přístupu a přesun aktiv |
+| 1. 7. 2026 | Konec přechodného období, 11 povolení | Ověřovat je třeba konkrétní právnickou osobu a povolené služby, ne značku |
+| 19. 10. 2026 | 5 nových žádostí, dohled pokračuje | Stav poskytovatele je lepší ověřit v den převodu |
+
+### Licence není pojistka
+
+„Licencovaný“ se snadno přečte jako „peníze jsou chráněny“. Jsou to ale různé věci.
+
+**Co MiCA od správce vyžaduje** ([nařízení 2023/1114](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114), čl. 70 a 75):
+
+- písemnou smlouvu s klientem, která popisuje povinnosti a odpovědnost;
+- evidenci pozic vedenou na jméno každého klienta;
+- klientská aktiva oddělená od vlastních, věřitelé poskytovatele na ně nemají nárok;
+- poskytovatel vaše aktiva nepoužívá pro sebe;
+- za ztrátu aktiv nebo přístupu k nim v důsledku incidentu, za který odpovídá, poskytovatel ručí do výše tržní hodnoty v okamžiku ztráty.
+
+Český zákon [č. 31/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-31) (§ 4) dodává: aktiva svěřená poskytovateli nelze vymáhat na dluzích poskytovatele a při jeho úpadku je insolvenční správce povinen vydat je klientovi.
+
+**Co chybí.** Podle [varování ESMA](https://www.esma.europa.eu/sites/default/files/2024-12/ESMA35-1872330276-1971_Warning_on_crypto-assets.pdf) nemají klienti poskytovatelů kryptoslužeb kompenzační schéma podobné investorskému: pokud poskytovatel nemůže mince vrátit, „záchranná síť“ neexistuje. [Společné varování ESAs](https://www.esma.europa.eu/sites/default/files/2025-10/Joint_ESAs_revised_warning_on_crypto-assets.pdf) z roku 2025 říká totéž: ochrana podle MiCA je užší než u tradičních finančních produktů a kompenzační schémata nedostanete. ČNB zvlášť uvádí, že povolení ani dohled investiční riziko neodstraňují.
+
+Pokud firma v EU není regulovaná vůbec, nemusí existovat žádná ochrana podle evropských pravidel, a pokud existuje, je slabší než evropská (ESAs). Ještě dvě výhrady ze stejných dokumentů. Společnost může být autorizována jen na část služeb, proto se dívejte, které služby jsou povoleny. A značka aplikace se může lišit od právnické osoby, s níž uzavíráte smlouvu.
+
+### Vlastní peněženka, nebo služba
+
+| Kritérium | Služba drží klíče | Klíče máte vy |
+|---|---|---|
+| Kdo ovládá přístup | Poskytovatel nebo jeho subdodavatel | Vy |
+| Když se něco pokazí | Smlouva, evidence pozic na vaše jméno, odpovědnost poskytovatele podle MiCA | Ztráta soukromých klíčů znamená nenávratnou ztrátu přístupu i vlastnictví (ESAs) |
+| Co dělat | Zeptat se, kdo právně drží aktiva a jak jsou oddělena | Aktualizovat zařízení, používat jedinečná hesla, nepřihlašovat se k účtům přes veřejnou Wi-Fi (ESAs) |
+
+Pokud služba licenci nemá, ČNB radí zvážit přesun aktiv k licencovanému poskytovateli nebo do vlastní peněženky. Který model je pro vás lepší, závisí na částce a na tom, zda jste ochotni za klíče odpovídat sami. Univerzální odpověď neexistuje. Jak poskytovatele ověřit krok za krokem, najdete v tématu 2.
+
+Jak funguje vlastní správa klíčů: [studená, hardwarová a burzovní peněženka](/cs/clanky/krypto-penezenka/) a [seed fráze z 12 slov](/cs/clanky/seed-fraze-12-slov-jak-funguje/).
+
+### Krypto karta: co stojí za nákupem za 5 000 Kč
+
+Většina krypto karet používaných v Česku vede účet v eurech. Na českém terminálu proběhnou dvě konverze za sebou: kryptoaktivum se změní na eura,
+
+---
+
 ## Týden v Česku: bitcoin po propadu, inflace 2,4 % a první pokles sazeb hypoték po osmi měsících
 URL: https://cryptoczechia.com/cs/clanky/tyden-v-cesku-12-prosince-2026-bitcoin-inflace-hypoteky/ | Category: trhy | Updated: 2026-12-12
 
@@ -1924,121 +1991,5 @@ Podle § 2254 občanského zákoníku nesmí jistota (kauce) u nájmu bytu přes
 
 - [ČÚZK: Nahlížení do katastru nemovitostí (oficiální veřejný portál)](https://nahlizenidokn.cuzk.cz/)
 - [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
-
----
-
-## Pokuta v MHD Praha (PID) v roce 2026: kolik zaplatíte na místě, sleva do 15 dnů a jak funguje Lítačka
-URL: https://cryptoczechia.com/cs/clanky/pokuta-v-mhd-praha-pid-2026-vyse-sleva-15-dni-litacka/ | Category: praha | Updated: 2026-12-07
-
-**V pražské MHD (PID: metro, tramvaje, autobusy a přívozy) kontrolují revizoři Dopravního podniku hl. m. Prahy (DPP) jízdní doklady po celý den včetně nočních linek.** Znalost pravidel přirážky k jízdnému a aplikace PID Lítačka ušetří zbytečné náklady jak rezidentům, tak návštěvníkům Prahy.
-
-%%facts: 2 000 Kč|pokuta v Praze; 1 200 Kč|při platbě na místě; 1 500 Kč|při platbě do 15 dnů%%
-
-## Kolik činí pokuta za jízdu načerno v Praze?
-
-Podle přehledu PID platného k 1. 1. 2026 činí přirážka za jízdu bez platného jízdního dokladu na území Prahy (pásma P, 0, B) **2 000 Kč**. Při zaplacení na místě revizorovi je to **1 200 Kč**, při zaplacení do 15 kalendářních dnů od udělení postihu **1 500 Kč** ([PID: Pokuty](https://pid.cz/jizdne-a-tarif/pokuty/)). Ve vnějších pásmech a na úsecích do Prahy a z Prahy, kde kontroluje IDSK, jsou sazby 2 500 Kč, 1 500 Kč na místě a 2 000 Kč do 15 dnů. Závazný je text Tarifu PID a Smluvních přepravních podmínek.
-
-## Co dělat, když mám platnou Lítačku, ale neukázal jsem ji revizorovi?
-
-Pokud máte platný dlouhodobý kupón v systému **PID Lítačka** (na kartě nebo v mobilní aplikaci), ale v okamžiku kontroly jste ho nemohli předložit (např. vybitý telefon), nepanikařte. Revizor vystaví zápis o provedené přepravní kontrole a vy můžete do **15 kalendářních dnů** doložit platnost kupónu v doplatkové pokladně DPP. V takovém případě platíte pouze sníženou administrativní přirážku (řádově desítky korun podle aktuálního ceníku DPP). Cena ročního kupónu se ale může změnit: plán na rok 2027 shrnuje náš [checklist českých čísel na rok 2027](/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/).
-
-## Jak se vyhnout zbytečné pokutě v pražském metru a tramvajích?
-
-- **Jízdenku v aplikaci PID Lítačka aktivujte včas:** po nákupu v aplikaci běží krátká ochranná lhůta (obvykle 1–2 minuty), než začne jízdenka platit. Nevstupujte do přepravního prostoru metra dřív, než je jízdenka aktivní.
-- **Papírovou jízdenku vždy označte** ve žlutém označovači při vstupu do metra nebo ihned po nástupu do tramvaje/autobusu.
-- **Při kontrole chtějte vidět služební odznak revizora** a vždy si vyžádejte doklad o zaplacení pokuty (revizor je povinen se prokázat odznakem a služebním průkazem).
-
-Přehled aktuálních cen jízdenek a pásem najdete v našem průvodci [jízdenka na metro v Praze: ceny a jak koupit](/cs/clanky/jizdenka-na-metro-v-praze-ceny-jak-koupit/), a pokud řešíte další každodenní výdaje v Česku, podívejte se na [5 peněžních pastí v Česku 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
-
-*Tento článek má pouze informativní charakter. Aktuální výši přirážek a tarifů vždy ověřujte přímo v oficiálním ceníku DPP a PID.*
-
-Další praktické návody pro život ve městě najdete v rubrice [Praha](/cs/kategorie/praha/).
-
-## Časté otázky
-
-### Kolik stojí pokuta za jízdu načerno v pražské MHD (PID) v roce 2026?
-
-Základní přirážka k jízdnému činí 2 000 Kč, ale při zaplacení na místě klesá na 1 200 Kč a při zaplacení do 15 kalendářních dnů na 1 500 Kč (případně 50 Kč při dodatečném prokázání platného kuponu Lítačka).
-
-### Co dělat, když jsem měl platnou Lítačku, ale neukázal ji revizorovi?
-
-Do 15 dnů se dostavte do doplatkové pokladny DPP (Na Bojišti) s platným kuponem a dokladem — pokuta se sníží na administrativní poplatek 50 Kč.
-
-### Musí revizor v Praze prokázat svou totožnost?
-
-Ano, kontrolor DPP se musí při kontrole prokázat služebním odznakem a na vyžádání i služebním průkazem.
-
-## Zdroje
-
-- [Dopravní podnik hl. m. Prahy (DPP): Přepravní kontrola a pokuty](https://www.dpp.cz/jizdne/prepravni-kontrola)
-- [Pražská integrovaná doprava (PID): Tarif a smluvní přepravní podmínky](https://pid.cz/tarif/)
-- [PID Lítačka: oficiální portál a mobilní aplikace](https://www.pidlitacka.cz/)
-
----
-
-## Kdo drží bitcoiny Trump Media: co říkají dokumenty, co tvrdí Anchorage a co ukazuje blockchain
-URL: https://cryptoczechia.com/cs/clanky/trump-media-kdo-drzi-bitcoiny-kustod/ | Category: trhy | Updated: 2026-12-06
-
-**Dne 4. prosince 2026 Anchorage Digital sdělila CoinDesku, že pro Trump Media nikdy nedržela bitcoin, ačkoli ji společnost uvedla jako kustoda v oznámeních podaných u SEC.** Je to důležité, protože kustod rozhoduje o tom, čí mince leží na které adrese a kdo s nimi může nakládat (jak se úschova liší od vlastní peněženky, vysvětluje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/)). Část bitcoinů společnosti je nyní zastavena u půjček za 450 milionů dolarů, takže otázka, kde mince jsou a komu patří, přímo souvisí s tím, co se stane při poklesu ceny (viz [lekce o páce a likvidacích](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/)). Jde o firmu, nikoli o osobní peníze Donalda Trumpa.
-
-Souvislosti: [margin call u bitcoinové půjčky](article:trump-media-margin-call) a [první data trackerů o přesunu 575,5 BTC](article:trump-media-onchain-custody). Tady vše skládáme do jedné posloupnosti.
-
-## Co společnost napsala v roce 2025
-
-Zpráva z 27. května 2025 o navýšení kapitálu zhruba o 2,5 miliardy dolarů (příloha podání u SEC) uvádí: „Crypto.com a Anchorage Digital zajistí úschovu bitcoinové rezervy Trump Media.“ Podle CoinDesku zpráva z 30. května o uzavření obchodu tuto větu zopakovala slovo od slova a 18 měsíců nebyla opravena.
-
-## Co říká Anchorage
-
-Mluvčí Anchorage Digital, federálně licencované americké kryptobanky, řekl CoinDesku: „Zmínky o Anchorage Digital jako o kustodovi Trump Media jsou nepřesné.“ Dodal, že firma byla v oznámeních z května 2025 uvedena, ale „předpokládaný vztah nikdy nevznikl“. Trump Media na dotazy CoinDesku k úschově neodpověděla.
-
-## Co říkají dokumenty z roku 2026
-
-Obě smlouvy o půjčce jsou datovány 29. listopadu 2026: 250 milionů dolarů od součásti Coinbase a 200 milionů od pobočky Blockchain.com. Formulář 8-K ukazuje zásadní rozdíl:
-
-- u půjčky Coinbase společnost poskytla trvalé zástavní právo prvního pořadí k části bitcoinů, mince tedy zůstávají jejím majetkem pod zástavou;
-- u půjčky Blockchain.com byly bitcoiny převedeny na věřitele „outright title transfer“, tedy s plným převodem vlastnictví, a věřitel k nim podal předběžné prohlášení UCC-1.
-
-Samostatného kustoda 8-K nejmenuje: služby úschovy mohou poskytovat věřitelé nebo jejich spřízněné osoby. Podle CoinDesku smlouva jako kustoda uvádí Blockchain.com (Cayman) Limited na základě rámcové smlouvy o úschově z 13. května 2026 a věřitel smí zastavené bitcoiny prodat nebo půjčit dál bez souhlasu dlužníka. To je o rok později než zprávy, v nichž figurovala Anchorage.
-
-## Co ukazuje blockchain
-
-Podle CoinDesku šlo o dva listopadové převody zhruba 4 259 BTC z adres připisovaných Trump Media na jedinou adresu Crypto.com, na kterou společnost posílala i v květnu a srpnu. Blockchain ukazuje, kam mince dorazily, ale ne za jakých podmínek jsou na té adrese drženy.
-
-Později 4. prosince trackery (Lookonchain s odkazem na data Arkham) ohlásily přesun 575,5 BTC (asi 27,7 milionu dolarů). 150 BTC šlo na vkladovou adresu Binance a 425,5 BTC na neoznačenou adresu. Přiřazení adres společnosti je označení Arkham. Transakce ukazují trasu, ne důvod: může jít o prodej, zástavu i přesun mezi úložišti.
-
-Cenový kontext: podle CoinDesku bitcoin v pátek večer klesl pod 44 000 dolarů, kdežto při sjednání půjček stál kolem 60 000. Aktuální kurz najdete na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
-
-## Co je známo a co neví nikdo
-
-**Známo:**
-
-- zpráva z 27. května 2025 uváděla Crypto.com a Anchorage Digital jako kustody;
-- Anchorage to veřejně označila za nepřesné;
-- podle 8-K je část bitcoinů zastavena a u půjčky Blockchain.com byla převedena na věřitele;
-- bitcoiny společnosti se přesouvaly mezi adresami, které jí trackery připisují.
-
-**Nejasné:**
-
-- proč společnost uvedla Anchorage, když vztah neexistoval, a proč větu neopravila;
-- kdo právě teď drží nezastavenou část bitcoinů;
-- co znamenají převody ze 4. prosince: prodej, doplnění zástavy, nebo interní přesun;
-- zda byla po margin callu doplněna zástava: převod 25 milionů dolarů uvedl jen Reuters s odkazem na jediný zdroj a Blockchain.com odmítla komentář.
-
-## Co dál
-
-Prozatímní generální ředitel Kevin McGurn řekl, že společnost bude „aktivně hledat příležitosti přeměnit nezastavené bitcoiny na hotovost“ (CNBC, 3. prosince). Výroční zpráva, kterou CoinDesk očekává počátkem příštího roku, může kustody poprvé jmenovat přímo. Do té doby odpověď na otázku „kdo drží“ stojí na jednotlivých dokumentech a datech blockchainu.
-
-![Regály se servery v datovém centru](img:server-room-blue "Mince existují jako záznamy v blockchainu; kdo drží klíče k adresám společnosti, dokumenty neříkají.")
-
-Není to investiční doporučení ani předpověď.
-
-## Zdroje
-
-- [CoinDesk: Anchorage říká, že nikdy nebyla kustodem bitcoinu Trump Media (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)
-- [SEC EDGAR: zpráva Trump Media z 27. května 2025, příloha 99.1 k 8-K](https://www.sec.gov/Archives/edgar/data/1849635/000114036125020420/ef20049689_ex99-1.htm)
-- [SEC EDGAR: Trump Media & Technology Group, formulář 8-K o půjčkách](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
-- [CNBC: Coinbase a Blockchain.com půjčily Trump Media 450 milionů dolarů (3. prosince 2026)](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html)
-- [CoinDesk: Trump Media údajně dostala margin call u půjčky 200 milionů dolarů (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan)
-- [Lookonchain: Trump Media přesunula 575,5 BTC, 150 BTC na vkladovou adresu Binance](https://m.lookonchain.com/feeds/84718)
 
 ---
