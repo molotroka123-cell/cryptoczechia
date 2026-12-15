@@ -84,7 +84,7 @@ URL: https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-ce
 
 6. Chainalysis estimates the all-in crypto economy for July 2025 to June 2026 at USD 95.6 billion in Poland (−7.3 % year on year), USD 35.3 billion in Czechia (−0.7 %), USD 24.7 billion in Romania (−4.0 %), USD 15.5 billion in Bulgaria (+0.6 %) and USD 12.5 billion in Slovakia (−11.7 %). These are proprietary estimates based on web traffic and on-chain data. [R16]
 
-7. In the ECB's SPACE 2026 survey, published 25 November 2026, 13 % of respondents in Slovakia and 13 % in Bulgaria said they had crypto-assets. Slovakia's figure in SPACE 2024 was 11 %. In the OECD/INFE 2023 survey, 3.5 % of adults in Poland and 2.6 % in Romania held crypto-assets. For Czechia no primary survey was found. The ECB and OECD figures differ in year, question and mode and are not ranked against each other. [R18][R19]
+7. In the ECB's SPACE 2026 survey, published 25 November 2026, 13 % of respondents in Slovakia and 13 % in Bulgaria said they had crypto-assets. Slovakia's figure in SPACE 2024 was 11 %. In the OECD/INFE 2023 survey, 3.5 % of adults in Poland and 2.6 % in Romania held crypto-assets. For Czechia no primary survey was found in the sources searched. The ECB and OECD figures differ in year, question and mode and are not ranked against each other. [R18][R19]
 
 8. On 15 December 2026 Binance's public API listed no actively trading spot pair quoted in Polish zloty, Romanian leu or Czech koruna. All 12 such pairs (5 in PLN, 5 in RON, 2 in CZK) carried the status "BREAK". The last day with trades was 1 July 2026 for the four zloty pairs (BTC, ETH, USDT and USDC against PLN), 2 January 2026 for BTC/RON, 9 January 2026 for USDC/RON and 5 February 2026 for USDC/CZK. The USDT pairs in leu and koruna last traded on 31 March 2025. The API gives no reason for the halts, and this paper does not attribute them to any regulatory decision. The remaining pairs and their dates are in Appendix A. [R23]
 
@@ -104,7 +104,7 @@ The paper describes the reported figures without inferring causal relationships 
 
 The register contains home CASP records for the relevant country. It also contains records of providers from other states that list the country among their host states. Host lists are the providers' own notifications. [R1]
 
-ESMA's interim register of 10 December 2026 contains 12 home records for Czechia, 7 for Slovakia and 6 for Bulgaria. It contains none for Poland or Romania, which are the only EU member states with no home CASP record. [R1] Records of providers from other states that list the country among host states number 192 for Czechia, 186 for Slovakia, 197 for Poland, 191 for Romania a
+ESMA's interim register of 10 December 2026 contains 12 home records for Czechia, 7 for Slovakia and 6 for Bulgaria. It contains none for Poland or Romania, which are the only EU member states with no home CASP record. [R1] Records of providers from other states that list the country among host states number 192 for Czechia, 186 for Slovakia, 197 for P
 
 ---
 
@@ -1672,9 +1672,9 @@ The tax calculated in the return is due **on the last day of the filing period**
 ---
 
 ## Czechia vs Slovakia vs Poland: Crypto Taxes & MiCA Licensing Compared (2026–2027)
-URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/ | Category: dane | Updated: 2026-12-13
+URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/ | Category: dane | Updated: 2026-12-15
 
-**Direct answer:** Among Central Europe's three core EU markets in 2026–2027, **Czechia** is the most favorable jurisdiction for long-term individual crypto holders (**0% tax after 3 years** up to 40M CZK/year, plus **0% up to 100,000 CZK** annual proceeds under Act No. 32/2025 Sb.), **Poland** offers simplicity with a **flat 19% PIT-38** and no health insurance surcharge (zero holding exemption), while **Slovakia** carries the highest effective burden (**19%–25% income tax plus 14%–15% health contributions** with no time-test exemption). Under **EU MiCA**, all three states rely on national CASP licensing (ČNB, NBS, KNF) plus cross-border EU passporting.
+**Direct answer:** Among Central Europe's three core EU markets in 2026–2027, **Czechia** is the most favorable jurisdiction for long-term individual crypto holders (**0% tax after 3 years** up to 40M CZK/year, plus **0% up to 100,000 CZK** annual proceeds under Act No. 32/2025 Sb.), **Poland** offers simplicity with a **flat 19% PIT-38** and no health insurance surcharge (zero holding exemption), while **Slovakia** taxes crypto gains on its general **19% / 25% / 30% / 35%** scale plus **16% health contributions** in 2026–2027, with no time-test exemption. Under **EU MiCA**, all three states rely on national CASP licensing (ČNB, NBS, KNF) plus cross-border EU passporting.
 
 > **New in CryptoCzechia Magazine:** Read [Week in Czechia — Issue 02 (Should Czechia Cut Crypto Taxes? & AI Jobs)](/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/) and verify any licensed provider in our [Live Czech MiCA CASP Register & Open CSV](/licensed-crypto-providers/).
 
@@ -1684,7 +1684,7 @@ URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-
 |---|---|---|---|
 | **Long-term holding exemption** | **0% after >3 years** (capped at 40M CZK/yr gross proceeds) | **None** | **None** |
 | **Small-sales exemption** | **0% up to 100,000 CZK/yr** gross proceeds (excludes EMT stablecoins) | **None** (standard tax applies) | **None** (crypto-to-crypto swaps exempt until fiat/goods) |
-| **Standard personal rate** | **15% / 23%** (§ 10 ZDP) | **19% / 25%** + **14%–15% health levy** (33%–40% effective) | **19% flat** (PIT-38, no health levy) |
+| **Standard personal rate** | **15% / 23%** (§ 10 ZDP) | **19% / 25% / 30% / 35%** + **16% health levy** (2026–2027) | **19% flat** (PIT-38, no health levy) |
 | **Crypto-to-crypto swaps** | Taxable disposal | Taxable disposal | **Tax-neutral** (taxed only on fiat/goods/services exit) |
 | **MiCA regulator** | **ČNB** (Czech National Bank) | **NBS** (National Bank of Slovakia) | **KNF** (Polish Financial Supervision Authority) |
 | **MiCA CASP status (Dec 2026)** | **12 ČNB-licensed Czech CASPs** (11 by 1 July 2026 + Partners Banka on 29 July; 251 applications) | NBS authorization + EU passporting | KNF regime + EU passported CASPs |
@@ -1699,7 +1699,7 @@ Czechia's Act No. 32/2025 Sb. put crypto on a clear statutory footing alongside 
 
 ## 3. Slovakia: High retail tax burden vs NBS MiCA clarity
 
-Slovakia repealed its earlier proposed 7% reduced crypto tax before it took effect. In 2026, individual crypto gains remain subject to progressive income tax (**19% / 25%**) plus mandatory health insurance contributions, pushing total effective tax well above **33%**. On the regulatory side, the National Bank of Slovakia (**NBS**) processes CASP applications alongside EU passported firms — see our [Slovak MiCA CASP License & NBS Guide](/articles/crypto-licence-slovakia-mica-casp-nbs-register/).
+Slovakia repealed its earlier proposed 7% reduced crypto tax before it took effect. In 2026, individual crypto gains remain subject to the general income tax scale (**19% / 25% / 30% / 35%** from 2026) plus health insurance contributions of **16%** of that income for 2026 and 2027 (Act 580/2004, § 38ezk). On the regulatory side, the National Bank of Slovakia (**NBS**) processes CASP applications alongside EU passported firms — see our [Slovak MiCA CASP License & NBS Guide](/articles/crypto-licence-slovakia-mica-casp-nbs-register/).
 
 ## 4. Poland: Tax-neutral crypto-to-crypto swaps and 19% PIT-38
 

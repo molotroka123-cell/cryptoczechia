@@ -1865,9 +1865,9 @@ Se směrnicí DAC8 se navíc zvyšuje množství dat, které o transakcích maj�
 ---
 
 ## Daně z kryptoměn a MiCA 2026–2027: srovnání Česka, Slovenska a Polska
-URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko-2026/ | Category: dane | Updated: 2026-12-13
+URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko-2026/ | Category: dane | Updated: 2026-12-15
 
-**Přímá odpověď:** Ve střední Evropě má v letech 2026–2027 nejvýhodnější režim pro dlouhodobé držitele **Česko** (**0 % daň po 3 letech** do ročního limitu hrubých příjmů 40 mil. Kč + **0 % do 100 000 Kč** ročně podle zákona č. 32/2025 Sb.). **Polsko** uplatňuje rovnou sazbu **19 % (PIT-38)** bez časového testu, ale krypto-krypto směny nedaní. **Slovensko** má nejvyšší zátěž (**19 %–25 % daň z příjmu + 14 %–15 % zdravotní pojištění** bez časového testu).
+**Přímá odpověď:** Ve střední Evropě má v letech 2026–2027 nejvýhodnější režim pro dlouhodobé držitele **Česko** (**0 % daň po 3 letech** do ročního limitu hrubých příjmů 40 mil. Kč + **0 % do 100 000 Kč** ročně podle zákona č. 32/2025 Sb.). **Polsko** uplatňuje rovnou sazbu **19 % (PIT-38)** bez časového testu, ale krypto-krypto směny nedaní. **Slovensko** daní zisky z kryptoměn obecnou sazbou **19 % / 25 % / 30 % / 35 %** a zdravotním odvodem **16 %** v letech 2026–2027, bez časového testu.
 
 > **Nové vydání magazínu:** Přečtěte si [Týden v Česku — Vydání 02 (Mělo by Česko snížit daně z krypta? + AI a práce)](/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/) a ověřte poskytovatele v našem [Živém registru MiCA ČNB (CSV)](/cs/vyzkum/registr-mica/).
 
@@ -1877,7 +1877,7 @@ URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko
 |---|---|---|---|
 | **Časový test (osvobození)** | **0 % po >3 letech** (limit 40 mil. Kč/rok) | **Neexistuje** | **Neexistuje** |
 | **Hodnotový test** | **0 % do 100 000 Kč/rok** (bez EMT stablecoinů) | **Neexistuje** | **Neexistuje** |
-| **Standardní sazba FO** | **15 % / 23 %** (§ 10 ZDP) | **19 % / 25 % + 14 %–15 % ZP** (efektivně 33 %–40 %) | **19 % rovná** (PIT-38, bez ZP) |
+| **Standardní sazba FO** | **15 % / 23 %** (§ 10 ZDP) | **19 % / 25 % / 30 % / 35 % + ZP 16 %** (2026–2027) | **19 % rovná** (PIT-38, bez ZP) |
 | **Směna krypto za krypto** | Zdanitelná událost | Zdanitelná událost | **Daňově neutrální** (daní se až výstup do fiatu/zboží) |
 | **Dohled MiCA** | **ČNB** (12 schválených českých CASP z 251 žádostí — 11 k 1. 7. 2026 + Partners Banka 29. 7.) | **NBS** + EU passporting | **KNF** + EU passporting |
 | **Reportování DAC8** | **Aktivní od 2026** | **Aktivní od 2026** | **Aktivní od 2026** |
