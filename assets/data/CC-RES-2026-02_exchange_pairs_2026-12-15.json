@@ -1,0 +1,188 @@
+{
+ "binance_local_pairs": {
+  "fetched_utc": "2026-12-15T12:29Z",
+  "pairs": {
+   "BTCPLN": {
+    "status": "BREAK",
+    "first_day_in_window": "2023-10-06",
+    "last_day_with_trades": "2026-07-01",
+    "days_with_trades": 1000,
+    "last30_quote_volume": 35055987,
+    "last_candle": "2026-07-01"
+   },
+   "ETHPLN": {
+    "status": "BREAK",
+    "first_day_in_window": "2023-10-06",
+    "last_day_with_trades": "2026-07-01",
+    "days_with_trades": 1000,
+    "last30_quote_volume": 16621693,
+    "last_candle": "2026-07-01"
+   },
+   "BUSDPLN": {
+    "status": "BREAK",
+    "first_day_in_window": "2022-10-19",
+    "last_day_with_trades": "2023-11-17",
+    "days_with_trades": 395,
+    "last30_quote_volume": 8067464,
+    "last_candle": "2023-11-17"
+   },
+   "USDTPLN": {
+    "status": "BREAK",
+    "first_day_in_window": "2023-10-06",
+    "last_day_with_trades": "2026-07-01",
+    "days_with_trades": 1000,
+    "last30_quote_volume": 33920243,
+    "last_candle": "2026-07-01"
+   },
+   "USDCPLN": {
+    "status": "BREAK",
+    "first_day_in_window": "2025-01-10",
+    "last_day_with_trades": "2026-07-01",
+    "days_with_trades": 538,
+    "last30_quote_volume": 217261644,
+    "last_candle": "2026-07-01"
+   },
+   "BUSDRON": {
+    "status": "BREAK",
+    "first_day_in_window": "2022-12-12",
+    "last_day_with_trades": "2023-11-16",
+    "days_with_trades": 340,
+    "last30_quote_volume": 5808761,
+    "last_candle": "2023-11-17"
+   },
+   "BTCRON": {
+    "status": "BREAK",
+    "first_day_in_window": "2023-04-09",
+    "last_day_with_trades": "2026-01-02",
+    "days_with_trades": 1000,
+    "last30_quote_volume": 3119469,
+    "last_candle": "2026-01-02"
+   },
+   "EGLDRON": {
+    "status": "BREAK",
+    "first_day_in_window": "2023-04-21",
+    "last_day_with_trades": "2026-01-02",
+    "days_with_trades": 988,
+    "last30_quote_volume": 134337,
+    "last_candle": "2026-01-02"
+   },
+   "USDTRON": {
+    "status": "BREAK",
+    "first_day_in_window": "2023-04-21",
+    "last_day_with_trades": "2025-03-31",
+    "days_with_trades": 711,
+    "last30_quote_volume": 31597953,
+    "last_candle": "2025-03-31"
+   },
+   "USDCRON": {
+    "status": "BREAK",
+    "first_day_in_window": "2025-03-13",
+    "last_day_with_trades": "2026-01-09",
+    "days_with_trades": 303,
+    "last30_quote_volume": 25810396,
+    "last_candle": "2026-01-09"
+   },
+   "USDTCZK": {
+    "status": "BREAK",
+    "first_day_in_window": "2024-04-11",
+    "last_day_with_trades": "2025-03-31",
+    "days_with_trades": 355,
+    "last30_quote_volume": 102940381,
+    "last_candle": "2025-03-31"
+   },
+   "USDCCZK": {
+    "status": "BREAK",
+    "first_day_in_window": "2025-03-20",
+    "last_day_with_trades": "2026-02-05",
+    "days_with_trades": 323,
+    "last30_quote_volume": 32578768,
+    "last_candle": "2026-02-05"
+   }
+  }
+ },
+ "other_exchanges": {
+  "fetched_utc": "2026-12-15T12:32Z",
+  "kraken": {
+   "CZK": {
+    "pairs": 0,
+    "online": 0,
+    "sample": []
+   },
+   "PLN": {
+    "pairs": 0,
+    "online": 0,
+    "sample": []
+   },
+   "RON": {
+    "pairs": 0,
+    "online": 0,
+    "sample": []
+   }
+  },
+  "okx": {
+   "CZK": {
+    "pairs": 0,
+    "live": 0
+   },
+   "PLN": {
+    "pairs": 3,
+    "live": 3
+   },
+   "RON": {
+    "pairs": 0,
+    "live": 0
+   }
+  },
+  "bybit": {
+   "CZK": {
+    "pairs": 0,
+    "trading": 0,
+    "sample": []
+   },
+   "PLN": {
+    "pairs": 3,
+    "trading": 3,
+    "sample": [
+     "USDTPLN",
+     "ETHPLN",
+     "BTCPLN"
+    ]
+   },
+   "RON": {
+    "pairs": 0,
+    "trading": 0,
+    "sample": []
+   }
+  },
+  "coinbase": {
+   "CZK": {
+    "pairs": 0,
+    "online": 0
+   },
+   "PLN": {
+    "pairs": 0,
+    "online": 0
+   },
+   "RON": {
+    "pairs": 0,
+    "online": 0
+   }
+  },
+  "coinmate": {
+   "czk_pairs": 7,
+   "sample": [
+    "BTC_CZK",
+    "USDC_CZK",
+    "ETH_CZK",
+    "ADA_CZK",
+    "SOL_CZK",
+    "LTC_CZK"
+   ],
+   "btc_czk_last": 1037468,
+   "btc_czk_24h_volume_btc": 65.59345363
+  },
+  "binance": {
+   "eur_pairs_trading": 29
+  }
+ }
+}
