@@ -67,52 +67,6 @@ Největším mýtem posledních dvou let byla představa, že neuronové sítě 
 
 ---
 
-## Krypto v pěti zemích střední a východní Evropy v režimu MiCA: licence, daně a držba (CC-RES-2026-02)
-URL: https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/ | Category: vyzkum | Updated: 2026-12-15
-
-**Identifikátor:** `CC-RES-2026-02`, verze 1.0. Stav dat k 10.-15. prosinci 2026.  
-**Autor a vydavatel:** Roman Belkov, CryptoCzechia Research; TRENDEDGE s.r.o., Praha.  
-**Stav:** redakční pracovní dokument, neprošel externím recenzním řízením. Zdroje byly otevřeny a citovány 15. prosince 2026. Text vznikl s pomocí AI podle tabulky faktů sestavené kódem; ověřil jej panel modelů a tři vnější audity. Otevřené body jsou v oddíle 8.  
-**Otevřená data (CC BY 4.0):** [tabulka ukazatelů, CSV](/assets/data/CC-RES-2026-02_indicators.csv), [použitý soubor registru ESMA](/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv), [odpovědi API burz, JSON](/assets/data/CC-RES-2026-02_exchange_pairs_2026-12-15.json). Dokument není právním, daňovým ani investičním poradenstvím.
-
-## Klíčová zjištění
-
-1. V prozatímním registru MiCA vedeném orgánem ESMA, naposledy aktualizovaném 10. prosince 2026, má Česko 12 domácích záznamů CASP, Slovensko 7 a Bulharsko 6. Polsko a Rumunsko nemají žádný a jsou jedinými členskými státy EU bez domácího záznamu CASP. [R1]
-
-2. Ve stejném souboru dosahuje počet záznamů poskytovatelů z jiných států, kteří uvádějí zemi mezi svými hostitelskými státy, 192 pro Česko, 186 pro Slovensko, 197 pro Polsko, 191 pro Rumunsko a 184 pro Bulharsko. Jde o záznamy bez data ukončení a seznamy hostitelských států jsou vlastní oznámení poskytovatelů. [R1]
-
-3. Mezi prosincem 2025 a zářím 2026 se polský Sejm třikrát neúspěšně pokusil přehlasovat prezidentská veta zákona o trhu s kryptoaktivy (zákony z 7. listopadu 2025, 18. prosince 2025 a 15. května 2026; hlasování o přehlasování z 5. prosince 2025, 17. dubna 2026 a 4. září 2026). Podle KNF (23. června 2026) nebyl v Polsku žádný vnitrostátní orgán, včetně samotné KNF, určen jako příslušný pro činnosti, na které se vztahuje MiCA, s výjimkou vydavatelů tokenů elektronických peněz. [R4][R5]
-
-4. Zákonné sazby daně z příjmů ze zisků z kryptoaktiv v roce 2026 jsou následující. Česko uplatňuje 15 % / 23 % (obecná stupnice). Slovensko uplatňuje 19 %, 25 %, 30 % a 35 % (obecná stupnice) a zdravotní odvody ve výši 16 % ze stejného příjmu pro roky 2026 a 2027. Polsko uplatňuje rovnou sazbu 19 %. Rumunsko uplatňuje 16 % pro zisky dosažené od 1. ledna 2026 (předtím 10 %) a zdravotní příspěvek CASS ve výši 10 %, jakmile kombinovaný nesalarární příjem dosáhne v daném roce šesti hrubých minimálních mezd. Bulharsko uplatňuje rovnou sazbu 10 % po odečtení výdajů ve výši 10 %. [R9][R10][R11][R12][R14][R15]
-
-5. Směna kryptoaktiv za kryptoaktiva je na Slovensku zdanitelná ze zákona a v Bulharsku jako prodej nebo směna. V Česku ji daňová správa považuje za zdanitelnou (informace z 30. března 2022) a zákon neobsahuje žádné osvobození pro směny. V Polsku není podle zákona o PIT pozbytím. U Rumunska nebylo posouzení ověřeno. [R9][R12][R13][R14][R15]
-
-6. Chainalysis odhaduje celkovou kryptoekonomiku za období od července 2025 do června 2026 na 95,6 miliardy USD v Polsku (−7,3 % meziročně), 35,3 miliardy USD v Česku (−0,7 %), 24,7 miliardy USD v Rumunsku (−4,0 %), 15,5 miliardy USD v Bulharsku (+0,6 %) a 12,5 miliardy USD na Slovensku (−11,7 %). Jde o proprietární odhady založené na datech o webovém provozu a on-chain datech. [R16]
-
-7. V průzkumu ECB SPACE 2026, zveřejněném 25. listopadu 2026, uvedlo 13 % respondentů na Slovensku a 13 % v Bulharsku, že vlastní kryptoaktiva. Údaj za Slovensko činil v SPACE 2024 11 %. V průzkumu OECD/INFE 2023 vlastnilo kryptoaktiva 3,5 % dospělých v Polsku a 2,6 % v Rumunsku. Pro Česko nebyl nalezen žádný primární průzkum. Údaje ECB a OECD se liší rokem, otázkou a způsobem sběru a nejsou vzájemně srovnávány. [R18][R19]
-
-8. Dne 15. prosince 2026 veřejné API společnosti Binance neuvádělo žádný aktivně obchodovaný spotový pár kotovaný v polských zlotých, rumunských lei nebo českých korunách. Všech 12 takových párů (5 v PLN, 5 v RON, 2 v CZK) mělo status „BREAK“. Posledním dnem s obchody byl 1. červenec 2026 u čtyř zlotových párů (BTC, ETH, USDT a USDC vůči PLN), 2. leden 2026 u páru BTC/RON, 9. leden 2026 u páru USDC/RON a 5. únor 2026 u páru USDC/CZK. Páry USDT v lei a v korunách naposledy obchodovaly 31. března 2025. API neuvádí žádný důvod přerušení a tento dokument je nepřipisuje žádnému regulatornímu rozhodnutí. Zbývající páry a jejich data jsou v příloze A. [R23]
-
-## 1. Co tento dokument zahrnuje
-
-Tento dokument popisuje záznamy CASP podle MiCA, zdanění a vykazované vlastnictví kryptoaktiv v pěti zemích: Česku, Slovensku, Polsku, Rumunsku a Bulharsku. Uvádí, co veřejné záznamy pro každou zemi ukazují ohledně orgánů podle MiCA a záznamů CASP, daňových pravidel pro fyzické osoby a měřené aktivity a vlastnictví. Datum uzávěrky je 15. prosince 2026.
-
-Dokument čerpá ze čtyř kategorií zdrojů. Rejstříky a právní předpisy pocházejí od ESMA, vnitrostátních orgánů dohledu, zákonodárných sborů a vnitrostátních právních databází. [R1][R2][R3][R7][R9][R12] Odhady aktivity pocházejí od společnosti Chainalysis, která zveřejňuje vlastní údaje založené na webovém provozu a on-chain datech. [R16][R17] Údaje o vlastnictví pocházejí z průzkumu ECB SPACE 2026 a průzkumu OECD/INFE 2023. [R18][R19] Počty bitcoinových bankomatů pocházejí z OpenStreetMap, kde je mapují dobrovolníci. OpenStreetMap není registrem provozovaných bankomatů. [R20] Údaje o počtu obyvatel pocházejí z Eurostatu. [R22]
-
-Dokument neřadí daňové zatížení ani neoznačuje daňový režim žádné země za vyšší, nižší nebo výhodnější než v jiné zemi. Nevytváří vlastní odhady velikosti trhu. Každý údaj o aktivitě je připsán subjektu, který jej zveřejnil. Údaje z průzkumů ECB a OECD se liší rokem, otázkou a způsobem sběru a nejsou vzájemně srovnávány. [R18][R19]
-
-Dokument popisuje vykazované údaje, aniž by z nich vyvozoval příčinné vztahy nebo korelace.
-
-![Domácí záznamy CASP na milion obyvatel, prozatímní registr ESMA, 10. prosince 2026](img:cc-res-02-home-records "Domácí záznamy CASP na milion obyvatel, prozatímní registr ESMA, 10. prosince 2026. CryptoCzechia Research.")
-
-## 2. MiCA: jeden předpis, pět různých fází
-
-Registr obsahuje domácí záznam CASP pro příslušnou zemi. Obsahuje také záznamy poskytovatelů z jiných států, kteří danou zemi uvádějí mezi svými hostitelskými státy. Záznam o hostitelském státě je vlastním oznámením poskytovatele. [R1]
-
-Průběžný registr ESMA k 10. prosinci 2026 obsahuje 12 domácích záznamů pro Česko, 7 pro Slovensko a 6 pro Bulharsko. Neobsahuje žádné pro Polsko nebo Rumunsko, což jsou jediné členské státy EU bez jediného domácího záznamu CASP. [R1] Záznamů pos
-
----
-
 ## Speciální vydání 3: DIP s odpočtem 48 000 Kč, daň ze stakingu a parkování v Praze
 URL: https://cryptoczechia.com/cs/clanky/specialni-vydani-3-dip-staking-parkovani-praha-2026/ | Category: dane | Updated: 2026-12-14
 
