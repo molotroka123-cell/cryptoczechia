@@ -2,8 +2,8 @@
  "note": "Convenience copy, not an official register. Crypto-asset service providers authorised under MiCA that serve the Czech Republic.",
  "source": "CASP Tracker (casptracker.eu), based on the ESMA MiCA interim registers",
  "license": "CC BY 4.0, attribution to CASP Tracker required",
- "data_updated": "2026-12-03",
- "count": 202,
+ "data_updated": "2026-12-10",
+ "count": 203,
  "items": [
   {
    "name": "Invity Finance s.r.o.",
@@ -1558,7 +1558,7 @@
    "legal_name": "Zap (Strike) Europe Limited",
    "home_state": "MT",
    "authority": "Malta Financial Services Authority (MFSA)",
-   "lei": "984500457TABOA3BZ224",
+   "lei": "984500457TAB0A3BZ224",
    "authorised": "2026-06-25",
    "services": "custody, exchange for money, order execution, transfers"
   },
@@ -1687,6 +1687,15 @@
    "lei": "984500856AF4DF5FAT57",
    "authorised": "2026-06-04",
    "services": "custody, exchange for money, crypto-to-crypto, order execution"
+  },
+  {
+   "name": "Unlimit Crypto Ltd (ex Stable Defi Ltd)",
+   "legal_name": "Unlimit Crypto Ltd",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "894500FFZOA2AVGYOA88",
+   "authorised": "2026-06-29",
+   "services": "order execution, order transmission"
   },
   {
    "name": "Uphold",

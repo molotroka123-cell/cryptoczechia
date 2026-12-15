@@ -311,7 +311,7 @@ URL: https://cryptoczechia.com/cs/clanky/dohled-cnb-mica-q4-2026-248-zadosti-ai-
 
 Ve čtvrtém čtvrtletí roku 2026 vstoupil dohled České národní banky nad kryptoaktivy podle nařízení **MiCA (EU 2023/1114)** z přechodné fáze do ostrého vymáhání. Český **zákon č. 31/2025 Sb.** o digitalizaci finančního trhu (účinný od **15. února 2025**) ukončil vstup přes volnou živnost č. 81 a určil ČNB jediným orgánem dohledu. Od uzavření přechodného období **1. července 2026** je poskytování kryptoslužeb bez licence CASP nebo evropského pasu zakázáno.
 
-> **Hlavní:** Do 11. února 2026 přijala ČNB 248 žádostí o licenci CASP. Registr dnes ukazuje 12 domácích zápisů a 190 pasportovaných poskytovatelů z EU. Spisy třídí AI z ČNB Lab, o licenci ale vždy rozhodují lidé.
+> **Hlavní:** Do 11. února 2026 přijala ČNB 248 žádostí o licenci CASP. Registr k 10. prosinci 2026 ukazuje 12 domácích zápisů a 191 pasportovaných poskytovatelů z EU. Spisy třídí AI z ČNB Lab, o licenci ale vždy rozhodují lidé.
 
 ## 📊 Od 248 žádostí k trhu ve 4. čtvrtletí 2026
 
@@ -324,7 +324,7 @@ Do **11. února 2026** přijala ČNB celkem **248 žádostí o licenci CASP** (n
 | **Prvních 6 domácích licencí CASP** | únor 2026 (první 11. 2.) |
 | **Konec přechodného období** | 1. července 2026 |
 | **Domácí zápisy v ČR (snapshot 3. 12. 2026)** | 12 (11 licencovaných CASP + Partners Banka, a.s.) |
-| **Aktivní pasportovaní CASP z EU v ČR** | 190 (**202 aktivních celkem**; 2 ukončené: Decubate, Tradu) |
+| **Aktivní pasportovaní CASP z EU v ČR** | 191 (**203 aktivních celkem** k 10. prosinci 2026; 2 ukončené: Decubate, Tradu) |
 | **Nová podání po červenci (1. 7. – 19. 10. 2026)** | 5 žádostí CASP (2 opakované) · 4 bílé knihy hlavy II · 2 žádosti EMI |
 
 Aktuální stav každého poskytovatele ověříte v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/) a souhrn dopadů najdete v textu [co se změnilo po přechodném období MiCA](/cs/clanky/mica-konec-prechodneho-obdobi-11-licenci/).

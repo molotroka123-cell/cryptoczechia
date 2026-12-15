@@ -171,7 +171,7 @@ Stable Mint Ltd.,Stable Mint Ltd.,MT,Malta Financial Services Authority (MFSA),9
 Standard Chartered,Standard Chartered Luxembourg S.A.,LU,Commission de Surveillance du Secteur Financier (CSSF),213800HAR45C9K18O294,2026-06-25,listed,,2026-12-03,"custody, transfers"
 STOKR,STOKR S.A.,LU,Commission de Surveillance du Secteur Financier (CSSF),984500BA521C5EMR1D63,2026-06-22,listed,,2026-12-03,"custody, transfers"
 StoneX,StoneX Digital International Limited,IE,Central Bank of Ireland (CBI),98450043FB90T6REA408,2025-12-19,listed,,2026-12-03,"custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
-Strike,Zap (Strike) Europe Limited,MT,Malta Financial Services Authority (MFSA),984500457TABOA3BZ224,2026-06-25,listed,,2026-12-03,"custody, exchange for money, order execution, transfers"
+Strike,Zap (Strike) Europe Limited,MT,Malta Financial Services Authority (MFSA),984500457TAB0A3BZ224,2026-06-25,listed,,2026-12-03,"custody, exchange for money, order execution, transfers"
 SWISSBORG,BLOCKNODES SAS,FR,Autorité des Marchés Financiers (AMF),969500PZJWT3TD1SUI59,2026-03-05,listed,,2026-12-03,"custody, order execution, placing, advice, portfolio management, transfers"
 Swissquote,Swissquote Bank Europe SA,LU,Commission de Surveillance du Secteur Financier (CSSF),549300M2IHOB9P5WE714,2026-04-24,listed,,2026-12-03,"custody, order execution, transfers"
 Sygnum Europe,Sygnum Europe AG,LI,Finanzmarktaufsicht (FMA),506700NPCDRP5LN89R92,2026-06-26,listed,,2026-12-03,"custody, exchange for money, crypto-to-crypto, transfers"
@@ -186,6 +186,7 @@ Trading.com,Trading.com Markets EU Ltd,CY,Cyprus Securities and Exchange Commiss
 Transak,Transak GmbH,AT,Austrian Financial Market Authority (FMA),529900EEGMA1G5Y2DT85,2026-11-10,listed,,2026-12-03,exchange for money
 TRIA BRIDGE,TRIA BRIDGE LIMITED (ex Tokenomica Bridge Ltd),CY,Cyprus Securities and Exchange Commission (CySEC),9845007E2C96JA7B8653,2026-06-29,listed,,2026-12-03,"custody, exchange for money, crypto-to-crypto, order execution, order transmission, advice, portfolio management, transfers"
 Twino,AS TWINO Investments,LV,Latvijas Banka,984500856AF4DF5FAT57,2026-06-04,listed,,2026-12-03,"custody, exchange for money, crypto-to-crypto, order execution"
+Unlimit Crypto Ltd (ex Stable Defi Ltd),Unlimit Crypto Ltd,CY,Cyprus Securities and Exchange Commission (CySEC),894500FFZOA2AVGYOA88,2026-06-29,listed,,2026-12-03,"order execution, order transmission"
 Uphold,"Uphold Digital Assets Europe, Unipessoal Lda",PT,Banco de Portugal,254900QWGNL1STBZDC19,2026-11-11,listed,,2026-12-03,"custody, exchange for money, crypto-to-crypto, transfers"
 VAAC Technology B.V.| RGLTD |Cashify,VAAC Technology B.V.,NL,Netherlands Authority for the Financial Markets (AFM),724500YJVIN0Q94ZZG58,2026-02-12,listed,,2026-12-03,"custody, exchange for money, crypto-to-crypto, transfers"
 Validvent,Validvent Technology GmbH,AT,Austrian Financial Market Authority (FMA),9845002BEC2C588CC678,2026-04-15,listed,,2026-12-03,advice

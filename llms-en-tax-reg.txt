@@ -178,7 +178,7 @@ URL: https://cryptoczechia.com/articles/cnb-mica-enforcement-q4-2026-248-applica
 
 By the fourth quarter of 2026, Czech crypto supervision under **Regulation (EU) 2023/1114 (MiCA)** had moved from transitional licensing to active enforcement. Under Czech **Act No. 31/2025 Coll.** on Digitalisation of the Financial Market (effective **15 February 2025**), the old free trade licence No. 81 under Act No. 455/1991 Coll. was phased out, and the Czech National Bank (ČNB) became the sole competent supervisor. Since the transitional window closed on **1 July 2026**, operating without MiCA authorisation or an EU passport is unlawful.
 
-> **Key points:** ČNB received 248 CASP applications by 11 February 2026. The Czech register now shows 12 domestic entries next to 190 EU-passported providers. AI tools from ČNB Lab screen the files, but people make every licensing decision.
+> **Key points:** ČNB received 248 CASP applications by 11 February 2026. The Czech register showed 12 domestic entries next to 191 EU-passported providers on 10 December 2026. AI tools from ČNB Lab screen the files, but people make every licensing decision.
 
 ## 📊 From 248 filings to the Q4 2026 market
 
@@ -191,7 +191,7 @@ By **11 February 2026**, ČNB had received **248 CASP applications**, with the b
 | **First 6 Czech CASP licences issued** | February 2026 (first on 11 Feb) |
 | **Transitional period cutoff** | 1 July 2026 |
 | **Domestic CZ entries (CASP Snapshot 3 Dec 2026)** | 12 (11 CASP-licensed firms + Partners Banka, a.s.) |
-| **Active EU-passported CASPs serving CZ** | 190 (**202 active total**; 2 ended: Decubate, Tradu) |
+| **Active EU-passported CASPs serving CZ** | 191 (**203 active total** as of 10 December 2026; 2 ended: Decubate, Tradu) |
 | **Post-July 2026 filings (1 Jul – 19 Oct 2026)** | 5 new CASP filings (2 repeats) · 4 Title II white papers · 2 EMI/EMT filings |
 
 To check whether a platform holds a valid authorisation today, see our open [MiCA licensed providers register](/licensed-crypto-providers/) and our walkthrough on [what changed after the MiCA transition](/articles/mica-transition-over-11-licences/).
