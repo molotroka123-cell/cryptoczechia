@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Crypto Tax, MiCA Regulation & Research
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-15. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-16. Index: https://cryptoczechia.com/llms.txt
 
 ## Week in Czechia: should Czechia cut crypto profit taxes and how AI is reshaping Czech jobs in 2026
 URL: https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/ | Category: dane | Updated: 2026-12-13
@@ -59,6 +59,39 @@ On **1 January 2026**, Czechia abolished the 40 million CZK exemption cap for sh
 The biggest myth of the last two years was that neural networks in Czechia are just a toy for IT people. Official data from the **Czech Statistical Office (ČSÚ)** shows a sharp turn within a single year:
 
 | AI adoption indica
+
+---
+
+## Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership (CC-RES-2026-02)
+URL: https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/ | Category: vyzkum | Updated: 2026-12-16
+
+%%figures: 0|home CASP records in Poland and Romania, the only EU member states with none. ESMA interim register, CSV file of 10 December 2026; 12|Czechia; 7|Slovakia; 6|Bulgaria; 0|Poland; 0|Romania%%
+
+%%meta: Publication|CC-RES-2026-02, version 1.0. Data cut-off 10-15 December 2026 || Author and publisher|Roman Belkov, CryptoCzechia Research; TRENDEDGE s.r.o., Prague || Review status|Editorial working paper, not externally peer-reviewed. Sources were opened and quoted on 15 December 2026. The text was drafted with AI assistance from a facts sheet built by code; a panel of models and three outside audits checked it. Open points are listed in section 8 || Open data, CC BY 4.0|[indicator table, CSV](/assets/data/CC-RES-2026-02_indicators.csv); [ESMA register file used](/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv); [exchange API answers, JSON](/assets/data/CC-RES-2026-02_exchange_pairs_2026-12-15.json); [counting script, Python](/assets/data/CC-RES-2026-02_count_casps.py) || Not advice|This paper is not legal, tax or investment advice%%
+
+%%cite: How to cite|Belkov, R. (2026). Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership. CryptoCzechia Research, CC-RES-2026-02, version 1.0, 15 December 2026. https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/|Copy citation|Copied%%
+
+## Key findings
+1. In ESMA's interim MiCA register (CSV file of 10 December 2026), Czechia has 12 home CASP records, Slovakia 7 and Bulgaria 6. Poland and Romania have none and are the only EU member states with no home CASP record. [R1]
+2. In the same file, records of providers from other states that list the country among their host states number 192 for Czechia, 186 for Slovakia, 197 for Poland, 191 for Romania and 184 for Bulgaria. These are records without an end date, and host lists are the providers' own notifications. [R1]
+3. Between December 2025 and September 2026 the Polish Sejm failed three times to override presidential vetoes of an Act on the crypto-assets market (passed by the Sejm on 26 September 2025, 18 December 2025 and 15 May 2026; vetoed on 1 December 2025, 12 February 2026 and 11 June 2026; override votes failed on 5 December 2025, 17 April 2026 and 4 September 2026). According to the KNF (23 June 2026), no national authority in Poland, including the KNF itself, has been designated as competent for activities covered by MiCA, except for issuers of e-money tokens. [R4][R5]
+4. The statutory tax treatment of crypto gains in 2026 is as follows. Czechia applies 15 % / 23 % (general scale). Slovakia applies 19 %, 25 %, 30 % and 35 % (general scale), and health insurance contributions of 16 % of the tax base from that income for 2026 and 2027. Poland applies a 19 % flat rate. Romania applies 16 % for gains obtained from 1 January 2026 (10 % before), and a 10 % CASS health contribution, charged on a fixed base of 6, 12 or 24 minimum wages, once combined non-salary income reaches six gross minimum wages in the year. Bulgaria applies a 10 % flat rate after a 10 % expense deduction. [R9][R10][R11][R12][R14][R15]
+5. A crypto-to-crypto exchange is taxable in Slovakia by statute and in Bulgaria as a sale or exchange. In Czechia the tax administration's information of 30 March 2022, which predates the 2025 amendment, treats it as taxable, and the statute contains no exemption for exchanges. In Poland it is not a disposal under the PIT Act. For Romania the treatment was not verified. [R9][R12][R13][R14][R15]
+6. Chainalysis estimates the all-in crypto economy for July 2025 to June 2026 at USD 95.6 billion in Poland (−7.3 % year on year), USD 35.3 billion in Czechia (−0.7 %), USD 24.7 billion in Romania (−4.0 %), USD 15.5 billion in Bulgaria (+0.6 %) and USD 12.5 billion in Slovakia (−11.7 %). These are proprietary estimates based on web traffic and on-chain data. [R16]
+7. In the ECB's SPACE 2026 survey, published 25 November 2026, 13 % of respondents in Slovakia and 13 % in Bulgaria said they had crypto-assets. Slovakia's figure in SPACE 2024 was 11 %. In the OECD/INFE 2023 survey, 3.5 % of adults in Poland and 2.6 % in Romania held crypto-assets. For Czechia no primary survey of crypto ownership was found in the sources searched. The ECB and OECD figures differ in year, question and mode and are not ranked against each other. [R18][R19]
+8. On 15 December 2026 Binance's public API listed no actively trading spot pair quoted in Polish zloty, Romanian leu or Czech koruna. All 12 such pairs (5 in PLN, 5 in RON, 2 in CZK) carried the status "BREAK". The last day with trades was 1 July 2026 for the four zloty pairs (BTC, ETH, USDT and USDC against PLN), 2 January 2026 for BTC/RON, 9 January 2026 for USDC/RON and 5 February 2026 for USDC/CZK. The USDT pairs in leu and koruna last traded on 31 March 2025. The API gives no reason for the halts, and this paper does not attribute them to any regulatory decision. The remaining pairs and their dates are in Appendix A. [R23]
+
+## 1. What this paper covers
+
+This paper describes MiCA CASP records, taxation and reported crypto-asset ownership in five countries: Czechia, Slovakia, Poland, Romania and Bulgaria. It sets out what the public record shows for each country on MiCA authorities and CASP records, tax rules for individuals, and measured activity and ownership. The cut-off date is 15 December 2026.
+
+The paper draws on four source categories. Registers and statutes come from ESMA, national supervisors, legislatures and national legal databases. [R1][R2][R3][R7][R9][R12] Activity estimates come from Chainalysis, which publishes proprietary figures based on web traffic and on-chain data. [R16][R17] Ownership figures come from the ECB SPACE 2026 survey and the OECD/INFE 2023 survey. [R18][R19] Counts of bitcoin ATMs come from OpenStreetMap, where they are mapped by volunteers. OpenStreetMap is not a register of operating machines. [R20] Population figures come from Eurostat. [R22]
+
+The paper does not rank tax burdens or call any country's tax regime higher, lower or more favourable than another. It does not produce market-size estimates of its own. Every activity figure is attributed to the body that published it. The ECB and OECD survey figures differ in year, question and mode and are not compared with each other. [R18][R19]
+
+The paper describes the reported figures without inferring causal relationships or correlations.
+
+**Why these five countries
 
 ---
 
