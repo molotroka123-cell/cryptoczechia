@@ -615,6 +615,13 @@ For someone who lives in one country and banks in the other, the practical rule 
 
 The NBS's July 2026 survey found that 88.5% of Slovaks had heard of crypto-assets and 13.4% had practical experience with them, most investing up to EUR 250. The central bank's message was that MiCA raised standards for providers but did not remove investment risk, volatility or fraudulent offers. A licence means the firm had to show transparent ownership, competent management, sufficient capital, IT security and anti-money-laundering procedures. It says nothing about whether the price of the coin you buy will rise or fall.
 
+<!-- cc-res-02-link -->
+## Data from our five-country study
+
+ESMA's interim MiCA register (CSV file of 10 December 2026) has 7 home records for Slovakia, 12 for Czechia, 6 for Bulgaria and none for Poland or Romania.
+
+[Read the study CC-RES-2026-02 with open data](/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
+
 ## Frequently asked questions
 
 ### Do you need a MiCA licence to offer crypto services in Slovakia?
@@ -2014,6 +2021,13 @@ Whether you are aiming for an exemption or expect to pay tax, you will need to b
 
 Records will become even more important with the arrival of the European **DAC8** directive (Council Directive (EU) 2023/2226). It requires crypto-asset service providers to collect data on their clients and their transactions and report it to tax authorities, after which member states exchange it automatically. According to information from January 2026, the Financial Administration expected the obligations to apply from 1 January 2026, but the Czech implementing law had not yet been passed at that time. Data from regulated exchanges will thus become increasingly available to tax offices. Where the income goes in the return is covered in our guide on [how to report crypto in a Czech tax return](/articles/how-to-report-crypto-czech-tax-return/), and terms such as EMT or DAC8 are explained in the [crypto glossary](/glossary/).
 
+<!-- cc-res-02-link -->
+## Data from our five-country study
+
+How the Czech rules sit next to Slovakia, Poland, Romania and Bulgaria: rates, health levies, exemptions, crypto-to-crypto swaps and loss rules in one table, each cell with its statute. In Czechia, crypto income under Section 10 is not part of the public health insurance base.
+
+[Read the study CC-RES-2026-02 with open data](/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
+
 ## Frequently asked questions
 
 ### Do I pay tax on crypto sales of up to CZK 100,000 a year?
@@ -3070,6 +3084,13 @@ Poland offers no holding-period exemption, meaning even a 5-year Bitcoin positio
 
 All three Visegrád jurisdictions are bound by **EU Directive DAC8**, requiring MiCA-licensed exchanges serving Czech, Slovak, and Polish residents to automatically collect and exchange annual transaction reports with local tax authorities (`Finanční správa`, `Finančná správa SR`, `KAS`). Unreported off-ramp gaps are closing rapidly across all three countries.
 
+<!-- cc-res-02-link -->
+## Data from our five-country study
+
+The full version of this comparison adds Romania and Bulgaria, the Polish vetoes with their dates, register counts per million residents and the data behind every figure.
+
+[Read the study CC-RES-2026-02 with open data](/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
+
 ## Frequently asked questions
 
 ### Which country has the lowest crypto tax in 2026: Czechia, Slovakia, or Poland?
@@ -3738,6 +3759,13 @@ Pro toho, kdo žije v jedné zemi a s penězi pracuje v druhé, platí stejné p
 ## Licence není záruka výnosu
 
 Červencový průzkum NBS z roku 2026 zjistil, že o kryptoaktivech slyšelo 88,5 % Slováků a praktickou zkušenost s nimi má 13,4 %, přičemž většina investuje do 250 EUR. Centrální banka zdůraznila, že MiCA zvýšila standardy poskytovatelů, ale neodstranila investiční riziko, volatilitu ani podvodné nabídky. Licence znamená, že firma musela doložit transparentní vlastnictví, odbornost vedení, dostatečný kapitál, IT bezpečnost a postupy proti praní peněz. O tom, zda cena kupované mince poroste, nebo klesne, neříká nic.
+
+<!-- cc-res-02-link -->
+## Data z naší studie pěti zemí
+
+V průběžném registru MiCA u ESMA (soubor CSV z 10. prosince 2026) má Slovensko 7 domovských záznamů, Česko 12, Bulharsko 6, Polsko a Rumunsko žádný.
+
+[Přečíst studii CC-RES-2026-02 s otevřenými daty](/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/)
 
 ## Časté otázky
 
@@ -5163,6 +5191,13 @@ Ať už plánujete osvobození, nebo zdanění, budete muset umět doložit, **k
 
 Evidence bude ještě důležitější s nástupem evropské směrnice **DAC8** (směrnice Rady (EU) 2023/2226). Ta ukládá poskytovatelům služeb s kryptoaktivy shromažďovat a hlásit daňovým úřadům údaje o klientech a jejich transakcích, které si pak členské státy automaticky vyměňují. Podle informací z ledna 2026 počítala Finanční správa s aplikací povinností od 1. ledna 2026, český prováděcí zákon ale v té době ještě nebyl schválen. Data z regulovaných burz tak budou finančnímu úřadu stále dostupnější. Kam příjmy v přiznání zapsat, popisuje náš [návod k daňovému přiznání z kryptoměn](/cs/clanky/priznani-k-dani-z-kryptomen-navod/), pojmy jako EMT nebo DAC8 vysvětluje [kryptoslovník](/cs/slovnik/).
 
+<!-- cc-res-02-link -->
+## Data z naší studie pěti zemí
+
+Jak česká pravidla vypadají vedle Slovenska, Polska, Rumunska a Bulharska: sazby, zdravotní odvody, osvobození, směna krypta za krypto a ztráty v jedné tabulce, u každé buňky paragraf. V Česku příjem z krypta podle § 10 nevstupuje do vyměřovacího základu zdravotního pojištění.
+
+[Přečíst studii CC-RES-2026-02 s otevřenými daty](/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/)
+
 ## Časté otázky
 
 ### Platím daň z prodeje kryptoměn do 100 000 Kč za rok?
@@ -6199,6 +6234,13 @@ URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko
 
 Na Slovensku od roku 2026 platí plné zdanění bez časového testu a dohled **NBS** (viz náš [přehled MiCA na Slovensku](/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/)). V Polsku aktivní obchodníci těží z toho, že směna BTC za ETH či stablecoin nevyvolává daň až do převodu na PLN/EUR (PIT-38, 19 %). Ve všech třech zemích ale od roku 2026 startuje automatická výměna dat z burz podle směrnice **DAC8**.
 
+<!-- cc-res-02-link -->
+## Data z naší studie pěti zemí
+
+Plná verze tohoto srovnání přidává Rumunsko a Bulharsko, polská veta s daty, počty záznamů v registru na milion obyvatel a data za každým číslem.
+
+[Přečíst studii CC-RES-2026-02 s otevřenými daty](/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/)
+
 ## Časté otázky
 
 ### Kde jsou v roce 2026 nejnižší daně z kryptoměn: v Česku, na Slovensku nebo v Polsku?
@@ -6764,6 +6806,13 @@ URL: https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-rees
 ### Где проверить, не попал ли сервис в чёрный список?
 
 В разделе предупреждений NBS (`nbs.sk`) и в файле несоответствующих субъектов (`non-compliant entities`) в реестре ESMA.
+
+<!-- cc-res-02-link -->
+## Данные нашего исследования пяти стран
+
+В промежуточном реестре MiCA у ESMA (CSV-файл от 10 декабря 2026) у Словакии 7 записей домашних провайдеров, у Чехии 12, у Болгарии 6, у Польши и Румынии ни одной.
+
+[Читать исследование CC-RES-2026-02 с открытыми данными](/ru/stati/issledovanie-cryptoczechia-02-kripta-v-pyati-stranah-cve-mica-licenzii-nalogi-2026/)
 
 ## Источники
 
@@ -8193,6 +8242,13 @@ GFŘ также сообщила, что комплексный материал
 
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
 
+<!-- cc-res-02-link -->
+## Данные нашего исследования пяти стран
+
+Как чешские правила выглядят рядом со Словакией, Польшей, Румынией и Болгарией: ставки, медицинские взносы, льготы, обмен крипты на крипту и убытки в одной таблице, у каждой клетки своя статья закона. В Чехии доход от крипты по § 10 не входит в базу медицинского страхования.
+
+[Читать исследование CC-RES-2026-02 с открытыми данными](/ru/stati/issledovanie-cryptoczechia-02-kripta-v-pyati-stranah-cve-mica-licenzii-nalogi-2026/)
+
 ## Источники
 
 - [e-Sbírka (официальный сборник законов): закон № 32/2025 Sb.](https://e-sbirka.gov.cz/sb/2025/32)
@@ -9384,6 +9440,13 @@ URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptu-i-mica-chehiya-slovakiy
 
 ### Действует ли чешская лицензия MiCA ČNB в Словакии и Польше?
 Да. По регламенту **EU MiCA (2023/1114)** лицензия CASP, выданная в Чехии, паспортизируется на весь ЕС, включая Словакию и Польшу.
+
+<!-- cc-res-02-link -->
+## Данные нашего исследования пяти стран
+
+Полная версия этого сравнения добавляет Румынию и Болгарию, польские вето с датами, число записей в реестре на миллион жителей и данные за каждой цифрой.
+
+[Читать исследование CC-RES-2026-02 с открытыми данными](/ru/stati/issledovanie-cryptoczechia-02-kripta-v-pyati-stranah-cve-mica-licenzii-nalogi-2026/)
 
 ## Источники
 - Закон ЧР № 32/2025 Sb. и Реестр CASP ЧНБ (декабрь 2026)

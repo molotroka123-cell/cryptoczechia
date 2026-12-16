@@ -378,6 +378,13 @@ Mezi 1. červencem a 19. říjnem 2026 ČNB nařídila okamžité ukončení nel
 
 *Upozornění: Tento článek slouží pouze pro informaci a nepředstavuje investiční, daňové ani právní poradenství.*
 
+<!-- cc-res-02-link -->
+## Data z naší studie pěti zemí
+
+Česko má v průběžném registru MiCA u ESMA (soubor CSV z 10. prosince 2026) 12 domovských záznamů, tedy 1,10 na milion obyvatel. Polsko a Rumunsko jsou jediné členské státy EU bez jediného.
+
+[Přečíst studii CC-RES-2026-02 s otevřenými daty](/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/)
+
 ## Zdroje
 
 - Česká národní banka (ČNB) — tiskové zprávy z 11. 2. 2026, 1. 7. 2026 a 19. 10. 2026: https://www.cnb.cz/
@@ -1874,6 +1881,13 @@ URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko
 ## 3. Slovensko a Polsko v éře MiCA a DAC8
 
 Na Slovensku od roku 2026 platí plné zdanění bez časového testu a dohled **NBS** (viz náš [přehled MiCA na Slovensku](/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/)). V Polsku aktivní obchodníci těží z toho, že směna BTC za ETH či stablecoin nevyvolává daň až do převodu na PLN/EUR (PIT-38, 19 %). Ve všech třech zemích ale od roku 2026 startuje automatická výměna dat z burz podle směrnice **DAC8**.
+
+<!-- cc-res-02-link -->
+## Data z naší studie pěti zemí
+
+Plná verze tohoto srovnání přidává Rumunsko a Bulharsko, polská veta s daty, počty záznamů v registru na milion obyvatel a data za každým číslem.
+
+[Přečíst studii CC-RES-2026-02 s otevřenými daty](/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/)
 
 ## Časté otázky
 

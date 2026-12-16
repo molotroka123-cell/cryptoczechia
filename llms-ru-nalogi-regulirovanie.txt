@@ -216,6 +216,13 @@ URL: https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-rees
 
 В разделе предупреждений NBS (`nbs.sk`) и в файле несоответствующих субъектов (`non-compliant entities`) в реестре ESMA.
 
+<!-- cc-res-02-link -->
+## Данные нашего исследования пяти стран
+
+В промежуточном реестре MiCA у ESMA (CSV-файл от 10 декабря 2026) у Словакии 7 записей домашних провайдеров, у Чехии 12, у Болгарии 6, у Польши и Румынии ни одной.
+
+[Читать исследование CC-RES-2026-02 с открытыми данными](/ru/stati/issledovanie-cryptoczechia-02-kripta-v-pyati-stranah-cve-mica-licenzii-nalogi-2026/)
+
 ## Источники
 
 - [NBS: Kryptoaktíva — koniec prechodného obdobia a nové pravidlá od 30.12.2025](https://nbs.sk/aktuality/kryptoaktiva-koniec-prechodneho-obdobia-a-nove-pravidla-od-30-12-2025/)
@@ -223,7 +230,7 @@ URL: https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-rees
 - [Slov-Lex: Закон № 248/2024 Z. z. о криптоактивах](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2024/248/)
 - [ESMA: Регламент MiCA и временный реестр CASP](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
 - [EUR-Lex: Регламент (ЕС) 2023/1114 (MiCA)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114)
-- [ČNB: MiCA — 11 выданных криптолицензий в Чехии (1.07.2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: MiCA — 11 выданных криптолицензий в Чехии (1.07.2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjek
 
 ---
 
@@ -317,6 +324,13 @@ URL: https://cryptoczechia.com/ru/stati/nadzor-cnb-mica-q4-2026-248-zayavok-ai-k
 *Материал носит исключительно информационный характер и не является инвестиционной, налоговой или юридической консультацией.*
 
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
+
+<!-- cc-res-02-link -->
+## Данные нашего исследования пяти стран
+
+У Чехии 12 записей домашних провайдеров в промежуточном реестре MiCA у ESMA (CSV-файл от 10 декабря 2026), то есть 1,10 на миллион жителей. Польша и Румыния единственные страны ЕС без единой такой записи.
+
+[Читать исследование CC-RES-2026-02 с открытыми данными](/ru/stati/issledovanie-cryptoczechia-02-kripta-v-pyati-stranah-cve-mica-licenzii-nalogi-2026/)
 
 ## Источники
 

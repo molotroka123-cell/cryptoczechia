@@ -249,6 +249,13 @@ Between 1 July and 19 October 2026, ČNB issued immediate cessation orders again
 
 **Related:** [how to get a crypto licence (CASP) in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
 
+<!-- cc-res-02-link -->
+## Data from our five-country study
+
+Czechia has 12 home records in ESMA's interim MiCA register (CSV file of 10 December 2026), or 1.10 per million residents. Poland and Romania are the only EU member states with none.
+
+[Read the study CC-RES-2026-02 with open data](/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
+
 ## Sources
 
 - Czech National Bank (ČNB) — Press releases of 11 February 2026, 1 July 2026, and 19 October 2026: https://www.cnb.cz/
@@ -1695,6 +1702,13 @@ Poland offers no holding-period exemption, meaning even a 5-year Bitcoin positio
 ## 5. What EU DAC8 changes across CZ, SK, and PL from 2026
 
 All three Visegrád jurisdictions are bound by **EU Directive DAC8**, requiring MiCA-licensed exchanges serving Czech, Slovak, and Polish residents to automatically collect and exchange annual transaction reports with local tax authorities (`Finanční správa`, `Finančná správa SR`, `KAS`). Unreported off-ramp gaps are closing rapidly across all three countries.
+
+<!-- cc-res-02-link -->
+## Data from our five-country study
+
+The full version of this comparison adds Romania and Bulgaria, the Polish vetoes with their dates, register counts per million residents and the data behind every figure.
+
+[Read the study CC-RES-2026-02 with open data](/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
 
 ## Frequently asked questions
 
