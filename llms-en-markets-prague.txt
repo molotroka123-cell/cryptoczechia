@@ -576,7 +576,7 @@ Global headlines quote Bitcoin in USD, but household expenses and Czech tax fili
 ## Complete Practical Handbook to Crypto, Banks, and Taxes in Czechia (2026–2027)
 URL: https://cryptoczechia.com/articles/complete-practical-handbook-crypto-banks-taxes-czechia-2026-2027/ | Category: trhy | Updated: 2026-12-11
 
-If you live in Czechia and hold Bitcoin, Ethereum, or stablecoins, or are preparing your first purchase, most guides online miss the local rules that actually matter here: **Czech koruna (CZK) rails**, **Czech National Bank (ČNB) supervision**, full **MiCA** enforcement, **DAC8** tax reporting, local **bank AML compliance**, and Prague-targeted fraud schemes.
+If you live in Czechia and hold Bitcoin, [Ethereum](/ethereum-price/), or stablecoins, or are preparing your first purchase, most guides online miss the local rules that actually matter here: **Czech koruna (CZK) rails**, **Czech National Bank (ČNB) supervision**, full **MiCA** enforcement, **DAC8** tax reporting, local **bank AML compliance**, and Prague-targeted fraud schemes.
 
 > **Key points:** Use only CASP-licensed providers authorised by the ČNB or passported from another EU country. Crypto held for more than 3 years, or annual sales up to CZK 100,000, can be tax-free. Withdraw to your bank via SEPA/CZK in your own name and keep records for AML checks.
 
@@ -1886,7 +1886,7 @@ For a general overview of scenarios in Czechia and warning signs, see our articl
 ## Ethereum Foundation warns BN254 curve is insecure: what it means for SNARK protocols and regular ETH holders
 URL: https://cryptoczechia.com/articles/ethereum-foundation-bn254-curve-security-warning-2026/ | Category: bezpecnost | Updated: 2026-12-06
 
-**On 6 December 2026, Ethereum Foundation researchers Justin Drake and Antonio Sanso published an urgent security warning: the BN254 elliptic curve should now be treated as insecure, including against classical, non-quantum attackers.** The advisory applies to SNARK-based protocols relying on BN254 — not to Ethereum's base layer.
+**On 6 December 2026, Ethereum Foundation researchers Justin Drake and Antonio Sanso published an urgent security warning: the BN254 elliptic curve should now be treated as insecure, including against classical, non-quantum attackers.** The advisory applies to SNARK-based protocols relying on BN254 — not to [Ethereum](/ethereum-price/)'s base layer.
 
 ## Is Ethereum L1 or regular ETH in my wallet at risk?
 

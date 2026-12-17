@@ -70,7 +70,7 @@ Největším mýtem posledních dvou let byla představa, že neuronové sítě 
 ## Krypto v pěti zemích střední a východní Evropy v režimu MiCA: licence, daně a držba (CC-RES-2026-02)
 URL: https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/ | Category: vyzkum | Updated: 2026-12-16
 
-%%figures: 0|domácích záznamů CASP u Polska a Rumunska, jediných států EU bez nich. Prozatímní registr ESMA, soubor CSV z 10. prosince 2026; 12|Česko; 7|Slovensko; 6|Bulharsko; 0|Polsko; 0|Rumunsko%%
+%%figures: 0|domácích záznamů CASP u Polska a Rumunska, jediných států EU bez nich. Prozatímní [registr ESMA](/cs/licencovane-kryptosluzby/), soubor CSV z 10. prosince 2026; 12|Česko; 7|Slovensko; 6|Bulharsko; 0|Polsko; 0|Rumunsko%%
 
 %%meta: Publikace|CC-RES-2026-02, verze 1.0. Stav dat k 10.-15. prosinci 2026 || Autor a vydavatel|Roman Belkov, CryptoCzechia Research; TRENDEDGE s.r.o., Praha || Stav|Redakční pracovní dokument, neprošel externím recenzním řízením. Zdroje byly otevřeny a citovány 15. prosince 2026. Text vznikl s pomocí AI podle tabulky faktů sestavené kódem; ověřil jej panel modelů a tři vnější audity. Otevřené body jsou v oddíle 8 || Otevřená data, CC BY 4.0|[tabulka ukazatelů, CSV](/assets/data/CC-RES-2026-02_indicators.csv); [použitý soubor registru ESMA](/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv); [odpovědi API burz, JSON](/assets/data/CC-RES-2026-02_exchange_pairs_2026-12-15.json); [skript výpočtu, Python](/assets/data/CC-RES-2026-02_count_casps.py) || Není poradenství|Dokument není právním, daňovým ani investičním poradenstvím%%
 
@@ -92,9 +92,7 @@ Tento dokument popisuje záznamy CASP podle nařízení MiCA, zdanění a vykáz
 
 Dokument vychází ze čtyř kategorií zdrojů. Registry a právní předpisy pocházejí od ESMA, národních orgánů dohledu, zákonodárných sborů a národních právních databází. [R1][R2][R3][R7][R9][R12] Odhady aktivity pocházejí od společnosti Chainalysis, která zveřejňuje vlastní údaje založené na webovém provozu a on-chain datech. [R16][R17] Údaje o vlastnictví pocházejí z průzkumu ECB SPACE 2026 a průzkumu OECD/INFE 2023. [R18][R19] Počty bitcoinových bankomatů pocházejí z OpenStreetMap, kde je mapují dobrovolníci. OpenStreetMap není registrem provozovaných zařízení. [R20] Údaje o populaci pocházejí z Eurostatu. [R22]
 
-Dokument nehodnotí daňovou zátěž ani neoznačuje daňový režim žádné země za vyšší, nižší nebo výhodnější než jiný. Nevytváří vlastní odhady velikosti trhu. Každý údaj o aktivitě je připsán subjektu, který jej zveřejnil. Údaje z průzkumů ECB a OECD se liší v roce, otázce i metodice a nejsou vzájemně porovnávány. [R18][R19]
-
-Dokument 
+Dokument nehodnotí daňovou zátěž ani neoznačuje daňový režim žádné země za vyšší, nižší nebo výhodnější než jiný. Nevytváří vlastní odhady velikosti trhu. Každý údaj o aktivitě je připsán subjektu, který jej zveřejnil. Údaje z průzkumů ECB a OECD se liší v roce, otázce i metodice a nejsou vzájemně p
 
 ---
 
@@ -1911,7 +1909,7 @@ Evropský orgán pro cenné papíry a trhy (ESMA) zveřejnil 15. prosince 2026 p
 
 Podle textu na stránce ESMA:
 
-- **Ověřte.** Najděte v registru ESMA přesnou právnickou osobu, která vám služby poskytuje.
+- **Ověřte.** Najděte v [registru ESMA](/cs/licencovane-kryptosluzby/) přesnou právnickou osobu, která vám služby poskytuje.
 - **Jednejte.** Pokud poskytovatel není autorizovaný, zvažte možnosti a případné lhůty. Konkrétní lhůty stránka s novinkou neuvádí.
 - **Buďte ostražití.** Podvodníci jsou aktivní zejména ve chvíli, kdy klient převádí kryptoaktiva nebo ruší účet.
 - **Riziko zůstává.** ESMA připomíná, že kryptoaktiva jsou riziková i u autorizovaného poskytovatele.

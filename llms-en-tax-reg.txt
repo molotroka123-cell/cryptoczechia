@@ -72,7 +72,7 @@ URL: https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-ce
 %%cite: How to cite|Belkov, R. (2026). Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership. CryptoCzechia Research, CC-RES-2026-02, version 1.0, 15 December 2026. https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/|Copy citation|Copied%%
 
 ## Key findings
-1. In ESMA's interim MiCA register (CSV file of 10 December 2026), Czechia has 12 home CASP records, Slovakia 7 and Bulgaria 6. Poland and Romania have none and are the only EU member states with no home CASP record. [R1]
+1. In ESMA's interim [MiCA register](/licensed-crypto-providers/) (CSV file of 10 December 2026), Czechia has 12 home CASP records, Slovakia 7 and Bulgaria 6. Poland and Romania have none and are the only EU member states with no home CASP record. [R1]
 2. In the same file, records of providers from other states that list the country among their host states number 192 for Czechia, 186 for Slovakia, 197 for Poland, 191 for Romania and 184 for Bulgaria. These are records without an end date, and host lists are the providers' own notifications. [R1]
 3. Between December 2025 and September 2026 the Polish Sejm failed three times to override presidential vetoes of an Act on the crypto-assets market (passed by the Sejm on 26 September 2025, 18 December 2025 and 15 May 2026; vetoed on 1 December 2025, 12 February 2026 and 11 June 2026; override votes failed on 5 December 2025, 17 April 2026 and 4 September 2026). According to the KNF (23 June 2026), no national authority in Poland, including the KNF itself, has been designated as competent for activities covered by MiCA, except for issuers of e-money tokens. [R4][R5]
 4. The statutory tax treatment of crypto gains in 2026 is as follows. Czechia applies 15 % / 23 % (general scale). Slovakia applies 19 %, 25 %, 30 % and 35 % (general scale), and health insurance contributions of 16 % of the tax base from that income for 2026 and 2027. Poland applies a 19 % flat rate. Romania applies 16 % for gains obtained from 1 January 2026 (10 % before), and a 10 % CASS health contribution, charged on a fixed base of 6, 12 or 24 minimum wages, once combined non-salary income reaches six gross minimum wages in the year. Bulgaria applies a 10 % flat rate after a 10 % expense deduction. [R9][R10][R11][R12][R14][R15]
@@ -89,9 +89,7 @@ The paper draws on four source categories. Registers and statutes come from ESMA
 
 The paper does not rank tax burdens or call any country's tax regime higher, lower or more favourable than another. It does not produce market-size estimates of its own. Every activity figure is attributed to the body that published it. The ECB and OECD survey figures differ in year, question and mode and are not compared with each other. [R18][R19]
 
-The paper describes the reported figures without inferring causal relationships or correlations.
-
-**Why these five countries
+The paper describes the reported figures without inferring causal relationships or correlatio
 
 ---
 
@@ -1719,7 +1717,7 @@ On 15 December 2026 the European Securities and Markets Authority (ESMA) publish
 
 From the text on the ESMA page:
 
-- **Check.** Find the exact legal entity providing your services in the ESMA register.
+- **Check.** Find the exact legal entity providing your services in the [ESMA register](/licensed-crypto-providers/).
 - **Act.** If the provider is unauthorised, consider your options and any applicable deadlines. The news page names no specific deadlines.
 - **Stay vigilant.** Watch for scams, especially when transferring crypto-assets or closing accounts.
 - **Risk remains.** ESMA reminds consumers that crypto-assets remain risky even with an authorised provider.
@@ -1788,7 +1786,7 @@ Czechia's Act No. 32/2025 Sb. put crypto on a clear statutory footing alongside 
 
 ## 3. Slovakia: High retail tax burden vs NBS MiCA clarity
 
-Slovakia repealed its earlier proposed 7% reduced crypto tax before it took effect. In 2026, individual crypto gains remain subject to the general income tax scale (**19% / 25% / 30% / 35%** from 2026) plus health insurance contributions of **16%** of that income for 2026 and 2027 (Act 580/2004, § 38ezk). On the regulatory side, the National Bank of Slovakia (**NBS**) processes CASP applications alongside EU passported firms — see our [Slovak MiCA CASP License & NBS Guide](/articles/crypto-licence-slovakia-mica-casp-nbs-register/).
+Slovakia repealed its earlier proposed 7% reduced [crypto tax](/crypto-tax-calculator/) before it took effect. In 2026, individual crypto gains remain subject to the general income tax scale (**19% / 25% / 30% / 35%** from 2026) plus health insurance contributions of **16%** of that income for 2026 and 2027 (Act 580/2004, § 38ezk). On the regulatory side, the National Bank of Slovakia (**NBS**) processes CASP applications alongside EU passported firms — see our [Slovak MiCA CASP License & NBS Guide](/articles/crypto-licence-slovakia-mica-casp-nbs-register/).
 
 ## 4. Poland: Tax-neutral crypto-to-crypto swaps and 19% PIT-38
 

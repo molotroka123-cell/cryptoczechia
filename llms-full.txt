@@ -3080,7 +3080,7 @@ Czechia's Act No. 32/2025 Sb. put crypto on a clear statutory footing alongside 
 
 ## 3. Slovakia: High retail tax burden vs NBS MiCA clarity
 
-Slovakia repealed its earlier proposed 7% reduced crypto tax before it took effect. In 2026, individual crypto gains remain subject to the general income tax scale (**19% / 25% / 30% / 35%** from 2026) plus health insurance contributions of **16%** of that income for 2026 and 2027 (Act 580/2004, § 38ezk). On the regulatory side, the National Bank of Slovakia (**NBS**) processes CASP applications alongside EU passported firms — see our [Slovak MiCA CASP License & NBS Guide](/articles/crypto-licence-slovakia-mica-casp-nbs-register/).
+Slovakia repealed its earlier proposed 7% reduced [crypto tax](/crypto-tax-calculator/) before it took effect. In 2026, individual crypto gains remain subject to the general income tax scale (**19% / 25% / 30% / 35%** from 2026) plus health insurance contributions of **16%** of that income for 2026 and 2027 (Act 580/2004, § 38ezk). On the regulatory side, the National Bank of Slovakia (**NBS**) processes CASP applications alongside EU passported firms — see our [Slovak MiCA CASP License & NBS Guide](/articles/crypto-licence-slovakia-mica-casp-nbs-register/).
 
 ## 4. Poland: Tax-neutral crypto-to-crypto swaps and 19% PIT-38
 
@@ -9197,7 +9197,7 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 
 ## Шаг 1: Решите, что, сколько и на какой срок
 
-- **Что.** Биткоин — самая известная монета, см. [Что такое биткоин](article:beginner). Валюта Ethereum называется эфир (ETH). По данным ethereum.org, Ethereum — это сеть, на которой работают смарт-контракты, а ETH используется для оплаты комиссий за транзакции (gas).
+- **Что.** Биткоин — самая известная монета, см. [Что такое биткоин](article:beginner). Валюта [Ethereum](/ru/kurs-efira/) называется эфир (ETH). По данным ethereum.org, Ethereum — это сеть, на которой работают смарт-контракты, а ETH используется для оплаты комиссий за транзакции (gas).
 - **Сколько.** Цены могут резко падать, что показал [ноябрь 2026 года](article:btc-listopad). Берите деньги, которые вам не понадобятся в ближайшее время.
 - **На какой срок.** В Чехии налог зависит от срока владения, см. шаг 6.
 
@@ -9338,7 +9338,7 @@ Binance в комментарии WuBlockchain признала недостат
 1. **Июнь 2026.** Разработчик кошельков Binance установил подменённый программный пакет. Binance заменила устройство и обновила учётные данные, но злоумышленники сохранили точку входа.
 2. **Сентябрь 2026.** Второй инженер получил предложение о работе от выдуманной компании. Он встретился с её «директором» по видеосвязи и открыл «тестовое задание». Внутри был вредоносный код.
 3. **20 октября 2026.** Злоумышленники использовали заражённый компьютер и внутренний ИИ-инструмент, чтобы взломать ещё двух инженеров, и нашли токен развёртывания контейнеров. Что за ИИ-инструмент и какие у него были права, Binance не раскрыла.
-4. **29 октября 2026.** В 20:05 по UTC начали выводить деньги: сначала около 233 млн XRP, потом главный горячий кошелёк Ethereum. Последний перевод прошёл в 23:56 UTC. Для Ethereum злоумышленники использовали 50 заранее подписанных разрешений EIP-7702, каждое под свой номер транзакции, чтобы одно совпало. Tether и Circle заморозили часть USDT и USDC в течение часа.
+4. **29 октября 2026.** В 20:05 по UTC начали выводить деньги: сначала около 233 млн [XRP](/ru/kurs-xrp/), потом главный горячий кошелёк [Ethereum](/ru/kurs-efira/). Последний перевод прошёл в 23:56 UTC. Для Ethereum злоумышленники использовали 50 заранее подписанных разрешений EIP-7702, каждое под свой номер транзакции, чтобы одно совпало. Tether и Circle заморозили часть USDT и USDC в течение часа.
 5. **30 октября.** Binance отозвала вредоносное делегирование, приостановила выводы и объявила, что покроет все потери. Глава биржи Ричард Тенг сказал, что делегирование «не прошло через наши обычные контроли утверждения». Binance утверждает, что утечки закрытых ключей не было.
 6. **31 октября.** ФБР приписало кражу северокорейской группе TraderTraitor и опубликовало адреса отмывания. Пхеньян причастность отрицает.
 
