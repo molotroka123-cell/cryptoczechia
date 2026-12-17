@@ -385,7 +385,7 @@ Důvod k bezstarostnosti to ale není: veřejná chyba bez opravy je dárek pro 
 
 ## Co bude dál
 
-Jakmile Apple vydá aktualizaci s opravou, článek doplníme. Jak se obvykle kradou kryptoměny z telefonu, jsme popsali na příkladu [falešného Polymarketu v App Store](article:polymtrade-scam), pravidla uložení najdete v průvodci [seed frází](article:seed-fraze).
+Jakmile Apple vydá aktualizaci s opravou, článek doplníme. Pravidla bezpečného uložení kryptoměn najdete v průvodci [seed frází](article:seed-fraze).
 
 ## Zdroje
 
@@ -764,7 +764,7 @@ Kryptoautomaty v centru měst působí pohodlně, ale patří k nejdražším zp
 
 Podvodníci dokážou dostat falešné kopie známých aplikací i do oficiálního obchodu Apple. Častý je také *address poisoning*: útočník vám pošle drobnou transakci z adresy, která má shodné první a poslední znaky s vaší peněženkou, aby vás nachytal při kopírování z historie.
 
-**Jak správně:** kontrolujte celou adresu znak po znaku a ověřujte vydavatele aplikace. Viz rozbor skutečného případu [falešné aplikace Polymtrade v App Store](/cs/clanky/polymtrade-falesna-aplikace-app-store/) a širší průvodce [kryptopodvody v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/).
+**Jak správně:** kontrolujte celou adresu znak po znaku a ověřujte vydavatele aplikace. Viz rozbor skutečného případu falešné aplikace Polymtrade v App Store a širší průvodce [kryptopodvody v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/).
 
 ## 6. Výběr peněz do české banky od cizích osob a bez dokladů
 
@@ -802,7 +802,9 @@ Média uvádějí cenu Bitcoinu nejčastěji v dolarech, ale účty v Česku pla
 2. Účet na burze chrání passkey nebo hardwarový klíč FIDO2 místo SMS.
 3. Seed fráze je zapsaná offline a nikdy neprošla telefonem ani cloudem.
 4. Bankovní převody jdou jen mezi vaším vlastním účtem a ověřenou burzou.
-5. Datum nákupu, cena v Kč a poplatek jsou 
+5. Datum nákupu, cena v Kč a poplatek jsou od prvního dne uložené pro daňovou evidenci.
+
+*Upozor
 
 ---
 
@@ -859,7 +861,7 @@ Mějte připravenou složku čtyř dokladů (původní fiat příjem, vstup na b
 
 - **Dlouhodobé úspory** držte na hardwarové peněžence se [zálohou seed fráze](article:seed-fraze) offline (papír / kov), nikdy v cloudu ani na fotce. Možnosti srovnává náš [průvodce krypto peněženkami](/cs/clanky/krypto-penezenka/).
 - **Na burzách** používejte FIDO2 / passkey místo SMS.
-- **Pozor na aktuální scamy v ČR:** falešné aplikace v oficiálních obchodech (viz [falešná aplikace Polymtrade v App Store](/cs/clanky/polymtrade-falesna-aplikace-app-store/)), phishing po výpadcích státních systémů ([kyberútok na MV ČR a Finanční správu](/cs/clanky/kyberneticky-utok-mv-cr-financni-sprava-edoklady-krypto-bezpecnost/)) a podvržené adresy (*address poisoning*). Další triky popisuje průvodce [kryptopodvody v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/).
+- **Pozor na aktuální scamy v ČR:** falešné aplikace v oficiálních obchodech (viz falešná aplikace Polymtrade v App Store), phishing po výpadcích státních systémů ([kyberútok na MV ČR a Finanční správu](/cs/clanky/kyberneticky-utok-mv-cr-financni-sprava-edoklady-krypto-bezpecnost/)) a podvržené adresy (*address poisoning*). Další triky popisuje průvodce [kryptopodvody v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/).
 
 ---
 
@@ -902,7 +904,7 @@ URL: https://cryptoczechia.com/cs/clanky/jak-bezpecne-koupit-a-prodat-kryptomeny
 
 ## 🔍 Krok 1. Ověřte licenci poskytovatele ještě před registrací
 
-Základní pravidlo po MiCA zní jednoduše: neposílejte koruny ani USDT na platformu, kterou jste neověřili. Ani přítomnost v oficiálním App Store negarantuje bezpečnost (viz případ [falešné aplikace Polymtrade](/cs/clanky/polymtrade-falesna-aplikace-app-store/)).
+Základní pravidlo po MiCA zní jednoduše: neposílejte koruny ani USDT na platformu, kterou jste neověřili. Ani přítomnost v oficiálním App Store negarantuje bezpečnost (viz případ falešné aplikace Polymtrade).
 
 - Otevřete náš [registr licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/) s přehledem subjektů s povolením ČNB a ESMA.
 - Zkontrolujte, zda název společnosti v podmínkách odpovídá záznamu v registru a zda firma není na [seznamu varování ČNB](/cs/clanky/cnb-registr-varovani/).
@@ -974,7 +976,7 @@ Ve světě kryptoměn platí stejná logika. Pokud investor spoléhá na jedinou
 
 Bezpečnostní praxe z Česka dlouhodobě ukazuje, že pro běžné uživatele bývají nejrizikovější následující dva až tři dny po medializovaném výpadku. Útočníci využívají aktuální zprávy a rozesílají podvodné SMS či e-maily jménem **Portálu občana**, **eDokladů** nebo **Finanční správy** s výzvou k „opětovnému ověření přes BankID“. Jak takové zprávy poznat, ukazuje návod [podvodné SMS: jak je poznat](/cs/clanky/podvodne-sms-jak-je-poznat/).
 
-Jakmile oběť odevzdá přihlašovací údaje k BankID nebo kopii dokladu, podvodníci získávají cestu nejen k bankovnímu účtu, ale i k převzetí účtů na kryptoburzách nebo k podvodnému KYC. Jak sofistikovaně dnes podvodníci maskují krypto-scamy, jsme nedávno popsali v analýze [falešné aplikace Polymtrade v App Store](/cs/clanky/polymtrade-falesna-aplikace-app-store/).
+Jakmile oběť odevzdá přihlašovací údaje k BankID nebo kopii dokladu, podvodníci získávají cestu nejen k bankovnímu účtu, ale i k převzetí účtů na kryptoburzách nebo k podvodnému KYC. Jak sofistikovaně dnes podvodníci maskují krypto-scamy, jsme nedávno popsali v analýze falešné aplikace Polymtrade v App Store.
 
 ### 3. Daňové podklady před sezónou 2026/2027
 
@@ -997,7 +999,7 @@ Jakmile oběť odevzdá přihlašovací údaje k BankID nebo kopii dokladu, podv
 - Digitální a informační agentura (DIA: Portál občana, eDoklady): https://www.dia.gov.cz/
 - Finanční správa ČR: https://financnisprava.gov.cz/
 - Seznam Zprávy, zpravodajství k výpadku MV ČR a eDokladů (10. 12. 2026): https://www.seznamzpravy.cz/
-- Novinky.cz, zprávy k útokům na Finanční správu a MV ČR (10. 12. 2026): https://
+- Novinky.cz, zprávy k útokům na Finanční správu a MV ČR (10. 12. 2026): https://www.novinky.cz/
 
 ---
 
@@ -1074,63 +1076,6 @@ ETP se obchoduje jen v obchodních hodinách burzy v pracovní dny (na Xetře 9:
 ## Co dělat, když se něco pokazí
 
 **Spor s brokerem nebo poskytovatelem ETP.** Shromážděte výpisy, pokyny k obchodům a veškerou korespondenci a nejdřív si písemně stěžujte u brokera. Pokud to nepomůže, ověřte, zda spor může řešit finanční arbitr, nebo se obraťte na ČNB, po
-
----
-
-## Falešný Polymarket v App Store: aplikace „Polymtrade“ krade vklady v USDT
-URL: https://cryptoczechia.com/cs/clanky/polymtrade-falesna-aplikace-app-store/ | Category: bezpecnost | Updated: 2026-12-10
-
-V oficiálním App Store se objevila aplikace **„Polymtrade: Prediction Trading“** (vývojář „Polymtrade“), která do detailu kopíruje známou predikční platformu Polymarket: trhy, design i způsob sázení. S Polymarketem nemá nic společného. Jejím jediným účelem je vylákat z uživatelů vklady v kryptoměnách.
-
-> **Hlavní:** Polymtrade bere vklady jen v USDT, ukáže falešnou „výhru“ a nikdy nevyplatí. Podobné falešné Polymarkety se objevují od října 2026. Pokud jste už zaplatili, aplikaci si nechte jako důkaz a jděte na policii.
-
-![Plakát s varováním: Polymtrade je falešná kopie Polymarketu v App Store](img:polymtrade-scam-poster "Polymtrade napodobuje Polymarket: ukáže „výhru“ a vysoký zůstatek, ale výběr nepustí.")
-
-## 🎭 Jak schéma funguje
-
-1. Aplikace je v oficiálním App Store a působí důvěryhodně: hodnocení, ikona, stránka v obchodě.
-2. K vkladu nabízí jen kryptoměnu (USDT) na adresu, kterou ukáže přímo v aplikaci.
-3. Po vkladu připíše falešný zůstatek a „výhru“, která má přesvědčit k dalším vkladům.
-4. Výběr nejde provést. Časem aplikace přestane fungovat a otevírá se jen jako bílá obrazovka.
-
-Peníze z takových adres se obvykle okamžitě přeposílají dál a míchají s dalšími toky, takže je bez zásahu úřadů prakticky nejde dohledat ani vrátit.
-
-## Není to první případ
-
-- **Recorded Future (říjen–listopad 2026):** tři ruskojazyčné skupiny prodávají hotové falešné weby „pod Polymarket a Kalshi“. Sázky jsou zmanipulované, výběr blokují falešné poplatky a „kontroly“, falešné KYC sbírá fotky pasů a selfie. Domén je přes 100.
-- **4. prosince 2026:** výzkumník @Malwarehunterr odhalil síť polyhub.pro a rapix.cc — falešné „Polymarkety“ se stejným kódem. Vklady v 15 mincích a sítích, falešné KYC a „výběr“, který místo odeslání chce další vklad.
-- **Sophos (CryptoRom):** falešné obchodní aplikace Ace Pro a MBM_BitScan prošly kontrolou a dostaly se do oficiálního App Store. Při kontrole ukazovaly neškodný web, po schválení se přepnuly na podvodné rozhraní.
-- **ScamSniffer / GACS, 5. prosince 2026:** polymarket-bonus.netlify.app — potvrzený drainer pod značkou Polymarket s kritickým rizikem 90/100.
-
-![Infografika: jak podvod Polymtrade funguje, podobné případy a jak se nenechat napálit](img:polymtrade-scam-infographic "Jak podvod funguje, podobné kauzy a čtyři pravidla, jak se mu vyhnout.")
-
-## 🔍 Jak takový podvod poznat předem
-
-- **Název se liší o jedno písmeno.** Polymtrade ≠ Polymarket. Podvodníci spoléhají na rychlé čtení.
-- **Vklad jen v kryptu na adresu v aplikaci.** Legitimní platformy takhle vklady pro evropské uživatele neberou.
-- **„Výhra“ a rostoucí zůstatek bez možnosti výběru.** Klasický průběh: malý výběr někdy pustí, velký nikdy.
-- **Pár hodnocení, nový vývojář, žádné webové stránky ani licence.** U finanční aplikace si vždy ověřte provozovatele, například v [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/), který vedeme na CryptoCzechia.
-- **Aplikace je v oficiálním obchodě ≠ je bezpečná.** Kontrola Applu tenhle klon pustila do App Store; důvěra v obchod není ověření vývojáře. Jak na to krok za krokem, ukazuje náš návod [jak ověřit licenci kryptoslužby podle MiCA](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
-
-## Už jste vklad poslali? Jednejte hned
-
-1. Aplikaci **nemazat** je to důkaz. Udělejte screenshoty všeho.
-2. Zapište si hash transakce a adresu příjemce (najdete v peněžence nebo na platformě, odkud jste posílali).
-3. Nahlaste aplikaci v App Store a přes reportaproblem.apple.com.
-4. Napište skutečné platformě, za kterou se aplikace vydává: potvrzení o neexistenci vztahu se hodí policii i bance.
-5. Podejte trestní oznámení na Policii ČR a požádejte o zajištění prostředků u Tetheru. USDT umí vydavatel zmrazit na žádost orgánů činných v trestním řízení, bez oznámení ale návrat prakticky neexistuje.
-
-Další časté triky a první kroky po ztrátě shrnuje náš průvodce [kryptopodvody: jak je poznat](/cs/clanky/kryptopodvody-jak-je-poznat/).
-
-CryptoCzechia ověřuje, kdo smí v Česku legálně nabízet krypto služby. Mrkněte do našeho [registru](/cs/licencovane-kryptosluzby/), než někam pošlete první korunu. Nebo první USDT.
-
-## Zdroje
-
-- Recorded Future, falešné predikční trhy (říjen–listopad 2026): https://airiskwire.com/cases/LR-2026-0288
-- Přehled kampaně: https://infrastack.ai/live/CMP-202611-wo3xz2?v=1794107874-7
-- Síť polyhub.pro a rapix.cc (4. 12. 2026): https://scammers.com/scams/researcher-polyhub-pro-and-rapix-cc-fake-polymarket-style-pr-c3a8b4
-- Sophos, aplikace Ace Pro a MBM_BitScan v App Store: https://www.infosecurity-magazine.com/news/crypto-scam-apps-found-apple-app/
-- ScamSniffer / GACS, polymarket-bonus.netlify.app: https://gacs.app/scam/scamsniffer-polymarket-bonus-netlify-app-2d87ad
 
 ---
 
@@ -1991,5 +1936,121 @@ Podle § 2254 občanského zákoníku nesmí jistota (kauce) u nájmu bytu přes
 
 - [ČÚZK: Nahlížení do katastru nemovitostí (oficiální veřejný portál)](https://nahlizenidokn.cuzk.cz/)
 - [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
+
+---
+
+## Pokuta v MHD Praha (PID) v roce 2026: kolik zaplatíte na místě, sleva do 15 dnů a jak funguje Lítačka
+URL: https://cryptoczechia.com/cs/clanky/pokuta-v-mhd-praha-pid-2026-vyse-sleva-15-dni-litacka/ | Category: praha | Updated: 2026-12-07
+
+**V pražské MHD (PID: metro, tramvaje, autobusy a přívozy) kontrolují revizoři Dopravního podniku hl. m. Prahy (DPP) jízdní doklady po celý den včetně nočních linek.** Znalost pravidel přirážky k jízdnému a aplikace PID Lítačka ušetří zbytečné náklady jak rezidentům, tak návštěvníkům Prahy.
+
+%%facts: 2 000 Kč|pokuta v Praze; 1 200 Kč|při platbě na místě; 1 500 Kč|při platbě do 15 dnů%%
+
+## Kolik činí pokuta za jízdu načerno v Praze?
+
+Podle přehledu PID platného k 1. 1. 2026 činí přirážka za jízdu bez platného jízdního dokladu na území Prahy (pásma P, 0, B) **2 000 Kč**. Při zaplacení na místě revizorovi je to **1 200 Kč**, při zaplacení do 15 kalendářních dnů od udělení postihu **1 500 Kč** ([PID: Pokuty](https://pid.cz/jizdne-a-tarif/pokuty/)). Ve vnějších pásmech a na úsecích do Prahy a z Prahy, kde kontroluje IDSK, jsou sazby 2 500 Kč, 1 500 Kč na místě a 2 000 Kč do 15 dnů. Závazný je text Tarifu PID a Smluvních přepravních podmínek.
+
+## Co dělat, když mám platnou Lítačku, ale neukázal jsem ji revizorovi?
+
+Pokud máte platný dlouhodobý kupón v systému **PID Lítačka** (na kartě nebo v mobilní aplikaci), ale v okamžiku kontroly jste ho nemohli předložit (např. vybitý telefon), nepanikařte. Revizor vystaví zápis o provedené přepravní kontrole a vy můžete do **15 kalendářních dnů** doložit platnost kupónu v doplatkové pokladně DPP. V takovém případě platíte pouze sníženou administrativní přirážku (řádově desítky korun podle aktuálního ceníku DPP). Cena ročního kupónu se ale může změnit: plán na rok 2027 shrnuje náš [checklist českých čísel na rok 2027](/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/).
+
+## Jak se vyhnout zbytečné pokutě v pražském metru a tramvajích?
+
+- **Jízdenku v aplikaci PID Lítačka aktivujte včas:** po nákupu v aplikaci běží krátká ochranná lhůta (obvykle 1–2 minuty), než začne jízdenka platit. Nevstupujte do přepravního prostoru metra dřív, než je jízdenka aktivní.
+- **Papírovou jízdenku vždy označte** ve žlutém označovači při vstupu do metra nebo ihned po nástupu do tramvaje/autobusu.
+- **Při kontrole chtějte vidět služební odznak revizora** a vždy si vyžádejte doklad o zaplacení pokuty (revizor je povinen se prokázat odznakem a služebním průkazem).
+
+Přehled aktuálních cen jízdenek a pásem najdete v našem průvodci [jízdenka na metro v Praze: ceny a jak koupit](/cs/clanky/jizdenka-na-metro-v-praze-ceny-jak-koupit/), a pokud řešíte další každodenní výdaje v Česku, podívejte se na [5 peněžních pastí v Česku 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
+
+*Tento článek má pouze informativní charakter. Aktuální výši přirážek a tarifů vždy ověřujte přímo v oficiálním ceníku DPP a PID.*
+
+Další praktické návody pro život ve městě najdete v rubrice [Praha](/cs/kategorie/praha/).
+
+## Časté otázky
+
+### Kolik stojí pokuta za jízdu načerno v pražské MHD (PID) v roce 2026?
+
+Základní přirážka k jízdnému činí 2 000 Kč, ale při zaplacení na místě klesá na 1 200 Kč a při zaplacení do 15 kalendářních dnů na 1 500 Kč (případně 50 Kč při dodatečném prokázání platného kuponu Lítačka).
+
+### Co dělat, když jsem měl platnou Lítačku, ale neukázal ji revizorovi?
+
+Do 15 dnů se dostavte do doplatkové pokladny DPP (Na Bojišti) s platným kuponem a dokladem — pokuta se sníží na administrativní poplatek 50 Kč.
+
+### Musí revizor v Praze prokázat svou totožnost?
+
+Ano, kontrolor DPP se musí při kontrole prokázat služebním odznakem a na vyžádání i služebním průkazem.
+
+## Zdroje
+
+- [Dopravní podnik hl. m. Prahy (DPP): Přepravní kontrola a pokuty](https://www.dpp.cz/jizdne/prepravni-kontrola)
+- [Pražská integrovaná doprava (PID): Tarif a smluvní přepravní podmínky](https://pid.cz/tarif/)
+- [PID Lítačka: oficiální portál a mobilní aplikace](https://www.pidlitacka.cz/)
+
+---
+
+## Kdo drží bitcoiny Trump Media: co říkají dokumenty, co tvrdí Anchorage a co ukazuje blockchain
+URL: https://cryptoczechia.com/cs/clanky/trump-media-kdo-drzi-bitcoiny-kustod/ | Category: trhy | Updated: 2026-12-06
+
+**Dne 4. prosince 2026 Anchorage Digital sdělila CoinDesku, že pro Trump Media nikdy nedržela bitcoin, ačkoli ji společnost uvedla jako kustoda v oznámeních podaných u SEC.** Je to důležité, protože kustod rozhoduje o tom, čí mince leží na které adrese a kdo s nimi může nakládat (jak se úschova liší od vlastní peněženky, vysvětluje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/)). Část bitcoinů společnosti je nyní zastavena u půjček za 450 milionů dolarů, takže otázka, kde mince jsou a komu patří, přímo souvisí s tím, co se stane při poklesu ceny (viz [lekce o páce a likvidacích](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/)). Jde o firmu, nikoli o osobní peníze Donalda Trumpa.
+
+Souvislosti: [margin call u bitcoinové půjčky](article:trump-media-margin-call) a [první data trackerů o přesunu 575,5 BTC](article:trump-media-onchain-custody). Tady vše skládáme do jedné posloupnosti.
+
+## Co společnost napsala v roce 2025
+
+Zpráva z 27. května 2025 o navýšení kapitálu zhruba o 2,5 miliardy dolarů (příloha podání u SEC) uvádí: „Crypto.com a Anchorage Digital zajistí úschovu bitcoinové rezervy Trump Media.“ Podle CoinDesku zpráva z 30. května o uzavření obchodu tuto větu zopakovala slovo od slova a 18 měsíců nebyla opravena.
+
+## Co říká Anchorage
+
+Mluvčí Anchorage Digital, federálně licencované americké kryptobanky, řekl CoinDesku: „Zmínky o Anchorage Digital jako o kustodovi Trump Media jsou nepřesné.“ Dodal, že firma byla v oznámeních z května 2025 uvedena, ale „předpokládaný vztah nikdy nevznikl“. Trump Media na dotazy CoinDesku k úschově neodpověděla.
+
+## Co říkají dokumenty z roku 2026
+
+Obě smlouvy o půjčce jsou datovány 29. listopadu 2026: 250 milionů dolarů od součásti Coinbase a 200 milionů od pobočky Blockchain.com. Formulář 8-K ukazuje zásadní rozdíl:
+
+- u půjčky Coinbase společnost poskytla trvalé zástavní právo prvního pořadí k části bitcoinů, mince tedy zůstávají jejím majetkem pod zástavou;
+- u půjčky Blockchain.com byly bitcoiny převedeny na věřitele „outright title transfer“, tedy s plným převodem vlastnictví, a věřitel k nim podal předběžné prohlášení UCC-1.
+
+Samostatného kustoda 8-K nejmenuje: služby úschovy mohou poskytovat věřitelé nebo jejich spřízněné osoby. Podle CoinDesku smlouva jako kustoda uvádí Blockchain.com (Cayman) Limited na základě rámcové smlouvy o úschově z 13. května 2026 a věřitel smí zastavené bitcoiny prodat nebo půjčit dál bez souhlasu dlužníka. To je o rok později než zprávy, v nichž figurovala Anchorage.
+
+## Co ukazuje blockchain
+
+Podle CoinDesku šlo o dva listopadové převody zhruba 4 259 BTC z adres připisovaných Trump Media na jedinou adresu Crypto.com, na kterou společnost posílala i v květnu a srpnu. Blockchain ukazuje, kam mince dorazily, ale ne za jakých podmínek jsou na té adrese drženy.
+
+Později 4. prosince trackery (Lookonchain s odkazem na data Arkham) ohlásily přesun 575,5 BTC (asi 27,7 milionu dolarů). 150 BTC šlo na vkladovou adresu Binance a 425,5 BTC na neoznačenou adresu. Přiřazení adres společnosti je označení Arkham. Transakce ukazují trasu, ne důvod: může jít o prodej, zástavu i přesun mezi úložišti.
+
+Cenový kontext: podle CoinDesku bitcoin v pátek večer klesl pod 44 000 dolarů, kdežto při sjednání půjček stál kolem 60 000. Aktuální kurz najdete na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
+
+## Co je známo a co neví nikdo
+
+**Známo:**
+
+- zpráva z 27. května 2025 uváděla Crypto.com a Anchorage Digital jako kustody;
+- Anchorage to veřejně označila za nepřesné;
+- podle 8-K je část bitcoinů zastavena a u půjčky Blockchain.com byla převedena na věřitele;
+- bitcoiny společnosti se přesouvaly mezi adresami, které jí trackery připisují.
+
+**Nejasné:**
+
+- proč společnost uvedla Anchorage, když vztah neexistoval, a proč větu neopravila;
+- kdo právě teď drží nezastavenou část bitcoinů;
+- co znamenají převody ze 4. prosince: prodej, doplnění zástavy, nebo interní přesun;
+- zda byla po margin callu doplněna zástava: převod 25 milionů dolarů uvedl jen Reuters s odkazem na jediný zdroj a Blockchain.com odmítla komentář.
+
+## Co dál
+
+Prozatímní generální ředitel Kevin McGurn řekl, že společnost bude „aktivně hledat příležitosti přeměnit nezastavené bitcoiny na hotovost“ (CNBC, 3. prosince). Výroční zpráva, kterou CoinDesk očekává počátkem příštího roku, může kustody poprvé jmenovat přímo. Do té doby odpověď na otázku „kdo drží“ stojí na jednotlivých dokumentech a datech blockchainu.
+
+![Regály se servery v datovém centru](img:server-room-blue "Mince existují jako záznamy v blockchainu; kdo drží klíče k adresám společnosti, dokumenty neříkají.")
+
+Není to investiční doporučení ani předpověď.
+
+## Zdroje
+
+- [CoinDesk: Anchorage říká, že nikdy nebyla kustodem bitcoinu Trump Media (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)
+- [SEC EDGAR: zpráva Trump Media z 27. května 2025, příloha 99.1 k 8-K](https://www.sec.gov/Archives/edgar/data/1849635/000114036125020420/ef20049689_ex99-1.htm)
+- [SEC EDGAR: Trump Media & Technology Group, formulář 8-K o půjčkách](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
+- [CNBC: Coinbase a Blockchain.com půjčily Trump Media 450 milionů dolarů (3. prosince 2026)](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html)
+- [CoinDesk: Trump Media údajně dostala margin call u půjčky 200 milionů dolarů (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan)
+- [Lookonchain: Trump Media přesunula 575,5 BTC, 150 BTC na vkladovou adresu Binance](https://m.lookonchain.com/feeds/84718)
 
 ---
