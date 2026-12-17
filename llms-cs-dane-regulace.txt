@@ -558,6 +558,8 @@ Ne. DAC8 mění rozsah hlášení a daňové transparentnosti, nikoli samotné o
 ## Daňové slevy a odpočty v Česku (2026–2027): jak legálně ušetřit 30 000 až 80 000 Kč ročně
 URL: https://cryptoczechia.com/cs/clanky/danove-slevy-a-odpocty-v-cesku-2026-2027-kompletni-prehled/ | Category: dane | Updated: 2026-12-10
 
+Slevu na studenta od roku 2027 a co pro ni udělat v lednu rozebíráme v článku [minimální mzda, pojištění a sleva na studenta 2027](article:cz-2027-health-minwage).
+
 ## Proč na detailech záleží v letech 2026–2027
 
 Po novelách zákona o daních z příjmů (zákon č. 586/1992 Sb., ZDP) z takzvaného konsolidačního balíčku mají mnohé daňové slevy přísné podmínky. Sleva na manžela nebo manželku například nově závisí na příjmovém limitu a na péči o malé dítě.
@@ -646,8 +648,7 @@ Nejvýhodnější jsou slevy na poplatníka a na manžela, protože nevyžadují
 
 ### 1. Chybná sleva na manžela
 
-Limit 68 000 Kč se vztahuje na veškerý vlastní příjem manžela, včetně brigády na DPP nebo DPČ či příjmu z pronájmu. Zároveň musí v domácnosti žít dítě mladší tří let. Při překročení limitu přijdete o 24 840 Kč, a to celých.
-
+Limit 68 000 Kč se vztahuje na veškerý vlastní příjem manže
 
 ---
 
@@ -1218,6 +1219,8 @@ Níže jsou jen změny, které už jsou zapsané v zákoně, nařízení vlády 
 | Hranice pro nemocenské pojištění u DPP | 12 000 Kč | 12 500 Kč | pracující na dohodu |
 | EET 2.0 | není | start 1. ledna | podnikatelé s pokladnou |
 
+Co nová minimální mzda znamená pro zdravotní pojištění, DPP a studenty, rozebíráme zvlášť: [minimální mzda, pojištění a sleva na studenta 2027](article:cz-2027-health-minwage).
+
 ## 💶 Minimální mzda: o 2 500 Kč hrubého víc
 
 Ministerstvo práce a sociálních věcí vyhlásilo pro rok 2027 **minimální mzdu 24 900 Kč měsíčně a 148,30 Kč za hodinu** při čtyřicetihodinovém týdnu ([sdělení MPSV č. 171/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-171)). V roce 2026 je to 22 400 Kč a 134,40 Kč ([č. 356/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-356)).
@@ -1276,9 +1279,7 @@ Dopad na fakturu závisí na regionu, sazbě a spotřebě. Modelový příklad: 
 Zákon č. 180/2026 Sb. přidává do daně z příjmů dvě slevy, poprvé za zdaňovací období 2027 ([zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-180)):
 
 - **Sleva na studenta:** 4 020 Kč ročně (335 Kč měsíčně), dokud se poplatník soustavně připravuje na povolání, nejdéle do 26 let, u prezenčního doktorského studia do 28 let.
-- **Školkovné:** sleva se rovná prokázaným výdajům na školku, nejvýše však minimální mzdě na dítě. Pro rok 2027 je to 24 900 Kč.
-
-O termínech přiznání za rok 2026 píšeme v přehledu [daňové přiznání za rok 2026](/cs/clanky/danove-priznani-za-rok-2026-te
+- **Školkovné:** sleva se rovná prokázaným výdajům na školku, nejvýše však
 
 ---
 

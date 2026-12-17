@@ -1416,6 +1416,8 @@ Below are only changes already written into a law, a government regulation or an
 | Sickness insurance threshold for DPP | CZK 12,000 | CZK 12,500 | people working on a DPP agreement |
 | EET 2.0 (sales recording) | none | starts 1 January | businesses with a till |
 
+What the new minimum wage means for health insurance, DPP contracts and students is in a separate guide: [minimum wage, health insurance and the student credit in 2027](article:cz-2027-health-minwage).
+
 ## 💶 Minimum wage: CZK 2,500 more gross
 
 The Ministry of Labour and Social Affairs (MPSV) announced the 2027 minimum wage: **CZK 24,900 a month and CZK 148.30 an hour** for a 40-hour week ([MPSV notice no. 171/2026 Coll.](https://www.zakonyprolidi.cz/cs/2026-171)). In 2026 it is CZK 22,400 and CZK 134.40 ([no. 356/2025 Coll.](https://www.zakonyprolidi.cz/cs/2025-356)).
@@ -4571,6 +4573,8 @@ Níže jsou jen změny, které už jsou zapsané v zákoně, nařízení vlády 
 | Hranice pro nemocenské pojištění u DPP | 12 000 Kč | 12 500 Kč | pracující na dohodu |
 | EET 2.0 | není | start 1. ledna | podnikatelé s pokladnou |
 
+Co nová minimální mzda znamená pro zdravotní pojištění, DPP a studenty, rozebíráme zvlášť: [minimální mzda, pojištění a sleva na studenta 2027](article:cz-2027-health-minwage).
+
 ## 💶 Minimální mzda: o 2 500 Kč hrubého víc
 
 Ministerstvo práce a sociálních věcí vyhlásilo pro rok 2027 **minimální mzdu 24 900 Kč měsíčně a 148,30 Kč za hodinu** při čtyřicetihodinovém týdnu ([sdělení MPSV č. 171/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-171)). V roce 2026 je to 22 400 Kč a 134,40 Kč ([č. 356/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-356)).
@@ -7591,6 +7595,8 @@ URL: https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-20
 | Školkovné (скидка на детский сад) | нет | до 24 900 Kč на ребёнка в год | родители детей в дошкольных учреждениях |
 | Порог больничного страхования для DPP (договор о выполнении работы) | 12 000 Kč | 12 500 Kč | работающие по dohodě |
 | EET 2.0 (учёт выручки) | нет | запуск 1 января | предприниматели с кассой |
+
+Что новая минималка значит для медстраховки, DPP и студентов, мы разобрали отдельно: [минималка, медстраховка и скидка на студента в 2027](article:cz-2027-health-minwage).
 
 ## 💶 Минимальная зарплата: +2 500 Kč брутто
 

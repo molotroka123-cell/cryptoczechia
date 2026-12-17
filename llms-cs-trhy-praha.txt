@@ -750,7 +750,7 @@ Největší chybou na startu je spolehnout se na neověřený web nebo anonymní
 
 ## 3. Chybná síť převodu a vynechání testovací platby
 
-Stejný token (například USDT nebo USDC) běží na různých sítích: Ethereum (ERC-20), Tron (TRC-20), Arbitrum či Solana. U Bitcoinu je rozdíl mezi hlavní vrstvou a sítí Lightning. Odeslání na nekompatibilní síť vede k drahé záchraně nebo nevratné ztrátě.
+Stejný token (například USDT nebo USDC) běží na různých sítích: [Ethereum](/cs/kurz-ethereum/) (ERC-20), Tron (TRC-20), Arbitrum či [Solana](/cs/kurz-solana/). U Bitcoinu je rozdíl mezi hlavní vrstvou a sítí Lightning. Odeslání na nekompatibilní síť vede k drahé záchraně nebo nevratné ztrátě.
 
 **Jak správně:** před větším převodem vždy pošlete nejprve zkušební částku (řádově okolo 500 Kč) a vyčkejte na potvrzené připsání.
 
@@ -802,14 +802,14 @@ Média uvádějí cenu Bitcoinu nejčastěji v dolarech, ale účty v Česku pla
 2. Účet na burze chrání passkey nebo hardwarový klíč FIDO2 místo SMS.
 3. Seed fráze je zapsaná offline a nikdy neprošla telefonem ani cloudem.
 4. Bankovní převody jdou jen mezi vaším vlastním účtem a ověřenou burzou.
-5. Datum nákupu, cena v Kč a poplatek jsou od prvního dne uložené pro daňovou evidenc
+5. Datum nákupu, cena v Kč a poplatek jsou 
 
 ---
 
 ## Kompletní praktický průvodce kryptoměnami, bankami a daněmi v Česku (2026–2027)
 URL: https://cryptoczechia.com/cs/clanky/kompletni-pruvodce-kryptomenami-bankami-danemi-v-cesku-2026-2027/ | Category: trhy | Updated: 2026-12-11
 
-Žijete-li v Česku a držíte Bitcoin, Ethereum nebo stablecoiny, případně teprve plánujete první nákup, největší potíž dnes není nedostatek článků o kryptoměnách. Většina návodů na internetu však ignoruje českou realitu: **korunové převody (CZK)**, dohled **České národní banky (ČNB)**, plnou účinnost nařízení **MiCA**, evropské hlášení **DAC8**, bankovní **AML prověrky** a lokální podvody.
+Žijete-li v Česku a držíte Bitcoin, [Ethereum](/cs/kurz-ethereum/) nebo stablecoiny, případně teprve plánujete první nákup, největší potíž dnes není nedostatek článků o kryptoměnách. Většina návodů na internetu však ignoruje českou realitu: **korunové převody (CZK)**, dohled **České národní banky (ČNB)**, plnou účinnost nařízení **MiCA**, evropské hlášení **DAC8**, bankovní **AML prověrky** a lokální podvody.
 
 > **Hlavní:** Využívejte jen poskytovatele s licencí CASP od ČNB nebo s evropským pasem. Kryptoměny držené déle než 3 roky nebo prodeje do 100 000 Kč ročně mohou být od daně osvobozené. Peníze vybírejte přes SEPA/CZK na vlastní účet a doklady mějte připravené pro banku.
 
@@ -1761,6 +1761,8 @@ Níže je 22 studentských slev a způsobů, jak platit méně, od lítačky pro
 | 21. Národní divadlo | 50 % a vstupenky za 200–350 Kč | do 26 let |
 | 22. Tarif pro mladé | 12 GB za 490–495 Kč | věk do 26 let |
 
+Pokud máte brigádu: od ledna 2027 se vrací sleva na studenta, 335 Kč měsíčně. Co podepsat u zaměstnavatele do 15. února, [rozebíráme tady](article:cz-2027-health-minwage).
+
 ## 🚇 Lítačka pro studenty: kupón PID, vlaky, letiště
 
 ### 1. Lítačka student: cena studentského kupónu PID
@@ -1801,9 +1803,7 @@ Pro jedno vnější pásmo stojí studentský elektronický kupón (50 % plné c
 
 V aplikaci stojí jízdenka v Praze 36 a 46 Kč (30 a 90 minut), na papíře 39 a 50 Kč. Kupón za 130 Kč se vyplatí už od třetí jízdenky na 90 minut a 24hodinová jízdenka (150 Kč) stojí víc než měsíční kupón.
 
-V regionu platí studenti polovinu: pět pásem na 90 minut stojí 32 Kč místo 65 Kč. Letištní linka AE studentskou slevu nemá, stojí 200 Kč a kupóny PID neuznává.
-
-### 7. Studen
+V
 
 ---
 

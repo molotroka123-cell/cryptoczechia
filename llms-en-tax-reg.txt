@@ -1057,6 +1057,8 @@ Below are only changes already written into a law, a government regulation or an
 | Sickness insurance threshold for DPP | CZK 12,000 | CZK 12,500 | people working on a DPP agreement |
 | EET 2.0 (sales recording) | none | starts 1 January | businesses with a till |
 
+What the new minimum wage means for health insurance, DPP contracts and students is in a separate guide: [minimum wage, health insurance and the student credit in 2027](article:cz-2027-health-minwage).
+
 ## 💶 Minimum wage: CZK 2,500 more gross
 
 The Ministry of Labour and Social Affairs (MPSV) announced the 2027 minimum wage: **CZK 24,900 a month and CZK 148.30 an hour** for a 40-hour week ([MPSV notice no. 171/2026 Coll.](https://www.zakonyprolidi.cz/cs/2026-171)). In 2026 it is CZK 22,400 and CZK 134.40 ([no. 356/2025 Coll.](https://www.zakonyprolidi.cz/cs/2025-356)).
@@ -1112,9 +1114,7 @@ The effect on your bill depends on region, tariff and consumption. A model examp
 
 ## 🎓 Student credit and childcare credit
 
-Act no. 180/2026 Coll. adds two credits to income tax, first applicable to the 2027 tax period ([zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-180)):
-
-- **Student credit:** CZK 4,020 a year (CZK 335 a month) while the taxpayer is systematically preparing for a career, up to age 26, or up to 28 in full-t
+Act no. 180/2026 Coll. adds two credits to income tax, first applicable to the 2027 tax period ([zakonyprolidi
 
 ---
 
