@@ -1665,6 +1665,47 @@ The tax calculated in the return is due **on the last day of the filing period**
 
 ---
 
+## The Netherlands adopts its new box 3 tax: directly held crypto taxed on yearly value growth from 2029
+URL: https://cryptoczechia.com/articles/dutch-senate-box-3-crypto-unrealised-gains-tax-2029/ | Category: dane | Updated: 2026-12-17
+
+The upper house of the Dutch parliament, the Eerste Kamer, adopted two bills on taxation in "box 3" on 15 December 2026: the Wet werkelijk rendement box 3 (36.748) and a novelle extending the capital gains tax (37.053). That is an official fact, published on the chamber's website. The crypto details below come from Dutch and international press, because the chamber's official report does not spell them out.
+
+> **Key point:** the new system is due to start on 1 January 2029. Shares and bonds will be taxed when sold, while according to press reports directly held crypto stays, for now, under a yearly tax on value growth even if you sell nothing. The law concerns taxpayers in the Netherlands, not residents of Czechia.
+
+## What was adopted
+
+Box 3 is the category covering private savings and investments. The chamber adopted both bills by a show of hands, standing. In favour were, among others, CDA, D66, VVD, JA21 and BBB; against were PVV, SP, Volt and other groups. A motion to postpone the vote "until more information was available" failed, 23 for and 52 against. This comes from the chamber's own report.
+
+## Rates and calculation
+
+According to Bitcoin Magazine and Dutch outlets (their figures agree, but they are not the official text):
+
+- a rate of 35.5% on taxable return up to 60,000 euro and 38.5% on the part above;
+- the first 1,800 euro of result per year is untaxed;
+- directly held crypto, like some insurance products, stays until a separate law under the yearly value-growth system, shares and funds are taxed on sale, and a fund holding crypto falls under the capital gains tax;
+- a separate bill to move the remainder under the capital gains tax from 2030 is meant to reach the lower house in 2027.
+
+An example from Bitcoin Magazine, if this is the only box 3 result: a 10,000 euro rise minus the untaxed 1,800 gives 8,200 euro, tax at 35.5% is 2,911 euro, payable even if no coins were sold. If the price later falls, the tax has been paid on a gain that no longer exists. According to the chamber, State Secretary Eerenberg promised unlimited carry-forward of losses and use of the higher value when switching between systems.
+
+## Criticism
+
+A PVV senator called a tax on paper gains on directly held crypto and insurance products unfair. The question of how to pay without income also came up: according to press accounts the government pointed to "various options for deferral of payment".
+
+## What it means for Czechia
+
+For a resident of Czechia without Dutch tax status nothing changes before 2029; for everyone else it is an example of how a neighbour handles unrealised gains. In Czechia, according to our study [CC-RES-2026-02](article:cc-research-2026-02), a crypto gain in 2026 falls under the general 15% and 23% scale and tax arises on sale. This compares facts; it is not a ranking of countries and not tax advice.
+
+## Sources
+
+- [Eerste Kamer: Senaat kiest voor vermogenswinstbelasting](https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor), 15 Dec 2026.
+- [Eerste Kamer: Wet werkelijk rendement box 3 (36.748)](https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box).
+- [Bitcoin Magazine: Dutch Senate passes tax on unrealized crypto gains from 2029](https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029), 15 Dec 2026.
+- [Mr FOB: Box 3 2028, wat verandert er](https://www.financieelonafhankelijkblog.nl/box-3-2028-vermogensbelasting/).
+- [Taxence: Eerste Kamer stemt in met nieuw box 3-stelsel](https://www.taxence.nl/nieuws/eerste-kamer-stemt-in-met-nieuw-box-3-stelsel/).
+- [CryptoCzechia: CC-RES-2026-02](article:cc-research-2026-02).
+
+---
+
 ## ESMA asks clients to check whether their crypto provider holds a MiCA licence
 URL: https://cryptoczechia.com/articles/esma-calls-investors-check-crypto-provider-mica-2026/ | Category: regulace | Updated: 2026-12-17
 
