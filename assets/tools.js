@@ -85,6 +85,6 @@ function refreshFiat(){var h=pragueHour();if(h<8||h>=19){useCnb(lab.dataset.cnb)
 return fetch("https://api.coinbase.com/v2/exchange-rates?currency=CZK",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){var r=j&&j.data&&j.data.rates,n=0,c;if(!r)throw new Error("no rates");for(c in cnb){if(c!=="CZK"&&!crypto[c]&&r[c]&&parseFloat(r[c])>0){rates[c]=1/parseFloat(r[c]);n++;}}
 if(n<3)throw new Error("too few");calc();fiatText=lab.dataset.live.replace("{t}",now());show();}).catch(function(){useCnb(lab.dataset.err);});}
 function refresh(){if(!lab)return;if(btn)btn.disabled=true;Promise.all([refreshFiat(),refreshCrypto()]).then(function(){if(btn)btn.disabled=false;});}
-function schedule(){clearTimeout(timer);timer=setTimeout(function(){refresh();schedule();},(20+Math.random()*20)*60000);}
+function schedule(){clearTimeout(timer);timer=setTimeout(function(){refresh();schedule();},44*60000);}
 if(btn)btn.addEventListener("click",function(){refresh();schedule();});refresh();schedule();}
 var H={price:price,markets:markets,register:register,taxcalc:taxcalc,convert:convert,sats:sats,profit:profit,dca:dca,halving:halving,fx:fx};document.querySelectorAll(".tool[data-tool]").forEach(function(el){var f=H[el.dataset.tool];if(f)f(el);});})();
