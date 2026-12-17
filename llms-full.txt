@@ -1952,6 +1952,8 @@ URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Publis
 
 At the start of 2025, crypto taxation in the Czech Republic was still unfavourable for small investors: for individuals, the sale of bitcoin or any other crypto-asset was treated more strictly for tax purposes than the sale of shares, and there was no exemption for longer holding periods.
 
+For comparison with neighbours: from 2029 the Netherlands will tax directly held crypto on its yearly rise in value, even without a sale: [what the Netherlands adopted](article:nl-box3-senate-2026-12).
+
 That changed with an amendment to the Income Tax Act that forms part of Act No. 32/2025 Coll. The amendment was published in the Collection of Laws on 14 February 2025, and its tax provisions took effect the very next day, on **15 February 2025**.
 
 > **Key points:** Since 15 February 2025, individuals pay no tax on crypto sales if their total sale income stays at or below CZK 100,000 a year, or if they held the coins for more than 3 years. Exempt income under the holding test is capped at CZK 40 million a year.
@@ -2147,6 +2149,8 @@ By bank transfer or online banking, in cash at a Financial Administration office
 URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Published: 2026-11-30 | Updated: 2026-12-13
 
 > **Applying for a Czech crypto license as a company?** See our complete B2B guide to getting a [MiCA / CASP license in the Czech Republic from the ČNB](/articles/mica-casp-licence-czech-republic-how-to-get/) (capital, fees, timeline & Act No. 31/2025 Sb.).
+
+Latest: on 15 December 2026 ESMA asked clients to check whether their provider is in the MiCA register, and we explained what to do if it is not: [our breakdown of the ESMA statement](article:esma-check-provider-2026-12).
 
 Until the summer of 2026, a trade licence was all it took to run a crypto exchange office in the Czech Republic. Not any more. The EU regulation on markets in crypto-assets, known as **MiCA** (Regulation (EU) 2023/1114), introduced a mandatory licence for crypto-asset service providers, and the last transitional period ended on **1 July 2026**.
 
@@ -5124,6 +5128,8 @@ URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Published: 202
 
 Ještě na začátku roku 2025 bylo zdanění kryptoměn v Česku pro drobné investory nepříjemné: prodej bitcoinu nebo jiného kryptoaktiva se u fyzických osob daňově posuzoval přísněji než prodej akcií a žádné osvobození po delší době držení neexistovalo. To se změnilo novelou zákona o daních z příjmů, která je součástí zákona č. 32/2025 Sb. Novela byla vyhlášena ve Sbírce zákonů 14. února 2025 a daňová část nabyla účinnosti hned následující den, tedy **15. února 2025**.
 
+Pro srovnání se sousedy: Nizozemsko bude od roku 2029 zdaňovat přímo držené krypto za roční růst hodnoty, i bez prodeje: [co schválilo Nizozemsko](article:nl-box3-senate-2026-12).
+
 > **Hlavní:** Od 15. února 2025 fyzické osoby neplatí daň z prodeje kryptoměn, pokud příjmy z prodejů za rok nepřesáhnou 100 000 Kč, nebo pokud kryptoaktivum držely déle než 3 roky. Osvobozený příjem podle časového testu má strop 40 milionů Kč ročně.
 
 Tento článek shrnuje, jak pravidla fungují k 30. listopadu 2026, opírá se o text zákona a o stanovisko, které Generální finanční ředitelství (GFŘ) odsouhlasilo s Komorou daňových poradců. Nejde o daňové poradenství. U vyšších částek nebo složitějších situací se vyplatí poradit s daňovým poradcem.
@@ -5319,6 +5325,8 @@ Bankovním převodem nebo internetovým bankovnictvím, hotově na pracovišti F
 URL: https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/ | Published: 2026-11-30 | Updated: 2026-12-09
 
 Do léta 2026 stačilo v Česku k provozování kryptosměnárny živnostenské oprávnění. To je minulost. Evropské nařízení o trzích kryptoaktiv, známé pod zkratkou **MiCA** (nařízení (EU) 2023/1114), zavedlo pro poskytovatele služeb s kryptoaktivy povinnou licenci a **1. července 2026** skončilo poslední přechodné období. Od té doby smí kryptoaktivní služby v EU nabízet jen ten, kdo má povolení od dohledového orgánu některého členského státu, případně banka či jiná finanční instituce, která svůj záměr řádně oznámila.
+
+Aktuálně: ESMA 15. prosince 2026 vyzvala klienty, aby si ověřili svého poskytovatele v registru MiCA, a my jsme rozebrali, co dělat, když v něm není: [rozbor prohlášení ESMA](article:esma-check-provider-2026-12).
 
 Pro běžného uživatele to znamená jednoduchou otázku, kterou by si měl položit před každou registrací: **Má tahle firma licenci?** Odpověď lze najít během několika minut ve veřejných registrech.
 
@@ -8153,6 +8161,8 @@ URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/ |
 
 Ещё в начале 2025 года налогообложение криптовалют в Чехии было для мелких инвесторов неприятной темой: продажа биткоина или другого криптоактива физическим лицом облагалась строже, чем продажа акций, и никакого освобождения после длительного владения не существовало. Ситуацию изменила поправка к закону о подоходном налоге (zákon o daních z příjmů), вошедшая в закон № 32/2025 Sb. Поправка была опубликована в Сборнике законов (Sbírka zákonů) 14 февраля 2025 г., а её налоговая часть вступила в силу уже на следующий день, **15 февраля 2025 г.**
 
+Для сравнения с соседями: Нидерланды с 2029 года будут облагать прямую крипту за ежегодный рост стоимости, даже без продажи: [что приняли в Нидерландах](article:nl-box3-senate-2026-12).
+
 > **Главное:** С 15 февраля 2025 года физлицо не платит налог с продажи криптовалюты, если доход от продаж за год не превышает 100 000 крон или если монеты были в собственности дольше 3 лет. Освобождённый доход по тесту времени ограничен 40 млн крон в год.
 
 В этой статье описано, как правила действуют по состоянию на 30 ноября 2026 г. Мы опираемся на текст закона и на позицию, которую Генеральная финансовая дирекция (GFŘ, Generální finanční ředitelství) согласовала с Палатой налоговых консультантов (Komora daňových poradců). Это не налоговая консультация. При крупных суммах или сложных ситуациях стоит обратиться к налоговому консультанту.
@@ -8352,6 +8362,8 @@ URL: https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-g
 URL: https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/ | Published: 2026-11-30 | Updated: 2026-12-09
 
 До лета 2026 года для работы криптообменника в Чехии было достаточно обычного разрешения на предпринимательскую деятельность (živnostenské oprávnění). Это в прошлом. Европейский регламент о рынках криптоактивов, известный под сокращением **MiCA** (регламент (ЕС) 2023/1114), ввёл обязательную лицензию для поставщиков услуг в сфере криптоактивов, и **1 июля 2026 г.** закончился последний переходный период. С этого момента предлагать услуги с криптоактивами в ЕС вправе только тот, у кого есть разрешение надзорного органа одного из государств — членов ЕС, либо банк или иное финансовое учреждение, надлежащим образом уведомившее о своём намерении.
+
+Свежее: 15 декабря 2026 года ESMA попросила клиентов проверить, есть ли их провайдер в реестре MiCA, и мы разобрали, что делать, если его там нет: [разбор заявления ESMA](article:esma-check-provider-2026-12).
 
 Для обычного пользователя это сводится к простому вопросу, который стоит задавать себе перед каждой регистрацией: **есть ли у этой компании лицензия?** Ответ можно найти за несколько минут в открытых реестрах.
 

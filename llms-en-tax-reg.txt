@@ -1395,6 +1395,8 @@ URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Catego
 
 At the start of 2025, crypto taxation in the Czech Republic was still unfavourable for small investors: for individuals, the sale of bitcoin or any other crypto-asset was treated more strictly for tax purposes than the sale of shares, and there was no exemption for longer holding periods.
 
+For comparison with neighbours: from 2029 the Netherlands will tax directly held crypto on its yearly rise in value, even without a sale: [what the Netherlands adopted](article:nl-box3-senate-2026-12).
+
 That changed with an amendment to the Income Tax Act that forms part of Act No. 32/2025 Coll. The amendment was published in the Collection of Laws on 14 February 2025, and its tax provisions took effect the very next day, on **15 February 2025**.
 
 > **Key points:** Since 15 February 2025, individuals pay no tax on crypto sales if their total sale income stays at or below CZK 100,000 a year, or if they held the coins for more than 3 years. Exempt income under the holding test is capped at CZK 40 million a year.
@@ -1446,7 +1448,7 @@ The GFŘ also said that a joint working group is preparing a comprehensive docum
 
 ## What if you do not qualify for an exemption
 
-If a sale meets neither test, the income is taxed as **other income under Section 10** of the Income Tax Act. Demonstrable expenses can be deducted from the income, typically the purchase price of the crypto-assets sold. The result is taxed at the personal income tax rate, i.e. 15%, or 23% on the part of the ta
+If a sale meets neither test, the income is taxed as **other income under Section 10** of the Income Tax Act.
 
 ---
 
@@ -1521,6 +1523,8 @@ URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Cate
 
 > **Applying for a Czech crypto license as a company?** See our complete B2B guide to getting a [MiCA / CASP license in the Czech Republic from the ČNB](/articles/mica-casp-licence-czech-republic-how-to-get/) (capital, fees, timeline & Act No. 31/2025 Sb.).
 
+Latest: on 15 December 2026 ESMA asked clients to check whether their provider is in the MiCA register, and we explained what to do if it is not: [our breakdown of the ESMA statement](article:esma-check-provider-2026-12).
+
 Until the summer of 2026, a trade licence was all it took to run a crypto exchange office in the Czech Republic. Not any more. The EU regulation on markets in crypto-assets, known as **MiCA** (Regulation (EU) 2023/1114), introduced a mandatory licence for crypto-asset service providers, and the last transitional period ended on **1 July 2026**.
 
 Running a firm and need the licence yourself? See [how to get a crypto licence in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
@@ -1586,9 +1590,7 @@ The European Securities and Markets Authority (**ESMA**) maintains the **Interim
 
 ## ⚠️ A licence does not mean a safe investment
 
-The ČNB repeats this in every press release: the authorisation relates to the **provider**, not to the crypto-asset you buy from it. A licence means the firm must meet requirements on governance, capital, segregation of client assets and complaints handling. It does not mean that bitcoin or any token cannot lose value sharply. As the ČNB put it: "Prudence, sufficient information and a thorough understanding of the investment remain the best protection."
-
-The same logic run
+The ČNB repeats this in every press release: the authorisation relates to the **provider**, not to the crypto-asset you buy from it. A licence means the firm must meet requirements on governance, capital, segregation of client assets and complaints handl
 
 ---
 

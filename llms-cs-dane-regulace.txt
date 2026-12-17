@@ -1573,6 +1573,8 @@ URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Category: dane
 
 Ještě na začátku roku 2025 bylo zdanění kryptoměn v Česku pro drobné investory nepříjemné: prodej bitcoinu nebo jiného kryptoaktiva se u fyzických osob daňově posuzoval přísněji než prodej akcií a žádné osvobození po delší době držení neexistovalo. To se změnilo novelou zákona o daních z příjmů, která je součástí zákona č. 32/2025 Sb. Novela byla vyhlášena ve Sbírce zákonů 14. února 2025 a daňová část nabyla účinnosti hned následující den, tedy **15. února 2025**.
 
+Pro srovnání se sousedy: Nizozemsko bude od roku 2029 zdaňovat přímo držené krypto za roční růst hodnoty, i bez prodeje: [co schválilo Nizozemsko](article:nl-box3-senate-2026-12).
+
 > **Hlavní:** Od 15. února 2025 fyzické osoby neplatí daň z prodeje kryptoměn, pokud příjmy z prodejů za rok nepřesáhnou 100 000 Kč, nebo pokud kryptoaktivum držely déle než 3 roky. Osvobozený příjem podle časového testu má strop 40 milionů Kč ročně.
 
 Tento článek shrnuje, jak pravidla fungují k 30. listopadu 2026, opírá se o text zákona a o stanovisko, které Generální finanční ředitelství (GFŘ) odsouhlasilo s Komorou daňových poradců. Nejde o daňové poradenství. U vyšších částek nebo složitějších situací se vyplatí poradit s daňovým poradcem.
@@ -1628,7 +1630,7 @@ Samostatnou kapitolou jsou **příjmy, které nejsou prodejem**: odměny ze stak
 
 ## Otevřená otázka: směna krypto za krypto
 
-Zákon výslovně neříká, zda je směna jednoho kryptoaktiva za jiné (například BTC za ETH) „úplatným převodem", ani jak pak počítat příjem. Z textu zákona plyne jen to, že výměna provedená **vydavatelem** tříletou lhůtu nepřerušuj
+Zákon výslovně neříká, zda je směna jednoho kr
 
 ---
 
@@ -1703,6 +1705,8 @@ URL: https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/ |
 
 Do léta 2026 stačilo v Česku k provozování kryptosměnárny živnostenské oprávnění. To je minulost. Evropské nařízení o trzích kryptoaktiv, známé pod zkratkou **MiCA** (nařízení (EU) 2023/1114), zavedlo pro poskytovatele služeb s kryptoaktivy povinnou licenci a **1. července 2026** skončilo poslední přechodné období. Od té doby smí kryptoaktivní služby v EU nabízet jen ten, kdo má povolení od dohledového orgánu některého členského státu, případně banka či jiná finanční instituce, která svůj záměr řádně oznámila.
 
+Aktuálně: ESMA 15. prosince 2026 vyzvala klienty, aby si ověřili svého poskytovatele v registru MiCA, a my jsme rozebrali, co dělat, když v něm není: [rozbor prohlášení ESMA](article:esma-check-provider-2026-12).
+
 Pro běžného uživatele to znamená jednoduchou otázku, kterou by si měl položit před každou registrací: **Má tahle firma licenci?** Odpověď lze najít během několika minut ve veřejných registrech.
 
 ## Hlavní fakta
@@ -1772,9 +1776,7 @@ Podle upozornění ČNB z 15. června 2026 musí poskytovatelé bez povolení uk
 
 1. sledujte komunikaci poskytovatele o ukončení činnosti,
 2. převeďte prostředky k licencovanému poskytovateli nebo do vlastní peněženky (ověřte si předem, že k ní máte [zálohu obnovovací fráze](article:seed-fraze); možnosti vysvětluje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/)),
-3. pokud máte podezření, že někdo poskytuje služby bez povolení, můžete to oznámit ČNB přes její elektronický formulář. Přehled varování ČNB a návod, jak je dohledat, shrnuje článek [ČNB registr a varování ČNB](article:cnbwarn).
-
-Za poskytování služeb bez povolení hrozí podle ČNB poku
+3. pokud máte podezření, že někdo poskytuje služby bez povolení, můžete
 
 ---
 
