@@ -71,6 +71,20 @@ rates.CZK=1;var q=function(k){return root.querySelector('[data-fx="'+k+'"]');};v
 function label(code){var n="";if(code==="CZK"&&!names)n=root.dataset.crown;else if(names){try{n=names.of(code);}catch(err){n="";}}
 return n&&n!==code?code+" — "+n:code;}
 [from,to].forEach(function(sel){Array.prototype.forEach.call(sel.options,function(o){o.textContent=label(o.value);});});Array.prototype.forEach.call(document.querySelectorAll("[data-cur-name]"),function(el){if(el.textContent||!names)return;try{el.textContent=names.of(el.getAttribute("data-cur-name"));}catch(err){}});function nf(v,d){return v.toLocaleString(lang,{minimumFractionDigits:d,maximumFractionDigits:d});}
-function calc(){var a=parseFloat(String(amt.value).replace(",","."));var r=rates[from.value]/rates[to.value];line.textContent="1 "+from.value+" = "+nf(r,r<0.1?5:3)+" "+to.value;out.textContent=a>=0?nf(a,a%1?2:0)+" "+from.value+" = "+nf(a*r,2)+" "+to.value:"—";}
-amt.addEventListener("input",calc);from.addEventListener("change",calc);to.addEventListener("change",calc);q("swap").addEventListener("click",function(){var v=from.value;from.value=to.value;to.value=v;calc();});calc();}
+function calc(){var a=parseFloat(String(amt.value).replace(",","."));var r=rates[from.value]/rates[to.value];var dg=function(v){return v<0.001?8:v<0.1?5:v<10?4:2;};line.textContent="1 "+from.value+" = "+nf(r,r<0.1?dg(r):3)+" "+to.value;out.textContent=a>=0?nf(a,a%1?2:0)+" "+from.value+" = "+nf(a*r,dg(a*r))+" "+to.value:"—";}
+amt.addEventListener("input",calc);from.addEventListener("change",calc);to.addEventListener("change",calc);q("swap").addEventListener("click",function(){var v=from.value;from.value=to.value;to.value=v;calc();xeLink();});calc();var cnb={},k;for(k in rates)cnb[k]=rates[k];var status=q("status"),btn=q("refresh"),lab=q("labels"),xe=q("xe"),timer=null;function xeLink(){if(!xe)return;var a=parseFloat(String(amt.value).replace(",","."))||1;xe.href="https://www.xe.com/currencyconverter/convert/?Amount="+a+"&From="+from.value+"&To="+to.value;}
+amt.addEventListener("input",xeLink);from.addEventListener("change",xeLink);to.addEventListener("change",xeLink);xeLink();function pragueHour(){try{return parseInt(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Prague",hour:"2-digit",hourCycle:"h23"}).format(new Date()),10);}
+catch(err){return new Date().getHours();}}
+var crypto={};try{crypto=JSON.parse(root.dataset.crypto||"{}");}catch(err){crypto={};}
+var fiatText="",cryptoText="";function now(){return new Intl.DateTimeFormat(lang,{timeZone:"Europe/Prague",hour:"2-digit",minute:"2-digit"}).format(new Date());}
+function show(){if(status)status.textContent=fiatText+(cryptoText?" · "+cryptoText:"");}
+function useCnb(text){for(var c in cnb){if(!crypto[c])rates[c]=cnb[c];}calc();fiatText=text;show();}
+function refreshCrypto(){var ids=[],c;for(c in crypto)ids.push(crypto[c]);if(!ids.length)return Promise.resolve();return fetch("https://api.coingecko.com/api/v3/simple/price?vs_currencies=czk&ids="+ids.join(","),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){for(var s in crypto){var p=j[crypto[s]]&&j[crypto[s]].czk;if(p>0)rates[s]=p;}
+cryptoText=lab.dataset.cryptoLive.replace("{t}",now());calc();show();}).catch(function(){});}
+function refreshFiat(){var h=pragueHour();if(h<8||h>=19){useCnb(lab.dataset.cnb);return Promise.resolve();}
+return fetch("https://api.coinbase.com/v2/exchange-rates?currency=CZK",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){var r=j&&j.data&&j.data.rates,n=0,c;if(!r)throw new Error("no rates");for(c in cnb){if(c!=="CZK"&&!crypto[c]&&r[c]&&parseFloat(r[c])>0){rates[c]=1/parseFloat(r[c]);n++;}}
+if(n<3)throw new Error("too few");calc();fiatText=lab.dataset.live.replace("{t}",now());show();}).catch(function(){useCnb(lab.dataset.err);});}
+function refresh(){if(!lab)return;if(btn)btn.disabled=true;Promise.all([refreshFiat(),refreshCrypto()]).then(function(){if(btn)btn.disabled=false;});}
+function schedule(){clearTimeout(timer);timer=setTimeout(function(){refresh();schedule();},(20+Math.random()*20)*60000);}
+if(btn)btn.addEventListener("click",function(){refresh();schedule();});refresh();schedule();}
 var H={price:price,markets:markets,register:register,taxcalc:taxcalc,convert:convert,sats:sats,profit:profit,dca:dca,halving:halving,fx:fx};document.querySelectorAll(".tool[data-tool]").forEach(function(el){var f=H[el.dataset.tool];if(f)f(el);});})();

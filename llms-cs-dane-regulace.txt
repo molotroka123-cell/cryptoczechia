@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Daně z kryptoměn, MiCA regulace a výzkum
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-16. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-17. Index: https://cryptoczechia.com/llms.txt
 
 ## Týden v Česku: mělo by Česko snížit daně z kryptoměnových zisků a jak umělá inteligence mění práci v roce 2026
 URL: https://cryptoczechia.com/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/ | Category: dane | Updated: 2026-12-13
@@ -1853,6 +1853,58 @@ Daň vypočtená v přiznání je splatná **v poslední den lhůty stanovené p
 Co může finanční úřad chtít při kontrole, shrnuje náš [checklist dokladů pro daňovou kontrolu](/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
 
 Se směrnicí DAC8 se navíc zvyšuje množství dat, které o transakcích mají finan
+
+---
+
+## ESMA vyzývá klienty, aby si ověřili, zda má jejich kryptoslužba licenci MiCA
+URL: https://cryptoczechia.com/cs/clanky/esma-vyzva-overit-poskytovatele-kryptoaktiv-mica-2026/ | Category: regulace | Updated: 2026-12-17
+
+Evropský orgán pro cenné papíry a trhy (ESMA) zveřejnil 15. prosince 2026 prohlášení pro spotřebitele: ověřte si, že je vaše kryptoslužba v EU autorizovaná, a pokud ne, zvažte, jak postupovat. Prohlášení se jmenuje „Statement warning consumers of risks of using unauthorised crypto providers“ (číslo ESMA74-1505669079-10896).
+
+> **Hlavní věc:** podle MiCA smějí kryptoslužby v EU nabízet jen autorizovaní poskytovatelé. Klienti neautorizovaných firem mohou mít omezenou ochranu, pokud firma zkrachuje, zmrazí výběry nebo špatně nakládá s majetkem. Ověřovat je třeba přesnou právnickou osobu, ne název aplikace.
+
+## Co ESMA konkrétně říká
+
+Podle textu na stránce ESMA:
+
+- **Ověřte.** Najděte v registru ESMA přesnou právnickou osobu, která vám služby poskytuje.
+- **Jednejte.** Pokud poskytovatel není autorizovaný, zvažte možnosti a případné lhůty. Konkrétní lhůty stránka s novinkou neuvádí.
+- **Buďte ostražití.** Podvodníci jsou aktivní zejména ve chvíli, kdy klient převádí kryptoaktiva nebo ruší účet.
+- **Riziko zůstává.** ESMA připomíná, že kryptoaktiva jsou riziková i u autorizovaného poskytovatele.
+
+Samotné prohlášení má podle svých oddílů návod, jak ověřit autorizaci poskytovatele, část o tom, co dělat u neautorizované firmy, varování před oslovením od neautorizovaných firem a část o krocích ESMA a národních orgánů. Celý text najdete v odkazech níže.
+
+## Jak firmu ověřit v českém kontextu
+
+1. Otevřete prozatímní registr MiCA na webu ESMA (odkaz níže) a stáhněte tabulku poskytovatelů, soubor CSV.
+2. Vyhledejte firmu podle názvu nebo identifikátoru LEI. Hledejte **právnickou osobu** ze smlouvy nebo obchodních podmínek: značka v aplikaci může patřit jiné firmě.
+3. Podívejte se do sloupce s datem ukončení. Řádek s datem ukončení znamená, že záznam už neplatí.
+4. Rozlišujte dva druhy záznamů: firma, která získala povolení přímo v Česku (u nás ČNB), a firma z jiného státu EU, která uvedla Českou republiku mezi zeměmi poskytování služeb. Není to totéž.
+
+V naší studii [CC-RES-2026-02](article:cc-research-2026-02) je podle souboru ESMA z 10. prosince 2026 u České republiky 12 záznamů poskytovatelů s povolením v zemi. Záznam není firma: jedna firma může mít záznamů více. Metoda výpočtu i data jsou otevřená.
+
+## Co to znamená pro klienta
+
+Prohlášení ESMA nejmenuje žádné firmy a nezavádí nová pravidla: připomíná platné pravidlo MiCA a žádá klienty, aby své služby zkontrolovali. Pokud svého poskytovatele v registru nenajdete, je to důvod pečlivě si přečíst podmínky, zeptat se služby, na jakém základě působí, a včas zvážit převod prostředků do vlastní peněženky. Rozhodnutí závisí na situaci, ne na jediném prohlášení, a nejde o právní poradenství.
+
+## Pokud váš poskytovatel v registru není: postup krok za krokem
+
+*Část připravil Daniil Samsonov.* Jde o doporučení redakce, ne o požadavky ESMA.
+
+1. **Přečtěte si podmínky výběru.** Poplatek, minimální částka, doba zpracování, denní limity. Výběr na vlastní peněženku bývá povolen vždy, řeší se jen poplatek a čas.
+2. **Udělejte zkušební výběr.** Malá částka na vlastní peněženku, počkejte na připsání. Ověříte adresu i síť: převod na špatnou síť bývá nevratný.
+3. **Zkontrolujte adresu znak po znaku.** Kopírujte ji ze své peněženky, ne ze zprávy nebo e-mailu. Porovnejte začátek, konec a síť (například ERC-20 nebo Tron).
+4. **Neodpovídejte těm, kdo píší jako první.** Skutečná podpora nechce seed frázi, heslo ani vzdálený přístup a nespěchá „do hodiny, jinak zablokujeme“. Odpovídejte jen přes oficiální aplikaci nebo web, který jste otevřeli sami.
+5. **Uložte historii operací.** Exportujte obchody a výběry do CSV: budou potřeba k daňovému přiznání.
+
+Absence v registru sama o sobě neznamená, že je služba podvodná: mohla být zapsána pod jinou právnickou osobou. Proto nejdřív kontrola, potom zkušební výběr, potom zbytek.
+
+## Zdroje
+
+- [ESMA: ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers), 15. 12. 2026.
+- [ESMA: Statement warning consumers of risks of using unauthorised crypto providers (PDF)](https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf).
+- [ESMA: Markets in Crypto-Assets Regulation (MiCA), prozatímní registr](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica#InterimMiCARegister).
+- [CryptoCzechia: CC-RES-2026-02](article:cc-research-2026-02), data ESMA z 10. 12. 2026.
 
 ---
 

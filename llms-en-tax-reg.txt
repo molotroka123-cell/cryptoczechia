@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Crypto Tax, MiCA Regulation & Research
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-16. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-17. Index: https://cryptoczechia.com/llms.txt
 
 ## Week in Czechia: should Czechia cut crypto profit taxes and how AI is reshaping Czech jobs in 2026
 URL: https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/ | Category: dane | Updated: 2026-12-13
@@ -1662,6 +1662,58 @@ The tax calculated in the return is due **on the last day of the filing period**
 - exports of your trade history from every exchange and wallet,
 - bank statements for purchases and sales,
 - a note of the ex
+
+---
+
+## ESMA asks clients to check whether their crypto provider holds a MiCA licence
+URL: https://cryptoczechia.com/articles/esma-calls-investors-check-crypto-provider-mica-2026/ | Category: regulace | Updated: 2026-12-17
+
+On 15 December 2026 the European Securities and Markets Authority (ESMA) published a statement for consumers: make sure your crypto provider is authorised in the EU, and if it is not, consider how to act. The statement is titled "Statement warning consumers of risks of using unauthorised crypto providers" (reference ESMA74-1505669079-10896).
+
+> **Key point:** under MiCA only authorised providers may offer crypto-asset services in the EU. Clients of unauthorised providers may have limited protection if the provider fails, freezes withdrawals or mishandles assets. Check the exact legal entity, not the name of the app.
+
+## What ESMA actually says
+
+From the text on the ESMA page:
+
+- **Check.** Find the exact legal entity providing your services in the ESMA register.
+- **Act.** If the provider is unauthorised, consider your options and any applicable deadlines. The news page names no specific deadlines.
+- **Stay vigilant.** Watch for scams, especially when transferring crypto-assets or closing accounts.
+- **Risk remains.** ESMA reminds consumers that crypto-assets remain risky even with an authorised provider.
+
+According to its sections, the statement itself contains a guide on how to check whether a provider is authorised, a part on what to do if it is not, a warning about being contacted by unauthorised firms and a note on the action taken by ESMA and national authorities. The full text is linked below.
+
+## How to check a firm, with a Czech angle
+
+1. Open the interim MiCA register on the ESMA website (link below) and download the provider table, the CSV file.
+2. Search by name or LEI. Look for the **legal entity** named in your contract or terms of service: the brand in the app may belong to another company.
+3. Look at the end-date column. A row with an end date means the record is no longer valid.
+4. Tell two kinds of records apart: a firm authorised in Czechia itself (here by the ČNB) and a firm from another EU state that lists Czechia as a host state. They are not the same thing.
+
+In our study [CC-RES-2026-02](article:cc-research-2026-02) the ESMA file of 10 December 2026 shows 12 home records for Czechia. A record is not a company: one firm can have several records. The counting method and the data are open.
+
+## What it means for a client
+
+The ESMA statement names no firms and introduces no new rules: it reminds readers of the MiCA rule in force and asks clients to check their services. If you cannot find your provider in the register, read its terms carefully, ask the service on what basis it operates and consider in good time moving funds to your own wallet. The decision depends on your situation, not on one statement, and this is not legal advice.
+
+## If your provider is not in the register: step by step
+
+*This section was prepared by Daniil Samsonov.* These are editorial recommendations, not ESMA requirements.
+
+1. **Read the withdrawal terms.** Fee, minimum amount, processing time, daily limits. Withdrawal to your own wallet is usually always allowed; the questions are the fee and the time.
+2. **Make a test withdrawal.** A small amount to your own wallet; wait until it arrives. You check the address and the network: a transfer to the wrong network is often irreversible.
+3. **Check the address character by character.** Copy it from your own wallet, not from an e-mail or a message. Compare the start, the end and the network (for example ERC-20 or Tron).
+4. **Do not answer those who write first.** Real support never asks for a seed phrase, a password or remote access and does not rush you with "within an hour or we block you". Answer only through the official app or a website you opened yourself.
+5. **Save your transaction history.** Export trades and withdrawals to CSV: you will need it for your tax return.
+
+Absence from the register does not by itself mean the service is fraudulent: it may be listed under another legal entity. So first the check, then a test withdrawal, then the rest.
+
+## Sources
+
+- [ESMA: ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers), 15 Dec 2026.
+- [ESMA: Statement warning consumers of risks of using unauthorised crypto providers (PDF)](https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf).
+- [ESMA: Markets in Crypto-Assets Regulation (MiCA), interim register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica#InterimMiCARegister).
+- [CryptoCzechia: CC-RES-2026-02](article:cc-research-2026-02), ESMA data of 10 Dec 2026.
 
 ---
 
