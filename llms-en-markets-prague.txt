@@ -1518,6 +1518,8 @@ URL: https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-templat
 
 You have found another flat, the move is a few weeks away and the lease is still running. Is telling the landlord by phone enough? No, a call does not count. And one day's difference in delivery can cost you a whole extra month of rent.
 
+![Termination of lease](img:vypoved-creo-en "Ending a lease in Czechia: notice periods and a template.")
+
 **A tenant can end an open-ended flat lease at any time without giving a reason, with three months' notice** ([§ 2231 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89#p2231)). The notice (Czech: výpověď) must be in writing and must reach the landlord. If the landlord gives notice and does not tell the tenant about the right to a court review, the notice is invalid.
 
 The notice has to be in Czech, so the template below is in Czech.
@@ -1583,7 +1585,7 @@ For defects the tenant is not responsible for, [§ 2266](https://www.zakonyproli
 
 ## Landlord's reasons and court review
 
-A landlord cannot end a flat lease whenever they like. [§ 2288](https://www.zakonyprolidi.cz/cs/2012-89#p2288) sets out two gro
+A landlord cannot end
 
 ---
 

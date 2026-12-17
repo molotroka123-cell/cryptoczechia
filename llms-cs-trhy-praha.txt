@@ -1894,6 +1894,8 @@ URL: https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/ | Category:
 
 Našli jste jiný byt, stěhování je za dveřmi a nájemní smlouva vám pořád visí na krku. Stačí zavolat majiteli, že končíte? Ne, telefonát nestačí. A jeden den rozdílu v doručení může znamenat celý měsíc nájmu navíc.
 
+![Ukončení nájmu](img:vypoved-creo-cs "Ukončení nájmu: lhůty a vzor výpovědi.")
+
 **Nájemce může nájem bytu na dobu neurčitou vypovědět kdykoli a bez udání důvodu, výpovědní doba je tři měsíce** ([§ 2231 občanského zákoníku](https://www.zakonyprolidi.cz/cs/2012-89#p2231)). Výpověď musí být písemná a musí majiteli dojít. Když výpověď dává pronajímatel a nepoučí nájemce o právu na přezkoumání soudem, je neplatná.
 
 Níže jsou lhůty, výjimky, postup od doručení po předání klíčů, kauce, chyby, odpovědi na časté dotazy a hotový vzor v češtině.
@@ -1956,9 +1958,7 @@ Většina sporů vzniká kvůli formalitám, ne kvůli zákonu.
 
 ## Kdy jde vypovědět bez výpovědní doby
 
-Pro pronajímatele je to § 2291: pokud nájemce poruší povinnost zvlášť závažným způsobem, může nájem vypovědět bez výpovědní doby a požadovat odevzdání bytu bez zbytečného odkladu, nejpozději do jednoho měsíce od skončení nájmu. Zákon jako příklad uvádí neplacení nájemného a záloh na služby za dobu alespoň tří měsíců, závažné či nenapravitelné poškozování bytu nebo domu, jiné závažné škody či obtíže a užívání bytu k jinému účelu, než bylo ujednáno.
-
-Obecné pra
+Pro pronajímatele je to § 2291: pokud nájemce poruší povinnost zvlášť závažným způsobem, může nájem vypovědět bez výpovědní doby a požadovat odevzdání bytu bez zbytečného odkladu, nejpozději do jednoho měsíce od skončení nájmu. Zákon jako příklad uvádí neplacení nájemného a záloh na služby za dobu alespoň tří měsíců, závažné či nenapravitelné poškozování bytu nebo domu, jiné záva
 
 ---
 
