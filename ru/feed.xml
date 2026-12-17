@@ -6,19 +6,19 @@
   <description>Крипто Чехия (CryptoCzechia): независимые новости и гиды о криптовалютах, налогах, лицензиях MiCA и ČNB, банках, рынках и финансах в Праге и Чехии.</description><language>ru</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Криптоновости Чехии</title><link>https://cryptoczechia.com/ru/</link></image>
-  <lastBuildDate>Thu, 17 Dec 2026 08:00:00 +0100</lastBuildDate>
-  <item><title>ESMA просит клиентов проверить, есть ли у их криптосервиса лицензия MiCA</title><link>https://cryptoczechia.com/ru/stati/esma-prizyv-proverit-kriptoprovajdera-mica-2026/</link>
-    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/esma-prizyv-proverit-kriptoprovajdera-mica-2026/</guid>
-    <pubDate>Wed, 16 Dec 2026 17:49:50 +0100</pubDate><category>Регулирование</category>
-    <dc:creator>Константин Буньковский</dc:creator>
-    <media:content url="https://cryptoczechia.com/og/ru-esma-check-provider-2026-12.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>15 декабря 2026 ESMA призвала клиентов проверить, авторизован ли их криптопровайдер. Что сказано в заявлении, чем рискуют клиенты без лицензии и как проверить компанию в реестре.</description></item>
+  <lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0100</lastBuildDate>
   <item><title>Нидерланды приняли новую систему налога box 3: прямой крипто облагают за рост стоимости с 2029 года</title><link>https://cryptoczechia.com/ru/stati/niderlandy-nalog-na-bumazhnuyu-pribyl-krypto-2029/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/niderlandy-nalog-na-bumazhnuyu-pribyl-krypto-2029/</guid>
-    <pubDate>Wed, 16 Dec 2026 17:49:50 +0100</pubDate><category>Налоги</category>
+    <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate><category>Налоги</category>
     <dc:creator>Даниил Самсонов</dc:creator>
     <media:content url="https://cryptoczechia.com/og/ru-nl-box3-senate-2026-12.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Сенат Нидерландов 15 декабря 2026 принял закон о новой системе box 3. Что изменится для криптовладельцев с 2029 года, какие ставки и что это значит для жителей Чехии.</description></item>
+  <item><title>ESMA просит клиентов проверить, есть ли у их криптосервиса лицензия MiCA</title><link>https://cryptoczechia.com/ru/stati/esma-prizyv-proverit-kriptoprovajdera-mica-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/esma-prizyv-proverit-kriptoprovajdera-mica-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 11:00:00 +0100</pubDate><category>Регулирование</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-esma-check-provider-2026-12.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>15 декабря 2026 ESMA призвала клиентов проверить, авторизован ли их криптопровайдер. Что сказано в заявлении, чем рискуют клиенты без лицензии и как проверить компанию в реестре.</description></item>
   <item><title>Обзор рынка 16 декабря 2026: биткоин 981 828 крон (−4,2 % за 24 ч)</title><link>https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-16/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/ezhednevnyi-obzor-rynka-2026-12-16/</guid>
     <pubDate>Wed, 16 Dec 2026 17:17:08 +0100</pubDate><category>Рынки</category>
@@ -27,7 +27,7 @@
     <description>Цены биткоина, эфира, Solana, XRP и стейблкоинов в кронах на 16 декабря 2026, изменения за 24 часа и 7 дней. Автоматический обзор CryptoCzechia по данным CoinGecko.</description></item>
   <item><title>Крипта в пяти странах Центральной и Восточной Европы при MiCA: лицензии, налоги и владение (CC-RES-2026-02)</title><link>https://cryptoczechia.com/ru/stati/issledovanie-cryptoczechia-02-kripta-v-pyati-stranah-cve-mica-licenzii-nalogi-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/issledovanie-cryptoczechia-02-kripta-v-pyati-stranah-cve-mica-licenzii-nalogi-2026/</guid>
-    <pubDate>Tue, 15 Dec 2026 22:51:30 +0100</pubDate><category>Исследования</category>
+    <pubDate>Wed, 16 Dec 2026 14:00:00 +0100</pubDate><category>Исследования</category>
     <dc:creator>Роман Белков (Прохазка)</dc:creator>
     <media:content url="https://cryptoczechia.com/og/ru-cc-research-2026-02.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Рабочий документ CryptoCzechia CC-RES-2026-02: записи реестра MiCA, налоги на крипту, опросы о владении и данные бирж по Чехии, Словакии, Польше, Румынии и Болгарии, декабрь 2026.</description></item>
@@ -55,18 +55,30 @@
     <dc:creator>Редакция CryptoCzechia</dc:creator>
     <media:content url="https://cryptoczechia.com/og/ru-kurz-20261215.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Обновление курсов на 15 декабря: биткоин упал на 4,5 % за сутки и стоит 44 953 долларов (1 025 117 крон). Минимум и максимум за 24 часа, курс эфира.</description></item>
+  <item><title>Binance взломали дважды за семь лет: что показало наше расследование и что это значит для обмена в Праге</title><link>https://cryptoczechia.com/ru/stati/binance-vzlomy-2019-2026-rassledovanie-swapme/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/binance-vzlomy-2019-2026-rassledovanie-swapme/</guid>
+    <pubDate>Mon, 14 Dec 2026 23:00:00 +0100</pubDate><category>Безопасность</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-swapme-rassledovanie-binance.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Как взломали Binance в 2019 и в 2026 году, чем отличаются суммы в источниках и чего в открытых данных нет. Разбор и чек-лист для обмена крипты в Праге.</description></item>
+  <item><title>Спецвыпуск 4: у кого лежит ваш биткоин после MiCA и что на самом деле значат 165 тысяч квартир в Праге</title><link>https://cryptoczechia.com/ru/stati/vypusk-3-hranenie-bitkoina-165-tysyach-kvartir-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/vypusk-3-hranenie-bitkoina-165-tysyach-kvartir-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 19:00:00 +0100</pubDate><category>Рынки</category>
+    <dc:creator>Константин Буньковский</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-tri-temy-2026-12-13b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Спецвыпуск CryptoCzechia: кто хранит ваши монеты после MiCA, как проверить сервис по чек-листу и что стоит за цифрой 165 000 квартир в планах Праги.</description></item>
   <item><title>«Интернет отключится через 42 часа»: твит Skynet на 19 млн просмотров и что за ним стоит</title><link>https://cryptoczechia.com/ru/stati/internet-otklyuchitsya-cherez-42-chasa-skynet-tvit/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/internet-otklyuchitsya-cherez-42-chasa-skynet-tvit/</guid>
     <pubDate>Mon, 14 Dec 2026 17:25:39 +0100</pubDate><category>Безопасность</category>
     <dc:creator>Даниил Самсонов</dc:creator>
     <media:content url="https://cryptoczechia.com/og/ru-internet-42-chasa-skynet.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Аккаунт @Skynetonsol написал, что интернет отключится через 42 часа, и собрал 19 млн просмотров на фоне сбоев Meta и Microsoft. Разбираем, что это за аккаунт, почему вырос мемкоин и можно ли выключить интернет.</description></item>
-  <item><title>Binance взломали дважды за семь лет: что показало наше расследование и что это значит для обмена в Праге</title><link>https://cryptoczechia.com/ru/stati/binance-vzlomy-2019-2026-rassledovanie-swapme/</link>
-    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/binance-vzlomy-2019-2026-rassledovanie-swapme/</guid>
-    <pubDate>Mon, 14 Dec 2026 08:08:26 +0100</pubDate><category>Безопасность</category>
+  <item><title>Спецвыпуск 3: DIP с вычетом 48 000 Kč, налог на стейкинг и парковка в Праге</title><link>https://cryptoczechia.com/ru/stati/specvypusk-3-dip-steyking-parkovka-praga-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/specvypusk-3-dip-steyking-parkovka-praga-2026/</guid>
+    <pubDate>Sun, 13 Dec 2026 18:00:00 +0100</pubDate><category>Налоги</category>
     <dc:creator>Константин Буньковский</dc:creator>
-    <media:content url="https://cryptoczechia.com/og/ru-swapme-rassledovanie-binance.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>Как взломали Binance в 2019 и в 2026 году, чем отличаются суммы в источниках и чего в открытых данных нет. Разбор и чек-лист для обмена крипты в Праге.</description></item>
+    <media:content url="https://cryptoczechia.com/og/ru-tri-temy-2026-12-13.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Три темы от CryptoCzechia: вычет 48 000 Kč по DIP и биткоин-ETP, налог на стейкинг и эйрдропы, парковка в Праге: зоны, разрешение, штрафы.</description></item>
   <item><title>Сын Трампа Эрик потерял $1 млрд за 15 месяцев на обвале крипторынка — разбор Forbes и уроки для инвесторов в Чехии</title><link>https://cryptoczechia.com/ru/stati/erik-tramp-poteryal-milliard-dollarov-kripta-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/erik-tramp-poteryal-milliard-dollarov-kripta-2026/</guid>
     <pubDate>Sun, 13 Dec 2026 16:57:29 +0100</pubDate><category>Рынки</category>
@@ -91,18 +103,6 @@
     <dc:creator>Константин Буньковский</dc:creator>
     <media:content url="https://cryptoczechia.com/og/ru-dve-temy-2026-12-13.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Две главные темы недели от редакции CryptoCzechia: дискуссия о налогах на криптовалюту в Чехии (3-летний тест, порог 100 000 Kč, ставки 15 % и 23 %, потолок 40 млн) и влияние ИИ на чешский рынок труда по данным ČSÚ и ČNB.</description></item>
-  <item><title>Спецвыпуск 4: у кого лежит ваш биткоин после MiCA и что на самом деле значат 165 тысяч квартир в Праге</title><link>https://cryptoczechia.com/ru/stati/vypusk-3-hranenie-bitkoina-165-tysyach-kvartir-2026/</link>
-    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/vypusk-3-hranenie-bitkoina-165-tysyach-kvartir-2026/</guid>
-    <pubDate>Sun, 13 Dec 2026 01:24:25 +0100</pubDate><category>Рынки</category>
-    <dc:creator>Константин Буньковский</dc:creator>
-    <media:content url="https://cryptoczechia.com/og/ru-tri-temy-2026-12-13b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>Спецвыпуск CryptoCzechia: кто хранит ваши монеты после MiCA, как проверить сервис по чек-листу и что стоит за цифрой 165 000 квартир в планах Праги.</description></item>
-  <item><title>Спецвыпуск 3: DIP с вычетом 48 000 Kč, налог на стейкинг и парковка в Праге</title><link>https://cryptoczechia.com/ru/stati/specvypusk-3-dip-steyking-parkovka-praga-2026/</link>
-    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/specvypusk-3-dip-steyking-parkovka-praga-2026/</guid>
-    <pubDate>Sun, 13 Dec 2026 01:15:47 +0100</pubDate><category>Налоги</category>
-    <dc:creator>Константин Буньковский</dc:creator>
-    <media:content url="https://cryptoczechia.com/og/ru-tri-temy-2026-12-13.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>Три темы от CryptoCzechia: вычет 48 000 Kč по DIP и биткоин-ETP, налог на стейкинг и эйрдропы, парковка в Праге: зоны, разрешение, штрафы.</description></item>
   <item><title>Неделя в Чехии: биткоин после обвала, инфляция 2,4 % и первое за 8 месяцев снижение ставок по ипотеке</title><link>https://cryptoczechia.com/ru/stati/nedelya-v-chehii-12-dekabrya-2026-bitkoin-inflyaciya-ipoteki/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/nedelya-v-chehii-12-dekabrya-2026-bitkoin-inflyaciya-ipoteki/</guid>
     <pubDate>Sat, 12 Dec 2026 19:49:30 +0100</pubDate><category>Рынки</category>
