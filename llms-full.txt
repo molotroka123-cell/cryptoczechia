@@ -997,7 +997,7 @@ The owner of the property applies to FAÚ, preferably through the office's data 
 
 ---
 
-### Crypto licence in the Czech Republic: how to get a CASP licence under MiCA from the ČNB
+### Crypto licence in the Czech Republic: how to get a CASP (formerly VASP) licence under MiCA from the ČNB
 URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Published: 2026-12-08 | Updated: 2026-12-13
 
 > **Looking to verify a licensed exchange instead?** Check all 11 Czech ČNB-authorised firms and EU-passported providers in our [live Czech MiCA CASP Register](/licensed-crypto-providers/) or track Czech 3-year tax exemptions with the [Crypto Time-Test Calculator](/crypto-time-test-calculator/).
@@ -1101,6 +1101,8 @@ A Czech licence works across the EU. Under Article 59(7), providers may offer se
 3. You may start from the date you receive that communication, or at the latest from the 15th calendar day after you submitted the information.
 
 ## What happened to the transitional period
+
+Before MiCA, firms of this kind were called VASPs (virtual asset service providers) and worked under national anti-money-laundering rules. MiCA replaces that term with CASP (crypto-asset service provider) and the national VASP route no longer lets a firm serve clients in Czechia.
 
 MiCA allowed Member States to let existing providers continue until 1 July 2026 or until their application was decided, whichever came first (Art. 143(3)).
 

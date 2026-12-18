@@ -799,7 +799,7 @@ A false name match can also freeze an account. In that case, according to FAÚ, 
 
 ---
 
-## Crypto licence in the Czech Republic: how to get a CASP licence under MiCA from the ČNB
+## Crypto licence in the Czech Republic: how to get a CASP (formerly VASP) licence under MiCA from the ČNB
 URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Category: regulace | Updated: 2026-12-13
 
 > **Looking to verify a licensed exchange instead?** Check all 11 Czech ČNB-authorised firms and EU-passported providers in our [live Czech MiCA CASP Register](/licensed-crypto-providers/) or track Czech 3-year tax exemptions with the [Crypto Time-Test Calculator](/crypto-time-test-calculator/).
