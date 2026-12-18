@@ -3097,6 +3097,8 @@ EU Anti-Money Laundering Regulation 2024/1624 (Article 80) sets a ceiling: perso
 
 For comparison, EUR 10,000 is about **CZK 245,000**, which is less than today's Czech CZK 270,000.
 
+More on how crypto is taxed: [crypto tax in the Czech Republic](article:dane).
+
 ## What about buying crypto with cash?
 
 The law has no separate rule for buying crypto-assets with cash. A bitcoin ATM operator must, however, identify the customer as soon as the amount exceeds **EUR 1,000**, and since 1 July 2026 only MiCA-licensed firms may operate the machines. More in our guide to [bitcoin ATMs in Prague](article:atm).
@@ -6329,6 +6331,8 @@ Nařízení EU 2024/1624 proti praní peněz (článek 80) zavádí strop: obcho
 
 Pro srovnání: 10 000 eur je zhruba **245 000 Kč**, tedy méně než dnešních českých 270 000 Kč.
 
+O daních z kryptoměn podrobně: [daně z kryptoměn v Česku](article:dane).
+
 ## A co nákup kryptoměn za hotovost?
 
 Zvláštní pravidlo pro nákup kryptoměn za hotovost zákon nemá. Provozovatel bitcoinmatu ale musí zákazníka identifikovat, jakmile částka přesáhne **1 000 eur**, a od 1. července 2026 smějí bitcoinmaty provozovat jen firmy s licencí MiCA. Více v našem průvodci [bitcoinmaty v Praze](article:atm).
@@ -9449,6 +9453,8 @@ URL: https://cryptoczechia.com/ru/stati/limity-nalichnyh-v-chehii-2026/ | Publis
 Регламент ЕС 2024/1624 о борьбе с отмыванием денег (статья 80) вводит предел: торговцы и поставщики услуг смогут принимать или платить наличными **не больше 10 000 евро** за сделку, даже если она разбита на связанные части. Регламент применяется **с 10 июля 2027 года**. Страны могут установить лимит ниже. На платежи между частными лицами, которые действуют не как предприниматели, этот лимит не распространяется.
 
 Для сравнения: 10 000 евро это около **245 000 крон**, то есть меньше нынешних чешских 270 000 крон.
+
+Подробно о законе и налогах на крипту: [налоги на криптовалюту в Чехии](article:dane).
 
 ## А если купить криптовалюту за наличные?
 
