@@ -3054,6 +3054,64 @@ No. Authorisation concerns the provider, not the price of the coin. The ČNB rep
 
 ---
 
+### Cash limits in the Czech Republic 2026: CZK 270,000 a day, EUR 10,000 at the border and what changes in 2027
+URL: https://cryptoczechia.com/articles/cash-limits-czech-republic-2026/ | Published: 2026-12-18 | Updated: 2026-12-18
+
+You are selling a car for CZK 300,000 and the buyer turns up with an envelope of cash. You cannot take it: in Czechia such a payment has to go through a bank, and both sides can break the rule.
+
+> **Key points:** in Czechia you can pay **no more than CZK 270,000 a day** in cash to one payee. At the **EU's external border**, cash **from EUR 10,000** must be declared. Inside the EU there is nothing to declare in advance, but customs may ask for information **from EUR 15,000**. From **10 July 2027** the EU adds a common cap of **EUR 10,000** on payments to traders.
+
+## The CZK 270,000 limit: what the law says
+
+The rule is set by Act No. 254/2004 Coll. on limiting cash payments.
+
+- **Amount.** A payment above **CZK 270,000** must be made by transfer (Section 4(1)). The payee may not accept it in cash either (Section 4(2)).
+- **Payments are added up.** All payments from the same payer to the same payee in **one calendar day** count together, in koruna and in foreign currency (Section 4(4)). Splitting the sum into three envelopes on the same day does not work.
+- **Foreign currency.** An amount in euros or dollars is converted at the ČNB rate on the day of payment (Section 4(3)).
+- **Who it covers.** People and companies with permanent residence, residence or a registered office in Czechia, including foreigners who live here, and their payments to recipients abroad (Section 3(1)).
+
+**Exceptions** (Sections 2(2) and 3(2)): taxes, fees and customs duties, payments from employment, pensions, insurance premiums and claims, payments during a declared state of crisis, collection by bailiffs, as well as cash deposits and withdrawals and currency exchange.
+
+**Fines** (Section 5(3)): up to **CZK 500,000** for an individual and up to **CZK 5,000,000** for a company or entrepreneur. Tax and customs offices detect breaches (Section 6a).
+
+## Cash at the border: EUR 10,000
+
+Since 3 June 2021 Czechia has applied EU Regulation 2018/1672 on cash controls.
+
+- **When to declare.** When **entering or leaving the EU** with cash worth **EUR 10,000 or more**. The total you carry counts, not each currency separately.
+- **What counts as cash.** Besides money, gold used as a store of value: bars and nuggets with at least 99.5% gold and coins with at least 90%.
+- **Parcels.** The rule also covers cash sent by post to or from countries outside the EU, including when the amount adds up over 12 consecutive months.
+- **Fine.** Up to **CZK 10,000,000** for failing to declare, and customs may seize undeclared cash.
+
+**Inside the EU**, for example from Czechia to Germany, nothing has to be declared in advance. But the Customs Administration says it may ask for information when someone carries or sends **EUR 15,000**.
+
+## From July 2027: an EU cap of EUR 10,000
+
+EU Anti-Money Laundering Regulation 2024/1624 (Article 80) sets a ceiling: persons trading in goods or providing services may accept or make a cash payment of **no more than EUR 10,000**, even if it is split into linked operations. The Regulation applies **from 10 July 2027**. Member States may set a lower limit. The cap does not apply to payments between private individuals who are not acting in a professional capacity.
+
+For comparison, EUR 10,000 is about **CZK 245,000**, which is less than today's Czech CZK 270,000.
+
+## What about buying crypto with cash?
+
+The law has no separate rule for buying crypto-assets with cash. A bitcoin ATM operator must, however, identify the customer as soon as the amount exceeds **EUR 1,000**, and since 1 July 2026 only MiCA-licensed firms may operate the machines. More in our guide to [bitcoin ATMs in Prague](article:atm).
+
+## ✅ In short: what to do
+
+1. More than CZK 270,000 to one person or company in a day: by transfer only, even if you are asked for cash.
+2. Flying into Czechia from outside the EU, or back, with EUR 10,000 or more: fill in the declaration at customs.
+3. Travelling inside the EU with a large sum: carry documents showing where the money comes from in case customs ask.
+4. Changing money in Prague: the rules for exchange offices are in our [currency exchange guide](article:poker-money-prague).
+
+## Sources
+
+- [Act No. 254/2004 Coll. on limiting cash payments (current version)](https://www.zakonyprolidi.cz/cs/2004-254)
+- [Czech Customs Administration: changes to cross-border cash transport, 4 June 2021](https://celnisprava.gov.cz/cz/tiskove-zpravy/2021/Stranky/Celn%C3%AD-spr%C3%A1va-%C4%8CR-informuje-o-zm%C4%9Bn%C3%A1ch-t%C3%BDkaj%C3%ADc%C3%ADch-se-podm%C3%ADnek-p%C5%99eshrani%C4%8Dn%C3%ADho-p%C5%99evozu-pen%C4%9B%C5%BEn%C3%AD-hotovosti.aspx)
+- [Czech Customs Administration: about the Customs Administration, cash transport](https://celnisprava.gov.cz/cz/o-nas/Stranky/celni-sprava.aspx)
+- [Regulation (EU) 2024/1624, Articles 80 and 90](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1624)
+- [EUR-Lex: summary of the EU anti-money laundering rules from 2027](https://eur-lex.europa.eu/EN/legal-content/summary/preventing-abuse-of-the-financial-system-for-money-laundering-and-terrorism-purposes-from-2027.html)
+
+---
+
 ### Czechia vs Slovakia vs Poland: Crypto Taxes & MiCA Licensing Compared (2026–2027)
 URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/ | Published: 2026-12-13 | Updated: 2026-12-15
 
@@ -6222,6 +6280,64 @@ Ne. Povolení se týká poskytovatele, ne ceny kryptoměny. ČNB opakuje, že ne
 
 ---
 
+### Limity hotovosti v Česku 2026: 270 000 Kč denně, 10 000 eur na hranici a co se změní v roce 2027
+URL: https://cryptoczechia.com/cs/clanky/limity-hotovosti-v-cesku-2026/ | Published: 2026-12-18 | Updated: 2026-12-18
+
+Prodáváte auto za 300 000 korun a kupec přinese obálku s hotovostí. Vzít ji nesmíte: v Česku musí taková platba projít bankou a pravidlo mohou porušit obě strany.
+
+> **Hlavní:** v hotovosti lze v Česku zaplatit **nejvýš 270 000 Kč za den** jednomu příjemci. Na **vnější hranici EU** se hotovost **od 10 000 eur** musí ohlásit. Uvnitř EU se předem nic nehlásí, celníci si ale mohou vyžádat informace **od 15 000 eur**. Od **10. července 2027** zavede EU společný limit **10 000 eur** pro platby obchodníkům.
+
+## Limit 270 000 Kč: co říká zákon
+
+Pravidlo stanoví zákon č. 254/2004 Sb., o omezení plateb v hotovosti.
+
+- **Částka.** Platbu nad **270 000 Kč** je nutné provést bezhotovostně (§ 4 odst. 1). Příjemce ji v hotovosti nesmí přijmout (§ 4 odst. 2).
+- **Platby se sčítají.** Všechny platby téhož plátce témuž příjemci za **jeden kalendářní den** se počítají dohromady, v korunách i v cizí měně (§ 4 odst. 4). Rozdělit částku do tří obálek v jeden den nejde.
+- **Cizí měna.** Částka v eurech nebo dolarech se přepočítá kurzem ČNB ke dni platby (§ 4 odst. 3).
+- **Koho se týká.** Lidí a firem s trvalým pobytem, pobytem nebo sídlem v Česku, včetně cizinců, kteří tu žijí, a jejich plateb příjemcům v zahraničí (§ 3 odst. 1).
+
+**Výjimky** (§ 2 odst. 2 a § 3 odst. 2): daně, poplatky a cla, platby z pracovněprávních vztahů, důchody, pojistné a pojistná plnění, platby za vyhlášeného krizového stavu, vymáhání exekutory a dále vklady a výběry hotovosti a směna měn.
+
+**Pokuty** (§ 5 odst. 3): do **500 000 Kč** pro fyzickou osobu, do **5 000 000 Kč** pro právnickou nebo podnikající fyzickou osobu. Porušení zjišťují finanční a celní úřady (§ 6a).
+
+## Hotovost na hranici: 10 000 eur
+
+Od 3. června 2021 platí v Česku nařízení EU 2018/1672 o kontrolách peněžní hotovosti.
+
+- **Kdy hlásit.** Při **vstupu do EU nebo výjezdu z EU** s hotovostí v hodnotě **10 000 eur a více**. Počítá se celá převážená částka, ne každá měna zvlášť.
+- **Co je hotovost.** Kromě peněz i zlato jako uchovatel hodnoty: slitky a nugety s obsahem zlata nejméně 99,5 % a mince nejméně 90 %.
+- **Zásilky.** Povinnost platí i pro hotovost zasílanou poštou do zemí mimo EU nebo odtud, také když se částka nasčítá během 12 po sobě jdoucích měsíců.
+- **Pokuta.** Za nesplnění až **10 000 000 Kč** a neohlášenou hotovost může celní správa zajistit.
+
+**Uvnitř EU**, třeba z Česka do Německa, se předem nic nehlásí. Celní správa však uvádí, že může požadovat informace, pokud někdo převáží nebo zasílá **15 000 eur**.
+
+## Od července 2027: limit EU 10 000 eur
+
+Nařízení EU 2024/1624 proti praní peněz (článek 80) zavádí strop: obchodníci a poskytovatelé služeb budou smět přijmout nebo zaplatit v hotovosti **nejvýš 10 000 eur** za obchod, i když je rozdělen do souvisejících částí. Nařízení se použije **od 10. července 2027**. Státy mohou určit nižší limit. Na platby mezi soukromými osobami, které nejednají v rámci podnikání, se tento limit nevztahuje.
+
+Pro srovnání: 10 000 eur je zhruba **245 000 Kč**, tedy méně než dnešních českých 270 000 Kč.
+
+## A co nákup kryptoměn za hotovost?
+
+Zvláštní pravidlo pro nákup kryptoměn za hotovost zákon nemá. Provozovatel bitcoinmatu ale musí zákazníka identifikovat, jakmile částka přesáhne **1 000 eur**, a od 1. července 2026 smějí bitcoinmaty provozovat jen firmy s licencí MiCA. Více v našem průvodci [bitcoinmaty v Praze](article:atm).
+
+## ✅ Stručně: co dělat
+
+1. Víc než 270 000 Kč jednomu člověku nebo firmě za den: jen převodem, i když vás žádají o hotovost.
+2. Letíte do Česka ze země mimo EU nebo zpět s 10 000 eur a více: vyplňte ohlášení na celnici.
+3. Cestujete uvnitř EU s velkou částkou: mějte u sebe doklady o původu peněz pro případ dotazu celníků.
+4. Měníte peníze v Praze: pravidla směnáren najdete v našem článku o [směnárnách](article:poker-money-prague).
+
+## Zdroje
+
+- [Zákon č. 254/2004 Sb., o omezení plateb v hotovosti (platné znění)](https://www.zakonyprolidi.cz/cs/2004-254)
+- [Celní správa ČR: změny podmínek přeshraničního převozu hotovosti, 4. 6. 2021](https://celnisprava.gov.cz/cz/tiskove-zpravy/2021/Stranky/Celn%C3%AD-spr%C3%A1va-%C4%8CR-informuje-o-zm%C4%9Bn%C3%A1ch-t%C3%BDkaj%C3%ADc%C3%ADch-se-podm%C3%ADnek-p%C5%99eshrani%C4%8Dn%C3%ADho-p%C5%99evozu-pen%C4%9B%C5%BEn%C3%AD-hotovosti.aspx)
+- [Celní správa ČR: o celní správě, informace o převozu hotovosti](https://celnisprava.gov.cz/cz/o-nas/Stranky/celni-sprava.aspx)
+- [Nařízení (EU) 2024/1624, článek 80 a článek 90](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1624)
+- [EUR-Lex: shrnutí pravidel EU proti praní peněz od roku 2027](https://eur-lex.europa.eu/EN/legal-content/summary/preventing-abuse-of-the-financial-system-for-money-laundering-and-terrorism-purposes-from-2027.html)
+
+---
+
 ### Daně z kryptoměn a MiCA 2026–2027: srovnání Česka, Slovenska a Polska
 URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko-2026/ | Published: 2026-12-13 | Updated: 2026-12-15
 
@@ -9276,6 +9392,64 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 - [ESMA: Регламент MiCA и временный реестр](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
 - [Ethereum.org: What is Ethereum?](https://ethereum.org/en/what-is-ethereum/)
 - [ČNB: Списки регулируемых и зарегистрированных субъектов (JERRS)](https://www.cnb.cz/cnb/jerrs)
+
+---
+
+### Лимиты наличных в Чехии 2026: 270 000 крон в день, 10 000 евро на границе и что изменится в 2027 году
+URL: https://cryptoczechia.com/ru/stati/limity-nalichnyh-v-chehii-2026/ | Published: 2026-12-18 | Updated: 2026-12-18
+
+Вы продаёте машину за 300 000 крон, и покупатель приходит с конвертом наличных. Взять его нельзя: в Чехии такой платёж обязан пройти через банк, а нарушить правило могут обе стороны.
+
+> **Главное:** наличными в Чехии можно заплатить **не больше 270 000 крон в день** одному получателю. На **внешней границе ЕС** наличные **от 10 000 евро** нужно задекларировать. Внутри ЕС заранее ничего декларировать не нужно, но таможня может запросить сведения **от 15 000 евро**. С **10 июля 2027** в ЕС появится общий лимит **10 000 евро** для платежей торговцам.
+
+## Лимит 270 000 крон: что говорит закон
+
+Правило установлено законом № 254/2004 Sb. об ограничении платежей наличными.
+
+- **Сумма.** Платёж свыше **270 000 крон** нужно провести безналичным переводом (§ 4 абз. 1). Получатель тоже не имеет права принять такой платёж наличными (§ 4 абз. 2).
+- **Платежи складываются.** Все платежи одного плательщика одному получателю за **один календарный день** считаются вместе, в кронах и в валюте (§ 4 абз. 4). Разбить сумму на три конверта в один день не получится.
+- **Валюта.** Сумма в евро или долларах пересчитывается по курсу ČNB на день платежа (§ 4 абз. 3).
+- **Кого касается.** Людей и компаний с местом постоянного жительства, пребывания или регистрации в Чехии, в том числе иностранцев, которые здесь живут, и их платежей получателям за границей (§ 3 абз. 1).
+
+**Исключения** (§ 2 абз. 2 и § 3 абз. 2): налоги, сборы и пошлины, выплаты по трудовым отношениям, пенсии, страховые взносы и выплаты, платежи во время объявленного кризисного состояния, взыскания судебных исполнителей, а также внесение и снятие наличных и обмен валюты.
+
+**Штрафы** (§ 5 абз. 3): до **500 000 крон** для частного лица, до **5 000 000 крон** для компании или предпринимателя. Нарушения выявляют налоговые и таможенные органы (§ 6a).
+
+## Наличные на границе: 10 000 евро
+
+С 3 июня 2021 года в Чехии действует регламент ЕС 2018/1672 о контроле наличных.
+
+- **Когда декларировать.** При **въезде в ЕС или выезде из него** с наличными на сумму **10 000 евро и больше**. Считается вся сумма, которую человек везёт, а не каждая валюта отдельно.
+- **Что считается наличными.** Кроме денег, сюда входит золото как средство накопления: слитки и самородки с содержанием золота от 99,5 % и монеты от 90 %.
+- **Посылки.** Правило распространяется и на наличные, отправленные почтой в страны вне ЕС или полученные оттуда, в том числе если сумма набирается за 12 месяцев подряд.
+- **Штраф.** За невыполнение до **10 000 000 крон**, а незадекларированные деньги таможня может изъять.
+
+**Внутри ЕС**, например из Чехии в Германию, заранее декларировать ничего не нужно. Но, как пишет таможня, она может потребовать сведения, если человек везёт или отправляет **от 15 000 евро**.
+
+## С июля 2027: общий лимит ЕС 10 000 евро
+
+Регламент ЕС 2024/1624 о борьбе с отмыванием денег (статья 80) вводит предел: торговцы и поставщики услуг смогут принимать или платить наличными **не больше 10 000 евро** за сделку, даже если она разбита на связанные части. Регламент применяется **с 10 июля 2027 года**. Страны могут установить лимит ниже. На платежи между частными лицами, которые действуют не как предприниматели, этот лимит не распространяется.
+
+Для сравнения: 10 000 евро это около **245 000 крон**, то есть меньше нынешних чешских 270 000 крон.
+
+## А если купить криптовалюту за наличные?
+
+Отдельного правила для покупки криптовалюты за наличные в законе нет. Оператор биткоинмата при этом обязан установить личность клиента, как только сумма превысит **1 000 евро**, а с 1 июля 2026 года работать могут только операторы с лицензией MiCA. Подробнее в нашем гиде по [биткоинматам в Праге](article:atm).
+
+## ✅ Коротко: что делать
+
+1. Сумма больше 270 000 крон одному человеку или компании за день: только переводом, даже если вас просят наличными.
+2. Летите в Чехию из-за пределов ЕС или обратно с 10 000 евро и больше: заполните декларацию на таможне.
+3. Едете внутри ЕС с крупной суммой: держите при себе документы о происхождении денег на случай вопросов таможни.
+4. Меняете валюту в Праге: правила обменников собраны в нашей статье об [обмене валюты](article:poker-money-prague).
+
+## Источники
+
+- [Закон № 254/2004 Sb. об ограничении платежей наличными (действующая редакция)](https://www.zakonyprolidi.cz/cs/2004-254)
+- [Таможенное управление ČR: изменения в провозе наличных через границу, 4.6.2021](https://celnisprava.gov.cz/cz/tiskove-zpravy/2021/Stranky/Celn%C3%AD-spr%C3%A1va-%C4%8CR-informuje-o-zm%C4%9Bn%C3%A1ch-t%C3%BDkaj%C3%ADc%C3%ADch-se-podm%C3%ADnek-p%C5%99eshrani%C4%8Dn%C3%ADho-p%C5%99evozu-pen%C4%9B%C5%BEn%C3%AD-hotovosti.aspx)
+- [Таможенное управление ČR: о таможне, сведения о провозе наличных](https://celnisprava.gov.cz/cz/o-nas/Stranky/celni-sprava.aspx)
+- [Регламент (ЕС) 2024/1624, статья 80 и статья 90](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1624)
+- [EUR-Lex: краткое изложение правил ЕС о борьбе с отмыванием денег с 2027 года](https://eur-lex.europa.eu/EN/legal-content/summary/preventing-abuse-of-the-financial-system-for-money-laundering-and-terrorism-purposes-from-2027.html)
 
 ---
 
