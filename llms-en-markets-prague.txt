@@ -1863,6 +1863,7 @@ For general wallet hygiene and spotting phishing sites, see our [hardware wallet
 ## Sources
 
 - [Ethereum Foundation Blog: A security warning about the BN254 curve (6 December 2026, Justin Drake & Antonio Sanso)](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
+- [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Withdraw, 06.12.2026](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
 
 ---
 

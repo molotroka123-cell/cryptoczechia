@@ -9,7 +9,7 @@
    "name": "Invity Finance s.r.o.",
    "legal_name": "Invity Finance s.r.o.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "64880741U1SN9TUWJ897",
    "authorised": "2026-02-11",
    "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
@@ -18,7 +18,7 @@
    "name": "MP Developers s.r.o.",
    "legal_name": "MP Developers s.r.o.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "64889KAWPMO81X649843",
    "authorised": "2026-02-11",
    "services": "custody, trading platform, exchange for money, crypto-to-crypto, order execution, transfers"
@@ -27,7 +27,7 @@
    "name": "ILAVO GROUP a.s.",
    "legal_name": "ILAVO GROUP a.s.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "315700DWN9FHXPPTHD55",
    "authorised": "2026-02-12",
    "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
@@ -36,7 +36,7 @@
    "name": "COINMATE a.s.",
    "legal_name": "COINMATE a.s.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "3157005QCM6Y91CUV844",
    "authorised": "2026-02-27",
    "services": "custody, trading platform, exchange for money, crypto-to-crypto, transfers"
@@ -45,7 +45,7 @@
    "name": "MipSoftware s.r.o.",
    "legal_name": "MipSoftware s.r.o.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "9845006074DB79BFA392",
    "authorised": "2026-02-27",
    "services": "custody, order execution, transfers"
@@ -54,7 +54,7 @@
    "name": "Pluso a.s.",
    "legal_name": "Pluso a.s.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "315700GXG7KIZFLV9R66",
    "authorised": "2026-02-27",
    "services": "custody, exchange for money, crypto-to-crypto, transfers"
@@ -63,7 +63,7 @@
    "name": "GG Digital, a.s.",
    "legal_name": "GG Digital, a.s.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "984500C0OE94NDA81B62",
    "authorised": "2026-05-14",
    "services": "custody, exchange for money, crypto-to-crypto, advice, transfers"
@@ -72,7 +72,7 @@
    "name": "IP wBTCb solutions, s.r.o.",
    "legal_name": "IP wBTCb solutions, s.r.o.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "315700I7V6W7BLAI9Z32",
    "authorised": "2026-06-13",
    "services": "custody, exchange for money, crypto-to-crypto, transfers"
@@ -81,7 +81,7 @@
    "name": "Simple Coin s.r.o.",
    "legal_name": "Simple Coin s.r.o.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "3157008PWKP5LP7AR251",
    "authorised": "2026-06-23",
    "services": "custody, exchange for money, crypto-to-crypto, transfers"
@@ -90,7 +90,7 @@
    "name": "wBTCb.cz, s.r.o.",
    "legal_name": "wBTCb.cz, s.r.o.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "3157009R9J4OHLL5NY32",
    "authorised": "2026-06-26",
    "services": "exchange for money"
@@ -99,7 +99,7 @@
    "name": "Altlift s.r.o.",
    "legal_name": "Altlift s.r.o.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "8945004PZEJSSPTTVB16",
    "authorised": "2026-06-30",
    "services": "order execution, order transmission, advice"
@@ -108,7 +108,7 @@
    "name": "Partners Banka, a.s.",
    "legal_name": "Partners Banka, a.s.",
    "home_state": "CZ",
-   "authority": "Czech National Bank (CNB)",
+   "authority": "Czech National Bank (ČNB)",
    "lei": "315700J0QGFRKN11MF15",
    "authorised": "2026-07-29",
    "services": "order transmission"
@@ -132,7 +132,7 @@
    "services": "trading platform"
   },
   {
-   "name": "Acheron | Acheron Trading",
+   "name": "Acheron Trading",
    "legal_name": "Acheron Europe B.V.",
    "home_state": "NL",
    "authority": "Netherlands Authority for the Financial Markets (AFM)",
@@ -160,7 +160,7 @@
   },
   {
    "name": "Altcoins",
-   "legal_name": "Altcoins BG EООD",
+   "legal_name": "Altcoins BG EOOD",
    "home_state": "BG",
    "authority": "Financial Supervision Commission (FSC)",
    "lei": "984500FBAE2EDEF1C317",
@@ -168,7 +168,7 @@
    "services": "custody, exchange for money, crypto-to-crypto, transfers"
   },
   {
-   "name": "Amdax B.V.|Amdax Group",
+   "name": "Amdax Group",
    "legal_name": "Amdax B.V.",
    "home_state": "NL",
    "authority": "Netherlands Authority for the Financial Markets (AFM)",
@@ -654,6 +654,15 @@
    "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
   },
   {
+   "name": "crypto4me",
+   "legal_name": "Madison Six j. s. a.",
+   "home_state": "SK",
+   "authority": "National Bank of Slovakia (NBS)",
+   "lei": "097900CAKA0000249459",
+   "authorised": "2025-12-18",
+   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
+  },
+  {
    "name": "Cryptonow",
    "legal_name": "Cryptonow GmbH",
    "home_state": "AT",
@@ -753,15 +762,6 @@
    "services": "exchange for money, crypto-to-crypto"
   },
   {
-   "name": "e Toro",
-   "legal_name": "eToro (Europe) Ltd",
-   "home_state": "CY",
-   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
-   "lei": "213800GIFQMSV7HROS23",
-   "authorised": "2025-01-16",
-   "services": "custody, exchange for money, order execution, order transmission, advice, portfolio management, transfers"
-  },
-  {
    "name": "ELECTROCOIN",
    "legal_name": "ELECTROCOIN Ltd for services",
    "home_state": "HR",
@@ -771,13 +771,13 @@
    "services": "custody, exchange for money, crypto-to-crypto"
   },
   {
-   "name": "EU Internet Ventures |OSL Pay | WisPay",
-   "legal_name": "EU Internet Ventures B.V.",
-   "home_state": "NL",
-   "authority": "Netherlands Authority for the Financial Markets (AFM)",
-   "lei": "69940000HAL9ODW3IMO22",
-   "authorised": "2025-10-08",
-   "services": "exchange for money, crypto-to-crypto, transfers"
+   "name": "eToro",
+   "legal_name": "eToro (Europe) Ltd",
+   "home_state": "CY",
+   "authority": "Cyprus Securities and Exchange Commission (CySEC)",
+   "lei": "213800GIFQMSV7HROS23",
+   "authorised": "2025-01-16",
+   "services": "custody, exchange for money, order execution, order transmission, advice, portfolio management, transfers"
   },
   {
    "name": "EUWAX AG",
@@ -960,15 +960,6 @@
    "services": "custody, exchange for money, crypto-to-crypto, transfers"
   },
   {
-   "name": "Hidden Road Partners CIV NL B.V. | Ripple Prime",
-   "legal_name": "Hidden Road Partners CIV NL B.V.",
-   "home_state": "NL",
-   "authority": "Netherlands Authority for the Financial Markets (AFM)",
-   "lei": "549300OOZDNZ3F2XJW21",
-   "authorised": "2024-12-30",
-   "services": "exchange for money, crypto-to-crypto, order execution"
-  },
-  {
    "name": "Hodleris",
    "legal_name": "Hodleris SIA",
    "home_state": "LV",
@@ -1059,7 +1050,7 @@
    "services": "custody, exchange for money, crypto-to-crypto, order execution, transfers"
   },
   {
-   "name": "Kraken Digital Asset Exchange (“Kraken”)",
+   "name": "Kraken",
    "legal_name": "Payward Europe Solutions Limited",
    "home_state": "IE",
    "authority": "Central Bank of Ireland (CBI)",
@@ -1131,16 +1122,7 @@
    "services": "custody, order execution, order transmission"
   },
   {
-   "name": "Madison Six|crypto4me",
-   "legal_name": "Madison Six j. s. a.",
-   "home_state": "SK",
-   "authority": "National Bank of Slovakia (NBS)",
-   "lei": "097900CAKA0000249459",
-   "authorised": "2025-12-18",
-   "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
-  },
-  {
-   "name": "MEATAL GEAR",
+   "name": "METAL GEAR",
    "legal_name": "METAL GEAR SAS",
    "home_state": "FR",
    "authority": "Autorité des Marchés Financiers (AMF)",
@@ -1158,7 +1140,7 @@
    "services": "custody, exchange for money, crypto-to-crypto, order execution, order transmission, transfers"
   },
   {
-   "name": "Monflo, Monflow B.V.",
+   "name": "Monflo",
    "legal_name": "Monflo B.V.",
    "home_state": "NL",
    "authority": "Netherlands Authority for the Financial Markets (AFM)",
@@ -1302,6 +1284,15 @@
    "services": "custody, exchange for money, crypto-to-crypto, transfers"
   },
   {
+   "name": "OSL Pay, WisPay",
+   "legal_name": "EU Internet Ventures B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "",
+   "authorised": "2025-10-08",
+   "services": "exchange for money, crypto-to-crypto, transfers"
+  },
+  {
    "name": "Paybis",
    "legal_name": "SIA \"Paybis Europe\"",
    "home_state": "LV",
@@ -1387,7 +1378,7 @@
    "legal_name": "Ramp Swaps (Ireland) Limited",
    "home_state": "IE",
    "authority": "Central Bank of Ireland (CBI)",
-   "lei": "89450036UW3ID72T1M84.",
+   "lei": "89450036UW3ID72T1M84",
    "authorised": "2025-12-02",
    "services": "exchange for money"
   },
@@ -1419,6 +1410,15 @@
    "services": "custody, trading platform, exchange for money, crypto-to-crypto, placing, transfers"
   },
   {
+   "name": "RGLTD, Cashify",
+   "legal_name": "VAAC Technology B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "724500YJVIN0Q94ZZG58",
+   "authorised": "2026-02-12",
+   "services": "custody, exchange for money, crypto-to-crypto, transfers"
+  },
+  {
    "name": "Ripple Payments Europe S.A.",
    "legal_name": "Ripple Payments Europe S.A.",
    "home_state": "LU",
@@ -1426,6 +1426,15 @@
    "lei": "2549000KEHDV2LWRRZ45",
    "authorised": "2026-06-29",
    "services": "exchange for money, crypto-to-crypto, transfers"
+  },
+  {
+   "name": "Ripple Prime",
+   "legal_name": "Hidden Road Partners CIV NL B.V.",
+   "home_state": "NL",
+   "authority": "Netherlands Authority for the Financial Markets (AFM)",
+   "lei": "549300OOZDNZ3F2XJW21",
+   "authorised": "2024-12-30",
+   "services": "exchange for money, crypto-to-crypto, order execution"
   },
   {
    "name": "Robinhood",
@@ -1509,7 +1518,7 @@
    "services": "custody, exchange for money, crypto-to-crypto, placing, transfers"
   },
   {
-   "name": "Solidgate , SG Digital Assets",
+   "name": "Solidgate, SG Digital Assets",
    "legal_name": "SG Digital Assets Limited",
    "home_state": "CY",
    "authority": "Cyprus Securities and Exchange Commission (CySEC)",
@@ -1704,15 +1713,6 @@
    "authority": "Banco de Portugal",
    "lei": "254900QWGNL1STBZDC19",
    "authorised": "2026-11-11",
-   "services": "custody, exchange for money, crypto-to-crypto, transfers"
-  },
-  {
-   "name": "VAAC Technology B.V.| RGLTD |Cashify",
-   "legal_name": "VAAC Technology B.V.",
-   "home_state": "NL",
-   "authority": "Netherlands Authority for the Financial Markets (AFM)",
-   "lei": "724500YJVIN0Q94ZZG58",
-   "authorised": "2026-02-12",
    "services": "custody, exchange for money, crypto-to-crypto, transfers"
   },
   {

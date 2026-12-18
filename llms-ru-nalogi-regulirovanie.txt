@@ -340,6 +340,7 @@ URL: https://cryptoczechia.com/ru/stati/nadzor-cnb-mica-q4-2026-248-zayavok-ai-k
 - [ČNB: ČNB vydala prvních šest povolení podle nařízení MiCA, 11.02.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vydala-prvnich-sest-povoleni-podle-narizeni-MiCA-00001/)
 - [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
 - [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence. Některým nařídila okamžitě skončit, 28.10.2026](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
 
 ---
 
@@ -456,6 +457,9 @@ URL: https://cryptoczechia.com/ru/stati/pravila-mica-steyblkoiny-emt-chehiya-202
 - EUR-Lex — Регламент (ЕС) 2023/1114 (MiCA, статьи 48–50): https://eur-lex.europa.eu/eli/reg/2023/1114/oj
 - Чешский национальный банк (ČNB) — пресс-релиз от 19 октября 2026 г. (2 заявки EMI): https://www.cnb.cz/
 - e-Sbírka — Закон ЧР № 586/1992 Sb. (`§ 4(1)(zj)` и `§ 4(1)(zk)`): https://www.e-sbirka.cz/sb/1992/586
+- [ESMA: ESMA sets out supervisory expectations on services related to unauthorised stablecoins (ESMA75-113276571-1742), 08.10.2026](https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-supervisory-expectations-services-related-unauthorised)
+- [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence. Některým nařídila okamžitě skončit, 28.10.2026](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
 
 ---
 
