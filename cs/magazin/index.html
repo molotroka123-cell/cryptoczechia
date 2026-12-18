@@ -34,7 +34,8 @@
 <link rel="preload" href="/assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/montserrat-latin-ext-used.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=07aafe26">
+<link rel="preload" as="image" href="/assets/mag/issue01/cs/p01.webp" fetchpriority="high">
+<link rel="stylesheet" href="/assets/site.css?v=90743faa">
 <script src="/assets/theme.js?v=3cc768aa" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "NewsMediaOrganization", "@id": "https://cryptoczechia.com/#org", "name": "CryptoCzechia", "alternateName": ["Crypto Czechia", "Krypto Česko", "Krypto Cesko", "Крипто Чехия", "CryptoCzechia Magazine", "TRENDEDGE s.r.o."], "url": "https://cryptoczechia.com/", "logo": {"@type": "ImageObject", "url": "https://cryptoczechia.com/assets/logo-512.png", "width": 512, "height": 512}, "publishingPrinciples": "https://cryptoczechia.com/editorial-standards/", "correctionsPolicy": "https://cryptoczechia.com/corrections/", "ethicsPolicy": "https://cryptoczechia.com/editorial-standards/", "masthead": "https://cryptoczechia.com/about/#team", "foundingLocation": {"@type": "Place", "name": "Praha, Česká republika"}, "legalName": "TRENDEDGE s.r.o.", "taxID": "24034339", "address": {"@type": "PostalAddress", "streetAddress": "Rybná 716/24", "postalCode": "110 00", "addressLocality": "Praha", "addressCountry": "CZ"}, "email": "info@cryptoczechia.com", "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "email": "info@cryptoczechia.com", "availableLanguage": ["cs", "en", "ru"]}, "sameAs": ["https://medium.com/@molotroka228", "https://cryptoczechia.blogspot.com/", "https://t.me/crypto_czechi", "https://www.trustpilot.com/review/cryptoczechia.com", "https://www.kaggle.com/datasets/kostiantynbunkovskyi/czech-cnb-mica-crypto-licence-register-2026", "https://www.kaggle.com/datasets/kostiantynbunkovskyi/czech-crypto-mica-and-5y-btc-tco-study-2026", "https://www.kaggle.com/kostiantynbunkovskyi", "https://doi.org/10.6084/m9.figshare.35308189.v1", "https://substack.com/@kostiantynbunkovskyi", "https://www.youtube.com/@cryptoczechia", "https://cryptoczechia.cz", "https://www.producthunt.com/products/cryptoczechia-2", "https://github.com/molotroka123-cell/czech-mica-crypto-register-2026", "https://github.com/molotroka123-cell/czech-crypto-tax-2026-guide", "https://github.com/molotroka123-cell/czech-banks-crypto-money-guides-2026", "https://github.com/molotroka123-cell/cryptoczechia-magazine-open-data-2026", "https://molotroka123-cell.github.io/cryptoczechia-magazine-open-data-2026/", "https://cryptoczechia.wordpress.com/", "https://www.firmy.cz/detail/14110333-cryptoczechia-praha-stare-mesto.html", "https://www.zivefirmy.cz/cryptoczechia_f1961884", "https://doi.org/10.5281/zenodo.25097217", "https://www.crunchbase.com/organization/cryptoczechia", "https://www.indiehackers.com/product/cryptoczechia", "https://dev.to/kbunkovskyi_cryptoczechia", "https://teletype.in/@cryptoczechia", "https://njump.me/npub1p473yjd5rwssurk8vguc9la8t5e0t2efqu4ktnru6etqrrrwzlssufasth", "https://molotroka123-cell.github.io/cryptoczechia-magazine-archive/", "https://github.com/molotroka123-cell/cryptoczechia-magazine-archive", "https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026", "https://molotroka123-cell.github.io/cryptoczechia-research-mica-2026/", "https://zenodo.org/records/25097217", "https://zenodo.org/records/25297941", "https://doi.org/10.5281/zenodo.25297941", "https://www.toplist.cz/stat/1844488/"]}, {"@type": "CollectionPage", "name": "Knihovna magazínů", "description": "Prolistujte si knihovnu magazínů CryptoCzechia: všech 30 stran prvního prosincového vydání v tisku A4 online nebo ke stažení v PDF v češtině, angličtině a ruštině.", "url": "https://cryptoczechia.com/cs/magazin/", "inLanguage": "cs", "isPartOf": {"@id": "https://cryptoczechia.com/cs/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Úvod", "item": "https://cryptoczechia.com/cs/"}, {"@type": "ListItem", "position": 2, "name": "Knihovna magazínů", "item": "https://cryptoczechia.com/cs/magazin/"}]}]}</script>
 </head>
@@ -62,28 +63,12 @@
 .mgz-in{max-width:1260px;margin:0 auto;padding:0 20px}
 .mgz a:focus-visible,.mgz button:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px #050505}
 
-/* the wall */
-.mgz-wall{background:var(--mz-wall);color:var(--mz-k);padding:22px 0 40px}
-.mgz-mast{font:800 calc(18.8vw - 7.6px)/.84 var(--mz-d);letter-spacing:-.055em;text-transform:uppercase;margin-left:-.045em}
-.mgz-w{display:block;overflow:hidden;padding-top:.02em}
-.mgz-w>span{display:block;animation:mgz-rise .95s cubic-bezier(.19,.82,.16,1) both}
-.mgz-w+.mgz-w>span{animation-delay:.09s}
-.mgz-date{margin-top:10px;font:700 1rem/1.2 var(--mz-d);text-align:right;animation:mgz-in .7s .45s ease-out both}
-.mgz-plate{display:block;position:relative;width:calc(100% - 6px);margin:18px -20px 0 26px;padding:0;border:0;background:var(--mz-k);color:#fff;cursor:pointer;aspect-ratio:4/3;will-change:transform}
-.mgz-plate-in{position:absolute;inset:0;overflow:hidden;animation:mgz-up .9s .22s cubic-bezier(.19,.82,.16,1) both}
+/* first screen (navy band, cover, coverlines, actions) and the lead with the clip: assets/fix-mag.css (17.12.2026) */
+.mgz-plate-in{position:absolute;inset:0;overflow:hidden}
 .mgz-plate video{display:block;width:100%;height:100%;object-fit:cover}
 .mgz-plate-ico{position:absolute;left:0;bottom:0;display:grid;place-items:center;width:44px;height:44px;background:var(--mz-k);color:#fff}
 .mgz-i-pause,.mgz-plate[data-on] .mgz-i-play{display:none}
 .mgz-plate[data-on] .mgz-i-pause{display:block}
-.mgz-lead{margin-top:28px;animation:mgz-in .8s .5s ease-out both}
-.mgz-lead h2{font:400 1.72rem/1.14 var(--mz-s);letter-spacing:-.012em;text-wrap:balance}
-.mgz-lead p{margin-top:14px;max-width:34em;font:400 1.0625rem/1.58 var(--mz-s)}
-.mgz-acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:22px}
-.mgz-go{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;background:var(--mz-k);color:#fff;font:700 1.0625rem/1 var(--mz-d);text-decoration:none;border-radius:2px;transition:transform .16s ease-out}
-.mgz-go:active{transform:scale(.97)}
-.mgz-pdf{display:inline-flex;align-items:center;gap:9px;min-height:48px;color:var(--mz-k);font:700 1rem/1.2 var(--mz-d);text-decoration:none}
-.mgz-pdf b{font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
-.mgz-pdf span{font-weight:600}
 
 /* contents */
 .mgz-toc{padding-top:46px;padding-bottom:54px;color:var(--ink)}
@@ -147,13 +132,8 @@
 .mgz-eds a{color:var(--mz-acc);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 .mgz-eds em{color:var(--ink-2);font-weight:600}
 
-@keyframes mgz-rise{from{transform:translateY(104%)}to{transform:none}}
-@keyframes mgz-up{from{transform:translateY(34px);opacity:0}to{transform:none;opacity:1}}
-@keyframes mgz-in{from{opacity:0}to{opacity:1}}
 
 @media (hover:hover) and (pointer:fine){
-  .mgz-go:hover{background:#fff;color:var(--mz-k)}
-  .mgz-pdf:hover b{text-decoration-thickness:3px}
   .mgz-part a:hover{color:var(--mz-acc)}
   .reader-btn:hover{color:#fff}
   .dock-nav:hover{background:#fff;color:var(--mz-k);border-color:#fff}
@@ -162,24 +142,11 @@
 }
 @media (min-width:600px){
   .mgz-in{padding:0 24px}
-  .mgz-mast{font-size:calc(18.8vw - 9.1px)}
-  .mgz-plate{width:calc(100% - 2px);margin-right:-24px}
   .lib-thumbs{margin-left:-24px;margin-right:-24px;padding-left:24px;padding-right:24px}
   .mgz-ntx{padding-left:24px;padding-right:24px}
 }
 @media (min-width:900px){
-  .mgz-wall{padding:26px 0 0}
-  .mgz-mast{font-size:min(calc(10.28vw - 5px),124.6px);white-space:nowrap}
-  .mgz-w{display:inline-block;vertical-align:top}
-  .mgz-w+.mgz-w{margin-left:.2em}
-  .mgz-date{margin-top:12px;font-size:1.0625rem}
-  .mgz-hero{display:grid;grid-template-columns:5fr 7fr;gap:0 56px;align-items:start;margin-top:26px}
-  .mgz-plate{grid-column:2;grid-row:1;width:100%;margin:0 0 -84px}
-  .mgz-lead{grid-column:1;grid-row:1;margin:0;padding:10px 0 60px}
-  .mgz-lead h2{font-size:2.5rem;line-height:1.08}
-  .mgz-lead p{font-size:1.125rem;margin-top:20px}
-  .mgz-acts{margin-top:28px}
-  .mgz-toc{display:grid;grid-template-columns:3fr 4.5fr 4.5fr;gap:0 56px;padding-top:132px;padding-bottom:80px}
+  .mgz-toc{display:grid;grid-template-columns:3fr 4.5fr 4.5fr;gap:0 56px;padding-top:72px;padding-bottom:80px}
   .mgz-toc .mgz-h{font-size:min(4.2vw,3.4rem)}
   .mgz-part{margin-top:8px}
   .mgz-reader{padding:64px 0 48px}
@@ -199,30 +166,34 @@
   .mgz-eds strong{grid-row:auto}
 }
 @media (prefers-reduced-motion:reduce){
-  .mgz-w>span,.mgz-date,.mgz-plate-in,.mgz-lead{animation:none}
-  .mgz-go,.dock-nav,.dock-fill,.lib-thumb{transition:none}
+  .dock-nav,.dock-fill,.lib-thumb{transition:none}
 }
 </style>
-  <header class="mgz-wall">
-    <div class="mgz-in">
-      <h1 class="mgz-mast"><span class="mgz-w"><span>Crypto</span></span> <span class="mgz-w"><span>Magazine</span></span></h1>
-      <p class="mgz-date">Číslo 01, prosinec 2026</p>
-      <div class="mgz-hero">
-        <button type="button" class="mgz-plate" id="mgz-plate" aria-label="Zastavit nebo spustit video">
-          <span class="mgz-plate-in"><video id="mgz-video" muted loop playsinline preload="none" width="960" height="720" poster="/assets/mag/wall.webp" data-src="/assets/mag/wall.mp4" aria-hidden="true" tabindex="-1"></video></span>
-          <span class="mgz-plate-ico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path class="mgz-i-pause" d="M7 5v14M17 5v14" fill="none" stroke="currentColor" stroke-width="3.4"/><path class="mgz-i-play" d="M7 4v16l13-8z" fill="currentColor"/></svg></span>
-        </button>
-        <div class="mgz-lead">
-          <h2>Kryptoměny a peníze v Česku: zákony, čísla, fakta</h2>
-          <p>Třicet stran o penězích v Česku. První půlka čísla patří kryptu: kdo má licenci ČNB, jak funguje limit 100 000 Kč a tříletý test, co mění DAC8. Druhá běžnému životu: nájmy, kauce, studentské úspory a daňové slevy.</p>
-          <div class="mgz-acts">
-            <a class="mgz-go" href="#reader-box" id="lib-open-btn">Listovat číslem</a>
-            <a class="mgz-pdf" href="/assets/mag/issue01/CryptoCzechia_Magazine_Issue01_CS.pdf" download><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 3v13m-6-6 6 6 6-6M4 21h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg><b>Stáhnout PDF</b> <span>A4, 10,4 MB</span></a>
-          </div>
-        </div>
+  <header class="mgf">
+    <div class="mgz-in mgf-in">
+      <a class="mgf-cover" href="#reader-box" data-go="1" aria-label="Listovat číslem"><img src="/assets/mag/issue01/cs/p01.webp" alt="Obálka čísla 01" width="794" height="1123" fetchpriority="high" decoding="async"></a>
+      <div class="mgf-head">
+        <h1 class="mgf-h1">Crypto Magazine</h1>
+        <p class="mgf-meta"><strong class="mgf-free">ZDARMA</strong><span>Číslo 01, prosinec 2026</span></p>
+      </div>
+      <ol class="mgf-lines" aria-label="Hlavní témata čísla"><li><a href="#reader-box" data-go="6"><b>06</b><span>Registr MiCA v Česku a Travel Rule</span></a></li><li><a href="#reader-box" data-go="8"><b>08</b><span>Tři roky, sto tisíc korun a éra DAC8</span></a></li><li><a href="#reader-box" data-go="20"><b>20</b><span>Pronájem bytu: kauce § 2254 OZ a podvody</span></a></li><li><a href="#reader-box" data-go="26"><b>26</b><span>Daňové slevy a odpočty v ČR 2026–2027</span></a></li></ol>
+      <div class="mgf-acts">
+        <a class="mgf-dl" href="/assets/mag/issue01/CryptoCzechia_Magazine_Issue01_CS.pdf" download><b>Stáhnout PDF</b><span>A4, 10,4 MB</span></a>
+        <a class="mgf-open" href="#reader-box" id="lib-open-btn">Listovat číslem</a>
       </div>
     </div>
   </header>
+
+  <div class="mgz-in mgz-about">
+    <div class="mgz-lead">
+      <h2>Kryptoměny a peníze v Česku: zákony, čísla, fakta</h2>
+      <p>Třicet stran o penězích v Česku. První půlka čísla patří kryptu: kdo má licenci ČNB, jak funguje limit 100 000 Kč a tříletý test, co mění DAC8. Druhá běžnému životu: nájmy, kauce, studentské úspory a daňové slevy.</p>
+    </div>
+    <button type="button" class="mgz-plate" id="mgz-plate" aria-label="Zastavit nebo spustit video">
+      <span class="mgz-plate-in"><video id="mgz-video" muted loop playsinline preload="none" width="960" height="720" poster="/assets/mag/wall.webp" data-src="/assets/mag/wall.mp4" aria-hidden="true" tabindex="-1"></video></span>
+      <span class="mgz-plate-ico"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path class="mgz-i-pause" d="M7 5v14M17 5v14" fill="none" stroke="currentColor" stroke-width="3.4"/><path class="mgz-i-play" d="M7 4v16l13-8z" fill="currentColor"/></svg></span>
+    </button>
+  </div>
 
   <div class="mgz-in mgz-toc">
     <div><h2 class="mgz-h">V čísle</h2><p class="mgz-toc-note">Klepněte na titulek a magazín se otevře na dané straně.</p></div>
@@ -288,12 +259,12 @@
   </div>
   <div class="wrap foot-bottom"><p>© 2026 CryptoCzechia. Všechna práva vyhrazena.</p><p class="foot-doi" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><a class="doi-badge" href="https://doi.org/10.5281/zenodo.25097217" target="_blank" rel="noopener noreferrer" title="CC-RES-2026-01"><b>DOI</b><span>10.5281/zenodo.25097217</span></a><a class="doi-badge" href="https://doi.org/10.5281/zenodo.25297941" target="_blank" rel="noopener noreferrer" title="CC-RES-2026-02"><b>DOI</b><span>10.5281/zenodo.25297941</span></a></p><p class="foot-langs"><a href="/magazine/" hreflang="en" lang="en">English</a> <a href="/cs/magazin/" hreflang="cs" lang="cs">Čeština</a> <a href="/ru/zhurnal/" hreflang="ru" lang="ru">Русский</a></p></div>
 </footer>
-<aside class="subpop" data-subpop hidden aria-label="Jedno vydání denně, bez spamu"><button type="button" class="subpop-x" data-subpop-no aria-label="Zavřít">×</button><img class="subpop-img" src="/assets/img/subpop-poster.webp" width="640" height="836" alt="" loading="lazy"><div class="subpop-t"><p class="subpop-h">Jedno vydání denně, bez spamu</p><p>Peníze, daně, bydlení a krypto v Česku: na Telegramu nebo e-mailem.</p><div class="subpop-b"><a class="btn btn-tg" data-subpop-yes href="https://t.me/crypto_czechi" rel="noopener" target="_blank">Náš Telegram (RU)</a></div><form class="nl subpop-nl" data-nl data-lang="cs" data-ok="Hotovo! První e-mail přijde večer." data-err="Nepodařilo se, zkuste to prosím znovu" data-bad="Zadejte platný e-mail" action="#" method="post" novalidate><div class="nlm-row"><input name="email" type="email" required autocomplete="email" inputmode="email" aria-label="Váš e-mail" placeholder="Váš e-mail"><button class="btn btn-blue" type="submit">Odebírat</button></div><p class="nl-msg" role="status" aria-live="polite" hidden></p></form></div></aside>
+<aside class="subpop" data-subpop hidden aria-label="Jedno vydání denně, bez spamu"><button type="button" class="subpop-x" data-subpop-no aria-label="Zavřít">×</button><img class="subpop-img" src="/assets/img/subpop-poster.webp" width="640" height="836" alt="" loading="lazy"><div class="subpop-t"><p class="subpop-h">Jedno vydání denně, bez spamu</p><p>Peníze, daně, bydlení a krypto v Česku: na Telegramu nebo e-mailem.</p><form class="nl subpop-nl" data-nl data-lang="cs" data-ok="Hotovo! První e-mail přijde večer." data-err="Nepodařilo se, zkuste to prosím znovu" data-bad="Zadejte platný e-mail" action="#" method="post" novalidate><div class="nlm-row"><input name="email" type="email" required autocomplete="email" inputmode="email" aria-label="Váš e-mail" placeholder="Váš e-mail"><button class="btn btn-blue" type="submit">Odebírat</button></div><p class="nl-msg" role="status" aria-live="polite" hidden></p></form></div></aside>
 <script src="/assets/journey.js?v=bbc3d03d" defer></script>
 <script src="/assets/find.js?v=f81d55c3" defer></script>
 <script src="/assets/behavior.js?v=2d17643b" defer></script>
-<script src="/assets/site.js?v=02d868d0" defer></script>
+<script src="/assets/site.js?v=1640fff4" defer></script>
 <script src="/assets/consent.js?v=883230ac" defer></script>
-<script src="/assets/assist.js?v=ab200d32" data-v="en:cd2cd556,cs:df7c01a3,ru:5d82249f" defer></script>
+<script src="/assets/assist.js?v=02a91d25" data-v="en:68c71224,cs:ff799550,ru:7b87d3fa" defer></script>
 </body>
 </html>
