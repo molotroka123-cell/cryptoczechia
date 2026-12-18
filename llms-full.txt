@@ -1629,6 +1629,8 @@ For fake bankers, "safe accounts" and investments, see our [article on crypto sc
 
 What counts is not what the sender looks like but what the message wants. A link plus urgency plus a payment means fraud. Verify another way: the official app, an address you type, a call to the number on your card.
 
+If a message asks for a seed phrase or a crypto transfer, it is a scam too: more on the [seed phrase](article:seed-fraze) and [crypto scams in Czechia](article:podvody).
+
 *Sources: [Policie ČR – smishing](https://archiv.policie.gov.cz/clanek/prevence-rady-a-doporuceni-smishing.aspx), [Policie ČR – fake SMS posing as ČSSZ](https://archiv.policie.gov.cz/clanek/pozor-na-podvodne-sms-58163.aspx), [Policie ČR – a "child" asking for money](https://archiv.policie.gov.cz/clanek/jak-se-zachovat-kdyz-vam-pise-dite-o-penize.aspx), [ČTÚ – anti-spoofing measures and number 7726](https://ctu.gov.cz/opatreni-uradu-proti-spoofingu-funguji-blokovany-jsou-miliony-hovoru-mesicne-pocet-podvodu-klesa), [Exekutorská komora ČR](https://ekcr.cz/aktuality/2024/05/24/podvodne-sms-upozorneni), Česká pošta (ceskaposta.cz), ČSOB (csob.cz), Česká spořitelna (csas.cz), O2 (o2.cz), Vodafone (vodafone.cz), T-Mobile (t-mobile.cz). This article is not legal or investment advice.*
 
 ---
@@ -1815,6 +1817,8 @@ Yes. The same words in a different order are a different number and a different 
 ### What should I do if someone has seen my seed phrase?
 
 Treat it as compromised: create a new wallet with a new phrase and move the funds to it. Kaspersky also advises this in its analysis of SparkCat.
+
+How scammers try to get a seed phrase by SMS and phone is covered in our articles on [scam SMS](article:podvodne-sms) and [crypto scams in Czechia](article:podvody).
 
 ## Sources
 
@@ -2448,6 +2452,8 @@ Speed is crucial. Proceed in this order:
 If you suspect that a company is providing crypto-asset services without authorisation, you can also report it to the ČNB via its online form.
 
 Scammers often write in messengers: what is actually protected in your chats is covered in our guide to [Telegram encryption](article:telegram-sifrovani). Fresh warnings and scam breakdowns are collected in our [security section](/category/security/).
+
+Scam text messages by type and what to do after a click: [how to spot them in 10 seconds](article:podvodne-sms).
 
 ## Sources
 
@@ -4867,6 +4873,8 @@ Falešné bankéře, „bezpečné účty“ a investice popisuje [článek o kr
 
 Nerozhoduje, jak vypadá odesílatel, ale co po vás zpráva chce. Odkaz plus spěch plus platba znamená podvod. Ověřujte jinou cestou: oficiální aplikací, ručně napsanou adresou, telefonem na číslo z karty. Nestyďte se, že jste kliknuli. Podvodníci uspějí i u opatrných lidí, kteří zrovna čekají balík.
 
+Pokud zpráva chce seed frázi nebo převod kryptoměn, jde také o podvod: více o [seed frázi](article:seed-fraze) a [kryptopodvodech v Česku](article:podvody).
+
 *Zdroje: [Policie ČR – smishing](https://archiv.policie.gov.cz/clanek/prevence-rady-a-doporuceni-smishing.aspx), [Policie ČR – podvodné SMS z ČSSZ](https://archiv.policie.gov.cz/clanek/pozor-na-podvodne-sms-58163.aspx), [Policie ČR – zpráva „dítěte“ o peníze](https://archiv.policie.gov.cz/clanek/jak-se-zachovat-kdyz-vam-pise-dite-o-penize.aspx), [ČTÚ – opatření proti spoofingu a číslo 7726](https://ctu.gov.cz/opatreni-uradu-proti-spoofingu-funguji-blokovany-jsou-miliony-hovoru-mesicne-pocet-podvodu-klesa), [Exekutorská komora ČR](https://ekcr.cz/aktuality/2024/05/24/podvodne-sms-upozorneni), Česká pošta (ceskaposta.cz), ČSOB (csob.cz), Česká spořitelna (csas.cz), O2 (o2.cz), Vodafone (vodafone.cz), T-Mobile (t-mobile.cz). Článek není právní ani investiční poradenství.*
 
 ---
@@ -5053,6 +5061,8 @@ Ano. Stejná slova v jiném pořadí jsou jiné číslo a jiná peněženka a ne
 Považovat ji za kompromitovanou: vytvořit novou peněženku s novou frází a převést na ni prostředky. Radí to i Kaspersky v rozboru SparkCat.
 
 **K tématu:** [dědictví kryptoměn v Česku: notář, klíče a daň](/cs/clanky/dedictvi-kryptomen-v-cesku-2026/).
+
+Jak podvodníci lákají seed frázi přes SMS a telefon, popisujeme v článcích o [podvodných SMS](article:podvodne-sms) a [kryptopodvodech v Česku](article:podvody).
 
 ## Zdroje
 
@@ -5670,6 +5680,8 @@ Rychlost rozhoduje. Postupujte v tomto pořadí:
 Pokud máte podezření, že některá firma poskytuje služby s kryptoaktivy bez povolení, můžete to oznámit také ČNB přes její elektronický formulář.
 
 Podvodníci často píší v komunikátorech: co je v konverzacích skutečně chráněno, rozebíráme v článku o [šifrování Telegramu](article:telegram-sifrovani). Další varování a rozbory podvodů najdete v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
+
+Podvodné SMS podle typů a co dělat po kliknutí: [jak je poznat za 10 sekund](article:podvodne-sms).
 
 ## Zdroje
 
@@ -7950,6 +7962,8 @@ O2 на странице поддержки советует не открыва
 
 Главное не то, как выглядит отправитель, а то, чего сообщение хочет. Ссылка плюс спешка плюс оплата означает обман. Проверяйте другим путём: через официальное приложение, вручную набранный адрес, звонком на номер с карты. Не стыдитесь, если нажали: мошенники обманывают и осторожных людей, которые как раз ждут посылку.
 
+Если в сообщении просят сид-фразу или перевести криптовалюту, это тоже мошенничество: подробнее о [сид-фразе](article:seed-fraze) и [криптомошенничестве в Чехии](article:podvody).
+
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
 
 *Источники: [Policie ČR – смишинг](https://archiv.policie.gov.cz/clanek/prevence-rady-a-doporuceni-smishing.aspx), [Policie ČR – SMS от имени ČSSZ](https://archiv.policie.gov.cz/clanek/pozor-na-podvodne-sms-58163.aspx), [Policie ČR – «ребёнок» просит деньги](https://archiv.policie.gov.cz/clanek/jak-se-zachovat-kdyz-vam-pise-dite-o-penize.aspx), [ČTÚ – меры против спуфинга и номер 7726](https://ctu.gov.cz/opatreni-uradu-proti-spoofingu-funguji-blokovany-jsou-miliony-hovoru-mesicne-pocet-podvodu-klesa), [Exekutorská komora ČR](https://ekcr.cz/aktuality/2024/05/24/podvodne-sms-upozorneni), Česká pošta (ceskaposta.cz), ČSOB (csob.cz), Česká spořitelna (csas.cz), O2 (o2.cz), Vodafone (vodafone.cz), T-Mobile (t-mobile.cz). Статья не является юридической или инвестиционной консультацией.*
@@ -8144,6 +8158,8 @@ URL: https://cryptoczechia.com/ru/stati/seed-fraza-12-slov-kak-rabotaet/ | Publi
 Считать её скомпрометированной: создать новый кошелёк с новой фразой и перевести на него средства. Так советует и «Лаборатория Касперского» в разборе SparkCat.
 
 **По теме:** [как передать криптовалюту по наследству в Чехии: нотариус, ключи и налог](/ru/stati/kriptovalyuta-po-nasledstvu-v-chehii-2026/).
+
+Как мошенники выманивают сид-фразу по SMS и телефону, мы разобрали в статьях о [мошеннических SMS](article:podvodne-sms) и [криптомошенничестве в Чехии](article:podvody).
 
 ## Источники
 
@@ -8775,6 +8791,8 @@ URL: https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/ | Publis
 Мошенники часто пишут в мессенджерах: что на самом деле защищено в переписке, мы разобрали в материале о [шифровании Telegram](article:telegram-sifrovani). Свежие предупреждения и разборы схем собраны в разделе [Безопасность](/ru/kategoriya/bezopasnost/).
 
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
+
+Мошеннические SMS по типам и что делать после клика: [как распознать за 10 секунд](article:podvodne-sms).
 
 ## Источники
 
