@@ -379,9 +379,9 @@ Důvod k bezstarostnosti to ale není: veřejná chyba bez opravy je dárek pro 
 
 - **Neinstalujte nové aplikace od neznámých vývojářů**, zvlášť „kryptopeněženky“, „obchodní boty“ a „bezplatné VPN“. Smažte, co nepoužíváte.
 - **Neukládejte seed frázi jako fotku nebo poznámku.** Média patří do oblasti, ke které chyba dává přístup. Fráze patří na papír nebo kov, ne do galerie.
-- **Hardwarová peněženka je v bezpečí**: její klíče nejsou uložené v iPhonu.
+- **Hardwarová peněženka je v bezpečí**: její klíče nejsou uložené v iPhonu. Jak peněženku vybrat, rozebíráme v článku [o kryptopeněženkách](article:wallet).
 - **Zapněte automatické aktualizace** (Nastavení → Obecné → Aktualizace softwaru) a opravu nainstalujte, jakmile ji Apple vydá.
-- **Neinstalujte konfigurační profily a „beta certifikáty“** z odkazů v chatech.
+- **Neinstalujte konfigurační profily a „beta certifikáty“** z odkazů v chatech. Jak takové odkazy poznat, jsme psali u [podvodných SMS](article:podvodne-sms).
 
 ## Co bude dál
 

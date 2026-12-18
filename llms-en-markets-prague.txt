@@ -361,9 +361,9 @@ That is no reason to relax: a public, unpatched flaw is a gift to malware author
 
 - **Do not install new apps from unknown developers**, especially "crypto wallets", "trading bots" and "free VPNs". Delete apps you do not use.
 - **Do not keep your seed phrase as a photo or a note.** The media library is within reach of the flaw. The phrase belongs on paper or metal, not in your gallery.
-- **A hardware wallet is safe**: its keys are not stored on the iPhone.
+- **A hardware wallet is safe**: its keys are not stored on the iPhone. How to choose one: our [guide to crypto wallets](article:wallet).
 - **Turn on automatic updates** (Settings → General → Software Update) and install the fix as soon as Apple releases it.
-- **Do not install configuration profiles or "beta certificates"** from links in chats.
+- **Do not install configuration profiles or "beta certificates"** from links in chats. How to spot such links: our piece on [scam SMS](article:podvodne-sms).
 
 ## What next
 

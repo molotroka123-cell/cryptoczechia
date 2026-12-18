@@ -1693,7 +1693,7 @@ A PVV senator called a tax on paper gains on directly held crypto and insurance 
 
 ## What it means for Czechia
 
-For a resident of Czechia without Dutch tax status nothing changes before 2029; for everyone else it is an example of how a neighbour handles unrealised gains. In Czechia, according to our study [CC-RES-2026-02](article:cc-research-2026-02), a crypto gain in 2026 falls under the general 15% and 23% scale and tax arises on sale. This compares facts; it is not a ranking of countries and not tax advice.
+For a resident of Czechia without Dutch tax status nothing changes before 2029; for everyone else it is an example of how a neighbour handles unrealised gains. In Czechia, according to our study [CC-RES-2026-02](article:cc-research-2026-02), a crypto gain in 2026 falls under the general 15% and 23% scale and tax arises on sale. This compares facts; it is not a ranking of countries and not tax advice. How crypto is taxed in Czechia today is in our [crypto tax guide](article:dane), and what to do before the year ends in the [tax checklist for 31 December](article:czech-crypto-tax-year-end-2026-checklist).
 
 ## Sources
 
@@ -1747,7 +1747,7 @@ The ESMA statement names no firms and introduces no new rules: it reminds reader
 4. **Do not answer those who write first.** Real support never asks for a seed phrase, a password or remote access and does not rush you with "within an hour or we block you". Answer only through the official app or a website you opened yourself.
 5. **Save your transaction history.** Export trades and withdrawals to CSV: you will need it for your tax return.
 
-Absence from the register does not by itself mean the service is fraudulent: it may be listed under another legal entity. So first the check, then a test withdrawal, then the rest.
+Absence from the register does not by itself mean the service is fraudulent: it may be listed under another legal entity. So first the check, then a test withdrawal, then the rest. A step-by-step check of the ČNB and ESMA registers is in our guide [how to check a MiCA licence](article:licence).
 
 ## Sources
 

@@ -1885,7 +1885,7 @@ Senátor za PVV označil daň z papírových zisků u přímého krypta a pojist
 
 ## Co to znamená pro Česko
 
-Pro obyvatele Česka s nizozemským daňovým statusem se do roku 2029 nic nemění, pro ostatní je to příklad, jak sousedé řeší nerealizovaný zisk. V Česku se podle naší studie [CC-RES-2026-02](article:cc-research-2026-02) výnos z krypta v roce 2026 zdaňuje podle obecné sazby 15 % a 23 % a daň vzniká při prodeji. Jde o srovnání faktů, ne o žebříček zemí ani daňové poradenství.
+Pro obyvatele Česka s nizozemským daňovým statusem se do roku 2029 nic nemění, pro ostatní je to příklad, jak sousedé řeší nerealizovaný zisk. V Česku se podle naší studie [CC-RES-2026-02](article:cc-research-2026-02) výnos z krypta v roce 2026 zdaňuje podle obecné sazby 15 % a 23 % a daň vzniká při prodeji. Jde o srovnání faktů, ne o žebříček zemí ani daňové poradenství. Jak se krypto v Česku daní dnes, popisuje [průvodce daněmi z kryptoměn](article:dane) a co stihnout do konce roku [daňový checklist do 31. prosince](article:czech-crypto-tax-year-end-2026-checklist).
 
 ## Zdroje
 
@@ -1939,7 +1939,7 @@ Prohlášení ESMA nejmenuje žádné firmy a nezavádí nová pravidla: připom
 4. **Neodpovídejte těm, kdo píší jako první.** Skutečná podpora nechce seed frázi, heslo ani vzdálený přístup a nespěchá „do hodiny, jinak zablokujeme“. Odpovídejte jen přes oficiální aplikaci nebo web, který jste otevřeli sami.
 5. **Uložte historii operací.** Exportujte obchody a výběry do CSV: budou potřeba k daňovému přiznání.
 
-Absence v registru sama o sobě neznamená, že je služba podvodná: mohla být zapsána pod jinou právnickou osobou. Proto nejdřív kontrola, potom zkušební výběr, potom zbytek.
+Absence v registru sama o sobě neznamená, že je služba podvodná: mohla být zapsána pod jinou právnickou osobou. Proto nejdřív kontrola, potom zkušební výběr, potom zbytek. Postup kontroly v registrech ČNB a ESMA popisuje průvodce [jak ověřit licenci MiCA](article:licence).
 
 ## Zdroje
 
