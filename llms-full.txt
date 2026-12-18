@@ -787,6 +787,9 @@ Usually yes. Securities pass through the normal probate procedure. Self-custodie
 - Regulation (EU) 2023/1114 on markets in crypto-assets (MiCA)
 - Act No. 89/2012 Coll., Civil Code (Občanský zákoník)
 - Finanční správa: overview of tax changes for 2026
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Garanční systém finančního trhu: Výše náhrady (pojištění vkladů do 100 000 EUR)](https://www.garancnisystem.cz/vyse-nahrady)
+- [Garanční fond obchodníků s cennými papíry: náhrada klientům do 20 000 EUR](https://www.gfo.cz/)
 
 ## Read next on CryptoCzechia
 
@@ -1283,12 +1286,12 @@ If you are interested in transfers and checks at banks, see our [breakdown of Cz
 ## Sources
 
 - Garanční systém finančního trhu, "O pojištění vkladů": https://www.garancnisystem.cz/o-pojisteni-vkladu
-- GSFT, "Výše náhrady": https://www.garancnisystem.cz/vyse-nahrady
-- GSFT, "Pojištěné vklady": https://www.garancnisystem.cz/pojistene-vklady
+- [GSFT, "Výše náhrady"](https://www.garancnisystem.cz/vyse-nahrady)
+- [GSFT, "Pojištěné vklady"](https://www.garancnisystem.cz/pojistene-vklady)
 - GSFT, "Pojištěné instituce": https://www.garancnisystem.cz/pojistene-instituce
 - GSFT, "Otázky a odpovědi": https://www.garancnisystem.cz/FPV-otazky-a-odpovedi
 - GSFT, "Získání náhrady": https://www.garancnisystem.cz/ziskani-nahrady
-- GSFT, "Probíhající výplaty": https://www.garancnisystem.cz/probihajici-vyplaty
+- [GSFT, "Probíhající výplaty"](https://www.garancnisystem.cz/probihajici-vyplaty)
 - GSFT, "Slovníček": https://www.garancnisystem.cz/slovnicek/
 - GSFT, "Legislativa": https://www.garancnisystem.cz/legislativa-FPV (Act No. 21/1992 Coll. on banks, section 41a et seq.; Directive 2014/49/EU)
 
@@ -2756,9 +2759,9 @@ Example: on a CZK 10,000 purchase, a one-percentage-point difference in spread o
 
 ## Sources
 
-- Coinmate: Fees (price list, as of 1 Dec 2026) (coinmate.io)
+- [Coinmate: Fees (price list, as of 1 Dec 2026)](https://coinmate.io/fees)
 - Kraken: Fee schedule (as of 1 Dec 2026) (kraken.com)
-- Kraken Pro: Spot fees (as of 1 Dec 2026) (kraken.com)
+- [Kraken Pro: Spot fees (as of 1 Dec 2026)](https://www.kraken.com/pro/fees)
 - Kraken Support: Cash deposit options, fees, minimums and processing times (support.kraken.com)
 - Revolut Digital Assets Europe Ltd: Retail Crypto Fees (PDF) (cdn.revolut.com)
 - Bitpanda: Cost Transparency Crypto-Assets, version 4.0.0 dated 8 July 2026 (PDF) (cdn.bitpanda.com)
@@ -3181,6 +3184,8 @@ Yes. EU **DAC8** mandates automatic reporting of user identities and crypto tran
 - Czech National Bank (ČNB) — Register of Crypto-Asset Service Providers (MiCA, Dec 2026)
 - National Bank of Slovakia (NBS) — MiCA CASP Supervision Portal
 - Polish Personal Income Tax Act (Ustawa o PIT, Art. 30b — PIT-38) & EU Directive (EU) 2023/2226 (DAC8)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
 
 ---
 
@@ -3225,6 +3230,11 @@ Under the EU Travel Rule (Regulation 2023/1113), regulated venues require addres
 The table is based on the public retail fee schedules of Coinmate, Anycoin, SimpleCoin, Kraken and Bitstamp, checked in December 2026, together with the ČNB register (JERRS) and the ESMA interim MiCA register. Fees change; check the provider's current price list before you pay.
 
 This benchmark is published as open editorial research by **CryptoCzechia** (TRENDEDGE s.r.o., Prague). Journalists, analysts and Czech media outlets may freely quote this table with attribution to **CryptoCzechia.com — Czech Crypto Exchange Fee Comparison (December 2026)**. Press enquiries: `info@cryptoczechia.com`.
+
+## Sources
+
+- [Coinmate: Fees (ceník poplatků, ověřeno 17.12.2026)](https://coinmate.io/fees)
+- [ESMA: Markets in Crypto-Assets Regulation (MiCA) – interim MiCA register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
 
 ---
 
@@ -4006,6 +4016,9 @@ Obvykle ano. Cenné papíry projdou běžným dědickým řízením. U vlastníh
 - Nařízení (EU) 2023/1114 o trzích kryptoaktiv (MiCA)
 - Zákon č. 89/2012 Sb., občanský zákoník
 - Finanční správa: přehled daňových změn pro rok 2026
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Garanční systém finančního trhu: Výše náhrady (pojištění vkladů do 100 000 EUR)](https://www.garancnisystem.cz/vyse-nahrady)
+- [Garanční fond obchodníků s cennými papíry: náhrada klientům do 20 000 EUR](https://www.gfo.cz/)
 
 ## Čtěte dále na CryptoCzechia
 
@@ -4506,12 +4519,12 @@ Zajímají-li vás převody a kontroly v bankách, přečtěte si [rozbor o čes
 ## Zdroje
 
 - Garanční systém finančního trhu, „O pojištění vkladů“: https://www.garancnisystem.cz/o-pojisteni-vkladu
-- GSFT, „Výše náhrady“: https://www.garancnisystem.cz/vyse-nahrady
-- GSFT, „Pojištěné vklady“: https://www.garancnisystem.cz/pojistene-vklady
+- [GSFT, „Výše náhrady“](https://www.garancnisystem.cz/vyse-nahrady)
+- [GSFT, „Pojištěné vklady“](https://www.garancnisystem.cz/pojistene-vklady)
 - GSFT, „Pojištěné instituce“: https://www.garancnisystem.cz/pojistene-instituce
 - GSFT, „Otázky a odpovědi“: https://www.garancnisystem.cz/FPV-otazky-a-odpovedi
 - GSFT, „Získání náhrady“: https://www.garancnisystem.cz/ziskani-nahrady
-- GSFT, „Probíhající výplaty“: https://www.garancnisystem.cz/probihajici-vyplaty
+- [GSFT, „Probíhající výplaty“](https://www.garancnisystem.cz/probihajici-vyplaty)
 - GSFT, „Slovníček“: https://www.garancnisystem.cz/slovnicek/
 - GSFT, „Legislativa“: https://www.garancnisystem.cz/legislativa-FPV (zákon č. 21/1992 Sb., o bankách, § 41a a násl.; směrnice 2014/49/EU)
 
@@ -5986,9 +5999,9 @@ Příklad: u nákupu za 10 000 Kč znamená rozdíl 1 procentního bodu ve sprea
 
 ## Zdroje
 
-- Coinmate: Poplatky (ceník, stav k 1. 12. 2026) (coinmate.io)
+- [Coinmate: Poplatky (ceník, stav k 1. 12. 2026)](https://coinmate.io/fees)
 - Kraken: Fee schedule (stav k 1. 12. 2026) (kraken.com)
-- Kraken Pro: Spot fees (stav k 1. 12. 2026) (kraken.com)
+- [Kraken Pro: Spot fees (stav k 1. 12. 2026)](https://www.kraken.com/pro/fees)
 - Kraken Support: Cash deposit options, fees, minimums and processing times (support.kraken.com)
 - Revolut Digital Assets Europe Ltd: Retail Crypto Fees (PDF) (cdn.revolut.com)
 - Bitpanda: Cost Transparency Crypto-Assets, verze 4.0.0 z 8. 7. 2026 (PDF) (cdn.bitpanda.com)
@@ -6399,6 +6412,8 @@ Ano. Díky evropskému pasu (passportingu) podle nařízení **MiCA (EU 2023/111
 - Zákon č. 32/2025 Sb. a zákon č. 586/1992 Sb., o daních z příjmů (ČR)
 - ČNB — Registr poskytovatelů služeb souvisejících s kryptoaktivy (MiCA, prosinec 2026)
 - NBS (Slovensko) & Ustawa o PIT Art. 30b (Polsko) & směrnice EU DAC8
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
 
 ---
 
@@ -6443,6 +6458,11 @@ Podle evropského pravidla Travel Rule (nařízení EU 2023/1113) vyžadují reg
 Tabulka vychází z veřejných retailových ceníků platforem Coinmate, Anycoin, SimpleCoin, Kraken a Bitstamp ověřených v prosinci 2026 a z registru ČNB (JERRS) a prozatímního registru MiCA u ESMA. Poplatky se mění, před platbou si proto zkontrolujte aktuální ceník poskytovatele.
 
 Tato srovnávací studie je součástí otevřených dat redakce **CryptoCzechia** (TRENDEDGE s.r.o., Praha). Média, analytici a autoři mohou tabulku a zjištění volně citovat s uvedením zdroje: **CryptoCzechia.com — Srovnání poplatků kryptosměnáren v ČR (prosinec 2026)**. Pro komentář redakce pište na `info@cryptoczechia.com`.
+
+## Zdroje
+
+- [Coinmate: Fees (ceník poplatků, ověřeno 17.12.2026)](https://coinmate.io/fees)
+- [ESMA: Markets in Crypto-Assets Regulation (MiCA) – interim MiCA register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
 
 ---
 
@@ -7083,6 +7103,9 @@ ETP торгуется только в часы работы биржи по б�
 - Регламент (ЕС) 2023/1114 о рынках криптоактивов (MiCA)
 - Zákon č. 89/2012 Sb., občanský zákoník (Гражданский кодекс)
 - Finanční správa: обзор налоговых изменений на 2026 год
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Garanční systém finančního trhu: Výše náhrady (pojištění vkladů do 100 000 EUR)](https://www.garancnisystem.cz/vyse-nahrady)
+- [Garanční fond obchodníků s cennými papíry: náhrada klientům do 20 000 EUR](https://www.gfo.cz/)
 
 ## Читайте также на CryptoCzechia
 
@@ -7593,12 +7616,12 @@ URL: https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-ev
 ## Источники
 
 - Garanční systém finančního trhu, «O pojištění vkladů»: https://www.garancnisystem.cz/o-pojisteni-vkladu
-- GSFT, «Výše náhrady»: https://www.garancnisystem.cz/vyse-nahrady
-- GSFT, «Pojištěné vklady»: https://www.garancnisystem.cz/pojistene-vklady
+- [GSFT, «Výše náhrady»](https://www.garancnisystem.cz/vyse-nahrady)
+- [GSFT, «Pojištěné vklady»](https://www.garancnisystem.cz/pojistene-vklady)
 - GSFT, «Pojištěné instituce»: https://www.garancnisystem.cz/pojistene-instituce
 - GSFT, «Otázky a odpovědi»: https://www.garancnisystem.cz/FPV-otazky-a-odpovedi
 - GSFT, «Získání náhrady»: https://www.garancnisystem.cz/ziskani-nahrady
-- GSFT, «Probíhající výplaty»: https://www.garancnisystem.cz/probihajici-vyplaty
+- [GSFT, «Probíhající výplaty»](https://www.garancnisystem.cz/probihajici-vyplaty)
 - GSFT, «Slovníček»: https://www.garancnisystem.cz/slovnicek/
 - GSFT, «Legislativa»: https://www.garancnisystem.cz/legislativa-FPV (zákon č. 21/1992 Sb., o bankách, § 41a a násl.; směrnice 2014/49/EU)
 
@@ -9669,6 +9692,8 @@ URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptu-i-mica-chehiya-slovakiy
 ## Источники
 - Закон ЧР № 32/2025 Sb. и Реестр CASP ЧНБ (декабрь 2026)
 - NBS (Словакия), Ustawa o PIT Art. 30b (Польша), директива ЕС DAC8 (2023/2226)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
 
 ---
 
@@ -9715,5 +9740,10 @@ URL: https://cryptoczechia.com/ru/stati/sravnenie-komissij-cheshskih-kriptoobmen
 Это сравнительное исследование относится к открытым данным редакции **CryptoCzechia** (TRENDEDGE s.r.o., Прага). Журналисты и аналитики могут свободно цитировать таблицу и выводы со ссылкой на источник: **CryptoCzechia.com — Сравнение комиссий криптообменников в Чехии (декабрь 2026)**. Пресс-контакт: `info@cryptoczechia.com`.
 
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Источники
+
+- [Coinmate: Fees (ceník poplatků, ověřeno 17.12.2026)](https://coinmate.io/fees)
+- [ESMA: Markets in Crypto-Assets Regulation (MiCA) – interim MiCA register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
 
 ---

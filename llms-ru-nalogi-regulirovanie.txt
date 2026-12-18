@@ -337,6 +337,9 @@ URL: https://cryptoczechia.com/ru/stati/nadzor-cnb-mica-q4-2026-248-zayavok-ai-k
 - Чешский национальный банк (ČNB): пресс-релизы от 11 февраля, 1 июля и 19 октября 2026 г.: https://www.cnb.cz/
 - CASP Tracker / временный реестр ESMA (срез 3 декабря 2026 г.): https://casptracker.eu/
 - Регламент (ЕС) 2023/1114 (MiCA) и Закон ЧР № 31/2025 Sb., о цифровизации финансового рынка
+- [ČNB: ČNB vydala prvních šest povolení podle nařízení MiCA, 11.02.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vydala-prvnich-sest-povoleni-podle-narizeni-MiCA-00001/)
+- [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 
 ---
 

@@ -649,6 +649,9 @@ Burzy zapsané v našem [registru licencovaných kryptoslužeb](/cs/licencovane-
 - Česká národní banka (ČNB) — registr JERRS a dohled MiCA: https://www.cnb.cz/cnb/jerrs
 - Zákon č. 360/2025 Sb., kterým se mění zákon č. 586/1992 Sb., o daních z příjmů: https://www.e-sbirka.cz/sb/1992/586
 - CryptoCzechia Research Lab — Studie CC-RES-2026-01 v2.0 (tarify ETP Xetra k 10. 12. 2026)
+- [Partners Banka: Partners Banka jako první banka v Česku umožní nákup bitcoinu, 05.08.2026](https://www.partnersbanka.cz/partners-banka-jako-prvni-banka-v-cesku-umozni-nakup-bitcoinu)
+- [Partners Banka: Bitcoin v bankovní apce (podmínky služby)](https://www.partnersbanka.cz/bitcoin)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
 
 ---
 
@@ -892,6 +895,9 @@ V ostatních případech se zisk daní sazbou **15 %** (resp. **23 %** nad limit
 - Ministerstvo financí ČR: https://www.mfcr.cz/
 - Finanční analytický úřad (FAÚ): https://fau.gov.cz/
 - Studie CryptoCzechia Research Lab (CC-RES-2026-01): https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o dan
 
 ---
 
@@ -937,6 +943,9 @@ V celé EU platí pravidlo **Travel Rule**: při výběru kryptoměn z burzy na 
 - Česká národní banka (ČNB — regulace MiCA): https://www.cnb.cz/
 - ESMA (Markets in Crypto-Assets Regulation): https://www.esma.europa.eu/
 - Finanční správa ČR: https://financnisprava.gov.cz/
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
 
 ---
 
@@ -1000,6 +1009,7 @@ Jakmile oběť odevzdá přihlašovací údaje k BankID nebo kopii dokladu, podv
 - Finanční správa ČR: https://financnisprava.gov.cz/
 - Seznam Zprávy, zpravodajství k výpadku MV ČR a eDokladů (10. 12. 2026): https://www.seznamzpravy.cz/
 - Novinky.cz, zprávy k útokům na Finanční správu a MV ČR (10. 12. 2026): https://www.novinky.cz/
+- [ISVS.cz: Kyberútok na Ministerstvo
 
 ---
 
@@ -1985,72 +1995,5 @@ Ano, kontrolor DPP se musí při kontrole prokázat služebním odznakem a na vy
 - [Dopravní podnik hl. m. Prahy (DPP): Přepravní kontrola a pokuty](https://www.dpp.cz/jizdne/prepravni-kontrola)
 - [Pražská integrovaná doprava (PID): Tarif a smluvní přepravní podmínky](https://pid.cz/tarif/)
 - [PID Lítačka: oficiální portál a mobilní aplikace](https://www.pidlitacka.cz/)
-
----
-
-## Kdo drží bitcoiny Trump Media: co říkají dokumenty, co tvrdí Anchorage a co ukazuje blockchain
-URL: https://cryptoczechia.com/cs/clanky/trump-media-kdo-drzi-bitcoiny-kustod/ | Category: trhy | Updated: 2026-12-06
-
-**Dne 4. prosince 2026 Anchorage Digital sdělila CoinDesku, že pro Trump Media nikdy nedržela bitcoin, ačkoli ji společnost uvedla jako kustoda v oznámeních podaných u SEC.** Je to důležité, protože kustod rozhoduje o tom, čí mince leží na které adrese a kdo s nimi může nakládat (jak se úschova liší od vlastní peněženky, vysvětluje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/)). Část bitcoinů společnosti je nyní zastavena u půjček za 450 milionů dolarů, takže otázka, kde mince jsou a komu patří, přímo souvisí s tím, co se stane při poklesu ceny (viz [lekce o páce a likvidacích](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/)). Jde o firmu, nikoli o osobní peníze Donalda Trumpa.
-
-Souvislosti: [margin call u bitcoinové půjčky](article:trump-media-margin-call) a [první data trackerů o přesunu 575,5 BTC](article:trump-media-onchain-custody). Tady vše skládáme do jedné posloupnosti.
-
-## Co společnost napsala v roce 2025
-
-Zpráva z 27. května 2025 o navýšení kapitálu zhruba o 2,5 miliardy dolarů (příloha podání u SEC) uvádí: „Crypto.com a Anchorage Digital zajistí úschovu bitcoinové rezervy Trump Media.“ Podle CoinDesku zpráva z 30. května o uzavření obchodu tuto větu zopakovala slovo od slova a 18 měsíců nebyla opravena.
-
-## Co říká Anchorage
-
-Mluvčí Anchorage Digital, federálně licencované americké kryptobanky, řekl CoinDesku: „Zmínky o Anchorage Digital jako o kustodovi Trump Media jsou nepřesné.“ Dodal, že firma byla v oznámeních z května 2025 uvedena, ale „předpokládaný vztah nikdy nevznikl“. Trump Media na dotazy CoinDesku k úschově neodpověděla.
-
-## Co říkají dokumenty z roku 2026
-
-Obě smlouvy o půjčce jsou datovány 29. listopadu 2026: 250 milionů dolarů od součásti Coinbase a 200 milionů od pobočky Blockchain.com. Formulář 8-K ukazuje zásadní rozdíl:
-
-- u půjčky Coinbase společnost poskytla trvalé zástavní právo prvního pořadí k části bitcoinů, mince tedy zůstávají jejím majetkem pod zástavou;
-- u půjčky Blockchain.com byly bitcoiny převedeny na věřitele „outright title transfer“, tedy s plným převodem vlastnictví, a věřitel k nim podal předběžné prohlášení UCC-1.
-
-Samostatného kustoda 8-K nejmenuje: služby úschovy mohou poskytovat věřitelé nebo jejich spřízněné osoby. Podle CoinDesku smlouva jako kustoda uvádí Blockchain.com (Cayman) Limited na základě rámcové smlouvy o úschově z 13. května 2026 a věřitel smí zastavené bitcoiny prodat nebo půjčit dál bez souhlasu dlužníka. To je o rok později než zprávy, v nichž figurovala Anchorage.
-
-## Co ukazuje blockchain
-
-Podle CoinDesku šlo o dva listopadové převody zhruba 4 259 BTC z adres připisovaných Trump Media na jedinou adresu Crypto.com, na kterou společnost posílala i v květnu a srpnu. Blockchain ukazuje, kam mince dorazily, ale ne za jakých podmínek jsou na té adrese drženy.
-
-Později 4. prosince trackery (Lookonchain s odkazem na data Arkham) ohlásily přesun 575,5 BTC (asi 27,7 milionu dolarů). 150 BTC šlo na vkladovou adresu Binance a 425,5 BTC na neoznačenou adresu. Přiřazení adres společnosti je označení Arkham. Transakce ukazují trasu, ne důvod: může jít o prodej, zástavu i přesun mezi úložišti.
-
-Cenový kontext: podle CoinDesku bitcoin v pátek večer klesl pod 44 000 dolarů, kdežto při sjednání půjček stál kolem 60 000. Aktuální kurz najdete na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
-
-## Co je známo a co neví nikdo
-
-**Známo:**
-
-- zpráva z 27. května 2025 uváděla Crypto.com a Anchorage Digital jako kustody;
-- Anchorage to veřejně označila za nepřesné;
-- podle 8-K je část bitcoinů zastavena a u půjčky Blockchain.com byla převedena na věřitele;
-- bitcoiny společnosti se přesouvaly mezi adresami, které jí trackery připisují.
-
-**Nejasné:**
-
-- proč společnost uvedla Anchorage, když vztah neexistoval, a proč větu neopravila;
-- kdo právě teď drží nezastavenou část bitcoinů;
-- co znamenají převody ze 4. prosince: prodej, doplnění zástavy, nebo interní přesun;
-- zda byla po margin callu doplněna zástava: převod 25 milionů dolarů uvedl jen Reuters s odkazem na jediný zdroj a Blockchain.com odmítla komentář.
-
-## Co dál
-
-Prozatímní generální ředitel Kevin McGurn řekl, že společnost bude „aktivně hledat příležitosti přeměnit nezastavené bitcoiny na hotovost“ (CNBC, 3. prosince). Výroční zpráva, kterou CoinDesk očekává počátkem příštího roku, může kustody poprvé jmenovat přímo. Do té doby odpověď na otázku „kdo drží“ stojí na jednotlivých dokumentech a datech blockchainu.
-
-![Regály se servery v datovém centru](img:server-room-blue "Mince existují jako záznamy v blockchainu; kdo drží klíče k adresám společnosti, dokumenty neříkají.")
-
-Není to investiční doporučení ani předpověď.
-
-## Zdroje
-
-- [CoinDesk: Anchorage říká, že nikdy nebyla kustodem bitcoinu Trump Media (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)
-- [SEC EDGAR: zpráva Trump Media z 27. května 2025, příloha 99.1 k 8-K](https://www.sec.gov/Archives/edgar/data/1849635/000114036125020420/ef20049689_ex99-1.htm)
-- [SEC EDGAR: Trump Media & Technology Group, formulář 8-K o půjčkách](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
-- [CNBC: Coinbase a Blockchain.com půjčily Trump Media 450 milionů dolarů (3. prosince 2026)](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html)
-- [CoinDesk: Trump Media údajně dostala margin call u půjčky 200 milionů dolarů (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan)
-- [Lookonchain: Trump Media přesunula 575,5 BTC, 150 BTC na vkladovou adresu Binance](https://m.lookonchain.com/feeds/84718)
 
 ---

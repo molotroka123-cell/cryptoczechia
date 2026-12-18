@@ -388,6 +388,9 @@ Mezi 1. červencem a 19. říjnem 2026 ČNB nařídila okamžité ukončení nel
 - Česká národní banka (ČNB) — tiskové zprávy z 11. 2. 2026, 1. 7. 2026 a 19. 10. 2026: https://www.cnb.cz/
 - CASP Tracker / registr ESMA (snapshot 3. prosince 2026): https://casptracker.eu/
 - Nařízení (EU) 2023/1114 (MiCA) a zákon č. 31/2025 Sb., o digitalizaci finančního trhu
+- [ČNB: ČNB vydala prvních šest povolení podle nařízení MiCA, 11.02.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vydala-prvnich-sest-povoleni-podle-narizeni-MiCA-00001/)
+- [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 
 ---
 
@@ -1448,6 +1451,9 @@ Jste v Česku jako cizinec? Náš průvodce [český bankovní účet pro cizinc
 - Česká národní banka (ČNB — dohled a registr CASP): https://www.cnb.cz/
 - Finanční analytický úřad (FAÚ — AML zákon č. 253/2008 Sb.): https://fau.gov.cz/
 - ESMA MiCA Interim Register: https://www.esma.europa.eu/
+- [Zákony pro lidi: Zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu, § 9 a § 18 (znění od 01.11.2026)](https://www.zakonyprolidi.cz/cs/2008-253)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
 
 ---
 
