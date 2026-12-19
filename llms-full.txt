@@ -1520,6 +1520,20 @@ The one-minute version of this list: [4 Czech money rules changing in 2027](/art
 
 This text is general information, not tax or legal advice. More guides are collected in our [tax section](/category/tax/).
 
+## Frequently asked questions
+
+### What is the minimum wage in Czechia from 1 January 2027?
+
+CZK 24,900 a month, set by the indexation mechanism of the Labour Code. The table above also shows what it means for the minimum contributions of the self-employed.
+
+### Do self-employed advances and the flat tax go up from January 2027?
+
+Yes. Minimum pension and health insurance advances and the flat-tax bands are recalculated every year from the average wage set by the government; the first flat-tax band is CZK 9,661 a month.
+
+### Does the crypto tax exemption change in 2027?
+
+No. The three-year time test and the CZK 100,000 annual value test from Act No. 32/2025 Coll. stay in force, and the annual cap of CZK 40 million still applies to crypto-assets.
+
 ## Sources
 
 - [MPSV notice no. 171/2026 Coll. (minimum wage 2027)](https://www.zakonyprolidi.cz/cs/2026-171)
@@ -1713,6 +1727,20 @@ Police in Štětí handled the case of a woman who got a message from "Delivery 
 5. **Do not pay further "fees".** In the Štětí case the fraudster demanded more after the first payment; the bank stopped the second transfer.
 
 The rule is simple: do not rush, do not click a link from a message, and always verify through the official website or app. If in doubt, call your bank on the number from its official page. Other current warnings are in our [security section](/category/security/).
+
+## Frequently asked questions
+
+### How do I spot a fake parcel SMS in Czechia?
+
+It arrives unexpectedly, rushes you and asks for payment or card details through a link; the sender is an ordinary number and the link is not the carrier's official domain. Check a parcel only in the carrier's official app or website.
+
+### How can I check whether a Czech e-shop is real?
+
+Search the domain in the ČOI list of risky e-shops at coi.gov.cz, check the company ID (IČO) in the ARES register, read the terms and complaints procedure, and with an unknown seller pay cash on delivery or with a card that has a limit.
+
+### What should I do if I have already paid a scammer?
+
+Call your bank at once to block the card or account and try to recall the payment, report the fraud to the police on 158, change any passwords you typed on a fake page and do not pay any further "fees".
 
 *Sources: Policie ČR (policie.gov.cz), ČOI (coi.gov.cz), ČNB (cnb.cz), Česká pošta, PPL. This article is not legal or investment advice.*
 
