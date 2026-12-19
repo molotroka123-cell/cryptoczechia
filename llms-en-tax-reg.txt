@@ -1677,6 +1677,82 @@ The tax calculated in the return is due **on the last day of the filing period**
 
 ---
 
+## Crypto capital of the world? Tax-free crypto in Dubai and what it means if you live in Czechia
+URL: https://cryptoczechia.com/articles/crypto-in-dubai-2026-tax-vara-moving-from-czechia/ | Category: dane | Updated: 2026-12-19
+
+You are selling bitcoin and a friend says: "Move to Dubai, crypto is tax-free there." That is half true. The other half decides who you pay: nobody, the Czech tax office, or both countries.
+
+> **The short version:** the UAE has no personal income tax, crypto included. But a visa and a flat in Dubai do not end your Czech tax residency automatically. A UAE residency certificate for the treaty with Czechia needs 183 days in the country within 12 months. And from 1 September 2028 the UAE will start sharing crypto account data with other countries automatically.
+
+## 🏙 Crypto capital of the world: what the numbers say
+
+Dubai did not get the title out of nowhere, but not unanimously either.
+
+- **Second in the world.** In the Henley & Partners 2026 index the UAE climbed from fifth to second place: 46.4 points out of 60, just behind Singapore on 47.1 ([Emirates 24|7](https://www.emirates247.com/business/uae-cements-status-as-global-crypto-hub-second-in-world-for-cryptocurrency-adoption-in-2026/5400)).
+- **Tax: 10 out of 10.** The only category with full marks: trading, staking and mining are not taxed for individuals. On regulation and infrastructure the UAE ranks only tenth.
+- **A dedicated regulator.** VARA was set up by Dubai Law No. 4 of 2022 as the world's first regulator focused only on virtual assets.
+- **61 licences.** On 18 November 2026 VARA's public register listed 61 licensed providers ([Unlock Blockchain](https://www.unlock-bc.com/en/vara-licensed-vasps-commercial-reality)). Licensed firms turned over about AED 7.43 trillion in 12 months, roughly 2 trillion dollars ([Arabian Business](https://www.arabianbusiness.com/finance/dubai-virtual-asset-trading)).
+
+In short, "capital" is about tax and money more than convenience. And tax is exactly what people get wrong most often.
+
+## 💸 Crypto tax in Dubai: where it is zero and where it is not
+
+For an individual the UAE is simple: there is no income tax, so the country does not tax profit from selling coins.
+
+Companies are different. Since June 2023 the UAE has a 9% corporate tax on profit above AED 375,000. If you trade through your own company, zero is not guaranteed.
+
+But the main question is not how much Dubai takes. It is whether Czechia lets you go.
+
+## 🇨🇿 The residency trap: why moving does not cancel Czech tax
+
+The Czech Income Tax Act (§ 2) treats you as resident if you have a home in Czechia or stay here more than 183 days a year. A resident pays tax on worldwide income, crypto sales included.
+
+A UAE visa does not change that. If you keep a flat in Prague, family and work here, the tax office may well still treat you as its resident.
+
+What settles a dispute between the two countries:
+
+- **A new treaty.** Czechia and the UAE have a new double tax treaty (206/2024 Sb.), applied from 1 January 2025 ([Czech Ministry of Finance](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)). If both countries see you as resident, the tie-breaker rules decide: where your permanent home is, where your centre of vital interests is, and where you usually live.
+- **183 days.** The UAE treats a person as tax resident after 183 days in the country within any 12 months, after 90 days together with a visa and a home or job, or if their main residence is there. But for a treaty certificate the UAE tax authority generally applies the 183-day rule ([Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)).
+
+In other words, "stay three months and sell" does not work. And it is about to get harder.
+
+![The CryptoCzechia team: Roman Belkov, Daniil Samsonov, Elle Ceškova and Kostiantyn Bunkovskyi](img:cc-team-2026 "The CryptoCzechia team checks tax and relocation against the actual rules, not the adverts.")
+
+## 📡 2027–2028: quiet crypto in Dubai is ending
+
+The UAE signed up to CARF, the international standard for exchanging crypto account data.
+
+- **1 January 2027.** Target date for the rules to take effect. Providers start checking which countries their clients are resident in ([KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)).
+- **30 June 2028.** First provider reports for 2027.
+- **1 September 2028.** First automatic exchange of data with partner countries.
+
+In the EU, providers have been collecting this data since 1 January 2026 under the DAC8 directive. So keeping coins "in Dubai where nobody sees them" stops working from 2027. They will be seen.
+
+## 🏠 Buying a flat in Dubai with crypto: how it works
+
+You can buy property in Dubai with crypto money, but not directly in bitcoin.
+
+- Coins are first converted to dirhams through a VARA-licensed provider, and the Dubai Land Department registers the deal in dirhams only ([Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)).
+- A property worth AED 2 million or more qualifies for a 10-year Golden Visa.
+- Check the provider in VARA's public register before you send any money.
+
+The same principle applies in Europe: checking the licence comes first. How to do it here is in our guide [how to check a crypto service licence](article:licence).
+
+## 🧭 Checklist before moving from Czechia
+
+1. **Check whether you need to move at all.** In Czechia, since 15 February 2025, selling coins held for more than three years is tax-free up to CZK 40 million a year, and annual sale proceeds up to CZK 100,000 are not taxed at all. Details in [crypto tax in the Czech Republic 2026](article:dane).
+2. **Really move your centre of life.** Home, family, work, health insurance. A visa alone will not save you.
+3. **Collect 183 days in the UAE** and get a tax residency certificate for the treaty with Czechia.
+4. **Keep the records of buying your coins.** The Czech tax office may ask when and at what price you bought them.
+5. **Do not carry cash in bundles.** Leaving the EU, amounts of 10,000 euros or more must be declared, see [cash limits in the Czech Republic](article:cash-limits-cz-2026).
+6. **Warn your bank in advance** if you move large sums from an exchange: how banks check such transfers is in [Czech banks and crypto transfers](article:czech-banks-crypto-policy-index-2026).
+
+Dubai really is one of the most convenient cities for crypto. But the winner is the one who does the maths first and books the flight second.
+
+This is not tax advice: check your own plan with a tax adviser in Czechia.
+
+---
+
 ## The Netherlands adopts its new box 3 tax: directly held crypto taxed on yearly value growth from 2029
 URL: https://cryptoczechia.com/articles/dutch-senate-box-3-crypto-unrealised-gains-tax-2029/ | Category: dane | Updated: 2026-12-17
 
