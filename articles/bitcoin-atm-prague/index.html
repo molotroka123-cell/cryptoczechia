@@ -106,13 +106,18 @@
 #atm-trip output>span{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.1rem .7rem;padding:.4em 0}
 #atm-trip output>span+span{border-top:1px solid var(--line)}
 #atm-trip [hidden]{display:none}
+@media(max-width:420px){
+#atm-trip{padding-block:.8em}
+#atm-trip p{line-height:1.45;margin-bottom:.75em}
+#atm-trip small{margin:.4em 0 .6em}
+}
 </style>
-<h3 id="trip-title">Is it worth crossing Prague?</h3>
-<p>On 19 December 2026, selling 0.01 BTC at Myšák would have paid CZK 36.49 more than at Eden. Buying the same amount at Eden would have cost CZK 46.58 less. These figures use the two machines’ quoted prices before extra fees.</p>
+<h3 id="trip-title">Is the trip worth it?</h3>
+<p>On 19 December 2026, Myšák offered CZK 36.49 more than Eden for 0.01 BTC. Buying 0.01 BTC at Eden cost CZK 46.58 less. Both figures exclude extra fees.</p>
 <div data-interactive hidden>
 <label for="trip-extra">Extra travel cost in CZK</label>
 <input id="trip-extra" aria-describedby="trip-note" inputmode="decimal" maxlength="12" value="0" autocomplete="off">
-<small id="trip-note">Enter only the extra cost of the detour. If your travel pass covers it, enter 0.</small>
+<small id="trip-note">If your pass covers the trip, leave this at 0.</small>
 <output for="trip-extra" aria-live="polite" aria-atomic="true">
 <span><span>Sell at Myšák</span> <b data-diff="sell"></b></span>
 <span><span>Buy at Eden</span> <b data-diff="buy"></b></span>

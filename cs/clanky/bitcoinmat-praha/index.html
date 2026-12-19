@@ -107,13 +107,18 @@
 #atm-trip output>span{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.1rem .7rem;padding:.4em 0}
 #atm-trip output>span+span{border-top:1px solid var(--line)}
 #atm-trip [hidden]{display:none}
+@media(max-width:420px){
+#atm-trip{padding-block:.8em}
+#atm-trip p{line-height:1.45;margin-bottom:.75em}
+#atm-trip small{margin:.4em 0 .6em}
+}
 </style>
-<h3 id="trip-title">Vyplatí se cesta přes Prahu?</h3>
-<p>Podle kurzů z 19. prosince 2026 byste za 0,01 BTC dostali v Myšáku o 36,49 Kč víc než v Edenu. Při nákupu byste naopak v Edenu zaplatili o 46,58 Kč méně. Další poplatky v příkladu nejsou zahrnuty.</p>
+<h3 id="trip-title">Vyplatí se zajížďka?</h3>
+<p>Dne 19. 12. 2026 byste za 0,01 BTC v Myšáku dostali o 36,49 Kč víc než v Edenu. Nákup v Edenu vyšel o 46,58 Kč levněji. Bez dalších poplatků.</p>
 <div data-interactive hidden>
 <label for="trip-extra">Náklady na cestu navíc v Kč</label>
 <input id="trip-extra" aria-describedby="trip-note" inputmode="decimal" maxlength="12" value="0" autocomplete="off">
-<small id="trip-note">Kolik vás bude stát zajížďka oproti běžné trase? S předplatní jízdenkou můžete zadat 0.</small>
+<small id="trip-note">Pokud vám stačí předplatní jízdenka, nechte 0.</small>
 <output for="trip-extra" aria-live="polite" aria-atomic="true">
 <span><span>Prodej v Myšáku</span> <b data-diff="sell"></b></span>
 <span><span>Nákup v Edenu</span> <b data-diff="buy"></b></span>
