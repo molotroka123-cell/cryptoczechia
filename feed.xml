@@ -6,7 +6,7 @@
   <description>Crypto Czechia (CryptoCzechia): independent news, open MiCA register and guides for the Czech Republic — ČNB licenses, 3-year crypto tax, security and Prague.</description><language>en</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link></image>
-  <lastBuildDate>Sat, 19 Dec 2026 20:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 08:00:00 +0100</lastBuildDate>
   <item><title>Crypto capital of the world? Tax-free crypto in Dubai and what it means if you live in Czechia</title><link>https://cryptoczechia.com/articles/crypto-in-dubai-2026-tax-vara-moving-from-czechia/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/crypto-in-dubai-2026-tax-vara-moving-from-czechia/</guid>
     <pubDate>Sat, 19 Dec 2026 20:00:00 +0100</pubDate><category>Tax</category>
@@ -114,7 +114,7 @@
     <pubDate>Sat, 12 Dec 2026 07:48:37 +0100</pubDate><category>Regulation</category>
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-mica-slovensko.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>How crypto firms get a MiCA licence in Slovakia, why the transition ended on 30.12.2025, and how to check a provider in the NBS and ESMA registers.</description></item>
+    <description>Who grants a crypto licence in Slovakia (NBS under MiCA), how to apply, requirements, the 30.12.2025 transition end and how many CASPs are authorised.</description></item>
   <item><title>ČNB Post-Transition MiCA Enforcement (Q4 2026): 248 Applications, ČNB Lab AI Supervision, and Unlicensed Cessation Orders</title><link>https://cryptoczechia.com/articles/cnb-mica-enforcement-q4-2026-248-applications-ai-supervision/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/cnb-mica-enforcement-q4-2026-248-applications-ai-supervision/</guid>
     <pubDate>Fri, 11 Dec 2026 14:10:48 +0100</pubDate><category>Regulation</category>
@@ -247,12 +247,12 @@
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-sankce-ucet-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Bank account frozen over sanctions in Czechia: the Constitutional Court rejected a Russian enterprise's complaint. How freezing works and what to do.</description></item>
-  <item><title>Crypto licence in the Czech Republic: how to get a CASP (formerly VASP) licence under MiCA from the ČNB</title><link>https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/</link>
+  <item><title>How to get a crypto licence in the Czech Republic: CASP authorisation under MiCA (formerly VASP)</title><link>https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/</guid>
     <pubDate>Tue, 08 Dec 2026 11:42:10 +0100</pubDate><category>Regulation</category>
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-casp-licence-cz.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>How to get a crypto licence in the Czech Republic: CASP under MiCA, capital classes, the ČNB application, statutory deadlines and EU passporting.</description></item>
+    <description>Can you get a crypto license in the Czech Republic? Yes: a CASP authorization from the ČNB under MiCA. Capital classes, steps, deadlines, passporting.</description></item>
   <item><title>Deposit Insurance in Czechia: EUR 100,000, the Payout Deadline and What to Do if a Bank Fails</title><link>https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/</guid>
     <pubDate>Tue, 08 Dec 2026 02:16:37 +0100</pubDate><category>Regulation</category>
@@ -283,7 +283,7 @@
     <dc:creator>Daniil Samsonov</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-podvodne-sms.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>4 signs of a scam SMS in Czechia: sender, link domain, urgency and a payment request. What to do if you clicked and where to report.</description></item>
-  <item><title>Czech banks and crypto in 2026: SEPA transfers, why banks freeze payments and how to avoid AML issues</title><link>https://cryptoczechia.com/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/</link>
+  <item><title>Bank blocked a crypto transfer in Czechia (2026): SEPA transfers, why banks freeze payments and how to avoid AML issues</title><link>https://cryptoczechia.com/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/</guid>
     <pubDate>Sun, 06 Dec 2026 21:01:11 +0100</pubDate><category>Regulation</category>
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
@@ -330,13 +330,13 @@
     <pubDate>Sat, 05 Dec 2026 22:09:09 +0100</pubDate><category>Security</category>
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-xmas-scams-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>Fake e-shops, parcel SMS, bazaar fraud, the "safe account" and celebrity ads: how to spot them per Policie ČR, ČOI and ČNB, and what to do after paying.</description></item>
+    <description>Fake e-shops, parcel SMS, bazaar fraud, the "safe account" and fake investments: how to spot them per Policie ČR, ČOI and ČNB, and what to do after paying.</description></item>
   <item><title>Czech Tax Return for 2026 Income: Deadlines and Typical Mistakes</title><link>https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/</guid>
     <pubDate>Sat, 05 Dec 2026 14:57:35 +0100</pubDate><category>Tax</category>
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-priznani-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>Who must file a Czech tax return for 2026 income, the three deadlines and the 2027 dates they give, the late-filing penalty and the most common mistakes.</description></item>
+    <description>Czech tax return for 2026 income: deadlines 1 April (paper), 3 May (electronic), 1 July 2027 (advisor), who must file, penalties and crypto.</description></item>
   <item><title>50 BTC from 2009 on the move: the "Satoshi" label is being called fake. What the blockchain shows</title><link>https://cryptoczechia.com/articles/50-btc-from-2009-on-the-move-is-it-satoshi-blockchain/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/50-btc-from-2009-on-the-move-is-it-satoshi-blockchain/</guid>
     <pubDate>Sat, 05 Dec 2026 11:48:29 +0100</pubDate><category>Markets</category>
@@ -480,13 +480,13 @@
     <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Tax</category>
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-dane.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>How crypto sales are taxed in Czechia since 15 February 2025: the three-year holding test, CZK 100,000 exemption, stablecoin exception and CZK 40m cap.</description></item>
+    <description>Do you pay crypto tax in Czechia? Not up to CZK 100,000 a year or after 3 years of holding, otherwise 15%. 2026 return: 1 Apr, 3 May, 1 Jul 2027.</description></item>
   <item><title>How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register</title><link>https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/</guid>
     <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Regulation</category>
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-licence.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>How to check whether a crypto service is licensed in Czechia: Czech firms in the ČNB's JERRS list, firms from other EU countries in the ESMA MiCA register.</description></item>
+    <description>Check if a crypto exchange or wallet has a valid MiCA license in Czechia: Czech firms in the ČNB JERRS list, other EU firms in the ESMA register.</description></item>
   <item><title>Stablecoins in the EU after MiCA: why USDT is disappearing and what USDC and EURC mean</title><link>https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/</guid>
     <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Markets</category>

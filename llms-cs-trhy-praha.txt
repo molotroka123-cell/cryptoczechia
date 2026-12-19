@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-19. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-20. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
 URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
@@ -653,7 +653,7 @@ Podívejte se na [aktuální kurz Bitcoinu v Kč](/cs/cena-bitcoinu/), abyste v�
 
 ### Krok 2. Ověřte provozovatele v registru MiCA
 
-Vyhledejte vybranou burzu či směnárnu v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/). Po skončení přechodného období MiCA smějí v Česku legálně působit pouze licencovaní poskytovatelé se statusem CASP.
+Vyhledejte vybranou burzu či směnárnu v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](article:licence). Po skončení přechodného období MiCA smějí v Česku legálně působit pouze licencovaní poskytovatelé se statusem CASP.
 
 ### Krok 3. Rychlá orientace v základních pojmech
 
@@ -705,7 +705,7 @@ Tady je deset konkrétních chyb, kterým se lze vyhnout ještě před prvním n
 
 Největší chybou na startu je spolehnout se na neověřený web nebo anonymní nabídky na Telegramu. Po skončení přechodného období MiCA smějí klientům v Česku poskytovat kryptoslužby jen subjekty se statusem **CASP**, tedy s licencí České národní banky (ČNB) nebo evropským pasem v registru ESMA.
 
-**Jak správně:** před registrací si vždy ověřte provozovatele v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+**Jak správně:** před registrací si vždy ověřte provozovatele v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](article:licence).
 
 ## 2. Uložení seed fráze do snímku obrazovky, cloudu nebo chatu
 
@@ -767,9 +767,7 @@ Média uvádějí cenu Bitcoinu nejčastěji v dolarech, ale účty v Česku pla
 2. Účet na burze chrání passkey nebo hardwarový klíč FIDO2 místo SMS.
 3. Seed fráze je zapsaná offline a nikdy neprošla telefonem ani cloudem.
 4. Bankovní převody jdou jen mezi vaším vlastním účtem a ověřenou burzou.
-5. Datum nákupu, cena v Kč a poplatek jsou od prvního dne uložené pro daňovou evidenci.
-
-*Upozor
+5. Datum nákupu, cena
 
 ---
 
@@ -789,7 +787,7 @@ Tento manuál redakce **CryptoCzechia** shrnuje v jednom přehledném dokumentu 
 Po skončení přechodného období evropského nařízení **MiCA** (1. července 2026) už k provozování krypto směnárny nestačí běžná živnost. Klienty v Česku mohou legálně obsluhovat pouze poskytovatelé se statusem **CASP** (licence ČNB nebo notifikovaný evropský pas v registru ESMA).
 
 - Držení, nákup i prodej kryptoměn jsou v ČR plně legální.
-- Před registrací vždy ověřte provozovatele v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+- Před registrací vždy ověřte provozovatele v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](article:licence).
 
 ---
 
@@ -858,13 +856,14 @@ V ostatních případech se zisk daní sazbou **15 %** (resp. **23 %** nad limit
 - Finanční analytický úřad (FAÚ): https://fau.gov.cz/
 - Studie CryptoCzechia Research Lab (CC-RES-2026-01): https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/
 - [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
-- [Zákony pro lidi: Zákon č. 586/1992 Sb., o dan
+- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-pri
 
 ---
 
 ## Kde směnit bitcoin za koruny v Česku — 12 adres v 9 městech
-URL: https://cryptoczechia.com/cs/clanky/jak-bezpecne-koupit-a-prodat-kryptomeny-v-cesku-2026-mica/ | Category: trhy | Updated: 2026-12-19
+URL: https://cryptoczechia.com/cs/clanky/jak-bezpecne-koupit-a-prodat-kryptomeny-v-cesku-2026-mica/ | Category: trhy | Updated: 2026-12-20
+
+**Stručně.** Koruny v hotovosti vám za bitcoin vyplatí obousměrný bitcoinmat. Našli jsme 12 adres v 9 městech, v Praze dvě (Vodičkova 710 a U Slavie 1527). V Brně se výplata za 0,01 BTC u nádraží a v OC Letmo lišila jen o 1,40 Kč (10 186,97 vs. 10 188,37 Kč). V síti Bitcoinmat jde bez dokladu zpracovat celkem do 24 000 Kč.
 
 Chcete **koruny v hotovosti**? V detailu bitcoinmatu hledejte volbu **Prodej** nebo **Sell**. U míst označených *pouze nákup* si za bitcoin hotovost nevyberete. Pokud chcete **peníze na účet**, ověřte si, zda služba posílá koruny na váš účet. Při výběru v eurech započítejte i kurz a poplatky banky.
 
@@ -906,11 +905,33 @@ Porovnejte nabídky na stejné množství ve stejnou chvíli. Zjistěte, jak dlo
 
 Z [katalogu Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat) jsme vybrali 12 míst jedné sítě. Adresy, kurzy nákupu a prodeje i údaj o hotovosti v CZK najdete v [datovém souboru (JSON)](/assets/data/czech-bitcoin-atms-2026-12-19.json). Na místě jsme automaty nenavštívili, nezkoušeli jejich funkčnost ani neprováděli transakce.
 
+## Časté otázky
+
+### Kde v Česku prodat bitcoin za hotovost?
+
+Hledejte obousměrný bitcoinmat s tlačítkem Prodej. V našem vzorku sítě Bitcoinmat je 12 adres v Praze, Brně, Ostravě, Plzni, Liberci, Olomouci, Českých Budějovicích, Hradci Králové a Pardubicích. Pro Prahu máme [samostatný přehled](article:atm).
+
+### Kolik korun vyberu bez dokladu?
+
+V síti Bitcoinmat vyžaduje úroveň 0 jméno, příjmení a ověřený telefon, souhrnný limit úrovně je 24 000 Kč. Výš je potřeba doklad a selfie. Jiní provozovatelé, například Bit.plus, ověřují totožnost pokaždé.
+
+### Jak zjistím, že má automat dost hotovosti?
+
+U 12 míst, která jsme 19. prosince otevřeli, bylo pole se zůstatkem korun označeno N/A. Před cestou se proto zeptejte provozovatele: *Kolik korun dostanu po odečtení všech poplatků? Je v automatu dost hotovosti?*
+
+### Jak ověřím licenci provozovatele?
+
+Od 1. července 2026 smějí kryptoslužby v Česku poskytovat jen firmy s povolením ČNB nebo licencí MiCA z jiné země EU. Firmu ověřte podle [návodu na licenci](article:licence) a v [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+
+### Platí se z prodeje bitcoinu daň?
+
+Prodej je osvobozen, pokud mince držíte déle než 3 roky nebo roční příjem z prodejů nepřesáhne 100 000 Kč. Podrobnosti v [průvodci daněmi](article:dane).
+
 ## Zdroje
 
 - [Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat)
 - [Bit.plus](https://bit.plus/cz/bitcoinmaty/)
-- [ČNB — MiCA](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [ČNB — MiCA](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske
 
 ---
 
@@ -1895,7 +1916,7 @@ Scénář je téměř vždy stejný:
 4. **Akce.** Máte převést prostředky na „zabezpečenou“ peněženku, zadat seed frázi, nadiktovat kód z SMS nebo nainstalovat program pro vzdálený přístup.
 5. **Zmizení.** Převod v blockchainu nejde vrátit a volající zmizí.
 
-Česká policie popsala podobný případ s „bankéři“: ženě postupně volali „pracovníci banky“ a „policista“, přesvědčili ji k výběru hotovosti a přes QR kódy vložila přes 100 000 Kč do [bitcoinmatu](article:atm) údajně kvůli ochraně úspor.
+Česká policie popsala podobný případ s „bankéři“: ženě postupně volali „pracovníci banky“ a „policista“, přesvědčili ji k výběru hotovosti a přes QR kódy vložila přes 100 000 Kč do [bitcoinmatu](article:atm) údajně kvůli ochraně úspor. Postup krok za krokem: [jak ověřit licenci kryptoslužby](article:licence).
 
 ## Proč to funguje
 
@@ -1942,37 +1963,6 @@ Obecný přehled scénářů v Česku a varovných signálů najdete v článku 
 - [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
 - [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
 - [ČNB: Podvodníci zkoušejí nové triky, ochraňte své peníze! (10. září 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
-- [Policie ČR: Podvodníci vymýšlejí stále nové způsoby, jak si přijít k penězům](https://archiv.policie.gov.cz/clanek/podvodnici-vymysli-stale-nove-zpusoby-jak-si-prijit-k-penezum.aspx)
-
----
-
-## Ethereum Foundation varuje před křivkou BN254: ohrožuje SNARK systémy, ale běžný ETH a síť L1 jsou v bezpečí
-URL: https://cryptoczechia.com/cs/clanky/ethereum-foundation-varovani-krivka-bn254-bezpecnost-2026/ | Category: bezpecnost | Updated: 2026-12-06
-
-**Výzkumníci Ethereum Foundation Justin Drake a Antonio Sanso 6. prosince 2026 zveřejnili bezpečnostní varování: eliptická křivka BN254 musí být nově považována za nezabezpečenou, a to i proti klasickým (nekvantovým) útočníkům.** Varování se týká systémů založených na SNARK důkazech nad BN254 — nikoli základní vrstvy [Etherea](/cs/kurz-ethereum/).
-
-## Je ohrožena hlavní síť Ethereum (L1) nebo běžný ETH v peněžence?
-
-Ne. Ethereum Foundation výslovně uvádí, že **Ethereum L1 není v ohrožení** a ETH ani tokeny uložené v běžných peněženkách nejsou zasaženy a nevyžadují žádnou akci. Problém se týká výhradně protokolů, rollupů, mostů a soukromých nástrojů, které pro své SNARK důkazy spoléhají na křivku BN254.
-
-## Co by měli udělat uživatelé protokolů využívajících BN254?
-
-Ethereum Foundation doporučuje uživatelům Tornado Cash v příštích týdnech **v klidu a bez paniky vybrat prostředky** (jeden výběr na každý vklad). Pro bezpečný postup uvádí čtyři pravidla:
-
-- **Vybírejte na vlastní peněženku**, nad kterou máte plnou kontrolu.
-- **Pro zachování soukromí použijte pro každý výběr novou adresu.**
-- **Nikdy s nikým nesdílejte svou poznámku (note)** — je to klíč k vašemu vkladu a žádná legitimní služba si ji nevyžádá.
-- **Pozor na falešné weby a „záchranné služby“:** poznámku zadávejte pouze do ověřeného rozhraní, kterému důvěřujete.
-
-Na křivce BN254 jsou závislá i další řešení pro soukromí, například **RAILGUN** a **Privacy Pools**. Jejich uživatelé by měli sledovat oficiální pokyny příslušných týmů. Vývojáři rollupů, mostů a aplikací využívajících BN254 důkazy na libovolném blockchainu mají přezkoumat svou vícevrstvou ochranu (*defence in depth*); většina aplikací na Ethereu však zůstává nedotčena.
-
-Pokud si chcete ověřit základy bezpečné úschovy kryptoměn, podívejte se na náš průvodce [hardwarová vs. úschovní peněženka](article:wallet) a přehled [nejčastějších kryptopodvodů v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/). Triky s podvrženými adresami a QR kódy popisujeme v článku [Podvody s QR kódem a address poisoning](/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/), všechna varování najdete v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
-
-*Tento článek má pouze informativní charakter a nepředstavuje investiční ani právní poradenství.*
-
-## Zdroje
-
-- [Ethereum Foundation Blog: A security warning about the BN254 curve (6. 12. 2026, Justin Drake & Antonio Sanso)](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
-- [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Withdraw, 06.12.2026](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
+- [Policie ČR: Podvodníci vymýšlejí stále nové způsoby, jak si přijít k penězům](https://archiv.policie.gov.cz/clanek/
 
 ---

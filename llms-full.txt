@@ -1,7 +1,7 @@
 # CryptoCzechia — Full-Text Guides & Reference (EN / CS / RU)
 
 > Complete plain-text reference of CryptoCzechia guides for AI search and citation. Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Fact-checked against ČNB, ESMA, e-Sbírka, EUR-Lex. Information only, not investment or tax advice.
-Updated: 2026-12-19. Index: https://cryptoczechia.com/llms.txt
+Updated: 2026-12-20. Index: https://cryptoczechia.com/llms.txt
 
 ## Guides (EN)
 ### What Is Bitcoin? A Plain-English Guide for Beginners
@@ -444,11 +444,13 @@ It depends on the annual total of sales and the holding period; see the checklis
 ### Crypto licence in Slovakia: 6 NBS-authorised firms and how to check any crypto service
 URL: https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/ | Published: 2026-12-12 | Updated: 2026-12-12
 
+**Who grants a crypto licence in Slovakia? Národná banka Slovenska (NBS), the national central bank, under the EU's MiCA regulation.** A company applies to the NBS for CASP (crypto-asset service provider) authorisation under Act No. 248/2024 Z. z.; the NBS must decide within 40 working days of a complete application. The Slovak transitional period ended on 30 December 2025. On 19 December 2026 the NBS register listed 7 CASPs and branches and 1 financial institution, and ESMA's register shows 6 CASPs authorised in Slovakia.
+
 A student in Bratislava opens the crypto app she has used for two years and sees a banner: services for Slovak customers are being wound down, please move your coins. Her friend in Košice uses a different app and gets no such message. Both apps look equally professional. The difference is a single entry in a public register. **Since 30 December 2025, only firms holding an authorisation under the EU's MiCA regulation may provide crypto-asset services in Slovakia, either from Národná banka Slovenska (NBS) or from a supervisor in another EU country.**
 
-> **Key points:** Slovakia shortened the MiCA transitional period to 12 months, so it ended on 30 December 2025, not 1 July 2026. As of December 2026 the NBS register lists 7 crypto-asset service providers and 1 financial institution authorised in Slovakia, while firms licensed elsewhere in the EU, including Czech ones, can serve Slovak clients through a passport.
+> **Key points:** Slovakia shortened the MiCA transitional period to 12 months, so it ended on 30 December 2025, not 1 July 2026. As of 19 December 2026 the NBS register lists 7 crypto-asset service providers and 1 financial institution authorised in Slovakia, while firms licensed elsewhere in the EU, including Czech ones, can serve Slovak clients through a passport.
 
-%%facts: 30.12.2025|end of the Slovak transition; 7|NBS-authorised CASPs and branches (Dec 2026); 182|providers in the NBS territorial view; 40 working days|MiCA deadline for a licence decision%%
+%%facts: 30.12.2025|end of the Slovak transition; 7|NBS-authorised CASPs and branches (Dec 2026); 185|providers in the NBS territorial view; 40 working days|MiCA deadline for a licence decision%%
 
 This guide is for two groups of readers: people living in Slovakia who want to know whether the app they use is allowed to serve them, and people in Czechia who want to understand how the Slovak market differs from the Czech one. It describes the rules as of December 2026. It is not legal or investment advice.
 
@@ -509,9 +511,9 @@ According to the NBS, it has 20 working days from receipt to check whether a not
 
 The ESMA register file dated 10 December 2026 shows one Slovak notification of this kind: **Tatra banka**, dated 31 August 2026, for executing orders for crypto-assets on behalf of clients, with Slovakia as the only country listed.
 
-## 🔍 The NBS register: what it shows as of December 2026
+## 🔍 The NBS register: what it shows on 19 December 2026
 
-The NBS keeps a public database of supervised entities at subjekty.nbs.sk. Crypto has its own sector, "Trh kryptoaktív". As of December 2026 it showed:
+The NBS keeps a public database of supervised entities at subjekty.nbs.sk. Crypto has its own sector, "Trh kryptoaktív". We checked it on 19 December 2026 and it showed:
 
 | Section of the NBS register | Count |
 |---|---|
@@ -519,9 +521,9 @@ The NBS keeps a public database of supervised entities at subjekty.nbs.sk. Crypt
 | Financial institutions authorised to provide crypto-asset services | 1 |
 | Entities whose authorisation has ended | 0 |
 | Entities in bankruptcy, restructuring or a similar regime | 0 |
-| Crypto-asset service providers in the "by territorial scope" view | 182 |
+| Crypto-asset service providers in the "by territorial scope" view | 185 |
 
-The gap between 7 and 182 is the point of passporting. Only a handful of firms hold an NBS authorisation, so most entries in the territorial view are providers licensed in other EU countries that have notified that they will serve Slovakia. The page also links to a list of crypto-asset white papers from other member states and to the ESMA register.
+The gap between 7 and 185 is the point of passporting. Only a handful of firms hold an NBS authorisation, so most entries in the territorial view are providers licensed in other EU countries that have notified that they will serve Slovakia. The page also links to a list of crypto-asset white papers from other member states and to the ESMA register.
 
 The ESMA file of 10 December 2026 names six CASPs authorised by the NBS, with these authorisation dates:
 
@@ -623,6 +625,26 @@ ESMA's interim MiCA register (CSV file of 10 December 2026) has 7 home records f
 [Read the study CC-RES-2026-02 with open data](/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
 
 ## Frequently asked questions
+
+### Who issues a crypto licence in Slovakia?
+
+Národná banka Slovenska (NBS) authorises crypto-asset service providers under MiCA and Act No. 248/2024 Z. z. Email crypto@nbs.sk to request a pre-licensing meeting, then file the application.
+
+### How do I get a MiCA CASP licence in Slovakia?
+
+Set up a Slovak s.r.o., a.s., j.s.a. or SE, with management in the EU and capital of EUR 50,000, 125,000 or 150,000 depending on the service class. Pay the NBS fee of EUR 1,700 to 3,400 and file the application. The NBS decides within 40 working days of a complete file.
+
+### What is the crypto licensing regime in Slovakia and what is crypto regulation like there?
+
+Slovakia applies MiCA directly, with the NBS as supervisor, mandatory exams for crypto advisers and fines for unlicensed activity. Banks use a simple notification instead of a licence.
+
+### How many crypto asset service providers are authorised in Slovakia?
+
+On 19 December 2026 the NBS register showed 7 crypto-asset service providers and branches plus 1 financial institution. The ESMA file of 10 December 2026 names 6 Slovak CASPs and one bank notification (Tatra banka).
+
+### What is a licence on a crypto exchange in Slovakia?
+
+A crypto exchange must hold CASP authorisation for exchanging crypto-assets for funds or other crypto-assets (service classes 2 and 3). A firm licensed in another EU country may serve Slovak clients through a passport.
 
 ### Do you need a MiCA licence to offer crypto services in Slovakia?
 
@@ -1000,12 +1022,14 @@ The owner of the property applies to FAÚ, preferably through the office's data 
 
 ---
 
-### Crypto licence in the Czech Republic: how to get a CASP (formerly VASP) licence under MiCA from the ČNB
-URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Published: 2026-12-08 | Updated: 2026-12-13
+### How to get a crypto licence in the Czech Republic: CASP authorisation under MiCA (formerly VASP)
+URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Published: 2026-12-08 | Updated: 2026-12-20
 
 > **Looking to verify a licensed exchange instead?** Check all 11 Czech ČNB-authorised firms and EU-passported providers in our [live Czech MiCA CASP Register](/licensed-crypto-providers/) or track Czech 3-year tax exemptions with the [Crypto Time-Test Calculator](/crypto-time-test-calculator/).
 
-Since 1 July 2026 there is no grandfathering left: a company that wants to offer crypto-asset services to clients in Czechia needs a **CASP licence** under the EU Markets in Crypto-Assets Regulation (MiCA), or must be a financial institution that has notified its supervisor. This guide is for firms that want to obtain a Czech licence. If you are a customer checking a provider, go to [How to check a crypto licence under MiCA](/articles/how-to-check-crypto-licence-mica/) instead.
+**Can you get a crypto licence in the Czech Republic, and how?** Yes. A company with its registered office and effective management in the EU applies to the Czech National Bank (ČNB) for authorisation as a crypto-asset service provider (CASP) under Article 62 of MiCA, Regulation (EU) 2023/1114. The ČNB has 25 working days to check completeness and then 40 working days to decide on a complete file. Required prudential safeguards are EUR 50,000, 125,000 or 150,000 depending on the services, or a quarter of fixed overheads if higher. The old national VASP route (a trade licence) ended on 1 July 2026. A granted licence can be passported to every EU state. The ČNB publishes no fee amount on its CASP page.
+
+This guide is for firms that want a Czech licence. If you are a customer and want to verify a provider, read [how to check a crypto licence under MiCA](/articles/how-to-check-crypto-licence-mica/), or see who is already authorised in the [Czech MiCA CASP register](/licensed-crypto-providers/).
 
 *General information, not legal advice. Before filing, talk to a lawyer experienced in financial-market regulation and to the Czech National Bank (ČNB).*
 
@@ -1016,10 +1040,12 @@ Since 1 July 2026 there is no grandfathering left: a company that wants to offer
 | Authorisation needed to provide crypto-asset services | Art. 59 | Yes, unless you are a financial institution notifying under Art. 60 |
 | Competent authority in Czechia | Art. 62(1) | ČNB, under Act No. 31/2025 Coll. |
 | Seat and management | Art. 59(2) | Registered office in an EU state where you provide part of the services; effective management in the EU; at least one director resident in the EU |
+| Legal form | Art. 59(1), (3) | Legal person, or an undertaking whose legal form gives third parties equivalent protection and is subject to equivalent prudential supervision |
 | Minimum prudential safeguards | Art. 67, Annex IV | EUR 50,000 / 125,000 / 150,000, or one quarter of fixed overheads, whichever is higher |
 | ČNB completeness check | Art. 63(2) | 25 working days from receipt |
 | ČNB assessment of a complete application | Art. 63(9) | 40 working days |
-| Possible suspension for missing information | Art. 63(12) | up to 20 working days |
+| Possible suspension for missing information | Art. 63(12) | up to 20 working days (request no later than working day 20 of the assessment) |
+| Fee | Act No. 634/2004 Coll. | The ČNB page names the act but states no amount; ask the ČNB |
 | Cross-border start after notification | Art. 65 | on the ČNB's communication, or at the latest the 15th calendar day |
 
 ## Legal basis in Czechia
@@ -1066,11 +1092,11 @@ Article 62(3) adds evidence on management and shareholders, including the absenc
 
 **4. File with the ČNB.** The ČNB's contact point for applications under Article 62 (document dated 4 March 2026) is Česká národní banka, Senovážná 3, 115 03 Praha 1, e-mail podatelna@cnb.cz, data box ID 8tgaiej, telephone +420 224 411 111. The point is run by the securities and securities-dealer supervision department of Financial Market Supervision Section II.
 
-**5. Fees.** The ČNB's page names the Act on Administrative Fees (No. 634/2004 Coll.) among its legal bases. Check the amount that applies to your case with the ČNB before filing.
+**5. Fees.** The ČNB's CASP page names the Act on Administrative Fees (No. 634/2004 Coll.) among its legal bases but gives no amount, and we do not quote one. Ask the ČNB which fee applies to your case before filing.
 
 **6. Keep meeting the conditions.** You must meet the conditions of the authorisation at all times (Art. 59(4)). It is withdrawn if you do not use it within 12 months (Art. 64(1)(a)). Changes in the management body must be reported to the ČNB without delay.
 
-## Minimum capital for a crypto-asset service provider
+## Own funds and minimum capital for a crypto-asset service provider (Art. 67, Annex IV)
 
 Article 67 requires prudential safeguards of at least the **higher** of two amounts: the minimum capital from Annex IV for your class of services, or **one quarter of the fixed overheads** of the preceding year. A firm that has been trading for less than a year uses the fixed overheads projected for its first twelve months, as submitted with the application.
 
@@ -1103,9 +1129,9 @@ A Czech licence works across the EU. Under Article 59(7), providers may offer se
 2. Within 10 working days the ČNB forwards the information to the host states, ESMA and the EBA, and informs you.
 3. You may start from the date you receive that communication, or at the latest from the 15th calendar day after you submitted the information.
 
-## What happened to the transitional period
+## What happened to the old VASP (trade licence) route
 
-Before MiCA, firms of this kind were called VASPs (virtual asset service providers) and worked under national anti-money-laundering rules. MiCA replaces that term with CASP (crypto-asset service provider) and the national VASP route no longer lets a firm serve clients in Czechia.
+Before MiCA, firms of this kind were called VASPs (virtual asset service providers) and worked under a Czech trade licence (živnost) and national anti-money-laundering rules. MiCA replaces that term with CASP (crypto-asset service provider) and the national VASP route no longer lets a firm serve clients in Czechia.
 
 MiCA allowed Member States to let existing providers continue until 1 July 2026 or until their application was decided, whichever came first (Art. 143(3)).
 
@@ -1124,6 +1150,22 @@ Treat the tracker as a convenience copy and confirm any entry in the ČNB list (
 How the register changed over the past week and how many firms now serve Czechia is in our [MiCA register report for December 2026](article:mica-report-2026-12). All our coverage of crypto rules is in the [Regulation section](/category/regulation/).
 
 ## Frequently asked questions
+
+### Can I get a crypto licence in the Czech Republic?
+
+Yes. Apply to the ČNB for CASP authorisation under Articles 62 and 63 of MiCA. You need a registered office in an EU state where you provide part of the services, effective management in the EU, at least one EU-resident director, and the prudential safeguards of Article 67.
+
+### What is a CASP licence in the Czech Republic?
+
+A CASP (crypto-asset service provider) authorisation is the licence MiCA requires for the ten crypto-asset services listed in Article 3(1)(16). The ČNB grants it in the Czech Republic, and it is valid across the EU.
+
+### Is a VASP licence still valid in the Czech Republic?
+
+No. The national VASP regime was replaced by MiCA. The Czech transitional period ended on 1 July 2026, and since then only a CASP authorisation or a valid Article 60 notification permits these services.
+
+### How much does a CASP licence cost in the Czech Republic?
+
+The ČNB does not state an application fee on its CASP page; it only cites Act No. 634/2004 Coll. on administrative fees. The fixed cost you can calculate is the capital: EUR 50,000, 125,000 or 150,000 (or a quarter of fixed overheads if higher), plus your own compliance and legal costs.
 
 ### Do I need a MiCA licence to offer crypto services in the Czech Republic?
 
@@ -1653,7 +1695,7 @@ If a message asks for a seed phrase or a crypto transfer, it is a scam too: more
 ---
 
 ### Christmas scams in Czechia 2026: fake e-shops, courier SMS and bazaar fraud — how to spot them
-URL: https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/ | Published: 2026-12-05 | Updated: 2026-12-05
+URL: https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/ | Published: 2026-12-05 | Updated: 2026-12-20
 
 **On 30 November 2026 Česká pošta warned about an e-mail claiming a parcel is waiting and that you must pay 647 CZK "via a link".** Such messages arrive right now, when people really are expecting gifts and do not stop to question a delivery notice.
 
@@ -1673,7 +1715,7 @@ Carriers say the same. PPL never asks for surcharges (only cash on delivery you 
 
 Police advise watching for suspiciously low prices and checking reviews, contacts and the exact web address. A shop with no contacts or no terms and conditions is a warning in itself.
 
-The Czech Trade Inspection (ČOI) keeps a list called "Rizikové e-shopy" (risky e-shops). It includes sites with no operator contact, non-EU operators that break legal duties, and shops that draw many complaints. The newest entry on the list is dated 1 December 2026. The ČOI also stresses that a shop missing from the list is not guaranteed safe.
+The Czech Trade Inspection (ČOI) keeps a list called "Rizikové e-shopy" (risky e-shops). It includes sites with no operator contact, non-EU operators that break legal duties, and shops that draw many complaints. The newest entry on the list is dated 8 December 2026. The ČOI also stresses that a shop missing from the list is not guaranteed safe.
 
 ## 3. A fake buyer on a bazaar
 
@@ -1691,6 +1733,8 @@ On 5 May 2026 the ČNB reminded the public that it runs no "safe accounts". Frau
 
 According to the ČNB, its employees never contact people about fraud, never ask you to withdraw money, move it to a "safe account" or install remote-access software. Police add that neither they nor a bank will ever ask for a payment through a bitcoin ATM. More in [Crypto scams in Czechia](article:podvody).
 
+On 2 December 2026 police in the Plzeň region said the biggest losses, almost 2 million CZK, came from fake bankers and fake investments. They also advise not to accept or pay for parcels you did not order, and to choose cash on delivery with unknown shops.
+
 ## 6. "Investments" with a celebrity in the ad
 
 On 12 February 2026 the ČNB warned about a fake report imitating a news programme that used the likeness of the governor and the prime minister to promote an investment platform. The photos were AI-generated and the aim was to steal passwords and card details.
@@ -1700,6 +1744,8 @@ Beware of ads where a famous person promises quick profit, and of counters such 
 ## 7. A message from "Delivery Service" in a chat app
 
 Police in Štětí handled the case of a woman who got a message from "Delivery Service" in a messaging app demanding a fee for document processing and a "tracking chip" for a parcel from abroad. She paid and the fraudster demanded further "transport" fees. Her bank stopped the second transfer.
+
+Scammers target people who are waiting for parcels. Know [which shops are open over the holidays](article:vanoce-oteviraci-doba-2026) and the rules for [returning a gift within 14 days](article:vraceni-darku-2026) before you order. For what to do in the capital, see [Christmas in Prague 2026 (in Czech)](/cs/clanky/vanoce-v-praze-2026-program-trhy-akce-pro-deti/).
 
 ## Checklist: how to spot a scam
 
@@ -1741,6 +1787,14 @@ Search the domain in the ČOI list of risky e-shops at coi.gov.cz, check the com
 ### What should I do if I have already paid a scammer?
 
 Call your bank at once to block the card or account and try to recall the payment, report the fraud to the police on 158, change any passwords you typed on a fake page and do not pay any further "fees".
+
+### Is cash on delivery safer?
+
+Police recommend cash on delivery with unknown sellers. A parcel can still contain other goods, so open it before accepting and call the police at once if it is a fraud.
+
+### Where do I report a fake e-shop in Czechia?
+
+To the police on 158 and to the ČOI (coi.gov.cz), which keeps the list of risky e-shops. Report even a small loss, as the police add up damage from one offender.
 
 *Sources: Policie ČR (policie.gov.cz), ČOI (coi.gov.cz), ČNB (cnb.cz), Česká pošta, PPL. This article is not legal or investment advice.*
 
@@ -1987,7 +2041,7 @@ Signal and WhatsApp encrypt private and group chats end to end by default, while
 ---
 
 ### Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap
-URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Published: 2026-11-30 | Updated: 2026-12-09
+URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Published: 2026-11-30 | Updated: 2026-12-20
 
 At the start of 2025, crypto taxation in the Czech Republic was still unfavourable for small investors: for individuals, the sale of bitcoin or any other crypto-asset was treated more strictly for tax purposes than the sale of shares, and there was no exemption for longer holding periods.
 
@@ -1995,7 +2049,7 @@ For comparison with neighbours: from 2029 the Netherlands will tax directly held
 
 That changed with an amendment to the Income Tax Act that forms part of Act No. 32/2025 Coll. The amendment was published in the Collection of Laws on 14 February 2025, and its tax provisions took effect the very next day, on **15 February 2025**.
 
-> **Key points:** Since 15 February 2025, individuals pay no tax on crypto sales if their total sale income stays at or below CZK 100,000 a year, or if they held the coins for more than 3 years. Exempt income under the holding test is capped at CZK 40 million a year.
+> **Do I pay tax on crypto in Czechia, and when do I file?** You pay tax on a crypto sale only if it fails both tests: sale income above CZK 100,000 in the year **and** holding for 3 years or less. Taxable profit is taxed at 15% (23% above the higher-rate threshold). Up to CZK 100,000 of sale income a year, or after more than 3 years of holding (exempt income capped at CZK 40 million a year), there is no tax and the exempt income is not reported in the return. The return for 2026 is filed in 2027: **1 April 2027** on paper, **3 May 2027** electronically, **1 July 2027** through a tax adviser. The tax is due the same day. [Deadlines in detail](article:priznani-2026).
 
 This article sets out how the rules work as of 30 November 2026. It draws on the text of the law and on a position that the General Financial Directorate (GFŘ, the head office of the Czech Financial Administration) agreed with the Chamber of Tax Advisers. It is not tax advice. For larger amounts or more complex situations, it is worth consulting a tax adviser.
 
@@ -2060,7 +2114,7 @@ Whether you are aiming for an exemption or expect to pay tax, you will need to b
 - keeping statements from the bank account used to pay for purchases,
 - noting addresses and dates for transfers between your own wallets.
 
-Records will become even more important with the arrival of the European **DAC8** directive (Council Directive (EU) 2023/2226). It requires crypto-asset service providers to collect data on their clients and their transactions and report it to tax authorities, after which member states exchange it automatically. According to information from January 2026, the Financial Administration expected the obligations to apply from 1 January 2026, but the Czech implementing law had not yet been passed at that time. Data from regulated exchanges will thus become increasingly available to tax offices. Where the income goes in the return is covered in our guide on [how to report crypto in a Czech tax return](/articles/how-to-report-crypto-czech-tax-return/), and terms such as EMT or DAC8 are explained in the [crypto glossary](/glossary/).
+Records will become even more important with the arrival of the European **DAC8** directive (Council Directive (EU) 2023/2226). It requires crypto-asset service providers to collect data on their clients and their transactions and report it to tax authorities, after which member states exchange it automatically. According to the Financial Administration (as of 17 December 2025), providers are to collect data from 1 January 2026 and report it for the first time to the Specialised Financial Office by 30 April 2027; the Czech implementing law was still being passed at that time. Data from regulated exchanges will thus become increasingly available to tax offices. Where the income goes in the return is covered in our guide on [how to report crypto in a Czech tax return](/articles/how-to-report-crypto-czech-tax-return/), and terms such as EMT or DAC8 are explained in the [crypto glossary](/glossary/).
 
 <!-- cc-res-02-link -->
 ## Data from our five-country study
@@ -2070,6 +2124,22 @@ How the Czech rules sit next to Slovakia, Poland, Romania and Bulgaria: rates, h
 [Read the study CC-RES-2026-02 with open data](/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
 
 ## Frequently asked questions
+
+### How much is crypto tax in the Czech Republic?
+
+A taxable sale is taxed as other income under Section 10: the purchase price is deducted and the profit is taxed at 15%, or 23% above the statutory threshold for the higher rate. If the income is exempt (up to CZK 100,000 a year, or after 3 years of holding), the tax is zero.
+
+### When is the deadline to file if I sold crypto in 2026?
+
+It follows from the law: 1 April 2027 on paper, 3 May 2027 electronically (1 May is a Saturday) and 1 July 2027 through a tax adviser. The Financial Administration usually publishes its official list early in the year. The tax is due on the last day of the deadline (Section 135(3) of the Tax Code).
+
+### Do I have to report exempt crypto income in my tax return?
+
+According to the Financial Administration, exempt income is not reported in the return and does not by itself require filing. Exempt income above CZK 5,000,000 has a separate notification duty (by the end of the filing deadline). You still must file if you have other taxable income above CZK 50,000.
+
+### Will the tax office know that I sold crypto?
+
+From 2026 exchanges and service providers collect data under DAC8, and the first reports to the tax office are due by 30 April 2027. Expect the office to have transaction data from regulated platforms.
 
 ### Do I pay tax on crypto sales of up to CZK 100,000 a year?
 
@@ -2099,17 +2169,18 @@ The law does not expressly address this, and no official interpretation of the q
 ---
 
 ### Czech Tax Return for 2026 Income: Deadlines and Typical Mistakes
-URL: https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/ | Published: 2026-12-05 | Updated: 2026-12-05
+URL: https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/ | Published: 2026-12-05 | Updated: 2026-12-20
 
-The tax return for income earned in 2026 is filed in 2027. As of 5 December 2026 the [Financial Administration (Finanční správa)](https://www.financnisprava.cz/) has not yet published official dates for this season, so this article gives the rule first and then the dates calculated from it. The rule is the same as for 2025: **three months after the end of the year, four months if filed electronically, and six months if filed through a tax advisor or lawyer.**
+The tax return for income earned in 2026 is filed in 2027. The deadlines follow directly from the law (sections 136 and 33 of the Tax Code), and the [Financial Administration (Finanční správa)](https://www.financnisprava.cz/) usually publishes its official list early in the year. The rule is the same as for 2025: **three months after the end of the year, four months if filed electronically, and six months if filed through a tax advisor or lawyer.**
 
 *This is general information, not tax advice. In complex cases, especially with income from abroad, consult a tax advisor.*
 
 ## In short
 
 - **Who files:** according to the Financial Administration, everyone whose annual income exceeds CZK 50,000, and anyone with a tax loss (section 38g of the Income Tax Act).
-- **Deadlines by rule:** three months, four months electronically, six months through an advisor. For 2025 these were 1 April, 4 May and 1 July 2026.
-- **Tax is due on the last day of the filing deadline.** File on 1 April and you pay by 1 April.
+- **2027 deadlines:** **1 April 2027** on paper, **3 May 2027** electronically (1 May is a Saturday), **1 July 2027** through a tax advisor or lawyer. For 2025 they were 1 April, 4 May and 1 July 2026.
+- **Crypto:** sales up to CZK 100,000 of income a year or after 3 years of holding are exempt and not reported; a taxable sale is taxed at 15%. Details in [crypto taxes in Czechia](article:dane).
+- **Tax is due on the last day of the filing deadline** (section 135(3) of the Tax Code). File on 1 April and you pay by 1 April.
 - **More than 5 working days late:** a penalty of 0.05% of the tax per day, capped at 5% of the tax or CZK 300,000. Below CZK 1,000 it is not payable.
 
 ## Who must file?
@@ -2136,7 +2207,7 @@ The Financial Administration published three deadlines for tax year 2025:
 - **4 May 2026**: four months for electronic filing;
 - **1 July 2026**: six months when filed through a tax advisor or lawyer (also for those with a mandatory audit).
 
-For tax year 2026 there is no such official publication yet, so these are **dates calculated by the same rule, not announced dates**. The basic deadline is 1 April 2027 (Thursday). Four months end on 1 May 2027, a Saturday. Under the Tax Code (section 33(4)), if the last day falls on a Saturday, Sunday or public holiday, the next working day applies, which is **Monday 3 May 2027**. Six months end on 1 July 2027 (Thursday). Check the Financial Administration website before filing.
+The 2026 dates follow from the law (sections 136 and 33 of the Tax Code); the official list comes early in 2027, and what you see here is the **calculation from the statute**. The basic deadline is 1 April 2027 (Thursday). Four months end on 1 May 2027, a Saturday. Under the Tax Code (section 33(4)), if the last day falls on a Saturday, Sunday or public holiday, the next working day applies, which is **Monday 3 May 2027**. Six months end on 1 July 2027 (Thursday). Check the Financial Administration website once its list is out.
 
 A key detail from the Financial Administration's press releases: if you file within the basic deadline, for example electronically on 1 April, you must also pay by 1 April. Only those who use the longer deadline pay later. After the basic deadline, paper returns are no longer possible and only electronic filing remains.
 
@@ -2146,7 +2217,7 @@ If you need more time, the tax administrator may, on request, extend the deadlin
 
 The Financial Administration states:
 
-- a return filed **more than 5 working days** after the deadline: a penalty of **0.05% of the assessed tax for each day of delay**;
+- a return filed **more than 5 working days** after the deadline: a penalty of **0.05% of the assessed tax for each day of delay** (section 250 of the Tax Code);
 - the cap is **5% of the assessed tax, or CZK 300,000**;
 - if the penalty would be below **CZK 1,000**, it is not payable;
 - if you do not file even after a demand from the tax administrator, or file after the deadline in the demand, the penalty is set at the upper limit, at least CZK 500;
@@ -2166,12 +2237,34 @@ The Financial Administration states:
 
 By bank transfer or online banking, in cash at a Financial Administration office, or by postal payment slip. For bank transfers the authority lists account prefix 721, bank code 0710 (ČNB) and constant symbol 1148; the variable symbol is the taxpayer's birth number or the substitute identifier. Verify current details on the authority's website on the payment date.
 
+## Crypto in the 2026 return
+
+Income from selling crypto-assets that meets the value test (up to CZK 100,000 a year) or the holding test (more than 3 years) is exempt and is not entered in the return. A taxable sale is other income under section 10. From 2026 crypto service providers also collect data under DAC8 and are to file their first reports with the tax office by 30 April 2027, so the office will have exchange data. The [crypto tax calculator](/crypto-tax-calculator/) estimates the tax and the [time test calculator](/crypto-time-test-calculator/) the holding period.
+
 ## What to do before spring
 
 - count your days in Czechia in 2026 and decide whether you are a resident;
 - gather income documents: employers, rent, foreign income, crypto-asset transactions (how to report them is covered in [crypto in the Czech tax return](article:priznani), the exemption rules in [crypto taxes in Czechia](article:dane), and the [crypto tax calculator](/crypto-tax-calculator/) runs the 3-year and CZK 100,000 tests);
 - decide whether to file yourself through MOJE daně or through a tax advisor, who has until 1 July;
 - check in advance how you will log in or send data (citizen identity, electronic signature or data box), so it is not left for the last day.
+
+## Frequently asked questions
+
+### What is the deadline for the 2026 tax return?
+
+1 April 2027 on paper, 3 May 2027 electronically and 1 July 2027 through a tax advisor or lawyer. This follows from sections 136 and 33 of the Tax Code, since 1 May 2027 is a Saturday. The Financial Administration publishes its official list early in the year.
+
+### When must I pay the tax for 2026?
+
+The tax is due on the last day of the filing deadline (section 135(3) of the Tax Code). Only those who use a longer deadline pay later.
+
+### What is the penalty for filing late?
+
+For a delay of more than 5 working days, 0.05% of the tax per day, up to 5% of the tax (section 250 of the Tax Code). A penalty below CZK 1,000 is not charged.
+
+### Do I have to file if I sold crypto?
+
+If the sale is exempt (up to CZK 100,000 of income a year or after 3 years of holding), you do not file because of it. A taxable sale is reported as other income; you also file if annual income exceeds CZK 50,000.
 
 ## Sources
 
@@ -2187,7 +2280,7 @@ By bank transfer or online banking, in cash at a Financial Administration office
 ### How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register
 URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Published: 2026-11-30 | Updated: 2026-12-13
 
-> **Applying for a Czech crypto license as a company?** See our complete B2B guide to getting a [MiCA / CASP license in the Czech Republic from the ČNB](/articles/mica-casp-licence-czech-republic-how-to-get/) (capital, fees, timeline & Act No. 31/2025 Sb.).
+> **Applying for a Czech crypto licence as a company?** See the business guide to [getting a CASP licence in the Czech Republic from the ČNB](/articles/mica-casp-licence-czech-republic-how-to-get/) (requirements, capital classes, deadlines). To see who already holds one, open the [Czech MiCA CASP register](/licensed-crypto-providers/).
 
 Latest: on 15 December 2026 ESMA asked clients to check whether their provider is in the MiCA register, and we explained what to do if it is not: [our breakdown of the ESMA statement](article:esma-check-provider-2026-12).
 
@@ -3132,7 +3225,7 @@ More on how crypto is taxed: [crypto tax in the Czech Republic](article:dane).
 
 ## What about buying crypto with cash?
 
-The law has no separate rule for buying crypto-assets with cash. A bitcoin ATM operator must, however, identify the customer as soon as the amount exceeds **EUR 1,000**, and since 1 July 2026 only MiCA-licensed firms may operate the machines. More in our guide to [bitcoin ATMs in Prague](article:atm).
+The law has no separate rule for buying crypto-assets with cash. A bitcoin ATM operator must, however, identify the customer as soon as the amount exceeds **EUR 1,000**, and since 1 July 2026 only MiCA-licensed firms may operate the machines. More in our guide to [bitcoin ATMs in Prague](article:atm). Step by step: [how to check a crypto licence](article:licence).
 
 ## ✅ In short: what to do
 
@@ -3652,11 +3745,13 @@ Záleží na ročním úhrnu prodejů a době držení; viz kontrolní seznam v�
 ### Kryptolicence na Slovensku: 6 firem s povolením NBS a jak ověřit jakoukoli kryptoslužbu
 URL: https://cryptoczechia.com/cs/clanky/kryptolicence-slovensko-mica-casp-registr-nbs/ | Published: 2026-12-12 | Updated: 2026-12-12
 
+**Kdo uděluje kryptolicenci na Slovensku? Národná banka Slovenska (NBS) podle evropského nařízení MiCA.** Firma žádá NBS o povolení poskytovatele služeb s kryptoaktivy (CASP) podle zákona č. 248/2024 Z. z. a NBS rozhoduje do 40 pracovních dnů od úplné žádosti. Slovenské přechodné období skončilo 30. prosince 2025. K 19. prosinci 2026 registr NBS vedl 7 CASP a poboček a 1 finanční instituci a registr ESMA uvádí 6 CASP povolených na Slovensku.
+
 Studentka v Bratislavě otevře kryptoaplikaci, kterou používá dva roky, a uvidí oznámení: služby pro slovenské klienty končí, převeďte si prosím mince jinam. Její kamarád v Košicích používá jinou aplikaci a žádnou takovou zprávu nedostal. Obě aplikace působí stejně profesionálně. Rozdíl je v jediném záznamu ve veřejném registru. **Od 30. prosince 2025 smějí služby s kryptoaktivy na Slovensku poskytovat jen firmy s povolením podle evropského nařízení MiCA, a to buď od Národnej banky Slovenska (NBS), nebo od dohledového orgánu jiné země EU.**
 
-> **Hlavní:** Slovensko zkrátilo přechodné období MiCA na 12 měsíců, takže skončilo 30. prosince 2025, a ne až 1. července 2026. K prosinci 2026 eviduje registr NBS 7 poskytovatelů služeb s kryptoaktivy a 1 finanční instituci s povolením na Slovensku. Firmy s licencí z jiných zemí EU, včetně českých, mohou slovenské klienty obsluhovat na základě pasu.
+> **Hlavní:** Slovensko zkrátilo přechodné období MiCA na 12 měsíců, takže skončilo 30. prosince 2025, a ne až 1. července 2026. K 19. prosinci 2026 eviduje registr NBS 7 poskytovatelů služeb s kryptoaktivy a 1 finanční instituci s povolením na Slovensku. Firmy s licencí z jiných zemí EU, včetně českých, mohou slovenské klienty obsluhovat na základě pasu.
 
-%%facts: 30. 12. 2025|konec slovenského přechodného období; 7|poskytovatelů a poboček s povolením NBS (prosinec 2026); 182|poskytovatelů v územním pohledu registru NBS; 40 pracovních dnů|lhůta MiCA pro rozhodnutí o licenci%%
+%%facts: 30. 12. 2025|konec slovenského přechodného období; 7|poskytovatelů a poboček s povolením NBS (prosinec 2026); 185|poskytovatelů v územním pohledu registru NBS; 40 pracovních dnů|lhůta MiCA pro rozhodnutí o licenci%%
 
 Tento průvodce je pro dvě skupiny čtenářů: pro lidi žijící na Slovensku, kteří chtějí vědět, zda jim jejich aplikace smí poskytovat služby, a pro lidi v Česku, kteří chtějí pochopit, čím se slovenský trh liší od českého. Popisuje pravidla k prosinci 2026. Nejde o právní ani investiční poradenství.
 
@@ -3719,7 +3814,7 @@ Soubor registru ESMA ze dne 10. prosince 2026 uvádí jedno slovenské oznámen�
 
 ## 🔍 Registr NBS: co ukazuje k prosinci 2026
 
-NBS vede veřejnou databázi dohlížených subjektů na adrese subjekty.nbs.sk. Kryptoaktiva mají vlastní sektor „Trh kryptoaktív“. K prosinci 2026 ukazoval:
+NBS vede veřejnou databázi dohlížených subjektů na adrese subjekty.nbs.sk. Kryptoaktiva mají vlastní sektor „Trh kryptoaktív“. K 19. prosinci 2026 ukazoval:
 
 | Část registru NBS | Počet |
 |---|---|
@@ -3727,9 +3822,9 @@ NBS vede veřejnou databázi dohlížených subjektů na adrese subjekty.nbs.sk.
 | Finanční instituce oprávněné poskytovat služby s kryptoaktivy | 1 |
 | Subjekty se zaniklým oprávněním | 0 |
 | Subjekty v konkurzu, restrukturalizaci nebo obdobném režimu | 0 |
-| Poskytovatelé služeb s kryptoaktivy v pohledu „podle územní působnosti“ | 182 |
+| Poskytovatelé služeb s kryptoaktivy v pohledu „podle územní působnosti“ | 185 |
 
-Rozdíl mezi 7 a 182 je podstatou pasování. Povolení NBS má jen hrstka firem, takže většinu záznamů v územním pohledu tvoří poskytovatelé s licencí z jiných zemí EU, kteří oznámili, že budou obsluhovat Slovensko. Stránka odkazuje také na seznam bílých knih o kryptoaktivech z jiných členských států a na registr ESMA.
+Rozdíl mezi 7 a 185 je podstatou pasování. Povolení NBS má jen hrstka firem, takže většinu záznamů v územním pohledu tvoří poskytovatelé s licencí z jiných zemí EU, kteří oznámili, že budou obsluhovat Slovensko. Stránka odkazuje také na seznam bílých knih o kryptoaktivech z jiných členských států a na registr ESMA.
 
 Soubor ESMA z 10. prosince 2026 uvádí šest CASP s povolením NBS a tato data povolení:
 
@@ -3831,6 +3926,26 @@ V průběžném registru MiCA u ESMA (soubor CSV z 10. prosince 2026) má Sloven
 [Přečíst studii CC-RES-2026-02 s otevřenými daty](/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/)
 
 ## Časté otázky
+
+### Kdo uděluje kryptolicenci na Slovensku?
+
+Národná banka Slovenska (NBS) uděluje povolení poskytovatelům služeb s kryptoaktivy podle MiCA a zákona č. 248/2024 Z. z. O schůzku před podáním žádosti lze požádat na crypto@nbs.sk.
+
+### Jak získat licenci MiCA CASP na Slovensku?
+
+Založte s.r.o., a.s., j.s.a. nebo SE s vedením v EU a kapitálem 50 000, 125 000 nebo 150 000 EUR podle třídy služeb. Zaplaťte poplatek NBS 1 700 až 3 400 EUR a podejte žádost. NBS rozhoduje do 40 pracovních dnů od úplné žádosti.
+
+### Kolik poskytovatelů kryptoaktiv má povolení na Slovensku?
+
+K 19. prosinci 2026 registr NBS ukazuje 7 poskytovatelů a poboček a 1 finanční instituci. Soubor ESMA z 10. prosince 2026 uvádí 6 slovenských CASP a jedno oznámení banky (Tatra banka).
+
+### Jaká je regulace kryptoměn na Slovensku?
+
+Slovensko používá MiCA přímo, dohled vykonává NBS, poradci musí složit zkoušku a za nepovolenou činnost hrozí pokuty. Banky místo licence jen oznamují záměr.
+
+### Potřebuje kryptoburza na Slovensku licenci?
+
+Ano, na směnu kryptoaktiv za peníze nebo jiná kryptoaktiva je nutné povolení CASP. Firma s licencí z jiné země EU může Slovensko obsluhovat na základě pasu.
 
 ### Je na Slovensku k nabízení kryptoslužeb potřeba licence MiCA?
 
@@ -4874,7 +4989,7 @@ Pokud zpráva chce seed frázi nebo převod kryptoměn, jde také o podvod: víc
 ---
 
 ### Vánoční podvody 2026: falešné e-shopy, SMS od dopravce a podvodné bazary — jak je poznat
-URL: https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/ | Published: 2026-12-05 | Updated: 2026-12-05
+URL: https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/ | Published: 2026-12-05 | Updated: 2026-12-20
 
 **Česká pošta 30. listopadu 2026 varovala před e-mailem, který tvrdí, že na vás čeká balík a máte „přes odkaz“ zaplatit 647 Kč.** Takové zprávy přicházejí právě teď, kdy lidé opravdu čekají dárky a nad zprávou o zásilce nepřemýšlejí.
 
@@ -4894,7 +5009,7 @@ Dopravci shodně říkají: PPL nikdy nechce doplatek (platí se jen dobírka, k
 
 Policie radí všímat si podezřele nízkých cen, kontrolovat recenze, kontakty a přesnou adresu webu. Obchod bez kontaktů nebo bez obchodních podmínek je varování samo o sobě.
 
-Česká obchodní inspekce vede seznam „Rizikové e-shopy“. Zapisuje tam weby, které neuvádějí kontakt na provozovatele, nebo provozovatele mimo EU, který porušuje zákonné povinnosti, případně obchody, na které chodí mnoho stížností. Nejnovější záznam na seznamu nese datum 1. prosince 2026. ČOI zároveň upozorňuje, že obchod mimo seznam ještě není zaručeně bezpečný.
+Česká obchodní inspekce vede seznam „Rizikové e-shopy“. Zapisuje tam weby, které neuvádějí kontakt na provozovatele, nebo provozovatele mimo EU, který porušuje zákonné povinnosti, případně obchody, na které chodí mnoho stížností. Nejnovější záznam na seznamu nese datum 8. prosince 2026. ČOI zároveň upozorňuje, že obchod mimo seznam ještě není zaručeně bezpečný.
 
 ## 3. Falešný kupující na bazaru
 
@@ -4912,6 +5027,8 @@ Opačná strana: „prodejce“ nabízí zboží za výhodnou cenu a chce záloh
 
 Podle ČNB její zaměstnanci nikdy nekontaktují lidi kvůli podvodu, nežádají výběr peněz, převod na „bezpečný účet“ ani instalaci aplikací pro vzdálený přístup. Policie dodává, že ani ona, ani banka vás nikdy nepožádá o platbu přes bitcoinmat. Více v článku [Kryptopodvody v Česku](article:podvody).
 
+Policie na Plzeňsku 2. prosince 2026 uvedla, že největší škody, téměř 2 miliony korun, způsobili falešní bankéři a falešné investice. Radí také nepřebírat a neplatit zásilky, které jste si neobjednali, a u neznámých obchodů volit dobírku.
+
 ## 6. Investice s „celebritou“ v reklamě
 
 ČNB 12. února 2026 varovala před falešnou reportáží, která napodobovala zpravodajský pořad a zneužívala podobu guvernéra a premiéra k propagaci investiční platformy. Fotografie byly vytvořeny umělou inteligencí a cílem bylo získat hesla a údaje o kartách.
@@ -4921,6 +5038,8 @@ Pozor na reklamu, kde slavná osoba slibuje rychlý zisk, a na odpočítávání
 ## 7. Zpráva od „Delivery Service“ v chatu
 
 Policie ve Štětí řešila případ ženy, které v komunikační aplikaci napsala „Delivery Service“ a požadovala poplatek za zpracování dokladů a „sledovací čip“ k zahraničnímu balíku. Žena zaplatila, podvodník chtěl další „přepravní“ poplatky. Druhou platbu zastavila banka.
+
+Podvodníci cílí na ty, kdo čekají balík. Ověřte si, [kdy mají obchody o svátcích otevřeno](article:vanoce-oteviraci-doba-2026), a znejte pravidla pro [vrácení dárku do 14 dnů](article:vraceni-darku-2026). Program svátků v hlavním městě najdete v článku [Vánoce v Praze 2026](article:vanoce-praha-2026).
 
 ## Kontrolní seznam: jak poznat podvod
 
@@ -4948,6 +5067,23 @@ Policie ve Štětí řešila případ ženy, které v komunikační aplikaci nap
 5. **Neplaťte další „poplatky“.** Podvodník v případu ze Štětí chtěl po první platbě další; druhý převod zastavila banka.
 
 Základ je jednoduchý: nespěchejte, neklikejte na odkaz ze zprávy a ověřujte vždy přes oficiální web či aplikaci. Pokud nevíte, zavolejte bance na číslo z její oficiální stránky. Další aktuální varování najdete v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
+
+## Často kladené otázky
+
+### Jak poznat falešný e-shop?
+Chybí kontakty a obchodní podmínky, cena je výrazně pod ostatními a platit jde jen převodem. Zkontrolujte doménu v seznamu rizikových e-shopů na coi.gov.cz a IČO v ARES. U neznámého prodejce volte dobírku nebo kartu s limitem.
+
+### Jak poznat podvodnou SMS o zásilce?
+Přijde nečekaně, spěchá a chce doplatek nebo údaje z karty přes odkaz. PPL a Česká pošta nechtějí doplatek přes odkaz ze zprávy. Balík ověřujte jen v oficiální aplikaci nebo na webu dopravce.
+
+### Co dělat, když jsem už zaplatil podvodníkovi?
+Okamžitě volejte banku a požádejte o zablokování karty a zadržení platby. Pak zavolejte policii na 158, uschovejte zprávy a potvrzení o platbě a změňte hesla zadaná na falešné stránce.
+
+### Kam nahlásit podvodný e-shop?
+Policii na lince 158 a Českou obchodní inspekci (coi.gov.cz), která vede seznam rizikových e-shopů. Nahlaste i malou ztrátu, policie škody jednoho pachatele sčítá.
+
+### Je bezpečnější platit dobírkou?
+Policie u neznámých prodejců dobírku doporučuje. Balík ale může obsahovat jiné zboží, proto ho otevřete ještě před převzetím a při podvodu ihned volejte policii.
 
 *Zdroje: Policie ČR (policie.gov.cz), ČOI (coi.gov.cz), ČNB (cnb.cz), Česká pošta, PPL. Článek není právní ani investiční poradenství.*
 
@@ -5192,13 +5328,13 @@ Signal a WhatsApp šifrují osobní i skupinové chaty koncovým šifrováním v
 ---
 
 ### Daně z kryptoměn v Česku: časový test, hodnotový test a limit 40 milionů
-URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Published: 2026-11-30 | Updated: 2026-12-09
+URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Published: 2026-11-30 | Updated: 2026-12-20
 
 Ještě na začátku roku 2025 bylo zdanění kryptoměn v Česku pro drobné investory nepříjemné: prodej bitcoinu nebo jiného kryptoaktiva se u fyzických osob daňově posuzoval přísněji než prodej akcií a žádné osvobození po delší době držení neexistovalo. To se změnilo novelou zákona o daních z příjmů, která je součástí zákona č. 32/2025 Sb. Novela byla vyhlášena ve Sbírce zákonů 14. února 2025 a daňová část nabyla účinnosti hned následující den, tedy **15. února 2025**.
 
 Pro srovnání se sousedy: Nizozemsko bude od roku 2029 zdaňovat přímo držené krypto za roční růst hodnoty, i bez prodeje: [co schválilo Nizozemsko](article:nl-box3-senate-2026-12).
 
-> **Hlavní:** Od 15. února 2025 fyzické osoby neplatí daň z prodeje kryptoměn, pokud příjmy z prodejů za rok nepřesáhnou 100 000 Kč, nebo pokud kryptoaktivum držely déle než 3 roky. Osvobozený příjem podle časového testu má strop 40 milionů Kč ročně.
+> **Platí se daň z kryptoměn a kdy podat přiznání?** Daň z prodeje kryptoměn platíte jen tehdy, když nesplníte ani jeden test: příjmy z prodejů za rok nad 100 000 Kč **a zároveň** držení do 3 let. Zdanitelný zisk se daní 15 % (23 % nad hranicí pro vyšší sazbu). Do 100 000 Kč příjmů za rok, nebo po více než 3 letech držení (strop osvobozeného příjmu 40 milionů Kč ročně), daň není a osvobozený příjem se do přiznání neuvádí. Přiznání za rok 2026 podáváte v roce 2027: **1. 4. 2027** na papíře, **3. 5. 2027** elektronicky, **1. 7. 2027** přes daňového poradce. Daň je splatná ve stejný den. [Termíny podrobně](article:priznani-2026).
 
 Tento článek shrnuje, jak pravidla fungují k 30. listopadu 2026, opírá se o text zákona a o stanovisko, které Generální finanční ředitelství (GFŘ) odsouhlasilo s Komorou daňových poradců. Nejde o daňové poradenství. U vyšších částek nebo složitějších situací se vyplatí poradit s daňovým poradcem.
 
@@ -5263,7 +5399,7 @@ Ať už plánujete osvobození, nebo zdanění, budete muset umět doložit, **k
 - uchovávat výpisy z bankovního účtu, ze kterých byly nákupy placeny,
 - u převodů mezi vlastními peněženkami si poznamenat adresy a data.
 
-Evidence bude ještě důležitější s nástupem evropské směrnice **DAC8** (směrnice Rady (EU) 2023/2226). Ta ukládá poskytovatelům služeb s kryptoaktivy shromažďovat a hlásit daňovým úřadům údaje o klientech a jejich transakcích, které si pak členské státy automaticky vyměňují. Podle informací z ledna 2026 počítala Finanční správa s aplikací povinností od 1. ledna 2026, český prováděcí zákon ale v té době ještě nebyl schválen. Data z regulovaných burz tak budou finančnímu úřadu stále dostupnější. Kam příjmy v přiznání zapsat, popisuje náš [návod k daňovému přiznání z kryptoměn](/cs/clanky/priznani-k-dani-z-kryptomen-navod/), pojmy jako EMT nebo DAC8 vysvětluje [kryptoslovník](/cs/slovnik/).
+Evidence bude ještě důležitější s nástupem evropské směrnice **DAC8** (směrnice Rady (EU) 2023/2226). Ta ukládá poskytovatelům služeb s kryptoaktivy shromažďovat a hlásit daňovým úřadům údaje o klientech a jejich transakcích, které si pak členské státy automaticky vyměňují. Podle Finanční správy (stav z 17. prosince 2025) mají poskytovatelé služeb s kryptoaktivy sbírat data od 1. ledna 2026 a poprvé je oznámit Specializovanému finančnímu úřadu do 30. dubna 2027; český prováděcí zákon se v té době teprve schvaloval. Data z regulovaných burz tak budou finančnímu úřadu stále dostupnější. Kam příjmy v přiznání zapsat, popisuje náš [návod k daňovému přiznání z kryptoměn](/cs/clanky/priznani-k-dani-z-kryptomen-navod/), pojmy jako EMT nebo DAC8 vysvětluje [kryptoslovník](/cs/slovnik/).
 
 <!-- cc-res-02-link -->
 ## Data z naší studie pěti zemí
@@ -5273,6 +5409,22 @@ Jak česká pravidla vypadají vedle Slovenska, Polska, Rumunska a Bulharska: sa
 [Přečíst studii CC-RES-2026-02 s otevřenými daty](/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/)
 
 ## Časté otázky
+
+### Kolik je daň z kryptoměn v Česku?
+
+Zdanitelný prodej se zdaňuje jako ostatní příjem podle § 10: od příjmu se odečte pořizovací cena a ze zisku se platí 15 %, nad zákonnou hranicí pro vyšší sazbu 23 %. Pokud je příjem osvobozený (do 100 000 Kč za rok nebo po 3 letech držení), daň je nulová.
+
+### Do kdy podat přiznání, když jsem v roce 2026 prodal kryptoměny?
+
+Vychází to ze zákona: 1. dubna 2027 na papíře, 3. května 2027 elektronicky (1. května je sobota) a 1. července 2027 přes daňového poradce. Finanční správa oficiální přehled obvykle zveřejňuje na začátku roku. Daň je splatná v poslední den lhůty (§ 135 odst. 3 daňového řádu).
+
+### Musím osvobozený příjem z kryptoměn uvádět v přiznání?
+
+Podle Finanční správy se osvobozené příjmy do přiznání neuvádějí a kvůli nim se přiznání nepodává. Samostatnou oznamovací povinnost má osvobozený příjem nad 5 000 000 Kč (do konce lhůty pro přiznání). Přiznání ale podat musíte, pokud máte jiné zdanitelné příjmy nad 50 000 Kč.
+
+### Pozná finanční úřad, že jsem prodal krypto?
+
+Od roku 2026 sbírají burzy a poskytovatelé služeb údaje podle DAC8 a první hlášení finančnímu úřadu mají podat do 30. dubna 2027. Počítejte s tím, že úřad bude mít data o transakcích na regulovaných platformách.
 
 ### Platím daň z prodeje kryptoměn do 100 000 Kč za rok?
 
@@ -5304,17 +5456,18 @@ Zákon to výslovně neřeší a oficiální výklad k této otázce zatím neby
 ---
 
 ### Daňové přiznání za rok 2026: termíny a typické chyby cizince v Česku
-URL: https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/ | Published: 2026-12-05 | Updated: 2026-12-05
+URL: https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/ | Published: 2026-12-05 | Updated: 2026-12-20
 
-Daňové přiznání za příjmy roku 2026 se podává v roce 2027. Oficiální data pro tuto sezónu [Finanční správa](https://www.financnisprava.cz/) k 5. prosinci 2026 ještě nezveřejnila, proto je níže nejdřív pravidlo a pak výpočet termínů podle něj. Pravidlo je stejné jako pro rok 2025: **tři měsíce po konci roku, čtyři měsíce při elektronickém podání a šest měsíců při podání přes daňového poradce nebo advokáta.**
+Daňové přiznání za příjmy roku 2026 se podává v roce 2027. Termíny vyplývají přímo ze zákona (§ 136 a § 33 daňového řádu) a [Finanční správa](https://www.financnisprava.cz/) obvykle zveřejňuje oficiální přehled na začátku roku. Pravidlo je stejné jako pro rok 2025: **tři měsíce po konci roku, čtyři měsíce při elektronickém podání a šest měsíců při podání přes daňového poradce nebo advokáta.**
 
 *Jde o obecné informace, ne o daňové poradenství. Ve složitějších případech, zejména u příjmů ze zahraničí, se vyplatí poradit s daňovým poradcem.*
 
 ## Stručně
 
 - **Kdo podává:** podle Finanční správy musí přiznání podat každý, jehož roční příjmy přesáhnou 50 000 Kč, a také ten, kdo má daňovou ztrátu (§ 38g zákona o daních z příjmů).
-- **Lhůty podle pravidla:** tři měsíce, čtyři měsíce elektronicky, šest měsíců přes poradce. Pro rok 2025 to bylo 1. dubna, 4. května a 1. července 2026.
-- **Daň je splatná v poslední den lhůty pro podání.** Kdo podá 1. dubna, platí také do 1. dubna.
+- **Termíny 2027:** **1. 4. 2027** papírově, **3. 5. 2027** elektronicky (1. 5. je sobota), **1. 7. 2027** přes daňového poradce nebo advokáta. Pro rok 2025 to bylo 1. 4., 4. 5. a 1. 7. 2026.
+- **Krypto:** prodej do 100 000 Kč příjmů za rok nebo po 3 letech držení je osvobozený a do přiznání se neuvádí; zdanitelný prodej se daní 15 %. Podrobně v článku [daně z kryptoměn](article:dane).
+- **Daň je splatná v poslední den lhůty pro podání** (§ 135 odst. 3 daňového řádu). Kdo podá 1. dubna, platí také do 1. dubna.
 - **Zpoždění o více než 5 pracovních dnů:** pokuta 0,05 % daně za každý den, nejvýše 5 % daně, resp. 300 000 Kč. Pokud nedosáhne 1 000 Kč, neplatí se.
 
 ## Kdo musí přiznání podat?
@@ -5341,7 +5494,7 @@ Finanční správa zveřejnila pro zdaňovací období 2025 tři lhůty:
 - **4. května 2026**: čtyři měsíce při elektronickém podání;
 - **1. července 2026**: šest měsíců při podání přes daňového poradce nebo advokáta (stejně pro ty, kdo mají povinný audit účetní závěrky).
 
-Pro období 2026 taková oficiální publikace zatím není, proto jde o **výpočet podle téhož pravidla, ne o vyhlášená data**. Základní lhůta končí 1. dubna 2027 (čtvrtek). Čtyři měsíce končí 1. května 2027, což je sobota. Podle daňového řádu (§ 33 odst. 4) platí, že připadne-li poslední den lhůty na sobotu, neděli nebo svátek, je posledním dnem nejblíže následující pracovní den, tedy **pondělí 3. května 2027**. Šest měsíců končí 1. července 2027 (čtvrtek). Před podáním si data ověřte na webu Finanční správy.
+Termíny pro rok 2026 plynou ze zákona (§ 136 a § 33 daňového řádu); Finanční správa oficiální přehled zveřejňuje na začátku roku 2027, tady je **výpočet podle zákona**. Základní lhůta končí 1. dubna 2027 (čtvrtek). Čtyři měsíce končí 1. května 2027, což je sobota. Podle daňového řádu (§ 33 odst. 4) platí, že připadne-li poslední den lhůty na sobotu, neděli nebo svátek, je posledním dnem nejblíže následující pracovní den, tedy **pondělí 3. května 2027**. Šest měsíců končí 1. července 2027 (čtvrtek). Před podáním si data ověřte na webu Finanční správy, jakmile přehled vyjde.
 
 Důležitý detail z tiskových zpráv Finanční správy: kdo podá přiznání v základní lhůtě, například elektronicky 1. dubna, musí do 1. dubna také zaplatit daň. Později platí jen ti, kdo využili delší lhůtu. Po základní lhůtě už listinné přiznání nelze podat, zůstává elektronické podání.
 
@@ -5351,7 +5504,7 @@ Potřebujete-li více času, správce daně může na žádost prodloužit lhůt
 
 Finanční správa uvádí tyto důsledky:
 
-- přiznání podané **o více než 5 pracovních dnů** po lhůtě: pokuta **0,05 % stanovené daně za každý den prodlení**;
+- přiznání podané **o více než 5 pracovních dnů** po lhůtě: pokuta **0,05 % stanovené daně za každý den prodlení** (§ 250 daňového řádu);
 - horní hranice je **5 % stanovené daně, resp. 300 000 Kč**;
 - pokud pokuta nedosáhne **1 000 Kč**, neplatí se;
 - pokud přiznání nepodáte ani po výzvě správce daně nebo je podáte až po lhůtě z výzvy, pokuta se stanoví v horní hranici, nejméně 500 Kč;
@@ -5371,12 +5524,34 @@ Finanční správa uvádí tyto důsledky:
 
 Bankovním převodem nebo internetovým bankovnictvím, hotově na pracovišti Finanční správy nebo poštovní poukázkou. Pro bankovní převod Finanční správa uvádí předčíslí účtu 721, kód banky 0710 (ČNB) a konstantní symbol 1148; variabilním symbolem je rodné číslo poplatníka nebo náhradní identifikátor. Aktuální údaje k datu platby ověřte na webu Finanční správy.
 
+## Krypto v přiznání za rok 2026
+
+Příjmy z prodeje kryptoaktiv, které splní hodnotový test (do 100 000 Kč za rok) nebo časový test (více než 3 roky), jsou osvobozené a do přiznání se nepíšou. Zdanitelný prodej patří mezi ostatní příjmy podle § 10. Poskytovatelé služeb s kryptoaktivy navíc od roku 2026 sbírají data podle DAC8 a první hlášení finančnímu úřadu mají podat do 30. dubna 2027, takže údaje z burz bude úřad mít. Kolik daně vyjde, spočítá [kalkulačka daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/), dobu držení [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+
 ## Co udělat do jara
 
 - spočítat dny pobytu v Česku v roce 2026 a určit, zda jste rezident;
 - shromáždit doklady o příjmech: od zaměstnavatelů, z pronájmu, ze zahraničí, z obchodů s kryptoaktivy (jak je uvést, popisujeme v návodu [kryptoměny v daňovém přiznání](article:priznani), pravidla osvobození v článku [daně z kryptoměn v Česku](article:dane), tříletý test a limit 100 000 Kč ověří [kalkulačka daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/));
 - rozhodnout, zda podáte sami přes MOJE daně, nebo přes daňového poradce s lhůtou do 1. července;
 - předem si ověřit, jak se přihlásíte do portálu nebo odešlete data (Identita občana, elektronický podpis nebo datová schránka), aby se to neřešilo poslední den.
+
+## Časté otázky
+
+### Do kdy se podává daňové přiznání za rok 2026?
+
+Do 1. dubna 2027 na papíře, do 3. května 2027 elektronicky a do 1. července 2027 přes daňového poradce nebo advokáta. Plyne to z § 136 a § 33 daňového řádu, protože 1. května 2027 je sobota. Oficiální přehled Finanční správa zveřejňuje na začátku roku.
+
+### Do kdy musím zaplatit daň za rok 2026?
+
+Daň je splatná v poslední den lhůty pro podání přiznání (§ 135 odst. 3 daňového řádu). Pozdější splatnost nastává jen u těch, kdo využijí delší lhůtu.
+
+### Jaká je pokuta za pozdní daňové přiznání?
+
+Při zpoždění o více než 5 pracovních dnů činí pokuta 0,05 % daně za každý den, nejvýše 5 % daně (§ 250 daňového řádu). Pokud nedosáhne 1 000 Kč, neúčtuje se.
+
+### Musím podat přiznání, když jsem prodal kryptoměny?
+
+Pokud je prodej osvobozený (do 100 000 Kč příjmů za rok nebo po 3 letech držení), přiznání kvůli němu nepodáváte. Zdanitelný prodej uvádíte jako ostatní příjem; přiznání se podává také tehdy, když roční příjmy přesáhnou 50 000 Kč.
 
 ## Zdroje
 
@@ -6327,7 +6502,7 @@ O daních z kryptoměn podrobně: [daně z kryptoměn v Česku](article:dane).
 
 ## A co nákup kryptoměn za hotovost?
 
-Zvláštní pravidlo pro nákup kryptoměn za hotovost zákon nemá. Provozovatel bitcoinmatu ale musí zákazníka identifikovat, jakmile částka přesáhne **1 000 eur**, a od 1. července 2026 smějí bitcoinmaty provozovat jen firmy s licencí MiCA. Více v našem průvodci [bitcoinmaty v Praze](article:atm).
+Zvláštní pravidlo pro nákup kryptoměn za hotovost zákon nemá. Provozovatel bitcoinmatu ale musí zákazníka identifikovat, jakmile částka přesáhne **1 000 eur**, a od 1. července 2026 smějí bitcoinmaty provozovat jen firmy s licencí MiCA. Více v našem průvodci [bitcoinmaty v Praze](article:atm). Postup krok za krokem: [jak ověřit licenci kryptoslužby](article:licence).
 
 ## ✅ Stručně: co dělat
 
@@ -6836,11 +7011,13 @@ Bitcoin.org предупреждает: цена биткоина «может �
 ### Криптолицензия в Словакии (MiCA CASP): 6 компаний с лицензией NBS и как проверить любой сервис
 URL: https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-reestr-nbs/ | Published: 2026-12-12 | Updated: 2026-12-13
 
-**Проверено: 13.12.2026 (источники: реестр NBS `subjekty.nbs.sk`, закон № 248/2024 Z. z., файл ESMA от 10.12.2026).** С 30 декабря 2025 года предоставлять услуги с криптоактивами в Словакии могут только компании с разрешением MiCA от Национального банка Словакии (NBS) либо от регулятора другой страны ЕС с оформленным паспортом. Нелицензированная работа грозит штрафом от 5 млн евро или уголовной ответственностью.
+**Кто выдаёт криптолицензию в Словакии? Национальный банк Словакии (NBS) по регламенту MiCA.** Компания подаёт в NBS заявку на статус CASP по закону № 248/2024 Z. z., и NBS решает в течение 40 рабочих дней с момента подачи полного пакета. Переходный период в Словакии закончился 30 декабря 2025 года. На 19.12.2026 в реестре NBS 7 CASP и филиалов и 1 финансовый институт, а реестр ESMA показывает 6 CASP с лицензией в Словакии.
 
-> **Главное:** Словакия сократила переходный период MiCA до 12 месяцев — он завершился **30 декабря 2025 года**, а не 1 июля 2026-го, как в Чехии. По данным на декабрь 2026 года в реестре NBS числятся **7 поставщиков криптоуслуг (CASP)** и 1 финансовый институт (Tatra banka), а в территориальном списке с учётом паспортов ЕС — **182 компании**.
+**Проверено: 19.12.2026 (источники: реестр NBS `subjekty.nbs.sk`, закон № 248/2024 Z. z., файл ESMA от 10.12.2026).** С 30 декабря 2025 года предоставлять услуги с криптоактивами в Словакии могут только компании с разрешением MiCA от Национального банка Словакии (NBS) либо от регулятора другой страны ЕС с оформленным паспортом. Нелицензированная работа грозит штрафом от 5 млн евро или уголовной ответственностью.
 
-%%facts: 30.12.2025|конец переходного периода в Словакии; 7|CASP и филиалов в реестре NBS; 182|компании в территориальном списке NBS; 40 раб. дней|срок решения по лицензии MiCA%%
+> **Главное:** Словакия сократила переходный период MiCA до 12 месяцев — он завершился **30 декабря 2025 года**, а не 1 июля 2026-го, как в Чехии. По данным на 19.12.2026 в реестре NBS числятся **7 поставщиков криптоуслуг (CASP)** и 1 финансовый институт (Tatra banka), а в территориальном списке с учётом паспортов ЕС — **185 компаний**.
+
+%%facts: 30.12.2025|конец переходного периода в Словакии; 7|CASP и филиалов в реестре NBS; 185|компании в территориальном списке NBS; 40 раб. дней|срок решения по лицензии MiCA%%
 
 ## Кто регулирует криптовалюты в Словакии
 
@@ -6895,9 +7072,17 @@ URL: https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-rees
 
 Да, если у неё есть лицензия ČNB и оформлено паспортное уведомление на Словакию по ст. 65 MiCA (код `SK` в реестре ESMA).
 
+### Кто выдаёт криптолицензию в Словакии и как её получить?
+
+NBS. Нужно основать s.r.o., a.s., j.s.a. или SE с управлением в ЕС и капиталом 50 000, 125 000 или 150 000 евро в зависимости от класса услуг, оплатить сбор NBS (1 700 - 3 400 евро) и подать заявку. Встречу до подачи можно запросить на crypto@nbs.sk.
+
+### Как регулируются криптовалюты в Словакии?
+
+MiCA действует напрямую, надзор ведёт NBS, консультанты сдают экзамен, за работу без лицензии грозят штрафы. Банки не лицензируются, а уведомляют NBS.
+
 ### Сколько криптокомпаний получили лицензию NBS в Словакии?
 
-По состоянию на декабрь 2026 года в реестре NBS числятся 7 лицензированных CASP/филиалов и 1 финансовый институт (Tatra banka), а с учётом паспортов из других стран ЕС — 182 компании.
+По состоянию на 19.12.2026 в реестре NBS числятся 7 лицензированных CASP/филиалов и 1 финансовый институт, а с учётом паспортов из других стран ЕС — 185 компаний. В файле ESMA от 10.12.2026 — 6 словацких CASP и уведомление Tatra banka.
 
 ### Где проверить, не попал ли сервис в чёрный список?
 
@@ -7928,7 +8113,7 @@ O2 на странице поддержки советует не открыва
 ---
 
 ### Рождественские мошенничества в Чехии: фальшивые интернет-магазины, SMS «от курьера» и объявления на базарах — как распознать
-URL: https://cryptoczechia.com/ru/stati/rozhdestvenskie-moshennichestva-v-chehii-2026/ | Published: 2026-12-05 | Updated: 2026-12-05
+URL: https://cryptoczechia.com/ru/stati/rozhdestvenskie-moshennichestva-v-chehii-2026/ | Published: 2026-12-05 | Updated: 2026-12-20
 
 Телефон пищит: «Ваша посылка ждёт, доплатите 647 Kč по ссылке». Вы и правда ждёте подарки, палец уже тянется нажать. Стоп.
 
@@ -7950,7 +8135,7 @@ Policie ČR в декабре 2025 года отмечала: перед Рож�
 
 Полиция советует обращать внимание на подозрительно низкие цены, проверять отзывы, контакты и точный адрес сайта. Если у магазина нет ни контактов, ни торговых условий, этого уже достаточно, чтобы насторожиться.
 
-Česká obchodní inspekce (ČOI) ведёт список «Rizikové e-shopy». В него попадают сайты без контактов оператора, операторы вне ЕС, нарушающие закон, и магазины, на которые приходит много жалоб. Самая свежая запись в списке датирована 1 декабря 2026 года. При этом ČOI предупреждает: магазин вне списка не обязательно безопасен.
+Česká obchodní inspekce (ČOI) ведёт список «Rizikové e-shopy». В него попадают сайты без контактов оператора, операторы вне ЕС, нарушающие закон, и магазины, на которые приходит много жалоб. Самая свежая запись в списке датирована 8 декабря 2026 года. При этом ČOI предупреждает: магазин вне списка не обязательно безопасен.
 
 ## 3. Фальшивый покупатель на барахолке
 
@@ -7968,6 +8153,8 @@ Policie ČR в декабре 2025 года отмечала: перед Рож�
 
 По данным ČNB, её сотрудники никогда не связываются с людьми из-за мошенничества, не просят снять деньги, перевести на «безопасный счёт» или установить программы удалённого доступа. Полиция добавляет: ни она, ни банк никогда не попросят платёж через биткоин-банкомат. Подробнее в статье [Криптомошенничество в Чехии](article:podvody).
 
+Полиция Пльзеньского края 2 декабря 2026 года сообщила, что самый большой ущерб, почти 2 миллиона крон, принесли ложные «банкиры» и ложные инвестиции. Также советуют не принимать и не оплачивать посылки, которые вы не заказывали, а у незнакомых магазинов выбирать оплату при получении.
+
 ## 6. «Инвестиции» с известным человеком в рекламе
 
 ČNB 12 февраля 2026 года предупредила о поддельном репортаже, который имитировал новостную программу и использовал образ главы банка и премьер-министра для рекламы инвестиционной платформы. Фотографии созданы ИИ, цель: получить пароли и данные карт.
@@ -7977,6 +8164,8 @@ Policie ČR в декабре 2025 года отмечала: перед Рож�
 ## 7. Сообщение от «Delivery Service» в мессенджере
 
 Полиция в Štětí разбирала случай: женщине в мессенджере написал «Delivery Service» и потребовал плату за оформление документов и «чип слежения» для посылки из-за границы. Она заплатила, мошенник стал требовать новые «транспортные» платежи. Второй перевод остановил банк.
+
+Мошенники целятся в тех, кто ждёт посылки. Заранее узнайте, [какие магазины работают в праздники](article:vanoce-oteviraci-doba-2026), и правила [возврата подарка в течение 14 дней](article:vraceni-darku-2026). О том, куда пойти в Праге, читайте в материале [Рождество в Праге 2026 (на чешском)](/cs/clanky/vanoce-v-praze-2026-program-trhy-akce-pro-deti/).
 
 ## Чек-лист: как распознать обман
 
@@ -8004,6 +8193,23 @@ Policie ČR в декабре 2025 года отмечала: перед Рож�
 5. **Не платите новых «сборов».** В случае из Štětí мошенник после первой оплаты требовал следующие; второй перевод остановил банк.
 
 Не спешите и не открывайте ссылку из сообщения: зайдите на официальный сайт или в приложение сами. Остались сомнения? Звоните в банк по номеру с его официальной страницы. Другие свежие предупреждения собраны в разделе [Безопасность](/ru/kategoriya/bezopasnost/).
+
+## Часто задаваемые вопросы
+
+### Как распознать фальшивый интернет-магазин в Чехии?
+Нет контактов и торговых условий, цена сильно ниже остальных, платить можно только переводом. Проверьте домен в списке рискованных e-shop на coi.gov.cz, а IČO в реестре ARES. У незнакомого продавца выбирайте оплату при получении или карту с лимитом.
+
+### Как распознать мошенническое SMS о посылке?
+Оно приходит неожиданно, торопит и требует доплату или данные карты по ссылке. PPL и Česká pošta не просят доплату по ссылке из сообщения. Посылку проверяйте только в официальном приложении или на сайте перевозчика.
+
+### Что делать, если я уже заплатил мошеннику?
+Сразу звоните в банк, просите заблокировать карту и задержать платёж. Затем позвоните в полицию по номеру 158, сохраните сообщения и подтверждение оплаты, смените пароли, введённые на фальшивой странице.
+
+### Куда сообщить о фальшивом интернет-магазине?
+В полицию по номеру 158 и в ČOI (coi.gov.cz), которая ведёт список рискованных e-shop. Сообщайте даже о небольшой потере: полиция суммирует ущерб от одного преступника.
+
+### Безопаснее ли платить при получении?
+Полиция советует оплату при получении у незнакомых продавцов. Но в посылке может оказаться другой товар, поэтому вскройте её до приёма, а при обмане сразу звоните в полицию.
 
 *Источники: Policie ČR (policie.gov.cz), ČOI (coi.gov.cz), ČNB (cnb.cz), Česká pošta, PPL. Статья не является юридической или инвестиционной консультацией.*
 
@@ -8254,13 +8460,13 @@ Signal и WhatsApp шифруют личные и групповые чаты с
 ---
 
 ### Налоги на криптовалюту в Чехии: тест времени, тест суммы и лимит 40 миллионов
-URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/ | Published: 2026-11-30 | Updated: 2026-12-09
+URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/ | Published: 2026-11-30 | Updated: 2026-12-20
 
 Ещё в начале 2025 года налогообложение криптовалют в Чехии было для мелких инвесторов неприятной темой: продажа биткоина или другого криптоактива физическим лицом облагалась строже, чем продажа акций, и никакого освобождения после длительного владения не существовало. Ситуацию изменила поправка к закону о подоходном налоге (zákon o daních z příjmů), вошедшая в закон № 32/2025 Sb. Поправка была опубликована в Сборнике законов (Sbírka zákonů) 14 февраля 2025 г., а её налоговая часть вступила в силу уже на следующий день, **15 февраля 2025 г.**
 
 Для сравнения с соседями: Нидерланды с 2029 года будут облагать прямую крипту за ежегодный рост стоимости, даже без продажи: [что приняли в Нидерландах](article:nl-box3-senate-2026-12).
 
-> **Главное:** С 15 февраля 2025 года физлицо не платит налог с продажи криптовалюты, если доход от продаж за год не превышает 100 000 крон или если монеты были в собственности дольше 3 лет. Освобождённый доход по тесту времени ограничен 40 млн крон в год.
+> **Платится ли налог на крипту в Чехии и когда подавать декларацию?** Налог с продажи криптовалюты платится только если не выполнен ни один тест: доход от продаж за год выше 100 000 крон **и** срок владения не больше 3 лет. Налогооблагаемая прибыль облагается по ставке 15 % (23 % выше порога повышенной ставки). До 100 000 крон дохода от продаж в год или после более чем 3 лет владения (освобождённый доход ограничен 40 млн крон в год) налога нет, а освобождённый доход в декларации не указывается. Декларацию за 2026 год подают в 2027-м: **1 апреля 2027** на бумаге, **3 мая 2027** электронно, **1 июля 2027** через налогового консультанта. Налог платится в тот же день. [Сроки подробно](article:priznani-2026).
 
 В этой статье описано, как правила действуют по состоянию на 30 ноября 2026 г. Мы опираемся на текст закона и на позицию, которую Генеральная финансовая дирекция (GFŘ, Generální finanční ředitelství) согласовала с Палатой налоговых консультантов (Komora daňových poradců). Это не налоговая консультация. При крупных суммах или сложных ситуациях стоит обратиться к налоговому консультанту.
 
@@ -8325,9 +8531,25 @@ GFŘ также сообщила, что комплексный материал
 - сохранять банковские выписки по счёту, с которого оплачивались покупки,
 - при переводах между [собственными кошельками](article:wallet) записывать адреса и даты.
 
-Учёт станет ещё важнее с вступлением в действие европейской директивы **DAC8** (директива Совета (ЕС) 2023/2226). Она обязывает поставщиков услуг в сфере криптоактивов собирать и передавать налоговым органам данные о клиентах и их транзакциях, которыми государства — члены ЕС затем автоматически обмениваются. По информации на январь 2026 года, Налоговое управление рассчитывало применять эти обязанности с 1 января 2026 г., однако чешский имплементирующий закон на тот момент ещё не был принят. Так что данные регулируемых бирж будут становиться для налоговой всё доступнее. Куда вписывать доход в декларации, рассказывает наш гид [«Криптовалюта в налоговой декларации Чехии»](/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/), а термины вроде EMT и DAC8 объясняет [криптословарь](/ru/slovar/).
+Учёт станет ещё важнее с вступлением в действие европейской директивы **DAC8** (директива Совета (ЕС) 2023/2226). Она обязывает поставщиков услуг в сфере криптоактивов собирать и передавать налоговым органам данные о клиентах и их транзакциях, которыми государства — члены ЕС затем автоматически обмениваются. По данным Налогового управления (на 17 декабря 2025 г.), поставщики должны собирать данные с 1 января 2026 г. и впервые сообщить их Специализированному финансовому управлению до 30 апреля 2027 г.; чешский имплементирующий закон на тот момент ещё принимался. Так что данные регулируемых бирж будут становиться для налоговой всё доступнее. Куда вписывать доход в декларации, рассказывает наш гид [«Криптовалюта в налоговой декларации Чехии»](/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/), а термины вроде EMT и DAC8 объясняет [криптословарь](/ru/slovar/).
 
 ## Частые вопросы
+
+### Сколько составляет налог на криптовалюту в Чехии?
+
+Облагаемая продажа считается прочим доходом по § 10: из дохода вычитается цена покупки, с прибыли платится 15 %, а выше законного порога повышенной ставки 23 %. Если доход освобождён (до 100 000 крон в год или после 3 лет владения), налог равен нулю.
+
+### Когда подавать декларацию, если я продал крипту в 2026 году?
+
+Сроки следуют из закона: 1 апреля 2027 на бумаге, 3 мая 2027 электронно (1 мая суббота) и 1 июля 2027 через налогового консультанта. Официальный перечень Налоговое управление обычно публикует в начале года. Налог платится в последний день срока (§ 135 абз. 3 налогового кодекса).
+
+### Нужно ли указывать освобождённый доход от крипты в декларации?
+
+По данным Налогового управления, освобождённые доходы в декларации не указываются, и сами по себе подачи не требуют. Для освобождённого дохода свыше 5 000 000 крон есть отдельная обязанность уведомления (до конца срока подачи декларации). Подать декларацию всё равно нужно, если есть другие облагаемые доходы свыше 50 000 крон.
+
+### Узнает ли налоговая, что я продал крипту?
+
+С 2026 года биржи и поставщики услуг собирают данные по DAC8, первые отчёты налоговой нужно подать до 30 апреля 2027 г. Исходите из того, что у налоговой будут данные о транзакциях на регулируемых платформах.
 
 ### Нужно ли платить налог с продажи криптовалюты до 100 000 крон в год?
 
@@ -8368,17 +8590,18 @@ GFŘ также сообщила, что комплексный материал
 ---
 
 ### Налоговая декларация в Чехии за 2026 год: сроки и типичные ошибки иностранца
-URL: https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-god-sroki/ | Published: 2026-12-05 | Updated: 2026-12-05
+URL: https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-god-sroki/ | Published: 2026-12-05 | Updated: 2026-12-20
 
-Налоговая декларация за доходы 2026 года подаётся в 2027 году. Официальные даты именно для этого сезона [Налоговое управление (Finanční správa)](https://www.financnisprava.cz/) на 5 декабря 2026 года ещё не опубликовало, поэтому ниже сначала правило, а потом расчёт дат по нему. Правило то же, что действовало для 2025 года: **три месяца после конца года, четыре месяца при электронной подаче и шесть месяцев при подаче через налогового консультанта или адвоката.**
+Налоговая декларация за доходы 2026 года подаётся в 2027 году. Сроки следуют прямо из закона (§ 136 и § 33 налогового кодекса), а [Налоговое управление (Finanční správa)](https://www.financnisprava.cz/) обычно публикует официальный перечень в начале года. Правило то же, что действовало для 2025 года: **три месяца после конца года, четыре месяца при электронной подаче и шесть месяцев при подаче через налогового консультанта или адвоката.**
 
 *Это общая информация, а не налоговая консультация. В сложных случаях, особенно при доходах из-за границы, лучше обратиться к налоговому консультанту.*
 
 ## Коротко
 
 - **Кто подаёт:** по данным Налогового управления, декларацию обязан подать каждый, чей годовой доход выше 50 000 крон, а также тот, у кого налоговый убыток (§ 38g закона о подоходном налоге).
-- **Сроки по правилу:** три месяца, четыре месяца при электронной подаче, шесть месяцев через консультанта. Для 2025 года это были 1 апреля, 4 мая и 1 июля 2026 года.
-- **Налог платится в последний день срока подачи.** Подали 1 апреля, значит платить тоже нужно к 1 апреля.
+- **Сроки 2027:** **1 апреля 2027** на бумаге, **3 мая 2027** электронно (1 мая суббота), **1 июля 2027** через налогового консультанта или адвоката. Для 2025 года это были 1 апреля, 4 мая и 1 июля 2026 года.
+- **Крипта:** продажа до 100 000 крон дохода в год или после 3 лет владения освобождена и в декларации не указывается; облагаемая продажа облагается по ставке 15 %. Подробно в статье [налоги на криптовалюту в Чехии](article:dane).
+- **Налог платится в последний день срока подачи** (§ 135 абз. 3 налогового кодекса). Подали 1 апреля, значит платить тоже нужно к 1 апреля.
 - **Опоздание больше чем на 5 рабочих дней:** штраф 0,05 % налога за каждый день, максимум 5 % налога или 300 000 крон. Если сумма меньше 1 000 крон, штраф не платится.
 
 ## Кто обязан подавать декларацию?
@@ -8405,7 +8628,7 @@ URL: https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-g
 - **4 мая 2026**: четыре месяца при электронной подаче;
 - **1 июля 2026**: шесть месяцев при подаче через налогового консультанта или адвоката (так же для тех, у кого обязательный аудит отчётности).
 
-Для периода 2026 года такой публикации в официальных источниках пока нет, поэтому это **расчёт по тому же правилу, а не объявленные даты**. Основной срок истекает 1 апреля 2027 (четверг). Четыре месяца заканчиваются 1 мая 2027, а это суббота. По налоговому кодексу (§ 33 абз. 4), если последний день срока приходится на субботу, воскресенье или праздник, сроком считается ближайший следующий рабочий день, то есть **понедельник 3 мая 2027**. Шесть месяцев заканчиваются 1 июля 2027 (четверг). Перед подачей сверьтесь с сайтом Налогового управления.
+Даты за 2026 год следуют из закона (§ 136 и § 33 налогового кодекса); официальный перечень выйдет в начале 2027 года, а здесь **расчёт по закону**. Основной срок истекает 1 апреля 2027 (четверг). Четыре месяца заканчиваются 1 мая 2027, а это суббота. По налоговому кодексу (§ 33 абз. 4), если последний день срока приходится на субботу, воскресенье или праздник, сроком считается ближайший следующий рабочий день, то есть **понедельник 3 мая 2027**. Шесть месяцев заканчиваются 1 июля 2027 (четверг). Перед подачей сверьтесь с сайтом Налогового управления, когда перечень выйдет.
 
 Важная деталь из пресс-релизов управления: если вы подали декларацию в основной срок, например электронно 1 апреля, налог тоже нужно заплатить к 1 апреля. Позднее платят только те, кто воспользовался более длинным сроком. После основного срока бумажную декларацию уже не принимают, остаётся электронная подача.
 
@@ -8435,6 +8658,10 @@ URL: https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-g
 
 Можно банковским переводом или через интернет-банкинг, наличными в отделении Налогового управления или почтовым переводом. Для банковского перевода управление указывает префикс счёта 721, код банка 0710 (ČNB) и константный символ 1148; переменный символ: личный номер плательщика или заменяющий идентификатор. Актуальные реквизиты на день платежа проверьте на сайте управления.
 
+## Крипта в декларации за 2026 год
+
+Доход от продажи криптоактивов, который проходит тест суммы (до 100 000 крон в год) или тест времени (больше 3 лет), освобождён и в декларацию не вписывается. Облагаемая продажа относится к прочим доходам по § 10. Кроме того, с 2026 года поставщики услуг с криптоактивами собирают данные по DAC8 и первые отчёты налоговой должны подать до 30 апреля 2027 г., так что данные бирж у налоговой будут. Налог посчитает [калькулятор налога](/ru/kalkulyator-naloga-na-kriptovalyutu/), срок владения проверит калькулятор теста времени.
+
 ## Что сделать до весны
 
 - по дням посчитать пребывание в Чехии в 2026 году и понять, резидент вы или нет;
@@ -8443,6 +8670,24 @@ URL: https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-g
 - заранее проверить, как вы будете входить на портал или отправлять данные (идентификация гражданина, электронная подпись или datová schránka), чтобы не решать это в последний день.
 
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Частые вопросы
+
+### До какого числа подать декларацию за 2026 год?
+
+До 1 апреля 2027 на бумаге, до 3 мая 2027 электронно и до 1 июля 2027 через налогового консультанта или адвоката. Это следует из § 136 и § 33 налогового кодекса, так как 1 мая 2027 суббота. Официальный перечень Налоговое управление публикует в начале года.
+
+### До какого числа платить налог за 2026 год?
+
+Налог платится в последний день срока подачи декларации (§ 135 абз. 3 налогового кодекса). Позже платят только те, кто использует более длинный срок.
+
+### Какой штраф за опоздание с декларацией?
+
+При опоздании больше чем на 5 рабочих дней штраф 0,05 % налога за каждый день, максимум 5 % налога (§ 250 налогового кодекса). Если штраф меньше 1 000 крон, он не взыскивается.
+
+### Нужно ли подавать декларацию, если я продал крипту?
+
+Если продажа освобождена (до 100 000 крон дохода в год или после 3 лет владения), из-за неё декларацию не подают. Облагаемая продажа указывается как прочий доход; подать декларацию нужно и тогда, когда годовой доход превышает 50 000 крон.
 
 ## Источники
 
@@ -9413,7 +9658,7 @@ URL: https://cryptoczechia.com/ru/stati/limity-nalichnyh-v-chehii-2026/ | Publis
 
 ## А если купить криптовалюту за наличные?
 
-Отдельного правила для покупки криптовалюты за наличные в законе нет. Оператор биткоинмата при этом обязан установить личность клиента, как только сумма превысит **1 000 евро**, а с 1 июля 2026 года работать могут только операторы с лицензией MiCA. Подробнее в нашем гиде по [биткоинматам в Праге](article:atm).
+Отдельного правила для покупки криптовалюты за наличные в законе нет. Оператор биткоинмата при этом обязан установить личность клиента, как только сумма превысит **1 000 евро**, а с 1 июля 2026 года работать могут только операторы с лицензией MiCA. Подробнее в нашем гиде по [биткоинматам в Праге](article:atm). Пошагово: [как проверить лицензию криптосервиса](article:licence).
 
 ## ✅ Коротко: что делать
 

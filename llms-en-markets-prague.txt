@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Markets, Czech Banks, Security & Prague Life
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-19. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-20. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not
 URL: https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/ | Category: trhy | Updated: 2026-12-05
@@ -430,7 +430,7 @@ Visit our [live Bitcoin price in CZK](/bitcoin-price/) page so you know roughly 
 
 ### Step 2. Verify Licensing in the MiCA Register
 
-Search for your chosen platform inside our [MiCA licensed crypto providers register](/licensed-crypto-providers/). Following the end of Czechia's MiCA transition period, only authorized CASPs may legally serve Czech residents.
+Search for your chosen platform inside our [MiCA licensed crypto providers register](/licensed-crypto-providers/). Step by step: [how to check a crypto licence](article:licence). Following the end of Czechia's MiCA transition period, only authorized CASPs may legally serve Czech residents.
 
 ### Step 3. Check Core Terms in Plain English
 
@@ -480,7 +480,7 @@ Here are ten common traps and the straightforward rule to avoid each one. For a 
 
 The costliest starting mistake is assuming every website or Telegram desk operates on equal footing. Following the end of Czechia's transition period, only **CASP-authorized** providers, licensed directly by the Czech National Bank (ČNB) or passported across the EU via ESMA, may legally serve Czech residents. Unlicensed offshore apps and anonymous P2P cash trades leave you with zero legal recourse.
 
-**Better approach:** check the legal entity in our open [licensed crypto providers register](/licensed-crypto-providers/) before creating an account.
+**Better approach:** check the legal entity in our open [licensed crypto providers register](/licensed-crypto-providers/) before creating an account. Step by step: [how to check a crypto licence](article:licence).
 
 ## 2. Storing Your Seed Phrase in Screenshots, Cloud Backups, or Telegram
 
@@ -534,7 +534,7 @@ Beginners opening leveraged perpetuals or paying for private Telegram "trading s
 
 Global headlines quote Bitcoin in USD, but household expenses and Czech tax filings are denominated in CZK. Unnoticed USD/CZK moves plus wide broker spreads quietly add several percentage points to an impulsive purchase.
 
-**Better approach:** verify the [live Bitcoin price in CZK](/bitcoin-price/) b
+**Better appro
 
 ---
 
@@ -551,7 +551,7 @@ This **CryptoCzechia** handbook puts these seven topics into one reference for 2
 
 ## Chapter 1. Legal Framework After 1 July 2026
 
-Following the end of the EU **MiCA** transition window on 1 July 2026, only **CASP-authorized** entities (licensed by ČNB or EU-passported via ESMA) may legally offer crypto services in Czechia. Owning, buying, and selling crypto remains fully legal. Always verify your venue first in our [licensed crypto providers register](/licensed-crypto-providers/).
+Following the end of the EU **MiCA** transition window on 1 July 2026, only **CASP-authorized** entities (licensed by ČNB or EU-passported via ESMA) may legally offer crypto services in Czechia. Owning, buying, and selling crypto remains fully legal. Always verify your venue first in our [licensed crypto providers register](/licensed-crypto-providers/). Step by step: [how to check a crypto licence](article:licence).
 
 ---
 
@@ -626,7 +626,9 @@ Taxable gains outside these exemptions are taxed at **15%** (or **23%** above th
 ---
 
 ## Where to sell bitcoin for Czech crowns — 12 ATMs in 9 cities
-URL: https://cryptoczechia.com/articles/how-to-buy-and-sell-crypto-safely-in-czechia-2026-mica-guide/ | Category: trhy | Updated: 2026-12-19
+URL: https://cryptoczechia.com/articles/how-to-buy-and-sell-crypto-safely-in-czechia-2026-mica-guide/ | Category: trhy | Updated: 2026-12-20
+
+**Short answer.** A two-way bitcoin ATM pays out Czech crowns in cash for BTC. We found 12 locations in 9 cities, two of them in Prague (Vodičkova 710 and U Slavie 1527). In Brno, the payout for 0.01 BTC differed by only CZK 1.40 between the station and OC Letmo (CZK 10,186.97 vs 10,188.37). Bitcoinmat lets you trade up to CZK 24,000 in total without ID.
 
 For **cash in Czech crowns**, look for **Prodej** or **Sell** in the ATM listing. A location marked *pouze nákup* is buy-only. For **a bank transfer**, check whether the provider can send CZK to your account. If it only pays out in euros, factor in your bank’s conversion rate and fees.
 
@@ -668,11 +670,32 @@ Compare quotes for the same amount at the same time. Ask how long the rate holds
 
 We selected 12 locations from one network’s [Bitcoinmat directory](https://bitcoinmat.org/en/bitcoinmat). Our [data file (JSON)](/assets/data/czech-bitcoin-atms-2026-12-19.json) includes addresses, buy and sell rates and the CZK cash field. We did not visit the sites, test the machines or carry out transactions.
 
+## Frequently asked questions
+
+### Where can I sell bitcoin for cash in Czechia?
+
+Look for a two-way ATM with a Prodej button. Our sample of the Bitcoinmat network has 12 addresses in Prague, Brno, Ostrava, Plzeň, Liberec, Olomouc, České Budějovice, Hradec Králové and Pardubice. For Prague see our [separate ATM guide](article:atm).
+
+### How much can I cash out without ID?
+
+On Bitcoinmat, Level 0 needs a first name, surname and verified phone number, with a cumulative limit of CZK 24,000. Above that you need ID and a selfie. Other operators, such as Bit.plus, check identity every time.
+
+### How do I know the machine has enough cash?
+
+On the 12 listings we opened on 19 December, the CZK cash balance read N/A. Ask the operator before you go: *Kolik korun dostanu po odečtení všech poplatků? Je v automatu dost hotovosti?*
+
+### How do I check the operator licence?
+
+Since 1 July 2026 only firms authorised by ČNB or holding a MiCA licence from another EU country may serve customers in Czechia. Follow our [licence check guide](article:licence) and the [register of licensed crypto providers](/licensed-crypto-providers/).
+
+### Is tax due when I sell bitcoin?
+
+Sales are exempt if you held the coins for more than three years or your annual sale proceeds stay within CZK 100,000. See our [tax guide](article:dane).
+
 ## Sources
 
 - [Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat)
-- [Bit.plus](https://bit.plus/cz/bitcoinmaty/)
-- [ČNB — MiCA](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Bit.plus](https://bit.pl
 
 ---
 
@@ -1591,7 +1614,7 @@ The script is almost always the same:
 4. **Action.** You are asked to move funds to a "secured" wallet, enter your seed phrase, read out an SMS code or install remote-access software.
 5. **Disappearance.** A blockchain transfer cannot be reversed, and the caller vanishes.
 
-The Czech police described a similar case with fake "bankers": a woman was called in turn by "bank staff" and a "police officer", persuaded to withdraw cash and, via QR codes, deposited over 100,000 CZK into a [bitcoin ATM](article:atm) supposedly to protect her savings.
+The Czech police described a similar case with fake "bankers": a woman was called in turn by "bank staff" and a "police officer", persuaded to withdraw cash and, via QR codes, deposited over 100,000 CZK into a [bitcoin ATM](article:atm) supposedly to protect her savings. Step by step: [how to check a crypto licence](article:licence).
 
 ## Why it works
 
@@ -1636,7 +1659,7 @@ For a general overview of scenarios in Czechia and warning signs, see our articl
 
 - [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (5 December 2026)](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
 - [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
-- [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](ht
+- [Hackread:
 
 ---
 
@@ -1686,7 +1709,7 @@ A nearly 14% single-day bounce does not by itself confirm a lasting trend revers
 - **Reasons for caution:** When price spikes mainly on closing short positions rather than fresh spot inflows, sharp rallies frequently pull back to retest lower support levels.
 - **Mid-December macro risk:** According to Kyodo News, the Bank of Japan has notified the government of plans to raise its policy rate from 1.25% to 1.5% at its 17–18 December meeting. Tighter yen liquidity has historically weighed on risk assets.
 
-Track live rates in Czech crowns and euros on our [Bitcoin price page](/bitcoin-price/) or check the top-20 overview on [crypto prices](/crypto-prices/). If you operate from Czechia, always verify service providers in the [MiCA licence register](/licensed-crypto-providers/) and check your obligations with our [Czech crypto tax calculator](/crypto-tax-calculator/).
+Track live rates in Czech crowns and euros on our [Bitcoin price page](/bitcoin-price/) or check the top-20 overview on [crypto prices](/crypto-prices/). If you operate from Czechia, always verify service providers in the [MiCA licence register](/licensed-crypto-providers/) and check your obligations with our [Czech crypto tax calculator](/crypto-tax-calculator/). Step by step: [how to check a crypto licence](article:licence).
 
 ## Open question from the newsroom
 
@@ -1950,11 +1973,13 @@ For scale: the largest num
 ---
 
 ## Czech shop opening hours at Christmas and New Year 2026: what is closed and what is open
-URL: https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/ | Category: praha | Updated: 2026-12-06
+URL: https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/ | Category: praha | Updated: 2026-12-20
 
 You are queuing at the supermarket at 11:50 on 24 December, the trolley is full, and the announcement has already started: we are closing in a few minutes. Sound familiar? This year *Štědrý den* falls on a Thursday, so you will see exactly this scene in almost every town.
 
 **Shops with a sales area over 200 m² must close at 12:00 on 24 December 2026, and stay closed all day on 25 and 26 December and 1 January 2027.** That is what [Act No. 223/2016 Sb.](https://www.zakonyprolidi.cz/cs/2016-223) on sales hours says. The law sets no restriction for 31 December.
+
+Chains close earlier: Lidl at 11:30 on 24 December, Billa, Kaufland, Tesco and Globus at 11:45, and Penny stays closed all day. On 31 December Lidl and Billa trade until 17:00, Kaufland and Tesco until 18:00. These hours come from the e15.cz roundup of 15 December 2026, so check your own store before you go.
 
 ## 🛒 What the law actually bans
 
@@ -1981,14 +2006,14 @@ The key word here is "may". The law lets these outlets open but does not oblige 
 | Date | Large shops (over 200 m²) | Shops up to 200 m², petrol stations, pharmacies, stations |
 |---|---|---|
 | Wed, 23 December | open as usual | open |
-| Thu, 24 December | until 12:00 (Kaufland until 11:45) | may open all day, owner sets hours |
+| Thu, 24 December | until 12:00 (Lidl 11:30; Billa, Kaufland, Tesco 11:45; Penny closed) | may open all day, owner sets hours |
 | Fri, 25 December | closed | may open, owner sets hours |
 | Sat, 26 December | closed | may open, owner sets hours |
 | 27 – 30 December | open as usual | open |
-| Thu, 31 December | not restricted by law, each chain sets its own hours | open on their usual schedule |
+| Thu, 31 December | not restricted by law, chains close early (Lidl, Billa 17:00; Kaufland, Tesco 18:00) | open on their usual schedule |
 | Fri, 1 January 2027 | closed | may open, owner sets hours |
 
-On 31 December chains often shorten the day themselves. According to the Czech press, Kaufland trades until 18:00; check other chains' signs and websites.
+On 31 December chains shorten the day themselves: according to e15.cz, Lidl and Billa trade until 17:00, Kaufland, Tesco and Globus until 18:00. Check other chains' signs and websites. Lidl is closed on 1 January.
 
 ## What this means in practice
 
@@ -2000,35 +2025,24 @@ If you are waiting for an online order, check the delivery date, since carriers 
 
 ## 🎄 Banks, post, transport
 
-**Banks.** Bank branches and Česká pošta are usually closed on 24, 25 and 26 December, and ordinary interbank transfers are generally not processed on holidays. Instant payments do work. If you need a bill paid on time, do not leave it until the evening of 23 December. It is also worth withdrawing holiday cash in advance, and if you are changing currency, check the official ČNB rate in our [currency converter](/currency-converter/) and read [how exchange-office scams work and how to get your money back within three hours](article:smenarna-kurz).
+**Banks.** Bank branches and Česká pošta often close or shorten hours on the holidays, so check with your bank. Ordinary interbank transfers are usually processed only on the next working day, while instant payments do work. If you need a bill paid on time, do not leave it until the evening of 23 December. It is also worth withdrawing holiday cash in advance, and if you are changing currency, check the official ČNB rate in our [currency converter](/currency-converter/) and read [how exchange-office scams work and how to get your money back within three hours](article:smenarna-kurz).
 
 **Post.** Holiday hours depend on the branch: some are closed, others open until noon. Check yours on the Česká pošta website or app. The post office announces the last posting day for parcels to arrive before *Štědrý den* ahead of the holidays.
 
-**PID transport (Pražská integrovaná doprava).** According to the calendar on [pid.cz](https://pid.cz/):
+**PID transport (Pražská integrovaná doprava).** According to the [PID Christmas and New Year operation notice](https://pid.cz/vanocni-a-novorocni-provoz-pid/):
 
-- 24 December: Saturday timetable, daytime service until about 18:00;
+- 24 December: Saturday timetable, daytime tram and bus service until about 18:00, then the metro runs every 20 minutes until about midnight;
 - 25 December: Sunday timetable, daytime service from 7:00;
 - 26 December: Sunday timetable;
-- 31 December: holiday timetable, daytime service until 22:00, school lines do not run;
+- 31 December: holiday timetable, the metro runs extended hours until about 2:30 on 1 January, every 10 minutes;
 - 1 January 2027: Sunday timetable, daytime service from 7:00.
 
 The times on the site are approximate and may differ by type of transport. Check your own line in the app or on pid.cz. For tickets and payment rules, see [Prague metro tickets](article:mhd-jizdenka).
 
+Looking for things to do? Markets, events and tips for children are in [Christmas in Prague 2026 (in Czech)](/cs/clanky/vanoce-v-praze-2026-program-trhy-akce-pro-deti/). Gift does not fit? See [how to return or exchange it](article:vraceni-darku-2026).
+
 ## What a shop risks if it breaks the law
 
-Compliance is monitored by the [Czech Trade Inspection (*Česká obchodní inspekce*, ČOI)](https://www.coi.gov.cz/). The fine for breaking the ban can reach 1,000,000 Kč, and for a repeat offence the ceiling rises to 5,000,000 Kč. Inspectors carry out checks on holidays, often prompted by customers.
-
-A customer faces nothing for being in an open shop: the trader bears the responsibility. If you see a large shop trading on a banned day, you can report it to the inspectorate, which accepts tips from consumers.
-
-## What to do before the holidays
-
-- Make a shopping list and buy the essentials by Wednesday 23 December.
-- On Thursday the 24th, plan your shopping for before 11:00 rather than "just before closing".
-- Check the hours of the small shop or petrol station near you for 25 and 26 December and 1 January.
-- Ask your bank when it processes payments and settle urgent bills early.
-- Look up your post office hours and PID line timetable.
-- Stock up on medicines so you do not have to hunt for an on-duty pharmacy.
-
-*Sources: zakonyprolidi.cz (Act No. 223/2016 Sb.), businessinfo.cz, coi.gov.cz, pid.cz (k
+Compliance is monitored by the [Czech Trade Inspection (*Česká obchodní inspekce*, ČOI)](https://www.coi.gov.cz/). The fine for breaking the ban can reach 1,000,000 Kč, and for a repeat offence the ceiling rises to 5,000,000 Kč. Ins
 
 ---
