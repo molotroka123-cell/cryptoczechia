@@ -1,4 +1,4 @@
-(function(){"use strict";var KEY="cc-j",SKEY="cc-js",DAY=864e5,now=Date.now();var ABA="https://abacus.jasoncameron.dev/hit/cryptoczechia/";var countOk=location.hostname==="cryptoczechia.com"?!/Lighthouse/i.test(navigator.userAgent):navigator.webdriver===true;function ls(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+(function(){"use strict";var KEY="cc-j",SKEY="cc-js",DAY=864e5,now=Date.now();var ABA="https://abacus.jasoncameron.dev/hit/cryptoczechia/";var countOk=(location.origin==="https://cryptoczechia.com"||location.origin==="https://www.cryptoczechia.com")&&navigator.webdriver!==true&&!/Lighthouse/i.test(navigator.userAgent);function ls(k){try{return localStorage.getItem(k);}catch(e){return null;}}
 function ss(k){try{return sessionStorage.getItem(k);}catch(e){return null;}}
 function ssSet(k,v){try{sessionStorage.setItem(k,v);}catch(e){}}
 function parse(s){try{var o=JSON.parse(s||"null");return o&&o.v===1?o:null;}catch(e){return null;}}
