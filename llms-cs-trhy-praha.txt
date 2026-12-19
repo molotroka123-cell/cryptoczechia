@@ -901,51 +901,54 @@ V ostatních případech se zisk daní sazbou **15 %** (resp. **23 %** nad limit
 
 ---
 
-## Jak bezpečně koupit a prodat kryptoměny v Česku v roce 2026–2027: průvodce po MiCA
-URL: https://cryptoczechia.com/cs/clanky/jak-bezpecne-koupit-a-prodat-kryptomeny-v-cesku-2026-mica/ | Category: trhy | Updated: 2026-12-11
+## Kde směnit bitcoin za koruny v Česku — 12 adres v 9 městech
+URL: https://cryptoczechia.com/cs/clanky/jak-bezpecne-koupit-a-prodat-kryptomeny-v-cesku-2026-mica/ | Category: trhy | Updated: 2026-12-19
 
-Český kryptoměnový trh v roce 2026 definitivně opustil šedou zónu. Po skončení přechodného období evropského nařízení **MiCA** (1. července 2026) už k provozování směnárny nestačí běžná živnost: legálně obsluhovat klienty v Česku mohou pouze poskytovatelé se statusem **CASP** (licence ČNB, nebo licence jiného regulátora v EU s pasem pro Česko).
+Chcete **koruny v hotovosti**? V detailu bitcoinmatu hledejte volbu **Prodej** nebo **Sell**. U míst označených *pouze nákup* si za bitcoin hotovost nevyberete. Pokud chcete **peníze na účet**, ověřte si, zda služba posílá koruny na váš účet. Při výběru v eurech započítejte i kurz a poplatky banky.
 
-> **Hlavní:** Licenci poskytovatele ověřte dřív, než pošlete peníze. Licencovaná burza bývá nejlevnější cestou, bitcoinmat stojí 4–10 %. Používejte jen bankovní účet na své jméno, dlouhodobé úspory držte ve vlastní peněžence a každý nákup si zapisujte kvůli daním.
+## Kde v Česku prodat bitcoin za hotovost
 
-## 🔍 Krok 1. Ověřte licenci poskytovatele ještě před registrací
+Dne 19. prosince 2026 kolem 17. hodiny jsme prošli 12 detailů bitcoinmatů sítě Bitcoinmat. Všechny uváděly kurz pro prodej BTC, ale v poli dostupné hotovosti v korunách stálo **N/A**. Z tohoto údaje nelze zjistit, kolik bankovek v automatu zbývá. Odkazy vedou přímo na stránky jednotlivých míst.
 
-Základní pravidlo po MiCA zní jednoduše: neposílejte koruny ani USDT na platformu, kterou jste neověřili. Ani přítomnost v oficiálním App Store negarantuje bezpečnost (viz případ falešné aplikace Polymtrade).
+- **Praha.** [Galerie Myšák](https://bitcoinmat.org/en/bitcoinmat/praha-mysak-gallery-prizemi-pri-vstupu) — Vodičkova 710. [NC Eden](https://bitcoinmat.org/en/bitcoinmat/praha-nc-eden-prizemi-pri-vstupu-od-stadionu-oproti-dr.max-vedle-euronet-atm) — U Slavie 1527.
+- **Brno.** [OC Letmo](https://bitcoinmat.org/en/bitcoinmat/brno-oc-letmo-prizemi-pri-vytazich-naproti-dolores) — Nádražní 681/2a. [Hlavní nádraží](https://bitcoinmat.org/en/bitcoinmat/brno-hlavni-nadrazi-nadrazni-418-1-vpravo-od-hlavneho-vstupu) — Nádražní 418/1.
+- **Ostrava.** [OC Futurum](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-futurum-bankomatova-zona) — Novinářská 3178/6a. [Shopland (Třebovice)](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-galeria-tesco-pri-vstupu-z-bocniho-vchodu-oproti-h&m) — Sjízdná 5554/2a.
+- **Plzeň.** [Galerie Slovany](https://bitcoinmat.org/en/bitcoinmat/plzen-galerie-slovany) — nám. Gen. Píky 2703/27.
+- **Liberec.** [NG Plaza](https://bitcoinmat.org/en/bitcoinmat/liberec-ng-plaza-prizemi-v-bankomatove-zone-naproti-becool) — Palachova 1404.
+- **Olomouc.** [Galerie Moritz](https://bitcoinmat.org/en/bitcoinmat/olomouc-oc-galerie-moritz) — 8. května 24.
+- **České Budějovice.** [OC Géčko – Sinsay](https://bitcoinmat.org/en/bitcoinmat/ceske-budejovice-prizemi-budova-sinsay-oproti-oc-gecko-oproti-kik) — České Vrbné 2360.
+- **Hradec Králové.** [Aupark](https://bitcoinmat.org/en/bitcoinmat/hradec-kralove-aupark-3.-patro-pri-vstupu-do-oc-vedle-wc) — Gočárova tř. 1754.
+- **Pardubice.** [OC Palác](https://bitcoinmat.org/en/bitcoinmat/pardubice-palac-atrium-1.-patro-vedle-fotolab-a-o2) — Masarykovo náměstí 2799.
 
-- Otevřete náš [registr licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/) s přehledem subjektů s povolením ČNB a ESMA.
-- Zkontrolujte, zda název společnosti v podmínkách odpovídá záznamu v registru a zda firma není na [seznamu varování ČNB](/cs/clanky/cnb-registr-varovani/).
+Pro Prahu jsme připravili [přehled bitcoinmatů](article:atm) a [návod k nákupu bitcoinu](article:nakup). Pokud tu vaše město chybí, zkuste [mapu sítě Bit.plus](https://bit.plus/cz/bitcoinmaty/). Pro výběr korun hledejte obousměrný bitcoinmat.
 
-## Krok 2. Zvolte správný kanál nákupu (CZK, SEPA EUR, kryptoautomat)
+## Co si ověřit před cestou
 
-| Způsob | Poplatek / spread | Rychlost | Pro koho se hodí |
-|---|---|---|---|
-| **Licencovaná burza (CZK / SEPA EUR)** | 0,1 %–0,6 % + spread | minuty až 1 pracovní den | Nejlepší poměr ceny a bezpečnosti pro většinu částek. |
-| **Česká online směnárna (CASP)** | 0,8 %–2,5 % | 5–30 minut | Rychlý nákup v korunách s jednoduchým rozhraním. |
-| **Bitcoinmat** | 4 %–10 % | Okamžitě | Jen pro menší hotovostní částky; vysoký poplatek. |
-| **P2P od neznámých osob** | Zdánlivě 0 % | Různá; riziko blokace | **Nedoporučujeme:** častá příčina AML blokace bankovního účtu. |
+> Kolik korun dostanu po odečtení všech poplatků? Je v automatu dost hotovosti?
 
-Před každou transakcí si zkontrolujte aktuální tržní cenu na stránce [cena Bitcoinu v korunách (CZK)](/cs/cena-bitcoinu/) a porovnejte náklady ve [srovnání českých kryptosměnáren a burz](/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/).
+Podpoře sdělte adresu, částku a název kryptoměny. U USDT nebo ETH se ptejte také na konkrétní síť. Kurz BTC sám o sobě nepotvrzuje, že automat přijímá další kryptoměny.
 
-## 🏦 Krok 3. Počítejte s Travel Rule a bankovním compliance
+## Vyplatí se přejít z brněnského nádraží do Letma?
 
-V celé EU platí pravidlo **Travel Rule**: při výběru kryptoměn z burzy na vlastní nehostovanou peněženku může burza požadovat ověření, že adresu skutečně ovládáte. Limity a postup vysvětluje náš [průvodce Travel Rule](/cs/clanky/travel-rule-vlastni-penezenky-cesko-2026/). Pro vklady a výběry fiat měn používejte vždy výhradně vlastní bankovní účet. Podrobnosti najdete v průvodci [České banky a převody z kryptoburz (2026–2027)](/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
+V OC Letmo vycházelo při kurzu 1 018 836,95 Kč za BTC za 0,01 BTC celkem **10 188,37 Kč**. U hlavního nádraží při kurzu 1 018 697,00 Kč vycházelo **10 186,97 Kč**. Rozdíl činil **1,40 Kč** před dalšími poplatky a zaokrouhlením podle dostupných bankovek. Stránky jsme otevírali postupně, takže se mezitím mohl změnit i kurz.
 
-## 🔐 Krok 4. Bezpečná úschova a daňová evidence
+Porovnejte nabídky na stejné množství ve stejnou chvíli. Zjistěte, jak dlouho kurz platí, kdo hradí síťový poplatek a na kolik potvrzení se čeká. Při nákupu porovnejte, kolik BTC za stejnou částku v korunách skutečně dorazí do peněženky. Pomůže vám [kurz bitcoinu v korunách](/cs/cena-bitcoinu/) a [srovnání poplatků směnáren](/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/).
 
-1. **Dlouhodobé úspory nedržte na burze.** Po nákupu přesuňte hlavní část na [hardwarovou peněženku](/cs/clanky/krypto-penezenka/) (seed frázi zálohujte offline na papír nebo kov).
-2. **Používejte FIDO2 / passkey** místo SMS ověřování.
-3. **Uchovávejte datum a pořizovací cenu každého nákupu.** V Česku platí osvobození od daně při držení déle než **3 roky** (do limitu 40 mil. Kč) nebo při ročních příjmech z prodeje do **100 000 Kč**. Výpočet si snadno ověříte v [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+## Jak prověřit směnárnu a co si uložit
 
-*Článek má informativní charakter a nepředstavuje investiční ani daňové poradenství.*
+- V podmínkách najděte provozovatele a [ověřte jeho oprávnění podle MiCA](article:licence). Porovnejte obchodní jméno, doménu a rozsah služeb. Předem se zeptejte, jaký doklad budete potřebovat.
+- Pro [bankovní převod](/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/) použijte vlastní účet. Při převodu do vlastní peněženky může služba [žádat ověření vlastnictví adresy](/cs/clanky/travel-rule-vlastni-penezenky-cesko-2026/). Obnovovací frázi nikdy nikomu nesdělujte.
+- Před potvrzením zkontrolujte síť i celou adresu příjemce. Neposílejte kryptoměny na QR kód od cizí osoby. Pro [výpočet daně](/cs/kalkulacka-dane-z-kryptomen/) si uložte doklad, identifikátor transakce, datum, poplatky a částku v korunách.
+
+## Jak jsme adresy ověřovali
+
+Z [katalogu Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat) jsme vybrali 12 míst jedné sítě. Adresy, kurzy nákupu a prodeje i údaj o hotovosti v CZK najdete v [datovém souboru (JSON)](/assets/data/czech-bitcoin-atms-2026-12-19.json). Na místě jsme automaty nenavštívili, nezkoušeli jejich funkčnost ani neprováděli transakce.
 
 ## Zdroje
 
-- Česká národní banka (ČNB — regulace MiCA): https://www.cnb.cz/
-- ESMA (Markets in Crypto-Assets Regulation): https://www.esma.europa.eu/
-- Finanční správa ČR: https://financnisprava.gov.cz/
-- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
-- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat)
+- [Bit.plus](https://bit.plus/cz/bitcoinmaty/)
+- [ČNB — MiCA](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 
 ---
 

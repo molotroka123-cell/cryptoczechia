@@ -1,0 +1,118 @@
+{
+  "publisher": "CryptoCzechia",
+  "observed_date": "2026-12-19",
+  "approximate_local_time": "17:00",
+  "time_zone": "Europe/Prague",
+  "directory": "https://bitcoinmat.org/en/bitcoinmat",
+  "method": "Sequential reading of 12 selected public Bitcoinmat location pages in nine Czech cities. Buy and Sell refer to the displayed BTC/CZK columns. Observation time is not the price update time. N/A means no numeric CZK balance shown. Availability, final payout, fees and operating status were not tested. No transaction or on-site visit. Not a complete list or a ranking.",
+  "locations": [
+    {
+      "city": "České Budějovice",
+      "place": "OC Géčko – Sinsay",
+      "street": "České Vrbné 2360",
+      "buy_czk_per_btc": "1250489.61",
+      "sell_czk_per_btc": "1018538.70",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/ceske-budejovice-prizemi-budova-sinsay-oproti-oc-gecko-oproti-kik"
+    },
+    {
+      "city": "Brno",
+      "place": "OC Letmo",
+      "street": "Nádražní 681/2a",
+      "buy_czk_per_btc": "1250737.49",
+      "sell_czk_per_btc": "1018836.95",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/brno-oc-letmo-prizemi-pri-vytazich-naproti-dolores"
+    },
+    {
+      "city": "Ostrava",
+      "place": "OC Futurum",
+      "street": "Novinářská 3178/6a",
+      "buy_czk_per_btc": "1202184.64",
+      "sell_czk_per_btc": "1012656.62",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-futurum-bankomatova-zona"
+    },
+    {
+      "city": "Plzeň",
+      "place": "Galerie Slovany",
+      "street": "nám. Gen. Píky 2703/27",
+      "buy_czk_per_btc": "1250737.49",
+      "sell_czk_per_btc": "1018940.19",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/plzen-galerie-slovany"
+    },
+    {
+      "city": "Liberec",
+      "place": "NG Plaza",
+      "street": "Palachova 1404",
+      "buy_czk_per_btc": "1250489.61",
+      "sell_czk_per_btc": "1018538.70",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/liberec-ng-plaza-prizemi-v-bankomatove-zone-naproti-becool"
+    },
+    {
+      "city": "Olomouc",
+      "place": "Galerie Moritz",
+      "street": "8. května 24",
+      "buy_czk_per_btc": "1250489.61",
+      "sell_czk_per_btc": "1018538.70",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/olomouc-oc-galerie-moritz"
+    },
+    {
+      "city": "Brno",
+      "place": "Hlavní nádraží",
+      "street": "Nádražní 418/1",
+      "buy_czk_per_btc": "1250771.29",
+      "sell_czk_per_btc": "1018697.00",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/brno-hlavni-nadrazi-nadrazni-418-1-vpravo-od-hlavneho-vstupu"
+    },
+    {
+      "city": "Ostrava",
+      "place": "Shopland (Třebovice)",
+      "street": "Sjízdná 5554/2a",
+      "buy_czk_per_btc": "1250488.21",
+      "sell_czk_per_btc": "1018536.88",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-galeria-tesco-pri-vstupu-z-bocniho-vchodu-oproti-h&m"
+    },
+    {
+      "city": "Hradec Králové",
+      "place": "Aupark",
+      "street": "Gočárova tř. 1754",
+      "buy_czk_per_btc": "1250488.21",
+      "sell_czk_per_btc": "1018536.88",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/hradec-kralove-aupark-3.-patro-pri-vstupu-do-oc-vedle-wc"
+    },
+    {
+      "city": "Pardubice",
+      "place": "OC Palác",
+      "street": "Masarykovo náměstí 2799",
+      "buy_czk_per_btc": "1203376.26",
+      "sell_czk_per_btc": "978699.25",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/pardubice-palac-atrium-1.-patro-vedle-fotolab-a-o2"
+    },
+    {
+      "city": "Praha",
+      "place": "Galerie Myšák",
+      "street": "Vodičkova 710",
+      "buy_czk_per_btc": "1250737.49",
+      "sell_czk_per_btc": "1018836.95",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/praha-mysak-gallery-prizemi-pri-vstupu"
+    },
+    {
+      "city": "Praha",
+      "place": "NC Eden",
+      "street": "U Slavie 1527",
+      "buy_czk_per_btc": "1245358.00",
+      "sell_czk_per_btc": "1014503.08",
+      "cash_czk_display": "N/A",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/praha-nc-eden-prizemi-pri-vstupu-od-stadionu-oproti-dr.max-vedle-euronet-atm"
+    }
+  ]
+}

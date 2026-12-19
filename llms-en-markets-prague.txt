@@ -663,51 +663,54 @@ Taxable gains outside these exemptions are taxed at **15%** (or **23%** above th
 
 ---
 
-## How to Buy and Sell Crypto Safely in Czechia (2026–2027): Step-by-Step Guide After MiCA
-URL: https://cryptoczechia.com/articles/how-to-buy-and-sell-crypto-safely-in-czechia-2026-mica-guide/ | Category: trhy | Updated: 2026-12-11
+## Where to sell bitcoin for Czech crowns — 12 ATMs in 9 cities
+URL: https://cryptoczechia.com/articles/how-to-buy-and-sell-crypto-safely-in-czechia-2026-mica-guide/ | Category: trhy | Updated: 2026-12-19
 
-Czechia's cryptocurrency market formally exited the regulatory grey zone in 2026. Following the end of the EU **MiCA** transition window on 1 July 2026, only **CASP-authorized** providers (licensed by the Czech National Bank, or by another EU regulator and passported into Czechia) may legally serve Czech residents.
+For **cash in Czech crowns**, look for **Prodej** or **Sell** in the ATM listing. A location marked *pouze nákup* is buy-only. For **a bank transfer**, check whether the provider can send CZK to your account. If it only pays out in euros, factor in your bank’s conversion rate and fees.
 
-> **Key points:** Check the provider's licence before you send any money. A licensed exchange is usually the cheapest route; bitcoin ATMs cost 4–10%. Use only a bank account in your own name, keep long-term coins in your own wallet and log every purchase for tax.
+## Where to sell bitcoin for cash in Czechia
 
-## 🔍 Step 1. Verify Licensing Before Opening an Account
+On 19 December 2026 at around 5 pm Prague time, we checked 12 listings on the Bitcoinmat network. All showed a BTC sell rate. Every CZK cash balance read **N/A**, so we could not tell how much cash was available. Each link below opens the operator’s listing for that location.
 
-Never deposit CZK or USDT onto a platform before confirming its regulatory status. Even a listing in the official App Store does not guarantee legitimacy (as seen in the fake Polymtrade App Store case).
+- **Prague.** [Galerie Myšák](https://bitcoinmat.org/en/bitcoinmat/praha-mysak-gallery-prizemi-pri-vstupu) — Vodičkova 710. [NC Eden](https://bitcoinmat.org/en/bitcoinmat/praha-nc-eden-prizemi-pri-vstupu-od-stadionu-oproti-dr.max-vedle-euronet-atm) — U Slavie 1527.
+- **Brno.** [OC Letmo](https://bitcoinmat.org/en/bitcoinmat/brno-oc-letmo-prizemi-pri-vytazich-naproti-dolores) — Nádražní 681/2a. [Hlavní nádraží](https://bitcoinmat.org/en/bitcoinmat/brno-hlavni-nadrazi-nadrazni-418-1-vpravo-od-hlavneho-vstupu) — Nádražní 418/1.
+- **Ostrava.** [OC Futurum](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-futurum-bankomatova-zona) — Novinářská 3178/6a. [Shopland (Třebovice)](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-galeria-tesco-pri-vstupu-z-bocniho-vchodu-oproti-h&m) — Sjízdná 5554/2a.
+- **Plzeň.** [Galerie Slovany](https://bitcoinmat.org/en/bitcoinmat/plzen-galerie-slovany) — nám. Gen. Píky 2703/27.
+- **Liberec.** [NG Plaza](https://bitcoinmat.org/en/bitcoinmat/liberec-ng-plaza-prizemi-v-bankomatove-zone-naproti-becool) — Palachova 1404.
+- **Olomouc.** [Galerie Moritz](https://bitcoinmat.org/en/bitcoinmat/olomouc-oc-galerie-moritz) — 8. května 24.
+- **České Budějovice.** [OC Géčko – Sinsay](https://bitcoinmat.org/en/bitcoinmat/ceske-budejovice-prizemi-budova-sinsay-oproti-oc-gecko-oproti-kik) — České Vrbné 2360.
+- **Hradec Králové.** [Aupark](https://bitcoinmat.org/en/bitcoinmat/hradec-kralove-aupark-3.-patro-pri-vstupu-do-oc-vedle-wc) — Gočárova tř. 1754.
+- **Pardubice.** [OC Palác](https://bitcoinmat.org/en/bitcoinmat/pardubice-palac-atrium-1.-patro-vedle-fotolab-a-o2) — Masarykovo náměstí 2799.
 
-- Check our [licensed crypto providers register](/licensed-crypto-providers/) tracking ČNB and ESMA authorizations.
-- Confirm that the legal entity in the platform's Terms of Service matches the register entry, and that it is not on the [CNB warning list](/articles/cnb-warning-list-check-if-regulated/).
+In Prague, see our [ATM guide](article:atm) and [guide to buying bitcoin](article:nakup). For other locations, try the [Bit.plus map](https://bit.plus/cz/bitcoinmaty/), which covers a different network. Look for a two-way machine marked *obousměrný bitcoinmat*.
 
-## Step 2. Choose the Right Purchase Rail (CZK, SEPA EUR, ATM)
+## What to ask before you go
 
-| Method | Typical Fee / Spread | Speed | Best For |
-|---|---|---|---|
-| **Licensed Exchange (CZK / SEPA EUR)** | 0.1%–0.6% + spread | Minutes to 1 business day | Lowest all-in cost for most purchase sizes. |
-| **Czech Online Broker (CASP)** | 0.8%–2.5% | 5–30 minutes | Fast CZK purchases with simple onboarding. |
-| **Bitcoin ATM** | 4%–10% | Instant | Small cash amounts only; steep markup. |
-| **P2P from Strangers** | Advertised 0% | Varies; high freeze risk | **Not recommended:** a common cause of bank AML freezes. |
+> Kolik korun dostanu po odečtení všech poplatků? Je v automatu dost hotovosti?
 
-Always check live market rates on our [live Bitcoin price in CZK](/bitcoin-price/) page and compare all-in costs in our [Czech crypto exchange fee comparison](/articles/czech-crypto-exchange-fees-comparison-2026/).
+That means “How many crowns will I receive after all fees? Does the machine have enough cash?” Give support the exact location, asset and amount. For USDT or ETH, check the network as well. A BTC quote tells you nothing about support for other assets.
 
-## 🏦 Step 3. Account for the EU Travel Rule and Bank Compliance
+## Is it worth walking from Brno station to OC Letmo?
 
-Under the EU **Transfer of Funds Regulation (Travel Rule)**, exchanges may ask you to verify ownership of your self-custody wallet when withdrawing; the thresholds are explained in our [Travel Rule guide](/articles/eu-travel-rule-self-hosted-wallets-czechia-2026/). For fiat deposits and withdrawals, always use a personal bank account in your own name. See our breakdown of [Czech banks and crypto exchange transfers](/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/).
+At OC Letmo, the displayed sell rate of CZK 1,018,836.95 per BTC worked out to **CZK 10,188.37** for 0.01 BTC. At the main station, CZK 1,018,697.00 per BTC gave **CZK 10,186.97**. The difference was **CZK 1.40** before any extra fees or rounding to available banknotes. We opened the listings one after the other, so the market could have moved between observations.
 
-## 🔐 Step 4. Self-Custody and Tax Recordkeeping
+Compare quotes for the same amount at the same time. Ask how long the rate holds, who pays the network fee and how many confirmations the machine requires. When buying, compare the BTC that will actually reach your wallet for the same amount in crowns. Check the [BTC price in CZK](/bitcoin-price/) and our [exchange fee comparison](/articles/czech-crypto-exchange-fees-comparison-2026/).
 
-1. **Move long-term holdings off exchanges** onto a [hardware wallet](/articles/hardware-wallet-guide/) (store the seed phrase strictly offline on paper or metal).
-2. **Use FIDO2 hardware keys or passkeys** instead of SMS two-factor authentication.
-3. **Log every purchase date and cost basis.** Czechia exempts crypto held longer than **3 years** (up to CZK 40 million) or annual gross sales up to **CZK 100,000**. Test your exact numbers in our [Czech crypto tax calculator](/crypto-tax-calculator/).
+## How to check the provider and keep records
 
-*This guide is for informational purposes only and does not constitute financial or tax advice.*
+- Find the legal entity in the terms and [check its MiCA authorisation](article:licence). Match the name, domain and permitted services. Ask what identification you will need.
+- Use your own account for [bank transfers](/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/). A service may [ask for proof of wallet ownership](/articles/eu-travel-rule-self-hosted-wallets-czechia-2026/). Never share a recovery phrase.
+- Check the network and the full destination address before confirming. Avoid QR codes sent by strangers. Keep the receipt, transaction ID, date, fees and CZK amount for your [tax records](/crypto-tax-calculator/).
+
+## How we checked these locations
+
+We selected 12 locations from one network’s [Bitcoinmat directory](https://bitcoinmat.org/en/bitcoinmat). Our [data file (JSON)](/assets/data/czech-bitcoin-atms-2026-12-19.json) includes addresses, buy and sell rates and the CZK cash field. We did not visit the sites, test the machines or carry out transactions.
 
 ## Sources
 
-- Czech National Bank (ČNB — MiCA supervision): https://www.cnb.cz/
-- ESMA (Markets in Crypto-Assets Regulation): https://www.esma.europa.eu/
-- Financial Administration of the Czech Republic: https://financnisprava.gov.cz/
-- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
-- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat)
+- [Bit.plus](https://bit.plus/cz/bitcoinmaty/)
+- [ČNB — MiCA](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 
 ---
 
