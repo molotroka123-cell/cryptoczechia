@@ -103,17 +103,20 @@ var quick=Array.prototype.slice.call(root.querySelectorAll("[data-fx-amt]"));fun
 quick.forEach(function(b){b.addEventListener("click",function(){amt.value=b.dataset.fxAmt;amt.dispatchEvent(new Event("input",{bubbles:true}));});});amt.addEventListener("input",calc);amt.addEventListener("input",pressQuick);from.addEventListener("change",calc);to.addEventListener("change",calc);q("swap").addEventListener("click",function(){var v=from.value;from.value=to.value;to.value=v;calc();xeLink();});calc();var cnb={},k;for(k in rates)cnb[k]=rates[k];var status=q("status"),btn=q("refresh"),lab=q("labels"),xe=q("xe"),timer=null;function xeLink(){if(!xe)return;var a=parseFloat(String(amt.value).replace(",","."))||1;xe.href="https://www.xe.com/currencyconverter/convert/?Amount="+a+"&From="+from.value+"&To="+to.value;}
 amt.addEventListener("input",xeLink);from.addEventListener("change",xeLink);to.addEventListener("change",xeLink);xeLink();function pragueHour(){try{return parseInt(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Prague",hour:"2-digit",hourCycle:"h23"}).format(new Date()),10);}
 catch(err){return new Date().getHours();}}
+function pragueMin(){try{var p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Prague",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date()).split(":");return parseInt(p[0],10)*60+parseInt(p[1],10);}
+catch(err){var d=new Date();return d.getHours()*60+d.getMinutes();}}
+function isDay(){var m=pragueMin();return m>=775&&m<1260;}
+function reloadCnb(text){return fetch("/assets/fx-cnb.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){var c;for(c in j.rates){if(cnb[c]!==undefined&&j.rates[c]>0)cnb[c]=j.rates[c];}useCnb(text);}).catch(function(){useCnb(text);});}
 var crypto={};try{crypto=JSON.parse(root.dataset.crypto||"{}");}catch(err){crypto={};}
 var fiatText="",cryptoText="";function now(){return new Intl.DateTimeFormat(lang,{timeZone:"Europe/Prague",hour:"2-digit",minute:"2-digit"}).format(new Date());}
 function show(){if(status)status.textContent=fiatText+(cryptoText?"; "+cryptoText:"");}
 function useCnb(text){for(var c in cnb){if(!crypto[c])rates[c]=cnb[c];}fiatShort=lab.dataset.sCnb;calc();fiatText=text;show();}
 function refreshCrypto(){var ids=[],c;for(c in crypto)ids.push(crypto[c]);if(!ids.length)return Promise.resolve();return fetch("https://api.coingecko.com/api/v3/simple/price?vs_currencies=czk&ids="+ids.join(","),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){for(var s in crypto){var p=j[crypto[s]]&&j[crypto[s]].czk;if(p>0)rates[s]=p;}
 cryptoText=lab.dataset.cryptoLive.replace("{t}",now());cryptoShort=lab.dataset.sCg.replace("{t}",now());calc();show();}).catch(function(){});}
-function refreshFiat(){var h=pragueHour();if(h<8||h>=19){useCnb(lab.dataset.cnb);return Promise.resolve();}
-return fetch("https://api.coinbase.com/v2/exchange-rates?currency=CZK",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){var r=j&&j.data&&j.data.rates,n=0,c;if(!r)throw new Error("no rates");for(c in cnb){if(c!=="CZK"&&!crypto[c]&&r[c]&&parseFloat(r[c])>0){rates[c]=1/parseFloat(r[c]);n++;}}
+function refreshFiat(){if(!isDay())return reloadCnb(lab.dataset.cnb);return fetch("https://api.coinbase.com/v2/exchange-rates?currency=CZK",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){var r=j&&j.data&&j.data.rates,n=0,c;if(!r)throw new Error("no rates");for(c in cnb){if(c!=="CZK"&&!crypto[c]&&r[c]&&parseFloat(r[c])>0){rates[c]=1/parseFloat(r[c]);n++;}}
 if(n<3)throw new Error("too few");fiatShort=lab.dataset.sLive.replace("{t}",now());calc();fiatText=lab.dataset.live.replace("{t}",now());show();}).catch(function(){useCnb(lab.dataset.err);});}
-var nightP=q("night");function isNight(){var h=pragueHour();return h<8||h>=19;}
-function nightUI(){var n=isNight();if(nightP)nightP.hidden=!n;if(btn&&!busy)btn.disabled=n;}
+var nightP=q("night");function isNight(){return!isDay();}
+function nightUI(){var n=isNight();if(nightP)nightP.hidden=!n;if(btn&&!busy)btn.disabled=false;}
 var busy=false;function refresh(){if(!lab)return;busy=true;if(btn)btn.disabled=true;Promise.all([refreshFiat(),refreshCrypto()]).then(function(){busy=false;nightUI();});}
 function schedule(){clearTimeout(timer);timer=setTimeout(function(){refresh();schedule();},44*60000);}
 if(btn)btn.addEventListener("click",function(){refresh();schedule();});refresh();schedule();nightUI();setInterval(nightUI,60000);}
