@@ -33,7 +33,7 @@ Podle CNBC může věřitel při dosažení 87 % hodnoty zástavy prodat část 
 
 Cena zástavy při čerpání není zveřejněna. Použijeme-li pokles o 15 % na obchodní rozpětí z 30. listopadu (přibližně 57 800 až 60 600 dolarů), vyjde pásmo zhruba 49 200 až 51 500 dolarů (FinancialMarkets.com, CNBC). Analytik Adam Morgan McCarthy z LO:TECH odhaduje 50 000 až 51 000. Jsou to odhady, ne údaje z dokumentu.
 
-V pátek bitcoin klesl na 50 018 dolarů, nejníže téměř za tři roky (CNBC, Coin Metrics), a podle FinancialMarkets.com odpoledne pod toto pásmo spadl. Příčiny poklesu viz článek o [reakci trhu na kvantovou paniku](article:quantum-panic-answer) a [kurzovní poznámku k bitcoinu z 4. prosince](article:kurz-20261204). Akcie společnosti od začátku roku 2026 ztratily téměř 70 % (Crypto Briefing).
+V pátek bitcoin klesl na 50 018 dolarů, nejníže téměř za tři roky (CNBC, Coin Metrics), a podle FinancialMarkets.com odpoledne pod toto pásmo spadl. Příčiny poklesu viz článek o [reakci trhu na kvantovou paniku](article:pq-race-dec2026) a [kurzovní poznámku k bitcoinu z 4. prosince](article:kurz-20261204). Akcie společnosti od začátku roku 2026 ztratily téměř 70 % (Crypto Briefing).
 
 ## ✅ Co je potvrzeno a co ne
 
@@ -1545,108 +1545,6 @@ Další praktické návody pro život ve městě najdete v rubrice [Praha](/cs/k
 
 ---
 
-## Devět velkých firem podpořilo kvantovou obranu Bitcoinu
-URL: https://cryptoczechia.com/cs/clanky/kvantova-obrana-bitcoinu-instituce-podpora/ | Category: bezpecnost | Updated: 2026-12-08
-
-**Bitcoin Security Consortium 7. prosince 2026 na síti X oznámilo, že jeho členové podporují snahu vývojářů Bitcoinu o postkvantové podpisy.**
-
-Podle serveru Decrypt prohlášení podepsalo **devět firem**:
-
-- Anchorage Digital
-- ARK Invest
-- BlackRock
-- Block
-- Blockstream
-- Coinbase
-- Fidelity Digital Assets
-- Galaxy
-- Strategy
-
-Je to pokračování prohlášení vývojářů z 3. prosince, o kterém jsme psali v článku [Vývojáři Bitcoinu slibují postkvantovou ochranu do ledna 2027](article:btc-pq-plan).
-
-> **Hlavní:** Devět firem z Bitcoin Security Consortium podpořilo snahu vývojářů o postkvantové podpisy. Vývojáři slíbili koncepty návrhů do konce ledna 2027; změny ale vyžadují souhlas sítě.
-
-## Co konsorcium slíbilo
-
-Podle Decryptu se členové zavázali „pomoci financovat, revidovat a testovat“ návrhy. Slíbili také technické a kryptografické kapacity pro „rychlé zavedení všech změn, které získají konsenzus“ v celém ekosystému.
-
-Server The Block uvádí stejné závazky: financování, revize a testování, úpravu vlastních systémů kvůli kompatibilitě a pomoc při nasazení změn, jakmile získají konsenzus. Devět firem v textu The Block figuruje jako členové konsorcia a není tam uvedeno, které z nich prohlášení podepsaly.
-
-Prohlášení podporuje prioritu vývojářů, ne konkrétní technické řešení.
-
-Podle The Block Michael Saylor řekl, že podporuje vývoj nových bezpečnostních možností, ale „nepodporuje žádný konkrétní návrh, fork protokolu ani opatření ke zmrazení stávajících mincí“.
-
-Podle The Block zazněl i opačný tón: Elon Musk v neděli řekl, že Bitcoin má na řešení možných kryptografických slabin „spoustu času“. Jednotný postoj tedy v oboru neexistuje, shoduje se jen na tom, že se o postkvantových podpisech má začít jednat.
-
-## Na čem vývojáři pracují
-
-Podpořený plán zveřejnilo 3. prosince devět vývojářů včetně Pietera Wuilleho, Matta Coralla a Antoina Poinsota. Podepsali se jako jednotlivci, ne za žádný projekt.
-
-Podle Decryptu slíbili do konce **ledna 2027** koncepty návrhů:
-
-- postkvantové schéma podpisů,
-- jeho zapojení do skriptů Bitcoinu,
-- alespoň jeden nový typ výstupu.
-
-Uvedli, že o žádných konkrétních útocích nevědí, ale „čas jednat je teď“.
-
-Decrypt ani Fortune nezmiňují číslo BIP pro tento plán a konkrétní podpisové schéma zatím nebylo pojmenováno. Změny v Bitcoinu vyžadují souhlas sítě a ten zatím neexistuje.
-
-Za pozornost stojí i to, co prohlášení neobsahuje:
-
-- neurčuje žádný termín nasazení,
-- nezavazuje členy k nákupu ani prodeji,
-- nic nemění na pravidlech sítě.
-
-Rozhodovat o změnách budou nadále uživatelé a provozovatelé uzlů, nikoli konsorcium. Podpora velkých firem práci urychlí, souhlas sítě ale nenahradí.
-
-## Klíčová fakta
-
-| Údaj | Co uvádějí zdroje |
-|---|---|
-| Oznámení | 7. prosince 2026 na síti X (The Block, Fortune, Decrypt) |
-| Kdo | Bitcoin Security Consortium: devět výše uvedených firem |
-| Závazek | Pomoci financovat, revidovat a testovat návrhy; dát k dispozici technické a kryptografické kapacity |
-| Co se podporuje | Prioritu postkvantových podpisů, ne konkrétní řešení |
-| Termín vývojářů | Koncepty návrhů do konce ledna 2027 |
-| Stav | Zatím jen koncepty; přijetí vyžaduje konsenzus sítě |
-
-## Výhrada ke zdrojům
-
-Fortune napsal, že prohlášení konsorcia zatím jednotlivě nepotvrdilo všech devět členů. Fortune také připomíná, že konsorcium v červenci slíbilo **15 milionů dolarů** na tři roky na výzkum a vývoj bezpečnosti Bitcoinu.
-
-Decrypt dodává, že BlackRock, Coinbase a Strategy se dříve zavázaly k 15 milionům dolarů na kvantovou ochranu Bitcoinu. Oba servery popisují peníze trochu jinak, proto netvrdíme, kdo kolik platí.
-
-Podle Fortune vzrostl bitcoin v pondělí asi o **3 %** na zhruba **47 700 dolarů**, po víkendovém minimu kolem 41 000 dolarů. Aktuální cenu najdete na stránce [kurz bitcoinu](/cs/cena-bitcoinu/).
-
-Jak na první vlnu paniky reagovali lidé z oboru, shrnuje článek [Kvantová hrozba pro bitcoin: jak krypto odpovědělo na paniku](article:quantum-panic-answer). Základy vysvětlují texty [Kvantový počítač a bitcoin: humbuk, část 1](/cs/clanky/kvantovy-pocitac-a-bitcoin-humbuk-cast-1/) a [Postkvantová kryptografie jednoduše, část 2](/cs/clanky/postkvantova-kryptografie-jednoduse-cast-2/).
-
-## 🛡️ Co má dělat držitel v Česku
-
-> **Co dělat:** Nic neodkladného. Zprávu, která nabízí „přesun mincí na kvantově bezpečnou adresu“ a žádá o obnovovací frázi, berte jako podvod.
-
-Nový typ adresy, na který by se dalo přejít, zatím neexistuje: vývojáři slíbili koncepty, ne hotový software. Žádný z článků nevyzývá držitele, aby mince teď přesouvali.
-
-Žádný z článků neuvádí, které typy adres jsou nejvíce vystaveny. Koncept BIP-360, o kterém jsme psali v prvním článku, se týká dlouho odhalených veřejných klíčů; je to stále koncept a v síti není aktivní.
-
-Praktické riziko jsou teď podvodníci se zprávami jako v rámečku výše. Jak seed fráze funguje, vysvětluje článek [12slovná seed fráze](article:seed-fraze), další triky popisuje průvodce [kryptopodvody v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/). Ekonomiku hypotetického útoku rozebírá text [Kolik by stálo prolomení jednoho klíče Bitcoinu](article:key-break-cost).
-
-Jde o informaci, ne o investiční doporučení.
-
-## 👀 Co sledovat dál
-
-- **Konec ledna 2027.** Termín vývojářů pro koncepty návrhů.
-- **Zda členové potvrdí závazek jednotlivě.** Fortune uvedl, že to v době vzniku textu neudělali.
-- **Číslo BIP nebo pojmenované podpisové schéma.** Zatím nebylo zveřejněno.
-
-## Zdroje
-
-- [Decrypt: Morning Minute: The Institutions Back Bitcoin's Quantum Defense Plan](https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan)
-- [The Block: BlackRock, Coinbase and Strategy back Bitcoin developers' quantum security push](https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113)
-- [Fortune: Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity](https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/)
-
----
-
 ## Studentské slevy v Praze: 22 způsobů, jak ušetřit v roce 2026
 URL: https://cryptoczechia.com/cs/clanky/studentske-slevy-praha-jak-usetrit-2026/ | Category: praha | Updated: 2026-12-12
 
@@ -2045,5 +1943,36 @@ Obecný přehled scénářů v Česku a varovných signálů najdete v článku 
 - [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
 - [ČNB: Podvodníci zkoušejí nové triky, ochraňte své peníze! (10. září 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
 - [Policie ČR: Podvodníci vymýšlejí stále nové způsoby, jak si přijít k penězům](https://archiv.policie.gov.cz/clanek/podvodnici-vymysli-stale-nove-zpusoby-jak-si-prijit-k-penezum.aspx)
+
+---
+
+## Ethereum Foundation varuje před křivkou BN254: ohrožuje SNARK systémy, ale běžný ETH a síť L1 jsou v bezpečí
+URL: https://cryptoczechia.com/cs/clanky/ethereum-foundation-varovani-krivka-bn254-bezpecnost-2026/ | Category: bezpecnost | Updated: 2026-12-06
+
+**Výzkumníci Ethereum Foundation Justin Drake a Antonio Sanso 6. prosince 2026 zveřejnili bezpečnostní varování: eliptická křivka BN254 musí být nově považována za nezabezpečenou, a to i proti klasickým (nekvantovým) útočníkům.** Varování se týká systémů založených na SNARK důkazech nad BN254 — nikoli základní vrstvy [Etherea](/cs/kurz-ethereum/).
+
+## Je ohrožena hlavní síť Ethereum (L1) nebo běžný ETH v peněžence?
+
+Ne. Ethereum Foundation výslovně uvádí, že **Ethereum L1 není v ohrožení** a ETH ani tokeny uložené v běžných peněženkách nejsou zasaženy a nevyžadují žádnou akci. Problém se týká výhradně protokolů, rollupů, mostů a soukromých nástrojů, které pro své SNARK důkazy spoléhají na křivku BN254.
+
+## Co by měli udělat uživatelé protokolů využívajících BN254?
+
+Ethereum Foundation doporučuje uživatelům Tornado Cash v příštích týdnech **v klidu a bez paniky vybrat prostředky** (jeden výběr na každý vklad). Pro bezpečný postup uvádí čtyři pravidla:
+
+- **Vybírejte na vlastní peněženku**, nad kterou máte plnou kontrolu.
+- **Pro zachování soukromí použijte pro každý výběr novou adresu.**
+- **Nikdy s nikým nesdílejte svou poznámku (note)** — je to klíč k vašemu vkladu a žádná legitimní služba si ji nevyžádá.
+- **Pozor na falešné weby a „záchranné služby“:** poznámku zadávejte pouze do ověřeného rozhraní, kterému důvěřujete.
+
+Na křivce BN254 jsou závislá i další řešení pro soukromí, například **RAILGUN** a **Privacy Pools**. Jejich uživatelé by měli sledovat oficiální pokyny příslušných týmů. Vývojáři rollupů, mostů a aplikací využívajících BN254 důkazy na libovolném blockchainu mají přezkoumat svou vícevrstvou ochranu (*defence in depth*); většina aplikací na Ethereu však zůstává nedotčena.
+
+Pokud si chcete ověřit základy bezpečné úschovy kryptoměn, podívejte se na náš průvodce [hardwarová vs. úschovní peněženka](article:wallet) a přehled [nejčastějších kryptopodvodů v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/). Triky s podvrženými adresami a QR kódy popisujeme v článku [Podvody s QR kódem a address poisoning](/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/), všechna varování najdete v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
+
+*Tento článek má pouze informativní charakter a nepředstavuje investiční ani právní poradenství.*
+
+## Zdroje
+
+- [Ethereum Foundation Blog: A security warning about the BN254 curve (6. 12. 2026, Justin Drake & Antonio Sanso)](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
+- [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Withdraw, 06.12.2026](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
 
 ---

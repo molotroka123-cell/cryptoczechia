@@ -31,7 +31,7 @@ Per CNBC, if the loan reaches 87% of the collateral's value, the lender may sell
 
 The price of the collateral at drawdown is not disclosed. Applying a 15% decline to the 30 November trading range (about $57,800 to $60,600) gives a zone of roughly $49,200 to $51,500 (FinancialMarkets.com, CNBC). Analyst Adam Morgan McCarthy of LO:TECH estimates $50,000 to $51,000. These are estimates, not figures from the document.
 
-On Friday bitcoin dipped to $50,018, its lowest in almost three years (CNBC, Coin Metrics), and FinancialMarkets.com says it fell below that zone in the afternoon. For what drove the drop, see our piece on the [market reaction to the quantum scare](article:quantum-panic-answer) and the [bitcoin rate note for 4 December](article:kurz-20261204). The company's shares are down nearly 70% since the start of 2026 (Crypto Briefing).
+On Friday bitcoin dipped to $50,018, its lowest in almost three years (CNBC, Coin Metrics), and FinancialMarkets.com says it fell below that zone in the afternoon. For what drove the drop, see our piece on the [market reaction to the quantum scare](article:pq-race-dec2026) and the [bitcoin rate note for 4 December](article:kurz-20261204). The company's shares are down nearly 70% since the start of 2026 (Crypto Briefing).
 
 ## ✅ What is confirmed and what is not
 
@@ -1255,100 +1255,6 @@ In fast-moving markets, a quote delayed by even 60 seconds, or a cached dashboar
 
 ---
 
-## Nine big firms back Bitcoin developers' quantum defence plan
-URL: https://cryptoczechia.com/articles/bitcoin-quantum-defense-plan-institutions-back/ | Category: bezpecnost | Updated: 2026-12-08
-
-**On 7 December 2026 the Bitcoin Security Consortium said on X that its members back the Bitcoin developers' push for post-quantum signatures.**
-
-According to Decrypt, the statement is signed by **nine firms**:
-
-- Anchorage Digital
-- ARK Invest
-- BlackRock
-- Block
-- Blockstream
-- Coinbase
-- Fidelity Digital Assets
-- Galaxy
-- Strategy
-
-This is the follow-up to the developers' statement of 3 December, which we covered in [Bitcoin developers promise post-quantum proposals by January 2027](article:btc-pq-plan).
-
-> **Key points:** Nine firms of the Bitcoin Security Consortium back the developers' push for post-quantum signatures. The developers promised drafts by the end of January 2027, but changes need network consensus.
-
-## What the consortium promised
-
-According to Decrypt, the members pledged to "help fund, review, and test these proposals". They also committed engineering and cryptography resources to "an expeditious ecosystem-wide rollout of any changes that achieve consensus".
-
-The Block reports the same list of commitments: funding, review and testing, preparing the members' own systems for compatibility, and help with rolling out changes once they reach consensus. The Block's text calls the nine firms members of the consortium and does not say which of them signed.
-
-The statement backs the developers' priority, not a specific technical solution.
-
-Per The Block, Michael Saylor said he supports developing new security options but "does not endorse any specific proposal, protocol fork or measure to freeze existing coins".
-
-The Block also quotes the opposite tone: on Sunday Elon Musk said there is "plenty of time" for Bitcoin to address possible cryptographic weaknesses. So the industry has no single view; what it agrees on is that post-quantum signatures are worth working on now.
-
-## What the developers are working on
-
-The plan being backed is the one nine developers, including Pieter Wuille, Matt Corallo and Antoine Poinsot, published on 3 December. They signed as individuals, not for any project.
-
-According to Decrypt, they promised drafts by the end of **January 2027** covering:
-
-- a post-quantum signature scheme,
-- its integration into Bitcoin Script,
-- at least one new output type.
-
-They said they know of no concrete attacks, but that "the time to act is now".
-
-Neither Decrypt nor Fortune gives a BIP number for the plan, and the signature scheme has not been named. Changes to Bitcoin need agreement across the network, and no such agreement exists yet.
-
-## Key facts
-
-| Item | What the sources say |
-|---|---|
-| Announcement | 7 December 2026, on X (The Block, Fortune, Decrypt) |
-| Who | Bitcoin Security Consortium: nine firms listed above |
-| Pledge | Help fund, review and test the proposals; contribute engineering and cryptography resources |
-| What is backed | The developers' priority of post-quantum signatures, no specific design |
-| Developers' deadline | Draft proposals by the end of January 2027 |
-| Status | Drafts only; adoption needs network consensus |
-
-## A caveat on the sources
-
-Fortune wrote that the consortium's statement had not yet been individually confirmed by the nine members. Fortune also recalls that in July the consortium pledged **$15 million** over three years to Bitcoin security research and development.
-
-Decrypt adds that BlackRock, Coinbase and Strategy had earlier committed $15 million to quantum-proofing Bitcoin. The two outlets describe the money differently, so we do not state who paid what.
-
-Fortune reported that bitcoin rose about **3%** on Monday to roughly **$47,700**, after a weekend low near $41,000. The current price is on our [bitcoin price page](/bitcoin-price/).
-
-How the industry reacted to the first wave of panic is in [Quantum threat to bitcoin: how crypto answered the panic](article:quantum-panic-answer). For the basics, start with [Quantum computer and bitcoin: the noise, part 1](/articles/quantum-computer-bitcoin-why-the-noise-part-1/) and [post-quantum cryptography explained, part 2](/articles/post-quantum-cryptography-explained-part-2/).
-
-## 🛡️ What a holder in Czechia should do
-
-> **What to do:** Nothing urgent. Treat any message offering to "move your coins to a quantum-safe address" and asking for your recovery phrase as a fraud.
-
-There is no new address type to move to: the developers have promised drafts, not working software. None of these articles tells holders to move coins now.
-
-None of the articles says which address types are most exposed. The draft BIP-360, which we mentioned in the first article, is about long-exposed public keys, and it is still a draft and is not active on the network.
-
-The practical risk right now is scams like the one in the box above; see [how a seed phrase works](article:seed-fraze) and our guide to [crypto scams in the Czech Republic](/articles/crypto-scams-czech-republic/). For the economics of a hypothetical attack, see [what breaking one Bitcoin key would cost](article:key-break-cost).
-
-This is information, not investment advice.
-
-## 👀 What to watch next
-
-- **End of January 2027.** The developers' deadline for draft proposals.
-- **Whether individual members confirm the pledge.** Fortune noted they had not done so at the time of writing.
-- **Any BIP number or named signature scheme.** None has been published yet.
-
-## Sources
-
-- [Decrypt: Morning Minute: The Institutions Back Bitcoin's Quantum Defense Plan](https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan)
-- [The Block: BlackRock, Coinbase and Strategy back Bitcoin developers' quantum security push](https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113)
-- [Fortune: Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity](https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/)
-
----
-
 ## Prague Student Discount Guide 2026: 22 Legal Ways to Save
 URL: https://cryptoczechia.com/articles/prague-student-money-saving-guide-2026/ | Category: praha | Updated: 2026-12-08
 
@@ -1976,7 +1882,7 @@ The idea has been known for a long time: a sufficiently powerful quantum compute
 
 Preparation started early all the same. Cryptographers designed locks on different maths. On 13 August 2024 the US institute NIST approved the first three standards: FIPS 203 (ML-KEM, key exchange), FIPS 204 (ML-DSA, signatures) and FIPS 205 (SLH-DSA, hash-based signatures). Locks like these are called post-quantum.
 
-What is new this week? First, AI has become seriously good at maths: the agencies' joint statement says frontier models have solved problems that were previously open. Second, rumours spread that an AI lab found something important. On 30 November Anthropic published a theoretical result about lattices, the structures under the new standards. It is asymptotic and has no practical consequences at real key sizes; details are in [Quantum algorithms and bitcoin](article:mrizky).
+What is new this week? First, AI has become seriously good at maths: the agencies' joint statement says frontier models have solved problems that were previously open. Second, rumours spread that an AI lab found something important. On 30 November Anthropic published a theoretical result about lattices, the structures under the new standards. It is asymptotic and has no practical consequences at real key sizes; details are in [Quantum algorithms and bitcoin](article:pq-race-dec2026).
 
 Third, officials were reportedly briefed on findings that are not public. Nobody outside can check that, and the agencies have not named the algorithms.
 
@@ -1986,7 +1892,7 @@ For an ordinary person the bottom line is this: no lock has been publicly broken
 
 This is where "harvest now, decrypt later" comes in. Encrypted traffic can be recorded today and stored. If a machine that can open old locks appears in ten years, the recordings can be read after the fact. For state secrets, medical data and long-lived business secrets it is serious, which is why browsers moved key exchange to the new scheme first.
 
-Rob Joyce, former NSA director of cybersecurity, put it this way: "This is a strat
+Rob Joyce, former NSA director of cybersecurity, put it this way: "This i
 
 ---
 
@@ -2005,7 +1911,7 @@ The NSA warning came first. At the start of the week (1-2 December) the agency r
 
 On 2 December the Office of the National Cyber Director, the NSA and CISA issued a joint statement. The key line: recent advances "do not present an immediate and widespread threat" to the cryptography in use. The same day nine companies (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle) published a shared statement backing the US government guidance and urging migration "as soon as possible".
 
-Shortly before, on 30 November, Anthropic released four lattice-cryptography papers with a Lean 4 formal verification: 132 main statements. The result is theoretical, a quantum algorithm for some Module-LWE problems, the math under the ML-KEM and ML-DSA standards. It is asymptotic and does not work at real key sizes. The papers are not about RSA. We covered the details in [Anthropic and lattices: what was proved](article:mrizky).
+Shortly before, on 30 November, Anthropic released four lattice-cryptography papers with a Lean 4 formal verification: 132 main statements. The result is theoretical, a quantum algorithm for some Module-LWE problems, the math under the ML-KEM and ML-DSA standards. It is asymptotic and does not work at real key sizes. The papers are not about RSA. We covered the details in [Anthropic and lattices: what was proved](article:pq-race-dec2026).
 
 On 3 December NIST weighed in: it reviewed Anthropic's work, "remains confident" in its post-quantum standards and urges faster migration, starting with the highest-risk systems. It also plans a tougher retirement timeline for vulnerable encryption, no date yet.
 
@@ -2039,6 +1945,90 @@ Bitcoin signatures rest on elliptic curves, exactly what Shor's algorithm threat
 
 By researchers' estimates, roughly a third of all bitcoin sits in addresses with an exposed public key. Project Eleven counted about 6.9 million BTC (around 33%): 1.72 million in P2PK, 0.20 million in Taproot and 4.99 million in reused addresses. Chaincode Labs in May 2025 gave 6.26 million (31.1%), Glassnode 6.04 million (30.2%). The numbers depend on the counting method. About 1.1 million of the old P2PK coins are attributed to Satoshi.
 
-For scale: the largest number Shor'
+For scale: the largest num
+
+---
+
+## Czech shop opening hours at Christmas and New Year 2026: what is closed and what is open
+URL: https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/ | Category: praha | Updated: 2026-12-06
+
+You are queuing at the supermarket at 11:50 on 24 December, the trolley is full, and the announcement has already started: we are closing in a few minutes. Sound familiar? This year *Štědrý den* falls on a Thursday, so you will see exactly this scene in almost every town.
+
+**Shops with a sales area over 200 m² must close at 12:00 on 24 December 2026, and stay closed all day on 25 and 26 December and 1 January 2027.** That is what [Act No. 223/2016 Sb.](https://www.zakonyprolidi.cz/cs/2016-223) on sales hours says. The law sets no restriction for 31 December.
+
+## 🛒 What the law actually bans
+
+The sales hours act (*zákon o prodejní době*) bans retail trade on a few days a year. In December and January those are 25 December (*1. svátek vánoční*), 26 December (*2. svátek vánoční*) and 1 January. The other banned days in the calendar are Easter Monday, 8 May, 28 September and 28 October.
+
+24 December has its own rule: trading is not allowed from 12:00 until midnight. Shops open as usual in the morning, and many chains close even earlier. Kaufland, for example, stops selling at 11:45.
+
+The ban covers retail. Wholesale warehouses were taken out of the law, and online shops are not affected, so grocery delivery is possible on these days (each has its own schedule). One detail people rarely remember: pawnshops, second-hand shops and buy-up points follow the same rules regardless of size.
+
+## Who may stay open
+
+The law lists exceptions. The ban does not apply to:
+
+- shops with a sales area of up to 200 m² inclusive, meaning small food shops, corner shops and automated 24/7 shops;
+- petrol stations (*čerpací stanice*);
+- pharmacies, including on-duty ones;
+- shops at places with heavy passenger traffic: railway stations, bus stations and airports;
+- shops in medical facilities.
+
+The key word here is "may". The law lets these outlets open but does not oblige them to, and the owner sets the hours, so check a map app or the website first.
+
+## ⏰ Table of dates
+
+| Date | Large shops (over 200 m²) | Shops up to 200 m², petrol stations, pharmacies, stations |
+|---|---|---|
+| Wed, 23 December | open as usual | open |
+| Thu, 24 December | until 12:00 (Kaufland until 11:45) | may open all day, owner sets hours |
+| Fri, 25 December | closed | may open, owner sets hours |
+| Sat, 26 December | closed | may open, owner sets hours |
+| 27 – 30 December | open as usual | open |
+| Thu, 31 December | not restricted by law, each chain sets its own hours | open on their usual schedule |
+| Fri, 1 January 2027 | closed | may open, owner sets hours |
+
+On 31 December chains often shorten the day themselves. According to the Czech press, Kaufland trades until 18:00; check other chains' signs and websites.
+
+## What this means in practice
+
+Do your main shop on Wednesday 23 December and on Thursday morning. Do not head to a big store after lunch on the 24th. Buy perishables (bread, milk, vegetables) on Thursday before 11:00, and get tins, drinks and gifts earlier. If tech is on your gift list, see [where to buy an iPhone in Prague and what it costs tax free](article:iphone-praha).
+
+If you forget something, you still have petrol stations, on-duty pharmacies, small corner shops and shops at stations. Prices there are usually higher and the choice narrower. A holiday budget is easier to plan when you know [the minimum and average wage in Czechia in 2026, take-home](article:mzdy-2026). Parcels can be collected from parcel lockers around the clock, holidays included.
+
+If you are waiting for an online order, check the delivery date, since carriers do not work on holidays as they do on weekdays. And be doubly wary of any "parcel" SMS with a payment link. We covered how to tell a scam in the article [Christmas scams in Czechia](article:xmas-scams-2026), and the general warning signs are in [how to spot a scam SMS in Czechia](/articles/scam-sms-czechia-how-to-spot/).
+
+## 🎄 Banks, post, transport
+
+**Banks.** Bank branches and Česká pošta are usually closed on 24, 25 and 26 December, and ordinary interbank transfers are generally not processed on holidays. Instant payments do work. If you need a bill paid on time, do not leave it until the evening of 23 December. It is also worth withdrawing holiday cash in advance, and if you are changing currency, check the official ČNB rate in our [currency converter](/currency-converter/) and read [how exchange-office scams work and how to get your money back within three hours](article:smenarna-kurz).
+
+**Post.** Holiday hours depend on the branch: some are closed, others open until noon. Check yours on the Česká pošta website or app. The post office announces the last posting day for parcels to arrive before *Štědrý den* ahead of the holidays.
+
+**PID transport (Pražská integrovaná doprava).** According to the calendar on [pid.cz](https://pid.cz/):
+
+- 24 December: Saturday timetable, daytime service until about 18:00;
+- 25 December: Sunday timetable, daytime service from 7:00;
+- 26 December: Sunday timetable;
+- 31 December: holiday timetable, daytime service until 22:00, school lines do not run;
+- 1 January 2027: Sunday timetable, daytime service from 7:00.
+
+The times on the site are approximate and may differ by type of transport. Check your own line in the app or on pid.cz. For tickets and payment rules, see [Prague metro tickets](article:mhd-jizdenka).
+
+## What a shop risks if it breaks the law
+
+Compliance is monitored by the [Czech Trade Inspection (*Česká obchodní inspekce*, ČOI)](https://www.coi.gov.cz/). The fine for breaking the ban can reach 1,000,000 Kč, and for a repeat offence the ceiling rises to 5,000,000 Kč. Inspectors carry out checks on holidays, often prompted by customers.
+
+A customer faces nothing for being in an open shop: the trader bears the responsibility. If you see a large shop trading on a banned day, you can report it to the inspectorate, which accepts tips from consumers.
+
+## What to do before the holidays
+
+- Make a shopping list and buy the essentials by Wednesday 23 December.
+- On Thursday the 24th, plan your shopping for before 11:00 rather than "just before closing".
+- Check the hours of the small shop or petrol station near you for 25 and 26 December and 1 January.
+- Ask your bank when it processes payments and settle urgent bills early.
+- Look up your post office hours and PID line timetable.
+- Stock up on medicines so you do not have to hunt for an on-duty pharmacy.
+
+*Sources: zakonyprolidi.cz (Act No. 223/2016 Sb.), businessinfo.cz, coi.gov.cz, pid.cz (k
 
 ---

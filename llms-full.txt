@@ -1813,7 +1813,7 @@ In no known case was a phrase guessed. It was obtained in other ways.
 
 Quantum computers threaten the seed phrase least of all. Shor's algorithm is dangerous for elliptic-curve signatures: with it, a private key can be computed from a public key that is already visible on the blockchain.
 
-This is the problem addressed by the BIP-360 proposal, which is still a draft. Brute force against a 128-bit number is sped up only by Grover's algorithm, and the speedup there is much more modest. The documents do not discuss seed phrases directly; the conclusion about them is ours. For the quantum threat to bitcoin, see our article on [quantum algorithms](article:mrizky) and [Quantum computer and bitcoin: the noise, part 1](/articles/quantum-computer-bitcoin-why-the-noise-part-1/).
+This is the problem addressed by the BIP-360 proposal, which is still a draft. Brute force against a 128-bit number is sped up only by Grover's algorithm, and the speedup there is much more modest. The documents do not discuss seed phrases directly; the conclusion about them is ours. For the quantum threat to bitcoin, see our article on [quantum algorithms](article:pq-race-dec2026) and [Quantum computer and bitcoin: the noise, part 1](/articles/quantum-computer-bitcoin-why-the-noise-part-1/).
 
 ## 🔐 How to store the phrase
 
@@ -1922,7 +1922,7 @@ This concerns metadata, not the text of messages. But in cloud chats the content
 | End-to-end encryption of groups | no | yes | yes |
 | Where conversations are stored | on Telegram's servers (except secret chats) | on devices | on devices; a cloud copy is optional |
 
-WhatsApp, according to its own technical description (version of 30 October 2026), uses the Signal protocol for messages and calls; end-to-end encryption of backups has been available since 2021 and is turned on in the settings. In 2023 Signal added protection against future [quantum computers](article:mrizky) to its protocol (PQXDH), and in October 2025 it announced the next step, the post-quantum ratchet SPQR.
+WhatsApp, according to its own technical description (version of 30 October 2026), uses the Signal protocol for messages and calls; end-to-end encryption of backups has been available since 2021 and is turned on in the settings. In 2023 Signal added protection against future [quantum computers](article:pq-race-dec2026) to its protocol (PQXDH), and in October 2025 it announced the next step, the post-quantum ratchet SPQR.
 
 End-to-end encryption does not hide everything: any messenger knows your number, and many collect metadata, meaning who wrote to whom and when.
 
@@ -5018,7 +5018,7 @@ V žádném známém případě nebyla fráze uhodnuta. Útočníci ji získali 
 
 ## A kvantový počítač?
 
-Kvantové počítače neohrožují v první řadě seed frázi. Shorův algoritmus je nebezpečný pro podpisy na eliptických křivkách: pomocí něj lze z veřejného klíče, který je už vidět v blockchainu, vypočítat soukromý. Právě tento problém řeší návrh BIP-360, který zatím zůstává konceptem. Hádání 128bitového čísla zrychluje jen Groverův algoritmus a zrychlení je tam mnohem skromnější. Dokumenty o seed frázi přímo nemluví, tento závěr je náš. O kvantové hrozbě pro bitcoin čtěte v textu o [kvantových algoritmech](article:mrizky) a v článku [Kvantový počítač a bitcoin: humbuk, část 1](/cs/clanky/kvantovy-pocitac-a-bitcoin-humbuk-cast-1/).
+Kvantové počítače neohrožují v první řadě seed frázi. Shorův algoritmus je nebezpečný pro podpisy na eliptických křivkách: pomocí něj lze z veřejného klíče, který je už vidět v blockchainu, vypočítat soukromý. Právě tento problém řeší návrh BIP-360, který zatím zůstává konceptem. Hádání 128bitového čísla zrychluje jen Groverův algoritmus a zrychlení je tam mnohem skromnější. Dokumenty o seed frázi přímo nemluví, tento závěr je náš. O kvantové hrozbě pro bitcoin čtěte v textu o [kvantových algoritmech](article:pq-race-dec2026) a v článku [Kvantový počítač a bitcoin: humbuk, část 1](/cs/clanky/kvantovy-pocitac-a-bitcoin-humbuk-cast-1/).
 
 ## 🔐 Jak frázi uchovávat
 
@@ -8076,7 +8076,7 @@ URL: https://cryptoczechia.com/ru/stati/seed-fraza-12-slov-kak-rabotaet/ | Publi
 
 ## А квантовый компьютер?
 
-Квантовые компьютеры угрожают в первую очередь не сид-фразе. Алгоритм Шора опасен для подписей на эллиптических кривых: с его помощью из открытого ключа, который уже виден в блокчейне, можно вычислить закрытый. Именно эту проблему решает предложение BIP-360, которое пока остаётся черновиком. Перебор же 128-битного числа ускоряет только алгоритм Гровера, и ускорение там гораздо скромнее. Документы напрямую о сид-фразе не говорят, этот вывод наш. О квантовой угрозе биткоину читайте в материале про [квантовые алгоритмы](article:mrizky) и в статье [Квантовый компьютер и биткоин: шумиха, часть 1](/ru/stati/kvantovyi-kompyuter-i-bitkoin-shumiha-chast-1/).
+Квантовые компьютеры угрожают в первую очередь не сид-фразе. Алгоритм Шора опасен для подписей на эллиптических кривых: с его помощью из открытого ключа, который уже виден в блокчейне, можно вычислить закрытый. Именно эту проблему решает предложение BIP-360, которое пока остаётся черновиком. Перебор же 128-битного числа ускоряет только алгоритм Гровера, и ускорение там гораздо скромнее. Документы напрямую о сид-фразе не говорят, этот вывод наш. О квантовой угрозе биткоину читайте в материале про [квантовые алгоритмы](article:pq-race-dec2026) и в статье [Квантовый компьютер и биткоин: шумиха, часть 1](/ru/stati/kvantovyi-kompyuter-i-bitkoin-shumiha-chast-1/).
 
 ## 🔐 Как хранить фразу
 
