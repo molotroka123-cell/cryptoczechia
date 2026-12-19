@@ -1,0 +1,27 @@
+{
+  "publisher": "CryptoCzechia",
+  "observed_date": "2026-12-19",
+  "observed_approx_local_time": "15:52",
+  "timezone": "Europe/Prague",
+  "operator_site": "bitcoinmat.org",
+  "unit": "CZK per BTC",
+  "method": "Public Buy and Sell quotes displayed on two location pages opened together. Observation time is not the price update time. No transaction executed. The difference is not a one-way fee. Extra charges, rounding, denominations and machine cash availability are not reflected.",
+  "observations": [
+    {
+      "place": "Galerie Myšák",
+      "address": "Vodičkova 710, Praha 1",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/praha-mysak-gallery-prizemi-pri-vstupu",
+      "buy_czk_per_btc": "1250016.40",
+      "sell_czk_per_btc": "1018152.11",
+      "difference_czk_for_0_01_btc": "2318.64"
+    },
+    {
+      "place": "NC Eden",
+      "address": "U Slavie 1527, Praha 10",
+      "source": "https://bitcoinmat.org/en/bitcoinmat/praha-nc-eden-prizemi-pri-vstupu-od-stadionu-oproti-dr.max-vedle-euronet-atm",
+      "buy_czk_per_btc": "1245358.00",
+      "sell_czk_per_btc": "1014503.08",
+      "difference_czk_for_0_01_btc": "2308.55"
+    }
+  ]
+}
