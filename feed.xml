@@ -6,7 +6,13 @@
   <description>Crypto Czechia (CryptoCzechia): independent news, open MiCA register and guides for the Czech Republic — ČNB licenses, 3-year crypto tax, security and Prague.</description><language>en</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Crypto news for the Czech Republic</title><link>https://cryptoczechia.com/</link></image>
-  <lastBuildDate>Fri, 18 Dec 2026 11:30:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 15:23:08 +0100</lastBuildDate>
+  <item><title>Right wallet, wrong address? 3 checks before you send crypto</title><link>https://cryptoczechia.com/articles/3-checks-before-sending-crypto-wrong-address/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/articles/3-checks-before-sending-crypto-wrong-address/</guid>
+    <pubDate>Sat, 19 Dec 2026 15:23:08 +0100</pubDate><category>Security</category>
+    <dc:creator>Daniil Samsonov</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/en-send-crypto-3-checks-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>How not to send crypto to the wrong address: check the network, the whole address and a test transfer, and why copying from history is risky.</description></item>
   <item><title>Two data-security stories: crypto rushes to post-quantum protection while Czechia's interior ministry recovers from a cyberattack</title><link>https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/</guid>
     <pubDate>Fri, 18 Dec 2026 11:30:00 +0100</pubDate><category>Security</category>
