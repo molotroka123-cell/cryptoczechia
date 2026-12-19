@@ -1651,73 +1651,6 @@ More practical guides to life in the city are in our [Prague section](/category/
 
 ---
 
-## Who holds Trump Media's bitcoin: what the filings say, what Anchorage says and what the blockchain shows
-URL: https://cryptoczechia.com/articles/trump-media-who-holds-bitcoin-custodian/ | Category: trhy | Updated: 2026-12-06
-
-**On December 4, 2026, Anchorage Digital told CoinDesk that it never held bitcoin for Trump Media, even though the company named it as a custodian in announcements filed with the SEC.** This matters because the custodian decides whose coins sit at which address and who can move them (how custody differs from holding coins yourself is explained in our [wallet guide](/articles/hardware-wallet-guide/)). Part of the company's bitcoin is now pledged against $450 million of loans, so the question of where the coins are and whose they are bears directly on what happens if the price falls (see our [lessons on leverage and liquidations](/articles/leverage-liquidations-november-lessons/)). This concerns the company, not Donald Trump's personal money.
-
-Background: the [margin call on the bitcoin-backed loan](article:trump-media-margin-call) and the [first tracker data on the 575.5 BTC move](article:trump-media-onchain-custody). Here we put it all in one sequence.
-
-## What the company wrote in 2025
-
-The May 27, 2025 release on a raise of about $2.5 billion (an exhibit to a filing with the SEC) says: "Crypto.com and Anchorage Digital will provide custody for Trump Media's Bitcoin treasury." According to CoinDesk, the May 30 release closing the deal repeated the line word for word, and it went uncorrected for 18 months.
-
-## What Anchorage says
-
-A spokesperson for Anchorage Digital, a federally chartered US crypto bank, told CoinDesk: "References to Anchorage Digital as a custody provider for Trump Media are inaccurate." The spokesperson added that the firm was named in the May 2025 announcements but "the contemplated relationship never materialized." Trump Media did not respond to CoinDesk's questions about its custody arrangements.
-
-## What the 2026 documents say
-
-The two loan agreements are dated November 29, 2026: $250 million from a Coinbase unit and $200 million from a Blockchain.com affiliate. The 8-K shows a key difference between them:
-
-- on the Coinbase loan the company granted a continuing first-priority security interest in certain bitcoin, so the coins stay its property under a pledge;
-- on the Blockchain.com loan the bitcoin was transferred to the lender by outright title transfer, and the lender filed a precautionary UCC-1 financing statement over those assets.
-
-The 8-K does not name a separate custodian: custody services may be provided by the lenders or their affiliates. According to CoinDesk, the new loan agreement names Blockchain.com (Cayman) Limited as custodian under a master custody agreement dated May 13, 2026, and the lender may sell or lend the pledged bitcoin without the borrower's consent. That is a year after the releases that named Anchorage.
-
-## What the blockchain shows
-
-CoinDesk's review found two November transfers of about 4,259 BTC from addresses attributed to Trump Media to a single Crypto.com address, the same address that received company transfers in May and August. The blockchain shows where coins arrived, not on what terms they are held at that address.
-
-Later on December 4, trackers (Lookonchain, citing Arkham data) reported 575.5 BTC (about $27.7 million) moved. 150 BTC went to a Binance deposit address and 425.5 BTC to an unlabelled address. Linking the addresses to the company is Arkham's labelling. The transactions show the route, not the reason: a sale, collateral or a transfer between vaults are all possible.
-
-Price context: according to CoinDesk, bitcoin fell below $44,000 on Friday evening, against about $60,000 when the loans were taken. The current rate is on our [bitcoin price page](/bitcoin-price/).
-
-## What is known and what nobody knows
-
-**Known:**
-
-- the May 27, 2025 release named Crypto.com and Anchorage Digital as custodians;
-- Anchorage has publicly called that inaccurate;
-- per the 8-K, part of the bitcoin is pledged, and under the Blockchain.com loan it was transferred to the lender;
-- the company's bitcoin moved between addresses that trackers attribute to it.
-
-**Unclear:**
-
-- why the company named Anchorage if no relationship existed, and why the line was not corrected;
-- who holds the unpledged part of the bitcoin right now;
-- what the December 4 transfers mean: a sale, extra collateral or an internal move;
-- whether collateral was added after the margin call: the $25 million transfer was reported only by Reuters, citing one source, and Blockchain.com declined to comment.
-
-## What comes next
-
-Interim CEO Kevin McGurn has said the company will "actively seek opportunities to convert unencumbered bitcoin to cash" (CNBC, December 3). The annual report, which CoinDesk expects early next year, may name the custodians outright for the first time. Until then, the answer to "who holds it" rests on separate documents and blockchain data.
-
-![Server racks in a data center](img:server-room-blue "Coins exist as ledger records; the documents do not say who holds the keys to the company's addresses.")
-
-This is not investment advice or a forecast.
-
-## Sources
-
-- [CoinDesk: Anchorage says it was never Trump Media's bitcoin custodian (December 4, 2026)](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)
-- [SEC EDGAR: Trump Media release of May 27, 2025, exhibit 99.1 to Form 8-K](https://www.sec.gov/Archives/edgar/data/1849635/000114036125020420/ef20049689_ex99-1.htm)
-- [SEC EDGAR: Trump Media & Technology Group, Form 8-K on the loans](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
-- [CNBC: Coinbase and Blockchain.com lend Trump Media $450 million (December 3, 2026)](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html)
-- [CoinDesk: Trump Media reportedly hit by margin call on a $200 million loan (December 4, 2026)](https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan)
-- [Lookonchain: Trump Media moved 575.5 BTC, 150 BTC to a Binance deposit address](https://m.lookonchain.com/feeds/84718)
-
----
-
 ## Fake crypto exchange support: how 50 customers lost $6 million
 URL: https://cryptoczechia.com/articles/fake-crypto-exchange-support-scam-6-million/ | Category: bezpecnost | Updated: 2026-12-06
 
@@ -2054,5 +1987,58 @@ For an ordinary person the bottom line is this: no lock has been publicly broken
 This is where "harvest now, decrypt later" comes in. Encrypted traffic can be recorded today and stored. If a machine that can open old locks appears in ten years, the recordings can be read after the fact. For state secrets, medical data and long-lived business secrets it is serious, which is why browsers moved key exchange to the new scheme first.
 
 Rob Joyce, former NSA director of cybersecurity, put it this way: "This is a strat
+
+---
+
+## Quantum computer and bitcoin: where the "encryption is broken" noise came from (Part 1)
+URL: https://cryptoczechia.com/articles/quantum-computer-bitcoin-why-the-noise-part-1/ | Category: bezpecnost | Updated: 2026-12-06
+
+**All week the same message has been bouncing around group chats: "bitcoin is dropping, AI broke encryption, it is over". Nothing has been publicly broken: on 2 December US agencies wrote in plain words that the recent discoveries do not present an "immediate and widespread threat" to cryptography, while asking everyone to move faster to the new protection.**
+
+> **Key points:** nothing has been publicly broken, and US agencies see no "immediate and widespread threat", yet they want a faster move to post-quantum ciphers. About a third of all bitcoin sits in addresses with an exposed public key, while the largest number Shor's algorithm has factored in a lab is 21.
+
+That sounds contradictory, and that is where the noise comes from. The NSA says "immediately accelerate", the same agencies say "no panic". Here is what actually happened, who is really affected and what is still rumour.
+
+## 🚨 What happened on 1-3 December
+
+The NSA warning came first. At the start of the week (1-2 December) the agency released an advisory titled "Immediate Actions to Push Toward Post-Quantum". It tells owners and operators of US national security systems to "immediately accelerate" the move to post-quantum cryptography, meaning ciphers that even a future quantum computer should not break.
+
+On 2 December the Office of the National Cyber Director, the NSA and CISA issued a joint statement. The key line: recent advances "do not present an immediate and widespread threat" to the cryptography in use. The same day nine companies (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle) published a shared statement backing the US government guidance and urging migration "as soon as possible".
+
+Shortly before, on 30 November, Anthropic released four lattice-cryptography papers with a Lean 4 formal verification: 132 main statements. The result is theoretical, a quantum algorithm for some Module-LWE problems, the math under the ML-KEM and ML-DSA standards. It is asymptotic and does not work at real key sizes. The papers are not about RSA. We covered the details in [Anthropic and lattices: what was proved](article:mrizky).
+
+On 3 December NIST weighed in: it reviewed Anthropic's work, "remains confident" in its post-quantum standards and urges faster migration, starting with the highest-risk systems. It also plans a tougher retirement timeline for vulnerable encryption, no date yet.
+
+## 🧠 Why everyone is so loud about it
+
+There are three reasons, and they stack.
+
+First, AI got good at math. The joint agency statement notes that frontier models have solved problems that were previously open. Anthropic's papers were checked by a program, not only by people.
+
+Second, some findings are not public. The NSA says leading AI companies "responsibly disclosed" recent discoveries to the government, discoveries that affect "some cryptographic systems currently in use". The agencies did not say which ones. The "no immediate threat" assessment rests on consultation with the companies, and no technical details came out. When there is a closed "something" and no details, people fill in the worst case.
+
+Third, "harvest now, decrypt later". The NSA release says adversaries are already collecting encrypted information to decrypt once the capabilities become available. That kind of collection needs no quantum computer today. For state secrets, health data and long-lived commercial contracts it is a real problem, which is why the push is on.
+
+Rob Joyce, a former NSA director of cybersecurity, put it roughly like this: people are reading too much into the government advisories and listening to conjecture, and this is "a strategic call to arms, not a tactical emergency". Heed it, but keep your evening plans.
+
+## Who is exposed besides bitcoin
+
+Two threats need to be kept apart. One is a large quantum computer running Shor's algorithm, which breaks RSA, Diffie-Hellman key exchange and elliptic curves. No machine that big exists today. The other is a hypothetical new mathematical attack, classical or found by AI. So far that is rumour. Symmetric encryption such as AES and hash functions are not Shor's target, so "AES is dead" is wrong.
+
+**Ethereum and other coins.** Vitalik Buterin's roadmap (February 2026) lists four quantum-vulnerable parts: BLS signatures in consensus, KZG commitments, ECDSA user accounts and zero-knowledge proof systems. The plan is hash-based signatures in "Lean consensus" and account abstraction through EIP-8141. "Lean [Ethereum](/ethereum-price/)" targets about 2029, and the Ethereum Foundation team says a quantum computer able to attack is not imminent. Other coins on ECDSA or Ed25519 are exposed in principle in the same way.
+
+**HTTPS.** Key exchange in browsers already uses the hybrid X25519MLKEM768 scheme: Chrome and Edge from version 131, Firefox from 132, Safari 26. According to Cloudflare on 3 December, 73% of human connections already use post-quantum key agreement, and the company moved its full-migration deadline from 2029 to 2027. The weak spot is certificates: they are still classical, with post-quantum ones planned for the first quarter of 2027.
+
+**Banks and cards.** The risk is limited. According to a 2025 Mastercard white paper, fraud protection on EMV chip cards relies on symmetric cryptography. RSA is used in some terminal data authentication but not to establish symmetric keys, so "harvest now, decrypt later" does not apply to EMV. Migration of EMV to other algorithms is expected around 2030.
+
+**Messengers.** Signal uses PQXDH (ML-KEM plus X25519) and, since 2 October 2025, the SPQR "Triple Ratchet". iMessage has had the post-quantum PQ3 protocol since February 2024 (iOS 17.4). Authentication in both is still classical.
+
+## ⚛️ What about bitcoin
+
+Bitcoin signatures rest on elliptic curves, exactly what Shor's algorithm threatens in theory. The key question is which coins have a visible public key. A key is revealed when you spend from an address, and in old formats (P2PK) it is visible from the start.
+
+By researchers' estimates, roughly a third of all bitcoin sits in addresses with an exposed public key. Project Eleven counted about 6.9 million BTC (around 33%): 1.72 million in P2PK, 0.20 million in Taproot and 4.99 million in reused addresses. Chaincode Labs in May 2025 gave 6.26 million (31.1%), Glassnode 6.04 million (30.2%). The numbers depend on the counting method. About 1.1 million of the old P2PK coins are attributed to Satoshi.
+
+For scale: the largest number Shor'
 
 ---

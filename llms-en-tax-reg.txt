@@ -427,47 +427,6 @@ All tariff and spread inputs were captured on a single deterministic snapshot da
 
 ---
 
-## DAC8 and Czech Crypto Tax for 2026: What Exchanges Report to Finanční správa and How to Prepare
-URL: https://cryptoczechia.com/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/ | Category: dane | Updated: 2026-12-11
-
-For crypto holders in Czechia, 2026 brings two changes at once. Czech income tax law grants clear **0% exemptions (the 3-year time test and CZK 100,000 value test)**, and the EU Directive **DAC8** ([glossary](/glossary/)) brings automatic cross-border reporting of crypto transactions between exchanges and EU tax authorities.
-
-## 📤 What Exchanges Collect Under DAC8 for Finanční správa
-
-Under **DAC8**, crypto-asset service providers (CASPs) serving EU residents collect transaction data covering the **2026 tax year** for automatic exchange with national tax authorities (in Czechia, **Finanční správa ČR**):
-
-- **Taxpayer identity:** full name, address, date of birth, tax ID, and country of tax residence.
-- **Annual transaction totals:** aggregate fiat-to-crypto purchases and sales, crypto-to-crypto swaps, and qualifying external wallet transfers, broken down by asset.
-- **Provider details:** reporting exchange legal entity.
-
-DAC8 does not create a new tax, but the tax office will see your totals. If you qualify for Czechia's 0% exemptions, clean records of purchase dates and proceeds are what protect you. How the first two months of DAC8 went is in [DAC8 in Czechia: what it means for crypto holders](/articles/dac8-czechia-two-months/).
-
-## When Czech Crypto Tax Is 0%
-
-| Exemption Rule | Condition for 0% Income Tax | Key Caveat |
-|---|---|---|
-| **Value Test (Hodnotový test)** | Total gross **proceeds** (not profit) from crypto sales in the calendar year do not exceed **CZK 100,000**. | Does not apply to electronic money tokens (EMTs — certain MiCA-regulated stablecoins). |
-| **3-Year Time Test (Časový test)** | You held the specific crypto asset for **more than 3 years** before selling. | Annual cap of **CZK 40 million** (since 2026 for crypto-assets only; abolished for securities). |
-
-Where neither exemption applies, net profit (proceeds minus documented acquisition cost and fees) is taxed at **15%** (or **23%** above the statutory high-income threshold). Estimate your figure with our free [Czech crypto tax calculator](/crypto-tax-calculator/), or check a single coin with the [3-year time test calculator](/crypto-time-test-calculator/).
-
-## ✅ 4-Step Year-End Checklist (December 2026)
-
-1. **Export complete 2026 CSV logs** from every exchange and broker into an encrypted local archive.
-2. **Preserve proof of acquisition dates** for coins moved between exchanges and hardware wallets: you need them to claim the 3-year holding exemption. Our [audit-proof checklist](/articles/czech-crypto-tax-audit-proof-checklist-2026/) lists the documents.
-3. **Verify your tax residency settings** on every exchange to prevent misrouted EU reports.
-4. **Stick to authorized venues:** verify operators in our [MiCA register](/licensed-crypto-providers/) and track live CZK conversions on our [Bitcoin price page](/bitcoin-price/).
-
-*This article is for informational purposes only and does not constitute individual tax or legal advice. For large portfolios or complex activity (DeFi, staking, derivatives), consult a licensed Czech tax adviser (daňový poradce).*
-
-## Sources
-
-- [Financial Administration of the Czech Republic (Finanční správa ČR)](https://financnisprava.gov.cz/)
-- [Ministry of Finance of the Czech Republic](https://www.mfcr.cz/)
-- [Council Directive (EU) 2023/2226 (DAC8), EUR-Lex](https://eur-lex.europa.eu/)
-
----
-
 ## Czech Tax Credits & Deductions (2026–2027): How Employees & Freelancers Legally Save 30,000–80,000 Kč/Year
 URL: https://cryptoczechia.com/articles/czech-tax-credits-and-deductions-2026-2027-complete-checklist/ | Category: dane | Updated: 2026-12-10
 

@@ -505,61 +505,6 @@ Vzorek pokrývá **4 kanály** a **9 konkrétních poskytovatelů (13 tarifních
 
 ---
 
-## DAC8 a daň z kryptoměn v Česku za rok 2026: co burzy nahlásí Finanční správě a jak se připravit
-URL: https://cryptoczechia.com/cs/clanky/dac8-a-dan-z-kryptomen-v-cesku-2026-co-burzy-hlasi-financni-sprave/ | Category: dane | Updated: 2026-12-11
-
-Rok 2026 přináší českým držitelům kryptoměn dvě změny najednou. Zákon o daních z příjmů dává jasná **osvobození od daně (časový test 3 roky a hodnotový test 100 000 Kč)** a zároveň vstoupila do praxe evropská směrnice **DAC8** ([slovník](/cs/slovnik/)), která zavádí automatickou výměnu údajů o kryptoobchodech mezi burzami a finančními úřady v EU.
-
-## 📤 Co přesně burzy sbírají a předávají Finanční správě ČR
-
-Směrnice **DAC8** ukládá poskytovatelům služeb souvisejících s kryptoaktivy (CASP) sbírat údaje za **zdaňovací období 2026** pro následné automatické hlášení daňovým správám (v ČR **Finanční správě**):
-
-- **Identifikace klienta:** jméno, adresa, datum narození, daňové identifikační číslo a daňová rezidence.
-- **Roční souhrny transakcí:** celkové objemy nákupů a prodejů za fiat (CZK, EUR, USD), krypto-krypto směn a vybraných převodů na externí peněženky.
-- **Identifikace poskytovatele:** název a licence burzy či směnárny.
-
-DAC8 nezavádí novou daň, ale finanční úřad uvidí vaše souhrny. Pokud splňujete podmínky osvobození, potřebujete mít doložitelnou historii nákupů. Jak vypadaly první dva měsíce DAC8, popisuje článek [DAC8 v Česku po dvou měsících](/cs/clanky/dac8-cesko-dva-mesice/).
-
-## Kdy je daň z kryptoměn v Česku 0 %
-
-| Test | Podmínka osvobození (0 %) | Na co si dát pozor |
-|---|---|---|
-| **Hodnotový test** | Celkové **příjmy** (nikoli zisk!) z prodeje kryptoaktiv za rok nepřesáhnou **100 000 Kč**. | Nevztahuje se na tokeny elektronických peněz (EMT — část regulovaných stablecoinů). |
-| **Časový test (3 roky)** | Mezi nákupem a prodejem konkrétního kryptoaktiva uplynuly **více než 3 roky**. | Roční strop **40 mil. Kč** (od roku 2026 jen pro kryptoaktiva, u cenných papírů zrušen). |
-
-Pokud osvobození nevyužijete, zdaňuje se zisk (příjmy mínus prokazatelné pořizovací náklady a poplatky) sazbou **15 %** (případně **23 %** nad zákonný limit základu daně). Svou situaci si můžete orientačně spočítat v naší [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/), jednotlivou minci prověří [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
-
-## ✅ 4 kroky přípravy do konce prosince 2026
-
-1. **Stáhněte si kompletní CSV exporty za rok 2026** ze všech burz a směnáren do lokálního šifrovaného archivu.
-2. **Doložte datum nákupu u starších mincí** přesouvaných mezi burzou a hardwarovou peněženkou: bez toho tříletý test neobhájíte. Potřebné doklady shrnuje náš [checklist pro daňovou kontrolu](/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
-3. **Zkontrolujte údaje o daňové rezidenci** v profilech na burzách, aby nedošlo k chybným reportům do jiného státu EU.
-4. **Používejte licencované platformy:** aktuální seznam najdete v [registru MiCA](/cs/licencovane-kryptosluzby/) a živé ceny na stránce [cena bitcoinu v korunách](/cs/cena-bitcoinu/).
-
-*Článek má informativní charakter a nenahrazuje individuální daňové poradenství. U vyšších částek nebo složitějších operací (DeFi, staking, deriváty) se poraďte s daňovým poradcem.*
-
-## Časté otázky
-
-### Co přesně burzy hlásí Finanční správě podle směrnice DAC8?
-
-Poskytovatelé kryptoaktiv v EU (CASP) shromažďují identifikační údaje klienta (včetně DIČ/rodného čísla) a roční souhrny nákupů, prodejů za fiat, směn krypto-za-krypto a převodů.
-
-### Vztahuje se DAC8 i na vlastní hardwarové peněženky?
-
-Samotná hardwarová peněženka hlášení neposílá, ale burza může evidovat převody mezi burzovním účtem a externí adresou uživatele.
-
-### Ruší DAC8 tříletý časový test nebo limit 100 000 Kč?
-
-Ne. DAC8 mění rozsah hlášení a daňové transparentnosti, nikoli samotné osvobození z § 4 odst. 1 písm. zj) a zk) zákona o daních z příjmů.
-
-## Zdroje
-
-- [Finanční správa ČR](https://financnisprava.gov.cz/)
-- [Ministerstvo financí ČR](https://www.mfcr.cz/)
-- [Směrnice Rady (EU) 2023/2226 (DAC8), EUR-Lex](https://eur-lex.europa.eu/)
-
----
-
 ## Daňové slevy a odpočty v Česku (2026–2027): jak legálně ušetřit 30 000 až 80 000 Kč ročně
 URL: https://cryptoczechia.com/cs/clanky/danove-slevy-a-odpocty-v-cesku-2026-2027-kompletni-prehled/ | Category: dane | Updated: 2026-12-10
 
@@ -1942,5 +1887,46 @@ Stejný princip platí i v Evropě: ověření licence je první krok. Jak na to
 Dubaj je opravdu jedno z nejpohodlnějších měst pro kryptoměny. Vyhrává ale ten, kdo nejdřív počítá a pak kupuje letenku.
 
 Nejde o daňové poradenství: svůj plán si ověřte u daňového poradce v Česku.
+
+---
+
+## Nizozemsko schválilo nový systém daně box 3: přímé krypto se od roku 2029 zdaní za růst hodnoty
+URL: https://cryptoczechia.com/cs/clanky/nizozemsko-dan-z-papirovych-zisku-krypto-2029/ | Category: dane | Updated: 2026-12-17
+
+Horní komora nizozemského parlamentu, Eerste Kamer, schválila 15. prosince 2026 dva zákony o zdanění v „boxu 3“: Wet werkelijk rendement box 3 (36.748) a novelu rozšiřující daň z kapitálových zisků (37.053). To je ověřený fakt z webu komory. Podrobnosti o kryptoměnách níže pocházejí z nizozemského a mezinárodního tisku, protože oficiální zpráva komory je přímo nerozepisuje.
+
+> **Hlavní věc:** nový systém má začít platit 1. ledna 2029. Akcie a dluhopisy se budou zdaňovat při prodeji, přímo držená kryptoaktiva podle tisku zatím zůstávají pod roční daní z růstu hodnoty, i když nic neprodáte. Zákon se týká daňových poplatníků v Nizozemsku, ne obyvatel Česka.
+
+## Co bylo schváleno
+
+Box 3 je kategorie daně z úspor a investic fyzických osob. Komora oba zákony schválila hlasováním povstáním. Pro hlasovaly mimo jiné CDA, D66, VVD, JA21 a BBB, proti PVV, SP, Volt a další frakce. Návrh odložit hlasování „do získání více informací“ neprošel: 23 pro, 52 proti. Vyplývá to ze zprávy komory.
+
+## Sazby a výpočet
+
+Podle Bitcoin Magazine a nizozemských médií (jejich čísla se shodují, nejde však o oficiální text):
+
+- sazba 35,5 % ze zdanitelného výnosu do 60 000 eur a 38,5 % z částky nad tuto hranici;
+- prvních 1 800 eur výsledku ročně se nezdaňuje;
+- přímo držená kryptoaktiva zůstávají do samostatného zákona, stejně jako některé pojistné produkty, pod systémem daně z ročního růstu hodnoty, akcie a fondy se zdaňují při prodeji a podíl ve fondu držícím krypto spadá pod daň z kapitálových zisků;
+- samostatný návrh zákona, který má zbytek převést pod daň z kapitálových zisků od roku 2030, má dorazit do dolní komory v roce 2027.
+
+Příklad z Bitcoin Magazine, pokud je to jediný výsledek v boxu 3: růst o 10 000 eur po odečtu 1 800 eur dává 8 200 eur, daň při sazbě 35,5 % je 2 911 eur a platí se, i když mince neprodáte. Pokud cena potom klesne, daň je zaplacena ze zisku, který už neexistuje. Státní tajemník Eerenberg podle komory přislíbil neomezený přenos ztrát a použití vyšší hodnoty při přechodu mezi systémy.
+
+## Kritika
+
+Senátor za PVV označil daň z papírových zisků u přímého krypta a pojistných produktů za nespravedlivou. Zazněla i otázka, jak platit daň bez příjmu: vláda se podle převyprávění tisku odvolala na „různé možnosti odkladu platby“.
+
+## Co to znamená pro Česko
+
+Pro obyvatele Česka s nizozemským daňovým statusem se do roku 2029 nic nemění, pro ostatní je to příklad, jak sousedé řeší nerealizovaný zisk. V Česku se podle naší studie [CC-RES-2026-02](article:cc-research-2026-02) výnos z krypta v roce 2026 zdaňuje podle obecné sazby 15 % a 23 % a daň vzniká při prodeji. Jde o srovnání faktů, ne o žebříček zemí ani daňové poradenství. Jak se krypto v Česku daní dnes, popisuje [průvodce daněmi z kryptoměn](article:dane) a co stihnout do konce roku [daňový checklist do 31. prosince](article:czech-crypto-tax-year-end-2026-checklist).
+
+## Zdroje
+
+- [Eerste Kamer: Senaat kiest voor vermogenswinstbelasting](https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor), 15. 12. 2026.
+- [Eerste Kamer: Wet werkelijk rendement box 3 (36.748)](https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box).
+- [Bitcoin Magazine: Dutch Senate passes tax on unrealized crypto gains from 2029](https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029), 15. 12. 2026.
+- [Mr FOB: Box 3 2028, wat verandert er](https://www.financieelonafhankelijkblog.nl/box-3-2028-vermogensbelasting/).
+- [Taxence: Eerste Kamer stemt in met nieuw box 3-stelsel](https://www.taxence.nl/nieuws/eerste-kamer-stemt-in-met-nieuw-box-3-stelsel/).
+- [CryptoCzechia: CC-RES-2026-02](article:cc-research-2026-02).
 
 ---

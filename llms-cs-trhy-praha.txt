@@ -1963,69 +1963,87 @@ Ano, kontrolor DPP se musí při kontrole prokázat služebním odznakem a na vy
 
 ---
 
-## Kdo drží bitcoiny Trump Media: co říkají dokumenty, co tvrdí Anchorage a co ukazuje blockchain
-URL: https://cryptoczechia.com/cs/clanky/trump-media-kdo-drzi-bitcoiny-kustod/ | Category: trhy | Updated: 2026-12-06
+## Falešná podpora kryptoburzy: jak připravili 50 klientů o 6 milionů dolarů
+URL: https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/ | Category: bezpecnost | Updated: 2026-12-06
 
-**Dne 4. prosince 2026 Anchorage Digital sdělila CoinDesku, že pro Trump Media nikdy nedržela bitcoin, ačkoli ji společnost uvedla jako kustoda v oznámeních podaných u SEC.** Je to důležité, protože kustod rozhoduje o tom, čí mince leží na které adrese a kdo s nimi může nakládat (jak se úschova liší od vlastní peněženky, vysvětluje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/)). Část bitcoinů společnosti je nyní zastavena u půjček za 450 milionů dolarů, takže otázka, kde mince jsou a komu patří, přímo souvisí s tím, co se stane při poklesu ceny (viz [lekce o páce a likvidacích](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/)). Jde o firmu, nikoli o osobní peníze Donalda Trumpa.
+**Federální prokuratoři v New Yorku 3. prosince 2026 zveřejnili obžalobu 21letého muže z Bronxu: podle vyšetřovatelů se on a komplicové vydávali za podporu burzy Coinbase a připravili více než 50 klientů o víc než 6 milionů dolarů.** Informoval o tom 5. prosince Cointelegraph. Obviněný není odsouzen a platí presumpce neviny.
 
-Souvislosti: [margin call u bitcoinové půjčky](article:trump-media-margin-call) a [první data trackerů o přesunu 575,5 BTC](article:trump-media-onchain-custody). Tady vše skládáme do jedné posloupnosti.
+> **Hlavní:** „Podpora“ nepotřebuje hacknout burzu, stačí přesvědčivá zpráva a časový tlak. Skutečná podpora nikdy nechce převod krypta ani seed frázi. Pokud už peníze odešly, volejte banku a policii na 158.
 
-## Co společnost napsala v roce 2025
+Proč se to týká Česka: schéma nevyžaduje hacknutí burzy a nezáleží na zemi. Stačí přesvědčivý telefonát, SMS nebo e-mail. Podobné triky popisují i česká policie a ČNB a klientem mezinárodní burzy může být kdokoli v Česku.
 
-Zpráva z 27. května 2025 o navýšení kapitálu zhruba o 2,5 miliardy dolarů (příloha podání u SEC) uvádí: „Crypto.com a Anchorage Digital zajistí úschovu bitcoinové rezervy Trump Media.“ Podle CoinDesku zpráva z 30. května o uzavření obchodu tuto větu zopakovala slovo od slova a 18 měsíců nebyla opravena.
+## Co o případu víme
 
-## Co říká Anchorage
+Podle prokuratury, jak ji převyprávěly Cointelegraph a další média, oběti dostávaly e-mail, SMS i automatický hovor, že jejich účtu něco hrozí nebo že je už napaden. „Podpora“ pak požadovala okamžitou „ochranu“ prostředků.
 
-Mluvčí Anchorage Digital, federálně licencované americké kryptobanky, řekl CoinDesku: „Zmínky o Anchorage Digital jako o kustodovi Trump Media jsou nepřesné.“ Dodal, že firma byla v oznámeních z května 2025 uvedena, ale „předpokládaný vztah nikdy nevznikl“. Trump Media na dotazy CoinDesku k úschově neodpověděla.
+Fungovaly dva scénáře:
 
-## Co říkají dokumenty z roku 2026
+- část klientů přesvědčili, aby převedli krypto na „bezpečnou“ peněženku, kterou ve skutečnosti ovládali podvodníci;
+- jiným poslali odkaz na falešný web burzy a vyžádali [seed frázi](article:seed-fraze), po které peněženku vyprázdnili.
 
-Obě smlouvy o půjčce jsou datovány 29. listopadu 2026: 250 milionů dolarů od součásti Coinbase a 200 milionů od pobočky Blockchain.com. Formulář 8-K ukazuje zásadní rozdíl:
+Uloupené peníze se podle obžaloby proháněly řetězcem převodů a dělily mezi účastníky. Případ vyšetřují FBI a americký daňový úřad (IRS-CI). Hlavní obvinění z podvodu elektronickými prostředky i z praní špinavých peněz hrozí až 20 lety vězení.
 
-- u půjčky Coinbase společnost poskytla trvalé zástavní právo prvního pořadí k části bitcoinů, mince tedy zůstávají jejím majetkem pod zástavou;
-- u půjčky Blockchain.com byly bitcoiny převedeny na věřitele „outright title transfer“, tedy s plným převodem vlastnictví, a věřitel k nim podal předběžné prohlášení UCC-1.
+Obviněného zadrželi v Allentownu v Pensylvánii. Případ projednává federální soud jižního okresu New York. Prokurátor tohoto okresu podle crypto.news uvedl, že schéma zasáhlo klienty „z celé země“. Vedoucí newyorské pobočky FBI řekl, že obviněný „ukradl identity, důvěru a miliony dolarů nic netušícím lidem“.
 
-Samostatného kustoda 8-K nejmenuje: služby úschovy mohou poskytovat věřitelé nebo jejich spřízněné osoby. Podle CoinDesku smlouva jako kustoda uvádí Blockchain.com (Cayman) Limited na základě rámcové smlouvy o úschově z 13. května 2026 a věřitel smí zastavené bitcoiny prodat nebo půjčit dál bez souhlasu dlužníka. To je o rok později než zprávy, v nichž figurovala Anchorage.
+Samotná burza podle crypto.news uvádí, že skuteční pracovníci podpory nikdy nežádají klienty o převod kryptoměny na novou peněženku.
 
-## Co ukazuje blockchain
+## 📞 Jak „falešná podpora“ funguje
 
-Podle CoinDesku šlo o dva listopadové převody zhruba 4 259 BTC z adres připisovaných Trump Media na jedinou adresu Crypto.com, na kterou společnost posílala i v květnu a srpnu. Blockchain ukazuje, kam mince dorazily, ale ne za jakých podmínek jsou na té adrese drženy.
+Scénář je téměř vždy stejný:
 
-Později 4. prosince trackery (Lookonchain s odkazem na data Arkham) ohlásily přesun 575,5 BTC (asi 27,7 milionu dolarů). 150 BTC šlo na vkladovou adresu Binance a 425,5 BTC na neoznačenou adresu. Přiřazení adres společnosti je označení Arkham. Transakce ukazují trasu, ne důvod: může jít o prodej, zástavu i přesun mezi úložišti.
+1. **Poplach.** Přijde zpráva: „podezřelé přihlášení“, „účet je ohrožen“, „odešla velká částka“.
+2. **Spěch.** Chtějí, abyste jednali hned, „dokud není pozdě“.
+3. **Důvěra.** Volající zná vaše jméno, e-mail nebo poslední operace a číslo na displeji vypadá věrohodně.
+4. **Akce.** Máte převést prostředky na „zabezpečenou“ peněženku, zadat seed frázi, nadiktovat kód z SMS nebo nainstalovat program pro vzdálený přístup.
+5. **Zmizení.** Převod v blockchainu nejde vrátit a volající zmizí.
 
-Cenový kontext: podle CoinDesku bitcoin v pátek večer klesl pod 44 000 dolarů, kdežto při sjednání půjček stál kolem 60 000. Aktuální kurz najdete na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
+Česká policie popsala podobný případ s „bankéři“: ženě postupně volali „pracovníci banky“ a „policista“, přesvědčili ji k výběru hotovosti a přes QR kódy vložila přes 100 000 Kč do [bitcoinmatu](article:atm) údajně kvůli ochraně úspor.
 
-## Co je známo a co neví nikdo
+## Proč to funguje
 
-**Známo:**
+Podvodníci nehackují techniku, tlačí na člověka. Strach o peníze během minut vypne obvyklou opatrnost a profesionální tón a „bezpečnostní“ slovník vyvolají pocit, že vás skutečně chrání. ČNB ve svém varování zdůrazňuje stejnou logiku: pachatelé vytvářejí časový tlak a chtějí, abyste peníze „zabezpečili“.
 
-- zpráva z 27. května 2025 uváděla Crypto.com a Anchorage Digital jako kustody;
-- Anchorage to veřejně označila za nepřesné;
-- podle 8-K je část bitcoinů zastavena a u půjčky Blockchain.com byla převedena na věřitele;
-- bitcoiny společnosti se přesouvaly mezi adresami, které jí trackery připisují.
+U kryptoměn je to obzvlášť nebezpečné. Bankovní platbu se někdy podaří zablokovat, než dorazí příjemci, ale převod v blockchainu je nevratný. Obrana proto stojí na jednom pravidle: rozhodujete vy sami, a ne v okamžiku hovoru.
 
-**Nejasné:**
+## 🚨 Jak poznat falešnou podporu
 
-- proč společnost uvedla Anchorage, když vztah neexistoval, a proč větu neopravila;
-- kdo právě teď drží nezastavenou část bitcoinů;
-- co znamenají převody ze 4. prosince: prodej, doplnění zástavy, nebo interní přesun;
-- zda byla po margin callu doplněna zástava: převod 25 milionů dolarů uvedl jen Reuters s odkazem na jediný zdroj a Blockchain.com odmítla komentář.
+- Volají nebo píšou vám první a nic jste neobjednali.
+- Mluví o „napadení“ a tlačí na okamžitou akci.
+- Chtějí, abyste **převedli** kryptoměnu na „bezpečnou“ adresu.
+- Žádají seed frázi, heslo, kód z SMS nebo jednorázový kód.
+- Chtějí instalaci programu pro vzdálený přístup do telefonu či počítače.
+- Odkaz vede na web, jehož adresa se jen podobá té pravé.
+- Číslo na displeji vypadá věrohodně, jenže policie upozorňuje, že čísla, odesílatele SMS i e-maily lze podvrhnout.
 
-## Co dál
+Pokud sedí byť jediný bod, hovor ukončete. Seed frázi nesmí znát nikdo, ani skutečná podpora: víc v článku o tom, [jak funguje peněženka](article:wallet).
 
-Prozatímní generální ředitel Kevin McGurn řekl, že společnost bude „aktivně hledat příležitosti přeměnit nezastavené bitcoiny na hotovost“ (CNBC, 3. prosince). Výroční zpráva, kterou CoinDesk očekává počátkem příštího roku, může kustody poprvé jmenovat přímo. Do té doby odpověď na otázku „kdo drží“ stojí na jednotlivých dokumentech a datech blockchainu.
+## ✅ Jak se chránit předem
 
-![Regály se servery v datovém centru](img:server-room-blue "Mince existují jako záznamy v blockchainu; kdo drží klíče k adresám společnosti, dokumenty neříkají.")
+- Do účtu vstupujte jen přes uloženou záložku nebo aplikaci, ne přes odkazy ze zpráv.
+- Při každém zadávání údajů kontrolujte doménu přihlašovací stránky, což doporučuje i policie.
+- Seed frázi uchovávejte offline a nikomu ji neukazujte. U větších částek se hodí [hardwarová peněženka](/cs/clanky/krypto-penezenka/).
+- Nikomu, komu nevěříte, nedávejte vzdálený přístup do počítače ani telefonu.
+- Sledujte internetové bankovnictví a pozorně čtěte zprávy banky.
+- Než pošlete peníze jakékoli kryptoslužbě, ověřte ji v [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
 
-Není to investiční doporučení ani předpověď.
+## Co dělat, když jste už volali nebo poslali peníze
+
+**Pokud jste jen volali.** Zavěste, nic nezadávejte ani neinstalujte. Číslo banky či burzy hledejte jen na jejich oficiálních webech a v aplikaci, ne ve zprávě, kterou vám poslali. Pak sami otevřete aplikaci burzy přes záložku a zkontrolujte účet. Pokud zazněla seed fráze nebo heslo, ihned vytvořte novou peněženku a zbytek prostředků tam přesuňte: stará se považuje za kompromitovanou.
+
+**Pokud peníze odešly z banky nebo do bitcoinmatu.** Podle doporučení ČNB okamžitě kontaktujte banku a požádejte o zablokování platebních prostředků, poté případ nahlaste policii.
+
+**Oznámení policii.** Volejte linku **158** a uschovejte důkazy: telefonní čísla, snímky obrazovky, adresy peněženek, hashe transakcí.
+
+**Pokud jste poslali krypto.** Vrátit ho je technicky obtížné, ale údaje o transakci policie potřebuje.
+
+Obecný přehled scénářů v Česku a varovných signálů najdete v článku [o kryptopodvodech v Česku](article:podvody). Nová varování sbíráme v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
 
 ## Zdroje
 
-- [CoinDesk: Anchorage říká, že nikdy nebyla kustodem bitcoinu Trump Media (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)
-- [SEC EDGAR: zpráva Trump Media z 27. května 2025, příloha 99.1 k 8-K](https://www.sec.gov/Archives/edgar/data/1849635/000114036125020420/ef20049689_ex99-1.htm)
-- [SEC EDGAR: Trump Media & Technology Group, formulář 8-K o půjčkách](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
-- [CNBC: Coinbase a Blockchain.com půjčily Trump Media 450 milionů dolarů (3. prosince 2026)](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html)
-- [CoinDesk: Trump Media údajně dostala margin call u půjčky 200 milionů dolarů (4. prosince 2026)](https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan)
-- [Lookonchain: Trump Media přesunula 575,5 BTC, 150 BTC na vkladovou adresu Binance](https://m.lookonchain.com/feeds/84718)
+- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (5. prosince 2026)](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
+- [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
+- [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
+- [ČNB: Podvodníci zkoušejí nové triky, ochraňte své peníze! (10. září 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
+- [Policie ČR: Podvodníci vymýšlejí stále nové způsoby, jak si přijít k penězům](https://archiv.policie.gov.cz/clanek/podvodnici-vymysli-stale-nove-zpusoby-jak-si-prijit-k-penezum.aspx)
 
 ---
