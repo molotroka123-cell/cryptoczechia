@@ -353,7 +353,7 @@ Do **11. února 2026** přijala ČNB celkem **248 žádostí o licenci CASP** (n
 | **Prvních 6 domácích licencí CASP** | únor 2026 (první 11. 2.) |
 | **Konec přechodného období** | 1. července 2026 |
 | **Domácí zápisy v ČR (snapshot 3. 12. 2026)** | 12 (11 licencovaných CASP + Partners Banka, a.s.) |
-| **Aktivní pasportovaní CASP z EU v ČR** | 191 (**203 aktivních celkem** k 10. prosinci 2026; 2 ukončené: Decubate, Tradu) |
+| **Aktivní pasportovaní CASP z EU v ČR** | 191 zahraničních organizací k 10. prosinci 2026 (2 ukončené: Decubate, Tradu). Spolu s 11 českými povoleními ČNB (čl. 63 MiCA) a 1 oznámením (čl. 60) je v registru 203 subjektů; nejde o 203 licencí. |
 | **Nová podání po červenci (1. 7. – 19. 10. 2026)** | 5 žádostí CASP (2 opakované) · 4 bílé knihy hlavy II · 2 žádosti EMI |
 
 Aktuální stav každého poskytovatele ověříte v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/) a souhrn dopadů najdete v textu [co se změnilo po přechodném období MiCA](/cs/clanky/mica-konec-prechodneho-obdobi-11-licenci/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](article:licence).
