@@ -67,9 +67,9 @@ URL: https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-ce
 
 %%figures: 0|home CASP records in Poland and Romania, the only EU member states with none. ESMA interim register, CSV file of 10 December 2026; 12|Czechia; 7|Slovakia; 6|Bulgaria; 0|Poland; 0|Romania%%
 
-%%meta: Publication|CC-RES-2026-02, version 1.0. Data cut-off 10-15 December 2026 || Author and publisher|Roman Belkov, CryptoCzechia Research; TRENDEDGE s.r.o., Prague || Review status|Editorial working paper, not externally peer-reviewed. Sources were opened and quoted on 15 December 2026. The text was drafted with AI assistance from a facts sheet built by code; a panel of models and three outside audits checked it. Open points are listed in section 8 || Open data, CC BY 4.0|[indicator table, CSV](/assets/data/CC-RES-2026-02_indicators.csv); [ESMA register file used](/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv); [exchange API answers, JSON](/assets/data/CC-RES-2026-02_exchange_pairs_2026-12-15.json); [counting script, Python](/assets/data/CC-RES-2026-02_count_casps.py) || Not advice|This paper is not legal, tax or investment advice%%
+%%meta: Publication|CC-RES-2026-02, version 1.0. Data cut-off 10-15 December 2026 || Authors and publisher|Roman Belkov and Kostiantyn Bunkovskyi, CryptoCzechia Research; TRENDEDGE s.r.o., Prague || Review status|Editorial working paper, not externally peer-reviewed. Sources were opened and quoted on 15 December 2026. The text was drafted with AI assistance from a facts sheet built by code; a panel of models and three outside audits checked it. Open points are listed in section 8 || Open data, CC BY 4.0|[indicator table, CSV](/assets/data/CC-RES-2026-02_indicators.csv); [ESMA register file used](/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv); [exchange API answers, JSON](/assets/data/CC-RES-2026-02_exchange_pairs_2026-12-15.json); [counting script, Python](/assets/data/CC-RES-2026-02_count_casps.py) || Not advice|This paper is not legal, tax or investment advice%%
 
-%%cite: How to cite|Belkov, R. (2026). Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership. CryptoCzechia Research, CC-RES-2026-02, version 1.0, 15 December 2026. https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/|Copy citation|Copied%%
+%%cite: How to cite|Belkov, R., & Bunkovskyi, K. (2026). Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership. CryptoCzechia Research, CC-RES-2026-02, version 1.0, 15 December 2026. https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/|Copy citation|Copied%%
 
 ## Key findings
 1. In ESMA's interim [MiCA register](/licensed-crypto-providers/) (CSV file of 10 December 2026), Czechia has 12 home CASP records, Slovakia 7 and Bulgaria 6. Poland and Romania have none and are the only EU member states with no home CASP record. [R1]
@@ -89,7 +89,7 @@ The paper draws on four source categories. Registers and statutes come from ESMA
 
 The paper does not rank tax burdens or call any country's tax regime higher, lower or more favourable than another. It does not produce market-size estimates of its own. Every activity figure is attributed to the body that published it. The ECB and OECD survey figures differ in year, question and mode and are not compared with each other. [R18][R19]
 
-The paper describes the reported figures without inferring causal relationships or correlatio
+The paper describes the reported figures without
 
 ---
 
@@ -387,7 +387,7 @@ URL: https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-anal
 **Publication ID & Version:** `CC-RES-2026-01 · Version 2.0` (Tariff snapshot: **10 December 2026**; CASP register snapshot: **3 December 2026**; initial `v1.0` published 11 Dec 2026)  
 **Author & Publisher:** K. Bunkovskyi, CryptoCzechia Research Lab · TRENDEDGE s.r.o., Prague  
 **Review Status:** Independent editorial empirical working paper (**not externally peer-reviewed**; full data and formulas published for independent replication).  
-**DOI Status:** Pending authenticated Zenodo deposit (Concept DOI and Version 2.0 DOI to be assigned upon repository release).  
+**DOI:** [10.5281/zenodo.25097217](https://doi.org/10.5281/zenodo.25097217) (Zenodo, deposited 11 December 2026).  
 **Open Research Package (CC BY 4.0):** [PDF (EN)](/assets/data/CC-RES-2026-01_v2.0_EN.pdf) · [PDF (CS)](/assets/data/CC-RES-2026-01_v2.0_CS.pdf) · [PDF (RU)](/assets/data/CC-RES-2026-01_v2.0_RU.pdf) · [Editable DOCX](/assets/data/CC-RES-2026-01_v2.0_EN.docx) · [Excel Model (XLSX)](/assets/data/CC-RES-2026-01_v2.0_Calculations.xlsx) · [CSV Dataset](/assets/data/cc-res-2026-01-tco-dataset.csv) · [MiCA Register](/licensed-crypto-providers/)
 
 ## 1. Abstract
@@ -423,7 +423,7 @@ For cash Bitcoin ATMs, Czech AML law (Act No. 253/2008 Coll., supervised by FAÚ
 
 ## 5. Data Collection Methodology
 
-All tariff and spread inputs were captured on a single deterministic snapshot date: **10 December 2026**, 
+All tariff and spread inputs were captured on a single deterministic snapshot date: **10 December 2026**, directly from
 
 ---
 
