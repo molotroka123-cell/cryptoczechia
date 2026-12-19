@@ -2503,7 +2503,7 @@ Not to e-money tokens. The Income Tax Act expressly excludes them from the value
 ---
 
 ### Crypto scams in the Czech Republic: how to spot them and what to do if it has already happened
-URL: https://cryptoczechia.com/articles/crypto-scams-czech-republic/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/articles/crypto-scams-czech-republic/ | Published: 2026-11-30 | Updated: 2026-12-19
 
 Cryptocurrencies attract fraudsters for the same reason they attract investors: transfers are fast, cross-border and cannot easily be reversed once sent. The [Czech National Bank (ČNB)](https://www.cnb.cz/) and the [Police of the Czech Republic](https://www.policie.cz/) therefore issue warnings regularly. The scenarios change in the details, but the principle stays the same: win your trust, create time pressure and get hold of your money or access to it.
 
@@ -2578,6 +2578,16 @@ If you suspect that a company is providing crypto-asset services without authori
 Scammers often write in messengers: what is actually protected in your chats is covered in our guide to [Telegram encryption](article:telegram-sifrovani). Fresh warnings and scam breakdowns are collected in our [security section](/category/security/).
 
 Scam text messages by type and what to do after a click: [how to spot them in 10 seconds](article:podvodne-sms).
+
+## How to check a crypto exchange app before sending money
+
+You recognise the logo in the App Store or on Google Play. The app shows a balance, but “support” wants another payment to release your Czech crowns. **Stop before sending more.** A balance on screen does not prove you can withdraw the money.
+
+1. Open the exchange’s website using an address you verified independently of the ad or message. Find its link to the app.
+2. Compare that store listing with the one you were sent. Check the developer’s name and website. If they differ, contact the exchange through its verified website before going any further.
+3. If you already paid, save the app listing, messages and transaction ID. [What to do after sending money](#cast-7). You can report the app to [Apple](https://reportaproblem.apple.com/) or [Google Play](https://support.google.com/googleplay/answer/2853570?hl=en).
+
+Before installing an app, ask how many crowns you would receive and how they would be paid out. Our [guide to exchanging crypto in Prague](article:nakup) explains cash and bank transfer options.
 
 ## Sources
 
@@ -5780,7 +5790,7 @@ Ne pro e-money tokeny. Zákon o daních z příjmů je z hodnotového testu výs
 ---
 
 ### Kryptopodvody v Česku: jak je poznat a co dělat, když už se to stalo
-URL: https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/ | Published: 2026-11-30 | Updated: 2026-12-19
 
 Kryptoměny přitahují podvodníky ze stejného důvodu, proč přitahují investory: převody jsou rychlé, přeshraniční a po odeslání je nelze jednoduše vrátit. [Česká národní banka](https://www.cnb.cz/) i [Policie ČR](https://www.policie.cz/) proto pravidelně vydávají varování. Scénáře se mění v detailech, princip zůstává stejný: získat vaši důvěru, vytvořit časový tlak a dostat peníze nebo přístup k nim.
 
@@ -5851,6 +5861,16 @@ Pokud máte podezření, že některá firma poskytuje služby s kryptoaktivy be
 Podvodníci často píší v komunikátorech: co je v konverzacích skutečně chráněno, rozebíráme v článku o [šifrování Telegramu](article:telegram-sifrovani). Další varování a rozbory podvodů najdete v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
 
 Podvodné SMS podle typů a co dělat po kliknutí: [jak je poznat za 10 sekund](article:podvodne-sms).
+
+## Jak ověřit aplikaci kryptosměnárny před převodem
+
+V obchodě App Store nebo na Google Play poznáváte známé logo. Aplikace ukazuje zůstatek, ale „podpora“ chce další platbu, aby vám uvolnila koruny. **Další peníze neposílejte.** Zůstatek na displeji ještě neznamená, že si ho můžete vybrat.
+
+1. Otevřete web směnárny na adrese, kterou jste si ověřili nezávisle na reklamě nebo zprávě. Najděte na něm odkaz na aplikaci.
+2. Porovnejte stránku aplikace v obchodě s tou, kterou vám někdo poslal. Zkontrolujte jméno vývojáře a odkaz na jeho web. Pokud něco nesedí, ověřte si aplikaci přes kontakty na prověřeném webu směnárny.
+3. Pokud už jste peníze poslali, uložte si odkaz na aplikaci, konverzaci a identifikátor transakce. [Jak postupovat po převodu](#cast-7). Aplikaci můžete nahlásit [společnosti Apple](https://reportaproblem.apple.com/) nebo [na Google Play](https://support.google.com/googleplay/answer/2853570?hl=cs).
+
+Ještě před instalací se zeptejte, kolik korun dostanete a jak vám je vyplatí. V [průvodci směnou kryptoměn v Praze](article:nakup) najdete možnosti výplaty v hotovosti i převodem na účet.
 
 ## Zdroje
 
@@ -8922,7 +8942,7 @@ MiCA различает:
 ---
 
 ### Криптомошенничество в Чехии: как его распознать и что делать, если это уже случилось
-URL: https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/ | Published: 2026-11-30 | Updated: 2026-11-30
+URL: https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/ | Published: 2026-11-30 | Updated: 2026-12-19
 
 Криптовалюты привлекают мошенников по той же причине, по которой привлекают инвесторов: переводы быстрые, трансграничные, и после отправки их нельзя просто вернуть. Поэтому [Чешский национальный банк (ČNB)](https://www.cnb.cz/) и [Полиция ЧР](https://www.policie.cz/) (Policie ČR) регулярно выпускают предупреждения. Сценарии меняются в деталях, но принцип остаётся тем же: завоевать ваше доверие, создать давление времени и получить деньги или доступ к ним.
 
@@ -8997,6 +9017,16 @@ URL: https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/ | Publis
 Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
 
 Мошеннические SMS по типам и что делать после клика: [как распознать за 10 секунд](article:podvodne-sms).
+
+## Как проверить приложение криптообменника перед переводом
+
+Вы нашли в App Store или Google Play знакомый логотип. Приложение уже показывает баланс, но для вывода крон «поддержка» просит ещё один перевод. **Остановитесь.** Цифра на экране не доказывает, что деньги можно вывести.
+
+1. Откройте сайт обменника по адресу, который вы проверили независимо от рекламы и переписки. Найдите там ссылку на приложение.
+2. Сравните страницу в магазине с той, которую вам прислали. Проверьте разработчика и ссылку на его сайт. Если данные расходятся, ничего не переводите. Свяжитесь с сервисом по контактам с проверенного сайта.
+3. Если уже отправили деньги, сохраните ссылку на приложение, переписку и идентификатор перевода. [Что делать после перевода](#cast-7). На приложение можно пожаловаться через [Apple](https://reportaproblem.apple.com/) или [Google Play](https://support.google.com/googleplay/answer/2853570?hl=ru).
+
+Ещё до установки спросите, сколько крон вы получите и каким способом. В [гиде по обмену крипты в Праге](article:nakup) можно сравнить две суммы после комиссий без подключения кошелька.
 
 ## Источники
 
