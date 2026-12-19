@@ -338,44 +338,6 @@ On 5 November the ČNB board voted 4 to 3 to raise the key rate by 0.25 pp to 4%
 
 ---
 
-## Hotd0g iOS 15–27.3 vulnerability: what we know and what iPhone owners should do
-URL: https://cryptoczechia.com/articles/iphone-hotd0g-ios-sandbox-escape-2026/ | Category: bezpecnost | Updated: 2026-12-12
-
-For two days chats have been sharing a GitHub screenshot: "new iPhone hack, works even on iOS 27.3, you just open a website". **The flaw really is public and unpatched, but no source confirms that visiting a website is enough.**
-
-> **Key points:** On 11 December 2026 a researcher using the handle lostfnm published a description of the Hotd0g vulnerability for iOS 15.0–27.3 on GitHub. It is a sandbox escape: an app on an iPhone can read and change part of other apps' data. Apple had no fix at the time of publication.
-
-## What was published
-
-According to the author, Hotd0g gets around the iOS sandbox, the mechanism that keeps apps out of each other's files. An app gains read and write access to other apps' data folders, to the media library and to the user library. The author lists the exceptions: the Keychain, the TCC permission system and live Health data.
-
-iOS 15.0 to 27.3 are affected, including the 27.3 release candidate. The author says the bug was reported to Apple on 24 July 2026 and published after five months without a fix. There is no CVE number yet and no public comment from Apple.
-
-## "Just open a website": is that true?
-
-Not on the available information. Hotd0g is described as a flaw used by an app already running on the phone. Neither the author's description nor the reports about it mention an attack through the browser or without any user action. In practice the risk arises if a malicious app is installed on the iPhone. A link in a chat does not compromise the phone by itself.
-
-That is no reason to relax: a public, unpatched flaw is a gift to malware authors. They may try to sneak such an app into the store or talk people into installing one outside the App Store.
-
-## What to do now
-
-- **Do not install new apps from unknown developers**, especially "crypto wallets", "trading bots" and "free VPNs". Delete apps you do not use.
-- **Do not keep your seed phrase as a photo or a note.** The media library is within reach of the flaw. The phrase belongs on paper or metal, not in your gallery.
-- **A hardware wallet is safe**: its keys are not stored on the iPhone. How to choose one: our [guide to crypto wallets](article:wallet).
-- **Turn on automatic updates** (Settings → General → Software Update) and install the fix as soon as Apple releases it.
-- **Do not install configuration profiles or "beta certificates"** from links in chats. How to spot such links: our piece on [scam SMS](article:podvodne-sms).
-
-## What next
-
-We will update this article when Apple ships a fix. How to keep crypto safe: see our [seed phrase guide](article:seed-fraze).
-
-## Sources
-
-- [OneJailbreak: Hotd0g Zero-Day Sandbox Escape for iOS 15.0–27.3](https://onejailbreak.com/blog/hotd0g-zero-day-sandbox-escape-for-ios-15-0-27-3/)
-- [NewsAgent Data: researcher publishes iOS flaw Hotd0g (Chinese)](https://newsagentdata.com/news/a/1353127726-ios-hotd0g)
-
----
-
 ## Partners Banka Becomes First Traditional Czech Bank With a ČNB MiCA Entry: Bank Rails vs. Bitcoin ETPs vs. Exchanges (2026)
 URL: https://cryptoczechia.com/articles/partners-banka-czech-banks-crypto-mica-etp-2026/ | Category: banky | Updated: 2026-12-11
 
