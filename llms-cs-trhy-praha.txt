@@ -895,6 +895,17 @@ V OC Letmo vycházelo při kurzu 1 018 836,95 Kč za BTC za 0,01 BTC celkem **10
 
 Porovnejte nabídky na stejné množství ve stejnou chvíli. Zjistěte, jak dlouho kurz platí, kdo hradí síťový poplatek a na kolik potvrzení se čeká. Při nákupu porovnejte, kolik BTC za stejnou částku v korunách skutečně dorazí do peněženky. Pomůže vám [kurz bitcoinu v korunách](/cs/cena-bitcoinu/) a [srovnání poplatků směnáren](/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/).
 
+### Ostrava. Kde se vyplatil nákup a kde prodej?
+
+Kdo chtěl koupit 0,01 BTC, zaplatil by podle zveřejněných kurzů ve Futuru zhruba **o 483 Kč méně**. Při prodeji stejného množství vycházel lépe Shopland v Třebovicích, kde by prodávající dostal asi **o 59 Kč více**.
+
+| 0,01 BTC | Nákup (Kč) | Prodej (Kč) |
+| --- | --- | --- |
+| Futurum | 12 021,85 | 10 126,57 |
+| Shopland | 12 504,88 | 10 185,37 |
+
+Kurzy jsme odečetli postupně 19. prosince 2026 kolem 17. hodiny. Výpočet nezahrnuje případné další poplatky ani zaokrouhlení podle dostupných bankovek. [Stáhnout kurzy a výpočty pro všech 12 míst (CSV)](/assets/data/czech-bitcoin-atms-2026-12-19.csv).
+
 ## Jak prověřit směnárnu a co si uložit
 
 - V podmínkách najděte provozovatele a [ověřte jeho oprávnění podle MiCA](article:licence). Porovnejte obchodní jméno, doménu a rozsah služeb. Předem se zeptejte, jaký doklad budete potřebovat.
@@ -919,19 +930,7 @@ V síti Bitcoinmat vyžaduje úroveň 0 jméno, příjmení a ověřený telefon
 
 U 12 míst, která jsme 19. prosince otevřeli, bylo pole se zůstatkem korun označeno N/A. Před cestou se proto zeptejte provozovatele: *Kolik korun dostanu po odečtení všech poplatků? Je v automatu dost hotovosti?*
 
-### Jak ověřím licenci provozovatele?
-
-Od 1. července 2026 smějí kryptoslužby v Česku poskytovat jen firmy s povolením ČNB nebo licencí MiCA z jiné země EU. Firmu ověřte podle [návodu na licenci](article:licence) a v [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
-
-### Platí se z prodeje bitcoinu daň?
-
-Prodej je osvobozen, pokud mince držíte déle než 3 roky nebo roční příjem z prodejů nepřesáhne 100 000 Kč. Podrobnosti v [průvodci daněmi](article:dane).
-
-## Zdroje
-
-- [Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat)
-- [Bit.plus](https://bit.plus/cz/bitcoinmaty/)
-- [ČNB — MiCA](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske
+### Jak ov
 
 ---
 

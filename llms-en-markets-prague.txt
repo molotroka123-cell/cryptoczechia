@@ -660,6 +660,17 @@ At OC Letmo, the displayed sell rate of CZK 1,018,836.95 per BTC worked out to *
 
 Compare quotes for the same amount at the same time. Ask how long the rate holds, who pays the network fee and how many confirmations the machine requires. When buying, compare the BTC that will actually reach your wallet for the same amount in crowns. Check the [BTC price in CZK](/bitcoin-price/) and our [exchange fee comparison](/articles/czech-crypto-exchange-fees-comparison-2026/).
 
+### Ostrava. Which ATM offered the better deal?
+
+Buying 0.01 BTC at Futurum would have cost about **CZK 483 less** at the quoted rates. Selling the same amount at Shopland in Třebovice would have brought in about **CZK 59 more**.
+
+| 0.01 BTC | Buy (CZK) | Sell (CZK) |
+| --- | --- | --- |
+| Futurum | 12,021.85 | 10,126.57 |
+| Shopland | 12,504.88 | 10,185.37 |
+
+We checked the two listings in sequence around 5 pm Prague time on 19 December 2026. The estimates exclude extra fees and rounding to available banknotes. [Download the rates and calculations for all 12 locations (CSV)](/assets/data/czech-bitcoin-atms-2026-12-19.csv).
+
 ## How to check the provider and keep records
 
 - Find the legal entity in the terms and [check its MiCA authorisation](article:licence). Match the name, domain and permitted services. Ask what identification you will need.
@@ -682,20 +693,7 @@ On Bitcoinmat, Level 0 needs a first name, surname and verified phone number, wi
 
 ### How do I know the machine has enough cash?
 
-On the 12 listings we opened on 19 December, the CZK cash balance read N/A. Ask the operator before you go: *Kolik korun dostanu po odečtení všech poplatků? Je v automatu dost hotovosti?*
-
-### How do I check the operator licence?
-
-Since 1 July 2026 only firms authorised by ČNB or holding a MiCA licence from another EU country may serve customers in Czechia. Follow our [licence check guide](article:licence) and the [register of licensed crypto providers](/licensed-crypto-providers/).
-
-### Is tax due when I sell bitcoin?
-
-Sales are exempt if you held the coins for more than three years or your annual sale proceeds stay within CZK 100,000. See our [tax guide](article:dane).
-
-## Sources
-
-- [Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat)
-- [Bit.plus](https://bit.pl
+On the 12 listings we opened on 19 December, the CZK cash balance read N/A. Ask the operator before you go: *Kolik korun dostanu po odečtení
 
 ---
 
