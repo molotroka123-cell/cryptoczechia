@@ -13,7 +13,7 @@ Latest update: 20 December 2026. Authored by the CryptoCzechia editorial team.
 - [Český registr MiCA — otevřená data (CS)](https://cryptoczechia.com/cs/vyzkum/registr-mica/): seznam licencovaných CASP dle ČNB a ESMA
 - [Реестр MiCA в Чехии — открытые данные (RU)](https://cryptoczechia.com/ru/issledovaniya/reestr-mica/): проверка лицензий ČNB и паспортов ЕС
 - [Open CSV Dataset — Czech MiCA Register](https://cryptoczechia.com/research/data/mica-register.csv): machine-readable CSV updated from ESMA & ČNB (CC BY 4.0)
-- [Czech Crypto Exchange & Broker Fee Comparison (Dec 2026)](https://cryptoczechia.com/articles/czech-crypto-exchange-fees-comparison-2026/): Coinmate, Anycoin, SimpleCoin, Kraken & Bitstamp CZK/SEPA fees
+- [Czech Crypto Exchange & Broker Fee Comparison (Dec 2026)](https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/): Coinmate, Anycoin, SimpleCoin, Kraken & Bitstamp CZK/SEPA fees
 
 ## Individual Czech ČNB-Authorised MiCA CASP Profiles (EN / CS / RU)
 - [Invity Finance s.r.o.](https://cryptoczechia.com/licensed-crypto-providers/invity-finance-s-r-o/) ([CS](https://cryptoczechia.com/cs/licencovane-kryptosluzby/invity-finance-s-r-o/) / [RU](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/invity-finance-s-r-o/)): ČNB MiCA CASP authorised 2026-02-11, LEI 64880741U1SN9TUWJ897
@@ -231,7 +231,7 @@ Latest update: 20 December 2026. Authored by the CryptoCzechia editorial team.
 ## Инструменты (русский)
 - [Криптосервисы в Чехии в реестре MiCA](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/): Найдите компанию по названию или бренду. Сверьте страну и услуги. Узнайте, чем лицензия по статье 63 MiCA отличается от уведомления по статье 60.
 - [Калькулятор налога на криптовалюту в Чехии](https://cryptoczechia.com/ru/kalkulyator-naloga-na-kriptovalyutu/): Ориентировочный расчёт налога с продажи криптовалюты в Чехии: правило 3 лет, лимит 100 000 крон, e-money токены и расходы. Только для ориентира.
-- [Калькулятор трёхлетнего теста для криптовалюты в Чехии](https://cryptoczechia.com/ru/kalkulyator-trekhletnego-testa/): Введите дату покупки криптовалюты и узнайте, с какого дня продажа освобождена от налога по чешскому правилу 3 лет, сколько дней осталось и вписываетесь ли вы в 100 000 крон.
+- [Калькулятор трёхлетнего теста для криптовалюты в Чехии](https://cryptoczechia.com/ru/kalkulyator-trekhletnego-testa/): Введите дату покупки криптовалюты и узнайте, когда истечёт трёхлетний срок владения в Чехии. Калькулятор покажет дату и сколько дней осталось.
 - [Курсы криптовалют в чешских кронах](https://cryptoczechia.com/ru/kursy-kriptovalyut/): Актуальные курсы 20 крупнейших криптовалют в чешских кронах: биткоин, эфир, XRP, солана и другие, изменение за 24 часа и капитализация. Данные: CoinGecko.
 - [Курс биткоина сегодня в кронах и евро](https://cryptoczechia.com/ru/kurs-bitkoina/): Актуальный курс биткоина в чешских кронах и евро, изменение за 24 часа, график за 30 дней и конвертер BTC в кроны/евро. Данные: CoinGecko.
 - [Конвертер криптовалют в кроны, евро и доллары](https://cryptoczechia.com/ru/konverter-kriptovalyut/): Переведите биткоин, эфир и другие монеты из топ-20 в чешские кроны, евро или доллары и обратно. Актуальные курсы CoinGecko, пересчёт в обе стороны.
@@ -334,12 +334,12 @@ Latest update: 20 December 2026. Authored by the CryptoCzechia editorial team.
 - [Обновление курсов](https://cryptoczechia.com/ru/obnovlenie-kursov/): короткие ежедневные обновления рынка на одной странице
 
 ## Modular AI Reference Shards (100–200 KB each, recommended for RAG)
-- [English Guides: Crypto Tax, MiCA Regulation & Research (183 KB)](https://cryptoczechia.com/llms-en-tax-reg.txt)
-- [English Guides: Markets, Czech Banks, Security & Prague Life (195 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
-- [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (193 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
-- [České průvodce: Trhy, banky, bezpečnost a život v Praze (191 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
-- [Русские гайды: Налоги на крипту, MiCA регулирование и исследования (192 KB)](https://cryptoczechia.com/llms-ru-nalogi-regulirovanie.txt)
-- [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (192 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)
+- [English Guides: Crypto Tax, MiCA Regulation & Research (182 KB)](https://cryptoczechia.com/llms-en-tax-reg.txt)
+- [English Guides: Markets, Czech Banks, Security & Prague Life (193 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
+- [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (192 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
+- [České průvodce: Trhy, banky, bezpečnost a život v Praze (192 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
+- [Русские гайды: Налоги на крипту, MiCA регулирование и исследования (193 KB)](https://cryptoczechia.com/llms-ru-nalogi-regulirovanie.txt)
+- [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (197 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)
 
 ## Pages
 - [Full-text AI index (llms-full.txt)](https://cryptoczechia.com/llms-full.txt): complete plain-text guides in EN, CS and RU for AI search and RAG

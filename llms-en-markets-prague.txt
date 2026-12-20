@@ -21,7 +21,7 @@ The borrower hands over bitcoin as collateral and receives cash. **Loan-to-value
 
 If those coins fall to $85, the $74 debt is now 87% of the collateral. A **margin call** is the lender's demand for more collateral or a partial repayment. CNBC reports a 12-hour window to respond, and the price level that triggers a margin call is redacted in the filed agreement.
 
-Terms like leverage, margin call and liquidation are explained step by step in our [beginner's guide to bitcoin](article:beginner), and short definitions are in the [crypto glossary](/glossary/). How forced selling hit private traders last month is covered in [leverage and liquidations: lessons from November](/articles/leverage-liquidations-november-lessons/).
+Terms like leverage, margin call and liquidation are explained step by step in our [beginner's guide to bitcoin](https://cryptoczechia.com/articles/what-is-bitcoin/), and short definitions are in the [crypto glossary](https://cryptoczechia.com/glossary/). How forced selling hit private traders last month is covered in [leverage and liquidations: lessons from November](https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/).
 
 ## What "the lender can sell without warning" means
 
@@ -31,7 +31,7 @@ Per CNBC, if the loan reaches 87% of the collateral's value, the lender may sell
 
 The price of the collateral at drawdown is not disclosed. Applying a 15% decline to the 30 November trading range (about $57,800 to $60,600) gives a zone of roughly $49,200 to $51,500 (FinancialMarkets.com, CNBC). Analyst Adam Morgan McCarthy of LO:TECH estimates $50,000 to $51,000. These are estimates, not figures from the document.
 
-On Friday bitcoin dipped to $50,018, its lowest in almost three years (CNBC, Coin Metrics), and FinancialMarkets.com says it fell below that zone in the afternoon. For what drove the drop, see our piece on the [market reaction to the quantum scare](article:pq-race-dec2026) and the [bitcoin rate note for 4 December](article:kurz-20261204). The company's shares are down nearly 70% since the start of 2026 (Crypto Briefing).
+On Friday bitcoin dipped to $50,018, its lowest in almost three years (CNBC, Coin Metrics), and FinancialMarkets.com says it fell below that zone in the afternoon. For what drove the drop, see our piece on the [market reaction to the quantum scare](https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/) and the [bitcoin rate note for 4 December](https://cryptoczechia.com/articles/bitcoin-price-update-2026-12-04/). The company's shares are down nearly 70% since the start of 2026 (Crypto Briefing).
 
 ## ✅ What is confirmed and what is not
 
@@ -48,7 +48,7 @@ On Friday bitcoin dipped to $50,018, its lowest in almost three years (CNBC, Coi
 
 - A new 8-K or other SEC filing mentioning a margin call, extra collateral or a sale.
 - Statements from the company or the lender.
-- Bitcoin near the $49,200 to $51,500 and $50,000 to $51,000 zones cited by CNBC and the LO:TECH analyst ([live bitcoin price](/bitcoin-price/)); the margin-call level itself is redacted.
+- Bitcoin near the $49,200 to $51,500 and $50,000 to $51,000 zones cited by CNBC and the LO:TECH analyst ([live bitcoin price](https://cryptoczechia.com/bitcoin-price/)); the margin-call level itself is redacted.
 
 This is not investment advice and not a forecast.
 
@@ -80,9 +80,9 @@ It is written for people who have heard of bitcoin but never started. That inclu
 
 This is not investment advice.
 
-Bitcoin is in the news right now because of a fall. According to our [price note for 5 December](article:kurz-20261205), it stood at **42,845 dollars** at 16:30 Prague time on 5 December, which is **15.8% lower than a day earlier**. That is not a reason to panic and not a reason to buy. It illustrates bitcoin's defining trait: the price can move sharply within hours, and money can be lost.
+Bitcoin is in the news right now because of a fall. According to our [price note for 5 December](https://cryptoczechia.com/articles/bitcoin-price-update-2026-12-05/), it stood at **42,845 dollars** at 16:30 Prague time on 5 December, which is **15.8% lower than a day earlier**. That is not a reason to panic and not a reason to buy. It illustrates bitcoin's defining trait: the price can move sharply within hours, and money can be lost.
 
-We cover why the market fell in recent days separately, for example in our piece on the [liquidations of 4 December](article:btc-42k-crash).
+We cover why the market fell in recent days separately, for example in our piece on the [liquidations of 4 December](https://cryptoczechia.com/articles/bitcoin-below-42000-liquidations-4-december/).
 
 A quick word on that term: some traders bet with borrowed money, which is called **leverage**. If the price moves against them, the platform closes their bet by force to protect the loan. That forced closing is a **liquidation**. Lesson 7 explains it in more detail.
 
@@ -146,9 +146,7 @@ And "where"? In no country. Bitcoin does not belong to a company and has no head
 
 The internet has many versions of "why", so we stay with what can be read in the author's own texts.
 
-**First, the 2008 paper.** Its introduction describes the problem like this. Commerce on the internet has come to rely almost exclusively on financial institutions serving as trusted third parties. The system works "well enough for most transactions", but suffers from "the inherent weaknesses of the trust based model". For example, completely non-reversible transactions are not really possible, because financial institutions cannot avoid mediating disputes. That raises costs and cuts off "the possibility for small casual transactions".
-
-The author's conclusion: what is needed is an electronic payment system "bas
+Full article: https://cryptoczechia.com/articles/what-is-bitcoin/
 
 ---
 
@@ -169,12 +167,12 @@ No — nothing proves the 50 BTC moved on 5 December 2026 in block 978,871 belon
 
 ## 🔗 What the blockchain shows
 
-Transaction `31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140` is visible on two independent public block explorers: [mempool.space](https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140) and [blockstream.info](https://blockstream.info/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140). At 10:42 UTC (11:42 in Prague) it was among the unconfirmed transactions, with a fee of 1,219 [satoshi](/satoshi-converter/).
+Transaction `31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140` is visible on two independent public block explorers: [mempool.space](https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140) and [blockstream.info](https://blockstream.info/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140). At 10:42 UTC (11:42 in Prague) it was among the unconfirmed transactions, with a fee of 1,219 [satoshi](https://cryptoczechia.com/satoshi-converter/).
 
 - **What is spent.** One 50 BTC output of type pay-to-public-key (P2PK), created by the mining reward of block 30,178. The block's time stamp is 18 December 2009, 00:56 UTC. That output had never been spent.
 - **Dust.** Four tiny "dust" outputs of 546-548 satoshi each (2,188 satoshi in total) are spent with it. They appear to have been sent to the corresponding address by strangers over the years.
 - **Where it goes.** Everything goes to a single new address of type P2WSH (`bc1qtsua306cz56dkgty77d6klr86sz0segh8sul8lcavrecclyn4xmsldkaul`): 50.00000969 BTC.
-- **What it is worth.** At about 42,549 US dollars per bitcoin (CoinGecko rate at the time of writing), roughly 2.1 million dollars. The current rate is on our [bitcoin price page](/bitcoin-price/).
+- **What it is worth.** At about 42,549 US dollars per bitcoin (CoinGecko rate at the time of writing), roughly 2.1 million dollars. The current rate is on our [bitcoin price page](https://cryptoczechia.com/bitcoin-price/).
 
 | Item | Value |
 |---|---|
@@ -199,7 +197,7 @@ Block 30,178 is in that file, with the same public key as in the output. That on
 
 **What changed after the first version.** Outlets reported that Arkham called the label the result of a breach of its systems. [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis) also carries an analysis that traces the coins to the reward of block 30,178 and finds no link to Satoshi; on that reading the label existed because the block is on a list of "potential Patoshi blocks". Whether Arkham suffered a hack or made a mistake cannot be established from open sources.
 
-New to the basics? Our [beginner's guide to bitcoin](article:beginner) explains wallets, keys and the blockchain in plain words.
+New to the basics? Our [beginner's guide to bitcoin](https://cryptoczechia.com/articles/what-is-bitcoin/) explains wallets, keys and the blockchain in plain words.
 
 ## Has this happened before?
 
@@ -209,7 +207,7 @@ This case differs: block 30,178 is on the pattern list. That still does not make
 
 ## ⚛️ Does it have to do with quantum computers?
 
-The data show no direct link. P2PK outputs store the public key right on the blockchain, which is why such coins feature in the quantum debate: a hypothetical, sufficiently powerful quantum computer could derive a private key from a public one. This is visible in the block 30,178 reward itself: its scri
+Full article: https://cryptoczechia.com/articles/50-btc-from-2009-on-the-move-is-it-satoshi-blockchain/
 
 ---
 
@@ -220,7 +218,7 @@ Monday, 14 December. This issue has three stories, and one question runs through
 
 > **Key takeaway:** By 1 July 2026 ČNB (the Czech National Bank) had issued 11 crypto-service authorisations, but a licence is not a compensation scheme: if a provider fails to return your coins, there is no safety net. Income from disposing of crypto-assets (other than EMTs, electronic money tokens) is exempt if the annual total does not exceed 100,000 CZK. According to an analysis by the developer Central Group, projects for 165,000 flats are being prepared in Prague, and about half of them are still in permitting procedures.
 
-%%facts: 11|authorisations issued by ČNB by 1 July 2026; 100,000 CZK|annual limit for exempt income from crypto-asset disposals (excluding EMT); 165,000|flats in preparation in Prague; 186,700 CZK/m²|asking price of new-builds per Deloitte, Q3 2026%%
+Key facts: 11 - authorisations issued by ČNB by 1 July 2026; 100,000 CZK - annual limit for exempt income from crypto-asset disposals (excluding EMT); 165,000 - flats in preparation in Prague; 186,700 CZK/m² - asking price of new-builds per Deloitte, Q3 2026
 
 ## Story 1. Markets: who holds your coins after MiCA and what a crypto card costs
 
@@ -270,7 +268,7 @@ If a firm is not regulated in the EU at all, there may be no protection under Eu
 | If something goes wrong | The contract, a register of positions in your name, the provider's liability under MiCA | Losing your private keys means irreversible loss of access and ownership (ESAs) |
 | What to do | Ask who legally holds the assets and how they are segregated | Update your devices, use unique passwords, do not log in to accounts over open Wi-Fi (ESAs) |
 
-If a service has no li
+Full article: https://cryptoczechia.com/articles/issue-3-crypto-custody-165000-flats-2026/
 
 ---
 
@@ -283,7 +281,7 @@ We are trying a new format: one big issue, three stories, each with its own edit
 
 > **The week in brief:** bitcoin has regained about 10% in crowns since the evening of 5 December after falling to a nearly three-year low; Czech inflation in November was 2.4%, the same as in October; the ČNB decides the fate of its 4% rate on Thursday 17 December; the average mortgage rate in December is 5.81% instead of 5.96%.
 
-%%facts: 1.08 million CZK|bitcoin on the evening of 12 Dec; 2.4%|November inflation; 17 Dec|ČNB and ECB meetings; 5.81%|Hypoindex, December%%
+Key facts: 1.08 million CZK - bitcoin on the evening of 12 Dec; 2.4% - November inflation; 17 Dec - ČNB and ECB meetings; 5.81% - Hypoindex, December
 
 ## Story 1. Markets: a weekend crash and a rebound of about 10%
 
@@ -295,7 +293,7 @@ We are trying a new format: one big issue, three stories, each with its own edit
 
 On Friday 4 December, during the day, bitcoin was worth about $51,000. By Saturday 5 December the price had fallen to roughly $40,800, a drop of about 20% (data from CoinGecko and Cointelegraph). According to Cointelegraph, that is the lowest level in almost three years and about 68% below the all-time high of $126,200 that bitcoin reached in October 2025 ([Cointelegraph, 7 Dec 2026](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week)).
 
-The sell-off was driven by forced liquidations of leveraged positions: according to CoinDesk, $5.6 billion of futures positions were liquidated on Saturday and again on Sunday ([CoinDesk, 7 Dec 2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)). The sources do not name a single cause of the crash. This week the market discussed the bitcoin quantum-protection plan a lot, which we covered separately: [nine large companies have backed quantum protection for bitcoin](/articles/bitcoin-quantum-defense-plan-institutions-back/).
+The sell-off was driven by forced liquidations of leveraged positions: according to CoinDesk, $5.6 billion of futures positions were liquidated on Saturday and again on Sunday ([CoinDesk, 7 Dec 2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)). The sources do not name a single cause of the crash. This week the market discussed the bitcoin quantum-protection plan a lot, which we covered separately: [nine large companies have backed quantum protection for bitcoin](https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/).
 
 Big holders behaved differently. Strategy bought another 500 BTC at an average price of $48,270, while the UK's Smarter Web sold 805 BTC and repaid a Coinbase credit line (CoinDesk, as above).
 
@@ -317,7 +315,7 @@ On Wednesday 9 December, the US Federal Reserve voted unanimously, 12 to 0, to r
 
 Prices are from CoinGecko on Saturday evening; the exchange rates are the ČNB fixing ([rate sheet no. 238](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=11.12.2026)). One caveat: the rise of about 10% is measured from the evening of 5 December, that is, from almost the bottom. Measured from the start of December, bitcoin is still cheaper.
 
-**What this means for readers in Czechia.** For Czech tax, the daily price matters less than how long you hold a coin and how much you sell for in a year. The tax exemption applies if you hold for longer than three years, or if your total sales proceeds for the year do not exceed 100,000 CZK. The details are in [our guide to crypto tax](/articles/crypto-tax-czech-republic-2026/). Selling in a panic can eat up both the tax relief and the profit.
+**What this means for readers in Czechia.** For Czech tax, the daily price matters less than how long you hold a coin and how much you sell for in a year. The tax exemption applies if you hold for longer than three years, or if your total sales proceeds for the year do not exceed 100,000 CZK. The details are in [our guide to crypto tax](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/). Selling in a panic can eat up both the tax relief and the profit.
 
 ## Story 2. Money and decisions: inflation at 2.4% and the ČNB on Thursday
 
@@ -333,7 +331,7 @@ The main reason is petrol and diesel. Fuel prices fell 8.5% over the month, alth
 
 ### Thursday 17 December: the last meeting of the year
 
-On 5 November the ČNB board voted 4 to 3 to raise the key rate by 0.25 pp to 4% ([ČNB](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1793865600000/?tab=statement)). The next monetary policy meeting is on Thursday 17 December, and the decision will be announced at 14:30 ([ČNB](https://www.cnb.cz/cs/cnb-news/kalendar/Jednani-bankovni-rady-menovepoliticke-jednani-00015)). The European Central Bank will announce its decision the 
+Full article: https://cryptoczechia.com/articles/week-in-czechia-12-december-2026-bitcoin-inflation-mortgages/
 
 ---
 
@@ -350,7 +348,7 @@ In our 3 December 2026 register snapshot of **202 active providers** serving the
 
 Partners Banka's MiCA authorization covers **service code `g`**: reception and transmission of orders for crypto-assets on behalf of clients inside Czechia. Announced on 5 August 2026 and switched live inside the bank's mobile app on **10 August 2026**, the product has a **CZK 500** minimum per order. Execution and underlying asset custody are handled by a MiCA-licensed Czech partner rather than a bank-operated self-custody wallet.
 
-Separately, the Czech National Bank (ČNB) is running a **DLT bond tokenization pilot** and a [USD 1 million test digital-asset portfolio](/articles/cnb-bitcoin-test-portfolio-one-year/) for research. For individual Czech residents, [buying Bitcoin through a bank app](article:nakup) is only one of three channels, each with different custody, compliance and tax trade-offs.
+Separately, the Czech National Bank (ČNB) is running a **DLT bond tokenization pilot** and a [USD 1 million test digital-asset portfolio](https://cryptoczechia.com/articles/cnb-bitcoin-test-portfolio-one-year/) for research. For individual Czech residents, [buying Bitcoin through a bank app](https://cryptoczechia.com/articles/how-to-buy-bitcoin-safely-in-prague/) is only one of three channels, each with different custody, compliance and tax trade-offs.
 
 ## ⚖️ Comparing the Three Main Channels in Czechia (2026)
 
@@ -365,21 +363,21 @@ Separately, the Czech National Bank (ČNB) is running a **DLT bond tokenization 
 
 ### 1. In-App Bank Access (Partners Banka)
 
-The main advantage of buying inside your bank is convenience. Because CZK funding never leaves your primary banking relationship, clients avoid the outgoing transfer scrutiny explored in our analysis of [Czech banks and crypto SEPA transfers](/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/). The trade-off is reliance on partner-managed custody rather than holding private keys yourself on a [hardware wallet](/articles/hardware-wallet-guide/).
+The main advantage of buying inside your bank is convenience. Because CZK funding never leaves your primary banking relationship, clients avoid the outgoing transfer scrutiny explored in our analysis of [Czech banks and crypto SEPA transfers](https://cryptoczechia.com/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/). The trade-off is reliance on partner-managed custody rather than holding private keys yourself on a [hardware wallet](https://cryptoczechia.com/articles/hardware-wallet-guide/).
 
 ### 2. Physical Bitcoin ETPs Listed on Xetra
 
-European physically backed Bitcoin ETPs are legally MiFID II securities, not crypto-assets. The main examples are **CoinShares Physical BTC** (`0.15%` annual TER; `1.97%` 5-year TCO in our [CryptoCzechia Research CC-RES-2026-01](/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/) benchmark), **21Shares Bitcoin Core** (`0.10%` promotional TER through 30 June 2027, reverting to `0.21%`; `2.21%` TCO), and **Fidelity Physical BTC** (`0.25%` TER; `2.46%` TCO).
+European physically backed Bitcoin ETPs are legally MiFID II securities, not crypto-assets. The main examples are **CoinShares Physical BTC** (`0.15%` annual TER; `1.97%` 5-year TCO in our [CryptoCzechia Research CC-RES-2026-01](https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/) benchmark), **21Shares Bitcoin Core** (`0.10%` promotional TER through 30 June 2027, reverting to `0.21%`; `2.21%` TCO), and **Fidelity Physical BTC** (`0.25%` TER; `2.46%` TCO).
 
-The tax difference comes from **Act No. 360/2025 Coll.** (effective **1 January 2026**), which abolished the CZK 40 million annual time-test exemption ceiling for securities and company shares while **leaving the CZK 40 million cap in place for direct crypto-assets**. If you sell more than CZK 40 million a year after holding for over three years, ETPs stay tax-free above the cap. For smaller portfolios, our [self-custody vs. spot ETPs 5-year cost analysis](/articles/bitcoin-self-custody-vs-spot-etf-etp-5-year-cost-tax-czechia-2026/) works out the fee break-even points. To see when your own three years run out, use the [time test calculator](/crypto-time-test-calculator/).
+The tax difference comes from **Act No. 360/2025 Coll.** (effective **1 January 2026**), which abolished the CZK 40 million annual time-test exemption ceiling for securities and company shares while **leaving the CZK 40 million cap in place for direct crypto-assets**. If you sell more than CZK 40 million a year after holding for over three years, ETPs stay tax-free above the cap. For smaller portfolios, our [self-custody vs. spot ETPs 5-year cost analysis](https://cryptoczechia.com/articles/bitcoin-self-custody-vs-spot-etf-etp-5-year-cost-tax-czechia-2026/) works out the fee break-even points. To see when your own three years run out, use the [time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/).
 
 ### 3. Licensed Domestic & EU Exchanges
 
-Exchanges listed in our [MiCA licensed providers register](/licensed-crypto-providers/) (such as CZK-native Coinmate or EU-passported Coinbase Advanced EU and Kraken Pro) remain the only route to full self-custody, an order book and a wider choice of coins. The trade-off is managing your own CZK/SEPA source-of-funds archive and complying with EU Travel Rule wallet-ownership checks on transfers exceeding EUR 1,000.
+Exchanges listed in our [MiCA licensed providers register](https://cryptoczechia.com/licensed-crypto-providers/) (such as CZK-native Coinmate or EU-passported Coinbase Advanced EU and Kraken Pro) remain the only route to full self-custody, an order book and a wider choice of coins. The trade-off is managing your own CZK/SEPA source-of-funds archive and complying with EU Travel Rule wallet-ownership checks on transfers exceeding EUR 1,000.
 
 *This material is for informational purposes only and does not constitute investment, tax, or legal advice.*
 
-**Related:** [how to get a crypto licence (CASP) in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+**Related:** [how to get a crypto licence (CASP) in the Czech Republic](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/).
 
 ## Sources
 
@@ -396,7 +394,7 @@ Exchanges listed in our [MiCA licensed providers register](/licensed-crypto-prov
 ## Buying Your First 5,000 CZK of Bitcoin in Czechia (2026): Step-by-Step Beginner Walkthrough
 URL: https://cryptoczechia.com/articles/first-5000-czk-bitcoin-czechia-beginner-guide-2026/ | Category: trhy | Updated: 2026-12-11
 
-For most newcomers, the hardest part of a [first cryptocurrency purchase](article:nakup) is the fear of pressing the wrong button or losing several percent to hidden spreads, not the blockchain itself. This walkthrough covers a calm, practical scenario for buying your first **5,000 CZK** (~EUR 200) of Bitcoin in Czechia in 2026.
+For most newcomers, the hardest part of a [first cryptocurrency purchase](https://cryptoczechia.com/articles/how-to-buy-bitcoin-safely-in-prague/) is the fear of pressing the wrong button or losing several percent to hidden spreads, not the blockchain itself. This walkthrough covers a calm, practical scenario for buying your first **5,000 CZK** (~EUR 200) of Bitcoin in Czechia in 2026.
 
 > **Key points:** On CZK 5,000, a licensed CZK exchange costs roughly CZK 20–43, while a Prague bitcoin ATM can take around CZK 350. Check the provider in the MiCA register, send a small test transfer before moving everything to your own wallet, and log the date, price and fee for taxes.
 
@@ -413,7 +411,7 @@ Five thousand Czech crowns is large enough that exchange minimums, bank rails, a
 | **EU-Passported SEPA Exchange (EUR)** | Exchange fee + bank FX (~0.5%–2%) | ~1 business day | Best if you already hold EUR; converting CZK→EUR via a regular bank adds FX cost. |
 | **Prague Bitcoin ATM** | ~7% spread or higher | Instant | **Expensive:** roughly CZK 350 vanishes immediately in markup on CZK 5,000. |
 
-Platform-by-platform fees are in our [Czech crypto exchange fee comparison 2026](/articles/czech-crypto-exchange-fees-comparison-2026/).
+Platform-by-platform fees are in our [Czech crypto exchange fee comparison 2026](https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/).
 
 ## Pre-Purchase Checklist
 
@@ -425,15 +423,15 @@ Platform-by-platform fees are in our [Czech crypto exchange fee comparison 2026]
 
 ### Step 1. Check the Live Bitcoin Rate in CZK
 
-Visit our [live Bitcoin price in CZK](/bitcoin-price/) page so you know roughly how much BTC CZK 5,000 buys at current spot prices (at ~CZK 1,060,000 per BTC, that equals roughly `0.0047 BTC`). The [satoshi converter](/satoshi-converter/) shows the same amount in sats.
+Visit our [live Bitcoin price in CZK](https://cryptoczechia.com/bitcoin-price/) page so you know roughly how much BTC CZK 5,000 buys at current spot prices (at ~CZK 1,060,000 per BTC, that equals roughly `0.0047 BTC`). The [satoshi converter](https://cryptoczechia.com/satoshi-converter/) shows the same amount in sats.
 
 ### Step 2. Verify Licensing in the MiCA Register
 
-Search for your chosen platform inside our [MiCA licensed crypto providers register](/licensed-crypto-providers/). Step by step: [how to check a crypto licence](article:licence). Following the end of Czechia's MiCA transition period, only authorized CASPs may legally serve Czech residents.
+Search for your chosen platform inside our [MiCA licensed crypto providers register](https://cryptoczechia.com/licensed-crypto-providers/). Step by step: [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/). Following the end of Czechia's MiCA transition period, only authorized CASPs may legally serve Czech residents.
 
 ### Step 3. Check Core Terms in Plain English
 
-If terms like spread, limit order or TXID are unfamiliar, skim our [crypto glossary](/glossary/) for two minutes before placing a trade.
+If terms like spread, limit order or TXID are unfamiliar, skim our [crypto glossary](https://cryptoczechia.com/glossary/) for two minutes before placing a trade.
 
 ### Step 4. Deposit CZK and Place Your Order
 
@@ -442,7 +440,7 @@ If terms like spread, limit order or TXID are unfamiliar, skim our [crypto gloss
 
 ### Step 5. Run a Small Test Transfer Before Full Self-Custody
 
-At CZK 5,000, leaving funds temporarily on a major MiCA-licensed exchange secured with a passkey while you set up a hardware wallet (Trezor or Ledger) is reasonable. Once your wallet is ready, **never move the full balance on the first transaction**: send a small test transfer (~CZK 250–500 worth of BTC) first, verify confirmation on-chain, and only then transfer the rest. Our [crypto wallet guide](/articles/hardware-wallet-guide/) compares custodial and hardware storage.
+At CZK 5,000, leaving funds temporarily on a major MiCA-licensed exchange secured with a passkey while you set up a hardware wallet (Trezor or Ledger) is reasonable. Once your wallet is ready, **never move the full balance on the first transaction**: send a small test transfer (~CZK 250–500 worth of BTC) first, verify confirmation on-chain, and only then transfer the rest. Our [crypto wallet guide](https://cryptoczechia.com/articles/hardware-wallet-guide/) compares custodial and hardware storage.
 
 ## 🧾 Day-One Recordkeeping for Czech Taxes & DAC8
 
@@ -454,7 +452,7 @@ Immediately after buying, save four items:
 3. **Platform fee** paid in CZK or BTC.
 4. **Order ID / TXID** plus a PDF confirmation export.
 
-Model how future sales affect your liability with our [Czech crypto tax calculator](/crypto-tax-calculator/), and check when the three years are up with the [time test calculator](/crypto-time-test-calculator/).
+Model how future sales affect your liability with our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/), and check when the three years are up with the [time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/).
 
 This walkthrough is for information only and is not investment, legal or tax advice.
 
@@ -473,19 +471,19 @@ By 2026, Czechia's crypto market operates under a clear statutory framework: the
 
 > **Key points:** Use only CASP-licensed providers and keep your seed phrase offline. Send a small test transfer first and avoid leverage in your first months. Withdraw to a bank account in your own name and log every purchase for tax.
 
-Here are ten common traps and the straightforward rule to avoid each one. For a step-by-step route from zero, see our [Start Here roadmap](/start-here/).
+Here are ten common traps and the straightforward rule to avoid each one. For a step-by-step route from zero, see our [Start Here roadmap](https://cryptoczechia.com/start-here/).
 
 ## 1. Using Platforms Without MiCA CASP Authorization or Grey P2P
 
 The costliest starting mistake is assuming every website or Telegram desk operates on equal footing. Following the end of Czechia's transition period, only **CASP-authorized** providers, licensed directly by the Czech National Bank (ČNB) or passported across the EU via ESMA, may legally serve Czech residents. Unlicensed offshore apps and anonymous P2P cash trades leave you with zero legal recourse.
 
-**Better approach:** check the legal entity in our open [licensed crypto providers register](/licensed-crypto-providers/) before creating an account. Step by step: [how to check a crypto licence](article:licence).
+**Better approach:** check the legal entity in our open [licensed crypto providers register](https://cryptoczechia.com/licensed-crypto-providers/) before creating an account. Step by step: [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 
 ## 2. Storing Your Seed Phrase in Screenshots, Cloud Backups, or Telegram
 
-Your 12- or 24-word [recovery seed phrase](article:seed-fraze) *is* direct control of your wallet without logins or bank reversals. Saving a screenshot to iCloud, Google Photos, Google Drive, or Telegram Saved Messages turns one breached email or phone backup into total loss of funds.
+Your 12- or 24-word [recovery seed phrase](https://cryptoczechia.com/articles/seed-phrase-12-words-how-it-works/) *is* direct control of your wallet without logins or bank reversals. Saving a screenshot to iCloud, Google Photos, Google Drive, or Telegram Saved Messages turns one breached email or phone backup into total loss of funds.
 
-**Better approach:** write the seed phrase offline on paper or stamped metal and store it securely. See our [hardware wallet guide](/articles/hardware-wallet-guide/) for setup practices.
+**Better approach:** write the seed phrase offline on paper or stamped metal and store it securely. See our [hardware wallet guide](https://cryptoczechia.com/articles/hardware-wallet-guide/) for setup practices.
 
 ## 3. Selecting the Wrong Transfer Network and Skipping Test Transfers
 
@@ -497,50 +495,44 @@ Identically named tokens such as USDT or USDC exist across multiple incompatible
 
 Prague Bitcoin ATMs look effortless compared with opening an exchange account, but their convenience typically costs around **7%–10%** in spread and fees. Meanwhile, under the EU Transfer of Funds Regulation (TFR) and Czech AML law, transfers above **EUR 1,000** still require strict identity verification.
 
-**Better approach:** reserve crypto ATMs for occasional small cash needs and use a licensed CZK or SEPA EUR exchange for regular purchases. How the machines in Prague work, with fees and limits, is in our [Bitcoin ATM guide](/articles/bitcoin-atm-prague/).
+**Better approach:** reserve crypto ATMs for occasional small cash needs and use a licensed CZK or SEPA EUR exchange for regular purchases. How the machines in Prague work, with fees and limits, is in our [Bitcoin ATM guide](https://cryptoczechia.com/articles/bitcoin-atm-prague/).
 
 ## 5. Trusting App Store Clones and Copying Addresses from History
 
 Fraudsters repeatedly slip fake clone apps into official mobile stores under near-identical names. Another frequent attack is *address poisoning*, where scammers send dust transactions from lookalike addresses sharing your first and last characters so you accidentally copy the wrong address out of your recent history.
 
-**Better approach:** verify the official developer behind every finance app and double-check the full destination string. Read our Polymtrade App Store scam breakdown and the wider guide to [crypto scams in the Czech Republic](/articles/crypto-scams-czech-republic/).
+**Better approach:** verify the official developer behind every finance app and double-check the full destination string. Read our Polymtrade App Store scam breakdown and the wider guide to [crypto scams in the Czech Republic](https://cryptoczechia.com/articles/crypto-scams-czech-republic/).
 
 ## 6. Withdrawing to a Czech Bank from Third Parties Without Records
 
 Czech banks actively screen incoming crypto proceeds under Czech AML Act No. 253/2008 Coll. The fastest way to trigger a compliance freeze is receiving P2P bank transfers from unknown individuals instead of direct payouts from your own verified exchange account.
 
-**Better approach:** transfer fiat strictly between a bank account in your own name and your verified CASP exchange, and archive trade confirmations. See [Czech banks and crypto exchange transfers](/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/).
+**Better approach:** transfer fiat strictly between a bank account in your own name and your verified CASP exchange, and archive trade confirmations. See [Czech banks and crypto exchange transfers](https://cryptoczechia.com/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/).
 
 ## 7. Misreading Czech Tax Exemptions: 3-Year Test, 100k Limit, EMTs, and DAC8
 
 Czech personal income tax law provides two separate exemptions for crypto-asset disposals by individuals: holding the asset for **more than 3 years** (within the annual CZK 40 million aggregate exemption cap) **or** keeping total **annual gross sales proceeds** at or below **CZK 100,000**. **E-money tokens (EMTs)** such as USDC or EURC are left out of the CZK 100,000 limit, while the 3-year test still applies to them. EU Directive **DAC8** introduces systematic exchange tax reporting from 2026.
 
-**Better approach:** log every purchase date and CZK cost basis from day one and model scenarios using our [Czech crypto tax calculator](/crypto-tax-calculator/).
+**Better approach:** log every purchase date and CZK cost basis from day one and model scenarios using our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/).
 
 ## 8. Holding USDT Uncritically Post-MiCA
 
 MiCA imposed strict reserve, issuer authorization, and e-money token (EMT) requirements across EU venues. Because major stablecoins occupy different regulatory positions in Europe (EU-authorized USDC versus unauthorized USDT facing exchange restrictions), treating all stablecoins identically is risky.
 
-**Better approach:** review issuer status and exchange support in [stablecoins after MiCA](/articles/stablecoins-after-mica-usdt-usdc-eurc/).
+**Better approach:** review issuer status and exchange support in [stablecoins after MiCA](https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/).
 
 ## 9. Using Leverage or Paid "Signal Groups" in Month One
 
-Beginners opening leveraged perpetuals or paying for private Telegram "trading signals" almost always subsidize someone else's risk. One routine crypto volatility swing liquidates leveraged positions before manual stops execute; November 2026 showed how fast it happens, see [leverage and liquidations: lessons of November](/articles/leverage-liquidations-november-lessons/).
+Beginners opening leveraged perpetuals or paying for private Telegram "trading signals" almost always subsidize someone else's risk. One routine crypto volatility swing liquidates leveraged positions before manual stops execute; November 2026 showed how fast it happens, see [leverage and liquidations: lessons of November](https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/).
 
-**Better approach:** stick strictly to unleveraged spot purchases with capital you will not need for daily living expenses.
-
-## 10. Buying Emotionally Without Checking Live CZK Rates
-
-Global headlines quote Bitcoin in USD, but household expenses and Czech tax filings are denominated in CZK. Unnoticed USD/CZK moves plus wide broker spreads quietly add several percentage points to an impulsive purchase.
-
-**Better appro
+Full article: https://cryptoczechia.com/articles/first-steps-crypto-czechia-10-beginner-mistakes-2026/
 
 ---
 
 ## Complete Practical Handbook to Crypto, Banks, and Taxes in Czechia (2026–2027)
 URL: https://cryptoczechia.com/articles/complete-practical-handbook-crypto-banks-taxes-czechia-2026-2027/ | Category: trhy | Updated: 2026-12-11
 
-If you live in Czechia and hold Bitcoin, [Ethereum](/ethereum-price/), or stablecoins, or are preparing your first purchase, most guides online miss the local rules that actually matter here: **Czech koruna (CZK) rails**, **Czech National Bank (ČNB) supervision**, full **MiCA** enforcement, **DAC8** tax reporting, local **bank AML compliance**, and Prague-targeted fraud schemes.
+If you live in Czechia and hold Bitcoin, [Ethereum](https://cryptoczechia.com/ethereum-price/), or stablecoins, or are preparing your first purchase, most guides online miss the local rules that actually matter here: **Czech koruna (CZK) rails**, **Czech National Bank (ČNB) supervision**, full **MiCA** enforcement, **DAC8** tax reporting, local **bank AML compliance**, and Prague-targeted fraud schemes.
 
 > **Key points:** Use only CASP-licensed providers authorised by the ČNB or passported from another EU country. Crypto held for more than 3 years, or annual sales up to CZK 100,000, can be tax-free. Withdraw to your bank via SEPA/CZK in your own name and keep records for AML checks.
 
@@ -550,13 +542,13 @@ This **CryptoCzechia** handbook puts these seven topics into one reference for 2
 
 ## Chapter 1. Legal Framework After 1 July 2026
 
-Following the end of the EU **MiCA** transition window on 1 July 2026, only **CASP-authorized** entities (licensed by ČNB or EU-passported via ESMA) may legally offer crypto services in Czechia. Owning, buying, and selling crypto remains fully legal. Always verify your venue first in our [licensed crypto providers register](/licensed-crypto-providers/). Step by step: [how to check a crypto licence](article:licence).
+Following the end of the EU **MiCA** transition window on 1 July 2026, only **CASP-authorized** entities (licensed by ČNB or EU-passported via ESMA) may legally offer crypto services in Czechia. Owning, buying, and selling crypto remains fully legal. Always verify your venue first in our [licensed crypto providers register](https://cryptoczechia.com/licensed-crypto-providers/). Step by step: [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 
 ---
 
 ## Chapter 2. Real Cost of Buying Bitcoin in Czechia (CZK Breakdown)
 
-For a **CZK 50,000** purchase compared against live spot prices on our [Bitcoin price in CZK](/bitcoin-price/) page, effective all-in costs vary by **over 10x**:
+For a **CZK 50,000** purchase compared against live spot prices on our [Bitcoin price in CZK](https://cryptoczechia.com/bitcoin-price/) page, effective all-in costs vary by **over 10x**:
 
 | Purchase Rail (CZK 50,000) | Explicit Fee | Hidden Spread / FX Markup | Total Real Cost (CZK) | Verdict |
 |---|---:|---:|---:|---|
@@ -565,13 +557,13 @@ For a **CZK 50,000** purchase compared against live spot prices on our [Bitcoin 
 | **Bank Card Purchase in App** | 2.0%–3.5% | 1.5%–2.5% | **~1,750–3,000 CZK** | Expensive |
 | **Bitcoin ATM (Cash)** | 4.0%–7.0% | 1.5%–3.0% | **~3,000–5,000 CZK** | Highest markup |
 
-See the full provider table in our [Czech crypto exchange fee comparison](/articles/czech-crypto-exchange-fees-comparison-2026/).
+See the full provider table in our [Czech crypto exchange fee comparison](https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/).
 
 ---
 
 ## Chapter 3. Stablecoins After MiCA: USDT, USDC, and EURC
 
-MiCA distinguishes regulated Electronic Money Tokens (**EMTs**, such as **USDC** and **EURC**) from non-authorized stablecoins. For smooth SEPA settlements on EU-licensed exchanges, **USDC** and **EURC** are the most predictable choices. Keep in mind that EMTs are excluded from Czechia's CZK 100,000 value exemption. The full picture is in [Stablecoins in the EU after MiCA](/articles/stablecoins-after-mica-usdt-usdc-eurc/).
+MiCA distinguishes regulated Electronic Money Tokens (**EMTs**, such as **USDC** and **EURC**) from non-authorized stablecoins. For smooth SEPA settlements on EU-licensed exchanges, **USDC** and **EURC** are the most predictable choices. Keep in mind that EMTs are excluded from Czechia's CZK 100,000 value exemption. The full picture is in [Stablecoins in the EU after MiCA](https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/).
 
 ---
 
@@ -579,48 +571,41 @@ MiCA distinguishes regulated Electronic Money Tokens (**EMTs**, such as **USDC**
 
 Under Czech AML Act No. 253/2008 Coll., four patterns trigger the vast majority of account reviews: **P2P transfers from strangers**, **mismatched account holder names**, **structuring large payouts into multiple small wires**, and **missing source-of-funds records**.
 
-Keep a four-document compliance folder ready (original fiat income proof, initial exchange deposit, full CSV trade history, KYC ownership proof) and withdraw strictly via direct SEPA/CZK from licensed venues. Full breakdown: [Czech Banks and Crypto Exchange Transfers (2026–2027)](/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/).
+Keep a four-document compliance folder ready (original fiat income proof, initial exchange deposit, full CSV trade history, KYC ownership proof) and withdraw strictly via direct SEPA/CZK from licensed venues. Full breakdown: [Czech Banks and Crypto Exchange Transfers (2026–2027)](https://cryptoczechia.com/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/).
 
 ---
 
 ## Chapter 5. Self-Custody, Travel Rule, and Local Scam Defense
 
-- Store long-term holdings on a **hardware wallet** with the seed phrase backed up strictly offline (paper or metal); see our [crypto wallet guide](/articles/hardware-wallet-guide/).
+- Store long-term holdings on a **hardware wallet** with the seed phrase backed up strictly offline (paper or metal); see our [crypto wallet guide](https://cryptoczechia.com/articles/hardware-wallet-guide/).
 - Replace SMS 2FA on exchanges with **FIDO2 hardware keys or passkeys**.
-- Watch for active local scams: spoofed store apps (fake Polymtrade in the App Store), BankID/eDoklady phishing waves following state portal outages ([MV ČR & Tax Office cyberattack](/articles/czech-interior-ministry-tax-office-cyberattack-crypto-security-lessons/)), and address poisoning. More schemes are in our guide to [crypto scams in the Czech Republic](/articles/crypto-scams-czech-republic/).
+- Watch for active local scams: spoofed store apps (fake Polymtrade in the App Store), BankID/eDoklady phishing waves following state portal outages ([MV ČR & Tax Office cyberattack](https://cryptoczechia.com/articles/czech-interior-ministry-tax-office-cyberattack-crypto-security-lessons/)), and address poisoning. More schemes are in our guide to [crypto scams in the Czech Republic](https://cryptoczechia.com/articles/crypto-scams-czech-republic/).
 
 ---
 
 ## Chapter 6. Czech Crypto Taxes (2026–2027) and DAC8
 
 Czechia offers two **0% income tax exemptions** for individuals:
-1. **3-Year Time Test:** assets held longer than 3 years before sale (up to **CZK 40 million** a year; since 2026 this cap applies to crypto only, not to securities). The [3-year time test calculator](/crypto-time-test-calculator/) shows when each purchase qualifies.
+1. **3-Year Time Test:** assets held longer than 3 years before sale (up to **CZK 40 million** a year; since 2026 this cap applies to crypto only, not to securities). The [3-year time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/) shows when each purchase qualifies.
 2. **CZK 100,000 Value Test:** gross annual crypto sale proceeds up to **CZK 100,000** (EMTs excluded).
 
-Taxable gains outside these exemptions are taxed at **15%** (or **23%** above the top bracket). Check your exact numbers in our [Czech crypto tax calculator](/crypto-tax-calculator/) and prepare for automatic exchange reporting under [DAC8](/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/).
+Taxable gains outside these exemptions are taxed at **15%** (or **23%** above the top bracket). Check your exact numbers in our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/) and prepare for automatic exchange reporting under [DAC8](https://cryptoczechia.com/articles/dac8-czechia-two-months/).
 
 ---
 
 ## Chapter 7. Year-End Operational Checklist
 
-- [ ] Verified every exchange in the [MiCA register](/licensed-crypto-providers/).
+- [ ] Verified every exchange in the [MiCA register](https://cryptoczechia.com/licensed-crypto-providers/).
 - [ ] Eliminated anonymous P2P transfers; using direct SEPA/CZK in your own name only.
 - [ ] Long-term funds on a hardware wallet with offline seed backup + FIDO2 on exchanges.
 - [ ] Exported full 2026 CSV logs into an encrypted local archive before 31 December.
-- [ ] Verified 3-year and CZK 100,000 thresholds in the [tax calculator](/crypto-tax-calculator/).
+- [ ] Verified 3-year and CZK 100,000 thresholds in the [tax calculator](https://cryptoczechia.com/crypto-tax-calculator/).
 
 *This handbook is for informational purposes only and does not constitute legal, tax, or investment advice.*
 
 ## Sources
 
-- Czech National Bank (ČNB): https://www.cnb.cz/
-- Financial Administration of the Czech Republic: https://financnisprava.gov.cz/
-- Ministry of Finance of the Czech Republic: https://www.mfcr.cz/
-- Financial Analytical Office (FAÚ): https://fau.gov.cz/
-- CryptoCzechia Research Lab Study (CC-RES-2026-01): https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/
-- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
-- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+Full article: https://cryptoczechia.com/articles/complete-practical-handbook-crypto-banks-taxes-czechia-2026-2027/
 
 ---
 
@@ -645,7 +630,7 @@ On 19 December 2026 at around 5 pm Prague time, we checked 12 listings on the Bi
 - **Hradec Králové.** [Aupark](https://bitcoinmat.org/en/bitcoinmat/hradec-kralove-aupark-3.-patro-pri-vstupu-do-oc-vedle-wc) — Gočárova tř. 1754.
 - **Pardubice.** [OC Palác](https://bitcoinmat.org/en/bitcoinmat/pardubice-palac-atrium-1.-patro-vedle-fotolab-a-o2) — Masarykovo náměstí 2799.
 
-In Prague, see our [ATM guide](article:atm) and [guide to buying bitcoin](article:nakup). For other locations, try the [Bit.plus map](https://bit.plus/cz/bitcoinmaty/), which covers a different network. Look for a two-way machine marked *obousměrný bitcoinmat*.
+In Prague, see our [ATM guide](https://cryptoczechia.com/articles/bitcoin-atm-prague/) and [guide to buying bitcoin](https://cryptoczechia.com/articles/how-to-buy-bitcoin-safely-in-prague/). For other locations, try the [Bit.plus map](https://bit.plus/cz/bitcoinmaty/), which covers a different network. Look for a two-way machine marked *obousměrný bitcoinmat*.
 
 ## What to ask before you go
 
@@ -657,7 +642,7 @@ That means “How many crowns will I receive after all fees? Does the machine ha
 
 At OC Letmo, the displayed sell rate of CZK 1,018,836.95 per BTC worked out to **CZK 10,188.37** for 0.01 BTC. At the main station, CZK 1,018,697.00 per BTC gave **CZK 10,186.97**. The difference was **CZK 1.40** before any extra fees or rounding to available banknotes. We opened the listings one after the other, so the market could have moved between observations.
 
-Compare quotes for the same amount at the same time. Ask how long the rate holds, who pays the network fee and how many confirmations the machine requires. When buying, compare the BTC that will actually reach your wallet for the same amount in crowns. Check the [BTC price in CZK](/bitcoin-price/) and our [exchange fee comparison](/articles/czech-crypto-exchange-fees-comparison-2026/).
+Compare quotes for the same amount at the same time. Ask how long the rate holds, who pays the network fee and how many confirmations the machine requires. When buying, compare the BTC that will actually reach your wallet for the same amount in crowns. Check the [BTC price in CZK](https://cryptoczechia.com/bitcoin-price/) and our [exchange fee comparison](https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/).
 
 ### Ostrava. Which ATM offered the better deal?
 
@@ -668,27 +653,21 @@ Buying 0.01 BTC at Futurum would have cost about **CZK 483 less** at the quoted 
 | Futurum | 12,021.85 | 10,126.57 |
 | Shopland | 12,504.88 | 10,185.37 |
 
-We checked the two listings in sequence around 5 pm Prague time on 19 December 2026. The estimates exclude extra fees and rounding to available banknotes. [Download the rates and calculations for all 12 locations (CSV)](/assets/data/czech-bitcoin-atms-2026-12-19.csv).
+We checked the two listings in sequence around 5 pm Prague time on 19 December 2026. The estimates exclude extra fees and rounding to available banknotes. [Download the rates and calculations for all 12 locations (CSV)](https://cryptoczechia.com/assets/data/czech-bitcoin-atms-2026-12-19.csv).
 
 **Is the detour worth it?** Suppose the extra trip costs CZK 60. In Ostrava that would wipe out the CZK 58.80 difference when selling 0.01 BTC. When buying, the saving after travel would be CZK 423.03. In Prague, buying at NC Eden cost CZK 53.79 less in our sample, while selling at Galerie Myšák would have paid CZK 43.34 more. In Brno the purchase prices differed by just CZK 0.34.
 
-[Compare all three cities (JSON)](/assets/data/bitcoin-atm-city-pairs-2026-12-19.json). We rounded each amount to two decimal places before subtracting. The travel cost is hypothetical.
+[Compare all three cities (JSON)](https://cryptoczechia.com/assets/data/bitcoin-atm-city-pairs-2026-12-19.json). We rounded each amount to two decimal places before subtracting. The travel cost is hypothetical.
 
 ## How to check the provider and keep records
 
-- Find the legal entity in the terms and [check its MiCA authorisation](article:licence). Match the name, domain and permitted services. Ask what identification you will need.
-- Use your own account for [bank transfers](/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/). A service may [ask for proof of wallet ownership](/articles/eu-travel-rule-self-hosted-wallets-czechia-2026/). Never share a recovery phrase.
-- Check the network and the full destination address before confirming. Avoid QR codes sent by strangers. Keep the receipt, transaction ID, date, fees and CZK amount for your [tax records](/crypto-tax-calculator/).
+- Find the legal entity in the terms and [check its MiCA authorisation](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/). Match the name, domain and permitted services. Ask what identification you will need.
+- Use your own account for [bank transfers](https://cryptoczechia.com/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/). A service may [ask for proof of wallet ownership](https://cryptoczechia.com/articles/eu-travel-rule-self-hosted-wallets-czechia-2026/). Never share a recovery phrase.
+- Check the network and the full destination address before confirming. Avoid QR codes sent by strangers. Keep the receipt, transaction ID, date, fees and CZK amount for your [tax records](https://cryptoczechia.com/crypto-tax-calculator/).
 
 ## How we checked these locations
 
-We selected 12 locations from one network’s [Bitcoinmat directory](https://bitcoinmat.org/en/bitcoinmat). Our [data file (JSON)](/assets/data/czech-bitcoin-atms-2026-12-19.json) includes addresses, buy and sell rates and the CZK cash field. We did not visit the sites, test the machines or carry out transactions.
-
-## Frequently asked questions
-
-### Where can I sell bitcoin for cash in Czechia?
-
-Look for a two-way ATM with a Prodej button. Our sample of the Bitcoinmat network has 12 addresses in Prague, Brno, Ostrava, Pl
+Full article: https://cryptoczechia.com/articles/how-to-buy-and-sell-crypto-safely-in-czechia-2026-mica-guide/
 
 ---
 
@@ -722,11 +701,11 @@ At first glance, a government portal outage looks unrelated to Bitcoin or stable
 
 Thursday evening illustrated the classic risk of centralized dependencies: disconnecting one gateway at the Interior Ministry immediately took down downstream citizen services, including digital ID verification.
 
-The same structural lesson applies to digital assets. Keeping funds, trade histories, 2FA recovery codes, and identity documents on one centralized exchange or single cloud drive means one breach or lock-out compromises everything at once. Resilient setups separate layers: self-custody hardware wallets for long-term holdings, and strictly vetted venues for active balances. Our [hardware wallet guide](/articles/hardware-wallet-guide/) explains the options.
+The same structural lesson applies to digital assets. Keeping funds, trade histories, 2FA recovery codes, and identity documents on one centralized exchange or single cloud drive means one breach or lock-out compromises everything at once. Resilient setups separate layers: self-custody hardware wallets for long-term holdings, and strictly vetted venues for active balances. Our [hardware wallet guide](https://cryptoczechia.com/articles/hardware-wallet-guide/) explains the options.
 
 ### 2. The Second Wave: Phishing Disguised as "Account Recovery"
 
-In Czechia, the sharpest risk to individuals usually arrives 48 to 72 hours after a widely reported outage. Scammers exploit the news cycle with fake SMS messages and emails impersonating **Portál občana**, **eDoklady**, **Finanční správa**, or local banks, urging recipients to "re-verify identity via BankID." Our guide to [scam SMS in Czechia](/articles/scam-sms-czechia-how-to-spot/) shows how to spot them.
+In Czechia, the sharpest risk to individuals usually arrives 48 to 72 hours after a widely reported outage. Scammers exploit the news cycle with fake SMS messages and emails impersonating **Portál občana**, **eDoklady**, **Finanční správa**, or local banks, urging recipients to "re-verify identity via BankID." Our guide to [scam SMS in Czechia](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/) shows how to spot them.
 
 Once a victim hands over BankID credentials or passport photos on a spoofed page, attackers can target both traditional banking and crypto exchange KYC/account recovery flows. We recently documented how convincingly modern crypto fraudsters mimic trusted brands in our investigation of the fake Polymtrade app in the App Store.
 
@@ -739,17 +718,14 @@ The attack on Finanční správa comes just weeks before the 2026 tax filing win
 1. **Ignore SMS or email links about "eDoklady restoration" or "Finanční správa verification."** Czech state agencies do not send urgent BankID login links by text. Check outage status only through official MV ČR, DIA, and Finanční správa channels.
 2. **Carry your physical ID card.** While eDoklady depends on central gateways, a physical ID or biometric residence card remains the only guaranteed fallback.
 3. **Isolate your crypto security perimeter.** Use a dedicated email for exchanges, replace SMS 2FA with FIDO2 hardware keys or passkeys, and keep long-term holdings in self-custody.
-4. **Verify crypto provider licensing before depositing.** Only MiCA-authorized firms may legally serve clients in Czechia. Verify operators in our [licensed crypto providers register](/licensed-crypto-providers/) and see [how to check a crypto licence](/articles/how-to-check-crypto-licence-mica/).
-5. **Back up your 2026 crypto trade logs locally.** Export CSV statements into encrypted local storage and review your obligations early with our [Czech crypto tax calculator](/crypto-tax-calculator/).
+4. **Verify crypto provider licensing before depositing.** Only MiCA-authorized firms may legally serve clients in Czechia. Verify operators in our [licensed crypto providers register](https://cryptoczechia.com/licensed-crypto-providers/) and see [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
+5. **Back up your 2026 crypto trade logs locally.** Export CSV statements into encrypted local storage and review your obligations early with our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/).
 
 *This article is for informational purposes only and does not constitute legal, tax, or investment advice.*
 
 ## Sources
 
-- Ministry of the Interior of the Czech Republic (MV ČR): https://mv.gov.cz/
-- National Cyber and Information Security Agency (NÚKIB): https://nukib.gov.cz/
-- Digital and Information Agency (DIA: Portál občana, eDoklady): https://www.dia.gov.cz/
-- Financial Administration of the Czech Repub
+Full article: https://cryptoczechia.com/articles/czech-interior-ministry-tax-office-cyberattack-crypto-security-lessons/
 
 ---
 
@@ -774,7 +750,7 @@ Karel from Prague-Smíchov has kept 0.5 BTC on a hardware wallet since 2021. In 
 
 A Bitcoin ETP is a security. You buy it through a securities account, just like a share, and the broker asks for ID and a suitability questionnaire under MiFID II. The issuer holds the bitcoin through a custodian such as Coinbase Prime or BitGo. You hold a claim on the issuer, not the coins themselves. If the issuer or custodian fails, you become a creditor.
 
-With self-custody you hold the private keys yourself. Nobody can freeze or block your coins, but nobody can recover them either. If you [buy bitcoin directly](article:nakup), the exchange or broker that sells it to you needs a MiCA licence; you can check it in the [register of licensed crypto providers](/licensed-crypto-providers/).
+With self-custody you hold the private keys yourself. Nobody can freeze or block your coins, but nobody can recover them either. If you [buy bitcoin directly](https://cryptoczechia.com/articles/how-to-buy-bitcoin-safely-in-prague/), the exchange or broker that sells it to you needs a MiCA licence; you can check it in the [register of licensed crypto providers](https://cryptoczechia.com/licensed-crypto-providers/).
 
 MiCA does not change national tax law, and the EU deposit guarantee does not help here: it covers bank deposits up to EUR 100,000, not ETPs and not crypto.
 
@@ -796,16 +772,16 @@ The ETP fee grows with the value of the position, while the wallet is a one-off 
 
 Self-custody has one hidden maintenance cost: UTXO consolidation. Every incoming payment creates a separate "coin" (UTXO) in your wallet. If you collect many small ones, spending them all at once in a busy period can cost hundreds of crowns or more in fees. ETP holders never deal with this.
 
-%%facts: 0.15–1.49 %|ETP fee (TER) a year; CZK 4,000–6,000|hardware wallet, once; 3 years|holding test; CZK 40m|cap, crypto only%%
+Key facts: 0.15–1.49 % - ETP fee (TER) a year; CZK 4,000–6,000 - hardware wallet, once; 3 years - holding test; CZK 40m - cap, crypto only
 
 ## 🧾 Tax in Czechia: crypto versus securities
 
-Since 15 February 2025 an individual pays no tax on crypto sales in two cases, as explained in our [crypto tax guide](/articles/crypto-tax-czech-republic-2026/):
+Since 15 February 2025 an individual pays no tax on crypto sales in two cases, as explained in our [crypto tax guide](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/):
 
 - **Value test:** total income from crypto sales stays at or below CZK 100,000 a year (e-money tokens such as USDC or EURC are excluded).
 - **Holding test:** you held the coins for more than three years. Exempt income under this test is capped at CZK 40 million a year.
 
-Taxable gains are taxed as other income at 15%, or 23% on the part of the tax base above the higher-rate threshold. To see when your three years run out, use the [time test calculator](/crypto-time-test-calculator/).
+Taxable gains are taxed as other income at 15%, or 23% on the part of the tax base above the higher-rate threshold. To see when your three years run out, use the [time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/).
 
 A Bitcoin ETP is taxed as a security, not as crypto. Securities have their own three-year time test and their own CZK 100,000 value test, and from 1 January 2026 the CZK 40 million cap no longer applies to them. For most small investors the tax result after three years is therefore the same either way.
 
@@ -817,11 +793,7 @@ An ETP trades only during exchange hours on weekdays (on Xetra, 9:00–17:30). I
 
 ## Five mistakes that cost Czech investors money
 
-1. **Ignoring the currency spread.** Most ETPs are in EUR and most savings are in CZK. Banks often charge 1–2% on conversion, so on CZK 500,000 you can lose CZK 5,000–10,000 before the price even moves. A low-spread multi-currency account helps.
-2. **Forgetting UTXO consolidation.** Many small deposits make one large sale expensive in a busy network.
-3. **Treating an ETP like a bank deposit.** It is not insured by the deposit guarantee. If the issuer goes bankrupt, recovery can take years.
-4. **Mixing up the tax rules.** The CZK 40 million cap applies to crypto, not to securities. Without records of purchase dates and prices you cannot prove the three-year test.
-5. **A weak seed backup.** [A seed phrase on a computer](article:seed-fraze), in a cloud note or on a USB stick is a critical failure. Keep it offline, ideally on metal, in more than one place. Our [hardware wallet guide](/articles/hardware-wallet-guide/) and the explainer on [how a 12-word seed phrase works](/articles/seed-phras
+Full article: https://cryptoczechia.com/articles/bitcoin-self-custody-vs-spot-etf-etp-5-year-cost-tax-czechia-2026/
 
 ---
 
@@ -874,7 +846,7 @@ The critical variable is the **FX spread**. Most traditional Czech banks (Česk�
 
 ### Worked Example: The "OUR" vs. "SHA" Trap
 
-Consider a freelancer in Prag
+Full article: https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/
 
 ---
 
@@ -883,11 +855,11 @@ URL: https://cryptoczechia.com/articles/4-czech-money-numbers-changing-in-2027-c
 
 **Most residents in Czechia only notice new statutory thresholds after the bill has already arrived.** Here are four numbers that take effect or apply across Czechia in 2027, and what each one means for your budget.
 
-%%facts: 24,900 CZK|minimum wage from 1 January 2027; 4,750 CZK|planned annual Lítačka; 40M CZK|crypto time-test cap; 50 CZK/day|late utilities settlement%%
+Key facts: 24,900 CZK - minimum wage from 1 January 2027; 4,750 CZK - planned annual Lítačka; 40M CZK - crypto time-test cap; 50 CZK/day - late utilities settlement
 
 ## 1. Minimum wage rises to 24,900 CZK from 1 January 2027: why does it affect everyone?
 
-Even if you earn above the minimum wage, the jump from 22,400 CZK to **24,900 CZK gross per month** (148.30 CZK/hour) automatically shifts several linked thresholds in Czech law: minimum health insurance payments for people without taxable income (OBZP), part-time contribution floors, and statutory bonus ceilings. Compare it with our full [Cost of living in Prague 2027 live calculator](/articles/cost-of-living-in-prague-2027-live-budget-calculator/).
+Even if you earn above the minimum wage, the jump from 22,400 CZK to **24,900 CZK gross per month** (148.30 CZK/hour) automatically shifts several linked thresholds in Czech law: minimum health insurance payments for people without taxable income (OBZP), part-time contribution floors, and statutory bonus ceilings. Compare it with our full [Cost of living in Prague 2027 live calculator](https://cryptoczechia.com/articles/cost-of-living-in-prague-2027-live-budget-calculator/).
 
 ## 2. Prague annual Lítačka pass: should you renew before the planned 4,750 CZK hike?
 
@@ -895,11 +867,11 @@ After years at 3,650 CZK per year, Prague's municipal coalition has proposed rai
 
 ## 3. Why does the 40 million CZK crypto tax cap still matter in 2027?
 
-While Czech lawmakers lifted the 40 million CZK annual cap on tax-exempt time-tested securities, **the 40 million CZK cap remains in force for cryptocurrencies** alongside the **3-year holding time test** and the **100,000 CZK** annual gross sales exemption. If you plan to claim 0% tax, keep complete acquisition records. Check your holding period with the [3-year time test calculator](/crypto-time-test-calculator/) and see our [Czech crypto tax audit proof checklist 2026](/articles/czech-crypto-tax-audit-proof-checklist-2026/).
+While Czech lawmakers lifted the 40 million CZK annual cap on tax-exempt time-tested securities, **the 40 million CZK cap remains in force for cryptocurrencies** alongside the **3-year holding time test** and the **100,000 CZK** annual gross sales exemption. If you plan to claim 0% tax, keep complete acquisition records. Check your holding period with the [3-year time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/) and see our [Czech crypto tax audit proof checklist 2026](https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/).
 
 ## 4. Rent utilities (vyúčtování): when can you claim 50 CZK per day from your landlord?
 
-Under Czech Act No. 67/2013 Coll., landlords must deliver the annual utility settlement (*vyúčtování*) by **April 30** and refund overpayments within 4 months of delivery (many leases set **July 31**). Missing these statutory deadlines triggers a **50 CZK/day** penalty. Read the exact steps in our [Czech rent utilities settlement 2026 guide](/articles/czech-rent-utilities-settlement-vyuctovani-2026/) and check our [5 hidden money traps in Czechia](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/).
+Under Czech Act No. 67/2013 Coll., landlords must deliver the annual utility settlement (*vyúčtování*) by **April 30** and refund overpayments within 4 months of delivery (many leases set **July 31**). Missing these statutory deadlines triggers a **50 CZK/day** penalty. Read the exact steps in our [Czech rent utilities settlement 2026 guide](https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/) and check our [5 hidden money traps in Czechia](https://cryptoczechia.com/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/).
 
 *Disclaimer: Informational overview of verified Czech statutes and municipal proposals; not legal, tax, or investment advice.*
 
@@ -917,7 +889,7 @@ URL: https://cryptoczechia.com/articles/rent-increase-czech-republic-2026-how-mu
 
 A landlord in Czechia cannot raise the rent with a text message. If the lease says nothing about increases, the law only lets the landlord **propose** a new amount in writing, no sooner than 12 months after the last increase and by no more than 20% over three years. Whether you agree is up to you. The rules are in Section 2249 of the Civil Code (Act No. 89/2012 Coll.).
 
-%%facts: 20%|cap on all increases over three years; 12 months|minimum gap between increases; 2 months|for the tenant to reply in writing; 3rd month|new rent is due from then if you agree%%
+Key facts: 20% - cap on all increases over three years; 12 months - minimum gap between increases; 2 months - for the tenant to reply in writing; 3rd month - new rent is due from then if you agree
 
 > **The short version.** Read your lease first. If it contains a clause on yearly increases, that clause applies and the 20% cap does not. If it has no such clause, the landlord must send a written proposal with the new amount and show that the price is usual for your area. Silence is not consent. Refusing is not a reason to end your lease, but the landlord may go to court.
 
@@ -950,7 +922,7 @@ Government Regulation No. 453/2013 Coll. sets out how comparable rent is determi
 
 Another point from the same analysis: prices in listings are not proven comparable rent. A listing shows what someone is asking, not what a flat was actually let for.
 
-For orientation: according to the Deloitte Rent Index for the third quarter of 2026, the average asking rent is CZK 476 per square metre a month in Prague, CZK 421 in Brno and CZK 352 across the country. More on prices and portals is in our guide to [where to look for housing in Czechia](article:bydleni-weby).
+For orientation: according to the Deloitte Rent Index for the third quarter of 2026, the average asking rent is CZK 476 per square metre a month in Prague, CZK 421 in Brno and CZK 352 across the country. More on prices and portals is in our guide to [where to look for housing in Czechia](https://cryptoczechia.com/articles/where-to-find-housing-czech-republic-property-websites/).
 
 ## ⏳ Deadlines: what happens after the letter
 
@@ -978,7 +950,7 @@ Silence is not consent: the law requires the tenant's consent in writing.
 
 Refusing an increase is not, by itself, a ground for termination. The Realita kroku analysis describes it the same way. The landlord's route when a tenant disagrees is the court, not notice.
 
-Keep the length of your lease in mind, though. With a fixed-term lease, the landlord does not have to renew on the same terms once the term ends. Talks about a new lease are not a one-sided increase, and the 20% cap does not cover them. Where else tenants lose money, for example on the deposit, is covered in [5 money traps in Czechia 2026](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/). How a lease ends and which notice periods apply is in our guide to [ending a lease](article:vypoved-z-najmu).
+Keep the length of your lease in mind, though. With a fixed-term lease, the landlord does not have to renew on the same terms once the term ends. Talks about a new lease are not a one-sided increase, and the 20% cap does not cover them. Where else tenants lose money, for example on the deposit, is covered in [5 money traps in Czechia 2026](https://cryptoczechia.com/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/). How a lease ends and which notice periods apply is in our guide to [ending a lease](https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-template/).
 
 ## Inflation clauses: what to look for
 
@@ -995,7 +967,7 @@ The landlord cannot pick a more favourable Czech Statistical Office figure than 
 
 ## A separate case: building works
 
-After works that permanently improve the flat or the building, or that bring lasting energy or water savings, Section 2250 applies. The landlord and tenants may agree on an increase of up to 10% of the reasonably incurred costs per year. That needs the consent of tenants of at least two thirds of the flats in the buildi
+Full article: https://cryptoczechia.com/articles/rent-increase-czech-republic-2026-how-much-can-a-landlord-raise/
 
 ---
 
@@ -1018,22 +990,22 @@ Below is the verified baseline built from Czech Statistical Office (ČSÚ) wage 
 | **Utilities & Energy Advances** | ~4,500 CZK/mo | **~4,500 CZK/mo** | Subject to annual *vyúčtování* |
 | **Prague PID Lítačka (Annual)** | 3,650 CZK/yr | **4,750 CZK/yr** (planned) | +1,100 CZK (+30%) proposed for spring 2027 |
 
-What net pay those gross wages mean is worked out in our guide to the [Czech minimum and average wage 2026](/articles/czech-minimum-average-wage-2026-net-pay/), and the other money rules changing on 1 January are listed in [what changes in Czechia from January 2027](/articles/what-changes-in-czechia-from-january-2027-money/).
+What net pay those gross wages mean is worked out in our guide to the [Czech minimum and average wage 2026](https://cryptoczechia.com/articles/czech-minimum-average-wage-2026-net-pay/), and the other money rules changing on 1 January are listed in [what changes in Czechia from January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/).
 
 ## 🚋 Why is the 2027 Prague transport & rent squeeze catching people off guard?
 
 Two everyday bills are shifting simultaneously heading into 2027:
 
 1. **Annual Lítačka pass jump:** After years at 3,650 CZK per year (10 CZK/day), Prague's municipal coalition has proposed raising the annual public transport pass to **4,750 CZK** starting spring 2027. Buying or renewing an annual coupon before the tariff change locks in the lower rate.
-2. **Hidden rental utility overcharges:** Tenants often focus on headline rent and ignore monthly *zálohy* (advances). Under Czech Act No. 67/2013 Coll., landlords must deliver an itemized utility settlement (*vyúčtování*) by April 30 and refund overpayments by July 31. See our full [Czech rent utilities settlement (vyúčtování) 2026 guide](/articles/czech-rent-utilities-settlement-vyuctovani-2026/).
+2. **Hidden rental utility overcharges:** Tenants often focus on headline rent and ignore monthly *zálohy* (advances). Under Czech Act No. 67/2013 Coll., landlords must deliver an itemized utility settlement (*vyúčtování*) by April 30 and refund overpayments by July 31. See our full [Czech rent utilities settlement (vyúčtování) 2026 guide](https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/).
 
 ## 💡 How can you save up to 8,500 CZK per month legally in Prague?
 
 Tick the five switches inside the interactive calculator above to see the immediate impact on your annual surplus:
 
 - **Always decline ATM/card DCC conversion:** Choosing "Continue without conversion" (charged in CZK) avoids 5%–12% hidden markups.
-- **Verify landlords and exchange offices:** Check property ownership for free in the Czech Land Registry ([how to check a landlord in ČÚZK](/articles/how-to-check-landlord-czech-land-registry-cuzk-free/)) and remember the [3-hour currency exchange cancellation right](article:smenarna-kurz) in our [5 hidden money traps in Czechia guide](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/).
-- **Understand tax-free long-term savings:** If you allocate part of your monthly surplus into digital assets, Czech law provides a **3-year holding time test** and a **100,000 CZK** annual gross sales exemption. Review the exact documentation rules in our [Czech crypto tax audit proof checklist 2026](/articles/czech-crypto-tax-audit-proof-checklist-2026/).
+- **Verify landlords and exchange offices:** Check property ownership for free in the Czech Land Registry ([how to check a landlord in ČÚZK](https://cryptoczechia.com/articles/how-to-check-landlord-czech-land-registry-cuzk-free/)) and remember the [3-hour currency exchange cancellation right](https://cryptoczechia.com/articles/prague-exchange-rate-scam-how-to-get-money-back/) in our [5 hidden money traps in Czechia guide](https://cryptoczechia.com/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/).
+- **Understand tax-free long-term savings:** If you allocate part of your monthly surplus into digital assets, Czech law provides a **3-year holding time test** and a **100,000 CZK** annual gross sales exemption. Review the exact documentation rules in our [Czech crypto tax audit proof checklist 2026](https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/).
 
 *Disclaimer: This article and its interactive budget calculator are for informational and educational planning only and do not constitute financial, tax, or investment advice.*
 
@@ -1076,7 +1048,7 @@ Because daylight saving time shifts in Europe and North America on different wee
 | **US equity open & ETF fixing** | 14:30 – 21:00 | 15:30 – 22:00 | Highest intraday range; US spot ETF hedging peaks near 20:00–21:00 UTC |
 | **Weekend window (Sat–Sun)** | 22:00 Fri – 22:00 Sun | 23:00 Fri – 23:00 Sun | **20%–35% thinner order books**; wider spreads and higher slippage |
 
-%%facts: 40–50%|of daily BTC spot volume in US hours; 14:30–17:30|London–New York overlap, Prague time; 16:00 ET|ETF reference-rate fixing; 20–35%|thinner weekend order books%%
+Key facts: 40–50% - of daily BTC spot volume in US hours; 14:30–17:30 - London–New York overlap, Prague time; 16:00 ET - ETF reference-rate fixing; 20–35% - thinner weekend order books
 
 ## 🇺🇸 How do US spot ETF settlement hours affect Bitcoin volatility?
 
@@ -1085,21 +1057,19 @@ Since US spot Bitcoin ETFs launched in 2024 and scaled into tens of billions of 
 1. **The US equity open (14:30 UTC / 15:30 CET in winter):** Overnight price gaps in regulated US Bitcoin futures and ETF pre-market quotes reconcile against global spot markets, producing one of the highest 15-minute realized-volatility spikes of the day.
 2. **The benchmark fixing hour (20:00–21:00 UTC / 21:00–22:00 CET in winter):** Spot ETF issuers calculate daily net asset value (NAV) using regulated reference rates struck at **16:00 ET**. Authorized participants execute cash-create and cash-redeem hedges into this window, temporarily lifting spot turnover even when European desks have already closed.
 
-When leveraged derivatives positioning is crowded during these transition windows, sharp moves can cascade quickly. For a breakdown of how leverage amplifies intraday swings, see our analysis of [leverage and liquidations in crypto markets](/articles/leverage-liquidations-november-lessons/) and our December report on [Bitcoin liquidation cascades below $42,000](/articles/bitcoin-below-42000-liquidations-4-december/). Terms such as leverage, liquidation and slippage are explained in our [crypto glossary](/glossary/).
+When leveraged derivatives positioning is crowded during these transition windows, sharp moves can cascade quickly. For a breakdown of how leverage amplifies intraday swings, see our analysis of [leverage and liquidations in crypto markets](https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/) and our December report on [Bitcoin liquidation cascades below $42,000](https://cryptoczechia.com/articles/bitcoin-below-42000-liquidations-4-december/). Terms such as leverage, liquidation and slippage are explained in our [crypto glossary](https://cryptoczechia.com/glossary/).
 
 ## 📉 Why do weekends and Asian off-hours see sharper price wicks?
 
 Regulated Bitcoin futures on CME have traded around the clock since 29 May 2026, with a short weekday maintenance break and a two-hour weekend window ([CME Group](https://investor.cmegroup.com/news-releases/news-release-details/cme-group-launch-247-cryptocurrency-futures-and-options-trading)). Still, when New York and London traditional markets close on Friday evening, institutional market makers reduce inventory exposure. As a result, **1% market depth** (the dollar value of resting bids and asks within 1% of the mid-price) routinely falls by **20% to 35%** over weekends.
 
-Thinner order books mean the exact same market order produces significantly larger price slippage on a Sunday morning than on a Wednesday afternoon. Similarly, the quiet transition between the US close and the Tokyo open (**21:00–00:00 UTC**) often shows wider bid-ask spreads. You can follow these swings in CZK and EUR on our [live bitcoin price page](/bitcoin-price/). Readers new to how Bitcoin settlement differs from traditional markets can review our foundational guide on [what Bitcoin is and how its network operates](/articles/what-is-bitcoin/).
+Thinner order books mean the exact same market order produces significantly larger price slippage on a Sunday morning than on a Wednesday afternoon. Similarly, the quiet transition between the US close and the Tokyo open (**21:00–00:00 UTC**) often shows wider bid-ask spreads. You can follow these swings in CZK and EUR on our [live bitcoin price page](https://cryptoczechia.com/bitcoin-price/). Readers new to how Bitcoin settlement differs from traditional markets can review our foundational guide on [what Bitcoin is and how its network operates](https://cryptoczechia.com/articles/what-is-bitcoin/).
 
 *This article is for educational and informational purposes only and does not constitute investment advice or trading recommendations.*
 
 ## Sources
 
-- [Kaiko Research: Bitcoin Market Microstructure & Intraday Liquidity Reports](https://research.kaiko.com/)
-- [Bank for International Settlements (BIS): Crypto Market Microstructure & Fragmentation](https://www.bis.org/)
-- [U.S. Securities and Exchange Commission (SEC): Spot Bitcoin ETP Filings & Ref
+Full article: https://cryptoczechia.com/articles/bitcoin-tokyo-london-new-york-sessions-liquidity-2026/
 
 ---
 
@@ -1108,7 +1078,7 @@ URL: https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctova
 
 **In the Czech Republic, monthly utility advances (*zálohy na služby*) are only estimates: every year your landlord must reconcile them against actual building invoices and refund any overpayment.** If your landlord misses the statutory deadline or sends an incomplete breakdown, Act No. 67/2013 Coll. gives tenants clear deadlines, inspection rights, and a daily late penalty.
 
-%%facts: April 30|settlement deadline; 4 months|to refund an overpayment; 30 days|to request invoices or object; CZK 50/day|late penalty%%
+Key facts: April 30 - settlement deadline; 4 months - to refund an overpayment; 30 days - to request invoices or object; CZK 50/day - late penalty
 
 ![Czech apartment utility settlement statement, radiator meter and CZK banknotes on a desk](img:cz-utility-bills-2026 "Under Act No. 67/2013 Coll., landlords must deliver annual utility settlements within four months of the billing period end. Illustrative photo.")
 
@@ -1141,7 +1111,7 @@ Unless the lease validly specifies a lower daily rate, the default statutory pen
 - The penalty does not apply if the landlord proves the delay was caused by circumstances outside their control (for example, the building's SVJ failed to supply the master statement on time, and the landlord actively pursued it).
 - You must formally **claim the penalty in writing** (ideally via registered letter with acknowledgment of receipt, *doporučený dopis s dodejkou*, or a Czech data box, *datová schránka*).
 
-Before signing or renewing a Czech lease, it is also worth checking your deposit cap and landlord ownership. See our guides on [5 hidden money traps in Czechia including rent deposits](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/) and [how to verify your landlord in the Czech Land Registry for free](/articles/how-to-check-landlord-czech-land-registry-cuzk-free/). How this penalty fits with other money changes next year is in our [2027 money checklist](/articles/4-czech-money-numbers-changing-in-2027-checklist/).
+Before signing or renewing a Czech lease, it is also worth checking your deposit cap and landlord ownership. See our guides on [5 hidden money traps in Czechia including rent deposits](https://cryptoczechia.com/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/) and [how to verify your landlord in the Czech Land Registry for free](https://cryptoczechia.com/articles/how-to-check-landlord-czech-land-registry-cuzk-free/). How this penalty fits with other money changes next year is in our [2027 money checklist](https://cryptoczechia.com/articles/4-czech-money-numbers-changing-in-2027-checklist/).
 
 ## How can tenants dispute overcharges in a Czech utility bill?
 
@@ -1150,11 +1120,11 @@ Never simply refuse to pay without filing a written objection, and never wait pa
 1. **Check what is legally billable:** Under Act No. 67/2013 Coll., landlords can bill water, heating, hot water, elevator operation, common-area lighting, cleaning, and waste collection. They **cannot** pass on the building's repair fund (*fond oprav*), property insurance, property tax, or SVJ administration fees as utility services.
 2. **Demand source documents within 30 days (§ 8(1)):** Send a written request to inspect the building's SVJ master settlement, energy supplier invoices, and individual meter logs. The landlord must make them available within 30 days.
 3. **Submit formal written objections (*námitky*) within 30 days (§ 8(2)):** Specify every disputed line item (wrong heating allocation ratio, missing advance payment, or illegally included *fond oprav*). Submitting valid objections pauses the due date of the disputed portion until the landlord resolves them.
-4. **Preserve proof if you are moving out:** If your lease ends mid-year, record all water, gas, and electricity meter serial numbers and readings in the handover protocol (*předávací protokol*). For notice periods and handover rules, see [ending a lease in Czechia and notice templates](/articles/ending-a-lease-in-czechia-notice-template/).
+4. **Preserve proof if you are moving out:** If your lease ends mid-year, record all water, gas, and electricity meter serial numbers and readings in the handover protocol (*předávací protokol*). For notice periods and handover rules, see [ending a lease in Czechia and notice templates](https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-template/).
 
 ## Can a landlord avoid vyúčtování by charging a flat-rate fee?
 
-Only in limited cases. Under Section 9 of Act No. 67/2013 Coll., a landlord and tenant may agree on a flat-rate service payment (*paušální platba*) with no annual reconciliation, **except** that for leases concluded for **more than 24 months** (or indefinite leases), heating and centralized hot water **cannot** be inc
+Full article: https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/
 
 ---
 
@@ -1181,7 +1151,7 @@ Three attack vectors account for the majority of retail banking and crypto theft
 
 On public blockchains, automated bots watch outgoing transfers in real time. Within seconds of you sending a payment, the attacker generates a lookalike address with identical opening and closing characters and sends a zero-value or dust transaction to your wallet so the fake address appears at the top of your recent activity list.
 
-The next time you send funds, if you copy the address from your transaction history and only glance at the first and last four characters, the entire transfer goes irreversibly to the attacker. To protect your self-hosted wallets, review our guide on [how a 12-word seed phrase works](/articles/seed-phrase-12-words-how-it-works/) and [common crypto scams in the Czech Republic](/articles/crypto-scams-czech-republic/).
+The next time you send funds, if you copy the address from your transaction history and only glance at the first and last four characters, the entire transfer goes irreversibly to the attacker. To protect your self-hosted wallets, review our guide on [how a 12-word seed phrase works](https://cryptoczechia.com/articles/seed-phrase-12-words-how-it-works/) and [common crypto scams in the Czech Republic](https://cryptoczechia.com/articles/crypto-scams-czech-republic/).
 
 ## What warning signs do Czech Police and ČBA emphasize about fake bank callers?
 
@@ -1190,11 +1160,11 @@ Policie ČR and ČBA issue two absolute rules for anyone living in Czechia:
 - **No Czech bank, the Czech National Bank (ČNB), or Policie ČR will ever ask you to move money to a "safe account" (*záchranný účet*)**, withdraw cash to deposit into a crypto ATM (*bitcoinmat*), or install remote-control software such as AnyDesk or TeamViewer.
 - **Caller ID can be spoofed.** Even if your phone displays the genuine customer-service number of your bank or a police station, treat any unexpected call demanding immediate payment authorization or BankID login as fraudulent.
 
-If an unknown caller or SMS pushes you toward an "investment platform" or "recovery service", check whether the entity is flagged on the [ČNB warning list](/articles/cnb-warning-list-check-if-regulated/) or holds a licence in the [register of licensed crypto providers](/licensed-crypto-providers/) and read our guide on [how to spot scam SMS in Czechia](/articles/scam-sms-czechia-how-to-spot/).
+If an unknown caller or SMS pushes you toward an "investment platform" or "recovery service", check whether the entity is flagged on the [ČNB warning list](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/) or holds a licence in the [register of licensed crypto providers](https://cryptoczechia.com/licensed-crypto-providers/) and read our guide on [how to spot scam SMS in Czechia](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/).
 
 ## ✅ What 5-point checklist should you run before confirming any transfer?
 
-Run these five checks before tapping confirm in your mobile banking app or signing on a [hardware wallet](/articles/hardware-wallet-guide/):
+Run these five checks before tapping confirm in your mobile banking app or signing on a [hardware wallet](https://cryptoczechia.com/articles/hardware-wallet-guide/):
 
 1. **Verify the full destination:** For crypto, compare the **entire** address (middle characters included) on your hardware wallet screen against a saved address book. Never copy it from recent incoming history.
 2. **Decode every QR payment:** In Czech *QR Platba*, check the IBAN/account number, bank code, exact CZK amount, and recipient name inside your banking app. Remember: **QR codes are for paying, never for receiving a refund.**
@@ -1210,10 +1180,7 @@ Time is critical for fiat payments: call your bank's **24/7 emergency line** imm
 
 ## Sources
 
-- [Policie ČR: Cybercrime Prevention & Fake Banker Warnings](https://www.policie.cz/clanek/kyberkriminalita.aspx)
-- [Czech Banking Association (ČBA): Cyber Test & Safe Banking Rules](https://cbaonline.cz/)
-- [National Cyber and Information Security Agency (NÚKIB): Public Advisories](https://nukib.gov.cz/)
-- [Czech National Bank (ČNB): Consumer Pr
+Full article: https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/
 
 ---
 
@@ -1239,10 +1206,10 @@ Market-data researchers distinguish genuine liquidity from fabricated turnover u
 Social-media profit cards showing "+340% ROE" are built to hide risk. Three statistical biases make cropped screenshots useless as evidence:
 
 1. **Selection and survivorship bias:** A promoter can open ten high-leverage positions across separate accounts, share only the single winning card, and delete the nine liquidated accounts.
-2. **Unrealized ROE vs. account equity:** A +200% return on a 20x leveraged position risking 1% of capital equals just +2% on total equity, and a single liquidation wipes out weeks of small gains. See how leverage distorts risk in our analysis of [leverage and liquidations in crypto markets](/articles/leverage-liquidations-november-lessons/).
+2. **Unrealized ROE vs. account equity:** A +200% return on a 20x leveraged position risking 1% of capital equals just +2% on total equity, and a single liquidation wipes out weeks of small gains. See how leverage distorts risk in our analysis of [leverage and liquidations in crypto markets](https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/).
 3. **In-sample overfitting:** Backtests tuned to past price history without transaction costs can show smooth upward equity curves that collapse immediately in live market conditions.
 
-When unverified claims are paired with paid "VIP signal groups" or guaranteed-return promises, they frequently overlap with consumer fraud. Review the warning signs in our guide to [how to spot crypto scams in the Czech Republic](/articles/crypto-scams-czech-republic/) and always verify whether a service holds an EU authorization via [how to check a MiCA crypto licence](/articles/how-to-check-crypto-licence-mica/).
+When unverified claims are paired with paid "VIP signal groups" or guaranteed-return promises, they frequently overlap with consumer fraud. Review the warning signs in our guide to [how to spot crypto scams in the Czech Republic](https://cryptoczechia.com/articles/crypto-scams-czech-republic/) and always verify whether a service holds an EU authorization via [how to check a MiCA crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 
 ## 📊 What are the 5 institutional metrics that prove whether numbers are real?
 
@@ -1258,7 +1225,7 @@ Under institutional reporting frameworks such as the **Global Investment Perform
 
 ## Why does data freshness matter so much in 2026?
 
-In fast-moving markets, a quote delayed by even 60 seconds, or a cached dashboard showing yesterday's volume, can misrepresent spread costs, liquidation levels, and cross-venue arbitrage gaps. Always check three freshness signals before trusting any crypto market page: an explicit **UTC timestamp** on every table or chart, a documented **data source and aggregation methodology**, and clear separation between **real-time feeds** and **daily end-of-day snapshots**. Our [crypto prices page](/crypto-prices/) shows live CZK quotes, and the [crypto profit calculator](/crypto-profit-calculator/) puts fees back into any return you are shown.
+In fast-moving markets, a quote delayed by even 60 seconds, or a cached dashboard showing yesterday's volume, can misrepresent spread costs, liquidation levels, and cross-venue arbitrage gaps. Always check three freshness signals before trusting any crypto market page: an explicit **UTC timestamp** on every table or chart, a documented **data source and aggregation methodology**, and clear separation between **real-time feeds** and **daily end-of-day snapshots**. Our [crypto prices page](https://cryptoczechia.com/crypto-prices/) shows live CZK quotes, and the [crypto profit calculator](https://cryptoczechia.com/crypto-profit-calculator/) puts fees back into any return you are shown.
 
 *This article is for educational and informational purposes only and does not constitute investment advice or financial recommendations.*
 
@@ -1305,7 +1272,7 @@ Below are 22 ways to pay less, from the student public transport coupon to the I
 | 21. National Theatre | 50 %, tickets 200–350 CZK | under 26 |
 | 22. Youth mobile plan | 12 GB for 490–495 CZK | age up to 26 |
 
-If you have a part-time job: from January 2027 the student tax credit returns, CZK 335 a month. What to sign with your employer by 15 February is [in our guide](article:cz-2027-health-minwage).
+If you have a part-time job: from January 2027 the student tax credit returns, CZK 335 a month. What to sign with your employer by 15 February is [in our guide](https://cryptoczechia.com/articles/czechia-2027-minimum-wage-health-insurance-foreigners/).
 
 ## 🚇 Prague public transport for students: coupons, trains, airport
 
@@ -1347,9 +1314,7 @@ For one outer zone, the electronic student coupon (50 % of the full price) costs
 
 ### 6. Prague public transport tickets: the app, single tickets and the airport
 
-In the app a Prague ticket costs 36 and 46 CZK (30 and 90 minutes), on paper 39 and 50 CZK. The 130 CZK coupon beats 90-minute tickets from the third one, and a 24-hour ticket (150 CZK) costs more than the monthly coupon.
-
-Region tickets are 
+Full article: https://cryptoczechia.com/articles/prague-student-money-saving-guide-2026/
 
 ---
 
@@ -1425,7 +1390,7 @@ For defects the tenant is not responsible for, [§ 2266](https://www.zakonyproli
 
 ## Landlord's reasons and court review
 
-A landlord cannot end
+Full article: https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-template/
 
 ---
 
@@ -1449,7 +1414,7 @@ Run through four checks. One match is enough.
 
 The most common scenario. The message says a parcel cannot be delivered, a signature or address is missing, and you must "top up" a small amount. Česká pošta states on its website that it **never requires payment, login or personal data** to be entered via links in e-mails, SMS or social media messages. It advises checking the shipment status yourself on its website or in its mobile app.
 
-We covered the specific waves the post office describes in [Christmas scams in Czechia 2026](article:xmas-scams-2026): an SMS of 1 October about a "missing signature" and one of 7 October about a parcel at customs with a 220.99 EUR surcharge. You can forward suspicious e-mails to spam@cpost.cz, an address the post office itself gives.
+We covered the specific waves the post office describes in [Christmas scams in Czechia 2026](https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/): an SMS of 1 October about a "missing signature" and one of 7 October about a parcel at customs with a 220.99 EUR surcharge. You can forward suspicious e-mails to spam@cpost.cz, an address the post office itself gives.
 
 ## SMS from a bank
 
@@ -1460,7 +1425,7 @@ What the banks themselves say:
 - **Česká spořitelna:** no genuine institution will ask for all your card numbers or George login details in order to return money. If they are returning money, your account number is enough. The bank accepts suspicious SMS, e-mails and call recordings at podvody@csas.cz.
 - **ČSOB:** institutions as a rule do not deal with clients this way. When authorising a payment, read what you are confirming, and if you suspect fraud, end the communication.
 
-Log in to your bank yourself, via the app or an address you type in, not through a link from a message. If unsure, call the number on the bank's official website or on your card. How scammers pose as your bank by phone or with QR codes is covered in our guide to [QR, address-poisoning and bank scams](/articles/qr-address-poisoning-bank-scams-czechia-2026/).
+Log in to your bank yourself, via the app or an address you type in, not through a link from a message. If unsure, call the number on the bank's official website or on your card. How scammers pose as your bank by phone or with QR codes is covered in our guide to [QR, address-poisoning and bank scams](https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/).
 
 ## 🚨 SMS about enforcement, court or a fine
 
@@ -1495,14 +1460,7 @@ Police advice: do not rush, verify the sender by calling the original number or 
 
 ## ✅ What to do right away
 
-- **You clicked but entered nothing:** do not fill in anything further, report the message and delete it. To be safe, change your banking password inside the app, not via a link.
-- **You entered login details or a card:** call your bank immediately and ask to block the card and access. Vodafone advises contacting your bank without delay and telling it what happened.
-- **You paid:** the bank is the first call, then 158. Time matters. Details are in [Christmas scams in Czechia 2026](article:xmas-scams-2026).
-- **Keep evidence:** screenshots of the message and the website, the sender's number, proof of payment.
-- **Change passwords** everywhere you use them, starting with your e-mail (T-Mobile's advice), and turn on two-factor authentication.
-- **Report the loss** to the Czech police and to your bank.
-
-For fake bankers, "safe ac
+Full article: https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/
 
 ---
 
@@ -1521,11 +1479,11 @@ Go to the official [ČÚZK Land Registry Lookup (nahlizenidokn.cuzk.cz)](https:/
 - **Cooperative flat (*družstevní byt*):** if the listed owner is a housing cooperative (*bytové družstvo*), ask for the cooperative's written approval of the sublease.
 - **Restrictions (*Omezení vlastnického práva*):** check for active enforcement proceedings (*exekuce*) or foreclosure notices, which can put your tenancy at risk.
 
-Other tricks to watch for when you send money, such as swapped QR payment codes and fake calls from "the bank", are covered in our guide to [QR, address-poisoning and fake bank scams](/articles/qr-address-poisoning-bank-scams-czechia-2026/). More warnings are collected in our [security section](/category/security/).
+Other tricks to watch for when you send money, such as swapped QR payment codes and fake calls from "the bank", are covered in our guide to [QR, address-poisoning and fake bank scams](https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/). More warnings are collected in our [security section](https://cryptoczechia.com/category/security/).
 
 ## 💰 What is the legal rent deposit limit in the Czech Republic?
 
-Under Section 2254 of the Czech Civil Code, a residential security deposit (*kauce*) cannot exceed **three months' base rent** (excluding utility advances), and you are legally entitled to statutory interest when the deposit is returned. For trusted rental portals and other everyday rules, see [where to find housing in the Czech Republic](/articles/where-to-find-housing-czech-republic-property-websites/) and [5 hidden money traps in Czechia (2026)](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/). If you are still setting up an account to pay rent from, see [Czech bank accounts for foreigners](/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/).
+Under Section 2254 of the Czech Civil Code, a residential security deposit (*kauce*) cannot exceed **three months' base rent** (excluding utility advances), and you are legally entitled to statutory interest when the deposit is returned. For trusted rental portals and other everyday rules, see [where to find housing in the Czech Republic](https://cryptoczechia.com/articles/where-to-find-housing-czech-republic-property-websites/) and [5 hidden money traps in Czechia (2026)](https://cryptoczechia.com/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/). If you are still setting up an account to pay rent from, see [Czech bank accounts for foreigners](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/).
 
 *This article is for information only and does not constitute legal advice.*
 
@@ -1541,7 +1499,7 @@ URL: https://cryptoczechia.com/articles/prague-public-transport-fine-pid-2026-am
 
 **Ticket inspectors from the Prague Public Transit Company (DPP) check metro stations, trams, buses and ferries across Prague all day, including night lines.** Knowing the exact PID surcharge rules and how PID Lítačka activation works helps both residents and visitors avoid unnecessary fines.
 
-%%facts: CZK 2,000|fine in Prague; CZK 1,200|paid on the spot; CZK 1,500|paid within 15 days%%
+Key facts: CZK 2,000 - fine in Prague; CZK 1,200 - paid on the spot; CZK 1,500 - paid within 15 days
 
 ## How much is the fine for riding without a valid ticket in Prague?
 
@@ -1551,7 +1509,7 @@ In the outer zones and on sections to and from Prague, where IDSK inspectors che
 
 ## What if I have a valid Lítačka pass but could not show it?
 
-If you hold a valid long-term pass in **PID Lítačka** (card or mobile app) but could not present it during inspection (for example, due to a dead phone battery), the inspector will issue an inspection report. You can present proof of your valid pass at the DPP surcharge office within **15 calendar days** to pay only a small administrative fee instead of the full surcharge. The annual Lítačka price may change too: see the planned 2027 price in our [2027 money checklist](/articles/4-czech-money-numbers-changing-in-2027-checklist/).
+If you hold a valid long-term pass in **PID Lítačka** (card or mobile app) but could not present it during inspection (for example, due to a dead phone battery), the inspector will issue an inspection report. You can present proof of your valid pass at the DPP surcharge office within **15 calendar days** to pay only a small administrative fee instead of the full surcharge. The annual Lítačka price may change too: see the planned 2027 price in our [2027 money checklist](https://cryptoczechia.com/articles/4-czech-money-numbers-changing-in-2027-checklist/).
 
 ## How to avoid an accidental fine in Prague metro and trams?
 
@@ -1559,11 +1517,11 @@ If you hold a valid long-term pass in **PID Lítačka** (card or mobile app) but
 - **Validate paper tickets immediately** in the yellow stamping machine at the metro entrance or upon boarding a tram or bus.
 - **Verify the inspector's badge:** DPP inspectors must show their official metal badge and ID card on request and always issue a receipt for any payment.
 
-For current ticket prices and zones, see our [Prague metro ticket guide](/articles/prague-metro-ticket-prices-how-to-buy/), and for other everyday rules in Czechia check [5 hidden money traps in Czechia (2026)](/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/).
+For current ticket prices and zones, see our [Prague metro ticket guide](https://cryptoczechia.com/articles/prague-metro-ticket-prices-how-to-buy/), and for other everyday rules in Czechia check [5 hidden money traps in Czechia (2026)](https://cryptoczechia.com/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/).
 
 *This article is for information only. Always verify current surcharges and tariff rules directly on the official DPP and PID websites.*
 
-More practical guides to life in the city are in our [Prague section](/category/prague/).
+More practical guides to life in the city are in our [Prague section](https://cryptoczechia.com/category/prague/).
 
 ## Sources
 
@@ -1589,7 +1547,7 @@ According to prosecutors, as retold by Cointelegraph and other outlets, victims 
 Two scenarios were used:
 
 - some customers were persuaded to move crypto to a "safe" wallet that the fraudsters actually controlled;
-- others got a link to a spoofed exchange site and were asked for their [seed phrase](article:seed-fraze), after which the wallet was emptied.
+- others got a link to a spoofed exchange site and were asked for their [seed phrase](https://cryptoczechia.com/articles/seed-phrase-12-words-how-it-works/), after which the wallet was emptied.
 
 The stolen funds were allegedly run through a chain of transfers and split among the participants. The FBI and the US tax agency's criminal investigators (IRS-CI) are on the case. The main wire fraud and money laundering charges each carry up to 20 years in prison.
 
@@ -1607,7 +1565,7 @@ The script is almost always the same:
 4. **Action.** You are asked to move funds to a "secured" wallet, enter your seed phrase, read out an SMS code or install remote-access software.
 5. **Disappearance.** A blockchain transfer cannot be reversed, and the caller vanishes.
 
-The Czech police described a similar case with fake "bankers": a woman was called in turn by "bank staff" and a "police officer", persuaded to withdraw cash and, via QR codes, deposited over 100,000 CZK into a [bitcoin ATM](article:atm) supposedly to protect her savings. Step by step: [how to check a crypto licence](article:licence).
+The Czech police described a similar case with fake "bankers": a woman was called in turn by "bank staff" and a "police officer", persuaded to withdraw cash and, via QR codes, deposited over 100,000 CZK into a [bitcoin ATM](https://cryptoczechia.com/articles/bitcoin-atm-prague/) supposedly to protect her savings. Step by step: [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 
 ## Why it works
 
@@ -1625,16 +1583,16 @@ For crypto this is especially dangerous. A bank payment can sometimes be blocked
 - The link leads to a site whose address only resembles the real one.
 - The number on screen looks plausible, but the police warn that numbers, SMS senders and email addresses can be spoofed.
 
-If even one item matches, end the conversation. Nobody should ever know your seed phrase, not even genuine support: more in the article on [how a wallet works](article:wallet).
+If even one item matches, end the conversation. Nobody should ever know your seed phrase, not even genuine support: more in the article on [how a wallet works](https://cryptoczechia.com/articles/hardware-wallet-guide/).
 
 ## ✅ How to protect yourself in advance
 
 - Log in only via a saved bookmark or the app, never through links in messages.
 - Check the domain of the login page every time you enter details, as the police advise.
-- Keep your seed phrase offline and show it to no one. For larger sums a [hardware wallet](/articles/hardware-wallet-guide/) makes sense.
+- Keep your seed phrase offline and show it to no one. For larger sums a [hardware wallet](https://cryptoczechia.com/articles/hardware-wallet-guide/) makes sense.
 - Do not give remote access to your computer or phone to anyone you do not trust.
 - Monitor your online banking and read your bank's messages carefully.
-- Before you send money to any crypto service, check it in the [register of licensed crypto providers](/licensed-crypto-providers/).
+- Before you send money to any crypto service, check it in the [register of licensed crypto providers](https://cryptoczechia.com/licensed-crypto-providers/).
 
 ## What to do if you already called or sent money
 
@@ -1646,20 +1604,18 @@ If even one item matches, end the conversation. Nobody should ever know your see
 
 **If you sent crypto.** Recovering it is technically hard, but the police need the transaction data.
 
-For a general overview of scenarios in Czechia and warning signs, see our article on [crypto scams in Czechia](article:podvody). New warnings are collected in our [security section](/category/security/).
+For a general overview of scenarios in Czechia and warning signs, see our article on [crypto scams in Czechia](https://cryptoczechia.com/articles/crypto-scams-czech-republic/). New warnings are collected in our [security section](https://cryptoczechia.com/category/security/).
 
 ## Sources
 
-- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (5 December 2026)](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
-- [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
-- [Hackread:
+Full article: https://cryptoczechia.com/articles/fake-crypto-exchange-support-scam-6-million/
 
 ---
 
 ## Ethereum Foundation warns BN254 curve is insecure: what it means for SNARK protocols and regular ETH holders
 URL: https://cryptoczechia.com/articles/ethereum-foundation-bn254-curve-security-warning-2026/ | Category: bezpecnost | Updated: 2026-12-06
 
-**On 6 December 2026, Ethereum Foundation researchers Justin Drake and Antonio Sanso published an urgent security warning: the BN254 elliptic curve should now be treated as insecure, including against classical, non-quantum attackers.** The advisory applies to SNARK-based protocols relying on BN254 — not to [Ethereum](/ethereum-price/)'s base layer.
+**On 6 December 2026, Ethereum Foundation researchers Justin Drake and Antonio Sanso published an urgent security warning: the BN254 elliptic curve should now be treated as insecure, including against classical, non-quantum attackers.** The advisory applies to SNARK-based protocols relying on BN254 — not to [Ethereum](https://cryptoczechia.com/ethereum-price/)'s base layer.
 
 ## Is Ethereum L1 or regular ETH in my wallet at risk?
 
@@ -1676,7 +1632,7 @@ The Ethereum Foundation advises Tornado Cash users to **calmly withdraw their fu
 
 Other privacy protocols that depend on BN254, including **RAILGUN** and **Privacy Pools**, are also flagged; users should follow official guidance from those teams. Rollups, bridges and applications using BN254 proofs on any chain are urged to re-examine their defence in depth.
 
-For general wallet hygiene and spotting phishing sites, see our [hardware wallet guide](/articles/hardware-wallet-guide/) and [how to spot crypto scams](/articles/crypto-scams-czech-republic/). Fake address and QR tricks are covered in [QR, address-poisoning and fake bank scams](/articles/qr-address-poisoning-bank-scams-czechia-2026/), and all our warnings are in the [security section](/category/security/).
+For general wallet hygiene and spotting phishing sites, see our [hardware wallet guide](https://cryptoczechia.com/articles/hardware-wallet-guide/) and [how to spot crypto scams](https://cryptoczechia.com/articles/crypto-scams-czech-republic/). Fake address and QR tricks are covered in [QR, address-poisoning and fake bank scams](https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/), and all our warnings are in the [security section](https://cryptoczechia.com/category/security/).
 
 *This article is for information only and is not investment or legal advice.*
 
@@ -1698,11 +1654,11 @@ A nearly 14% single-day bounce does not by itself confirm a lasting trend revers
 
 ## What supports the bounce — and what could cap it
 
-- **In favour of recovery:** Two weeks of forced selling cleared out excess [leverage](/articles/leverage-liquidations-november-lessons/), and spot buyers stepped in around the $41,000–$43,000 zone.
+- **In favour of recovery:** Two weeks of forced selling cleared out excess [leverage](https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/), and spot buyers stepped in around the $41,000–$43,000 zone.
 - **Reasons for caution:** When price spikes mainly on closing short positions rather than fresh spot inflows, sharp rallies frequently pull back to retest lower support levels.
 - **Mid-December macro risk:** According to Kyodo News, the Bank of Japan has notified the government of plans to raise its policy rate from 1.25% to 1.5% at its 17–18 December meeting. Tighter yen liquidity has historically weighed on risk assets.
 
-Track live rates in Czech crowns and euros on our [Bitcoin price page](/bitcoin-price/) or check the top-20 overview on [crypto prices](/crypto-prices/). If you operate from Czechia, always verify service providers in the [MiCA licence register](/licensed-crypto-providers/) and check your obligations with our [Czech crypto tax calculator](/crypto-tax-calculator/). Step by step: [how to check a crypto licence](article:licence).
+Track live rates in Czech crowns and euros on our [Bitcoin price page](https://cryptoczechia.com/bitcoin-price/) or check the top-20 overview on [crypto prices](https://cryptoczechia.com/crypto-prices/). If you operate from Czechia, always verify service providers in the [MiCA licence register](https://cryptoczechia.com/licensed-crypto-providers/) and check your obligations with our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/). Step by step: [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 
 ## Open question from the newsroom
 
@@ -1720,13 +1676,13 @@ Track live rates in Czech crowns and euros on our [Bitcoin price page](/bitcoin-
 ## 5 hidden money traps in Czechia (2026): exchanges, rent deposits, ATMs, card DCC and crypto tax — how the law protects you
 URL: https://cryptoczechia.com/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/ | Category: praha | Updated: 2026-12-06
 
-**In Czechia, most people do not lose money to outright hackers, but to legal yet unfavourable terms that you can refuse or cancel if you know the exact statute.** Below are five everyday money traps, [from Prague currency exchanges](article:smenarna-kurz) and apartment deposits to ATM conversion and 2026 tax limits, and what Czech law actually says.
+**In Czechia, most people do not lose money to outright hackers, but to legal yet unfavourable terms that you can refuse or cancel if you know the exact statute.** Below are five everyday money traps, [from Prague currency exchanges](https://cryptoczechia.com/articles/prague-exchange-rate-scam-how-to-get-money-back/) and apartment deposits to ATM conversion and 2026 tax limits, and what Czech law actually says.
 
 > **Key points:** A cash exchange up to €1,000 can be cancelled within 3 hours. A rent deposit may not exceed three months' rent. At ATMs and card terminals, always pay in CZK and decline the conversion.
 
 ![Prague currency exchange window with a paper receipt and Czech crown banknotes](img:cz-traps-exchange "Always keep your exchange receipt: Czech law gives you 3 hours to cancel an unfavourable currency exchange. Illustrative photo.")
 
-%%facts: 3 hours|to cancel an exchange; €1,000|exchange cancellation limit; 3 months' rent|maximum deposit; 14 days|online return period; CZK 100,000|crypto value test%%
+Key facts: 3 hours - to cancel an exchange; €1,000 - exchange cancellation limit; 3 months' rent - maximum deposit; 14 days - online return period; CZK 100,000 - crypto value test
 
 ## 1. Prague currency exchanges: can you cancel a bad rate within 3 hours?
 
@@ -1734,11 +1690,11 @@ Yes. Under Czech Act No. 277/2013 Coll. on Bureau-de-Change Activity, you have t
 
 Before handing over cash:
 - Always check the **WE BUY** column when selling euros or dollars for Czech crowns.
-- If the clerk refuses to cancel within 3 hours, file a written complaint on the spot and report the branch to the Czech National Bank (ČNB). See our full walkthrough in [Prague currency exchange and ATM guide](/articles/prague-currency-exchange-atm-crypto-guide/).
+- If the clerk refuses to cancel within 3 hours, file a written complaint on the spot and report the branch to the Czech National Bank (ČNB). See our full walkthrough in [Prague currency exchange and ATM guide](https://cryptoczechia.com/articles/prague-currency-exchange-atm-crypto-guide/).
 
 ## 💳 2. ATMs and card terminals: why you should always decline currency conversion (DCC)
 
-When withdrawing cash from a Czech ATM with a foreign card, or paying abroad with a Czech card, terminals often offer a "guaranteed rate" in your home currency (**Dynamic Currency Conversion, DCC**). That convenience typically adds a 5% to 12% markup over your own bank's rate. To see what a fair rate looks like, check the official ČNB figure in our [currency converter](/currency-converter/).
+When withdrawing cash from a Czech ATM with a foreign card, or paying abroad with a Czech card, terminals often offer a "guaranteed rate" in your home currency (**Dynamic Currency Conversion, DCC**). That convenience typically adds a 5% to 12% markup over your own bank's rate. To see what a fair rate looks like, check the official ČNB figure in our [currency converter](https://cryptoczechia.com/currency-converter/).
 
 The rule is simple: **always choose to be charged in the local currency (CZK in Czechia, "Continue without conversion")**. Also check the ATM screen for any independent operator withdrawal surcharge, which must be disclosed before you confirm.
 
@@ -1750,13 +1706,13 @@ Under Section 2254 of the Czech Civil Code, a security deposit (*kauce*) for a r
 
 Two details tenants often miss:
 - At the end of the lease, you are legally entitled to the return of your deposit plus **statutory interest** on it, unless the contract sets another fair rate.
-- Never wire a deposit or "reservation fee" to an overseas landlord before viewing the flat and checking ownership in the Czech Land Registry. Compare trusted local portals in [where to find housing in the Czech Republic](/articles/where-to-find-housing-czech-republic-property-websites/).
+- Never wire a deposit or "reservation fee" to an overseas landlord before viewing the flat and checking ownership in the Czech Land Registry. Compare trusted local portals in [where to find housing in the Czech Republic](https://cryptoczechia.com/articles/where-to-find-housing-czech-republic-property-websites/).
 
 ## 4. Online shopping and returns: your 14-day statutory right
 
 When buying online in Czechia and across the EU, you have **14 days from delivery** to withdraw from the contract without giving a reason (Section 1829 of the Czech Civil Code). The seller must refund your payment within 14 days of withdrawal (once the item is returned or proof of dispatch is provided).
 
-Before paying on an unfamiliar e-shop, check for a Czech company ID (*IČO*) and verify the store is not listed on the Czech Trade Inspection Authority (ČOI) list of risky e-shops. Full rules are in [how to return a gift in Czechia within 14 days](/articles/return-christmas-gift-czech-republic-14-days/).
+Before paying on an unfamiliar e-shop, check for a Czech company ID (*IČO*) and verify the store is not listed on the Czech Trade Inspection Authority (ČOI) list of risky e-shops. Full rules are in [how to return a gift in Czechia within 14 days](https://cryptoczechia.com/articles/return-christmas-gift-czech-republic-14-days/).
 
 ![Czech crown banknotes, pen and Czech tax return form on a desk](img:cz-traps-tax "Since February 2025, Czech individuals benefit from a 3-year holding test and a CZK 100,000 annual exemption limit for crypto. Illustrative photo.")
 
@@ -1764,9 +1720,9 @@ Before paying on an unfamiliar e-shop, check for a Czech company ID (*IČO*) and
 
 Since 15 February 2025, Czech individual taxpayers have two clear exemptions on crypto sales:
 - **Value test:** total gross proceeds (not profit) from crypto sales in a calendar year do not exceed **CZK 100,000**.
-- **Time test:** you held the crypto-asset for more than **3 years** before selling (exempt crypto income is capped at CZK 40 million a year). Our [3-year time test calculator](/crypto-time-test-calculator/) shows the exact date your coins qualify.
+- **Time test:** you held the crypto-asset for more than **3 years** before selling (exempt crypto income is capped at CZK 40 million a year). Our [3-year time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/) shows the exact date your coins qualify.
 
-Keep in mind that e-money tokens are excluded from these exemptions, and deducting purchase costs requires proper transaction records. Estimate your situation with our [Czech crypto tax calculator](/crypto-tax-calculator/) or read the full [Czech crypto tax guide for 2026](/articles/crypto-tax-czech-republic-2026/).
+Keep in mind that e-money tokens are excluded from these exemptions, and deducting purchase costs requires proper transaction records. Estimate your situation with our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/) or read the full [Czech crypto tax guide for 2026](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/).
 
 *This article is for information only and does not constitute legal, tax or investment advice.*
 
@@ -1803,15 +1759,15 @@ The funds sold $21.7 million of Cloudflare: 46,159 shares through ARKK, 8,070 th
 
 The purchases fell on Thursday, 3 December. That day Coinbase closed at $97.38 (down 9.9%) and Circle at $45.61 (down 9.5%). Cloudflare rose 13.2% to $373.65, and that is the stock ARK sold.
 
-%%facts: −9.9%|Coinbase on 3 December; −9.5%|Circle; +13.2%|Cloudflare; $6.2 billion|spot bitcoin ETF outflows in November%%
+Key facts: −9.9% - Coinbase on 3 December; −9.5% - Circle; +13.2% - Cloudflare; $6.2 billion - spot bitcoin ETF outflows in November
 
-The next day, 4 December, bitcoin dropped below $50,000. We covered what followed in [bitcoin below 42,000: liquidations on 4 December](article:btc-42k-crash), the price a day later is in the [rate update for 5 December](article:kurz-20261205), and today's price is on our [bitcoin price page](/bitcoin-price/).
+The next day, 4 December, bitcoin dropped below $50,000. We covered what followed in [bitcoin below 42,000: liquidations on 4 December](https://cryptoczechia.com/articles/bitcoin-below-42000-liquidations-4-december/), the price a day later is in the [rate update for 5 December](https://cryptoczechia.com/articles/bitcoin-price-update-2026-12-05/), and today's price is on our [bitcoin price page](https://cryptoczechia.com/bitcoin-price/).
 
 Background from Decrypt: US spot bitcoin ETFs saw a record $6.2 billion of net outflows in November and about $716 million more left them on Thursday. In that picture ARKB is an inflow, not an outflow.
 
 ## What was happening around it
 
-CoinDesk says bitcoin fell to $51,000, its lowest in more than two years. The trigger was a call from the US National Security Agency for a faster move to post-quantum encryption, which raised fears that the cryptography protecting digital assets faces a nearer threat. How quantum computers relate to bitcoin is explained in [the first part of our quantum noise explainer](article:quantum-noise-p1).
+CoinDesk says bitcoin fell to $51,000, its lowest in more than two years. The trigger was a call from the US National Security Agency for a faster move to post-quantum encryption, which raised fears that the cryptography protecting digital assets faces a nearer threat. How quantum computers relate to bitcoin is explained in [the first part of our quantum noise explainer](https://cryptoczechia.com/articles/quantum-computer-bitcoin-why-the-noise-part-1/).
 
 The Block, citing Glassnode, writes that bitcoin touched its "realized price" near $51,000 for the first time since March 2023. It is a measure analysts compute from on-chain data as the average price at which coins last moved.
 
@@ -1825,23 +1781,19 @@ Cathie Wood wrote on X: "Cathartic and important moment for Bitcoin!" (per Decry
 
 ## ⚠️ What this means for a small investor in Czechia
 
-A few things to keep in mind (the basics are in [what is bitcoin](article:beginner)):
+A few things to keep in mind (the basics are in [what is bitcoin](https://cryptoczechia.com/articles/what-is-bitcoin/)):
 
 - **ARK does not know where the bottom is.** Buying on 3 December does not mean the price turned: the next day bitcoin fell further.
-- **A fund and a private person play by different rules.** A fund must hold its portfolio structure and can wait for years; you may need the money in six months. If you are weighing an ETF against holding coins yourself, see [our cost and tax comparison](/articles/bitcoin-self-custody-vs-spot-etf-etp-5-year-cost-tax-czechia-2026/).
+- **A fund and a private person play by different rules.** A fund must hold its portfolio structure and can wait for years; you may need the money in six months. If you are weighing an ETF against holding coins yourself, see [our cost and tax comparison](https://cryptoczechia.com/articles/bitcoin-self-custody-vs-spot-etf-etp-5-year-cost-tax-czechia-2026/).
 - **Crypto stocks carry double risk.** They depend on both the bitcoin price and the company's own results, which is why they fell about 10% in a single day.
-- **One purchase in a day is not a signal.** It is one data point in a report, not a forecast. If you buy crypto, base it on your horizon, the amount you can afford to lose and the tax consequences in Czechia, which we covered in [crypto tax in Czechia 2026](article:dane). Our [crypto tax calculator](/crypto-tax-calculator/) runs the 3-year and CZK 100,000 tests for you.
-- **Volatility has not gone away.** Ether fell about 11% to $1,488 the same day (The Block). We looked at the longer losing streak in [bitcoin falling eight weeks in a row, per Glassnode](article:btc-8weeks).
+- **One purchase in a day is not a signal.** It is one data point in a report, not a forecast. If you buy crypto, base it on your horizon, the amount you can afford to lose and the tax consequences in Czechia, which we covered in [crypto tax in Czechia 2026](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/). Our [crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/) runs the 3-year and CZK 100,000 tests for you.
+- **Volatility has not gone away.** Ether fell about 11% to $1,488 the same day (The Block). We looked at the longer losing streak in [bitcoin falling eight weeks in a row, per Glassnode](https://cryptoczechia.com/articles/why-is-bitcoin-dropping-eight-week-losing-streak/).
 
 This is not investment advice or a forecast: we retell published trades.
 
 ## Sources
 
-- [Decrypt: Cathie Wood's ARK buys $37 million of crypto stocks and a bitcoin ETF (4 December 2026)](https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf)
-- [CoinDesk: ARK buys the market slump with biggest Coinbase and Circle purchases in months (4 December 2026)](https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months)
-- [The Block: ARK sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle (4 December 2026)](https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140)
-- Cover photo: Mike Peel, CC BY-SA 4.0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange,_Wall_Street_1.jpg)
-- Photo in text: Balon Greyjoy, CC0, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Flag.jpg)
+Full article: https://cryptoczechia.com/articles/ark-buys-crypto-stocks-bitcoin-etf-slump-3-december/
 
 ---
 
@@ -1854,7 +1806,7 @@ URL: https://cryptoczechia.com/articles/post-quantum-cryptography-explained-part
 
 This explainer is based on a video by Bl4ckSheepzStudio (Instagram @bl4cksheepzstudio). We retold it in our own words and added details for readers in Czechia.
 
-Part 1: [why everyone is so loud and who is at risk](article:quantum-noise-p1)
+Part 1: [why everyone is so loud and who is at risk](https://cryptoczechia.com/articles/quantum-computer-bitcoin-why-the-noise-part-1/)
 
 ## 🔐 What happened at the start of the week
 
@@ -1890,7 +1842,7 @@ Elliptic curves work similarly, except you "hop" between points on a curve: star
 
 Bitcoin signs transfers on an elliptic curve called secp256k1. That leads to a subtlety people rarely mention. A bitcoin address is not the public key itself but a fingerprint (hash) of it. As long as you have not spent from an address, the key stays hidden behind the fingerprint. At the moment of the first spend, the whole network sees it.
 
-So how coins sit matters. If an address that has already paid still holds a balance, or an address was reused, the public key is out in the open. Researchers' estimates put roughly a third of all bitcoin in that state: Chaincode Labs gave 6.26 million BTC (31.1%), Glassnode 6.04 million (30.2%), Project Eleven about 6.9 million (around 33%). Methods differ, so "roughly a third" is the honest phrase. What Bitcoin Core developers promise to propose is covered in [Bitcoin developers promise quantum protection](article:btc-pq-plan).
+So how coins sit matters. If an address that has already paid still holds a balance, or an address was reused, the public key is out in the open. Researchers' estimates put roughly a third of all bitcoin in that state: Chaincode Labs gave 6.26 million BTC (31.1%), Glassnode 6.04 million (30.2%), Project Eleven about 6.9 million (around 33%). Methods differ, so "roughly a third" is the honest phrase. What Bitcoin Core developers promise to propose is covered in [Bitcoin developers promise quantum protection](https://cryptoczechia.com/articles/bitcoin-developers-post-quantum-proposals-january-2027/).
 
 ## ⏳ Where the threat comes from
 
@@ -1898,7 +1850,7 @@ The idea has been known for a long time: a sufficiently powerful quantum compute
 
 Preparation started early all the same. Cryptographers designed locks on different maths. On 13 August 2024 the US institute NIST approved the first three standards: FIPS 203 (ML-KEM, key exchange), FIPS 204 (ML-DSA, signatures) and FIPS 205 (SLH-DSA, hash-based signatures). Locks like these are called post-quantum.
 
-What is new this week? First, AI has become seriously good at maths: the agencies' joint statement says frontier models have solved problems that were previously open. Second, rumours spread that an AI lab found something important. On 30 November Anthropic published a theoretical result about lattices, the structures under the new standards. It is asymptotic and has no practical consequences at real key sizes; details are in [Quantum algorithms and bitcoin](article:pq-race-dec2026).
+What is new this week? First, AI has become seriously good at maths: the agencies' joint statement says frontier models have solved problems that were previously open. Second, rumours spread that an AI lab found something important. On 30 November Anthropic published a theoretical result about lattices, the structures under the new standards. It is asymptotic and has no practical consequences at real key sizes; details are in [Quantum algorithms and bitcoin](https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/).
 
 Third, officials were reportedly briefed on findings that are not public. Nobody outside can check that, and the agencies have not named the algorithms.
 
@@ -1906,9 +1858,7 @@ Third, officials were reportedly briefed on findings that are not public. Nobody
 
 For an ordinary person the bottom line is this: no lock has been publicly broken. The joint statement of US agencies of 2 December says recent advances "do not present an immediate and widespread threat" to cryptography. What worries people is the calendar: old locks may fail sooner than planned.
 
-This is where "harvest now, decrypt later" comes in. Encrypted traffic can be recorded today and stored. If a machine that can open old locks appears in ten years, the recordings can be read after the fact. For state secrets, medical data and long-lived business secrets it is serious, which is why browsers moved key exchange to the new scheme first.
-
-Rob Joyce, former NSA director of cybersecurity, put it this way: "This i
+Full article: https://cryptoczechia.com/articles/post-quantum-cryptography-explained-part-2/
 
 ---
 
@@ -1927,7 +1877,7 @@ The NSA warning came first. At the start of the week (1-2 December) the agency r
 
 On 2 December the Office of the National Cyber Director, the NSA and CISA issued a joint statement. The key line: recent advances "do not present an immediate and widespread threat" to the cryptography in use. The same day nine companies (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle) published a shared statement backing the US government guidance and urging migration "as soon as possible".
 
-Shortly before, on 30 November, Anthropic released four lattice-cryptography papers with a Lean 4 formal verification: 132 main statements. The result is theoretical, a quantum algorithm for some Module-LWE problems, the math under the ML-KEM and ML-DSA standards. It is asymptotic and does not work at real key sizes. The papers are not about RSA. We covered the details in [Anthropic and lattices: what was proved](article:pq-race-dec2026).
+Shortly before, on 30 November, Anthropic released four lattice-cryptography papers with a Lean 4 formal verification: 132 main statements. The result is theoretical, a quantum algorithm for some Module-LWE problems, the math under the ML-KEM and ML-DSA standards. It is asymptotic and does not work at real key sizes. The papers are not about RSA. We covered the details in [Anthropic and lattices: what was proved](https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/).
 
 On 3 December NIST weighed in: it reviewed Anthropic's work, "remains confident" in its post-quantum standards and urges faster migration, starting with the highest-risk systems. It also plans a tougher retirement timeline for vulnerable encryption, no date yet.
 
@@ -1947,7 +1897,7 @@ Rob Joyce, a former NSA director of cybersecurity, put it roughly like this: peo
 
 Two threats need to be kept apart. One is a large quantum computer running Shor's algorithm, which breaks RSA, Diffie-Hellman key exchange and elliptic curves. No machine that big exists today. The other is a hypothetical new mathematical attack, classical or found by AI. So far that is rumour. Symmetric encryption such as AES and hash functions are not Shor's target, so "AES is dead" is wrong.
 
-**Ethereum and other coins.** Vitalik Buterin's roadmap (February 2026) lists four quantum-vulnerable parts: BLS signatures in consensus, KZG commitments, ECDSA user accounts and zero-knowledge proof systems. The plan is hash-based signatures in "Lean consensus" and account abstraction through EIP-8141. "Lean [Ethereum](/ethereum-price/)" targets about 2029, and the Ethereum Foundation team says a quantum computer able to attack is not imminent. Other coins on ECDSA or Ed25519 are exposed in principle in the same way.
+**Ethereum and other coins.** Vitalik Buterin's roadmap (February 2026) lists four quantum-vulnerable parts: BLS signatures in consensus, KZG commitments, ECDSA user accounts and zero-knowledge proof systems. The plan is hash-based signatures in "Lean consensus" and account abstraction through EIP-8141. "Lean [Ethereum](https://cryptoczechia.com/ethereum-price/)" targets about 2029, and the Ethereum Foundation team says a quantum computer able to attack is not imminent. Other coins on ECDSA or Ed25519 are exposed in principle in the same way.
 
 **HTTPS.** Key exchange in browsers already uses the hybrid X25519MLKEM768 scheme: Chrome and Edge from version 131, Firefox from 132, Safari 26. According to Cloudflare on 3 December, 73% of human connections already use post-quantum key agreement, and the company moved its full-migration deadline from 2029 to 2027. The weak spot is certificates: they are still classical, with post-quantum ones planned for the first quarter of 2027.
 
@@ -1959,9 +1909,7 @@ Two threats need to be kept apart. One is a large quantum computer running Shor'
 
 Bitcoin signatures rest on elliptic curves, exactly what Shor's algorithm threatens in theory. The key question is which coins have a visible public key. A key is revealed when you spend from an address, and in old formats (P2PK) it is visible from the start.
 
-By researchers' estimates, roughly a third of all bitcoin sits in addresses with an exposed public key. Project Eleven counted about 6.9 million BTC (around 33%): 1.72 million in P2PK, 0.20 million in Taproot and 4.99 million in reused addresses. Chaincode Labs in May 2025 gave 6.26 million (31.1%), Glassnode 6.04 million (30.2%). The numbers depend on the counting method. About 1.1 million of the old P2PK coins are attributed to Satoshi.
-
-For scale: the largest num
+Full article: https://cryptoczechia.com/articles/quantum-computer-bitcoin-why-the-noise-part-1/
 
 ---
 
@@ -2010,15 +1958,15 @@ On 31 December chains shorten the day themselves: according to e15.cz, Lidl and 
 
 ## What this means in practice
 
-Do your main shop on Wednesday 23 December and on Thursday morning. Do not head to a big store after lunch on the 24th. Buy perishables (bread, milk, vegetables) on Thursday before 11:00, and get tins, drinks and gifts earlier. If tech is on your gift list, see [where to buy an iPhone in Prague and what it costs tax free](article:iphone-praha).
+Do your main shop on Wednesday 23 December and on Thursday morning. Do not head to a big store after lunch on the 24th. Buy perishables (bread, milk, vegetables) on Thursday before 11:00, and get tins, drinks and gifts earlier. If tech is on your gift list, see [where to buy an iPhone in Prague and what it costs tax free](https://cryptoczechia.com/articles/where-to-buy-iphone-prague-prices-tax-free/).
 
-If you forget something, you still have petrol stations, on-duty pharmacies, small corner shops and shops at stations. Prices there are usually higher and the choice narrower. A holiday budget is easier to plan when you know [the minimum and average wage in Czechia in 2026, take-home](article:mzdy-2026). Parcels can be collected from parcel lockers around the clock, holidays included.
+If you forget something, you still have petrol stations, on-duty pharmacies, small corner shops and shops at stations. Prices there are usually higher and the choice narrower. A holiday budget is easier to plan when you know [the minimum and average wage in Czechia in 2026, take-home](https://cryptoczechia.com/articles/czech-minimum-average-wage-2026-net-pay/). Parcels can be collected from parcel lockers around the clock, holidays included.
 
-If you are waiting for an online order, check the delivery date, since carriers do not work on holidays as they do on weekdays. And be doubly wary of any "parcel" SMS with a payment link. We covered how to tell a scam in the article [Christmas scams in Czechia](article:xmas-scams-2026), and the general warning signs are in [how to spot a scam SMS in Czechia](/articles/scam-sms-czechia-how-to-spot/).
+If you are waiting for an online order, check the delivery date, since carriers do not work on holidays as they do on weekdays. And be doubly wary of any "parcel" SMS with a payment link. We covered how to tell a scam in the article [Christmas scams in Czechia](https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/), and the general warning signs are in [how to spot a scam SMS in Czechia](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/).
 
 ## 🎄 Banks, post, transport
 
-**Banks.** Bank branches and Česká pošta often close or shorten hours on the holidays, so check with your bank. Ordinary interbank transfers are usually processed only on the next working day, while instant payments do work. If you need a bill paid on time, do not leave it until the evening of 23 December. It is also worth withdrawing holiday cash in advance, and if you are changing currency, check the official ČNB rate in our [currency converter](/currency-converter/) and read [how exchange-office scams work and how to get your money back within three hours](article:smenarna-kurz).
+**Banks.** Bank branches and Česká pošta often close or shorten hours on the holidays, so check with your bank. Ordinary interbank transfers are usually processed only on the next working day, while instant payments do work. If you need a bill paid on time, do not leave it until the evening of 23 December. It is also worth withdrawing holiday cash in advance, and if you are changing currency, check the official ČNB rate in our [currency converter](https://cryptoczechia.com/currency-converter/) and read [how exchange-office scams work and how to get your money back within three hours](https://cryptoczechia.com/articles/prague-exchange-rate-scam-how-to-get-money-back/).
 
 **Post.** Holiday hours depend on the branch: some are closed, others open until noon. Check yours on the Česká pošta website or app. The post office announces the last posting day for parcels to arrive before *Štědrý den* ahead of the holidays.
 
@@ -2030,12 +1978,8 @@ If you are waiting for an online order, check the delivery date, since carriers 
 - 31 December: holiday timetable, the metro runs extended hours until about 2:30 on 1 January, every 10 minutes;
 - 1 January 2027: Sunday timetable, daytime service from 7:00.
 
-The times on the site are approximate and may differ by type of transport. Check your own line in the app or on pid.cz. For tickets and payment rules, see [Prague metro tickets](article:mhd-jizdenka).
+The times on the site are approximate and may differ by type of transport. Check your own line in the app or on pid.cz. For tickets and payment rules, see [Prague metro tickets](https://cryptoczechia.com/articles/prague-metro-ticket-prices-how-to-buy/).
 
-Looking for things to do? Markets, events and tips for children are in [Christmas in Prague 2026 (in Czech)](/cs/clanky/vanoce-v-praze-2026-program-trhy-akce-pro-deti/). Gift does not fit? See [how to return or exchange it](article:vraceni-darku-2026).
-
-## What a shop risks if it breaks the law
-
-Compliance is monitored by the [Czech Trade Inspection (*Česká obchodní inspekce*, ČOI)](https://www.coi.gov.cz/). The fine for breaking the ban can reach 1,000,000 Kč, and for a repeat offence the ceiling rises to 5,000,000 Kč. Ins
+Full article: https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/
 
 ---

@@ -23,7 +23,7 @@ Dlužník dá bitcoiny do zástavy a dostane peníze. **LTV (loan-to-value)** je
 
 Když ty mince klesnou na 85 dolarů, dluh 74 je už 87 % zástavy. **Margin call** je výzva věřitele k doplnění zástavy nebo částečnému splacení. Podle CNBC je na reakci 12 hodin a cenová hladina, která margin call spouští, je v podané smlouvě začerněná.
 
-Pojmy jako páka, margin call a likvidace krok za krokem vysvětluje náš [průvodce bitcoinem pro začátečníky](article:beginner), stručné definice najdete ve [slovníku kryptoměn](/cs/slovnik/). Jak nucené prodeje dopadly na drobné obchodníky v listopadu, popisuje článek [Páka a likvidace: lekce z listopadu](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/).
+Pojmy jako páka, margin call a likvidace krok za krokem vysvětluje náš [průvodce bitcoinem pro začátečníky](https://cryptoczechia.com/cs/clanky/co-je-bitcoin/), stručné definice najdete ve [slovníku kryptoměn](https://cryptoczechia.com/cs/slovnik/). Jak nucené prodeje dopadly na drobné obchodníky v listopadu, popisuje článek [Páka a likvidace: lekce z listopadu](https://cryptoczechia.com/cs/clanky/paka-a-likvidace-lekce-z-listopadu/).
 
 ## Co znamená „věřitel může prodat bez varování“
 
@@ -33,7 +33,7 @@ Podle CNBC může věřitel při dosažení 87 % hodnoty zástavy prodat část 
 
 Cena zástavy při čerpání není zveřejněna. Použijeme-li pokles o 15 % na obchodní rozpětí z 30. listopadu (přibližně 57 800 až 60 600 dolarů), vyjde pásmo zhruba 49 200 až 51 500 dolarů (FinancialMarkets.com, CNBC). Analytik Adam Morgan McCarthy z LO:TECH odhaduje 50 000 až 51 000. Jsou to odhady, ne údaje z dokumentu.
 
-V pátek bitcoin klesl na 50 018 dolarů, nejníže téměř za tři roky (CNBC, Coin Metrics), a podle FinancialMarkets.com odpoledne pod toto pásmo spadl. Příčiny poklesu viz článek o [reakci trhu na kvantovou paniku](article:pq-race-dec2026) a [kurzovní poznámku k bitcoinu z 4. prosince](article:kurz-20261204). Akcie společnosti od začátku roku 2026 ztratily téměř 70 % (Crypto Briefing).
+V pátek bitcoin klesl na 50 018 dolarů, nejníže téměř za tři roky (CNBC, Coin Metrics), a podle FinancialMarkets.com odpoledne pod toto pásmo spadl. Příčiny poklesu viz článek o [reakci trhu na kvantovou paniku](https://cryptoczechia.com/cs/clanky/postkvantovy-zavod-kryptoprumyslu-prosinec-2026/) a [kurzovní poznámku k bitcoinu z 4. prosince](https://cryptoczechia.com/cs/clanky/kurz-bitcoinu-2026-12-04/). Akcie společnosti od začátku roku 2026 ztratily téměř 70 % (Crypto Briefing).
 
 ## ✅ Co je potvrzeno a co ne
 
@@ -50,7 +50,7 @@ V pátek bitcoin klesl na 50 018 dolarů, nejníže téměř za tři roky (CNBC,
 
 - Nový formulář 8-K či jiné podání u SEC zmiňující margin call, doplnění zástavy nebo prodej.
 - Vyjádření společnosti nebo věřitele.
-- Bitcoin poblíž pásem 49 200 až 51 500 a 50 000 až 51 000 dolarů, která uvedli CNBC a analytik LO:TECH ([aktuální cena bitcoinu](/cs/cena-bitcoinu/)); hladina margin callu je začerněná.
+- Bitcoin poblíž pásem 49 200 až 51 500 a 50 000 až 51 000 dolarů, která uvedli CNBC a analytik LO:TECH ([aktuální cena bitcoinu](https://cryptoczechia.com/cs/cena-bitcoinu/)); hladina margin callu je začerněná.
 
 Toto není investiční doporučení ani předpověď.
 
@@ -82,9 +82,9 @@ Je psaný pro ty, kdo o bitcoinu slyšeli, ale nikdy nezačali: pro starší lid
 
 Nejde o investiční doporučení.
 
-Bitcoin je teď ve zprávách kvůli propadu. Podle naší [poznámky o kurzu z 5. prosince](article:kurz-20261205) stál 5. prosince v 16:30 pražského času **42 845 dolarů**, tedy o **15,8 % méně než o den dříve**. To není důvod k panice ani ke koupi. Je to ukázka hlavní vlastnosti bitcoinu: jeho cena se může za několik hodin silně změnit a peníze lze ztratit.
+Bitcoin je teď ve zprávách kvůli propadu. Podle naší [poznámky o kurzu z 5. prosince](https://cryptoczechia.com/cs/clanky/kurz-bitcoinu-2026-12-05/) stál 5. prosince v 16:30 pražského času **42 845 dolarů**, tedy o **15,8 % méně než o den dříve**. To není důvod k panice ani ke koupi. Je to ukázka hlavní vlastnosti bitcoinu: jeho cena se může za několik hodin silně změnit a peníze lze ztratit.
 
-Proč trh v posledních dnech klesal, rozebíráme zvlášť, například v textu o [likvidacích 4. prosince](article:btc-42k-crash). Likvidací se rozumí násilné uzavření sázky na půjčené peníze, když cena jde proti ní; podrobně to vysvětluje lekce 7.
+Proč trh v posledních dnech klesal, rozebíráme zvlášť, například v textu o [likvidacích 4. prosince](https://cryptoczechia.com/cs/clanky/bitcoin-pod-42000-likvidace-4-prosince/). Likvidací se rozumí násilné uzavření sázky na půjčené peníze, když cena jde proti ní; podrobně to vysvětluje lekce 7.
 
 > **Hlavní:** Bitcoin vznikl 3. ledna 2009 a mincí nikdy nebude víc než 21 milionů. Platbu nelze vzít zpět a cena silně kolísá: 5. prosince spadla za den o 15,8 %.
 
@@ -150,9 +150,7 @@ Verzí „proč“ je na internetu hodně, proto zůstaneme u toho, co lze pře�
 
 **První. Odborný článek z roku 2008.** Úvod popisuje problém takto: obchod na internetu se téměř výhradně spoléhá na finanční instituce jako důvěryhodné prostředníky (*Commerce on the Internet has come to rely almost exclusively on financial institutions serving as trusted third parties*). Systém funguje „dost dobře pro většinu transakcí“, ale trpí „vrozenými slabinami modelu založeného na důvěře“. Zcela nevratné platby například nejsou možné, protože banky musí řešit spory; to zvyšuje náklady a „odřezává možnost malých příležitostných plateb“.
 
-Závěr autora: potřebujeme platební systém „založený na kryptografickém důkazu místo důvěry“ (*based on cryptographic proof instead of trust*), kde se dvě strany vyrovnají přímo, bez důvěryhodné třetí strany.
-
-**Druhé. Příspěvek z roku 2009.** Dne 11. února 2009 Nakamoto nap
+Full article: https://cryptoczechia.com/cs/clanky/co-je-bitcoin/
 
 ---
 
@@ -173,12 +171,12 @@ Ne — nic nepotvrzuje, že 50 BTC převedených 5. prosince 2026 v bloku 978 87
 
 ## 🔗 Co ukazuje blockchain
 
-Transakce `31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140` je vidět na dvou nezávislých veřejných prohlížečích bloků: [mempool.space](https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140) a [blockstream.info](https://blockstream.info/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140). V 10:42 UTC (11:42 v Praze) byla mezi nepotvrzenými transakcemi, s poplatkem 1 219 [satoshi](/cs/satoshi-prevodnik/).
+Transakce `31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140` je vidět na dvou nezávislých veřejných prohlížečích bloků: [mempool.space](https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140) a [blockstream.info](https://blockstream.info/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140). V 10:42 UTC (11:42 v Praze) byla mezi nepotvrzenými transakcemi, s poplatkem 1 219 [satoshi](https://cryptoczechia.com/cs/satoshi-prevodnik/).
 
 - **Co se utrácí.** Jeden výstup 50 BTC typu pay-to-public-key (P2PK), vytvořený odměnou za těžbu bloku 30 178. Časová značka bloku: 18. prosince 2009, 00:56 UTC. Tento výstup nebyl nikdy utracen.
 - **Prach.** Spolu s ním se utrácejí čtyři drobné výstupy („prach“) po 546 až 548 satoshi, dohromady 2 188 satoshi. Podle všeho je na příslušnou adresu v průběhu let poslali cizí lidé.
 - **Kam to jde.** Vše míří na jedinou novou adresu typu P2WSH (`bc1qtsua306cz56dkgty77d6klr86sz0segh8sul8lcavrecclyn4xmsldkaul`): 50,00000969 BTC.
-- **Kolik to stojí.** Při kurzu asi 42 549 USD za bitcoin (kurz CoinGecko v době psaní) zhruba 2,1 milionu dolarů. Aktuální kurz najdete na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
+- **Kolik to stojí.** Při kurzu asi 42 549 USD za bitcoin (kurz CoinGecko v době psaní) zhruba 2,1 milionu dolarů. Aktuální kurz najdete na stránce [cena bitcoinu](https://cryptoczechia.com/cs/cena-bitcoinu/).
 
 | Položka | Hodnota |
 |---|---|
@@ -203,7 +201,7 @@ Blok 30 178 v souboru je, se stejným veřejným klíčem jako ve výstupu. To z
 
 **Co se změnilo po první verzi.** Média uvedla, že Arkham označil štítek za důsledek průniku do svých systémů. [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis) přináší i rozbor, podle kterého mince pocházejí z odměny bloku 30 178 a se Satoshim nesouvisejí; podle této verze štítek vznikl proto, že blok je na seznamu „možných Patoshiho bloků“. Zda šlo u Arkhamu o hack, nebo o chybu, nelze z otevřených zdrojů určit.
 
-Začínáte? Náš [průvodce bitcoinem pro začátečníky](article:beginner) srozumitelně vysvětluje peněženky, klíče i blockchain.
+Začínáte? Náš [průvodce bitcoinem pro začátečníky](https://cryptoczechia.com/cs/clanky/co-je-bitcoin/) srozumitelně vysvětluje peněženky, klíče i blockchain.
 
 ## Stalo se to už dříve?
 
@@ -215,7 +213,7 @@ Tentokrát je to jinak: blok 30 178 na seznamu vzoru je. I tak z toho nelze děl
 
 Přímou souvislost data neukazují. Výstupy P2PK ukládají veřejný klíč přímo do blockchainu, a proto se takové mince objevují v kvantové debatě: hypotetický dostatečně výkonný kvantový počítač by mohl z veřejného klíče odvodit soukromý. Je to vidět přímo v odměně bloku 30 178: v jejím skriptu je veřejný klíč.
 
-Dne 3. prosince podle [CoinDesku](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years) čtyři peněženky nečinné asi 17 let přesunuly po 50 BTC na nové adresy, den poté, c
+Full article: https://cryptoczechia.com/cs/clanky/50-btc-z-roku-2009-v-pohybu-satoshi-blockchain/
 
 ---
 
@@ -226,7 +224,7 @@ Pondělí 14. prosince. V tomto vydání jsou tři témata a spojuje je jedna ot
 
 > **Hlavní body:** K 1. červenci 2026 ČNB udělila 11 povolení ke kryptoslužbám, ale licence nenahrazuje kompenzační schéma: pokud poskytovatel mince nevrátí, žádná „záchranná síť“ neexistuje. Příjmy z převodu kryptoaktiv (kromě EMT) jsou osvobozeny, pokud jejich úhrn za rok nepřesáhne 100 000 Kč. Podle analýzy developera Central Group se v Praze připravují projekty na 165 000 bytů a zhruba polovina z nich je stále v povolovacích řízeních.
 
-%%facts: 11|povolení udělila ČNB k 1. červenci 2026; 100 000 Kč|roční limit osvobození příjmů z převodu kryptoaktiv (mimo EMT); 165 000|bytů v přípravě v Praze; 186 700 Kč/m²|nabídková cena novostaveb podle Deloitte, 3. čtvrtletí 2026%%
+Key facts: 11 - povolení udělila ČNB k 1. červenci 2026; 100 000 Kč - roční limit osvobození příjmů z převodu kryptoaktiv (mimo EMT); 165 000 - bytů v přípravě v Praze; 186 700 Kč/m² - nabídková cena novostaveb podle Deloitte, 3. čtvrtletí 2026
 
 ## Téma 1. Trhy: u koho leží vaše mince po MiCA a kolik stojí krypto karta
 
@@ -278,11 +276,11 @@ Pokud firma v EU není regulovaná vůbec, nemusí existovat žádná ochrana po
 
 Pokud služba licenci nemá, ČNB radí zvážit přesun aktiv k licencovanému poskytovateli nebo do vlastní peněženky. Který model je pro vás lepší, závisí na částce a na tom, zda jste ochotni za klíče odpovídat sami. Univerzální odpověď neexistuje. Jak poskytovatele ověřit krok za krokem, najdete v tématu 2.
 
-Jak funguje vlastní správa klíčů: [studená, hardwarová a burzovní peněženka](/cs/clanky/krypto-penezenka/) a [seed fráze z 12 slov](/cs/clanky/seed-fraze-12-slov-jak-funguje/).
+Jak funguje vlastní správa klíčů: [studená, hardwarová a burzovní peněženka](https://cryptoczechia.com/cs/clanky/krypto-penezenka/) a [seed fráze z 12 slov](https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/).
 
 ### Krypto karta: co stojí za nákupem za 5 000 Kč
 
-Většina krypto karet používaných v Česku vede účet v eurech. Na českém terminálu proběhnou dvě konverze za sebou: kryptoaktivum se změní na eura,
+Full article: https://cryptoczechia.com/cs/clanky/vydani-3-uschova-bitcoinu-165-tisic-bytu-2026/
 
 ---
 
@@ -295,7 +293,7 @@ Zkoušíme nový formát: jedno velké vydání, tři témata, každé s vlastn�
 
 > **Nejdůležitější za týden:** bitcoin od večera 5. prosince získal v korunách zpět asi 10 % po pádu na minimum za téměř tři roky; inflace v Česku v listopadu 2,4 %, stejně jako v říjnu; ČNB rozhoduje o sazbě 4 % ve čtvrtek 17. prosince; průměrná sazba hypoték v prosinci 5,81 % místo 5,96 %.
 
-%%facts: 1,08 mil. Kč|bitcoin večer 12.12.; 2,4 %|inflace v listopadu; 17.12.|zasedání ČNB a ECB; 5,81 %|Hypoindex, prosinec%%
+Key facts: 1,08 mil. Kč - bitcoin večer 12.12.; 2,4 % - inflace v listopadu; 17.12. - zasedání ČNB a ECB; 5,81 % - Hypoindex, prosinec
 
 ## Téma 1. Trhy: víkendový propad a odraz asi o 10 %
 
@@ -307,7 +305,7 @@ Zkoušíme nový formát: jedno velké vydání, tři témata, každé s vlastn�
 
 V pátek 4. prosince přes den stál bitcoin kolem 51 000 dolarů. Do soboty 5. prosince cena klesla asi na 40 800 dolarů, tedy asi o 20 % (data CoinGecko a Cointelegraph). Podle Cointelegraphu je to nejnižší úroveň za téměř tři roky a zhruba o 68 % pod historickým maximem 126 200 dolarů z října 2025 ([Cointelegraph, 7.12.2026](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week)).
 
-Výprodej podnítilo nucené uzavírání pákových pozic: podle propočtů CoinDesku bylo na futures v sobotu i v neděli zlikvidováno po 5,6 mld. dolarů ([CoinDesk, 7.12.2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)). Zdroje jednotnou příčinu propadu neuvádějí. Tento týden trh hodně řešil plán kvantové ochrany bitcoinu, o kterém jsme psali zvlášť: [devět velkých firem podpořilo kvantovou obranu bitcoinu](/cs/clanky/kvantova-obrana-bitcoinu-instituce-podpora/).
+Výprodej podnítilo nucené uzavírání pákových pozic: podle propočtů CoinDesku bylo na futures v sobotu i v neděli zlikvidováno po 5,6 mld. dolarů ([CoinDesk, 7.12.2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)). Zdroje jednotnou příčinu propadu neuvádějí. Tento týden trh hodně řešil plán kvantové ochrany bitcoinu, o kterém jsme psali zvlášť: [devět velkých firem podpořilo kvantovou obranu bitcoinu](https://cryptoczechia.com/cs/clanky/postkvantovy-zavod-kryptoprumyslu-prosinec-2026/).
 
 Velcí držitelé se zachovali různě. Společnost Strategy dokoupila 500 BTC za průměrnou cenu 48 270 dolarů, zatímco britská Smarter Web prodala 805 BTC a splatila úvěrovou linku u Coinbase (CoinDesk, tamtéž).
 
@@ -329,7 +327,7 @@ Ve středu 9. prosince Federální rezervní systém USA jednomyslně, 12 hlasy 
 
 Ceny podle CoinGecka na sobotní večer, kurz podle fixingu ČNB ([kurzovní lístek č. 238](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=11.12.2026)). Důležitá poznámka: růst o asi 10 % se počítá od večera 5. prosince, tedy téměř od dna. Při srovnání se začátkem prosince je bitcoin stále levnější.
 
-**Co to znamená pro čtenáře v Česku.** Pro daně v Česku nehraje roli denní cena, ale to, kolik mincí držíte a za jakou částku je za rok prodáte. Osvobození od daně platí při držení delším než tři roky, nebo pokud celkový příjem z prodejů za rok nepřesáhne 100 000 Kč. Podrobně v [našem rozboru daně z kryptoměn](/cs/clanky/dane-z-kryptomen-2026/). Prodej v panice může sníst daňovou výhodu i zisk.
+**Co to znamená pro čtenáře v Česku.** Pro daně v Česku nehraje roli denní cena, ale to, kolik mincí držíte a za jakou částku je za rok prodáte. Osvobození od daně platí při držení delším než tři roky, nebo pokud celkový příjem z prodejů za rok nepřesáhne 100 000 Kč. Podrobně v [našem rozboru daně z kryptoměn](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/). Prodej v panice může sníst daňovou výhodu i zisk.
 
 ## Téma 2. Peníze a rozhodnutí: inflace 2,4 % a čtvrtek v ČNB
 
@@ -351,7 +349,7 @@ Proč se to týká každého: na sazbě ČNB závisejí úroky z hypoték a úv�
 
 ### Web ČNB funguje jen z Česka a Slovenska
 
-Od 11. prosince ČNB omezila přístup ke svému webu a dalším systémům: „Přístupy k webu a dalším systémům ČNB jsou do odvolání omezeny pouze na Českou republiku a Slovensko“ ([ČNB](https://www.cnb.cz/cs/)). Do odvolání se tedy web
+Full article: https://cryptoczechia.com/cs/clanky/tyden-v-cesku-12-prosince-2026-bitcoin-inflace-hypoteky/
 
 ---
 
@@ -364,7 +362,7 @@ Přišla první výplata a vy vybíráte 1 000 korun z bankomatu u metra. Za mě
 
 Všechny částky níže pocházejí z oficiálních ceníků a sazebníků bank platných v prosinci 2026. Data účinnosti ceníků najdete v části „Zdroje“. Banky mění podmínky několikrát do roka, proto si před založením účtu otevřete aktuální ceník svého tarifu: je to PDF na webu banky, obvykle v sekci „Ceník“ nebo „Sazebník“.
 
-%%facts: 0 Kč|vedení účtu v základním tarifu u 10 bank; 35–49 Kč|cizí bankomat v ČR u Air Bank, ČS, ČSOB, KB, UniCredit; 100 000 EUR|pojištění vkladů na klienta v jedné bance; 9. 7. 2027|termín pro odchozí okamžité platby v eurech%%
+Key facts: 0 Kč - vedení účtu v základním tarifu u 10 bank; 35–49 Kč - cizí bankomat v ČR u Air Bank, ČS, ČSOB, KB, UniCredit; 100 000 EUR - pojištění vkladů na klienta v jedné bance; 9. 7. 2027 - termín pro odchozí okamžité platby v eurech
 
 ## Ve zkratce: jaká banka pro koho
 
@@ -411,17 +409,7 @@ Další náklady se skrývají v drobnostech. V České spořitelně stojí při
 
 Tahle položka ceníku ujídá peníze nejčastěji. Banka si účtuje poplatek za výběr z „cizího“ bankomatu a provozovatel bankomatu může přidat vlastní. Poplatek provozovatele banka neovlivní: zobrazí se na obrazovce před potvrzením a v tu chvíli lze výběr ještě zrušit.
 
-| Banka a tarif | Vlastní a partnerské bankomaty | Cizí bankomat v ČR | V zahraničí |
-|---|---|---|---|
-| Česká spořitelna, Standard | 0 Kč | 40 Kč | 40 Kč v eurech, 125 Kč v jiných měnách, 5 Kč v bankomatech skupiny Erste |
-| Česká spořitelna, Plus | 0 Kč | 40 Kč | jako Standard, ale bankomaty Erste zdarma |
-| ČSOB Plus Konto | 0 Kč | 40 Kč | 40 Kč v eurech v EU/EHP, 100 Kč v ostatních případech |
-| Komerční banka, Start | 0 Kč ve sdílené síti | 49 Kč | 49 Kč ve Vybraných evropských státech, 99 Kč jinde |
-| Komerční banka, Standard | 0 Kč ve sdílené síti | 2 výběry na kartu měsíčně zdarma, dál 49 Kč | totéž, mimo vybrané státy 99 Kč |
-| Raiffeisenbank, CHYTRÝ | 0 Kč | 0 Kč | 0 Kč |
-| Air Bank | 0 Kč ve vlastních a sdílených | 35 Kč | 35 Kč v EU, 100 Kč mimo EU |
-| Fio banka | 0 Kč | 0 Kč | 0 Kč |
-| mBank, mKonto | 0 Kč v Planet Cash s logem mBank | 0 Kč od 1 500
+Full article: https://cryptoczechia.com/cs/clanky/jakou-banku-vybrat-v-cesku-2027-ucty-poplatky-karty-prevody/
 
 ---
 
@@ -432,9 +420,9 @@ Další dopis od pronajímatele s novou výší nájmu, kalkulačka v telefonu a
 
 > **Hlavní:** Občané EU obvykle dosáhnou na hypotéku s přechodným pobytem, u občanů třetích zemí řada bank vyžaduje trvalý pobyt. Vlastních peněz potřebujete nejméně 20 % ceny, průměrná nabídková sazba podle Swiss Life Hypoindexu byla v prosinci 2026 na 5,81 %. Daň z nabytí nemovitých věcí je zrušená, zůstává ale odhad, poplatky katastru a povinné pojištění.
 
-%%facts: 80 %|maximální LTV podle ČNB; 5,81 %|průměrná sazba, Hypoindex prosinec 2026; 28 778 Kč|splátka úvěru 4,8 mil. na 30 let; 2 000 Kč|poplatek za návrh na vklad%%
+Key facts: 80 % - maximální LTV podle ČNB; 5,81 % - průměrná sazba, Hypoindex prosinec 2026; 28 778 Kč - splátka úvěru 4,8 mil. na 30 let; 2 000 Kč - poplatek za návrh na vklad
 
-Tento průvodce shrnuje pravidla platná v prosinci 2026: co píšou samy banky ve svých metodikách, jaké limity platí u ČNB, kolik úvěr stojí podle čerstvého indexu sazeb a co se děje po podpisu smlouvy. Pokud zatím bydlíte v nájmu a zvažujete vlastní bydlení, začněte rozborem, [o kolik může pronajímatel zvýšit nájem](/cs/clanky/zvyseni-najemneho-2026-o-kolik-muze-pronajimatel-zvysit-najem/): to je váš srovnávací bod.
+Tento průvodce shrnuje pravidla platná v prosinci 2026: co píšou samy banky ve svých metodikách, jaké limity platí u ČNB, kolik úvěr stojí podle čerstvého indexu sazeb a co se děje po podpisu smlouvy. Pokud zatím bydlíte v nájmu a zvažujete vlastní bydlení, začněte rozborem, [o kolik může pronajímatel zvýšit nájem](https://cryptoczechia.com/cs/clanky/zvyseni-najemneho-2026-o-kolik-muze-pronajimatel-zvysit-najem/): to je váš srovnávací bod.
 
 ## Může si cizinec v Česku vůbec koupit byt
 
@@ -476,7 +464,7 @@ Tato banka má ještě dvě pravidla, která je dobré znát předem. Pokud je h
 | Třetí země, dlouhodobý pobyt | Část bank odmítne, šance tam, kde jste dlouholetý klient |
 | Bez pobytu v Česku | Jen jako spolužadatel s manželem s pobytem, příjem se nezapočítá |
 
-Obě metodiky hledí na příjem: Raiffeisenbank přímo vyžaduje příjem ze zdrojů v ČR nebo poukazovaný do banky v ČR. Mzda chodící na český účet a historie tohoto účtu řeknou bance víc než jakákoli potvrzení ze zahraničí. Pokud ještě nemáte banku pro výplatu, pomůže průvodce [český bankovní účet pro cizince](/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/).
+Obě metodiky hledí na příjem: Raiffeisenbank přímo vyžaduje příjem ze zdrojů v ČR nebo poukazovaný do banky v ČR. Mzda chodící na český účet a historie tohoto účtu řeknou bance víc než jakákoli potvrzení ze zahraničí. Pokud ještě nemáte banku pro výplatu, pomůže průvodce [český bankovní účet pro cizince](https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/).
 
 ## 🏦 Limity ČNB pro rok 2026: LTV, DSTI a DTI
 
@@ -499,7 +487,7 @@ Poslední změnou samotných závazných limitů bylo právě vypnutí DTI. Na j
 
 ### Co je doporučené
 
-Vedle závazného limitu má ČNB doporučení pro poskytovatele. Jeho aktuální znění bylo zveřejněno 15. prosince 2025 a poskytovatelům se doporučuje postupovat podle něj **nejpozději od 1. dubna 20
+Full article: https://cryptoczechia.com/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/
 
 ---
 
@@ -510,9 +498,9 @@ Ráno všedního dne, pražská tramvaj cestou do práce. Otevřete aplikaci a v
 
 > **Hlavní:** Nabídka bitcoinu je známa předem: nikdy ne víc než 21 milionů mincí, odměna za blok od dubna 2024 činí 3,125 BTC. Krátkodobé pohyby většinou vysvětlují peníze, ne mince: toky do spotových ETF, sazby centrálních bank, páka na derivátech a kurz dolaru ke koruně. Níže rozebíráme každou sílu na doložených událostech z let 2024–2026, bez předpovědí a rad.
 
-%%facts: 21 mil.|maximum bitcoinů; 3,125 BTC|odměna za blok od 20. 4. 2024; 6,2 mld. $|odliv ze spotových ETF v USA v listopadu 2026; 4,00 %|2T repo ČNB od 6. 11. 2026; 22,647 Kč|kurz dolaru ČNB k 11. 12. 2026%%
+Key facts: 21 mil. - maximum bitcoinů; 3,125 BTC - odměna za blok od 20. 4. 2024; 6,2 mld. $ - odliv ze spotových ETF v USA v listopadu 2026; 4,00 % - 2T repo ČNB od 6. 11. 2026; 22,647 Kč - kurz dolaru ČNB k 11. 12. 2026
 
-Článek je vzdělávací. Nenajdete v něm obchodní signály, předpovědi ceny ani doporučení cokoli kupovat či prodávat. Aktuální graf a přepočet na koruny a eura najdete na stránce [cena bitcoinu](/cs/cena-bitcoinu/).
+Článek je vzdělávací. Nenajdete v něm obchodní signály, předpovědi ceny ani doporučení cokoli kupovat či prodávat. Aktuální graf a přepočet na koruny a eura najdete na stránce [cena bitcoinu](https://cryptoczechia.com/cs/cena-bitcoinu/).
 
 ## Odkud se vlastně bere „kurz bitcoinu“
 
@@ -539,7 +527,7 @@ První síla je nejpředvídatelnější. Nové bitcoiny vznikají jen jako odm�
 | Čtvrtý | 20. 4. 2024 | 840 000 | 3,125 BTC |
 | Pátý (odhad) | 2028 | 1 050 000 | 1,5625 BTC |
 
-Proč jde datum dalšího halvingu určit jen přibližně? Protože síť se řídí bloky, ne kalendářem. Každých 2 016 bloků síť přepočítá obtížnost těžby tak, aby tento úsek trval zhruba dva týdny, tedy 1 209 600 sekund, jak uvádí dokumentace pro vývojáře. V průměru to je jeden blok za 10 minut neboli 144 bloků denně. Když těžaři připojí nové vybavení, bloky nějakou dobu přibývají rychleji a halving se posune o něco dřív. Živý odpočet do bloku 1 050 000 najdete na naší stránce [bitcoin halving](/cs/bitcoin-halving/).
+Proč jde datum dalšího halvingu určit jen přibližně? Protože síť se řídí bloky, ne kalendářem. Každých 2 016 bloků síť přepočítá obtížnost těžby tak, aby tento úsek trval zhruba dva týdny, tedy 1 209 600 sekund, jak uvádí dokumentace pro vývojáře. V průměru to je jeden blok za 10 minut neboli 144 bloků denně. Když těžaři připojí nové vybavení, bloky nějakou dobu přibývají rychleji a halving se posune o něco dřív. Živý odpočet do bloku 1 050 000 najdete na naší stránce [bitcoin halving](https://cryptoczechia.com/cs/bitcoin-halving/).
 
 Z těchto čísel se snadno spočítá, kolik nových mincí přichází na trh. Od dubna 2024 je to 144 × 3,125 = **zhruba 450 BTC denně**. Po halvingu v roce 2028 to bude zhruba 225 BTC. Podle bitcoin.org klesne odměna za blok na nulu přibližně kolem roku 2140, potom budou těžaři žít jen z poplatků.
 
@@ -560,7 +548,7 @@ Listopad 2026 ukázal, jak to funguje opačným směrem:
 - Samotný bitcoin za listopad ztratil zhruba 23 %. Podle CoinDesku to byl nejhorší měsíc od června 2022.
 - Celková aktiva burzovních produktů na bitcoin po celém světě činila na konci měsíce 84,3 miliardy dolarů.
 
-Porovnejte tyto částky s 22,5 milionu dolarů modelové denní emise z předchozí kapitoly. Jeden den odlivu ve výši 423,5 milionu dolarů odp
+Full article: https://cryptoczechia.com/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/
 
 ---
 
@@ -575,7 +563,7 @@ Společnost **Partners Banka, a.s.** se zapsala do evropského registru poskytov
 
 Povolení Partners Banky pokrývá **službu kódu „g“**, tedy přijímání a předávání pokynů k obchodování s kryptoaktivy jménem klientů v České republice. Produkt banka veřejně oznámila 5. srpna 2026 a v mobilní aplikaci jej spustila **10. srpna 2026** s minimální investicí **500 Kč**. Samotnou realizaci obchodů i úschovu (custody) zajišťuje licencovaný český partner podle MiCA, nikoli vlastní samostatná blockchainová peněženka banky.
 
-Současně Česká národní banka (ČNB) rozvíjí vlastní technologické projekty: pilotní tokenizaci dluhopisů na technologii DLT a [testovací portfolio digitálních aktiv](/cs/clanky/cnb-bitcoin-testovaci-portfolio-rok/) v objemu 1 milion USD pro výzkumné účely. Pro běžného investora v Česku tak dnes existují tři odlišné cesty k Bitcoinu.
+Současně Česká národní banka (ČNB) rozvíjí vlastní technologické projekty: pilotní tokenizaci dluhopisů na technologii DLT a [testovací portfolio digitálních aktiv](https://cryptoczechia.com/cs/clanky/cnb-bitcoin-testovaci-portfolio-rok/) v objemu 1 milion USD pro výzkumné účely. Pro běžného investora v Česku tak dnes existují tři odlišné cesty k Bitcoinu.
 
 ## ⚖️ Srovnání tří hlavních cest v Česku (2026)
 
@@ -590,17 +578,17 @@ Současně Česká národní banka (ČNB) rozvíjí vlastní technologické proj
 
 ### 1. Nákup přímo v bankovní aplikaci
 
-Hlavním přínosem bankovního řešení je odstranění komplikací při převodu korun na externí burzy, které popisuje náš přehled [české banky a kryptoměny](/cs/clanky/ceske-banky-a-kryptomeny-2026-sepa-platby-blokace-uctu-mica/). Nevýhodou je závislost na úschově třetí strany namísto přímého držení privátních klíčů, třeba na [hardwarové peněžence](/cs/clanky/krypto-penezenka/).
+Hlavním přínosem bankovního řešení je odstranění komplikací při převodu korun na externí burzy, které popisuje náš přehled [české banky a kryptoměny](https://cryptoczechia.com/cs/clanky/ceske-banky-a-kryptomeny-2026-sepa-platby-blokace-uctu-mica/). Nevýhodou je závislost na úschově třetí strany namísto přímého držení privátních klíčů, třeba na [hardwarové peněžence](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
 
 ### 2. Fyzicky kryté Bitcoin ETP na burze Xetra
 
-Evropské fyzicky kryté Bitcoin ETP spadají právně pod cenné papíry (MiFID II), nejde o kryptoaktiva. Hlavní příklady jsou **CoinShares Physical BTC** (roční TER `0,15 %`, 5leté TCO `1,97 %` dle naší [výzkumné studie CC-RES-2026-01](/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/)), **21Shares Bitcoin Core** (akční TER `0,10 %` do 30. června 2027, poté `0,21 %`; TCO `2,21 %`) a **Fidelity Physical BTC** (`0,25 %` TER; TCO `2,46 %`).
+Evropské fyzicky kryté Bitcoin ETP spadají právně pod cenné papíry (MiFID II), nejde o kryptoaktiva. Hlavní příklady jsou **CoinShares Physical BTC** (roční TER `0,15 %`, 5leté TCO `1,97 %` dle naší [výzkumné studie CC-RES-2026-01](https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/)), **21Shares Bitcoin Core** (akční TER `0,10 %` do 30. června 2027, poté `0,21 %`; TCO `2,21 %`) a **Fidelity Physical BTC** (`0,25 %` TER; TCO `2,46 %`).
 
-Zásadní změnu přinesl **zákon č. 360/2025 Sb.** s účinností od **1. ledna 2026**: zrušil roční limit osvobození 40 milionů Kč pro cenné papíry a podíly po uplynutí 3letého časového testu, zatímco **u přímých kryptoaktiv strop 40 milionů Kč v platnosti zůstal**. U velmi vysokých prodejů výrazně nad 40 mil. Kč ročně tak mají ETP daňovou výhodu; pro běžné investory srovnává přesné náklady naše analýza [vlastní Bitcoin vs. ETF/ETP: 5leté náklady a daně](/cs/clanky/vlastni-drzeni-bitcoinu-vs-etf-etp-naklady-a-dane-v-cesku-2026/). Kdy vám uplynou tři roky, spočítá [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+Zásadní změnu přinesl **zákon č. 360/2025 Sb.** s účinností od **1. ledna 2026**: zrušil roční limit osvobození 40 milionů Kč pro cenné papíry a podíly po uplynutí 3letého časového testu, zatímco **u přímých kryptoaktiv strop 40 milionů Kč v platnosti zůstal**. U velmi vysokých prodejů výrazně nad 40 mil. Kč ročně tak mají ETP daňovou výhodu; pro běžné investory srovnává přesné náklady naše analýza [vlastní Bitcoin vs. ETF/ETP: 5leté náklady a daně](https://cryptoczechia.com/cs/clanky/vlastni-drzeni-bitcoinu-vs-etf-etp-naklady-a-dane-v-cesku-2026/). Kdy vám uplynou tři roky, spočítá [kalkulačka časového testu](https://cryptoczechia.com/cs/kalkulacka-casoveho-testu/).
 
 ### 3. Licencované domácí a evropské burzy
 
-Burzy zapsané v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/) zůstávají jedinou cestou k plné vlastní úschově (self-custody), hluboké knize objednávek a širší nabídce kryptoměn. Vyžadují však pečlivou evidenci původu peněz a plnění Travel Rule nad 1 000 EUR.
+Burzy zapsané v našem [registru licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/) zůstávají jedinou cestou k plné vlastní úschově (self-custody), hluboké knize objednávek a širší nabídce kryptoměn. Vyžadují však pečlivou evidenci původu peněz a plnění Travel Rule nad 1 000 EUR.
 
 *Upozornění: Tento článek slouží pouze pro informaci a nepředstavuje investiční, daňové ani právní poradenství.*
 
@@ -619,7 +607,7 @@ Burzy zapsané v našem [registru licencovaných kryptoslužeb](/cs/licencovane-
 ## Jak koupit první Bitcoin za 5 000 Kč v Česku (2026): praktický návod krok za krokem bez zbytečných poplatků
 URL: https://cryptoczechia.com/cs/clanky/jak-koupit-prvni-bitcoin-za-5000-kc-cesko-2026/ | Category: trhy | Updated: 2026-12-11
 
-Při [prvním nákupu Bitcoinu](article:nakup) lidi většinou netrápí technologie. Bojí se, že udělají chybu nebo zbytečně přeplatí na skrytém spreadu. Tento návod ukazuje bezpečný, praktický scénář prvního nákupu v Česku za **5 000 Kč** (zhruba 200 EUR).
+Při [prvním nákupu Bitcoinu](https://cryptoczechia.com/cs/clanky/jak-bezpecne-koupit-bitcoin-v-praze/) lidi většinou netrápí technologie. Bojí se, že udělají chybu nebo zbytečně přeplatí na skrytém spreadu. Tento návod ukazuje bezpečný, praktický scénář prvního nákupu v Česku za **5 000 Kč** (zhruba 200 EUR).
 
 > **Hlavní:** Na 5 000 Kč vyjde licencovaná CZK burza zhruba na 20–43 Kč, pražský bitcoinmat může vzít kolem 350 Kč. Poskytovatele ověřte v registru MiCA, před přesunem do vlastní peněženky pošlete malou testovací částku a hned si zapište datum, cenu a poplatek kvůli daním.
 
@@ -636,7 +624,7 @@ Při [prvním nákupu Bitcoinu](article:nakup) lidi většinou netrápí technol
 | **Evropská burza přes SEPA (EUR)** | Poplatek burzy + FX banky (~0,5 %–2 %) | 1 pracovní den | Dobré při platbě z eurového účtu; při směně CZK→EUR v bance vzniká kurzová ztráta. |
 | **Pražský bitcoinmat (ATM)** | ~7 % spread a více | Okamžitě | **Nevýhodné:** z 5 000 Kč okamžitě ztrácíte přibližně 350 Kč jen na kurzu. |
 
-Poplatky jednotlivých platforem porovnává naše [srovnání poplatků českých kryptosměnáren a burz](/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/).
+Poplatky jednotlivých platforem porovnává naše [srovnání poplatků českých kryptosměnáren a burz](https://cryptoczechia.com/cs/clanky/kryptoburza-poplatky-srovnani/).
 
 ## Co si připravit před registrací
 
@@ -648,15 +636,15 @@ Poplatky jednotlivých platforem porovnává naše [srovnání poplatků český
 
 ### Krok 1. Zkontrolujte tržní kurz v korunách
 
-Podívejte se na [aktuální kurz Bitcoinu v Kč](/cs/cena-bitcoinu/), abyste věděli, kolik satoshi (zlomků Bitcoinu) za 5 000 Kč zhruba dostanete (například při ceně kolem 1 060 000 Kč/BTC jde přibližně o `0,0047 BTC`). Stejnou částku v satoshi ukáže [satoshi převodník](/cs/satoshi-prevodnik/).
+Podívejte se na [aktuální kurz Bitcoinu v Kč](https://cryptoczechia.com/cs/cena-bitcoinu/), abyste věděli, kolik satoshi (zlomků Bitcoinu) za 5 000 Kč zhruba dostanete (například při ceně kolem 1 060 000 Kč/BTC jde přibližně o `0,0047 BTC`). Stejnou částku v satoshi ukáže [satoshi převodník](https://cryptoczechia.com/cs/satoshi-prevodnik/).
 
 ### Krok 2. Ověřte provozovatele v registru MiCA
 
-Vyhledejte vybranou burzu či směnárnu v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](article:licence). Po skončení přechodného období MiCA smějí v Česku legálně působit pouze licencovaní poskytovatelé se statusem CASP.
+Vyhledejte vybranou burzu či směnárnu v našem [registru licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/). Po skončení přechodného období MiCA smějí v Česku legálně působit pouze licencovaní poskytovatelé se statusem CASP.
 
 ### Krok 3. Rychlá orientace v základních pojmech
 
-Pokud narazíte na pojmy jako spread, limitní objednávka nebo TXID, otevřete si stručný [kryptoměnový slovník](/cs/slovnik/).
+Pokud narazíte na pojmy jako spread, limitní objednávka nebo TXID, otevřete si stručný [kryptoměnový slovník](https://cryptoczechia.com/cs/slovnik/).
 
 ### Krok 4. Vklad korun a zadání nákupu
 
@@ -665,7 +653,7 @@ Pokud narazíte na pojmy jako spread, limitní objednávka nebo TXID, otevřete 
 
 ### Krok 5. Zkušební výběr do vlastní peněženky
 
-U částky 5 000 Kč lze Bitcoin dočasně ponechat na velké licencované burze zabezpečené pomocí passkey, než si pořídíte hardwarovou peněženku (Trezor, Ledger). Pokud si už vlastní peněženku zakládáte, **neposílejte celou částku najednou**: nejprve odešlete malou testovací částku (řádově 250–500 Kč), ověřte bezchybné připsání a teprve poté převeďte zbytek. Rozdíl mezi úschovou u burzy a hardwarovou peněženkou vysvětluje náš [průvodce krypto peněženkami](/cs/clanky/krypto-penezenka/).
+U částky 5 000 Kč lze Bitcoin dočasně ponechat na velké licencované burze zabezpečené pomocí passkey, než si pořídíte hardwarovou peněženku (Trezor, Ledger). Pokud si už vlastní peněženku zakládáte, **neposílejte celou částku najednou**: nejprve odešlete malou testovací částku (řádově 250–500 Kč), ověřte bezchybné připsání a teprve poté převeďte zbytek. Rozdíl mezi úschovou u burzy a hardwarovou peněženkou vysvětluje náš [průvodce krypto peněženkami](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
 
 ## 🧾 Daňová evidence od prvního dne a DAC8
 
@@ -677,11 +665,11 @@ Hned po prvním nákupu si uložte do tabulky 4 údaje:
 3. **Poplatek burze** v Kč či BTC.
 4. **Identifikátor objednávky / TXID** a PDF potvrzení z účtu burzy.
 
-Daňové scénáře si můžete orientačně spočítat v naší [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/) a datum splnění tříletého testu v [kalkulačce časového testu](/cs/kalkulacka-casoveho-testu/).
+Daňové scénáře si můžete orientačně spočítat v naší [kalkulačce daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/) a datum splnění tříletého testu v [kalkulačce časového testu](https://cryptoczechia.com/cs/kalkulacka-casoveho-testu/).
 
 Upozornění: Tento článek slouží pouze k informování a vzdělávání. Nepředstavuje investiční, právní ani daňové poradenství.
 
-**K tématu:** [co doopravdy hýbe cenou bitcoinu: 8 sil trhu](/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/).
+**K tématu:** [co doopravdy hýbe cenou bitcoinu: 8 sil trhu](https://cryptoczechia.com/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/).
 
 ## Zdroje
 
@@ -698,23 +686,23 @@ Vstup do světa kryptoměn v České republice je v roce 2026 jasněji regulovan
 
 > **Hlavní:** Používejte jen poskytovatele s licencí CASP a seed frázi mějte offline. Nejdřív pošlete malou zkušební platbu a první měsíce se vyhněte páce. Peníze vybírejte na účet na vlastní jméno a každý nákup si zapisujte kvůli daním.
 
-Tady je deset konkrétních chyb, kterým se lze vyhnout ještě před prvním nákupem. Postup krok za krokem od nuly najdete v naší mapě [Jak začít s kryptoměnami](/cs/jak-zacit/).
+Tady je deset konkrétních chyb, kterým se lze vyhnout ještě před prvním nákupem. Postup krok za krokem od nuly najdete v naší mapě [Jak začít s kryptoměnami](https://cryptoczechia.com/cs/jak-zacit/).
 
 ## 1. Výběr platformy bez licence MiCA nebo šedého P2P
 
 Největší chybou na startu je spolehnout se na neověřený web nebo anonymní nabídky na Telegramu. Po skončení přechodného období MiCA smějí klientům v Česku poskytovat kryptoslužby jen subjekty se statusem **CASP**, tedy s licencí České národní banky (ČNB) nebo evropským pasem v registru ESMA.
 
-**Jak správně:** před registrací si vždy ověřte provozovatele v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](article:licence).
+**Jak správně:** před registrací si vždy ověřte provozovatele v našem [registru licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
 
 ## 2. Uložení seed fráze do snímku obrazovky, cloudu nebo chatu
 
-[Seed fráze (12 či 24 slov)](article:seed-fraze) je přímý klíč k vašim prostředkům. Pokud ji vyfotíte do mobilu, nahrajete do iCloudu, Google Drive nebo uložíte do zpráv v Telegramu, stačí jediný únik hesla a útočník peněženku okamžitě vyprázdní.
+[Seed fráze (12 či 24 slov)](https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/) je přímý klíč k vašim prostředkům. Pokud ji vyfotíte do mobilu, nahrajete do iCloudu, Google Drive nebo uložíte do zpráv v Telegramu, stačí jediný únik hesla a útočník peněženku okamžitě vyprázdní.
 
-**Jak správně:** zapište frázi výhradně offline na papír nebo kovovou destičku. Jak zvolit vhodnou úschovu, popisuje náš [průvodce kryptopeněženkou](/cs/clanky/krypto-penezenka/).
+**Jak správně:** zapište frázi výhradně offline na papír nebo kovovou destičku. Jak zvolit vhodnou úschovu, popisuje náš [průvodce kryptopeněženkou](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
 
 ## 3. Chybná síť převodu a vynechání testovací platby
 
-Stejný token (například USDT nebo USDC) běží na různých sítích: [Ethereum](/cs/kurz-ethereum/) (ERC-20), Tron (TRC-20), Arbitrum či [Solana](/cs/kurz-solana/). U Bitcoinu je rozdíl mezi hlavní vrstvou a sítí Lightning. Odeslání na nekompatibilní síť vede k drahé záchraně nebo nevratné ztrátě.
+Stejný token (například USDT nebo USDC) běží na různých sítích: [Ethereum](https://cryptoczechia.com/cs/kurz-ethereum/) (ERC-20), Tron (TRC-20), Arbitrum či [Solana](https://cryptoczechia.com/cs/kurz-solana/). U Bitcoinu je rozdíl mezi hlavní vrstvou a sítí Lightning. Odeslání na nekompatibilní síť vede k drahé záchraně nebo nevratné ztrátě.
 
 **Jak správně:** před větším převodem vždy pošlete nejprve zkušební částku (řádově okolo 500 Kč) a vyčkejte na potvrzené připsání.
 
@@ -722,58 +710,50 @@ Stejný token (například USDT nebo USDC) běží na různých sítích: [Ether
 
 Kryptoautomaty v centru měst působí pohodlně, ale patří k nejdražším způsobům nákupu: spread se běžně pohybuje kolem **7–10 %**. Navíc dle unijního nařízení TFR a českého AML zákona musí provozovatel nad hranici **1 000 EUR** ověřovat identitu klienta.
 
-**Jak správně:** pro běžné nákupy používejte licencovanou burzu s bankovním převodem v CZK nebo SEPA EUR; automat má smysl jen výjimečně u malých hotovostních částek. Jak pražské automaty fungují, včetně poplatků a limitů, popisuje článek [Bitcoinmat v Praze](/cs/clanky/bitcoinmat-praha/).
+**Jak správně:** pro běžné nákupy používejte licencovanou burzu s bankovním převodem v CZK nebo SEPA EUR; automat má smysl jen výjimečně u malých hotovostních částek. Jak pražské automaty fungují, včetně poplatků a limitů, popisuje článek [Bitcoinmat v Praze](https://cryptoczechia.com/cs/clanky/bitcoinmat-praha/).
 
 ## 5. Důvěra klonům v App Store a kopírování adres z historie
 
 Podvodníci dokážou dostat falešné kopie známých aplikací i do oficiálního obchodu Apple. Častý je také *address poisoning*: útočník vám pošle drobnou transakci z adresy, která má shodné první a poslední znaky s vaší peněženkou, aby vás nachytal při kopírování z historie.
 
-**Jak správně:** kontrolujte celou adresu znak po znaku a ověřujte vydavatele aplikace. Viz rozbor skutečného případu falešné aplikace Polymtrade v App Store a širší průvodce [kryptopodvody v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/).
+**Jak správně:** kontrolujte celou adresu znak po znaku a ověřujte vydavatele aplikace. Viz rozbor skutečného případu falešné aplikace Polymtrade v App Store a širší průvodce [kryptopodvody v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/).
 
 ## 6. Výběr peněz do české banky od cizích osob a bez dokladů
 
 České banky u příchozích plateb z kryptoburz hlídají původ prostředků podle zákona č. 253/2008 Sb. (AML). Nejčastější spouštěč blokace účtu jsou P2P převody od cizích fyzických osob místo přímé výplaty z vlastní ověřené burzy.
 
-**Jak správně:** posílejte si peníze výhradně ze svého ověřeného účtu na burze na vlastní bankovní účet a uchovávejte potvrzení o nákupech. Podrobnosti najdete v článku [České banky a převody z kryptoburz](/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
+**Jak správně:** posílejte si peníze výhradně ze svého ověřeného účtu na burze na vlastní bankovní účet a uchovávejte potvrzení o nákupech. Podrobnosti najdete v článku [České banky a převody z kryptoburz](https://cryptoczechia.com/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
 
 ## 7. Záměna pravidel českých daní: 3letý test, limit 100 000 Kč, EMT a DAC8
 
 V Česku platí pro fyzické osoby dvě samostatné cesty osvobození od daně z příjmů: buď kryptoměnu držíte **déle než 3 roky** (v rámci ročního stropu 40 mil. Kč), **nebo** vaše **roční hrubé příjmy z prodeje nepřesáhnou 100 000 Kč**. Pozor: na tokeny elektronických peněz (**EMT**, např. USDC nebo EURC) se limit 100 000 Kč nevztahuje, 3letý test pro ně ale platí. Směrnice **DAC8** zavádí od roku 2026 reportování transakcí finančním správám.
 
-**Jak správně:** evidujte každý nákup a svůj výpočet si ověřte v bezplatné [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+**Jak správně:** evidujte každý nákup a svůj výpočet si ověřte v bezplatné [kalkulačce daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/).
 
 ## 8. Automatické držení USDT po MiCA bez znalosti jeho statusu
 
 Po zavedení MiCA musí emitenti stablecoinů v EU splňovat přísná pravidla pro elektronické peníze (EMT) a rezervy. Zatímco některé tokeny licenci v EU získaly (např. USDC), jiné jí nedisponují (USDT) a evropské burzy u nich omezily služby.
 
-**Jak správně:** nenechávejte úspory v jednom stablecoinu naslepo. Přehled rozdílů shrnuje náš průvodce [Stablecoiny po MiCA](/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/).
+**Jak správně:** nenechávejte úspory v jednom stablecoinu naslepo. Přehled rozdílů shrnuje náš průvodce [Stablecoiny po MiCA](https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/).
 
 ## 9. Pákové obchody a placené „signály“ v prvním měsíci
 
-Obchodování s finanční pákou (futures) a placené telegramové skupiny slibující jistý zisk jsou nejrychlejší cestou, jak přijít o celý počáteční vklad během jediného prudkého pohybu trhu. Jak rychle to jde, ukázal listopad 2026: [Páka a likvidace: lekce z listopadu](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/).
+Obchodování s finanční pákou (futures) a placené telegramové skupiny slibující jistý zisk jsou nejrychlejší cestou, jak přijít o celý počáteční vklad během jediného prudkého pohybu trhu. Jak rychle to jde, ukázal listopad 2026: [Páka a likvidace: lekce z listopadu](https://cryptoczechia.com/cs/clanky/paka-a-likvidace-lekce-z-listopadu/).
 
 **Jak správně:** začněte výhradně na spotovém trhu bez páky a pouze s částkou, jejíž výkyvy nenaruší váš běžný rozpočet.
 
 ## 10. Nákup v emocích bez kontroly aktuálního kurzu v korunách
 
-Média uvádějí cenu Bitcoinu nejčastěji v dolarech, ale účty v Česku platíte v korunách. Měnový kurz USD/CZK a [skrytý spread směnárny](article:smenarna-kurz) mohou vstupní náklady nepozorovaně zvýšit o několik procent.
+Média uvádějí cenu Bitcoinu nejčastěji v dolarech, ale účty v Česku platíte v korunách. Měnový kurz USD/CZK a [skrytý spread směnárny](https://cryptoczechia.com/cs/clanky/smenarna-praha-nevyhodny-kurz-odstoupeni-3-hodiny/) mohou vstupní náklady nepozorovaně zvýšit o několik procent.
 
-**Jak správně:** před každým nákupem si ověřte [aktuální cenu Bitcoinu v korunách (CZK)](/cs/cena-bitcoinu/) a porovnejte ji s finální nabídkou směnárny.
-
-## Kontrolní seznam před prvním nákupem
-
-1. Poskytovatel je dohledatelný v registru MiCA (ČNB / ESMA).
-2. Účet na burze chrání passkey nebo hardwarový klíč FIDO2 místo SMS.
-3. Seed fráze je zapsaná offline a nikdy neprošla telefonem ani cloudem.
-4. Bankovní převody jdou jen mezi vaším vlastním účtem a ověřenou burzou.
-5. Datum nákupu, cena
+Full article: https://cryptoczechia.com/cs/clanky/prvni-kroky-kryptomeny-cesko-10-chyb-zacatecniku-2026/
 
 ---
 
 ## Kompletní praktický průvodce kryptoměnami, bankami a daněmi v Česku (2026–2027)
 URL: https://cryptoczechia.com/cs/clanky/kompletni-pruvodce-kryptomenami-bankami-danemi-v-cesku-2026-2027/ | Category: trhy | Updated: 2026-12-11
 
-Žijete-li v Česku a držíte Bitcoin, [Ethereum](/cs/kurz-ethereum/) nebo stablecoiny, případně teprve plánujete první nákup, největší potíž dnes není nedostatek článků o kryptoměnách. Většina návodů na internetu však ignoruje českou realitu: **korunové převody (CZK)**, dohled **České národní banky (ČNB)**, plnou účinnost nařízení **MiCA**, evropské hlášení **DAC8**, bankovní **AML prověrky** a lokální podvody.
+Žijete-li v Česku a držíte Bitcoin, [Ethereum](https://cryptoczechia.com/cs/kurz-ethereum/) nebo stablecoiny, případně teprve plánujete první nákup, největší potíž dnes není nedostatek článků o kryptoměnách. Většina návodů na internetu však ignoruje českou realitu: **korunové převody (CZK)**, dohled **České národní banky (ČNB)**, plnou účinnost nařízení **MiCA**, evropské hlášení **DAC8**, bankovní **AML prověrky** a lokální podvody.
 
 > **Hlavní:** Využívejte jen poskytovatele s licencí CASP od ČNB nebo s evropským pasem. Kryptoměny držené déle než 3 roky nebo prodeje do 100 000 Kč ročně mohou být od daně osvobozené. Peníze vybírejte přes SEPA/CZK na vlastní účet a doklady mějte připravené pro banku.
 
@@ -786,13 +766,13 @@ Tento manuál redakce **CryptoCzechia** shrnuje v jednom přehledném dokumentu 
 Po skončení přechodného období evropského nařízení **MiCA** (1. července 2026) už k provozování krypto směnárny nestačí běžná živnost. Klienty v Česku mohou legálně obsluhovat pouze poskytovatelé se statusem **CASP** (licence ČNB nebo notifikovaný evropský pas v registru ESMA).
 
 - Držení, nákup i prodej kryptoměn jsou v ČR plně legální.
-- Před registrací vždy ověřte provozovatele v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](article:licence).
+- Před registrací vždy ověřte provozovatele v našem [registru licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
 
 ---
 
 ## Kapitola 2. Kolik skutečně stojí nákup Bitcoinu v Česku (propočet v CZK)
 
-U modelového nákupu za **50 000 Kč** (při srovnání s tržní cenou na stránce [cena Bitcoinu v korunách](/cs/cena-bitcoinu/)) činí rozdíl mezi nejlevnějším a nejdražším kanálem až **desetinásobek**:
+U modelového nákupu za **50 000 Kč** (při srovnání s tržní cenou na stránce [cena Bitcoinu v korunách](https://cryptoczechia.com/cs/cena-bitcoinu/)) činí rozdíl mezi nejlevnějším a nejdražším kanálem až **desetinásobek**:
 
 | Kanál nákupu za 50 000 Kč | Přímý poplatek | Skrytý spread / FX marže | Reálný náklad v Kč | Hodnocení |
 |---|---:|---:|---:|---|
@@ -801,13 +781,13 @@ U modelového nákupu za **50 000 Kč** (při srovnání s tržní cenou na str�
 | **Nákup platební kartou v aplikaci** | 2,0 %–3,5 % | 1,5 %–2,5 % | **~1 750–3 000 Kč** | Drahé pro vyšší částky |
 | **Bitcoinmat (hotovost)** | 4,0 %–7,0 % | 1,5 %–3,0 % | **~3 000–5 000 Kč** | Nejméně výhodné |
 
-Detailní srovnání najdete ve [srovnání poplatků českých kryptosměnáren a burz](/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/).
+Detailní srovnání najdete ve [srovnání poplatků českých kryptosměnáren a burz](https://cryptoczechia.com/cs/clanky/kryptoburza-poplatky-srovnani/).
 
 ---
 
 ## Kapitola 3. Stablecoiny po MiCA: USDT, USDC a EURC
 
-Nařízení MiCA rozlišuje regulované tokeny elektronických peněz (**EMT**, např. **USDC** a **EURC**) a neregulované stablecoiny. Pro evropské licencované burzy a plynulé SEPA výběry jsou nejčistší volbou **USDC** a **EURC**. Hodnotový daňový test (100 000 Kč) se na EMT nevztahuje. Podrobně to rozebírá článek [Stablecoiny v EU po MiCA](/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/).
+Nařízení MiCA rozlišuje regulované tokeny elektronických peněz (**EMT**, např. **USDC** a **EURC**) a neregulované stablecoiny. Pro evropské licencované burzy a plynulé SEPA výběry jsou nejčistší volbou **USDC** a **EURC**. Hodnotový daňový test (100 000 Kč) se na EMT nevztahuje. Podrobně to rozebírá článek [Stablecoiny v EU po MiCA](https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/).
 
 ---
 
@@ -815,47 +795,41 @@ Nařízení MiCA rozlišuje regulované tokeny elektronických peněz (**EMT**, 
 
 Podle AML zákona č. 253/2008 Sb. spouštějí blokaci účtu nejčastěji čtyři chyby: **P2P převody od cizích fyzických osob**, **neshoda jména odesílatele**, **dělení větší částky na sérii menších plateb (structuring)** a **chybějící podklady původu peněz**.
 
-Mějte připravenou složku čtyř dokladů (původní fiat příjem, vstup na burzu, CSV historie obchodů, potvrzení KYC) a využívejte přímé SEPA/CZK převody z licencovaných burz na vlastní účet. Podrobnosti: [České banky a převody z kryptoburz (2026–2027)](/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
+Mějte připravenou složku čtyř dokladů (původní fiat příjem, vstup na burzu, CSV historie obchodů, potvrzení KYC) a využívejte přímé SEPA/CZK převody z licencovaných burz na vlastní účet. Podrobnosti: [České banky a převody z kryptoburz (2026–2027)](https://cryptoczechia.com/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
 
 ---
 
 ## Kapitola 5. Bezpečná úschova, Travel Rule a ochrana před podvody
 
-- **Dlouhodobé úspory** držte na hardwarové peněžence se [zálohou seed fráze](article:seed-fraze) offline (papír / kov), nikdy v cloudu ani na fotce. Možnosti srovnává náš [průvodce krypto peněženkami](/cs/clanky/krypto-penezenka/).
+- **Dlouhodobé úspory** držte na hardwarové peněžence se [zálohou seed fráze](https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/) offline (papír / kov), nikdy v cloudu ani na fotce. Možnosti srovnává náš [průvodce krypto peněženkami](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
 - **Na burzách** používejte FIDO2 / passkey místo SMS.
-- **Pozor na aktuální scamy v ČR:** falešné aplikace v oficiálních obchodech (viz falešná aplikace Polymtrade v App Store), phishing po výpadcích státních systémů ([kyberútok na MV ČR a Finanční správu](/cs/clanky/kyberneticky-utok-mv-cr-financni-sprava-edoklady-krypto-bezpecnost/)) a podvržené adresy (*address poisoning*). Další triky popisuje průvodce [kryptopodvody v Česku](/cs/clanky/kryptopodvody-jak-je-poznat/).
+- **Pozor na aktuální scamy v ČR:** falešné aplikace v oficiálních obchodech (viz falešná aplikace Polymtrade v App Store), phishing po výpadcích státních systémů ([kyberútok na MV ČR a Finanční správu](https://cryptoczechia.com/cs/clanky/kyberneticky-utok-mv-cr-financni-sprava-edoklady-krypto-bezpecnost/)) a podvržené adresy (*address poisoning*). Další triky popisuje průvodce [kryptopodvody v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/).
 
 ---
 
 ## Kapitola 6. Daně z kryptoměn (2026–2027) a směrnice DAC8
 
 V Česku platí pro fyzické osoby dvě klíčová osvobození od daně (0 %):
-1. **Časový test (více než 3 roky držení):** do ročního stropu **40 mil. Kč** (od roku 2026 platí jen pro kryptoaktiva, u cenných papírů byl zrušen). Kdy test u jednotlivých nákupů uplyne, ukáže [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+1. **Časový test (více než 3 roky držení):** do ročního stropu **40 mil. Kč** (od roku 2026 platí jen pro kryptoaktiva, u cenných papírů byl zrušen). Kdy test u jednotlivých nákupů uplyne, ukáže [kalkulačka časového testu](https://cryptoczechia.com/cs/kalkulacka-casoveho-testu/).
 2. **Hodnotový test (příjmy z prodeje do 100 000 Kč ročně):** nevztahuje se na tokeny EMT.
 
-V ostatních případech se zisk daní sazbou **15 %** (resp. **23 %** nad limit). Orientační výpočet provedete v [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/). Od zdaňovacího období 2026 navíc platí sběr dat podle směrnice **DAC8**. Viz náš rozbor [DAC8 a daň z kryptoměn v Česku 2026](/cs/clanky/dac8-a-dan-z-kryptomen-v-cesku-2026-co-burzy-hlasi-financni-sprave/).
+V ostatních případech se zisk daní sazbou **15 %** (resp. **23 %** nad limit). Orientační výpočet provedete v [kalkulačce daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/). Od zdaňovacího období 2026 navíc platí sběr dat podle směrnice **DAC8**. Viz náš rozbor [DAC8 a daň z kryptoměn v Česku 2026](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/).
 
 ---
 
 ## Kapitola 7. Roční checklist držitele kryptoměn v ČR
 
-- [ ] Ověřené licence všech používaných burz v [registru MiCA](/cs/licencovane-kryptosluzby/).
+- [ ] Ověřené licence všech používaných burz v [registru MiCA](https://cryptoczechia.com/cs/licencovane-kryptosluzby/).
 - [ ] Přímé SEPA/CZK převody výhradně na vlastní účet (žádné anonymní P2P).
 - [ ] Hardwarová peněženka + offline záloha seed fráze + FIDO2 na burzách.
 - [ ] Stažené kompletní CSV exporty obchodů za rok 2026 do lokálního šifrovaného archivu.
-- [ ] Zkontrolovaný časový a hodnotový test v [daňové kalkulačce](/cs/kalkulacka-dane-z-kryptomen/).
+- [ ] Zkontrolovaný časový a hodnotový test v [daňové kalkulačce](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/).
 
 *Tento manuál má informativní charakter a nenahrazuje individuální právní, daňové ani investiční poradenství.*
 
 ## Zdroje
 
-- Česká národní banka (ČNB): https://www.cnb.cz/
-- Finanční správa ČR: https://financnisprava.gov.cz/
-- Ministerstvo financí ČR: https://www.mfcr.cz/
-- Finanční analytický úřad (FAÚ): https://fau.gov.cz/
-- Studie CryptoCzechia Research Lab (CC-RES-2026-01): https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/
-- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-pri
+Full article: https://cryptoczechia.com/cs/clanky/kompletni-pruvodce-kryptomenami-bankami-danemi-v-cesku-2026-2027/
 
 ---
 
@@ -880,7 +854,7 @@ Dne 19. prosince 2026 kolem 17. hodiny jsme prošli 12 detailů bitcoinmatů sí
 - **Hradec Králové.** [Aupark](https://bitcoinmat.org/en/bitcoinmat/hradec-kralove-aupark-3.-patro-pri-vstupu-do-oc-vedle-wc) — Gočárova tř. 1754.
 - **Pardubice.** [OC Palác](https://bitcoinmat.org/en/bitcoinmat/pardubice-palac-atrium-1.-patro-vedle-fotolab-a-o2) — Masarykovo náměstí 2799.
 
-Pro Prahu jsme připravili [přehled bitcoinmatů](article:atm) a [návod k nákupu bitcoinu](article:nakup). Pokud tu vaše město chybí, zkuste [mapu sítě Bit.plus](https://bit.plus/cz/bitcoinmaty/). Pro výběr korun hledejte obousměrný bitcoinmat.
+Pro Prahu jsme připravili [přehled bitcoinmatů](https://cryptoczechia.com/cs/clanky/bitcoinmat-praha/) a [návod k nákupu bitcoinu](https://cryptoczechia.com/cs/clanky/jak-bezpecne-koupit-bitcoin-v-praze/). Pokud tu vaše město chybí, zkuste [mapu sítě Bit.plus](https://bit.plus/cz/bitcoinmaty/). Pro výběr korun hledejte obousměrný bitcoinmat.
 
 ## Co si ověřit před cestou
 
@@ -892,7 +866,7 @@ Podpoře sdělte adresu, částku a název kryptoměny. U USDT nebo ETH se ptejt
 
 V OC Letmo vycházelo při kurzu 1 018 836,95 Kč za BTC za 0,01 BTC celkem **10 188,37 Kč**. U hlavního nádraží při kurzu 1 018 697,00 Kč vycházelo **10 186,97 Kč**. Rozdíl činil **1,40 Kč** před dalšími poplatky a zaokrouhlením podle dostupných bankovek. Stránky jsme otevírali postupně, takže se mezitím mohl změnit i kurz.
 
-Porovnejte nabídky na stejné množství ve stejnou chvíli. Zjistěte, jak dlouho kurz platí, kdo hradí síťový poplatek a na kolik potvrzení se čeká. Při nákupu porovnejte, kolik BTC za stejnou částku v korunách skutečně dorazí do peněženky. Pomůže vám [kurz bitcoinu v korunách](/cs/cena-bitcoinu/) a [srovnání poplatků směnáren](/cs/clanky/srovnani-poplatku-ceskych-kryptosmenaren-burz-2026/).
+Porovnejte nabídky na stejné množství ve stejnou chvíli. Zjistěte, jak dlouho kurz platí, kdo hradí síťový poplatek a na kolik potvrzení se čeká. Při nákupu porovnejte, kolik BTC za stejnou částku v korunách skutečně dorazí do peněženky. Pomůže vám [kurz bitcoinu v korunách](https://cryptoczechia.com/cs/cena-bitcoinu/) a [srovnání poplatků směnáren](https://cryptoczechia.com/cs/clanky/kryptoburza-poplatky-srovnani/).
 
 ### Ostrava. Kde se vyplatil nákup a kde prodej?
 
@@ -903,29 +877,21 @@ Kdo chtěl koupit 0,01 BTC, zaplatil by podle zveřejněných kurzů ve Futuru z
 | Futurum | 12 021,85 | 10 126,57 |
 | Shopland | 12 504,88 | 10 185,37 |
 
-Kurzy jsme odečetli postupně 19. prosince 2026 kolem 17. hodiny. Výpočet nezahrnuje případné další poplatky ani zaokrouhlení podle dostupných bankovek. [Stáhnout kurzy a výpočty pro všech 12 míst (CSV)](/assets/data/czech-bitcoin-atms-2026-12-19.csv).
+Kurzy jsme odečetli postupně 19. prosince 2026 kolem 17. hodiny. Výpočet nezahrnuje případné další poplatky ani zaokrouhlení podle dostupných bankovek. [Stáhnout kurzy a výpočty pro všech 12 míst (CSV)](https://cryptoczechia.com/assets/data/czech-bitcoin-atms-2026-12-19.csv).
 
 **Vyplatí se kvůli kurzu jet jinam?** Pokud by vás cesta navíc stála 60 Kč, v Ostravě by při prodeji 0,01 BTC spolkla celý rozdíl 58,80 Kč. Při nákupu by po odečtení cesty zůstalo 423,03 Kč. V Praze vycházel nákup v NC Eden o 53,79 Kč levněji, při prodeji byste v Galerii Myšák dostali o 43,34 Kč více. V Brně činil rozdíl při nákupu jen 34 haléřů.
 
-[Porovnání tří měst (JSON)](/assets/data/bitcoin-atm-city-pairs-2026-12-19.json) vychází z částek zaokrouhlených před odečtením na haléře. Cena cesty je modelová.
+[Porovnání tří měst (JSON)](https://cryptoczechia.com/assets/data/bitcoin-atm-city-pairs-2026-12-19.json) vychází z částek zaokrouhlených před odečtením na haléře. Cena cesty je modelová.
 
 ## Jak prověřit směnárnu a co si uložit
 
-- V podmínkách najděte provozovatele a [ověřte jeho oprávnění podle MiCA](article:licence). Porovnejte obchodní jméno, doménu a rozsah služeb. Předem se zeptejte, jaký doklad budete potřebovat.
-- Pro [bankovní převod](/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/) použijte vlastní účet. Při převodu do vlastní peněženky může služba [žádat ověření vlastnictví adresy](/cs/clanky/travel-rule-vlastni-penezenky-cesko-2026/). Obnovovací frázi nikdy nikomu nesdělujte.
-- Před potvrzením zkontrolujte síť i celou adresu příjemce. Neposílejte kryptoměny na QR kód od cizí osoby. Pro [výpočet daně](/cs/kalkulacka-dane-z-kryptomen/) si uložte doklad, identifikátor transakce, datum, poplatky a částku v korunách.
+- V podmínkách najděte provozovatele a [ověřte jeho oprávnění podle MiCA](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/). Porovnejte obchodní jméno, doménu a rozsah služeb. Předem se zeptejte, jaký doklad budete potřebovat.
+- Pro [bankovní převod](https://cryptoczechia.com/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/) použijte vlastní účet. Při převodu do vlastní peněženky může služba [žádat ověření vlastnictví adresy](https://cryptoczechia.com/cs/clanky/travel-rule-vlastni-penezenky-cesko-2026/). Obnovovací frázi nikdy nikomu nesdělujte.
+- Před potvrzením zkontrolujte síť i celou adresu příjemce. Neposílejte kryptoměny na QR kód od cizí osoby. Pro [výpočet daně](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/) si uložte doklad, identifikátor transakce, datum, poplatky a částku v korunách.
 
 ## Jak jsme adresy ověřovali
 
-Z [katalogu Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat) jsme vybrali 12 míst jedné sítě. Adresy, kurzy nákupu a prodeje i údaj o hotovosti v CZK najdete v [datovém souboru (JSON)](/assets/data/czech-bitcoin-atms-2026-12-19.json). Na místě jsme automaty nenavštívili, nezkoušeli jejich funkčnost ani neprováděli transakce.
-
-## Časté otázky
-
-### Kde v Česku prodat bitcoin za hotovost?
-
-Hledejte obousměrný bitcoinmat s tlačítkem Prodej. V našem vzorku sítě Bitcoinmat je 12 adres v Praze, Brně, Ostravě, Plzni, Liberci, Olomouci, Českých Budějovicích, Hradci Králové a Pardubicích. Pro Prahu máme [samostatný přehled](article:atm).
-
-##
+Full article: https://cryptoczechia.com/cs/clanky/jak-bezpecne-koupit-a-prodat-kryptomeny-v-cesku-2026-mica/
 
 ---
 
@@ -959,11 +925,11 @@ Na první pohled se může zdát, že nedostupnost webu policie nebo finančníh
 
 Večerní odstávka ukázala klasickou slabinu centralizované architektury: odpojení jedné vrstvy u Ministerstva vnitra okamžitě vyřadilo z provozu i navázané občanské služby včetně digitální občanky.
 
-Ve světě kryptoměn platí stejná logika. Pokud investor spoléhá na jedinou centralizovanou burzu, jedno cloudové úložiště pro daňové podklady a SMS ověřování na jediném telefonu, jediný incident nebo blokace mu odřízne přístup ke všemu. Základem odolnosti je oddělení vrstev: dlouhodobé úspory na hardwarové peněžence a provozní zůstatky pouze u regulovaných poskytovatelů. Možnosti shrnuje náš [průvodce kryptopeněženkami](/cs/clanky/krypto-penezenka/).
+Ve světě kryptoměn platí stejná logika. Pokud investor spoléhá na jedinou centralizovanou burzu, jedno cloudové úložiště pro daňové podklady a SMS ověřování na jediném telefonu, jediný incident nebo blokace mu odřízne přístup ke všemu. Základem odolnosti je oddělení vrstev: dlouhodobé úspory na hardwarové peněžence a provozní zůstatky pouze u regulovaných poskytovatelů. Možnosti shrnuje náš [průvodce kryptopeněženkami](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
 
 ### 2. Druhá vlna hrozby: phishing pod záminkou „obnovení přístupu“
 
-Bezpečnostní praxe z Česka dlouhodobě ukazuje, že pro běžné uživatele bývají nejrizikovější následující dva až tři dny po medializovaném výpadku. Útočníci využívají aktuální zprávy a rozesílají podvodné SMS či e-maily jménem **Portálu občana**, **eDokladů** nebo **Finanční správy** s výzvou k „opětovnému ověření přes BankID“. Jak takové zprávy poznat, ukazuje návod [podvodné SMS: jak je poznat](/cs/clanky/podvodne-sms-jak-je-poznat/).
+Bezpečnostní praxe z Česka dlouhodobě ukazuje, že pro běžné uživatele bývají nejrizikovější následující dva až tři dny po medializovaném výpadku. Útočníci využívají aktuální zprávy a rozesílají podvodné SMS či e-maily jménem **Portálu občana**, **eDokladů** nebo **Finanční správy** s výzvou k „opětovnému ověření přes BankID“. Jak takové zprávy poznat, ukazuje návod [podvodné SMS: jak je poznat](https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/).
 
 Jakmile oběť odevzdá přihlašovací údaje k BankID nebo kopii dokladu, podvodníci získávají cestu nejen k bankovnímu účtu, ale i k převzetí účtů na kryptoburzách nebo k podvodnému KYC. Jak sofistikovaně dnes podvodníci maskují krypto-scamy, jsme nedávno popsali v analýze falešné aplikace Polymtrade v App Store.
 
@@ -976,20 +942,14 @@ Jakmile oběť odevzdá přihlašovací údaje k BankID nebo kopii dokladu, podv
 1. **Neklikejte na odkazy v SMS a e-mailech o „odblokování eDokladů“ či „kontrole Finanční správy“.** Státní instituce neposílají odkazy na urgentní přihlášení přes BankID. Stav služeb ověřujte výhradně přes oficiální kanály MV ČR, DIA a Finanční správy.
 2. **Mějte u sebe fyzický doklad.** Dokud eDoklady závisejí na dostupnosti centrálních systémů, zůstává plastový občanský průkaz nebo průkaz o pobytu spolehlivou zálohou.
 3. **Oddělte krypto účty od běžné komunikace.** Používejte vyhrazený e-mail, hardwarový klíč (FIDO2 / passkey) místo SMS kódů a dlouhodobé držení kryptoměn přesuňte mimo burzy.
-4. **Ověřujte oprávnění krypto poskytovatelů.** V Česku mohou krypto služby legálně nabízet pouze subjekty s licencí dle nařízení MiCA. Aktuální seznam najdete v našem [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/), postup popisuje návod [jak ověřit licenci kryptoslužby](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
-5. **Zálohujte si historii transakcí za rok 2026.** Stáhněte si CSV výpisy z burz do lokálního šifrovaného úložiště a předem si orientačně spočítejte povinnosti v [kalkulačce daně z kryptoměn](/cs/kalkulacka-dane-z-kryptomen/).
+4. **Ověřujte oprávnění krypto poskytovatelů.** V Česku mohou krypto služby legálně nabízet pouze subjekty s licencí dle nařízení MiCA. Aktuální seznam najdete v našem [registru licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/), postup popisuje návod [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+5. **Zálohujte si historii transakcí za rok 2026.** Stáhněte si CSV výpisy z burz do lokálního šifrovaného úložiště a předem si orientačně spočítejte povinnosti v [kalkulačce daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/).
 
 *Článek má informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
 
 ## Zdroje
 
-- Ministerstvo vnitra ČR (oficiální portál): https://mv.gov.cz/
-- Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB): https://nukib.gov.cz/
-- Digitální a informační agentura (DIA: Portál občana, eDoklady): https://www.dia.gov.cz/
-- Finanční správa ČR: https://financnisprava.gov.cz/
-- Seznam Zprávy, zpravodajství k výpadku MV ČR a eDokladů (10. 12. 2026): https://www.seznamzpravy.cz/
-- Novinky.cz, zprávy k útokům na Finanční správu a MV ČR (10. 12. 2026): https://www.novinky.cz/
-- [ISVS.cz: Kyberútok na Ministerstvo
+Full article: https://cryptoczechia.com/cs/clanky/kyberneticky-utok-mv-cr-financni-sprava-edoklady-krypto-bezpecnost/
 
 ---
 
@@ -1014,7 +974,7 @@ Karel ze Smíchova drží 0,5 BTC na hardwarové peněžence od roku 2021. V roc
 
 Bitcoinové ETP je cenný papír. Kupujete ho přes účet pro cenné papíry stejně jako akcii a broker po vás chce doklad totožnosti a dotazník vhodnosti podle MiFID II. Emitent drží bitcoiny u custodiana, například Coinbase Prime nebo BitGo. Vy máte nárok vůči emitentovi, ne samotné mince. Když emitent nebo custodian zkrachuje, stáváte se věřitelem.
 
-U vlastního držení máte soukromé klíče u sebe. Nikdo vám mince nezmrazí ani nezablokuje, ale nikdo vám je ani neobnoví. Pokud kupujete bitcoin přímo, burza nebo směnárna, která vám ho prodává, potřebuje licenci MiCA; ověříte ji v [seznamu licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+U vlastního držení máte soukromé klíče u sebe. Nikdo vám mince nezmrazí ani nezablokuje, ale nikdo vám je ani neobnoví. Pokud kupujete bitcoin přímo, burza nebo směnárna, která vám ho prodává, potřebuje licenci MiCA; ověříte ji v [seznamu licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/).
 
 MiCA nemění národní daňové zákony. Ani pojištění vkladů tu nepomůže: kryje bankovní vklady do 100 000 EUR, ne ETP a ne kryptoměny.
 
@@ -1036,16 +996,16 @@ Poplatek ETP roste s hodnotou pozice, peněženka je jednorázový výdaj. Čím
 
 Vlastní držení má jeden skrytý náklad na údržbu: konsolidaci UTXO. Každá příchozí platba vytvoří v peněžence samostatnou „minci“ (UTXO). Když jich nasbíráte hodně drobných a utratíte je najednou v době přetížené sítě, poplatek může dosáhnout stovek korun i víc. Držitelé ETP tohle neřeší.
 
-%%facts: 0,15–1,49 %|poplatek ETP (TER) ročně; 4 000–6 000 Kč|hardwarová peněženka, jednorázově; 3 roky|časový test; 40 mil. Kč|strop jen pro krypto%%
+Key facts: 0,15–1,49 % - poplatek ETP (TER) ročně; 4 000–6 000 Kč - hardwarová peněženka, jednorázově; 3 roky - časový test; 40 mil. Kč - strop jen pro krypto
 
 ## 🧾 Daně v Česku: kryptoměny vs cenné papíry
 
-Od 15. února 2025 fyzická osoba neplatí daň z prodeje kryptoměn ve dvou případech, jak podrobně vysvětluje náš [průvodce daněmi z kryptoměn](/cs/clanky/dane-z-kryptomen-2026/):
+Od 15. února 2025 fyzická osoba neplatí daň z prodeje kryptoměn ve dvou případech, jak podrobně vysvětluje náš [průvodce daněmi z kryptoměn](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/):
 
 - **Hodnotový test:** úhrn příjmů z prodeje kryptoměn nepřesáhne 100 000 Kč za rok (tokeny elektronických peněz jako USDC nebo EURC se nepočítají).
 - **Časový test:** mince jste drželi déle než tři roky. Osvobozený příjem podle tohoto testu má strop 40 milionů Kč za rok.
 
-Zdanitelný zisk se daní jako ostatní příjem sazbou 15 %, nebo 23 % z části základu daně nad hranicí pro vyšší sazbu. Kdy vám uplynou tři roky, spočítá [kalkulačka časového testu](/cs/kalkulacka-casoveho-testu/).
+Zdanitelný zisk se daní jako ostatní příjem sazbou 15 %, nebo 23 % z části základu daně nad hranicí pro vyšší sazbu. Kdy vám uplynou tři roky, spočítá [kalkulačka časového testu](https://cryptoczechia.com/cs/kalkulacka-casoveho-testu/).
 
 Bitcoinové ETP se daní jako cenný papír, ne jako kryptoměna. Cenné papíry mají vlastní tříletý časový test i vlastní hodnotový test 100 000 Kč a od 1. ledna 2026 se na ně strop 40 milionů Kč už nevztahuje. Pro většinu drobných investorů tak po třech letech vychází daň stejně.
 
@@ -1061,11 +1021,11 @@ ETP se obchoduje jen v obchodních hodinách burzy v pracovní dny (na Xetře 9:
 2. **Zapomenutá konsolidace UTXO.** Mnoho drobných vkladů prodraží jeden velký prodej v přetížené síti.
 3. **ETP jako bankovní vklad.** Pojištění vkladů se na ně nevztahuje. Když emitent zkrachuje, vymáhání může trvat roky.
 4. **Záměna daňových pravidel.** Strop 40 milionů Kč platí pro kryptoměny, ne pro cenné papíry. Bez evidence dat a cen nákupů časový test neprokážete.
-5. **Slabá záloha seed fráze.** Seed fráze v počítači, v cloudové poznámce nebo na USB disku je zásadní chyba. Uchovávejte ji offline, ideálně na kovu a na více místech. Základy shrnuje náš průvodce [krypto peněženkou](/cs/clanky/krypto-penezenka/) a článek [jak funguje seed fráze z 12 slov](/cs/clanky/seed-fraze-12-slov-jak-funguje/).
+5. **Slabá záloha seed fráze.** Seed fráze v počítači, v cloudové poznámce nebo na USB disku je zásadní chyba. Uchovávejte ji offline, ideálně na kovu a na více místech. Základy shrnuje náš průvodce [krypto peněženkou](https://cryptoczechia.com/cs/clanky/krypto-penezenka/) a článek [jak funguje seed fráze z 12 slov](https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/).
 
 ## Co dělat, když se něco pokazí
 
-**Spor s brokerem nebo poskytovatelem ETP.** Shromážděte výpisy, pokyny k obchodům a veškerou korespondenci a nejdřív si písemně stěžujte u brokera. Pokud to nepomůže, ověřte, zda spor může řešit finanční arbitr, nebo se obraťte na ČNB, po
+Full article: https://cryptoczechia.com/cs/clanky/vlastni-drzeni-bitcoinu-vs-etf-etp-naklady-a-dane-v-cesku-2026/
 
 ---
 
@@ -1141,7 +1101,7 @@ Otevření účtu se u cizinců řídí zákonem č. 253/2008 Sb., o některých
 
 Při výběru banky nesledujte pouze měsíční paušál za vedení účtu. Skutečnou cenu určují skryté náklady na konverzi měny a poplatky za převody. Následující tabulka porovnává reálné scenáře pro cizince, kteří pravidelně přijímají mzdu v EUR a platí v CZK.
 
-| Scénář | Banka A (Tradiční) | Banka B (Digitální
+Full article: https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/
 
 ---
 
@@ -1150,11 +1110,11 @@ URL: https://cryptoczechia.com/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checkl
 
 **Většina lidí v Česku si nových zákonných limitů všimne až ve chvíli, kdy přijde vyšší faktura nebo dopis z úřadu.** Tady jsou čtyři čísla, která v roce 2027 začnou platit nebo platí dál, a co znamenají pro váš rozpočet.
 
-%%facts: 24 900 Kč|minimální mzda od 1. 1. 2027; 4 750 Kč|plánovaná roční Lítačka; 40 mil. Kč|strop časového testu u krypta; 50 Kč/den|pokuta za pozdní vyúčtování%%
+Key facts: 24 900 Kč - minimální mzda od 1. 1. 2027; 4 750 Kč - plánovaná roční Lítačka; 40 mil. Kč - strop časového testu u krypta; 50 Kč/den - pokuta za pozdní vyúčtování
 
 ## 1. Minimální mzda od 1. 1. 2027 stoupá na 24 900 Kč: koho všeho se to dotkne?
 
-Růst z 22 400 Kč na **24 900 Kč hrubého** (148,30 Kč/hod) neovlivňuje jen zaměstnance na minimu. Automaticky zvedá minimální zdravotní pojištění pro OBZP i navázané hranice pro daňové slevy a odvody. Srovnejte si dopad v naší [Live kalkulačce nákladů na život v Praze 2027](/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/).
+Růst z 22 400 Kč na **24 900 Kč hrubého** (148,30 Kč/hod) neovlivňuje jen zaměstnance na minimu. Automaticky zvedá minimální zdravotní pojištění pro OBZP i navázané hranice pro daňové slevy a odvody. Srovnejte si dopad v naší [Live kalkulačce nákladů na život v Praze 2027](https://cryptoczechia.com/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/).
 
 ## 2. Roční Lítačka v Praze: vyplatí se prodloužit před zdražením na 4 750 Kč?
 
@@ -1162,11 +1122,11 @@ Vedení Prahy představilo plán zvednout roční kupón z 3 650 Kč na **4 750 
 
 ## 3. Proč limit 40 milionů Kč u kryptoměn v roce 2027 stále platí?
 
-Zatímco u tradičních cenných papírů byl roční strop 40 milionů Kč zrušen, **u kryptoměn zůstává zachován** společně s **3letým časovým testem** a ročním limitem hrubých příjmů **100 000 Kč**. Dobu držby si ověříte v [kalkulačce časového testu](/cs/kalkulacka-casoveho-testu/). Jaké výpisy mít připravené pro Finanční správu, shrnuje [daňová kontrola kryptoměn a doklady 2026](/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
+Zatímco u tradičních cenných papírů byl roční strop 40 milionů Kč zrušen, **u kryptoměn zůstává zachován** společně s **3letým časovým testem** a ročním limitem hrubých příjmů **100 000 Kč**. Dobu držby si ověříte v [kalkulačce časového testu](https://cryptoczechia.com/cs/kalkulacka-casoveho-testu/). Jaké výpisy mít připravené pro Finanční správu, shrnuje [daňová kontrola kryptoměn a doklady 2026](https://cryptoczechia.com/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
 
 ## 4. Vyúčtování služeb v nájmu: kdy máte nárok na pokutu 50 Kč za den?
 
-Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování do **30. dubna** a vrátit přeplatek nejpozději do 4 měsíců od doručení (mnoho smluv počítá s **31. červencem**). Při prodlení vzniká nárok na pokutu **50 Kč/den**. Podrobný návod najdete v článku [vyúčtování služeb v nájmu 2026](/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/) a v přehledu [5 peněžních pastí v Česku 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
+Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování do **30. dubna** a vrátit přeplatek nejpozději do 4 měsíců od doručení (mnoho smluv počítá s **31. červencem**). Při prodlení vzniká nárok na pokutu **50 Kč/den**. Podrobný návod najdete v článku [vyúčtování služeb v nájmu 2026](https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/) a v přehledu [5 peněžních pastí v Česku 2026](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
 
 *Upozornění: Informační přehled platných českých zákonů a návrhů tarifů; nejde o právní, daňové ani investiční poradenství.*
 
@@ -1184,7 +1144,7 @@ URL: https://cryptoczechia.com/cs/clanky/zvyseni-najemneho-2026-o-kolik-muze-pro
 
 Pronajímatel bytu nemůže zvýšit nájemné jednou zprávou v telefonu. Pokud smlouva zvyšování neřeší, zákon mu dovoluje jen písemně **navrhnout** novou částku, nejdřív po 12 měsících a nejvýš o 20 % za tři roky. Zda budete souhlasit, je na vás. Pravidla jsou v § 2249 občanského zákoníku (zákon č. 89/2012 Sb.).
 
-%%facts: 20 %|strop všech zvýšení za tři roky; 12 měsíců|nejkratší odstup mezi zvýšeními; 2 měsíce|má nájemce na písemnou odpověď; 3. měsíc|od něj se při souhlasu platí nová částka%%
+Key facts: 20 % - strop všech zvýšení za tři roky; 12 měsíců - nejkratší odstup mezi zvýšeními; 2 měsíce - má nájemce na písemnou odpověď; 3. měsíc - od něj se při souhlasu platí nová částka
 
 > **To hlavní za minutu.** Nejdřív otevřete smlouvu. Je-li v ní ujednání o každoročním zvyšování, platí ono, a ne limit 20 %. Pokud tam není, musí pronajímatel poslat písemný návrh s novou částkou a doložit, že je taková cena v místě obvyklá. Mlčení není souhlas. Za odmítnutí vám nelze dát výpověď, pronajímatel se ale může obrátit na soud.
 
@@ -1217,7 +1177,7 @@ Způsob zjištění srovnatelného nájemného upravuje nařízení vlády č. 4
 
 Další detail z téhož rozboru: ceny z inzerátů nejsou doložené srovnatelné nájemné. V inzerátu je cena, kterou někdo požaduje, ne ta, za kterou se byt opravdu pronajal.
 
-Pro orientaci: podle Deloitte Rent Indexu za třetí čtvrtletí 2026 činí průměrné nabídkové nájemné v Praze 476 Kč za metr čtvereční měsíčně, v Brně 421 Kč a v celé zemi 352 Kč. Více o cenách a portálech najdete v přehledu [kde hledat bydlení v Česku](article:bydleni-weby).
+Pro orientaci: podle Deloitte Rent Indexu za třetí čtvrtletí 2026 činí průměrné nabídkové nájemné v Praze 476 Kč za metr čtvereční měsíčně, v Brně 421 Kč a v celé zemi 352 Kč. Více o cenách a portálech najdete v přehledu [kde hledat bydlení v Česku](https://cryptoczechia.com/cs/clanky/kde-hledat-bydleni-realitni-weby/).
 
 ## ⏳ Lhůty: co se děje po doručení návrhu
 
@@ -1245,7 +1205,7 @@ Mlčení není souhlas: zákon od nájemce vyžaduje souhlas písemný.
 
 Samotné odmítnutí zvýšení není důvodem k výpovědi. Tak to popisuje i rozbor webu Realita kroku. Cestou pronajímatele při nesouhlasu nájemce je soud, ne výpověď.
 
-Pamatujte ale na dobu nájmu. U nájmu na dobu určitou nemusí pronajímatel po jejím uplynutí smlouvu prodloužit za stejných podmínek. Jednání o nové smlouvě už není jednostranné zvýšení a limit 20 % se na ně nevztahuje. Kde dalšími způsoby nájemci přicházejí o peníze, třeba u kauce, shrnuje článek [5 peněžních pastí v Česku 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/). Jak nájem končí a jaké jsou lhůty, popisuje náš článek [o výpovědi z nájmu](article:vypoved-z-najmu).
+Pamatujte ale na dobu nájmu. U nájmu na dobu určitou nemusí pronajímatel po jejím uplynutí smlouvu prodloužit za stejných podmínek. Jednání o nové smlouvě už není jednostranné zvýšení a limit 20 % se na ně nevztahuje. Kde dalšími způsoby nájemci přicházejí o peníze, třeba u kauce, shrnuje článek [5 peněžních pastí v Česku 2026](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/). Jak nájem končí a jaké jsou lhůty, popisuje náš článek [o výpovědi z nájmu](https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/).
 
 ## Inflační doložka: na co se dívat
 
@@ -1268,7 +1228,7 @@ Po úpravách, které trvale zlepšují byt nebo dům anebo přinášejí trval�
 
 Ano. Čtvrtý odstavec § 2249 dává stejné právo nájemci: můžete písemně navrhnout snížení nájemného na úroveň obvyklou ve vaší lokalitě. Lhůty a postup jsou stejné: dva měsíce na odpověď pronajímatele, poté tři měsíce na návrh k soudu.
 
-Která čísla pro nájem a rodinný rozpočet se mění s novým rokem, najdete v přehledu [4 česká finanční pravidla 2027](/cs/clanky/4-
+Full article: https://cryptoczechia.com/cs/clanky/zvyseni-najemneho-2026-o-kolik-muze-pronajimatel-zvysit-najem/
 
 ---
 
@@ -1291,24 +1251,24 @@ Přehled vychází z oficiálních dat Českého statistického úřadu (ČSÚ),
 | **Zálohy na služby a energie** | ~4 500 Kč/měs | **~4 500 Kč/měs** | Podléhá ročnímu vyúčtování |
 | **Roční Lítačka (PID Praha)** | 3 650 Kč/rok | **4 750 Kč/rok** (plán) | Nárůst o 1 100 Kč (+30 %) od jara 2027 |
 
-Kolik z hrubé mzdy zbude čistého, počítáme v článku [minimální a průměrná mzda 2026](/cs/clanky/minimalni-prumerna-mzda-2026-cisty-plat/), další změny od 1. ledna shrnuje přehled [co se mění od 1. ledna 2027](/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
+Kolik z hrubé mzdy zbude čistého, počítáme v článku [minimální a průměrná mzda 2026](https://cryptoczechia.com/cs/clanky/minimalni-prumerna-mzda-2026-cisty-plat/), další změny od 1. ledna shrnuje přehled [co se mění od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
 
 ## 🚋 Co nejvíce mění pražský rozpočet na přelomu let 2026 a 2027?
 
 1. **Plánované zdražení roční Lítačky:** Po letech na ceně 3 650 Kč ročně představilo vedení města plán zvýšit roční kupón na **4 750 Kč** od jara 2027. Kdo si prodlouží roční kupón včas před změnou tarifu, ušetří 1 100 Kč.
-2. **Skryté přeplatky na energiích a službách:** Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování nejpozději do 30. dubna a vrátit přeplatek do 31. července. Podrobný postup a lhůty najdete v našem průvodci [vyúčtování služeb v nájmu 2026](/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/).
+2. **Skryté přeplatky na energiích a službách:** Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování nejpozději do 30. dubna a vrátit přeplatek do 31. července. Podrobný postup a lhůty najdete v našem průvodci [vyúčtování služeb v nájmu 2026](https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/).
 
 ## 💡 Jak v Praze legálně ušetřit až 8 500 Kč měsíčně?
 
 Zaškrtněte jednotlivé body přímo v kalkulačce nahoře:
 
 - **Odmítejte DCC konverzi v bankomatech a terminálech:** Vždy volte platbu v lokální měně (CZK), vyhnete se skryté přirážce 5–12 %.
-- **Ověřujte pronajímatele i směnárny:** Vlastníka bytu si zkontrolujete zdarma v katastru ([jak ověřit pronajímatele v ČÚZK](/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/)) a na nevýhodnou směnárnu platí [3hodinové právo odstoupení](article:smenarna-kurz), viz [5 skrytých finančních pastí v ČR 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
-- **Myslete na daňová pravidla při odkládání úspor:** Pokud část měsíčního přebytku ukládáte do digitálních aktiv, v ČR platí **3letý časový test** a limit příjmů **100 000 Kč** ročně, viz [daňová kontrola kryptoměn a doklady 2026](/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
+- **Ověřujte pronajímatele i směnárny:** Vlastníka bytu si zkontrolujete zdarma v katastru ([jak ověřit pronajímatele v ČÚZK](https://cryptoczechia.com/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/)) a na nevýhodnou směnárnu platí [3hodinové právo odstoupení](https://cryptoczechia.com/cs/clanky/smenarna-praha-nevyhodny-kurz-odstoupeni-3-hodiny/), viz [5 skrytých finančních pastí v ČR 2026](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
+- **Myslete na daňová pravidla při odkládání úspor:** Pokud část měsíčního přebytku ukládáte do digitálních aktiv, v ČR platí **3letý časový test** a limit příjmů **100 000 Kč** ročně, viz [daňová kontrola kryptoměn a doklady 2026](https://cryptoczechia.com/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
 
 *Upozornění: Článek i interaktivní kalkulačka slouží pouze pro informační plánování rozpočtu a nepředstavují finanční, daňové ani investiční poradenství.*
 
-**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
+**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](https://cryptoczechia.com/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
 
 ## Zdroje
 
@@ -1349,7 +1309,7 @@ Protože se letní a zimní čas v Evropě a USA mění v různých týdnech, an
 | **Otevření USA a ETF fixing** | 14:30 – 21:00 | 15:30 – 22:00 | Největší intradenní rozpětí; špička ETF zajištění mezi 21:00–22:00 SEČ |
 | **Víkendové okno (So–Ne)** | 22:00 Pá – 22:00 Ne | 23:00 Pá – 23:00 Ne | **O 20–35 % mělčí hloubka trhu**; širší spready a vyšší skluz ceny |
 
-%%facts: 40–50 %|denního objemu BTC v americké pracovní době; 14:30–17:30|překryv Londýn – New York (SEČ); 16:00 ET|fixing referenční ceny ETF; 20–35 %|mělčí kniha objednávek o víkendu%%
+Key facts: 40–50 % - denního objemu BTC v americké pracovní době; 14:30–17:30 - překryv Londýn – New York (SEČ); 16:00 ET - fixing referenční ceny ETF; 20–35 % - mělčí kniha objednávek o víkendu
 
 ## 🇺🇸 Jak ovlivňují volatilitu Bitcoinu hodiny vypořádání amerických ETF?
 
@@ -1358,24 +1318,21 @@ Od spuštění amerických spotových bitcoinových ETF v roce 2024 a jejich rů
 1. **Otevření amerického akciového trhu (14:30 UTC / 15:30 SEČ):** Vyrovnávají se noční cenové mezery mezi regulovanými americkými futures, předobchodní fází ETF a globálním spotovým trhem, což pravidelně přináší jeden z nejprudších 15minutových nárůstů realizované volatility během dne.
 2. **Hodina referenčního fixingu (20:00–21:00 UTC / 21:00–22:00 SEČ):** Emitenti spotových ETF stanovují denní čistou hodnotu aktiv (NAV) podle regulovaných referenčních sazeb v **16:00 ET**. Zajišťovací obchody kolem této hodiny dočasně zvedají spotový obrat i ve chvíli, kdy jsou evropské trhy již zavřené.
 
-Pokud se v těchto přechodových oknech nahromadí pákové pozice na derivátech, cenové výkyvy mohou rychle vyvolat kaskády nucených uzávěr. Mechanismus popisují naše analýzy [páka a likvidace na krypto trzích](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/) a prosincová zpráva o [likvidacích při poklesu Bitcoinu pod 42 000 dolarů](/cs/clanky/bitcoin-pod-42000-likvidace-4-prosince/). Pojmy jako páka, likvidace nebo skluz vysvětluje náš [kryptoslovník](/cs/slovnik/).
+Pokud se v těchto přechodových oknech nahromadí pákové pozice na derivátech, cenové výkyvy mohou rychle vyvolat kaskády nucených uzávěr. Mechanismus popisují naše analýzy [páka a likvidace na krypto trzích](https://cryptoczechia.com/cs/clanky/paka-a-likvidace-lekce-z-listopadu/) a prosincová zpráva o [likvidacích při poklesu Bitcoinu pod 42 000 dolarů](https://cryptoczechia.com/cs/clanky/bitcoin-pod-42000-likvidace-4-prosince/). Pojmy jako páka, likvidace nebo skluz vysvětluje náš [kryptoslovník](https://cryptoczechia.com/cs/slovnik/).
 
 ## 📉 Proč o víkendech a mezi seancemi vznikají prudší cenové knoty?
 
 Regulované bitcoinové futures na CME se od 29. května 2026 obchodují nepřetržitě, s krátkou údržbou ve všední dny a dvouhodinovou pauzou o víkendu ([CME Group](https://investor.cmegroup.com/news-releases/news-release-details/cme-group-launch-247-cryptocurrency-futures-and-options-trading)). Když ale v pátek večer zavřou tradiční trhy v Londýně a New Yorku, institucionální tvůrci trhu snižují otevřené zásoby. Výsledkem je, že **1% hloubka trhu** (objem čekajících nákupních a prodejních příkazů do 1 % od střední ceny) o víkendech běžně klesá o **20 až 35 %**.
 
-Mělčí kniha objednávek znamená, že stejně velký tržní příkaz způsobí v neděli ráno výrazně větší cenový skluz než ve středu odpoledne. Podobně širší spready se pravidelně objevují v klidové zóně mezi závěrem New Yorku a otevřením Tokia (**21:00–00:00 UTC**). Tyto výkyvy v korunách a eurech můžete sledovat na naší stránce [aktuální cena bitcoinu](/cs/cena-bitcoinu/). Základy fungování samotné bitcoinové sítě shrnuje náš úvodní průvodce [co je Bitcoin a jak funguje](/cs/clanky/co-je-bitcoin/).
+Mělčí kniha objednávek znamená, že stejně velký tržní příkaz způsobí v neděli ráno výrazně větší cenový skluz než ve středu odpoledne. Podobně širší spready se pravidelně objevují v klidové zóně mezi závěrem New Yorku a otevřením Tokia (**21:00–00:00 UTC**). Tyto výkyvy v korunách a eurech můžete sledovat na naší stránce [aktuální cena bitcoinu](https://cryptoczechia.com/cs/cena-bitcoinu/). Základy fungování samotné bitcoinové sítě shrnuje náš úvodní průvodce [co je Bitcoin a jak funguje](https://cryptoczechia.com/cs/clanky/co-je-bitcoin/).
 
 *Tento článek má pouze vzdělávací a informativní charakter a nepředstavuje investiční poradenství ani obchodní doporučení.*
 
-**K tématu:** [co doopravdy hýbe cenou bitcoinu: 8 sil trhu](/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/).
+**K tématu:** [co doopravdy hýbe cenou bitcoinu: 8 sil trhu](https://cryptoczechia.com/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/).
 
 ## Zdroje
 
-- [Kaiko Research: Analýzy mikrostruktury a intradenní likvidity Bitcoinu](https://research.kaiko.com/)
-- [Banka pro mezinárodní platby (BIS): Mikrostruktura a fragmentace krypto trhů](https://www.bis.org/)
-- [Komise pro cenné papíry USA (SEC): Metodika referenčních sazeb spotových bitcoinových ETP](https://www.sec.gov/)
-- [Evropská centrální banka (ECB): Analýza tržní struktury a likvidity digitálních aktiv](https://www.e
+Full article: https://cryptoczechia.com/cs/clanky/bitcoin-obchodni-seance-tokio-londyn-new-york-2026/
 
 ---
 
@@ -1401,10 +1358,10 @@ Analytici tržních dat oddělují skutečnou likviditu od umělého obratu pomo
 Obrázky s nápisem „+340 % ROE“ na sociálních sítích jsou udělané tak, aby skryly riziko. Zkreslují realitu třemi základními způsoby:
 
 1. **Zkreslení výběrem (survivorship bias):** Autor může otevřít deset vysoce pákových pozic na různých účtech, zveřejnit jedinou ziskovou kartičku a zbylých devět zlikvidovaných účtů smazat.
-2. **Nerealizované ROE vs. celkový kapitál:** Zisk +200 % na 20násobné páce při riskování 1 % účtu znamená pro celé portfolio jen +2 %, přičemž jediná likvidace smaže týdny drobných zisků. Rizika pákového obchodování rozebírá náš článek [páka a likvidace na krypto trzích](/cs/clanky/paka-a-likvidace-lekce-z-listopadu/).
+2. **Nerealizované ROE vs. celkový kapitál:** Zisk +200 % na 20násobné páce při riskování 1 % účtu znamená pro celé portfolio jen +2 %, přičemž jediná likvidace smaže týdny drobných zisků. Rizika pákového obchodování rozebírá náš článek [páka a likvidace na krypto trzích](https://cryptoczechia.com/cs/clanky/paka-a-likvidace-lekce-z-listopadu/).
 3. **Přeučení zpětných testů (overfitting):** Historické simulace doladěné na minulá data bez započtení poplatků a skluzu ceny ukazují hladkou křivku, která v reálném provozu okamžitě selhává.
 
-Pokud se neověřené sliby výsledků spojí s placenými „VIP skupinami“ nebo garancí výnosu, často jde o přímý podvod. Přehled varovných signálů najdete v průvodci [kryptopodvody v Česku: jak je poznat](/cs/clanky/kryptopodvody-jak-je-poznat/) a oprávnění každé služby v EU si ověříte podle návodu [jak ověřit licenci kryptoslužby podle MiCA](/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+Pokud se neověřené sliby výsledků spojí s placenými „VIP skupinami“ nebo garancí výnosu, často jde o přímý podvod. Přehled varovných signálů najdete v průvodci [kryptopodvody v Česku: jak je poznat](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/) a oprávnění každé služby v EU si ověříte podle návodu [jak ověřit licenci kryptoslužby podle MiCA](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
 
 ## 📊 Jakých 5 institucionálních metrik dokazuje, že čísla jsou reálná?
 
@@ -1420,7 +1377,7 @@ Podle standardů **Global Investment Performance Standards (GIPS)** a evropskýc
 
 ## Proč je v roce 2026 klíčová aktuálnost dat (data freshness)?
 
-Na rychle se měnících trzích zkresluje i minutové zpoždění kurzu nebo tabulka uložená v mezipaměti ze včerejška reálné náklady na spread, likvidační úrovně i rozdíly mezi trhy. Než jakémukoli krypto přehledu uvěříte, zkontrolujte tři znaky čerstvosti: viditelné **časové razítko v UTC**, transparentní **zdroj a metodiku agregace** a jasné odlišení **živých dat** od denních uzávěrek. Živé kurzy v korunách ukazuje naše stránka [kurzy kryptoměn](/cs/kurzy-kryptomen/) a poplatky do jakéhokoli výnosu vrátí [kalkulačka zisku z kryptoměn](/cs/kalkulacka-zisku-kryptomeny/).
+Na rychle se měnících trzích zkresluje i minutové zpoždění kurzu nebo tabulka uložená v mezipaměti ze včerejška reálné náklady na spread, likvidační úrovně i rozdíly mezi trhy. Než jakémukoli krypto přehledu uvěříte, zkontrolujte tři znaky čerstvosti: viditelné **časové razítko v UTC**, transparentní **zdroj a metodiku agregace** a jasné odlišení **živých dat** od denních uzávěrek. Živé kurzy v korunách ukazuje naše stránka [kurzy kryptoměn](https://cryptoczechia.com/cs/kurzy-kryptomen/) a poplatky do jakéhokoli výnosu vrátí [kalkulačka zisku z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-zisku-kryptomeny/).
 
 *Tento článek má pouze vzdělávací a informativní charakter a nepředstavuje investiční poradenství ani finanční doporučení.*
 
@@ -1456,7 +1413,7 @@ Tři konkrétní scénáře stojí za většinou případů kybernetických podv
 
 Na veřejných blockchainech sledují automatizovaní boti odchozí platby v reálném čase. Během několika sekund po vaší transakci útočník vygeneruje podobnou adresu se stejnými počátečními a koncovými znaky a odešle z ní nulovou nebo nepatrnou transakci na vaši peněženku, takže se podvržená adresa objeví na vrcholu vaší historie.
 
-Pokud při dalším převodu adresu zkopírujete z historie a zkontrolujete jen začátek a konec, odešlete peníze nevratně útočníkovi. Základy bezpečné správy vlastních klíčů najdete v článcích [jak funguje 12slovná seed fráze](/cs/clanky/seed-fraze-12-slov-jak-funguje/) a [kryptopodvody v Česku: jak je poznat](/cs/clanky/kryptopodvody-jak-je-poznat/).
+Pokud při dalším převodu adresu zkopírujete z historie a zkontrolujete jen začátek a konec, odešlete peníze nevratně útočníkovi. Základy bezpečné správy vlastních klíčů najdete v článcích [jak funguje 12slovná seed fráze](https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/) a [kryptopodvody v Česku: jak je poznat](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/).
 
 ## Jaké signály u falešných hovorů z banky zdůrazňují Policie ČR a ČBA?
 
@@ -1465,11 +1422,11 @@ Policie ČR a Česká bankovní asociace zdůrazňují dvě nekompromisní pravi
 - **Žádná česká banka, Česká národní banka (ČNB) ani Policie ČR po vás nikdy nebude chtít převod peněz na „záchranný účet“**, výběr hotovosti a vklad do bitcoinmatu ani instalaci programů pro vzdálený přístup (AnyDesk, TeamViewer).
 - **Číslo volajícího lze podvrhnout (spoofing).** I když displej ukazuje pravou infolinku vaší banky nebo policejní stanice, jakýkoli nečekaný hovor vyžadující okamžité potvrzení platby či přihlášení přes BankID považujte za podvod.
 
-Pokud vás volající nebo SMS navádí na „investiční platformu“ či „vymáhání krypta“, ověřte si subjekt v [registru varování ČNB](/cs/clanky/cnb-registr-varovani/) a v [seznamu licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/) a přečtěte si návod [jak poznat podvodné SMS v Česku](/cs/clanky/podvodne-sms-jak-je-poznat/).
+Pokud vás volající nebo SMS navádí na „investiční platformu“ či „vymáhání krypta“, ověřte si subjekt v [registru varování ČNB](https://cryptoczechia.com/cs/clanky/cnb-registr-varovani/) a v [seznamu licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/) a přečtěte si návod [jak poznat podvodné SMS v Česku](https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/).
 
 ## ✅ Jaký 5bodový checklist projít před potvrzením každé platby?
 
-Než klepnete na potvrdit v mobilním bankovnictví nebo na [hardwarové peněžence](/cs/clanky/krypto-penezenka/), ověřte pět věcí:
+Než klepnete na potvrdit v mobilním bankovnictví nebo na [hardwarové peněžence](https://cryptoczechia.com/cs/clanky/krypto-penezenka/), ověřte pět věcí:
 
 1. **Zkontrolujte celou adresu:** U kryptoměn porovnejte **všechny znaky** (včetně prostřední části) na displeji hardwarové peněženky s uloženým adresářem. Nikdy nekopírujte adresu z příchozí historie.
 2. **Prověřte dekódovanou QR platbu:** V bankovní aplikaci vždy zkontrolujte číslo účtu, kód banky, částku v CZK a název příjemce. Pamatujte: **QR kód slouží k odeslání peněz, nikdy k přijetí vratky.**
@@ -1497,7 +1454,7 @@ URL: https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-20
 
 **Měsíční zálohy na služby a energie v nájemním bytě jsou pouze předběžné: pronajímatel je musí každý rok vyúčtovat podle skutečných faktur a vrátit případný přeplatek.** Pokud termín nestihne nebo pošle neúplný papír bez podkladů, zákon č. 67/2013 Sb. dává nájemníkům jasné lhůty, právo na kontrolu faktur i nárok na denní pokutu.
 
-%%facts: 30. dubna|termín doručení vyúčtování; 4 měsíce|na vrácení přeplatku; 30 dnů|na podklady a námitky; 50 Kč/den|pokuta za prodlení%%
+Key facts: 30. dubna - termín doručení vyúčtování; 4 měsíce - na vrácení přeplatku; 30 dnů - na podklady a námitky; 50 Kč/den - pokuta za prodlení
 
 ![Vyúčtování služeb v nájemním bytě, měřič tepla a české koruny na pracovním stole](img:cz-utility-bills-2026 "Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování služeb nejpozději do 4 měsíců od konce zúčtovacího období. Ilustrační foto.")
 
@@ -1530,7 +1487,7 @@ Pokud si strany ve smlouvě platně nesjednaly nižší částku, činí zákonn
 - Pokuta nevzniká, pokud pronajímatel prokáže, že prodlení nezavinil (například SVJ včas nedodalo vyúčtování pro dům a pronajímatel ho prokazatelně urgoval).
 - Nárok na pokutu je nutné **písemně uplatnit**, ideálně doporučeným dopisem s dodejkou nebo přes datovou schránku.
 
-Před podpisem nebo prodloužením nájmu se vyplatí pohlídat také zákonný limit kauce a skutečné vlastnictví bytu. Podrobnosti najdete v článcích [5 peněžních pastí v Česku včetně kauce na byt](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/) a [jak ověřit majitele bytu v katastru nemovitostí zdarma](/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/). Jak tahle pokuta zapadá do dalších peněžních změn příštího roku, ukazuje [checklist českých čísel na rok 2027](/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/).
+Před podpisem nebo prodloužením nájmu se vyplatí pohlídat také zákonný limit kauce a skutečné vlastnictví bytu. Podrobnosti najdete v článcích [5 peněžních pastí v Česku včetně kauce na byt](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/) a [jak ověřit majitele bytu v katastru nemovitostí zdarma](https://cryptoczechia.com/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/). Jak tahle pokuta zapadá do dalších peněžních změn příštího roku, ukazuje [checklist českých čísel na rok 2027](https://cryptoczechia.com/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/).
 
 ## Jak správně reklamovat chyby a přeplatky ve vyúčtování?
 
@@ -1539,7 +1496,7 @@ Nedoplatek nikdy neignorujte bez písemné reakce, ale zároveň nepropásněte 
 1. **Zkontrolujte, co do služeb nepatří:** Do vyúčtování lze zahrnout dodávku tepla, teplé a studené vody, odvoz odpadu, provoz výtahu, osvětlení a úklid společných prostor. Pronajímatel naopak **nesmí** nájemníkovi účtovat **fond oprav**, pojištění domu, daň z nemovitých věcí ani odměny výboru SVJ.
 2. **Požádejte o podklady do 30 dnů (§ 8 odst. 1):** Písemně vyžádejte vyúčtování od SVJ, faktury dodavatelů energií a odečty měřidel. Pronajímatel je musí zpřístupnit nejpozději do 30 dnů.
 3. **Podejte písemné námitky do 30 dnů (§ 8 odst. 2):** Konkrétně uveďte každou spornou položku (např. chybějící zaplacenou zálohu, nesprávný přepočet tepla nebo nepovolený fond oprav). Řádně podané námitky odkládají splatnost sporné části až do jejich vyřízení.
-4. **Při stěhování vždy sepište stavy měřidel:** Pokud nájem končí v průběhu roku, zapište výrobní čísla a stavy všech měřidel do předávacího protokolu. Vzory a lhůty pro ukončení smlouvy popisuje náš průvodce [výpověď z nájmu bytu: vzor a lhůty](/cs/clanky/vypoved-z-najmu-vzor-lhuty/).
+4. **Při stěhování vždy sepište stavy měřidel:** Pokud nájem končí v průběhu roku, zapište výrobní čísla a stavy všech měřidel do předávacího protokolu. Vzory a lhůty pro ukončení smlouvy popisuje náš průvodce [výpověď z nájmu bytu: vzor a lhůty](https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/).
 
 ## Může pronajímatel nahradit vyúčtování paušální platbou?
 
@@ -1547,16 +1504,13 @@ Jen za přísných podmínek. Podle § 9 zákona č. 67/2013 Sb. lze sjednat pau
 
 *Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
 
-Další praktické návody pro život ve městě najdete v rubrice [Praha](/cs/kategorie/praha/).
+Další praktické návody pro život ve městě najdete v rubrice [Praha](https://cryptoczechia.com/cs/kategorie/praha/).
 
-**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
+**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](https://cryptoczechia.com/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
 
 ## Zdroje
 
-- [e-Sbírka: Zákon č. 67/2013 Sb., o službách spojených s užíváním bytů (§ 7, § 8, § 9, § 13)](https://www.e-sbirka.cz/sb/2013/67)
-- [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 2247, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
-- [Ministerstvo pro místní rozvoj ČR (MMR): Bytová politika a rozúčtování služeb](https://mmr.gov.cz/cs/ministerstvo/bytova-politika)
-- [Č
+Full article: https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/
 
 ---
 
@@ -1594,7 +1548,7 @@ Níže je 22 studentských slev a způsobů, jak platit méně, od lítačky pro
 | 21. Národní divadlo | 50 % a vstupenky za 200–350 Kč | do 26 let |
 | 22. Tarif pro mladé | 12 GB za 490–495 Kč | věk do 26 let |
 
-Pokud máte brigádu: od ledna 2027 se vrací sleva na studenta, 335 Kč měsíčně. Co podepsat u zaměstnavatele do 15. února, [rozebíráme tady](article:cz-2027-health-minwage).
+Pokud máte brigádu: od ledna 2027 se vrací sleva na studenta, 335 Kč měsíčně. Co podepsat u zaměstnavatele do 15. února, [rozebíráme tady](https://cryptoczechia.com/cs/clanky/cesko-2027-minimalni-mzda-zdravotni-pojisteni-cizinci/).
 
 ## 🚇 Lítačka pro studenty: kupón PID, vlaky, letiště
 
@@ -1634,9 +1588,7 @@ Pro jedno vnější pásmo stojí studentský elektronický kupón (50 % plné c
 
 ### 6. Studentská jízdenka v Praze: aplikace, jednotlivé jízdenky a letiště
 
-V aplikaci stojí jízdenka v Praze 36 a 46 Kč (30 a 90 minut), na papíře 39 a 50 Kč. Kupón za 130 Kč se vyplatí už od třetí jízdenky na 90 minut a 24hodinová jízdenka (150 Kč) stojí víc než měsíční kupón.
-
-V
+Full article: https://cryptoczechia.com/cs/clanky/studentske-slevy-praha-jak-usetrit-2026/
 
 ---
 
@@ -1662,7 +1614,7 @@ Další signál: zvláštní čeština. Policie uvádí, že chyby ve zprávě m
 
 Nejčastější scénář. Zpráva tvrdí, že balík nelze doručit, chybí podpis nebo adresa a je třeba „doplatit“ malou částku. Česká pošta na svém webu uvádí, že **nikdy nepožaduje zadání platebních, přihlašovacích ani osobních údajů** prostřednictvím odkazů v e-mailech, SMS nebo zprávách na sociálních sítích. Stav zásilky radí zkontrolovat samostatně na jejím webu nebo v mobilní aplikaci.
 
-Konkrétní vlny, které pošta popisuje, jsme rozebrali v článku [Vánoční podvody 2026](article:xmas-scams-2026): SMS z 1. října o „chybějícím podpisu“ nebo SMS z 7. října o balíku na celnici s doplatkem 220,99 EUR. Podezřelé e-maily můžete poslat na spam@cpost.cz, adresu uvádí sama pošta.
+Konkrétní vlny, které pošta popisuje, jsme rozebrali v článku [Vánoční podvody 2026](https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/): SMS z 1. října o „chybějícím podpisu“ nebo SMS z 7. října o balíku na celnici s doplatkem 220,99 EUR. Podezřelé e-maily můžete poslat na spam@cpost.cz, adresu uvádí sama pošta.
 
 Totéž platí pro každý e-shop a každého dopravce: pod jejich jménem může psát kdokoli. Policie shrnuje, že banky, úřady ani poskytovatelé doručovacích služeb po vás nikdy nebudou chtít osobní informace.
 
@@ -1675,7 +1627,7 @@ Co banky samy říkají:
 - **Česká spořitelna:** žádná skutečná instituce po vás kvůli vrácení peněz nebude chtít všechna čísla z karty ani přístupové údaje do George. Pokud vám vrací peníze, stačí jí číslo účtu. Podezřelé SMS, e-maily i nahrávky hovorů banka přijímá na podvody@csas.cz.
 - **ČSOB:** instituce s klienty touto cestou zpravidla nejednají. Při autorizaci platby si podle banky přečtěte, co potvrzujete, a při podezření komunikaci ukončete.
 
-Do bankovnictví se přihlaste sami přes aplikaci nebo ručně zadanou adresu, ne přes odkaz ze zprávy. Pokud si nejste jistí, zavolejte na číslo z oficiálního webu banky nebo z platební karty. Jak se podvodníci vydávají za banku po telefonu nebo přes QR kódy, popisujeme v článku [o podvodech s QR kódy a podvržením adresy](/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/).
+Do bankovnictví se přihlaste sami přes aplikaci nebo ručně zadanou adresu, ne přes odkaz ze zprávy. Pokud si nejste jistí, zavolejte na číslo z oficiálního webu banky nebo z platební karty. Jak se podvodníci vydávají za banku po telefonu nebo přes QR kódy, popisujeme v článku [o podvodech s QR kódy a podvržením adresy](https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/).
 
 ## 🚨 SMS o exekuci, soudu nebo pokutě
 
@@ -1712,13 +1664,7 @@ Rada policie: nic neuspěchejte, ověřte odesílatele zavoláním na původní 
 
 ## ✅ Co udělat hned
 
-- **Kliknuli jste, ale nic nezadali:** nic dál nevyplňujte, zprávu nahlaste a smažte. Pro jistotu změňte heslo do bankovnictví přímo v aplikaci, ne přes odkaz.
-- **Zadali jste přihlašovací údaje nebo kartu:** okamžitě volejte banku a požádejte o zablokování karty i přístupu. Vodafone radí kontaktovat banku neprodleně a říct jí, co se stalo.
-- **Zaplatili jste:** banka je první hovor, hned potom linka 158. Čas rozhoduje. Podrobnosti jsou v článku [Vánoční podvody 2026](article:xmas-scams-2026).
-- **Uschovejte důkazy:** snímky zprávy i webu, číslo odesílatele, potvrzení o platbě.
-- **Změňte hesla** všude, kde je používáte, nejdřív k e-mailu (tak to doporučuje T-Mobile), a zapněte dvoufázové ověření.
-- **Neplaťte další „poplatky“** za vrácení peněz.
-- **Škodu oznamte** Policii ČR a bance
+Full article: https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/
 
 ---
 
@@ -1791,7 +1737,7 @@ Většina sporů vzniká kvůli formalitám, ne kvůli zákonu.
 
 ## Kdy jde vypovědět bez výpovědní doby
 
-Pro pronajímatele je to § 2291: pokud nájemce poruší povinnost zvlášť závažným způsobem, může nájem vypovědět bez výpovědní doby a požadovat odevzdání bytu bez zbytečného odkladu, nejpozději do jednoho měsíce od skončení nájmu. Zákon jako příklad uvádí neplacení nájemného a záloh na služby za dobu alespoň tří měsíců, závažné či nenapravitelné poškozování bytu nebo domu, jiné záva
+Full article: https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/
 
 ---
 
@@ -1810,15 +1756,15 @@ Otevřete veřejný portál [Nahlížení do katastru nemovitostí (ČÚZK)](htt
 - **Družstevní byt:** pokud je v katastru jako vlastník uvedeno bytové družstvo, jde o podnájem družstevního bytu. V takovém případě vyžadujte písemný souhlas družstva.
 - **Omezení vlastnického práva (plomba / exekuce):** všimněte si sekce *Omezení vlastnického práva*. Aktivní exekuce nebo dražba bytu znamená riziko pro stabilitu vašeho nájmu.
 
-Na další triky při posílání peněz, třeba podvržený QR kód k platbě nebo falešný hovor „z banky“, upozorňuje náš návod [podvody s QR kódem, address poisoning a falešný bankéř](/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/). Další varování najdete v rubrice [bezpečnost](/cs/kategorie/bezpecnost/).
+Na další triky při posílání peněz, třeba podvržený QR kód k platbě nebo falešný hovor „z banky“, upozorňuje náš návod [podvody s QR kódem, address poisoning a falešný bankéř](https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/). Další varování najdete v rubrice [bezpečnost](https://cryptoczechia.com/cs/kategorie/bezpecnost/).
 
 ## 💰 Kolik může činit kauce na byt v Česku podle zákona?
 
-Podle § 2254 občanského zákoníku nesmí jistota (kauce) u nájmu bytu přesáhnout **trojnásobek měsíčního nájemného** (bez záloh na energie) a při skončení nájmu máte právo na její vrácení včetně zákonných úroků. Více o právech nájemníků a ověřených portálech najdete v našich průvodcích [kde hledat bydlení v Česku](/cs/clanky/kde-hledat-bydleni-realitni-weby/) a [5 peněžních pastí v Česku 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/). Pokud si teprve zakládáte účet, ze kterého budete platit nájem, pomůže článek [český bankovní účet pro cizince](/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/).
+Podle § 2254 občanského zákoníku nesmí jistota (kauce) u nájmu bytu přesáhnout **trojnásobek měsíčního nájemného** (bez záloh na energie) a při skončení nájmu máte právo na její vrácení včetně zákonných úroků. Více o právech nájemníků a ověřených portálech najdete v našich průvodcích [kde hledat bydlení v Česku](https://cryptoczechia.com/cs/clanky/kde-hledat-bydleni-realitni-weby/) a [5 peněžních pastí v Česku 2026](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/). Pokud si teprve zakládáte účet, ze kterého budete platit nájem, pomůže článek [český bankovní účet pro cizince](https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/).
 
 *Tento článek má pouze informativní charakter a nepředstavuje právní poradenství.*
 
-**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
+**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](https://cryptoczechia.com/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
 
 ## Zdroje
 
@@ -1832,7 +1778,7 @@ URL: https://cryptoczechia.com/cs/clanky/pokuta-v-mhd-praha-pid-2026-vyse-sleva-
 
 **V pražské MHD (PID: metro, tramvaje, autobusy a přívozy) kontrolují revizoři Dopravního podniku hl. m. Prahy (DPP) jízdní doklady po celý den včetně nočních linek.** Znalost pravidel přirážky k jízdnému a aplikace PID Lítačka ušetří zbytečné náklady jak rezidentům, tak návštěvníkům Prahy.
 
-%%facts: 2 000 Kč|pokuta v Praze; 1 200 Kč|při platbě na místě; 1 500 Kč|při platbě do 15 dnů%%
+Key facts: 2 000 Kč - pokuta v Praze; 1 200 Kč - při platbě na místě; 1 500 Kč - při platbě do 15 dnů
 
 ## Kolik činí pokuta za jízdu načerno v Praze?
 
@@ -1840,7 +1786,7 @@ Podle přehledu PID platného k 1. 1. 2026 činí přirážka za jízdu bez plat
 
 ## Co dělat, když mám platnou Lítačku, ale neukázal jsem ji revizorovi?
 
-Pokud máte platný dlouhodobý kupón v systému **PID Lítačka** (na kartě nebo v mobilní aplikaci), ale v okamžiku kontroly jste ho nemohli předložit (např. vybitý telefon), nepanikařte. Revizor vystaví zápis o provedené přepravní kontrole a vy můžete do **15 kalendářních dnů** doložit platnost kupónu v doplatkové pokladně DPP. V takovém případě platíte pouze sníženou administrativní přirážku (řádově desítky korun podle aktuálního ceníku DPP). Cena ročního kupónu se ale může změnit: plán na rok 2027 shrnuje náš [checklist českých čísel na rok 2027](/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/).
+Pokud máte platný dlouhodobý kupón v systému **PID Lítačka** (na kartě nebo v mobilní aplikaci), ale v okamžiku kontroly jste ho nemohli předložit (např. vybitý telefon), nepanikařte. Revizor vystaví zápis o provedené přepravní kontrole a vy můžete do **15 kalendářních dnů** doložit platnost kupónu v doplatkové pokladně DPP. V takovém případě platíte pouze sníženou administrativní přirážku (řádově desítky korun podle aktuálního ceníku DPP). Cena ročního kupónu se ale může změnit: plán na rok 2027 shrnuje náš [checklist českých čísel na rok 2027](https://cryptoczechia.com/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/).
 
 ## Jak se vyhnout zbytečné pokutě v pražském metru a tramvajích?
 
@@ -1848,11 +1794,11 @@ Pokud máte platný dlouhodobý kupón v systému **PID Lítačka** (na kartě n
 - **Papírovou jízdenku vždy označte** ve žlutém označovači při vstupu do metra nebo ihned po nástupu do tramvaje/autobusu.
 - **Při kontrole chtějte vidět služební odznak revizora** a vždy si vyžádejte doklad o zaplacení pokuty (revizor je povinen se prokázat odznakem a služebním průkazem).
 
-Přehled aktuálních cen jízdenek a pásem najdete v našem průvodci [jízdenka na metro v Praze: ceny a jak koupit](/cs/clanky/jizdenka-na-metro-v-praze-ceny-jak-koupit/), a pokud řešíte další každodenní výdaje v Česku, podívejte se na [5 peněžních pastí v Česku 2026](/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
+Přehled aktuálních cen jízdenek a pásem najdete v našem průvodci [jízdenka na metro v Praze: ceny a jak koupit](https://cryptoczechia.com/cs/clanky/jizdenka-na-metro-v-praze-ceny-jak-koupit/), a pokud řešíte další každodenní výdaje v Česku, podívejte se na [5 peněžních pastí v Česku 2026](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
 
 *Tento článek má pouze informativní charakter. Aktuální výši přirážek a tarifů vždy ověřujte přímo v oficiálním ceníku DPP a PID.*
 
-Další praktické návody pro život ve městě najdete v rubrice [Praha](/cs/kategorie/praha/).
+Další praktické návody pro život ve městě najdete v rubrice [Praha](https://cryptoczechia.com/cs/kategorie/praha/).
 
 ## Časté otázky
 
@@ -1892,7 +1838,7 @@ Podle prokuratury, jak ji převyprávěly Cointelegraph a další média, oběti
 Fungovaly dva scénáře:
 
 - část klientů přesvědčili, aby převedli krypto na „bezpečnou“ peněženku, kterou ve skutečnosti ovládali podvodníci;
-- jiným poslali odkaz na falešný web burzy a vyžádali [seed frázi](article:seed-fraze), po které peněženku vyprázdnili.
+- jiným poslali odkaz na falešný web burzy a vyžádali [seed frázi](https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/), po které peněženku vyprázdnili.
 
 Uloupené peníze se podle obžaloby proháněly řetězcem převodů a dělily mezi účastníky. Případ vyšetřují FBI a americký daňový úřad (IRS-CI). Hlavní obvinění z podvodu elektronickými prostředky i z praní špinavých peněz hrozí až 20 lety vězení.
 
@@ -1910,7 +1856,7 @@ Scénář je téměř vždy stejný:
 4. **Akce.** Máte převést prostředky na „zabezpečenou“ peněženku, zadat seed frázi, nadiktovat kód z SMS nebo nainstalovat program pro vzdálený přístup.
 5. **Zmizení.** Převod v blockchainu nejde vrátit a volající zmizí.
 
-Česká policie popsala podobný případ s „bankéři“: ženě postupně volali „pracovníci banky“ a „policista“, přesvědčili ji k výběru hotovosti a přes QR kódy vložila přes 100 000 Kč do [bitcoinmatu](article:atm) údajně kvůli ochraně úspor. Postup krok za krokem: [jak ověřit licenci kryptoslužby](article:licence).
+Česká policie popsala podobný případ s „bankéři“: ženě postupně volali „pracovníci banky“ a „policista“, přesvědčili ji k výběru hotovosti a přes QR kódy vložila přes 100 000 Kč do [bitcoinmatu](https://cryptoczechia.com/cs/clanky/bitcoinmat-praha/) údajně kvůli ochraně úspor. Postup krok za krokem: [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
 
 ## Proč to funguje
 
@@ -1928,16 +1874,16 @@ U kryptoměn je to obzvlášť nebezpečné. Bankovní platbu se někdy podaří
 - Odkaz vede na web, jehož adresa se jen podobá té pravé.
 - Číslo na displeji vypadá věrohodně, jenže policie upozorňuje, že čísla, odesílatele SMS i e-maily lze podvrhnout.
 
-Pokud sedí byť jediný bod, hovor ukončete. Seed frázi nesmí znát nikdo, ani skutečná podpora: víc v článku o tom, [jak funguje peněženka](article:wallet).
+Pokud sedí byť jediný bod, hovor ukončete. Seed frázi nesmí znát nikdo, ani skutečná podpora: víc v článku o tom, [jak funguje peněženka](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
 
 ## ✅ Jak se chránit předem
 
 - Do účtu vstupujte jen přes uloženou záložku nebo aplikaci, ne přes odkazy ze zpráv.
 - Při každém zadávání údajů kontrolujte doménu přihlašovací stránky, což doporučuje i policie.
-- Seed frázi uchovávejte offline a nikomu ji neukazujte. U větších částek se hodí [hardwarová peněženka](/cs/clanky/krypto-penezenka/).
+- Seed frázi uchovávejte offline a nikomu ji neukazujte. U větších částek se hodí [hardwarová peněženka](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
 - Nikomu, komu nevěříte, nedávejte vzdálený přístup do počítače ani telefonu.
 - Sledujte internetové bankovnictví a pozorně čtěte zprávy banky.
-- Než pošlete peníze jakékoli kryptoslužbě, ověřte ji v [registru licencovaných kryptoslužeb](/cs/licencovane-kryptosluzby/).
+- Než pošlete peníze jakékoli kryptoslužbě, ověřte ji v [registru licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/).
 
 ## Co dělat, když jste už volali nebo poslali peníze
 
@@ -1949,14 +1895,41 @@ Pokud sedí byť jediný bod, hovor ukončete. Seed frázi nesmí znát nikdo, a
 
 **Pokud jste poslali krypto.** Vrátit ho je technicky obtížné, ale údaje o transakci policie potřebuje.
 
-Obecný přehled scénářů v Česku a varovných signálů najdete v článku [o kryptopodvodech v Česku](article:podvody). Nová varování sbíráme v rubrice [Bezpečnost](/cs/kategorie/bezpecnost/).
+Obecný přehled scénářů v Česku a varovných signálů najdete v článku [o kryptopodvodech v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/). Nová varování sbíráme v rubrice [Bezpečnost](https://cryptoczechia.com/cs/kategorie/bezpecnost/).
 
 ## Zdroje
 
-- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (5. prosince 2026)](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
-- [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
-- [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
-- [ČNB: Podvodníci zkoušejí nové triky, ochraňte své peníze! (10. září 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
-- [Policie ČR: Podvodníci vymýšlejí stále nové způsoby, jak si přijít k penězům](https://archiv.policie.gov.cz/clanek/
+Full article: https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/
+
+---
+
+## Ethereum Foundation varuje před křivkou BN254: ohrožuje SNARK systémy, ale běžný ETH a síť L1 jsou v bezpečí
+URL: https://cryptoczechia.com/cs/clanky/ethereum-foundation-varovani-krivka-bn254-bezpecnost-2026/ | Category: bezpecnost | Updated: 2026-12-06
+
+**Výzkumníci Ethereum Foundation Justin Drake a Antonio Sanso 6. prosince 2026 zveřejnili bezpečnostní varování: eliptická křivka BN254 musí být nově považována za nezabezpečenou, a to i proti klasickým (nekvantovým) útočníkům.** Varování se týká systémů založených na SNARK důkazech nad BN254 — nikoli základní vrstvy [Etherea](https://cryptoczechia.com/cs/kurz-ethereum/).
+
+## Je ohrožena hlavní síť Ethereum (L1) nebo běžný ETH v peněžence?
+
+Ne. Ethereum Foundation výslovně uvádí, že **Ethereum L1 není v ohrožení** a ETH ani tokeny uložené v běžných peněženkách nejsou zasaženy a nevyžadují žádnou akci. Problém se týká výhradně protokolů, rollupů, mostů a soukromých nástrojů, které pro své SNARK důkazy spoléhají na křivku BN254.
+
+## Co by měli udělat uživatelé protokolů využívajících BN254?
+
+Ethereum Foundation doporučuje uživatelům Tornado Cash v příštích týdnech **v klidu a bez paniky vybrat prostředky** (jeden výběr na každý vklad). Pro bezpečný postup uvádí čtyři pravidla:
+
+- **Vybírejte na vlastní peněženku**, nad kterou máte plnou kontrolu.
+- **Pro zachování soukromí použijte pro každý výběr novou adresu.**
+- **Nikdy s nikým nesdílejte svou poznámku (note)** — je to klíč k vašemu vkladu a žádná legitimní služba si ji nevyžádá.
+- **Pozor na falešné weby a „záchranné služby“:** poznámku zadávejte pouze do ověřeného rozhraní, kterému důvěřujete.
+
+Na křivce BN254 jsou závislá i další řešení pro soukromí, například **RAILGUN** a **Privacy Pools**. Jejich uživatelé by měli sledovat oficiální pokyny příslušných týmů. Vývojáři rollupů, mostů a aplikací využívajících BN254 důkazy na libovolném blockchainu mají přezkoumat svou vícevrstvou ochranu (*defence in depth*); většina aplikací na Ethereu však zůstává nedotčena.
+
+Pokud si chcete ověřit základy bezpečné úschovy kryptoměn, podívejte se na náš průvodce [hardwarová vs. úschovní peněženka](https://cryptoczechia.com/cs/clanky/krypto-penezenka/) a přehled [nejčastějších kryptopodvodů v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/). Triky s podvrženými adresami a QR kódy popisujeme v článku [Podvody s QR kódem a address poisoning](https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/), všechna varování najdete v rubrice [Bezpečnost](https://cryptoczechia.com/cs/kategorie/bezpecnost/).
+
+*Tento článek má pouze informativní charakter a nepředstavuje investiční ani právní poradenství.*
+
+## Zdroje
+
+- [Ethereum Foundation Blog: A security warning about the BN254 curve (6. 12. 2026, Justin Drake & Antonio Sanso)](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
+- [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Withdraw, 06.12.2026](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
 
 ---

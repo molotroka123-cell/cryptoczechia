@@ -11,7 +11,7 @@ This issue of *Week in Czechia* has two standalone stories, each with its own ed
 
 > **In brief:** since 15 February 2025, Czechia has had a three-year holding test (with the 40 million CZK annual cap kept specifically for crypto) and a value test of 100,000 CZK in annual sales proceeds, while taxable profit is taxed at 15% or 23%; meanwhile 35% of Czech companies, and 74% of large ones, use AI, and according to economists and the ČNB around a quarter of work tasks in the country can be transformed with AI.
 
-%%facts: 100,000 CZK|annual proceeds threshold, tax-free; 3 years|holding test (40M CZK cap); 35% / 74%|Czech firms & large enterprises using AI (ČSÚ); ~25%|work tasks exposed to AI transformation%%
+Key facts: 100,000 CZK - annual proceeds threshold, tax-free; 3 years - holding test (40M CZK cap); 35% / 74% - Czech firms & large enterprises using AI (ČSÚ); ~25% - work tasks exposed to AI transformation
 
 ## Story 1. Crypto taxes: should Czechia lower taxes on crypto profits?
 
@@ -21,7 +21,7 @@ This issue of *Week in Czechia* has two standalone stories, each with its own ed
 
 ### What the law says today
 
-Before debating further tax cuts, it helps to fix the actual framework from [our detailed tax guide](/articles/crypto-tax-czech-republic-2026/). Under Act No. 32/2025 Sb. (in force since **15 February 2025**, § 4(1)(zj) and (zk) of the Income Tax Act), private individuals have two tax exemptions for paid transfers of cryptoassets:
+Before debating further tax cuts, it helps to fix the actual framework from [our detailed tax guide](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/). Under Act No. 32/2025 Sb. (in force since **15 February 2025**, § 4(1)(zj) and (zk) of the Income Tax Act), private individuals have two tax exemptions for paid transfers of cryptoassets:
 
 | Rule | Current Czech law (2026) | Key caveat |
 |---|---|---|
@@ -46,7 +46,7 @@ On **1 January 2026**, Czechia abolished the 40 million CZK exemption cap for sh
 2. **Czechia is already among the most comfortable EU countries for long-term investors.** The combination of 0% tax after three years and up to 100,000 CZK of sales a year without a tax return fully covers the needs of most ordinary bitcoin holders. A lower rate on short-term speculation could create an imbalance against the taxation of ordinary salaries (where, with insurance contributions, the effective burden is well above 15%).
 3. **Risk of eroding the tax base.** Without clear rules for stablecoins (EMT) and DeFi income, a sharp rate cut opens room for tax arbitrage, which the Ministry of Finance and the General Financial Directorate (GFŘ) categorically oppose.
 
-**What this means for readers in Czechia.** As of the end of 2026, no law has been passed to cut the 15%/23% rates further, so plan your finances strictly under the current rules. If you buy for the long term, check your purchase dates in the [three-year time-test calculator](/crypto-time-test-calculator/), do not accidentally exceed the 100,000 CZK sales limit in a calendar year, and keep a complete history of your trades in case of queries under [DAC8](/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/).
+**What this means for readers in Czechia.** As of the end of 2026, no law has been passed to cut the 15%/23% rates further, so plan your finances strictly under the current rules. If you buy for the long term, check your purchase dates in the [three-year time-test calculator](https://cryptoczechia.com/crypto-time-test-calculator/), do not accidentally exceed the 100,000 CZK sales limit in a calendar year, and keep a complete history of your trades in case of queries under [DAC8](https://cryptoczechia.com/articles/dac8-czechia-two-months/).
 
 ## Story 2. AI & jobs: artificial intelligence and work in Czechia
 
@@ -56,23 +56,25 @@ On **1 January 2026**, Czechia abolished the 40 million CZK exemption cap for sh
 
 ### The 2026 data: AI has moved inside Czech enterprises
 
-The biggest myth of the last two years was that neural networks in Czechia are just a toy for IT people. Official data from the **Czech Statistical Office (ČSÚ)** shows a sharp turn within a single year:
-
-| AI adoption indica
+Full article: https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/
 
 ---
 
 ## Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership (CC-RES-2026-02)
 URL: https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/ | Category: vyzkum | Updated: 2026-12-16
 
-%%figures: 0|home CASP records in Poland and Romania, the only EU member states with none. ESMA interim register, CSV file of 10 December 2026; 12|Czechia; 7|Slovakia; 6|Bulgaria; 0|Poland; 0|Romania%%
+Key figures: 0 - home CASP records in Poland and Romania, the only EU member states with none. ESMA interim register, CSV file of 10 December 2026; 12 - Czechia; 7 - Slovakia; 6 - Bulgaria; 0 - Poland; 0 - Romania
 
-%%meta: Publication|CC-RES-2026-02, version 1.0. Data cut-off 10-15 December 2026 || Authors and publisher|Roman Belkov and Kostiantyn Bunkovskyi, CryptoCzechia Research; TRENDEDGE s.r.o., Prague || Review status|Editorial working paper, not externally peer-reviewed. Sources were opened and quoted on 15 December 2026. The text was drafted with AI assistance from a facts sheet built by code; a panel of models and three outside audits checked it. Open points are listed in section 8 || Open data, CC BY 4.0|[indicator table, CSV](/assets/data/CC-RES-2026-02_indicators.csv); [ESMA register file used](/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv); [exchange API answers, JSON](/assets/data/CC-RES-2026-02_exchange_pairs_2026-12-15.json); [counting script, Python](/assets/data/CC-RES-2026-02_count_casps.py) || Not advice|This paper is not legal, tax or investment advice%%
+- Publication: CC-RES-2026-02, version 1.0. Data cut-off 10-15 December 2026
+- Authors and publisher: Roman Belkov and Kostiantyn Bunkovskyi, CryptoCzechia Research; TRENDEDGE s.r.o., Prague
+- Review status: Editorial working paper, not externally peer-reviewed. Sources were opened and quoted on 15 December 2026. The text was drafted with AI assistance from a facts sheet built by code; a panel of models and three outside audits checked it. Open points are listed in section 8
+- Open data, CC BY 4.0: [indicator table, CSV](https://cryptoczechia.com/assets/data/CC-RES-2026-02_indicators.csv); [ESMA register file used](https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv); [exchange API answers, JSON](https://cryptoczechia.com/assets/data/CC-RES-2026-02_exchange_pairs_2026-12-15.json); [counting script, Python](https://cryptoczechia.com/assets/data/CC-RES-2026-02_count_casps.py)
+- Not advice: This paper is not legal, tax or investment advice
 
-%%cite: How to cite|Belkov, R., & Bunkovskyi, K. (2026). Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership. CryptoCzechia Research, CC-RES-2026-02, version 1.0, 15 December 2026. https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/|Copy citation|Copied%%
+How to cite: Belkov, R., & Bunkovskyi, K. (2026). Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership. CryptoCzechia Research, CC-RES-2026-02, version 1.0, 15 December 2026. https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/
 
 ## Key findings
-1. In ESMA's interim [MiCA register](/licensed-crypto-providers/) (CSV file of 10 December 2026), Czechia has 12 home CASP records, Slovakia 7 and Bulgaria 6. Poland and Romania have none and are the only EU member states with no home CASP record. [R1]
+1. In ESMA's interim [MiCA register](https://cryptoczechia.com/licensed-crypto-providers/) (CSV file of 10 December 2026), Czechia has 12 home CASP records, Slovakia 7 and Bulgaria 6. Poland and Romania have none and are the only EU member states with no home CASP record. [R1]
 2. In the same file, records of providers from other states that list the country among their host states number 192 for Czechia, 186 for Slovakia, 197 for Poland, 191 for Romania and 184 for Bulgaria. These are records without an end date, and host lists are the providers' own notifications. [R1]
 3. Between December 2025 and September 2026 the Polish Sejm failed three times to override presidential vetoes of an Act on the crypto-assets market (passed by the Sejm on 26 September 2025, 18 December 2025 and 15 May 2026; vetoed on 1 December 2025, 12 February 2026 and 11 June 2026; override votes failed on 5 December 2025, 17 April 2026 and 4 September 2026). According to the KNF (23 June 2026), no national authority in Poland, including the KNF itself, has been designated as competent for activities covered by MiCA, except for issuers of e-money tokens. [R4][R5]
 4. The statutory tax treatment of crypto gains in 2026 is as follows. Czechia applies 15 % / 23 % (general scale). Slovakia applies 19 %, 25 %, 30 % and 35 % (general scale), and health insurance contributions of 16 % of the tax base from that income for 2026 and 2027. Poland applies a 19 % flat rate. Romania applies 16 % for gains obtained from 1 January 2026 (10 % before), and a 10 % CASS health contribution, charged on a fixed base of 6, 12 or 24 minimum wages, once combined non-salary income reaches six gross minimum wages in the year. Bulgaria applies a 10 % flat rate after a 10 % expense deduction. [R9][R10][R11][R12][R14][R15]
@@ -89,7 +91,11 @@ The paper draws on four source categories. Registers and statutes come from ESMA
 
 The paper does not rank tax burdens or call any country's tax regime higher, lower or more favourable than another. It does not produce market-size estimates of its own. Every activity figure is attributed to the body that published it. The ECB and OECD survey figures differ in year, question and mode and are not compared with each other. [R18][R19]
 
-The paper describes the reported figures without
+The paper describes the reported figures without inferring causal relationships or correlations.
+
+**Why these five countries.** Chainalysis's Eastern Europe region has ten countries, six of them EU member states: Bulgaria, Czechia, Hungary, Poland, Romania and Slovakia [R16]. This edition covers five of the six. Hungary is left for the next edition because its national texts were not checked against primary sources by the cut-off date.
+
+Full article: https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/
 
 ---
 
@@ -102,7 +108,7 @@ The second half of December in Czechia always goes the same way: the accountants
 
 > **In short:** the DIP deduction is up to 48,000 CZK a year, which means up to 7,200 CZK of tax at a 15% rate, but the money can be withdrawn without losing the relief only after 120 months and not before the calendar year of your 60th birthday. Staking rewards and airdrops can count as income on the day they arrive, and the exemptions (100,000 CZK a year and three years of holding) apply only to a sale. In Prague the colour of the zone decides who can park and for how long: a visitor pays up to 80 CZK an hour, and a resident's first-car permit costs 1,200 CZK a year (600 in sub-zones).
 
-%%facts: 48,000 CZK|annual DIP deduction; 100,000 CZK|annual sales-proceeds threshold for crypto (excluding stablecoins); 1,200 CZK|resident permit for a first car, per year (600 in sub-zones); 3,800 CZK|full towing, maximum%%
+Key facts: 48,000 CZK - annual DIP deduction; 100,000 CZK - annual sales-proceeds threshold for crypto (excluding stablecoins); 1,200 CZK - resident permit for a first car, per year (600 in sub-zones); 3,800 CZK - full towing, maximum
 
 ## Story 1. Money: the 48,000 CZK DIP deduction, a 10-year lock-in and Bitcoin ETPs
 
@@ -143,7 +149,7 @@ Example. Tomáš paid in 48,000 CZK for six years running and then urgently need
 
 ### Who offers a DIP
 
-The ČNB (Czech National Bank) keeps a public list of providers, and its composition changes, so open the current list on the ČNB website before signing a contract. According to the [Eligot review of 6 December 2026](https://www
+Full article: https://cryptoczechia.com/articles/special-issue-3-dip-staking-parking-prague-2026/
 
 ---
 
@@ -156,7 +162,7 @@ A student in Bratislava opens the crypto app she has used for two years and sees
 
 > **Key points:** Slovakia shortened the MiCA transitional period to 12 months, so it ended on 30 December 2025, not 1 July 2026. As of 19 December 2026 the NBS register lists 7 crypto-asset service providers and 1 financial institution authorised in Slovakia, while firms licensed elsewhere in the EU, including Czech ones, can serve Slovak clients through a passport.
 
-%%facts: 30.12.2025|end of the Slovak transition; 7|NBS-authorised CASPs and branches (Dec 2026); 185|providers in the NBS territorial view; 40 working days|MiCA deadline for a licence decision%%
+Key facts: 30.12.2025 - end of the Slovak transition; 7 - NBS-authorised CASPs and branches (Dec 2026); 185 - providers in the NBS territorial view; 40 working days - MiCA deadline for a licence decision
 
 This guide is for two groups of readers: people living in Slovakia who want to know whether the app they use is allowed to serve them, and people in Czechia who want to understand how the Slovak market differs from the Czech one. It describes the rules as of December 2026. It is not legal or investment advice.
 
@@ -199,8 +205,7 @@ MiCA sets the basic rule in Article 59: no one may provide crypto-asset services
 
 The NBS describes its own procedure in three stages: before the application, preparing and submitting it, and after submission. Some details:
 
-- **Pre-licensing meeting.** For applicants at an advanced stage, the NBS may grant an in-person meeting at its discretion. It is not part of the formal procedure and gives no binding opinion. The request goes to crypto@nbs.sk at least 5 days ahead, with a completed questionnaire, a company presentation and a list of specific legal questions. The NBS can decline, for example where it sees a weak link to Slovakia, signs of "licence tourism" or shell-company features.
-- **Legal form.** A jo
+Full article: https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/
 
 ---
 
@@ -225,7 +230,7 @@ By **11 February 2026**, ČNB had received **248 CASP applications**, with the b
 | **Active EU-passported CASPs serving CZ** | 191 foreign organisations as of 10 December 2026 (2 ended: Decubate, Tradu). With 11 Czech ČNB authorisations (MiCA Art. 63) and 1 notification (Art. 60) the register lists 203 entities; these are not 203 licences. |
 | **Post-July 2026 filings (1 Jul – 19 Oct 2026)** | 5 new CASP filings (2 repeats) · 4 Title II white papers · 2 EMI/EMT filings |
 
-To check whether a platform holds a valid authorisation today, see our open [MiCA licensed providers register](/licensed-crypto-providers/) and our walkthrough on [what changed after the MiCA transition](/articles/mica-transition-over-11-licences/).
+To check whether a platform holds a valid authorisation today, see our open [MiCA licensed providers register](https://cryptoczechia.com/licensed-crypto-providers/) and our walkthrough on [what changed after the MiCA transition](https://cryptoczechia.com/articles/mica-transition-over-11-licences/).
 
 ## 🤖 Inside ČNB Lab: AI screening, human decisions
 
@@ -241,18 +246,18 @@ To cope with hundreds of voluminous technical and governance dossiers, ČNB depl
 
 ## Post-July cessation orders and enforcement
 
-Between 1 July and 19 October 2026, ČNB issued immediate cessation orders against firms continuing to serve clients without authorization, combining AI-assisted market monitoring with public tips, misdemeanor proceedings (*přestupková řízení*), fines, advertising bans, and referrals to **Policie ČR** and **FAÚ**. Check suspicious platforms via our [ČNB warning list guide](/articles/cnb-warning-list-check-if-regulated/) and [how to check a crypto licence](/articles/how-to-check-crypto-licence-mica/).
+Between 1 July and 19 October 2026, ČNB issued immediate cessation orders against firms continuing to serve clients without authorization, combining AI-assisted market monitoring with public tips, misdemeanor proceedings (*přestupková řízení*), fines, advertising bans, and referrals to **Policie ČR** and **FAÚ**. Check suspicious platforms via our [ČNB warning list guide](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/) and [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 
 *This material is for informational purposes only and does not constitute investment, tax, or legal advice.*
 
-**Related:** [how to get a crypto licence (CASP) in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+**Related:** [how to get a crypto licence (CASP) in the Czech Republic](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/).
 
 <!-- cc-res-02-link -->
 ## Data from our five-country study
 
 Czechia has 12 home records in ESMA's interim MiCA register (CSV file of 10 December 2026), or 1.10 per million residents. Poland and Romania are the only EU member states with none.
 
-[Read the study CC-RES-2026-02 with open data](/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
+[Read the study CC-RES-2026-02 with open data](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
 
 ## Sources
 
@@ -279,13 +284,13 @@ Even though the European Commission issued Czechia a reasoned opinion (INFR(2026
 
 Under **§ 4(1)(zj) of Czech Income Tax Act No. 586/1992 Coll. (ZDP)**, private individuals' income from crypto transfers is exempt if total **gross sales proceeds** (*úhrn příjmů*, not net profit) stay at or below **CZK 100,000** for the calendar year. Before placing a final December trade, add up every fiat withdrawal and sale across all exchanges.
 
-**Critical caveat:** e-money tokens (EMTs) such as USDC or EURC are **expressly excluded** from § 4(1)(zj). Disposing of EMTs cannot rely on the 100,000-crown small-sales exemption; any realized CZK gain falls outside zj) protection unless another statutory exemption applies. Test your exact figures in our [Czech crypto tax calculator](/crypto-tax-calculator/).
+**Critical caveat:** e-money tokens (EMTs) such as USDC or EURC are **expressly excluded** from § 4(1)(zj). Disposing of EMTs cannot rely on the 100,000-crown small-sales exemption; any realized CZK gain falls outside zj) protection unless another statutory exemption applies. Test your exact figures in our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/).
 
 ## 2. Verify Acquisition Dates Before Selling Under the 3-Year Test
 
 Under **§ 4(1)(zk) ZDP**, transfers of crypto-assets held **longer than 3 years** are exempt, and the General Financial Directorate (GFŘ Coordination Committee 04/26, 29 April 2026) confirmed that holding time **before 15 February 2025 counts**. Moving coins between your own wallets or exchanges does not reset the clock provided unbroken TXIDs prove continuous ownership.
 
-**Watch the 2026 CZK 40 million cap:** Act No. 360/2025 Coll. (effective 1 January 2026) abolished the CZK 40 million annual exemption cap for shares and securities, **but retained the CZK 40 million annual ceiling for direct crypto-assets (§ 4(3) ZDP)**. Verify exact lot dates with our [3-year time test calculator](/crypto-time-test-calculator/).
+**Watch the 2026 CZK 40 million cap:** Act No. 360/2025 Coll. (effective 1 January 2026) abolished the CZK 40 million annual exemption cap for shares and securities, **but retained the CZK 40 million annual ceiling for direct crypto-assets (§ 4(3) ZDP)**. Verify exact lot dates with our [3-year time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/).
 
 ## 3. Separate Non-Exempt § 10 Income and Check Bracket Thresholds
 
@@ -297,7 +302,7 @@ Under § 10(4)–(5) ZDP, documented purchase costs and fees can reduce taxable 
 
 ## 5. Export Full CSV, Bank, and On-Chain Records Before 2027 Delistings
 
-As EU exchanges wind down non-compliant stablecoins ahead of early-2027 ESMA deadlines, export your full archive before accounts or trading pairs are restricted, as detailed in [DAC8 and Czech crypto tax](/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/) and our [Czech crypto tax audit checklist](/articles/czech-crypto-tax-audit-proof-checklist-2026/):
+As EU exchanges wind down non-compliant stablecoins ahead of early-2027 ESMA deadlines, export your full archive before accounts or trading pairs are restricted, as detailed in [DAC8 and Czech crypto tax](https://cryptoczechia.com/articles/dac8-czechia-two-months/) and our [Czech crypto tax audit checklist](https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/):
 
 - Full CSV/PDF trade, deposit, and withdrawal logs for FY 2026 (including fees).
 - Consistent **FIFO or weighted-average** cost-basis ledger in CZK using ČNB daily rates or the GFŘ unified annual rate (§ 38 ZDP).
@@ -305,7 +310,7 @@ As EU exchanges wind down non-compliant stablecoins ahead of early-2027 ESMA dea
 
 ## 6. Note Key FY 2026 Filing Deadlines in 2027
 
-How the three filing deadlines are calculated, and who must file at all, is explained in [Czech tax return for 2026: deadlines](/articles/czech-tax-return-2026-deadlines-foreigners/).
+How the three filing deadlines are calculated, and who must file at all, is explained in [Czech tax return for 2026: deadlines](https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/).
 
 | Requirement / Milestone | FY 2026 Date / Threshold | Statutory Basis |
 |---|---|---|
@@ -339,13 +344,13 @@ In January 2025 (`ESMA75-223375936-6099`), ESMA and the European Commission expe
 
 ## How MiCA Articles 48–50 Define Compliant EMTs
 
-Under MiCA, an electronic money token (**EMT**) pegged to a single fiat currency faces three core requirements (the terms are explained in our [crypto glossary](/glossary/)):
+Under MiCA, an electronic money token (**EMT**) pegged to a single fiat currency faces three core requirements (the terms are explained in our [crypto glossary](https://cryptoczechia.com/glossary/)):
 
 - **Authorized issuer (`Art. 48`):** Must be issued in the EU solely by a licensed credit institution or electronic money institution (EMI).
 - **Redemption at par (`Art. 49`):** Holders must be able to redeem at nominal par value at any time.
 - **Ban on yield/interest (`Art. 50`):** Neither issuers nor CASPs may grant interest or rewards tied to holding duration on EMTs.
 
-In the Czech Republic, the Czech National Bank (ČNB) reported on 19 October 2026 that it is actively processing **two domestic EMI licence applications** intending to issue compliant EMTs locally, alongside the authorized CASPs listed in our [MiCA licensed providers register](/licensed-crypto-providers/). How to check a provider yourself is explained in [how to check a crypto licence](/articles/how-to-check-crypto-licence-mica/).
+In the Czech Republic, the Czech National Bank (ČNB) reported on 19 October 2026 that it is actively processing **two domestic EMI licence applications** intending to issue compliant EMTs locally, alongside the authorized CASPs listed in our [MiCA licensed providers register](https://cryptoczechia.com/licensed-crypto-providers/). How to check a provider yourself is explained in [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 
 ## USDC/EURC vs. USDT Heading Into Early 2027
 
@@ -357,17 +362,17 @@ In the Czech Republic, the Czech National Bank (ČNB) reported on 19 October 202
 | **Czech 3-Year Time Test (`§ 4(1)(zk)`)** | Not expressly excluded in statute text | Applies if held > 3 years (up to CZK 40M annual cap) |
 | **Private Self-Custody** | Legal | Legal for individuals, but cut off from EU CASP rails |
 
-As detailed in our background guide on [stablecoins after MiCA](/articles/stablecoins-after-mica-usdt-usdc-eurc/), holding USDT in a private self-custody wallet is not illegal for individuals in Czechia. What disappears under ESMA's October 2026 guidance is the ability to deposit, hold custody of, or convert non-compliant tokens through EU-regulated platforms. Meanwhile, moving compliant euros or dollars back into CZK still requires clean source-of-funds logs; see [Czech banks and crypto transfers](/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/).
+As detailed in our background guide on [stablecoins after MiCA](https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/), holding USDT in a private self-custody wallet is not illegal for individuals in Czechia. What disappears under ESMA's October 2026 guidance is the ability to deposit, hold custody of, or convert non-compliant tokens through EU-regulated platforms. Meanwhile, moving compliant euros or dollars back into CZK still requires clean source-of-funds logs; see [Czech banks and crypto transfers](https://cryptoczechia.com/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/).
 
 ## The Czech Tax Trap Inside EMTs (`§ 4(1)(zj)` ZDP)
 
-Under Czech Income Tax Act **No. 586/1992 Coll.** (as amended by Act No. 32/2025 Coll.), **e-money tokens (EMTs)** such as USDC or EURC are **explicitly excluded from the CZK 100,000 annual gross-proceeds value exemption** (`§ 4(1)(zj)`). Even when net CZK profit on a stablecoin trade comes solely from USD/CZK or EUR/CZK exchange-rate moves, taxpayers cannot rely on the 100,000-crown small-sales exemption and should model potential tax via our [Czech crypto tax calculator](/crypto-tax-calculator/).
+Under Czech Income Tax Act **No. 586/1992 Coll.** (as amended by Act No. 32/2025 Coll.), **e-money tokens (EMTs)** such as USDC or EURC are **explicitly excluded from the CZK 100,000 annual gross-proceeds value exemption** (`§ 4(1)(zj)`). Even when net CZK profit on a stablecoin trade comes solely from USD/CZK or EUR/CZK exchange-rate moves, taxpayers cannot rely on the 100,000-crown small-sales exemption and should model potential tax via our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/).
 
-More on MiCA and licensing is in our [regulation section](/category/regulation/).
+More on MiCA and licensing is in our [regulation section](https://cryptoczechia.com/category/regulation/).
 
 *This material is for informational purposes only and does not constitute investment, tax, or legal advice.*
 
-**Related:** [how to get a crypto licence (CASP) in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+**Related:** [how to get a crypto licence (CASP) in the Czech Republic](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/).
 
 ## Sources
 
@@ -388,7 +393,7 @@ URL: https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-anal
 **Author & Publisher:** K. Bunkovskyi, CryptoCzechia Research Lab · TRENDEDGE s.r.o., Prague  
 **Review Status:** Independent editorial empirical working paper (**not externally peer-reviewed**; full data and formulas published for independent replication).  
 **DOI:** [10.5281/zenodo.25097217](https://doi.org/10.5281/zenodo.25097217) (Zenodo, deposited 11 December 2026).  
-**Open Research Package (CC BY 4.0):** [PDF (EN)](/assets/data/CC-RES-2026-01_v2.0_EN.pdf) · [PDF (CS)](/assets/data/CC-RES-2026-01_v2.0_CS.pdf) · [PDF (RU)](/assets/data/CC-RES-2026-01_v2.0_RU.pdf) · [Editable DOCX](/assets/data/CC-RES-2026-01_v2.0_EN.docx) · [Excel Model (XLSX)](/assets/data/CC-RES-2026-01_v2.0_Calculations.xlsx) · [CSV Dataset](/assets/data/cc-res-2026-01-tco-dataset.csv) · [MiCA Register](/licensed-crypto-providers/)
+**Open Research Package (CC BY 4.0):** [PDF (EN)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_EN.pdf) · [PDF (CS)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_CS.pdf) · [PDF (RU)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_RU.pdf) · [Editable DOCX](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_EN.docx) · [Excel Model (XLSX)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_Calculations.xlsx) · [CSV Dataset](https://cryptoczechia.com/assets/data/cc-res-2026-01-tco-dataset.csv) · [MiCA Register](https://cryptoczechia.com/licensed-crypto-providers/)
 
 ## 1. Abstract
 
@@ -413,17 +418,13 @@ Empirical studies of cryptocurrency market microstructure document substantially
 
 Under Regulation (EU) 2023/1114 (MiCA), the Czech transitional regime closed on **1 July 2026**, replacing legacy trade-licence registration (*živnostenský list*) with prudential ČNB authorisation. According to official ČNB disclosures, the regulator processed **251 applications and notifications**, with **11 domestic entities** holding direct Czech CASP licences by 1 July 2026.
 
-Direct ČNB licences do not equal total legal supply. Readers can check any provider themselves with our guide on [how to check a crypto licence](/articles/how-to-check-crypto-licence-mica/). Under MiCA passporting, CASPs authorised in another EU/EEA state and notified via ESMA may legally serve Czech clients. According to our structured snapshot of the ESMA MiCA interim register compiled by [CASP Tracker](https://casptracker.eu) (**CC BY 4.0 attribution**, `lastDataUpdate: 2026-12-03`):
+Direct ČNB licences do not equal total legal supply. Readers can check any provider themselves with our guide on [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/). Under MiCA passporting, CASPs authorised in another EU/EEA state and notified via ESMA may legally serve Czech clients. According to our structured snapshot of the ESMA MiCA interim register compiled by [CASP Tracker](https://casptracker.eu) (**CC BY 4.0 attribution**, `lastDataUpdate: 2026-12-03`):
 
 - **12 direct Czech CASPs** authorised by ČNB (the 11 entities licensed through 30 June 2026—including *COINMATE a.s.*, *MP Developers s.r.o.* [Anycoin], *Simple Coin s.r.o.*, *Invity Finance s.r.o.*, and *wBTCb.cz, s.r.o.*—plus *Partners Banka, a.s.*, authorised on 29 July 2026).
 - **190 active EU-passported CASPs** authorised in other Member States and notified for Czechia (e.g., Kraken, Coinbase).
-- **202 total active CASPs** legally serving Czechia as of 3 December 2026 (excluding 2 register entries carrying an end date). See our live [Czech MiCA register](/licensed-crypto-providers/) and [MiCA register tracker](/research/mica-register-tracker/).
+- **202 total active CASPs** legally serving Czechia as of 3 December 2026 (excluding 2 register entries carrying an end date). See our live [Czech MiCA register](https://cryptoczechia.com/licensed-crypto-providers/) and [MiCA register tracker](https://cryptoczechia.com/research/mica-register-tracker/).
 
-For cash Bitcoin ATMs, Czech AML law (Act No. 253/2008 Coll., supervised by FAÚ) and Regulation (EU) 2023/1113 (TFR) enforce mandatory customer identification (KYC) above **EUR 1,000** (~CZK 25,000).
-
-## 5. Data Collection Methodology
-
-All tariff and spread inputs were captured on a single deterministic snapshot date: **10 December 2026**, directly from
+Full article: https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/
 
 ---
 
@@ -485,12 +486,7 @@ The spouse credit (*sleva na manžela/manželku*) of 24,840 Kč per year (2,070 
 3.  **Threshold Check:** If the resulting amount exceeds 68,000 Kč, the credit is denied entirely. There is no pro-rata reduction; it is an all-or-nothing rule.
 4.  **Documentation:** The working spouse must attach a declaration from the non-working or low-income spouse confirming their income status.
 
-**Worked Example:**
-*   **Scenario:** Jan (employee) claims the basic credit. His wife, Eva, works part-time as a freelancer and looks after their two-year-old.
-*   **Eva’s Gross Income:** 75,000 Kč.
-*   **Deduction:** As a freelancer, she applies the 40% flat-rate expense deduction. 75,000 Kč * 40% = 30,000 Kč.
-*   **Assessment Base:** 75,000 Kč - 30,000 Kč = 45,000 Kč.
-*   **Result:** 4
+Full article: https://cryptoczechia.com/articles/czech-tax-credits-and-deductions-2026-2027-complete-checklist/
 
 ---
 
@@ -499,7 +495,7 @@ URL: https://cryptoczechia.com/articles/mica-register-czech-republic-december-20
 
 Between the register data of 25 November 2026 and 3 December 2026, the number of entries in our MiCA register copy that serve Czechia rose from 201 to 202, while the whole register grew from 412 to 420 entries. The one addition that reaches Czechia is a Latvian firm; no Czech authorisation was gained or lost, and no passport into Czechia was withdrawn.
 
-The numbers below come from two snapshots of the same data set. The first is the file our [register tracker](/research/mica-register-tracker/) was built from on 1 December (register data of 25 November). The second is the refresh that CASP Tracker published on 4 December (register data of 3 December). Both are copies of the ESMA interim register, not the official register itself.
+The numbers below come from two snapshots of the same data set. The first is the file our [register tracker](https://cryptoczechia.com/research/mica-register-tracker/) was built from on 1 December (register data of 25 November). The second is the refresh that CASP Tracker published on 4 December (register data of 3 December). Both are copies of the ESMA interim register, not the official register itself.
 
 ## 📋 What changed for Czechia
 
@@ -521,13 +517,13 @@ Across the whole register, 9 entries were added and 1 removed. Eight are genuine
 
 ## How this compares with the CNB's 11
 
-The Czech National Bank said in its [press release of 19 October 2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi) that 11 crypto-asset service providers it licensed were active in Czechia. We covered the background in [Five months after the MiCA transition ended](article:mica-konec).
+The Czech National Bank said in its [press release of 19 October 2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi) that 11 crypto-asset service providers it licensed were active in Czechia. We covered the background in [Five months after the MiCA transition ended](https://cryptoczechia.com/articles/mica-transition-over-11-licences/).
 
 Our register copy lists **12** entries with a Czech authorisation. Eleven carry an authorisation date on or before 1 July 2026. The twelfth, Partners Banka, a.s., is dated 29 July 2026 and is listed for one service, order transmission.
 
-The register does not state on what basis a firm appears, so we cannot say whether the difference of one comes from that entry, from timing, or from how the CNB counts. The figures are not in conflict; they answer slightly different questions, and the official list remains the CNB's own. Our [list of licensed crypto providers in Czechia](/licensed-crypto-providers/) shows the Czech entries in one place.
+The register does not state on what basis a firm appears, so we cannot say whether the difference of one comes from that entry, from timing, or from how the CNB counts. The figures are not in conflict; they answer slightly different questions, and the official list remains the CNB's own. Our [list of licensed crypto providers in Czechia](https://cryptoczechia.com/licensed-crypto-providers/) shows the Czech entries in one place.
 
-The much larger number, 202, includes firms authorised elsewhere in the EU that notified Czechia under the passport. That number grows mainly with licences granted abroad, not with the CNB's decisions. For how to check any firm yourself, see [How to check a crypto licence under MiCA](article:licence); for the firm side of the process, [how to get a CASP licence in Czechia](article:casp-licence-cz).
+The much larger number, 202, includes firms authorised elsewhere in the EU that notified Czechia under the passport. That number grows mainly with licences granted abroad, not with the CNB's decisions. For how to check any firm yourself, see [How to check a crypto licence under MiCA](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/); for the firm side of the process, [how to get a CASP licence in Czechia](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/).
 
 ## 📊 State of the register on 4 December
 
@@ -560,14 +556,14 @@ Growth of the register copy itself is steady. CASP Tracker's change history show
 
 **What counts as serving Czechia.** An entry whose home state is CZ, or whose passport list contains CZ, and which has no end date.
 
-**How the diff is computed.** Entries are matched by identifier. Added and removed entries are listed; an added and a removed entry with the same LEI are treated as one renamed firm. For entries serving Czechia present in both files we compare services
+Full article: https://cryptoczechia.com/articles/mica-register-czech-republic-december-2026/
 
 ---
 
 ## Czech crypto tax audit checklist (2026): exact documents Finanční správa asks for to prove the 3-year test, 100,000 CZK limit and FIFO cost basis
 URL: https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/ | Category: dane | Updated: 2026-12-09
 
-**Under Section 92 of the Czech Tax Code (Act No. 280/2009 Coll.), the burden of proof in a tax inspection rests squarely on the taxpayer.** Since 15 February 2025, Czech individuals have benefited from the **3-year holding test** and the **CZK 100,000 annual gross-proceeds exemption** introduced by Act No. 32/2025 Coll. From 1 January 2026, EU **DAC8** reporting has begun collecting transaction data from regulated crypto-asset service providers (CASPs); see [what exchanges report under DAC8](/articles/dac8-and-czech-crypto-tax-2026-what-exchanges-report/).
+**Under Section 92 of the Czech Tax Code (Act No. 280/2009 Coll.), the burden of proof in a tax inspection rests squarely on the taxpayer.** Since 15 February 2025, Czech individuals have benefited from the **3-year holding test** and the **CZK 100,000 annual gross-proceeds exemption** introduced by Act No. 32/2025 Coll. From 1 January 2026, EU **DAC8** reporting has begun collecting transaction data from regulated crypto-asset service providers (CASPs); see [what exchanges report under DAC8](https://cryptoczechia.com/articles/dac8-czechia-two-months/).
 
 If **Finanční správa** opens a verification request (*výzva k odstranění pochybností* or full *daňová kontrola*), your exemption or cost deduction stands only if your documentation is complete.
 
@@ -591,7 +587,7 @@ Remember two rules that trip up taxpayers in audits:
 - **Gross proceeds, not profit:** the CZK 100,000 threshold measures total sales value (including crypto-to-crypto swaps), not your net gain.
 - **No missing cost basis:** if you cannot prove your original purchase price, Finanční správa can disallow the expense deduction and tax the entire sale proceeds.
 
-For a full overview of rates and exemptions, see our [Czech crypto tax guide for 2026](/articles/crypto-tax-czech-republic-2026/).
+For a full overview of rates and exemptions, see our [Czech crypto tax guide for 2026](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/).
 
 ## How do you prove the 3-year time test across self-hosted wallets?
 
@@ -600,7 +596,7 @@ Moving coins from a regulated CASP to a hardware wallet and back years later doe
 - The withdrawal transaction hash (**TXID**) to your self-hosted address, plus any intermediate self-transfer TXIDs.
 - The deposit TXID back to the selling CASP and the final sale confirmation.
 
-Without the intermediate on-chain trail linking the purchase to the sale, an auditor may question whether the sold units are the same units acquired more than 36 months earlier. Note also that time-test income from crypto-assets is exempt only up to **CZK 40 million** per calendar year (since 2026 the cap no longer applies to securities), and **e-money tokens** are excluded from the CZK 100,000 limit. Our [3-year time test calculator](/crypto-time-test-calculator/) shows the date each purchase becomes exempt.
+Without the intermediate on-chain trail linking the purchase to the sale, an auditor may question whether the sold units are the same units acquired more than 36 months earlier. Note also that time-test income from crypto-assets is exempt only up to **CZK 40 million** per calendar year (since 2026 the cap no longer applies to securities), and **e-money tokens** are excluded from the CZK 100,000 limit. Our [3-year time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/) shows the date each purchase becomes exempt.
 
 ## How should you document FIFO cost basis and ČNB exchange rates?
 
@@ -608,7 +604,7 @@ Czech law allows consistent use of **FIFO** (First-In, First-Out) or the weighte
 - The official **Czech National Bank (ČNB) daily exchange rate** on the date of each transaction, or
 - The **unified annual exchange rate** (*jednotný kurz*) published by the General Financial Directorate (GFŘ) after year-end under § 38 of Act No. 586/1992 Coll.
 
-You can estimate your figures with our [Czech crypto tax calculator](/crypto-tax-calculator/) and follow the exact form lines in [how to report crypto on your Czech tax return](/articles/how-to-report-crypto-czech-tax-return/).
+You can estimate your figures with our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/) and follow the exact form lines in [how to report crypto on your Czech tax return](https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/).
 
 ## ⏳ How long must you keep crypto tax records in Czechia?
 
@@ -618,15 +614,13 @@ Under **§ 148 of the Czech Tax Code (Act No. 280/2009 Coll.)**, the standard ta
 
 Export raw CSV and PDF statements at the end of every calendar year and back them up offline: platforms can shut down or restrict historical exports long before the Czech statutory audit window closes.
 
-More guides, deadlines and calculators are collected in our [crypto tax section](/category/tax/).
+More guides, deadlines and calculators are collected in our [crypto tax section](https://cryptoczechia.com/category/tax/).
 
 *This article is for information only and does not constitute legal, tax or investment advice.*
 
 ## Sources
 
-- [e-Sbírka: Act No. 586/1992 Coll., Income Taxes Act (§ 4, § 10, § 38)](https://www.e-sbirka.cz/sb/1992/586)
-- [e-Sbírka: Act No. 32/2025 Coll. (Crypto-asset tax exemptions effective 15 February 2025)](https://www.e-sbirka.cz/sb/2025/32)
-- [e-Sbírka: Act No. 280/2009 Coll., Tax Code (§ 92, § 148)](https://www
+Full article: https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/
 
 ---
 
@@ -643,7 +637,7 @@ URL: https://cryptoczechia.com/articles/eu-travel-rule-self-hosted-wallets-czech
 
 The EU Travel Rule (Regulation (EU) 2023/1113 on information accompanying transfers of funds and certain crypto-assets) extends anti-money laundering (AML) traceability rules from bank wire transfers to crypto-assets. In Czechia, it operates alongside the Markets in Crypto-Assets Regulation (MiCA) and the Czech AML Act (**Act No. 253/2008 Coll.**).
 
-Crucially, the Travel Rule **does not ban self-hosted (non-custodial) wallets** such as [hardware](/articles/hardware-wallet-guide/) or mobile wallets, nor does it cover direct peer-to-peer transfers between two self-hosted addresses. It applies whenever at least one EU-regulated CASP is involved in sending or receiving a transfer.
+Crucially, the Travel Rule **does not ban self-hosted (non-custodial) wallets** such as [hardware](https://cryptoczechia.com/articles/hardware-wallet-guide/) or mobile wallets, nor does it cover direct peer-to-peer transfers between two self-hosted addresses. It applies whenever at least one EU-regulated CASP is involved in sending or receiving a transfer.
 
 ## 🔑 What happens at the €1,000 threshold for self-hosted wallets?
 
@@ -667,10 +661,10 @@ If a customer fails or refuses to complete verification, the CASP is required to
 For every CASP-to-CASP transfer, the sending provider must attach the originator's full name, distributed ledger address or account number, and at least one secondary identifier (residential address, official personal document number, customer ID, or date and place of birth), plus the beneficiary's name and address.
 
 When you later convert crypto to CZK or EUR and withdraw to a Czech bank account, your bank applies customer due diligence under **Act No. 253/2008 Coll.** Banks do not run cryptographic wallet checks themselves, but they routinely request:
-- **Proof of regulated origin:** confirmation that the sending platform holds valid EU MiCA authorization (see [how to check a crypto licence under MiCA](/articles/how-to-check-crypto-licence-mica/) and our [list of licensed crypto providers](/licensed-crypto-providers/)).
+- **Proof of regulated origin:** confirmation that the sending platform holds valid EU MiCA authorization (see [how to check a crypto licence under MiCA](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/) and our [list of licensed crypto providers](https://cryptoczechia.com/licensed-crypto-providers/)).
 - **Source of funds and transaction history:** purchase receipts, withdrawal confirmations, and tax filings matching the incoming SEPA transfer.
 
-For practical details on how domestic lenders handle incoming fiat payouts, read our guide on [Czech banks, SEPA transfers and AML checks in 2026](/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/).
+For practical details on how domestic lenders handle incoming fiat payouts, read our guide on [Czech banks, SEPA transfers and AML checks in 2026](https://cryptoczechia.com/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/).
 
 ## 🏛️ How do FAÚ and ČNB enforce the Travel Rule in Czechia?
 
@@ -678,17 +672,13 @@ Enforcement in the Czech Republic is split between two authorities:
 - **Czech National Bank (ČNB):** licenses and supervises Czech CASPs and banks, auditing whether their Travel Rule messaging systems and self-hosted wallet verification workflows meet EU and EBA standards.
 - **Financial Analytical Office (FAÚ):** the Czech financial intelligence unit that receives suspicious transaction reports (*OPO*) from CASPs and banks and imposes administrative sanctions under Act No. 253/2008 Coll. For serious or systemic AML breaches, statutory fines can reach up to **CZK 130 million** (or 10% of annual turnover for financial institutions).
 
-From 2026 onward, Travel Rule records also sit alongside **DAC8** tax reporting obligations — see our breakdown of [DAC8 crypto reporting in Czechia](/articles/dac8-czechia-two-months/). Keeping your wallet ownership proofs and withdrawal logs organized prevents both frozen transfers and compliance delays. Terms such as CASP or DLT address are explained in our [glossary](/glossary/).
+From 2026 onward, Travel Rule records also sit alongside **DAC8** tax reporting obligations — see our breakdown of [DAC8 crypto reporting in Czechia](https://cryptoczechia.com/articles/dac8-czechia-two-months/). Keeping your wallet ownership proofs and withdrawal logs organized prevents both frozen transfers and compliance delays. Terms such as CASP or DLT address are explained in our [glossary](https://cryptoczechia.com/glossary/).
 
 *This article is for information only and does not constitute legal, tax or investment advice.*
 
 ## Sources
 
-- [EUR-Lex: Regulation (EU) 2023/1113 on information accompanying transfers of funds and certain crypto-assets](https://eur-lex.europa.eu/eli/reg/2023/1113/oj)
-- [European Banking Authority (EBA): Travel Rule Guidelines (EBA/GL/2024/11)](https://www.eba.europa.eu/publications-and-media/press-releases/eba-issues-travel-rule-guidance-tackle-money-laundering-and-terrorist-financing-transfers-funds-and)
-- [e-Sbírka: Act No. 253/2008 Coll. (Czech AML Act)](https://e-sbirka.gov.cz/sb/2008/253)
-- [Czech National Bank (ČNB): Crypto-asset Market Supervision](https://www.cnb.cz/en/supervision-financial-market/)
--
+Full article: https://cryptoczechia.com/articles/eu-travel-rule-self-hosted-wallets-czechia-2026/
 
 ---
 
@@ -755,24 +745,24 @@ According to FAÚ, property can be made inaccessible to a specific person who is
 
 > **Note:** Russian or Belarusian citizenship alone does not mean an account is frozen.
 
-How Czech banks check foreign clients in general is covered in our [guide to a Czech bank account for foreigners](/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/).
+How Czech banks check foreign clients in general is covered in our [guide to a Czech bank account for foreigners](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/).
 
 Some EU financial-services rules do, however, take nationality or residence into account. FAÚ discusses them, for example, for Article 5b of Regulation (EU) No 833/2014. Check the current wording and exemptions in the consolidated text on EUR-Lex.
 
 To check the lists, FAÚ recommends the [EU Sanctions Map](https://www.sanctionsmap.eu/). Information on the Czech regime and links to the lists are on the [FAÚ page on international sanctions](https://www.fau.gov.cz/cs/rozcestnik/mezinarodni-sankce) (Czech).
 
-A false name match can also freeze an account. In that case, according to FAÚ, you can turn to the office, which may decide under Section 12 of the act. Wrongful listing on the EU list is challenged 
+Full article: https://cryptoczechia.com/articles/bank-account-frozen-czechia-sanctions-what-to-do/
 
 ---
 
 ## How to get a crypto licence in the Czech Republic: CASP authorisation under MiCA (formerly VASP)
 URL: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/ | Category: regulace | Updated: 2026-12-20
 
-> **Looking to verify a licensed exchange instead?** Check all 11 Czech ČNB-authorised firms and EU-passported providers in our [live Czech MiCA CASP Register](/licensed-crypto-providers/) or track Czech 3-year tax exemptions with the [Crypto Time-Test Calculator](/crypto-time-test-calculator/).
+> **Looking to verify a licensed exchange instead?** Check all 11 Czech ČNB-authorised firms and EU-passported providers in our [live Czech MiCA CASP Register](https://cryptoczechia.com/licensed-crypto-providers/) or track Czech 3-year tax exemptions with the [Crypto Time-Test Calculator](https://cryptoczechia.com/crypto-time-test-calculator/).
 
 **Can you get a crypto licence in the Czech Republic, and how?** Yes. A company with its registered office and effective management in the EU applies to the Czech National Bank (ČNB) for authorisation as a crypto-asset service provider (CASP) under Article 62 of MiCA, Regulation (EU) 2023/1114. The ČNB has 25 working days to check completeness and then 40 working days to decide on a complete file. Required prudential safeguards are EUR 50,000, 125,000 or 150,000 depending on the services, or a quarter of fixed overheads if higher. The old national VASP route (a trade licence) ended on 1 July 2026. A granted licence can be passported to every EU state. The ČNB publishes no fee amount on its CASP page.
 
-This guide is for firms that want a Czech licence. If you are a customer and want to verify a provider, read [how to check a crypto licence under MiCA](/articles/how-to-check-crypto-licence-mica/), or see who is already authorised in the [Czech MiCA CASP register](/licensed-crypto-providers/).
+This guide is for firms that want a Czech licence. If you are a customer and want to verify a provider, read [how to check a crypto licence under MiCA](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/), or see who is already authorised in the [Czech MiCA CASP register](https://cryptoczechia.com/licensed-crypto-providers/).
 
 *General information, not legal advice. Before filing, talk to a lawyer experienced in financial-market regulation and to the Czech National Bank (ČNB).*
 
@@ -831,7 +821,7 @@ Credit institutions, central securities depositories (for custody only), investm
 - service-specific policies: custody policy, trading-platform operating rules and market-abuse detection, the exchange commercial policy and pricing methodology, an order execution policy, proof of competence of advisers and portfolio managers, a description of transfer services,
 - the type of crypto-asset the services relate to.
 
-Article 62(3) adds evidence on management and shareholders, including the absence of relevant criminal convictions and penalties. The ČNB states that the content of the application follows Article 62(2) and (3) and Commission Delegated 
+Full article: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/
 
 ---
 
@@ -924,7 +914,7 @@ So if you sold a flat or inherited something, keep the contract, the statement s
 
 Banks from European Union countries operating in Czechia through a branch are insured in the country of their head office. Deposits in branches of banks from outside the EU are part of the Czech system on the same terms as deposits in Czech banks. How your bank is classified is shown in the "Pojištěné instituce" (insured institutions) list on the GSFT website.
 
-The list includes banks headquartered in Czechia, building societies, c
+Full article: https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/
 
 ---
 
@@ -942,7 +932,7 @@ If you received a salary throughout 2026 from one employer, or from several one 
 | Your situation in 2026 | Return | What to do and by when |
 |---|---|---|
 | One employer, or several in sequence, declaration signed with each, other income up to CZK 20,000 | not required | you can ask the last employer for the annual settlement by 15 Feb 2027 |
-| Other income above CZK 20,000 (rent, sale of property, self-employment) | required | file it yourself, deadlines in our [2026 tax return article](article:priznani-2026) |
+| Other income above CZK 20,000 (rent, sale of property, self-employment) | required | file it yourself, deadlines in our [2026 tax return article](https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/) |
 | No tax declaration signed with the employer | required, no annual settlement | file it yourself |
 | Part of the year in the flat-tax regime and the year's tax is not equal to the flat tax | required | file it yourself |
 | Non-resident claiming credits (for example for a spouse or child) or deductions | required | file it yourself |
@@ -983,16 +973,13 @@ To apply deductions from the tax base the employer needs proof. Under section 38
 - confirmation from the recipient of a donation about its amount and purpose;
 - the loan agreement and the yearly confirmation from the bank or building society of interest paid on a mortgage or housing loan in the past year.
 
-The list in the law is longer and depends on the kind of deduction. While it is still December, check your type of deduction in the law or with your employer. All credits and deductions are listed in our [Czech tax credits and deductions checklist](/articles/czech-tax-credits-and-deductions-2026-2027-complete-checklist/).
+The list in the law is longer and depends on the kind of deduction. While it is still December, check your type of deduction in the law or with your employer. All credits and deductions are listed in our [Czech tax credits and deductions checklist](https://cryptoczechia.com/articles/czech-tax-credits-and-deductions-2026-2027-complete-checklist/).
 
 ## When you must file a return
 
 From the text of the law and the Financial Administration's explanations, these cases follow:
 
-- you have other income above CZK 20,000, for example from renting a flat, selling an asset or self-employment;
-- the declaration was not signed: according to the Financial Administration, if the declaration is not signed for a DPP, the annual settlement cannot be done and a return must be filed;
-- you were paid wages for earlier years that were not counted as your income in the year of payment;
-- in 20
+Full article: https://cryptoczechia.com/articles/czech-employee-tax-return-or-annual-settlement-2026/
 
 ---
 
@@ -1019,7 +1006,7 @@ Below are only changes already written into a law, a government regulation or an
 | Sickness insurance threshold for DPP | CZK 12,000 | CZK 12,500 | people working on a DPP agreement |
 | EET 2.0 (sales recording) | none | starts 1 January | businesses with a till |
 
-What the new minimum wage means for health insurance, DPP contracts and students is in a separate guide: [minimum wage, health insurance and the student credit in 2027](article:cz-2027-health-minwage).
+What the new minimum wage means for health insurance, DPP contracts and students is in a separate guide: [minimum wage, health insurance and the student credit in 2027](https://cryptoczechia.com/articles/czechia-2027-minimum-wage-health-insurance-foreigners/).
 
 ## 💶 Minimum wage: CZK 2,500 more gross
 
@@ -1027,7 +1014,7 @@ The Ministry of Labour and Social Affairs (MPSV) announced the 2027 minimum wage
 
 For someone on the minimum, that is **CZK 2,500 more gross a month** (24,900 minus 22,400), about 11%. Per hour the gap is CZK 13.90.
 
-What stays after deductions depends on tax and insurance. We walked through the 2026 net-pay logic in [our piece on minimum and average wages](/articles/czech-minimum-average-wage-2026-net-pay/).
+What stays after deductions depends on tax and insurance. We walked through the 2026 net-pay logic in [our piece on minimum and average wages](https://cryptoczechia.com/articles/czech-minimum-average-wage-2026-net-pay/).
 
 ## Flat tax: CZK 499 more a month
 
@@ -1076,7 +1063,7 @@ The effect on your bill depends on region, tariff and consumption. A model examp
 
 ## 🎓 Student credit and childcare credit
 
-Act no. 180/2026 Coll. adds two credits to income tax, first applicable to the 2027 tax period ([zakonyprolidi
+Full article: https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/
 
 ---
 
@@ -1095,14 +1082,14 @@ If a bank pauses an incoming transfer or asks about the origin of funds, a clean
 
 - **Original bank statements** showing the source of the initial deposit (salary, business income or savings).
 - **Transaction history** exported from your licensed provider (CSV/PDF showing purchases and sales).
-- **Proof of counterparty licensing**: check whether the provider is listed in our [licensed crypto providers MiCA register](/licensed-crypto-providers/) ([how to check a MiCA licence](/articles/how-to-check-crypto-licence-mica/)).
-- **Tax return copies**, if prior-year crypto gains were taxable (see [how to report crypto in your Czech tax return](/articles/how-to-report-crypto-czech-tax-return/)).
+- **Proof of counterparty licensing**: check whether the provider is listed in our [licensed crypto providers MiCA register](https://cryptoczechia.com/licensed-crypto-providers/) ([how to check a MiCA licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/)).
+- **Tax return copies**, if prior-year crypto gains were taxable (see [how to report crypto in your Czech tax return](https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/)).
 
 ## 🛡️ How to reduce the risk of a bank hold or account freeze?
 
-The best safeguard is to **send and receive funds only between accounts held in your own legal name** and avoid incoming transfers from unknown third parties (such as unverified P2P counterparties). Before withdrawing large sums, keep your trade history ready and check whether you meet the 3-year or CZK 100,000 exemption in our [Czech crypto tax calculator](/crypto-tax-calculator/).
+The best safeguard is to **send and receive funds only between accounts held in your own legal name** and avoid incoming transfers from unknown third parties (such as unverified P2P counterparties). Before withdrawing large sums, keep your trade history ready and check whether you meet the 3-year or CZK 100,000 exemption in our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/).
 
-Since 1 July 2026 only authorised or properly notified firms may offer crypto services; the figures are in [our report on the end of the MiCA transition](article:mica-konec).
+Since 1 July 2026 only authorised or properly notified firms may offer crypto services; the figures are in [our report on the end of the MiCA transition](https://cryptoczechia.com/articles/mica-transition-over-11-licences/).
 
 *This article is for information only and does not constitute legal, tax or investment advice.*
 
@@ -1123,13 +1110,13 @@ Below are the 2026–2027 rules for private individuals (§ 10), self-employed f
 
 > **Key points:** Private holders can use the CZK 100,000 and 3-year exemptions. Crypto held as business property loses both, until 3 years after the business ends. An OSVČ on *paušální daň* must keep non-exempt side income at or below CZK 50,000 a year, and an s.r.o. pays 21% with no exemptions.
 
-%%facts: CZK 100,000|gross proceeds exemption a year; 3 years|time test; CZK 50,000|side-income cap on paušální daň; 21%|corporate tax for s.r.o.%%
+Key facts: CZK 100,000 - gross proceeds exemption a year; 3 years - time test; CZK 50,000 - side-income cap on paušální daň; 21% - corporate tax for s.r.o.
 
 ## 👤 Private individual (§ 10 ZDP): thresholds and rates
 
 Private individuals outside business activity report non-exempt crypto gains under § 10 ZDP at **15%**, or **23%** above 36 times the average wage: **CZK 1,762,812** in 2026 and **CZK 1,859,868** in 2027.
 
-Disposals can be exempt in two main ways (more in our [Czech crypto tax guide](/articles/crypto-tax-czech-republic-2026/)):
+Disposals can be exempt in two main ways (more in our [Czech crypto tax guide](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/)):
 - **§ 4(1)(zj) gross proceeds test:** Exempt if total **gross annual proceeds** (*úhrn příjmů*, not net profit) stay at or below **CZK 100,000**. **E-money tokens (EMTs)** such as USDC or EURC are excluded.
 - **§ 4(1)(zk) & § 4(3) 3-year time test:** Exempt after holding longer than **3 years**, subject to an annual **CZK 40 million** cap retained for crypto-assets even after Act No. 360/2025 Coll. lifted the 40M cap for equities from 1 January 2026.
 
@@ -1143,7 +1130,7 @@ Many Czech freelancers use the flat lump-sum regime (*paušální daň*, § 2a a
 
 **The CZK 50,000 side-income trap:** Under § 2a ZDP, an OSVČ in *paušální daň* cannot exceed **CZK 50,000** per year in combined gross **non-exempt** side income under §§ 7(1)(d), 8, 9, and 10. Crypto disposals that are **exempt** under § 4(1)(zj) or § 4(1)(zk) do not count towards this limit.
 
-**Non-exempt** private crypto proceeds (EMT sales, short-term trades once private sales pass 100k, staking or lending income) **count at their gross CZK value**. Crossing CZK 50,000 takes you out of *paušální daň* for that year. Test edge cases in our [Czech crypto tax calculator](/crypto-tax-calculator/).
+**Non-exempt** private crypto proceeds (EMT sales, short-term trades once private sales pass 100k, staking or lending income) **count at their gross CZK value**. Crossing CZK 50,000 takes you out of *paušální daň* for that year. Test edge cases in our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/).
 
 ## 🏢 Czech s.r.o.: 21% corporate tax and *zásoby „svého druhu“*
 
@@ -1153,7 +1140,7 @@ Under Czech Accounting Act No. 563/1991 Coll., Decree No. 500/2002 Coll., and Mi
 - Recognised at **historical acquisition cost (*pořizovací cena*)** in CZK.
 - **No foreign-exchange revaluation** (accounts 563/663) and no upward fair-value markups are permitted.
 - If market value drops below cost at 31 December, the company books an accounting **impairment allowance (*opravná položka*)**, which is generally **not tax-deductible** until disposal.
-- Cost on sale is expensed via FIFO or weighted average. For private returns, see our [tax return reporting guide](/articles/how-to-report-crypto-czech-tax-return/).
+- Cost on sale is expensed via FIFO or weighted average. For private returns, see our [tax return reporting guide](https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/).
 
 ## VAT (DPH): the CJEU *Hedqvist* ruling
 
@@ -1167,17 +1154,13 @@ Under the CJEU *Hedqvist* ruling (C-264/14, 22 October 2015) and Czech VAT Act N
 | **Year-end valuation** | Realized-event basis only | CZK ČNB rate at invoice/receipt | Historical CZK cost; no FX reval; non-tax impairment |
 | **VAT (DPH)** | Outside VAT (private) | Exchange exempt (*Hedqvist*); goods taxed at DUZP | Exchange exempt; goods/services taxed at DUZP |
 
-Review broader fiscal adjustments ahead of 2027 in our analysis of [January 2027 Czech money and tax changes](/articles/what-changes-in-czechia-from-january-2027-money/).
+Review broader fiscal adjustments ahead of 2027 in our analysis of [January 2027 Czech money and tax changes](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/).
 
 *This material is for informational purposes only and does not constitute investment, tax, legal, or accounting advice.*
 
 ## Sources
 
-- e-Sbírka: Income Tax Act No. 586/1992 Coll. (§ 2a, § 4(1)(zj)–(zk), § 4(3), § 7, § 7a, § 10, § 16, § 21): https://www.e-sbirka.cz/sb/1992/586
-- Accounting Act No. 563/1991 Coll. & Decree No. 500/2002 Coll.; Ministry of Finance ČR accounting guidance (*zásoby „svého druhu“*)
-- VAT Act No. 235/2004 Coll. (§ 51, § 54) & CJEU Judgment in Case C-264/14 (*Skatteverket v David Hedqvist*)
-- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 2a, § 4, § 7a (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
-- [ČSSZ: OSVČ v paušálním režimu (výše paušálních záloh 2026)](htt
+Full article: https://cryptoczechia.com/articles/czech-osvc-sro-crypto-tax-accounting-2026-2027/
 
 ---
 
@@ -1193,7 +1176,7 @@ For most crypto holders living in Czechia, the hardest practical hurdle is not b
 Previously, many compliance desks treated all crypto-related wires with blanket suspicion. Today, the primary filter is the **provider's CASP authorization** in the Czech National Bank (ČNB) or EU-wide ESMA register.
 
 - **Transfers from licensed CASP venues** (Czech-licensed or EU-passported) clear standard screening far more smoothly when the exchange account holder matches the bank account owner.
-- **P2P transfers from unrelated individuals** remain the #1 cause of sudden account freezes under Czech AML law (Act No. 253/2008 Coll.). Incoming wires from strangers frequently link to third-party fraud reports. A different kind of freeze, under sanctions rules, is covered in [frozen bank accounts in Czechia: what the court ruled](/articles/bank-account-frozen-czechia-sanctions-what-to-do/).
+- **P2P transfers from unrelated individuals** remain the #1 cause of sudden account freezes under Czech AML law (Act No. 253/2008 Coll.). Incoming wires from strangers frequently link to third-party fraud reports. A different kind of freeze, under sanctions rules, is covered in [frozen bank accounts in Czechia: what the court ruled](https://cryptoczechia.com/articles/bank-account-frozen-czechia-sanctions-what-to-do/).
 - **Offshore exchanges lacking EU MiCA authorization** are increasingly auto-rejected or routed to manual compliance review.
 
 ## 🚩 5 Top Triggers for a Czech Bank AML Review
@@ -1204,7 +1187,7 @@ Previously, many compliance desks treated all crypto-related wires with blanket 
 | **Sudden jump in account turnover** | A salary account suddenly receives 5–10x normal monthly inflows. | Notify your bank ahead of large withdrawals and keep source-of-funds proof ready. |
 | **Splitting transfers (structuring)** | Multiple back-to-back transfers just under thresholds look like evasion. | Send one transparent transfer backed by full trade history. |
 | **Mismatched sender name** | Payout arrives from a relative's, friend's, or unrelated business account. | Move fiat strictly between accounts registered to the same individual. |
-| **Unlicensed offshore venue** | Elevated regulatory and sanctions exposure. | Verify authorization first in our [licensed crypto providers register](/licensed-crypto-providers/). |
+| **Unlicensed offshore venue** | Elevated regulatory and sanctions exposure. | Verify authorization first in our [licensed crypto providers register](https://cryptoczechia.com/licensed-crypto-providers/). |
 
 ## 📁 The Compliance Folder to Prepare Before Cashing Out
 
@@ -1213,16 +1196,16 @@ When a Czech bank requests *prokázání původu finančních prostředků* (pro
 1. **Original fiat on-ramp proof:** bank statement showing where the initial purchase funds came from (salary, freelance income, asset sale).
 2. **Full exchange history (CSV/PDF):** deposits, trades, and withdrawals from a licensed platform.
 3. **Account ownership confirmation:** verified KYC statement showing your name on the exchange account.
-4. **Tax summary:** if exempt under Czechia's 3-year time test (up to CZK 40 million) or CZK 100,000 annual value test, keep the calculation on hand; verify yours with our [Czech crypto tax calculator](/crypto-tax-calculator/). Where taxable income goes on the form is explained in [crypto in the Czech tax return](/articles/how-to-report-crypto-czech-tax-return/).
+4. **Tax summary:** if exempt under Czechia's 3-year time test (up to CZK 40 million) or CZK 100,000 annual value test, keep the calculation on hand; verify yours with our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/). Where taxable income goes on the form is explained in [crypto in the Czech tax return](https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/).
 
 ## Safe Withdrawal Workflow into CZK or EUR
 
-1. Confirm the provider holds an active CASP license via our [MiCA register](/licensed-crypto-providers/). Step by step: [how to check a crypto licence](article:licence).
-2. Compare total spreads and fees first in our [Czech crypto exchange fee comparison](/articles/czech-crypto-exchange-fees-comparison-2026/).
+1. Confirm the provider holds an active CASP license via our [MiCA register](https://cryptoczechia.com/licensed-crypto-providers/). Step by step: [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
+2. Compare total spreads and fees first in our [Czech crypto exchange fee comparison](https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/).
 3. Withdraw via direct **EUR SEPA** or domestic **CZK transfer** strictly to your personal bank account.
 4. Store PDF receipts and CSV logs locally for both bank compliance and tax reporting.
 
-New to Czech banking as a foreigner? Our [guide to Czech bank accounts for foreigners](/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/) covers SEPA, SWIFT and AML checks for cross-border transfers.
+New to Czech banking as a foreigner? Our [guide to Czech bank accounts for foreigners](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/) covers SEPA, SWIFT and AML checks for cross-border transfers.
 
 *This article is for informational purposes only and does not constitute legal, banking, or investment advice.*
 
@@ -1264,15 +1247,15 @@ Platforms that fail to comply face heavy fines and, in the worst case, a ban on 
 
 Yes, even though Czechia is late. If you use a platform from another EU country, it reports your data to **its own** tax authority, which passes it on to Czechia. In practice, income from crypto sales that does not meet the exemption conditions will no longer be easy to "overlook".
 
-The tax rules themselves do not change for small investors: a sale after more than **3 years** of holding, or proceeds up to **CZK 100,000** a year, remain exempt. See our [guide to crypto tax in the Czech Republic](article:dane). What is new is that the tax office will have the data.
+The tax rules themselves do not change for small investors: a sale after more than **3 years** of holding, or proceeds up to **CZK 100,000** a year, remain exempt. See our [guide to crypto tax in the Czech Republic](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/). What is new is that the tax office will have the data.
 
 ## ✅ What to do now
 
-1. Keep statements from exchanges and wallets, especially purchase dates and prices: they decide the time test and deductible costs. Our [time-test calculator](/crypto-time-test-calculator/) shows when each purchase passes the 3-year mark.
-2. Track your annual total of sale proceeds against the CZK 100,000 limit. The [crypto tax calculator](/crypto-tax-calculator/) estimates what you would owe above it.
+1. Keep statements from exchanges and wallets, especially purchase dates and prices: they decide the time test and deductible costs. Our [time-test calculator](https://cryptoczechia.com/crypto-time-test-calculator/) shows when each purchase passes the 3-year mark.
+2. Track your annual total of sale proceeds against the CZK 100,000 limit. The [crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/) estimates what you would owe above it.
 3. For larger amounts, talk to a tax adviser.
 
-What to sort out before the year ends is in our [crypto tax checklist before 31 December 2026](/articles/czech-crypto-tax-year-end-checklist-before-december-31-2026/).
+What to sort out before the year ends is in our [crypto tax checklist before 31 December 2026](https://cryptoczechia.com/articles/czech-crypto-tax-year-end-checklist-before-december-31-2026/).
 
 ## Frequently asked questions
 
@@ -1282,7 +1265,7 @@ Data collection covers transactions from 1 January 2026. The first exchange betw
 
 ### Do I have to report anything under DAC8 myself?
 
-DAC8 places obligations on platforms, not individuals. Your own duty to declare taxable income in your [tax return](article:priznani) does not change.
+DAC8 places obligations on platforms, not individuals. Your own duty to declare taxable income in your [tax return](https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/) does not change.
 
 ## Sources
 
@@ -1296,7 +1279,7 @@ DAC8 places obligations on platforms, not individuals. Your own duty to declare 
 ## Five months after the MiCA transition ended: 11 firms hold a Czech licence
 URL: https://cryptoczechia.com/articles/mica-transition-over-11-licences/ | Category: regulace | Updated: 2026-12-13
 
-> **Need the live searchable list or B2B application steps?** Browse the [Czech MiCA Register & Open CSV](/licensed-crypto-providers/) or read how companies apply for a [MiCA / CASP license in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+> **Need the live searchable list or B2B application steps?** Browse the [Czech MiCA Register & Open CSV](https://cryptoczechia.com/licensed-crypto-providers/) or read how companies apply for a [MiCA / CASP license in the Czech Republic](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/).
 
 The EU **Markets in Crypto-Assets (MiCA)** regulation has applied to crypto service providers since 30 December 2024. Czechia used the longest possible **transitional period**: firms operating under a trade licence could continue until **1 July 2026** if they applied for authorisation in time. That period is over, and since the summer a simple rule applies: only firms authorised under MiCA may offer crypto services in Czechia.
 
@@ -1304,7 +1287,7 @@ The EU **Markets in Crypto-Assets (MiCA)** regulation has applied to crypto serv
 
 ## 📊 The CNB's figures
 
-%%facts: 251|applications and notifications; 204|filed in the transitional period; 11|firms authorised by 1 July 2026; 5|new applications after the deadline%%
+Key facts: 251 - applications and notifications; 204 - filed in the transitional period; 11 - firms authorised by 1 July 2026; 5 - new applications after the deadline
 
 - The Czech National Bank assessed **251 applications** and notifications — the most of any EU state. Of these, 204 were filed during the transitional period.
 - The CNB granted its first **six licences** in February 2026; by 1 July 2026, **11 firms** were authorised.
@@ -1314,19 +1297,19 @@ The EU **Markets in Crypto-Assets (MiCA)** regulation has applied to crypto serv
 
 ## What unlicensed firms had to do
 
-According to the CNB, a firm without authorisation must stop operating in Czechia, move clients' crypto-assets and funds to an authorised provider or to [wallets](article:wallet) the client controls, and keep meeting anti-money-laundering duties until it closes. The CNB may open misdemeanour proceedings against firms offering crypto-assets without meeting MiCA's conditions.
+According to the CNB, a firm without authorisation must stop operating in Czechia, move clients' crypto-assets and funds to an authorised provider or to [wallets](https://cryptoczechia.com/articles/hardware-wallet-guide/) the client controls, and keep meeting anti-money-laundering duties until it closes. The CNB may open misdemeanour proceedings against firms offering crypto-assets without meeting MiCA's conditions.
 
 Services may still be offered by firms authorised in **another EU country** (passporting) and by regulated financial institutions that notified the CNB under Article 60 of MiCA — banks, for example.
 
 ## ✅ How to recognise a legal provider
 
-1. Check the firm in the **CNB register** or the **ESMA** register. We describe the steps in [How to check a crypto licence under MiCA](article:licence), and our [list of licensed crypto providers](/licensed-crypto-providers/) collects the firms in one place.
-2. Beware of firms that **falsely claim** CNB authorisation — [the CNB explicitly warns about them](article:cnbwarn).
+1. Check the firm in the **CNB register** or the **ESMA** register. We describe the steps in [How to check a crypto licence under MiCA](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/), and our [list of licensed crypto providers](https://cryptoczechia.com/licensed-crypto-providers/) collects the firms in one place.
+2. Beware of firms that **falsely claim** CNB authorisation — [the CNB explicitly warns about them](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/).
 3. A licence is not a guarantee of profit or deposit insurance. Its main protection is that the firm is supervised.
 
-Key terms such as MiCA and stablecoin are explained in our [crypto glossary](/glossary/). Licensing also shaped the stablecoin market ([what changed for USDT, USDC and EURC](article:stablecoiny)) and how banks treat crypto transfers ([Czech banks and crypto in 2026](article:czech-banks-crypto-2026)). For a practical look at platforms, see our [comparison of exchanges for Czech users](article:cex-srovnani-cz).
+Key terms such as MiCA and stablecoin are explained in our [crypto glossary](https://cryptoczechia.com/glossary/). Licensing also shaped the stablecoin market ([what changed for USDT, USDC and EURC](https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/)) and how banks treat crypto transfers ([Czech banks and crypto in 2026](https://cryptoczechia.com/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/)). For a practical look at platforms, see our [comparison of exchanges for Czech users](https://cryptoczechia.com/articles/crypto-exchanges-compared-czech-users-2026/).
 
-How the register changed over the past week and how many firms now serve Czechia is in our [MiCA register report for December 2026](article:mica-report-2026-12).
+How the register changed over the past week and how many firms now serve Czechia is in our [MiCA register report for December 2026](https://cryptoczechia.com/articles/mica-register-czech-republic-december-2026/).
 
 ## Frequently asked questions
 
@@ -1346,7 +1329,7 @@ Since 1 July 2026, when the transitional period ended.
 
 The firm must stop operating in Czechia and move clients' crypto-assets and funds to an authorised provider or to wallets the client controls.
 
-**Related:** [how to get a crypto licence (CASP) in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+**Related:** [how to get a crypto licence (CASP) in the Czech Republic](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/).
 
 ## Sources
 
@@ -1362,11 +1345,11 @@ URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Catego
 
 At the start of 2025, crypto taxation in the Czech Republic was still unfavourable for small investors: for individuals, the sale of bitcoin or any other crypto-asset was treated more strictly for tax purposes than the sale of shares, and there was no exemption for longer holding periods.
 
-For comparison with neighbours: from 2029 the Netherlands will tax directly held crypto on its yearly rise in value, even without a sale: [what the Netherlands adopted](article:nl-box3-senate-2026-12).
+For comparison with neighbours: from 2029 the Netherlands will tax directly held crypto on its yearly rise in value, even without a sale: [what the Netherlands adopted](https://cryptoczechia.com/articles/dutch-senate-box-3-crypto-unrealised-gains-tax-2029/).
 
 That changed with an amendment to the Income Tax Act that forms part of Act No. 32/2025 Coll. The amendment was published in the Collection of Laws on 14 February 2025, and its tax provisions took effect the very next day, on **15 February 2025**.
 
-> **Do I pay tax on crypto in Czechia, and when do I file?** You pay tax on a crypto sale only if it fails both tests: sale income above CZK 100,000 in the year **and** holding for 3 years or less. Taxable profit is taxed at 15% (23% above the higher-rate threshold). Up to CZK 100,000 of sale income a year, or after more than 3 years of holding (exempt income capped at CZK 40 million a year), there is no tax and the exempt income is not reported in the return. The return for 2026 is filed in 2027: **1 April 2027** on paper, **3 May 2027** electronically, **1 July 2027** through a tax adviser. The tax is due the same day. [Deadlines in detail](article:priznani-2026).
+> **Do I pay tax on crypto in Czechia, and when do I file?** You pay tax on a crypto sale only if it fails both tests: sale income above CZK 100,000 in the year **and** holding for 3 years or less. Taxable profit is taxed at 15% (23% above the higher-rate threshold). Up to CZK 100,000 of sale income a year, or after more than 3 years of holding (exempt income capped at CZK 40 million a year), there is no tax and the exempt income is not reported in the return. The return for 2026 is filed in 2027: **1 April 2027** on paper, **3 May 2027** electronically, **1 July 2027** through a tax adviser. The tax is due the same day. [Deadlines in detail](https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/).
 
 This article sets out how the rules work as of 30 November 2026. It draws on the text of the law and on a position that the General Financial Directorate (GFŘ, the head office of the Czech Financial Administration) agreed with the Chamber of Tax Advisers. It is not tax advice. For larger amounts or more complex situations, it is worth consulting a tax adviser.
 
@@ -1391,9 +1374,9 @@ Under letter zk), income from the transfer of a crypto-asset for consideration i
 - The exemption does not apply to sales agreed in advance, i.e. income from a future transfer arranged within 3 years of acquisition, even if the contract is formally concluded later.
 - Here too, the exemption does not apply to crypto-assets held as business assets.
 
-Unlike the value test, the law does not expressly exclude e-money tokens from the holding test. To see when the three years run out for each of your purchases, use the [time test calculator](/crypto-time-test-calculator/). For a rough figure of the tax due on a taxable sale, try the [crypto tax calculator](/crypto-tax-calculator/).
+Unlike the value test, the law does not expressly exclude e-money tokens from the holding test. To see when the three years run out for each of your purchases, use the [time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/). For a rough figure of the tax due on a taxable sale, try the [crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/).
 
-%%facts: CZK 100,000|value test limit a year; 3 years|holding test; CZK 40m|cap on exempt income; 15 Feb 2025|rules in force%%
+Key facts: CZK 100,000 - value test limit a year; 3 years - holding test; CZK 40m - cap on exempt income; 15 Feb 2025 - rules in force
 
 ## 💰 The CZK 40 million cap
 
@@ -1405,11 +1388,7 @@ For 2025, the limit was shared between crypto-assets, securities and business sh
 
 Because the amendment originated as an MP's amendment and contains no transitional provisions, it raised practical questions. Some of them were resolved by a paper discussed at the coordination committee with the Chamber of Tax Advisers on 29 April 2026. The GFŘ agreed with the conclusions of its authors. In summary:
 
-1. **What a crypto-asset is.** For the purposes of the exemption, the definition in the MiCA regulation applies: a digital representation of a value or a right that can be transferred and stored electronically using distributed ledger technology or similar technology. According to the paper, however, the exemption cannot be applied to all crypto-assets "in their broadest technical or conceptual sense", but only to those that fall within the MiCA regulatory framework.
-2. **Earlier purchases count.** The holding period before 15 February 2025 also counts towards the three-year period. Someone who bought bitcoin in 2020 and sold it in May 2025 met the holding test.
-3. **The year 2025 is split.** For 2025, only income realised from 15 February 2025 counts towards the CZK 100,000 limit. Income from sales up to 14 February 2025 is taxable under Section 10 of the Act (with the option of deducting related expenses).
-4. **The CZK 40 million cap is not reduced.** Even though the new rules applied for only part of 2025, the CZK 40 million limit is not pro-rated for 2025.
-5. **No "market value as at 31 December 2024".** For securities, the fair value as at 31 December 2024 can in some cases be claimed as an expense. According to the paper, this option does not exist for cry
+Full article: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/
 
 ---
 
@@ -1424,7 +1403,7 @@ The tax return for income earned in 2026 is filed in 2027. The deadlines follow 
 
 - **Who files:** according to the Financial Administration, everyone whose annual income exceeds CZK 50,000, and anyone with a tax loss (section 38g of the Income Tax Act).
 - **2027 deadlines:** **1 April 2027** on paper, **3 May 2027** electronically (1 May is a Saturday), **1 July 2027** through a tax advisor or lawyer. For 2025 they were 1 April, 4 May and 1 July 2026.
-- **Crypto:** sales up to CZK 100,000 of income a year or after 3 years of holding are exempt and not reported; a taxable sale is taxed at 15%. Details in [crypto taxes in Czechia](article:dane).
+- **Crypto:** sales up to CZK 100,000 of income a year or after 3 years of holding are exempt and not reported; a taxable sale is taxed at 15%. Details in [crypto taxes in Czechia](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/).
 - **Tax is due on the last day of the filing deadline** (section 135(3) of the Tax Code). File on 1 April and you pay by 1 April.
 - **More than 5 working days late:** a penalty of 0.05% of the tax per day, capped at 5% of the tax or CZK 300,000. Below CZK 1,000 it is not payable.
 
@@ -1432,7 +1411,7 @@ The tax return for income earned in 2026 is filed in 2027. The deadlines follow 
 
 The Financial Administration's general information page on personal income tax says everyone whose annual income exceeds **CZK 50,000** must file. A return is also required with a tax loss, even if income is below the threshold.
 
-An employee does not need to file if they gave each employer the annual tax declaration (prohlášení k dani) and have no other income above CZK 20,000. If you work for one employer and earn only a salary, that is usually the end of it: see [tax return or annual settlement for employees](/articles/czech-employee-tax-return-or-annual-settlement-2026/). With a second source of income, such as renting out a flat or selling crypto-assets, check the conditions separately.
+An employee does not need to file if they gave each employer the annual tax declaration (prohlášení k dani) and have no other income above CZK 20,000. If you work for one employer and earn only a salary, that is usually the end of it: see [tax return or annual settlement for employees](https://cryptoczechia.com/articles/czech-employee-tax-return-or-annual-settlement-2026/). With a second source of income, such as renting out a flat or selling crypto-assets, check the conditions separately.
 
 ## Resident or non-resident: where a foreigner starts
 
@@ -1442,7 +1421,7 @@ The Income Tax Act (section 2) distinguishes two groups. A **tax resident** has 
 
 In practice, determine the status separately for each year, not from your residence permit. If you moved mid-2026 or travel often between countries, count the days and check whether a treaty exists between Czechia and your country.
 
-According to the Financial Administration, a non-resident must file if they want to claim tax credits under section 35ba(1)(b) to (e), the child tax benefit or the non-taxable part of the tax base. What each credit is worth is in our [checklist of Czech tax credits and deductions](/articles/czech-tax-credits-and-deductions-2026-2027-complete-checklist/). EU and EEA residents can claim them if at least 90% of their total income comes from Czech sources; foreign income is proved with a certificate from the foreign tax authority.
+According to the Financial Administration, a non-resident must file if they want to claim tax credits under section 35ba(1)(b) to (e), the child tax benefit or the non-taxable part of the tax base. What each credit is worth is in our [checklist of Czech tax credits and deductions](https://cryptoczechia.com/articles/czech-tax-credits-and-deductions-2026-2027-complete-checklist/). EU and EEA residents can claim them if at least 90% of their total income comes from Czech sources; foreign income is proved with a certificate from the foreign tax authority.
 
 ## 📅 Deadlines and how to calculate the 2027 dates
 
@@ -1470,24 +1449,20 @@ The Financial Administration states:
 
 ## ⚠️ Typical mistakes
 
-1. **Assuming payment is due later than filing.** The tax is due on the last day of the filing deadline.
-2. **Not determining residency.** A resident reports foreign income too. Check each year by days of stay.
-3. **Forgetting a second source of income.** The employee exemption does not apply if the annual declaration was not submitted or there is other income above CZK 20,000.
-4. **Submitting a scan of the paper form.** According to the authority, a scan as PDF or JPG is not valid filing; an electronic return must be in the prescribed XML format.
-5. **Leaving it to the last day.** The authority warns that the [MOJE daně](https://adisspr.mfcr.cz/) portal can be overloaded in the final days. The portal helps fill in the form and warns about form
+Full article: https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/
 
 ---
 
 ## How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register
 URL: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/ | Category: regulace | Updated: 2026-12-13
 
-> **Applying for a Czech crypto licence as a company?** See the business guide to [getting a CASP licence in the Czech Republic from the ČNB](/articles/mica-casp-licence-czech-republic-how-to-get/) (requirements, capital classes, deadlines). To see who already holds one, open the [Czech MiCA CASP register](/licensed-crypto-providers/).
+> **Applying for a Czech crypto licence as a company?** See the business guide to [getting a CASP licence in the Czech Republic from the ČNB](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/) (requirements, capital classes, deadlines). To see who already holds one, open the [Czech MiCA CASP register](https://cryptoczechia.com/licensed-crypto-providers/).
 
-Latest: on 15 December 2026 ESMA asked clients to check whether their provider is in the MiCA register, and we explained what to do if it is not: [our breakdown of the ESMA statement](article:esma-check-provider-2026-12).
+Latest: on 15 December 2026 ESMA asked clients to check whether their provider is in the MiCA register, and we explained what to do if it is not: [our breakdown of the ESMA statement](https://cryptoczechia.com/articles/esma-calls-investors-check-crypto-provider-mica-2026/).
 
 Until the summer of 2026, a trade licence was all it took to run a crypto exchange office in the Czech Republic. Not any more. The EU regulation on markets in crypto-assets, known as **MiCA** (Regulation (EU) 2023/1114), introduced a mandatory licence for crypto-asset service providers, and the last transitional period ended on **1 July 2026**.
 
-Running a firm and need the licence yourself? See [how to get a crypto licence in the Czech Republic](/articles/mica-casp-licence-czech-republic-how-to-get/).
+Running a firm and need the licence yourself? See [how to get a crypto licence in the Czech Republic](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/).
 
 Since then, crypto-asset services in the EU may be offered only by firms authorised by the supervisory authority of a member state, or by a bank or other financial institution that has properly notified its intention to do so.
 
@@ -1542,7 +1517,7 @@ The ČNB maintains the **Lists of regulated and registered financial market enti
 - the list of financial institutions that have notified the provision of services under Article 60 of MiCA,
 - the list of foreign providers that may operate in the Czech Republic.
 
-Search by name or company identification number (IČO). The ČNB points out that a newly licensed entity is entered in the list only after the decision becomes final. For a quicker start, our [list of licensed crypto providers in Czechia](/licensed-crypto-providers/) gathers the authorised names in one place.
+Search by name or company identification number (IČO). The ČNB points out that a newly licensed entity is entered in the list only after the decision becomes final. For a quicker start, our [list of licensed crypto providers in Czechia](https://cryptoczechia.com/licensed-crypto-providers/) gathers the authorised names in one place.
 
 ### 3. Check a foreign firm in the ESMA register
 
@@ -1550,24 +1525,24 @@ The European Securities and Markets Authority (**ESMA**) maintains the **Interim
 
 ## ⚠️ A licence does not mean a safe investment
 
-The ČNB repeats this in every press release: the authorisation relates to the **provider**, not to the crypto-asset you buy from it. A licence means the firm must meet requir
+Full article: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/
 
 ---
 
 ## Crypto in the Czech tax return: where to report it, deadlines and records
 URL: https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/ | Category: dane | Updated: 2026-12-02
 
-Our article on [crypto tax in the Czech Republic](article:dane) explains **when** a sale of crypto-assets is exempt from tax. This guide covers the practical follow-up: **if no exemption applies, where does the income go in the tax return, and what should you watch for?** It relies only on forms and guidance from the Czech Financial Administration and on the laws themselves. It is not tax advice; for larger amounts or unclear situations, speak to a tax adviser.
+Our article on [crypto tax in the Czech Republic](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/) explains **when** a sale of crypto-assets is exempt from tax. This guide covers the practical follow-up: **if no exemption applies, where does the income go in the tax return, and what should you watch for?** It relies only on forms and guidance from the Czech Financial Administration and on the laws themselves. It is not tax advice; for larger amounts or unclear situations, speak to a tax adviser.
 
 > **Key points:** Non-exempt crypto sales by private individuals are other income under section 10 and go into Annex 2 of the return. You can deduct the proven purchase price, but only up to the income. Values must be converted to CZK at the time of each transaction.
 
-%%facts: 3 years|holding test; CZK 100,000|value test per year; CZK 50,000|income that triggers filing; CZK 40 million|cap%%
+Key facts: 3 years - holding test; CZK 100,000 - value test per year; CZK 50,000 - income that triggers filing; CZK 40 million - cap
 
 ## 1. First, check whether the obligation concerns you 📋
 
 There are three steps:
 
-1. **Split your sales into exempt and non-exempt.** Income exempt under the holding test (held for more than 3 years) or the value test (total sales income up to CZK 100,000 a year) is left out of the tax base. The [time test calculator](/crypto-time-test-calculator/) shows when a purchase passes the three years. Details, the stablecoin (e-money token) exception and the CZK 40 million cap are in our [overview of crypto taxation](article:dane).
+1. **Split your sales into exempt and non-exempt.** Income exempt under the holding test (held for more than 3 years) or the value test (total sales income up to CZK 100,000 a year) is left out of the tax base. The [time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/) shows when a purchase passes the three years. Details, the stablecoin (e-money token) exception and the CZK 40 million cap are in our [overview of crypto taxation](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/).
 2. **Total the income from non-exempt sales.** What counts is the sale price (income), not the profit.
 3. **Check whether you must file.** On its general information page the Financial Administration says a return must be filed by anyone whose annual income subject to tax exceeded CZK 50,000, and also by a taxpayer reporting a tax loss. Exempt income does not count towards that total (an older 2022 guidance note on crypto by the General Financial Directorate says so, though it used a different threshold at the time). Verify your own situation, especially if you have other income.
 
@@ -1617,13 +1592,7 @@ For the 2025 tax year the Financial Administration publishes these deadlines:
 - **by 4 May 2026**: four months for returns filed electronically,
 - **by 1 July 2026**: six months for a tax adviser or attorney (an adviser may also file within the basic deadline).
 
-The tax calculated in the return is due **on the last day of the filing period**. Later tax years follow the same principle; the dates for the 2026 return are in our guide to [Czech tax return deadlines](/articles/czech-tax-return-2026-deadlines-foreigners/), and the Financial Administration website has the official list. Electronic filing is done as a data message, for example authenticated in a way that lets you log in to your data box. The form can be printed from the MOJE daně portal.
-
-## 7. Records worth keeping
-
-- exports of your trade history from every exchange and wallet,
-- bank statements for purchases and sales,
-- a note of the ex
+Full article: https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/
 
 ---
 
@@ -1686,20 +1655,18 @@ You can buy property in Dubai with crypto money, but not directly in bitcoin.
 - A property worth AED 2 million or more qualifies for a 10-year Golden Visa.
 - Check the provider in VARA's public register before you send any money.
 
-The same principle applies in Europe: checking the licence comes first. How to do it here is in our guide [how to check a crypto service licence](article:licence).
+The same principle applies in Europe: checking the licence comes first. How to do it here is in our guide [how to check a crypto service licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 
 ## 🧭 Checklist before moving from Czechia
 
-1. **Check whether you need to move at all.** In Czechia, since 15 February 2025, selling coins held for more than three years is tax-free up to CZK 40 million a year, and annual sale proceeds up to CZK 100,000 are not taxed at all. Details in [crypto tax in the Czech Republic 2026](article:dane).
+1. **Check whether you need to move at all.** In Czechia, since 15 February 2025, selling coins held for more than three years is tax-free up to CZK 40 million a year, and annual sale proceeds up to CZK 100,000 are not taxed at all. Details in [crypto tax in the Czech Republic 2026](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/).
 2. **Really move your centre of life.** Home, family, work, health insurance. A visa alone will not save you.
 3. **Collect 183 days in the UAE** and get a tax residency certificate for the treaty with Czechia.
 4. **Keep the records of buying your coins.** The Czech tax office may ask when and at what price you bought them.
-5. **Do not carry cash in bundles.** Leaving the EU, amounts of 10,000 euros or more must be declared, see [cash limits in the Czech Republic](article:cash-limits-cz-2026).
-6. **Warn your bank in advance** if you move large sums from an exchange: how banks check such transfers is in [Czech banks and crypto transfers](article:czech-banks-crypto-policy-index-2026).
+5. **Do not carry cash in bundles.** Leaving the EU, amounts of 10,000 euros or more must be declared, see [cash limits in the Czech Republic](https://cryptoczechia.com/articles/cash-limits-czech-republic-2026/).
+6. **Warn your bank in advance** if you move large sums from an exchange: how banks check such transfers is in [Czech banks and crypto transfers](https://cryptoczechia.com/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/).
 
-Dubai really is one of the most convenient cities for crypto. But the winner is the one who does the maths first and books the flight second.
-
-This is not tax advice: check your own plan with a tax adviser in Czechia.
+Full article: https://cryptoczechia.com/articles/crypto-in-dubai-2026-tax-vara-moving-from-czechia/
 
 ---
 
@@ -1731,7 +1698,7 @@ A PVV senator called a tax on paper gains on directly held crypto and insurance 
 
 ## What it means for Czechia
 
-For a resident of Czechia without Dutch tax status nothing changes before 2029; for everyone else it is an example of how a neighbour handles unrealised gains. In Czechia, according to our study [CC-RES-2026-02](article:cc-research-2026-02), a crypto gain in 2026 falls under the general 15% and 23% scale and tax arises on sale. This compares facts; it is not a ranking of countries and not tax advice. How crypto is taxed in Czechia today is in our [crypto tax guide](article:dane), and what to do before the year ends in the [tax checklist for 31 December](article:czech-crypto-tax-year-end-2026-checklist).
+For a resident of Czechia without Dutch tax status nothing changes before 2029; for everyone else it is an example of how a neighbour handles unrealised gains. In Czechia, according to our study [CC-RES-2026-02](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/), a crypto gain in 2026 falls under the general 15% and 23% scale and tax arises on sale. This compares facts; it is not a ranking of countries and not tax advice. How crypto is taxed in Czechia today is in our [crypto tax guide](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/), and what to do before the year ends in the [tax checklist for 31 December](https://cryptoczechia.com/articles/czech-crypto-tax-year-end-checklist-before-december-31-2026/).
 
 ## Sources
 
@@ -1740,7 +1707,7 @@ For a resident of Czechia without Dutch tax status nothing changes before 2029; 
 - [Bitcoin Magazine: Dutch Senate passes tax on unrealized crypto gains from 2029](https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029), 15 Dec 2026.
 - [Mr FOB: Box 3 2028, wat verandert er](https://www.financieelonafhankelijkblog.nl/box-3-2028-vermogensbelasting/).
 - [Taxence: Eerste Kamer stemt in met nieuw box 3-stelsel](https://www.taxence.nl/nieuws/eerste-kamer-stemt-in-met-nieuw-box-3-stelsel/).
-- [CryptoCzechia: CC-RES-2026-02](article:cc-research-2026-02).
+- [CryptoCzechia: CC-RES-2026-02](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/).
 
 ---
 
@@ -1755,7 +1722,7 @@ On 15 December 2026 the European Securities and Markets Authority (ESMA) publish
 
 From the text on the ESMA page:
 
-- **Check.** Find the exact legal entity providing your services in the [ESMA register](/licensed-crypto-providers/).
+- **Check.** Find the exact legal entity providing your services in the [ESMA register](https://cryptoczechia.com/licensed-crypto-providers/).
 - **Act.** If the provider is unauthorised, consider your options and any applicable deadlines. The news page names no specific deadlines.
 - **Stay vigilant.** Watch for scams, especially when transferring crypto-assets or closing accounts.
 - **Risk remains.** ESMA reminds consumers that crypto-assets remain risky even with an authorised provider.
@@ -1769,7 +1736,7 @@ According to its sections, the statement itself contains a guide on how to check
 3. Look at the end-date column. A row with an end date means the record is no longer valid.
 4. Tell two kinds of records apart: a firm authorised in Czechia itself (here by the ČNB) and a firm from another EU state that lists Czechia as a host state. They are not the same thing.
 
-In our study [CC-RES-2026-02](article:cc-research-2026-02) the ESMA file of 10 December 2026 shows 12 home records for Czechia. A record is not a company: one firm can have several records. The counting method and the data are open.
+In our study [CC-RES-2026-02](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/) the ESMA file of 10 December 2026 shows 12 home records for Czechia. A record is not a company: one firm can have several records. The counting method and the data are open.
 
 ## What it means for a client
 
@@ -1785,14 +1752,14 @@ The ESMA statement names no firms and introduces no new rules: it reminds reader
 4. **Do not answer those who write first.** Real support never asks for a seed phrase, a password or remote access and does not rush you with "within an hour or we block you". Answer only through the official app or a website you opened yourself.
 5. **Save your transaction history.** Export trades and withdrawals to CSV: you will need it for your tax return.
 
-Absence from the register does not by itself mean the service is fraudulent: it may be listed under another legal entity. So first the check, then a test withdrawal, then the rest. A step-by-step check of the ČNB and ESMA registers is in our guide [how to check a MiCA licence](article:licence).
+Absence from the register does not by itself mean the service is fraudulent: it may be listed under another legal entity. So first the check, then a test withdrawal, then the rest. A step-by-step check of the ČNB and ESMA registers is in our guide [how to check a MiCA licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 
 ## Sources
 
 - [ESMA: ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers), 15 Dec 2026.
 - [ESMA: Statement warning consumers of risks of using unauthorised crypto providers (PDF)](https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf).
 - [ESMA: Markets in Crypto-Assets Regulation (MiCA), interim register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica#InterimMiCARegister).
-- [CryptoCzechia: CC-RES-2026-02](article:cc-research-2026-02), ESMA data of 10 Dec 2026.
+- [CryptoCzechia: CC-RES-2026-02](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/), ESMA data of 10 Dec 2026.
 
 ---
 
@@ -1801,7 +1768,7 @@ URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-
 
 **Direct answer:** Among Central Europe's three core EU markets in 2026–2027, **Czechia** is the most favorable jurisdiction for long-term individual crypto holders (**0% tax after 3 years** up to 40M CZK/year, plus **0% up to 100,000 CZK** annual proceeds under Act No. 32/2025 Sb.), **Poland** offers simplicity with a **flat 19% PIT-38** and no health insurance surcharge (zero holding exemption), while **Slovakia** taxes crypto gains on its general **19% / 25% / 30% / 35%** scale plus **16% health contributions** in 2026–2027, with no time-test exemption. Under **EU MiCA**, all three states rely on national CASP licensing (ČNB, NBS, KNF) plus cross-border EU passporting.
 
-> **New in CryptoCzechia Magazine:** Read [Week in Czechia — Issue 02 (Should Czechia Cut Crypto Taxes? & AI Jobs)](/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/) and verify any licensed provider in our [Live Czech MiCA CASP Register & Open CSV](/licensed-crypto-providers/).
+> **New in CryptoCzechia Magazine:** Read [Week in Czechia — Issue 02 (Should Czechia Cut Crypto Taxes? & AI Jobs)](https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/) and verify any licensed provider in our [Live Czech MiCA CASP Register & Open CSV](https://cryptoczechia.com/licensed-crypto-providers/).
 
 ## 1. Side-by-side comparison: Czechia vs Slovakia vs Poland (2026–2027)
 
@@ -1815,18 +1782,18 @@ URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-
 | **MiCA CASP status (Dec 2026)** | **11 ČNB authorisations** under Article 63 of MiCA and one Article 60 notification by Partners Banka | NBS authorization + EU passporting | KNF regime + EU passported CASPs |
 | **EU DAC8 exchange reporting** | **Active (2026)** | **Active (2026)** | **Active (2026)** |
 
-Correction, 20 December 2026. We previously counted the Partners Banka notification as a twelfth licence. The [ESMA data for 10 December](/contact/#press-data) distinguish the two procedures.
+Correction, 20 December 2026. We previously counted the Partners Banka notification as a twelfth licence. The [ESMA data for 10 December](https://cryptoczechia.com/contact/#press-data) distinguish the two procedures.
 
 ## 2. Czechia: Europe's clearest holding incentive, plus 11 ČNB-licensed CASPs
 
 Czechia's Act No. 32/2025 Sb. put crypto on a clear statutory footing alongside securities, though one gap remains: Parliament lifted the 40 million CZK annual cap for equities from 2026 while keeping it for cryptoassets. For everyday investors selling under 100,000 CZK per year — or holding Bitcoin for more than three years — Czechia beats both Slovakia and Poland by a wide margin.
 
-- Calculate your exact holding dates with our [Czech 3-Year Crypto Time-Test Calculator](/crypto-time-test-calculator/).
-- B2B founders comparing licensing hubs can inspect our [MiCA / CASP License Czech Republic Guide (2026)](/articles/mica-casp-licence-czech-republic-how-to-get/).
+- Calculate your exact holding dates with our [Czech 3-Year Crypto Time-Test Calculator](https://cryptoczechia.com/crypto-time-test-calculator/).
+- B2B founders comparing licensing hubs can inspect our [MiCA / CASP License Czech Republic Guide (2026)](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/).
 
 ## 3. Slovakia: High retail tax burden vs NBS MiCA clarity
 
-Slovakia repealed its earlier proposed 7% reduced [crypto tax](/crypto-tax-calculator/) before it took effect. In 2026, individual crypto gains remain subject to the general income tax scale (**19% / 25% / 30% / 35%** from 2026) plus health insurance contributions of **16%** of that income for 2026 and 2027 (Act 580/2004, § 38ezk). On the regulatory side, the National Bank of Slovakia (**NBS**) processes CASP applications alongside EU passported firms — see our [Slovak MiCA CASP License & NBS Guide](/articles/crypto-licence-slovakia-mica-casp-nbs-register/).
+Slovakia repealed its earlier proposed 7% reduced [crypto tax](https://cryptoczechia.com/crypto-tax-calculator/) before it took effect. In 2026, individual crypto gains remain subject to the general income tax scale (**19% / 25% / 30% / 35%** from 2026) plus health insurance contributions of **16%** of that income for 2026 and 2027 (Act 580/2004, § 38ezk). On the regulatory side, the National Bank of Slovakia (**NBS**) processes CASP applications alongside EU passported firms — see our [Slovak MiCA CASP License & NBS Guide](https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/).
 
 ## 4. Poland: Tax-neutral crypto-to-crypto swaps and 19% PIT-38
 
@@ -1841,7 +1808,7 @@ All three Visegrád jurisdictions are bound by **EU Directive DAC8**, requiring 
 
 The full version of this comparison adds Romania and Bulgaria, the Polish vetoes with their dates, register counts per million residents and the data behind every figure.
 
-[Read the study CC-RES-2026-02 with open data](/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
+[Read the study CC-RES-2026-02 with open data](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
 
 ## Frequently asked questions
 
@@ -1854,11 +1821,6 @@ Yes. Under **EU Regulation 2023/1114 (MiCA)**, a CASP authorized by the Czech Na
 ### Do Czech, Slovak, and Polish tax offices receive crypto exchange data in 2026?
 Yes. EU **DAC8** mandates automatic reporting of user identities and crypto transactions by licensed CASPs to tax authorities across Czechia, Slovakia, and Poland.
 
-## Sources
-- Act No. 32/2025 Sb. (Czech Republic) amending Income Taxes Act No. 586/1992 Sb.
-- Czech National Bank (ČNB) — Register of Crypto-Asset Service Providers (MiCA, Dec 2026)
-- National Bank of Slovakia (NBS) — MiCA CASP Supervision Portal
-- Polish Personal Income Tax Act (Ustawa o PIT, Art. 30b — PIT-38) & EU Directive (EU) 2023/2226 (DAC8)
-- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026
+Full article: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/
 
 ---
