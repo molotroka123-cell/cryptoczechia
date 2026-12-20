@@ -3439,8 +3439,10 @@ URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-
 | **Standard personal rate** | **15% / 23%** (§ 10 ZDP) | **19% / 25% / 30% / 35%** + **16% health levy** (2026–2027) | **19% flat** (PIT-38, no health levy) |
 | **Crypto-to-crypto swaps** | Taxable disposal | Taxable disposal | **Tax-neutral** (taxed only on fiat/goods/services exit) |
 | **MiCA regulator** | **ČNB** (Czech National Bank) | **NBS** (National Bank of Slovakia) | **KNF** (Polish Financial Supervision Authority) |
-| **MiCA CASP status (Dec 2026)** | **12 ČNB-licensed Czech CASPs** (11 by 1 July 2026 + Partners Banka on 29 July; 251 applications) | NBS authorization + EU passporting | KNF regime + EU passported CASPs |
+| **MiCA CASP status (Dec 2026)** | **11 ČNB authorisations** under Article 63 of MiCA and one Article 60 notification by Partners Banka | NBS authorization + EU passporting | KNF regime + EU passported CASPs |
 | **EU DAC8 exchange reporting** | **Active (2026)** | **Active (2026)** | **Active (2026)** |
+
+Correction, 20 December 2026. We previously counted the Partners Banka notification as a twelfth licence. The [ESMA data for 10 December](/contact/#press-data) distinguish the two procedures.
 
 ## 2. Czechia: Europe's clearest holding incentive, plus 11 ČNB-licensed CASPs
 
@@ -6894,8 +6896,10 @@ URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko
 | **Hodnotový test** | **0 % do 100 000 Kč/rok** (bez EMT stablecoinů) | **Neexistuje** | **Neexistuje** |
 | **Standardní sazba FO** | **15 % / 23 %** (§ 10 ZDP) | **19 % / 25 % / 30 % / 35 % + ZP 16 %** (2026–2027) | **19 % rovná** (PIT-38, bez ZP) |
 | **Směna krypto za krypto** | Zdanitelná událost | Zdanitelná událost | **Daňově neutrální** (daní se až výstup do fiatu/zboží) |
-| **Dohled MiCA** | **ČNB** (12 schválených českých CASP z 251 žádostí — 11 k 1. 7. 2026 + Partners Banka 29. 7.) | **NBS** + EU passporting | **KNF** + EU passporting |
+| **Dohled MiCA** | **11 povolení ČNB** podle čl. 63 MiCA a jedno oznámení Partners Banky podle čl. 60 | **NBS** + EU passporting | **KNF** + EU passporting |
 | **Reportování DAC8** | **Aktivní od 2026** | **Aktivní od 2026** | **Aktivní od 2026** |
+
+Oprava z 20. prosince 2026. Oznámení Partners Banky jsme původně započítali jako dvanáctou licenci. [Údaje ESMA k 10. prosinci](/cs/kontakt/#press-data) obě řízení rozlišují.
 
 ## 2. Česko: nejlepší podmínky pro holdery i jasný registr ČNB
 
@@ -10379,8 +10383,10 @@ URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptu-i-mica-chehiya-slovakiy
 | **Малый порог (0 %)** | **0 % до 100 000 Kč/год** (без EMT-стейблкоинов) | **Нет** | **Нет** |
 | **Базовая ставка физлиц** | **15 % / 23 %** (§ 10 ZDP) | **19 % / 25 % / 30 % / 35 % + медвзнос 16 %** (2026–2027) | **19 % фикс** (PIT-38, без медвзносов) |
 | **Обмен крипты на крипту** | Налоговое событие | Налоговое событие | **Без налога** до вывода в фиат/товары |
-| **Регулятор MiCA** | **ČNB** (12 одобренных фирм из 251 заявки — 11 к 1 июля 2026 + Partners Banka 29 июля) | **NBS** + EU passporting | **KNF** + EU passporting |
+| **Регулятор MiCA** | **11 лицензий ČNB** по статье 63 MiCA и одно уведомление Partners Banka по статье 60 | **NBS** + EU passporting | **KNF** + EU passporting |
 | **Отчётность бирж DAC8** | **С 2026 года** | **С 2026 года** | **С 2026 года** |
+
+Исправлено 20 декабря 2026 года. Ранее мы ошибочно посчитали уведомление Partners Banka двенадцатой лицензией. В [выгрузке ESMA от 10 декабря](/ru/kontakty/#press-data) эти процедуры указаны отдельно.
 
 ## 2. Практический выбор для резидентов и бизнеса в 2026 году
 
