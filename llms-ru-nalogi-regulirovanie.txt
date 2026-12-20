@@ -58,6 +58,15 @@ Key facts: 100 000 Kč - годовой порог выручки без нал�
 
 Full article: https://cryptoczechia.com/ru/stati/nedelya-v-chehii-13-dekabrya-2026-nalogi-na-kriptu-i-ii-rabota/
 
+Sources:
+- [e-Sbírka: закон № 32/2025 Sb. (налоговые поправки по криптоактивам)](https://e-sbirka.gov.cz/sb/2025/32)
+- [Finanční správa: Координационный комитет 04/26 — освобождение доходов от криптоактивов...](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [Finanční správa: Налоговые новшества 2026 года (лимит 40 млн Kč)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-novinky-pro-rok-2026)
+- [EUR-Lex: директива Совета (ЕС) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [Министерство финансов ЧР: государственный бюджет на 2027 год (дефицит 386 млрд Kč)](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085)
+- [ČSÚ (Чешское статистическое управление): использование ИИ в чешских компаниях и среди н...](https://csu.gov.cz/)
+- [ČNB (Чешский национальный банк): аналитика рынка труда и производительности](https://www.cnb.cz/cs/)
+
 ---
 
 ## Крипта в пяти странах Центральной и Восточной Европы при MiCA: лицензии, налоги и владение (CC-RES-2026-02)
@@ -90,6 +99,13 @@ Key figures: 0 - домашних записей CASP у Польши и Рум�
 Документ опирается на четыре категории источников. Реестры и законодательные акты получены от ESMA, национальных надзорных органов, законодательных органов и национальных правовых баз данных. [R1][R2][R3][R7][R9][R12] Оценки активности предоставлены Chainalysis, которая публикует собственные показатели на основе веб-трафика и ончейн-данных. [R16][R17] Данные о владении активами взяты из опроса ECB SPACE 2026 и опроса OECD/INFE 2023. [R18][R19] Количество биткоин-банкоматов взято из OpenStreetMap, где они наносятся на карту волонтерами. OpenStreetMap не является реестром действующих устройств. [R20] Данные о численности населения взяты из Eurostat. [R22]
 
 Full article: https://cryptoczechia.com/ru/stati/issledovanie-cryptoczechia-02-kripta-v-pyati-stranah-cve-mica-licenzii-nalogi-2026/
+
+Sources:
+- [Telegraph, краткое изложение (RU)](https://telegra.ph/Kripta-v-pyati-stranah-Centralnoj-i-Vostochnoj-Evropy-pri-MiCA-licenzii-nalogi-i-vladenie-CC-RES-2026-02-12-16)
+- [Medium, колонка Даниила Самсонова (EN)](https://medium.com/@molotroka228/poland-and-romania-have-zero-home-mica-licences-what-that-means-for-crypto-users-in-central-europe-25216151ba31)
+- [DEV Community, метод подсчёта с кодом (EN)](https://dev.to/kbunkovskyi_cryptoczechia/counting-mica-licences-yourself-30-lines-of-python-on-the-esma-register-5479)
+- [Копия в Internet Archive, русская версия](https://web.archive.org/web/20261216134950/https://cryptoczechia.com/ru/stati/issledovanie-cryptoczechia-02-kripta-v-pyati-stranah-cve-mica-licenzii-nalogi-2026/)
+- [Копия в Internet Archive файла ESMA](https://web.archive.org/web/20261216135103/https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv)
 
 ---
 
@@ -146,6 +162,24 @@ Key facts: 48 000 Kč - годовой вычет по DIP; 100 000 Kč - год
 ČNB ведёт публичный список поставщиков, и состав меняется, поэтому перед договором откройте актуальный список на сайте ČNB. По [обзору Eligot от 6 декабря 2026 года](https://www.fintag.cz/2026/12/06/dlouhodoby-investicni-produkt-eligot-proveril-39-nabidek/) в реестре на 5 декабря значилось 38 поставщиков, 34 чешских и 4 иностранных. Среди них девять банков: Banka CREDITAS, Česká spořitelna, ČSOB, Fio banka, J&T Banka, Komerční banka, MONETA Money Bank, Raiffeisenbank и UniCredit Bank. Остальные — торговцы ценными бумагами и платформы, например Patria Finance, Portu и Edward (WOOD Retail Investments), Direct Fondee, Partners Securities.
 
 Full article: https://cryptoczechia.com/ru/stati/specvypusk-3-dip-steyking-parkovka-praga-2026/
+
+Sources:
+- [законе № 256/2004 Sb.](https://www.zakonyprolidi.cz/cs/2004-256)
+- [законе № 586/1992 Sb.](https://www.zakonyprolidi.cz/cs/1992-586)
+- [информации GFŘ от 31 марта 2022 года](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/informace-stanoviska-a-sdeleni/2022/informace-gfr-k-danovemu-posouzeni)
+- [материал Координационного комитета от 29 апреля 2026 года](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [информации Налогового управления](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
+- [законом о дорожном движении](https://www.zakonyprolidi.cz/cs/2000-361)
+- [обзору Eligot от 6 декабря 2026 года](https://www.fintag.cz/2026/12/06/dlouhodoby-investicni-produkt-eligot-proveril-39-nabidek/)
+- [Сравнение Rozbité prasátko](https://rozbiteprasatko.cz/dip-srovnani/)
+- [журнале Portu от 11 февраля 2026 года](https://magazin.portu.cz/41-nesmertelny-bitcoin/)
+- [iShares Bitcoin ETP от BlackRock](https://magazin.portu.cz/novinka-blackrock-bitcoin-etp-v-nabidce-portu/)
+- [e15, 6.8.2026](https://www.e15.cz/byznys/finance-a-bankovnictvi/banky-se-vrhaji-na-bitcoin-umozni-nakup-kryptomeny-pres-mobilni-aplikaci-1434775)
+- [Taxero](https://taxero.cz/blog/zdaneni-stakingu-defi-kryptomeny)
+- [поддержал законопроект](https://advokatnidenik.cz/2026/09/17/nove-povinnosti-poskytovatelu-sluzeb-s-kryptoaktivy-snemovni-vybor-podporil/)
+- [sněmovní tisk 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
+- [подробнее](https://www.vinegret.cz/727972/sistema-platnoi-parkovki-v-prage-vozobnovila-rabotu-posle-kiberataki)
+- [решению Совета города № 1376 от 22 июня 2026 года](https://cdn.parking.praha.eu/parking-praha/2026/08/Usneseni-Rady-HMP-c.1376.pdf)
 
 ---
 
@@ -234,6 +268,14 @@ MiCA действует напрямую, надзор ведёт NBS, конс�
 
 Full article: https://cryptoczechia.com/ru/stati/kriptolicenziya-slovakiya-mica-casp-reestr-nbs/
 
+Sources:
+- [ESMA: Регламент MiCA и временный реестр CASP](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [EUR-Lex: Регламент (ЕС) 2023/1114 (MiCA)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114)
+- [ČNB: MiCA — 11 выданных криптолицензий в Чехии (1.07.2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [NBS: Kryptoaktíva — koniec prechodného obdobia a nové pravidlá od 30.12.2025](https://nbs.sk/aktuality/kryptoaktiva-koniec-prechodneho-obdobia-a-nove-pravidla-od-30-12-2025/)
+- [NBS: База поднадзорных субъектов — сектор криптоактивов](https://subjekty.nbs.sk/sk/?s=1414)
+- [Slov-Lex: Закон № 248/2024 Z. z. о криптоактивах](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2024/248/)
+
 ---
 
 ## Криптовалюта по наследству в Чехии: нотариус, ключи, налог и тест 3 года для наследника
@@ -278,6 +320,24 @@ Key facts: 1 месяц - срок на отказ от наследства; 3 
 Основные этапы и сроки:
 
 Full article: https://cryptoczechia.com/ru/stati/kriptovalyuta-po-nasledstvu-v-chehii-2026/
+
+Sources:
+- [Zákony pro lidi: закон № 586/1992 Sb. о подоходном налоге (§ 4 odst. 1 písm. zj), zk),...](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Zákony pro lidi: закон № 89/2012 Sb., гражданский кодекс (наследственное право, § 1475...](https://www.zakonyprolidi.cz/cs/2012-89)
+- [Zákony pro lidi: закон № 292/2013 Sb. о специальных судебных производствах](https://www.zakonyprolidi.cz/cs/2013-292)
+- [Zákony pro lidi: vyhláška № 196/2001 Sb., нотариальный тариф](https://www.zakonyprolidi.cz/cs/2001-196)
+- [Zákony pro lidi: законное мероприятие Сената № 344/2013 Sb.](https://www.zakonyprolidi.cz/cs/2013-344)
+- [GFŘ: Информация о налоговой оценке операций с криптовалютами (PDF)](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf)
+- [Finanční správa: Уведомление об освобождённых доходах](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/oznameni-o-osvobozenych-prijmech)
+- [Finanční správa: Актуальная информация о внедрении DAC8 (17.12.2025)](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
+- [Finanční správa: Координационный комитет 04/26, освобождение доходов от продажи криптоа...](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [ČNB: Конец переходного периода по регламенту MiCA к 1.7.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [ČNB: MiCA, ČNB выдал криптолицензию 11 компаниям](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [EUR-Lex: Регламент (ЕС) № 650/2012 о наследовании](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32012R0650)
+- [EUR-Lex: Директива Совета (ЕС) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [Нотариальная палата ЧР, Ad Notam: Digitální dědictví aneb jak se dědí bitcoin](https://www.nkcr.cz/casopis-ad-notam/detail/39_1301-digitalni-dedictvi-aneb-jak-se-dedi-bitcoin)
+- [Нотариальная палата ЧР: Když si chcete sepsat závěť sami](https://www.nkcr.cz/vasi-notari/detail/239_400-kdyz-si-chcete-sepsat-zavet-sami)
+- [BIP-39: спецификация мнемонической фразы](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
 
 ---
 
@@ -340,6 +400,13 @@ URL: https://cryptoczechia.com/ru/stati/nadzor-cnb-mica-q4-2026-248-zayavok-ai-k
 - [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
 - [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 - [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence. Některým nařídila okamžitě skončit, 28.10.2026](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
+
+Sources:
+- [ČNB: ČNB vydala prvních šest povolení podle nařízení MiCA, 11.02.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vydala-prvnich-sest-povoleni-podle-narizeni-MiCA-00001/)
+- [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence. Některým nařídila okamžitě skon...](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -405,6 +472,11 @@ URL: https://cryptoczechia.com/ru/stati/nalogovyj-chek-list-kripta-chehiya-do-31
 - [Finanční správa ČR и Координационный комитет GFŘ 04/26 (29.04.2026)](https://financnisprava.gov.cz/)
 - EUR-Lex: Директива (EU) 2023/2226 (DAC8) и заключение Еврокомиссии INFR(2026)0032 (19.11.2026)
 
+Sources:
+- [e-Sbírka: Закон ЧР о подоходном налоге № 586/1992 Sb. (§ 4(1)(zj), zk), § 4(3), § 10, §...](https://www.e-sbirka.cz/sb/1992/586)
+- [Finanční správa ČR и Координационный комитет GFŘ 04/26 (29.04.2026)](https://financnisprava.gov.cz/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Правила MiCA для стейблкоинов и EMT к 2027 году: январский дедлайн ESMA, 2 заявки в ČNB и разница между USDC и USDT
@@ -460,6 +532,12 @@ URL: https://cryptoczechia.com/ru/stati/pravila-mica-steyblkoiny-emt-chehiya-202
 - [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence. Některým nařídila okamžitě skončit, 28.10.2026](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
 - [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
 
+Sources:
+- [ESMA: ESMA sets out supervisory expectations on services related to unauthorised stable...](https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-supervisory-expectations-services-related-unauthorised)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence. Některým nařídila okamžitě skon...](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Эффективность криптовалютного рынка Чешской Республики после MiCA: структура предложения, транзакционные издержки и налоговая прозрачность (CC-RES-2026-01 v2.0)
@@ -509,6 +587,24 @@ URL: https://cryptoczechia.com/ru/stati/issledovanie-cryptoczechia-01-effektivno
 Все тарифы и спреды зафиксированы на единую дату среза — **10 декабря 2026 года** — по официальным розничным сеткам Tier 1 и документам KID:
 
 Full article: https://cryptoczechia.com/ru/stati/issledovanie-cryptoczechia-01-effektivnost-kriptorynka-chehii-posle-mica-2026/
+
+Sources:
+- [Чешский национальный банк (ČNB) — реестр JERRS и итоги переходного периода MiCA](https://www.cnb.cz/cnb/jerrs)
+- [European Securities and Markets Authority (ESMA) — временный реестр MiCA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [EUR-Lex — Регламент (ЕС) 2023/1114 о рынках криптоактивов (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
+- [EUR-Lex — Директива (ЕС) 2023/2226 об административном сотрудничестве в налоговой сфере...](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [EUR-Lex — Регламент (ЕС) 2023/1113 о данных при переводах средств (TFR)](https://eur-lex.europa.eu/eli/reg/2023/1113/oj)
+- [e-Sbírka — Закон ЧР № 586/1992 Sb., о подоходном налоге (редакция 2026 г.)](https://www.e-sbirka.cz/sb/1992/586)
+- [e-Sbírka — Закон № 164/2013 Sb., о международном сотрудничестве в налоговом администрир...](https://www.e-sbirka.cz/sb/2013/164)
+- [Finanční správa ČR — разъяснения по налогообложению криптоактивов 2026](https://financnisprava.gov.cz/)
+- [Министерство финансов ЧР (MF ČR)](https://www.mfcr.cz/)
+- [Finanční analytický úřad (FAÚ) — закон об AML № 253/2008 Sb.](https://fau.gov.cz/)
+- [Bank for International Settlements (BIS) — исследования микроструктуры крипторынков](https://www.bis.org/)
+- [Eurostat — статистика ЕС](https://ec.europa.eu/eurostat)
+- [10.5281/zenodo.25097217](https://doi.org/10.5281/zenodo.25097217)
+- [OECD — Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/en/topics/sub-issues/crypto-asset-reporting-framework.html)
+- [molotroka123-cell/cryptoczechia-research-mica-2026](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026)
+- [cryptoczechia-research-mica-2026](https://molotroka123-cell.github.io/cryptoczechia-research-mica-2026/)
 
 ---
 
@@ -599,6 +695,11 @@ Key facts: 30 840 Kč - скидка на налогоплательщика; 24
 
 Full article: https://cryptoczechia.com/ru/stati/nalogovye-lgoty-i-vychety-v-chehii-2026-2027-polnyj-chek-list/
 
+Sources:
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 35ba, § 35bb, § 35c (znění...](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Finanční správa: Daň z příjmů fyzických osob – Obecné informace (slevy na dani, daňové...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/obecne-informace)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Реестр MiCA для Чехии, декабрь 2026: что изменилось
@@ -665,6 +766,13 @@ URL: https://cryptoczechia.com/ru/stati/reestr-mica-chehiya-dekabr-2026/ | Categ
 
 Full article: https://cryptoczechia.com/ru/stati/reestr-mica-chehiya-dekabr-2026/
 
+Sources:
+- [пресс-релизе от 19 октября 2026 года](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [страница ESMA о MiCA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [CASP Tracker](https://casptracker.eu)
+- [публичном репозитории](https://github.com/CASP-Tracker/mica-register-data)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Налоговая проверка криптовалют в Чехии (2026): какие документы запрашивает Finanční správa для 3-летнего теста, лимита 100 000 крон и FIFO
@@ -729,6 +837,14 @@ URL: https://cryptoczechia.com/ru/stati/nalogovaya-proverka-kripty-chehiya-dokum
 
 Full article: https://cryptoczechia.com/ru/stati/nalogovaya-proverka-kripty-chehiya-dokumenty-2026/
 
+Sources:
+- [e-Sbírka: Закон № 586/1992 Sb. о подоходном налоге (§ 4, § 10, § 38)](https://www.e-sbirka.cz/sb/1992/586)
+- [e-Sbírka: Закон № 32/2025 Sb. (налоговые освобождения для криптоактивов с 15.02.2025)](https://www.e-sbirka.cz/sb/2025/32)
+- [e-Sbírka: Закон № 280/2009 Sb., Налоговый кодекс Чехии (§ 92, § 148)](https://www.e-sbirka.cz/sb/2009/280)
+- [EUR-Lex: Директива Совета (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [Finanční správa ČR: Единые курсы и подоходный налог физических лиц](https://www.financnisprava.cz/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Правило Travel Rule и личные кошельки в Чехии (2026): порог 1 000 евро, проверки CASP и контроль ČNB и FAÚ
@@ -788,6 +904,14 @@ Travel Rule (Регламент (EU) 2023/1113 об информации, соп
 ## Источники
 
 Full article: https://cryptoczechia.com/ru/stati/travel-rule-svoi-koshelki-chehiya-2026/
+
+Sources:
+- [EUR-Lex: Регламент (EU) 2023/1113 об информации при переводах денежных средств и крипто...](https://eur-lex.europa.eu/eli/reg/2023/1113/oj)
+- [Европейское банковское управление (EBA): руководство по Travel Rule (EBA/GL/2024/11)](https://www.eba.europa.eu/publications-and-media/press-releases/eba-issues-travel-rule-guidance-tackle-money-laundering-and-terrorist-financing-transfers-funds-and)
+- [e-Sbírka: Закон № 253/2008 Sb. (AML-закон Чехии)](https://e-sbirka.gov.cz/sb/2008/253)
+- [Чешский национальный банк (ČNB): надзор за финансовым рынком](https://www.cnb.cz/en/supervision-financial-market/)
+- [Финансовое аналитическое управление (FAÚ): информация по AML/CFT](https://fau.gov.cz/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -861,6 +985,19 @@ FAÚ поясняет: заморозка означает защиту имущ
 Как проверить списки: для проверки FAÚ рекомендует [санкционную карту ЕС (EU Sanctions Map)](https://www.sanctionsmap.eu/). Информация о чешском режиме и ссылки на списки есть на [странице FAÚ о международных санкциях](https://www.fau.gov.cz/cs/rozcestnik/mezinarodni-sankce).
 
 Full article: https://cryptoczechia.com/ru/stati/zamorozili-schet-v-chehii-sankcii-chto-delat/
+
+Sources:
+- [Закон № 69/2006 Sb. о реализации международных санкций, Zákony pro lidi (чешский)](https://www.zakonyprolidi.cz/cs/2006-69)
+- [FAÚ: Исключения из санкций (чешский)](https://www.fau.gov.cz/cs/rozcestnik/mezinarodni-sankce/vyjimky-ze-sankci-173)
+- [FAÚ: Заявление об исключении из санкционного списка (чешский)](https://www.fau.gov.cz/cs/rozcestnik/mezinarodni-sankce/zadost-o-vyneti-z-mezinarodniho-sankcniho-seznamu)
+- [FAÚ: Ответы на частые вопросы о реализации международных санкций (чешский, PDF)](https://fau.gov.cz/assets/cs/cmsmedia/Odpov%C4%9Bdi%20na%20%C4%8Dasto%20kladen%C3%A9%20dotazy%2017-03-2.pdf)
+- [странице FAÚ о международных санкциях](https://www.fau.gov.cz/cs/rozcestnik/mezinarodni-sankce)
+- [Конституционный суд: постановление III. ÚS 2941/26 от 12.11.2026 (NALUS, чешский)](https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2941-26_1)
+- [Novinky](https://www.novinky.cz/clanek/domaci-ustavni-soud-odmitl-stiznost-ruskeho-podniku-pro-spravu-majetku-v-zahranici-40612371)
+- [České noviny (ČTK)](https://www.ceskenoviny.cz/zpravy/us-odmitl-stiznost-ruskeho-podniku-kvuli-zmrazeni-penez-na-ceskem-uctu/2911861)
+- [Seznam Zprávy](https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-soud-odmitl-stiznost-ruskeho-podniku-kvuli-zmrazeni-penez-na-ceskem-uctu-322346)
+- [санкционную карту ЕС (EU Sanctions Map)](https://www.sanctionsmap.eu/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -943,6 +1080,16 @@ MiCA запрещает оказывать криптоуслуги в Союз�
 | Класс 3 | всё из класса 2 плюс управление торговой платформой | 150 000 евро |
 
 Full article: https://cryptoczechia.com/ru/stati/licenziya-casp-mica-chehiya-kak-poluchit/
+
+Sources:
+- [Регламент (ЕС) 2023/1114 (MiCA), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng)
+- [Закон № 31/2025 Sb. о цифровизации финансового рынка, Zákony pro lidi (чешский)](https://www.zakonyprolidi.cz/cs/2025-31)
+- [ЧНБ: разрешительные и согласительные процедуры, рынки криптоактивов (чешский)](https://www.cnb.cz/cs/dohled-financni-trh/vykon-dohledu/povolovaci-a-schvalovaci-rizeni/trhy-s-kryptoaktivy/)
+- [ЧНБ: контактный пункт для уведомлений и заявок по MiCA, 4.3.2026 (чешский, PDF)](https://www.cnb.cz/export/sites/cnb/cs/dohled-financni-trh/.galleries/vykon_dohledu/povolovaci_schvalovaci_rizeni/download/kontaktni_misto_MiCA.pdf)
+- [ЧНБ: конец переходного периода MiCA, уведомление от 15.6.2026 (чешский)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [ЧНБ: ЧНБ выдал криптолицензии 11 компаниям, 1.7.2026 (чешский)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ЧНБ: три месяца после конца переходного периода, 19.10.2026 (чешский)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -1041,6 +1188,12 @@ URL: https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-ev
 
 Full article: https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-evro-chto-esli-bank-obankrotitsya/
 
+Sources:
+- [GSFT, «Výše náhrady»](https://www.garancnisystem.cz/vyse-nahrady)
+- [GSFT, «Pojištěné vklady»](https://www.garancnisystem.cz/pojistene-vklady)
+- [GSFT, «Probíhající výplaty»](https://www.garancnisystem.cz/probihajici-vyplaty)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Декларация или годовой пересчёт у работодателя: что делать работнику в Чехии за 2026 год
@@ -1105,6 +1258,13 @@ URL: https://cryptoczechia.com/ru/stati/deklaraciya-ili-godovoi-pereschet-u-rabo
 Из текста закона и разъяснений Налогового управления следуют такие случаи:
 
 Full article: https://cryptoczechia.com/ru/stati/deklaraciya-ili-godovoi-pereschet-u-rabotodatelya-chehiya-2026/
+
+Sources:
+- [Закон № 586/1992 Sb. о подоходном налоге: § 35ba, § 38g, § 38ch, § 38j, § 38k, § 38l (р...](https://www.zakonyprolidi.cz/cs/1992-586/zneni-20260801)
+- [Закон № 180/2026 Sb.: изменения § 38g, § 31 (переходные положения), § 36 (вступление в...](https://www.zakonyprolidi.cz/cs/2026-180)
+- [Налоговое управление: общая информация для работников и работодателей (страница от 13.3...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/obecne-informace)
+- [Налоговое управление: актуальные вопросы и ответы по налогу с зависимой деятельности (с...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi/2026/aktualni-dotazy-a-odpovedi-k-dani-z)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -1186,6 +1346,24 @@ URL: https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-20
 
 Full article: https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/
 
+Sources:
+- [MPSV: Минимальная зарплата в 2027 году вырастет до 24 900 крон](https://mpsv.gov.cz/minimalni-mzda-v-roce-2027-vzroste-na-24-900-korun)
+- [Finanční správa: информация о внедрении DAC8](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
+- [сообщение MPSV № 171/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-171)
+- [№ 356/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-356)
+- [Finanční správa](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+- [пресс-релиз](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-177)
+- [MPSV](https://mpsv.gov.cz/vlada-schvalila-valorizaci-duchodu-prumerny-duchod-vzroste-na-22-196-korun-k-tomu-duchodci-obdrzi-jednorazove-2-000-korun-navic)
+- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-221)
+- [md.gov.cz](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Poslanecka-snemovna-schvalila-zmrazeni-cen-dalnicn)
+- [ERÚ](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
+- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-180)
+- [№ 396/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-396)
+- [№ 184/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-184)
+- [Finanční správa](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/vlada-schvalila-eet-2-0)
+- [MF ČR](https://mf.gov.cz/cs/dane-a-ucetnictvi/dane/danova-a-celni-legislativa/2026/inflacni-koeficient-pro-dan-z-nemovitych-veci-zust-64563)
+
 ---
 
 ## Банки Чехии и криптовалюта в 2026 году: SEPA-переводы, почему блокируют счета и как пройти AML-проверку
@@ -1223,5 +1401,142 @@ URL: https://cryptoczechia.com/ru/stati/banki-chekhii-i-kriptovalyuta-2026-sepa-
 - [e-Sbírka: Закон Чехии № 253/2008 Sb. (AML)](https://www.e-sbirka.cz/sb/2008/253)
 - [EUR-Lex: Регламент (ЕС) 2023/1114 (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
 - [Чешский национальный банк (ČNB): надзор за финансовым рынком](https://www.cnb.cz/cs/dohled-financni-trh/)
+
+Sources:
+- [e-Sbírka: Закон Чехии № 253/2008 Sb. (AML)](https://www.e-sbirka.cz/sb/2008/253)
+- [EUR-Lex: Регламент (ЕС) 2023/1114 (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
+- [Чешский национальный банк (ČNB): надзор за финансовым рынком](https://www.cnb.cz/cs/dohled-financni-trh/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
+---
+
+## Налоги на крипту для OSVČ и s.r.o. в Чехии (2026–2027): паушал 50 тыс., бухучёт и НДС
+URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptu-osvc-sro-chehiya-2026-2027-uchet/ | Category: dane | Updated: 2026-12-11
+
+Сколько налога вы заплатите с крипты в Чехии, зависит от того, где кончаются частные инвестиции и начинается бизнес. Частное лицо (§ 10 Закона о подоходном налоге № 586/1992 Sb., ZDP) может пользоваться льготами. Они пропадают, если вы принимаете криптовалюту в оплату услуг, систематически торгуете как бизнес или держите крипту на балансе компании.
+
+Ниже правила на 2026–2027 годы для трёх режимов: частного лица (§ 10), индивидуального предпринимателя (OSVČ, § 7 и *paušální daň*) и общества с ограниченной ответственностью (s.r.o.).
+
+> **Главное:** Частное лицо может использовать порог 100 000 крон и трёхлетний тест. Крипта в деловом имуществе теряет обе льготы, причём ещё на 3 года после прекращения деятельности. На паушальном налоге неосвобождённый побочный доход не должен превышать 50 000 крон в год, а s.r.o. платит 21% без льгот.
+
+Key facts: 100 000 Kč - порог выручки в год; 3 года - срок владения; 50 000 Kč - лимит побочного дохода на паушале; 21% - налог s.r.o.
+
+## 👤 Частное лицо (§ 10 ZDP): пороги и прогрессивная шкала
+
+Непредпринимательские доходы физлица облагаются по § 10 ZDP по ставке **15%**, а часть базы выше 36 средних зарплат по ставке **23%** (порог **1 762 812 Kč** за 2026 год и **1 859 868 Kč** за 2027 год).
+
+Освободиться от налога можно двумя основными способами (подробнее в статье [налоги на криптовалюту в Чехии 2026](https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/)):
+- **Порог по выручке (§ 4(1)(zj)):** освобождение при совокупной **валовой выручке** до **100 000 Kč** в год. **Токены электронных денег (EMT)**, такие как USDC или EURC, прямо исключены.
+- **3-летний тест (§ 4(1)(zk), § 4(3)):** освобождение при сроке владения свыше **3 лет** в пределах годового потолка **40 млн Kč**, сохранённого для криптоактивов даже после его отмены для акций с января 2026 года (Закон № 360/2025 Sb.).
+
+## 💼 OSVČ (§ 7 ZDP) и ловушка 50 000 Kč на *paušální daň*
+
+Приём криптовалюты предпринимателем OSVČ за товары или услуги, как и систематическая торговля как бизнес, облагается по **§ 7 ZDP** с оценкой в кронах по курсу ЧНБ на дату поступления. Криптоактивы, входящие или ранее входившие в **деловое имущество (*obchodní majetek*)**, **исключены** из льготы в 100 000 крон и 3-летнего теста, причём ограничение сохраняется **3 года после прекращения деятельности** по § 7.
+
+Многие предприниматели выбирают режим **паушального налога (*paušální daň*)** по § 2a и § 7a ZDP (лимит выручки 2 млн Kč/год):
+- **Ежемесячные платежи 2026:** I группа **9 162 Kč**, II группа **16 745 Kč**, III группа **27 139 Kč**.
+- **Ежемесячные платежи 2027:** I группа повышается до **9 661 Kč**, II и III группы сохраняются. Подать заявление на вход или смену группы на 2027 год нужно до **11 января 2027 года**, первый платёж — до **20 января 2027 года**.
+
+**Ловушка побочного дохода 50 000 Kč:** В режиме *paušální daň* совокупный валовый **неосвобождённый** доход по §§ 7(1)(d), 8, 9 и 10 ZDP не может превышать **50 000 Kč** в год. Доходы от крипты, законно **освобождённые** по § 4(1)(zj) или zk), в этот лимит не идут.
+
+А вот **неосвобождённые** частные операции (продажи EMT вроде USDC/EURC, краткосрочная торговля при превышении порога 100 тыс., стейкинг или лендинг) учитываются в **валовом выражении**, и превышение 50 000 Kč лишает права на паушальный налог за этот год. Проверить свой сценарий можно в [калькуляторе налога на криптовалюту](https://cryptoczechia.com/ru/kalkulyator-naloga-na-kriptovalyutu/).
+
+## 🏢 Чешская s.r.o.: ставка 21% и запасы «особого рода»
+
+Компании s.r.o. платят корпоративный налог **21% DPPO** (§ 21 ZDP) без личных льгот.
+
+По Закону о бухучёте № 563/1991 Sb., Постановлению № 500/2002 Sb. и разъяснениям Минфина ЧР цифровые валюты учитываются не как деньги или инвалюта, а как **запасы «особого рода» (*zásoby „svého druhu“*)**:
+- Принимаются к учёту по **исторической стоимости приобретения** в CZK.
+- **Курсовые разницы** (счета 563/663) и дооценка вверх по рыночной цене **не отражаются**.
+- При падении рыночной цены ниже себестоимости на 31 декабря формируется бухгалтерский **резерв обесценения (*opravná položka*)**, который обычно **не уменьшает налогооблагаемую прибыль** до момента продажи.
+- Списание при реализации ведётся по FIFO или средневзвешенной цене; порядок декларирования для физлиц описан в гиде [как указать криптовалюту в декларации](https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/).
+
+## НДС (DPH): правило дела *Hedqvist*
+
+По решению Суда ЕС *Hedqvist* (C-264/14, 22 октября 2015 г.) и Закону о НДС № 235/2004 Sb. (§ 51(1)(c), § 54(1)(i)) чистый обмен фиатных денег на криптовалюту и обратно **освобождён от НДС без права на вычет**. Если же компания принимает криптовалюту в оплату обычных облагаемых товаров или услуг, НДС начисляется стандартно в CZK на дату возникновения налогового обязательства (DUZP).
+
+| Критерий | Частное лицо (§ 10 ZDP) | Предприниматель OSVČ (§ 7 / *paušální daň*) | Компания s.r.o. (DPPO) |
+|---|---|---|---|
+| **Налоговая ставка** | 15% / 23% прогрессивно | Фиксированный платёж или 15% / 23% | Единая **21% DPPO** |
+| **Льготы** | ≤ 100 тыс. Kč (без EMT); > 3 лет (потолок 40 млн) | **Нет** для бизнес-крипты; **50 тыс. Kč** лимит неосвоб. §§ 8–10 | **Нет** |
+| **Учёт** | Регистр покупок (FIFO / средн.) | Налоговый учёт / контроль лимитов | Бухучёт: **запасы «особого рода»** |
+| **Оценка на конец года** | При реализации | Курс ЧНБ на дату поступления | Историческая цена в CZK; без переоценки |
+| **НДС (DPH)** | Вне объекта НДС | Обмен освобождён (*Hedqvist*); товары в CZK на DUZP | Обмен освобождён; товары/услуги в CZK на DUZP |
+
+Другие финансовые нововведения 2027 года собраны в обзоре [изменения с 1 января 2027 года](https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/).
+
+*Материал носит исключительно информационный характер и не является инвестиционной, налоговой, бухгалтерской или юридической консультацией.*
+
+Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Источники
+
+Full article: https://cryptoczechia.com/ru/stati/nalogi-na-kriptu-osvc-sro-chehiya-2026-2027-uchet/
+
+Sources:
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 2a, § 4, § 7a (znění od 01...](https://www.zakonyprolidi.cz/cs/1992-586)
+- [ČSSZ: OSVČ v paušálním režimu (výše paušálních záloh 2026)](https://www.cssz.gov.cz/osvc-v-pausalnim-rezimu)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
+---
+
+## Чешские банки и переводы с криптобирж (2026–2027): AML-проверки, SEPA и как не получить блокировку
+URL: https://cryptoczechia.com/ru/stati/cheshskie-banki-i-kriptovalyuta-2026-aml-proverki-i-sepa/ | Category: regulace | Updated: 2026-12-11
+
+Для большинства владельцев криптовалют в Чехии главный практический вопрос не в том, [как купить Bitcoin](https://cryptoczechia.com/ru/stati/kak-bezopasno-kupit-bitkoin-v-prage/), а в том, как без проблем **завести или вывести деньги через чешский банк**. После завершения переходного периода регламента **MiCA** (1 июля 2026 года) и усиления банковского комплаенса правила стали жёстче и одновременно прозрачнее: банки больше не боятся самого слова «криптовалюта», но резко реагируют на нелицензированные площадки и неподтверждённое происхождение средств.
+
+> **Главное:** Банки сейчас в первую очередь смотрят, есть ли у биржи лицензия CASP. Чаще всего счёт блокируют из-за P2P-платежей от незнакомых людей и несовпадения имени отправителя. Выводите деньги на счёт на своё имя и держите наготове четыре документа о происхождении средств.
+
+## Что изменилось в чешских банках после MiCA
+
+До середины 2026 года многие комплаенс-отделы относились к любым переводам с криптобирж одинаково подозрительно. Сегодня ключевой фильтр: **статус провайдера (CASP)** в реестре ČNB или общеевропейском реестре ESMA.
+
+- **Переводы от лицензированных CASP** (чешских или с европейским паспортом MiCA) проходят стандартный скрининг значительно спокойнее, особенно если имя владельца счёта на бирже совпадает с владельцем банковского счёта.
+- **P2P-переводы от незнакомых физлиц** остаются причиной №1 мгновенных блокировок счёта по закону о противодействии отмыванию денег (AML, закон № 253/2008 Sb.). Банк видит входящий платёж от случайного человека, часто связанного с чужими жалобами или мошенническими цепочками, и замораживает счёт до выяснения. Другой вид заморозки, из-за санкций, разобран в статье [заморозили счёт в Чехии из-за санкций: решение суда](https://cryptoczechia.com/ru/stati/zamorozili-schet-v-chehii-sankcii-chto-delat/).
+- **Переводы с офшорных бирж без европейской лицензии** всё чаще автоматически отклоняются платёжным шлюзом банка либо отправляются на ручную проверку с запросом полного пакета документов.
+
+## 🚩 5 главных триггеров AML-проверки в чешском банке
+
+| Триггер | Почему банк реагирует | Как снизить риск |
+|---|---|---|
+| **P2P-обмен с чужой карты/счёта** | Невозможно проверить источник средств контрагента; высокий риск «грязных» денег. | Использовать только прямые SEPA/CZK-переводы с лицензированных бирж на своё имя. |
+| **Резкий скачок оборота** | На «зарплатный» счёт внезапно приходит сумма, в 5–10 раз выше обычного дохода. | Заранее уведомить персонального банкира при крупном выводе и иметь подтверждение источника. |
+| **Дробление суммы (structuring)** | Несколько переводов по 9 000 € подряд выглядят как попытка обойти порог мониторинга. | Делать один прозрачный перевод с понятной историей, а не «разбивать» его на 10 мелких. |
+| **Несовпадение имени отправителя** | Перевод пришёл с аккаунта родственника, друга или корпоративного счёта. | Отправлять и принимать фиат строго между счетами, оформленными на одного человека. |
+| **Офшорный провайдер без MiCA** | Высокий риск санкционного и регуляторного несоответствия. | Проверять площадку до перевода в нашем [реестре лицензированных криптосервисов](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/). |
+
+## 📁 Какие документы подготовить до вывода крупной суммы
+
+Если комплаенс чешского банка направит запрос *prokázání původu finančních prostředků* (подтверждение происхождения средств), у вас обычно есть от 5 до 14 дней. Соберите папку заранее:
+
+1. **Исходный фиатный вход:** банковская выписка, показывающая, откуда вы изначально вводили деньги на покупку криптовалюты (зарплата, доход OSVČ, продажа недвижимости, дивиденды).
+2. **Полная история сделок с биржи (CSV/PDF):** выгрузка депозитов, покупок, продаж и выводов.
+3. **Подтверждение владения аккаунтом:** скриншот или справка из личного кабинета лицензированной биржи с вашим именем и верификацией KYC.
+4. **Налоговая позиция:** если актив держался дольше 3 лет (временной тест в ЧР до 40 млн крон) или сумма продаж за год не превышает 100 000 крон, приложите расчёт. Проверить свой случай можно в [калькуляторе налога на криптовалюту](https://cryptoczechia.com/ru/kalkulyator-naloga-na-kriptovalyutu/), а куда вписать облагаемый доход, объясняет гид [криптовалюта в налоговой декларации Чехии](https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/).
+
+## Практический алгоритм безопасного вывода в кроны (CZK) или евро (EUR)
+
+1. Проверьте, что биржа или обменник имеет действующую лицензию CASP (ČNB / ESMA); список обновляется в [реестре MiCA](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/). Пошагово: [как проверить лицензию криптосервиса](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/).
+2. Сравните итоговую комиссию и спред перед продажей в нашем [сравнении чешских криптообменников и бирж](https://cryptoczechia.com/ru/stati/komissii-kriptobirzh/).
+3. Выводите средства прямым **SEPA-переводом в EUR** или внутренним **CZK-переводом** строго на свой личный счёт.
+4. Сохраните квитанцию о выводе в PDF и историю сделок в CSV. В конце года сверьтесь со [списком в седьмой главе справочника](https://cryptoczechia.com/ru/stati/polnyj-spravochnik-po-kriptovalyute-bankam-i-nalogam-v-chehii-2026-2027/#cast-7) и проверьте, все ли месяцы попали в выгрузку.
+
+Недавно переехали в Чехию? Наш гид [чешский банк для иностранца](https://cryptoczechia.com/ru/stati/cheshskij-bank-dlya-inostranca-sepa-swift-aml-gid-2026/) объясняет SEPA, SWIFT и AML-проверки при переводах за границу.
+
+*Материал носит информационный характер и не является юридической, банковской или инвестиционной консультацией.*
+
+**По теме:** [какой банк выбрать в Чехии: сравнение 10 банков по комиссиям](https://cryptoczechia.com/ru/stati/kakoj-bank-vybrat-v-chehii-2027-scheta-komissii-karty-perevody/).
+
+Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Источники
+
+Full article: https://cryptoczechia.com/ru/stati/cheshskie-banki-i-kriptovalyuta-2026-aml-proverki-i-sepa/
+
+Sources:
+- [Zákony pro lidi: Zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů...](https://www.zakonyprolidi.cz/cs/2008-253)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---

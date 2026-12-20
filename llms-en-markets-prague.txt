@@ -62,6 +62,14 @@ This is not investment advice and not a forecast.
 - [SEC EDGAR: Trump Media & Technology Group, Form 8-K (2 December 2026)](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
 - Photo: official presidential portrait, Daniel Torok / Executive Office of the President of the United States, public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg)
 
+Sources:
+- [SEC EDGAR: Trump Media & Technology Group, Form 8-K (2 December 2026)](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
+- [Reuters (via 104.9 The Wolf): Trump Media transfers $25 million to cover a margin call,...](https://www.1049thewolf.com/2026/12/04/trump-media-transfers-25-million-to-cover-blockchain-com-margin-call-source-says/)
+- [CoinDesk: loan terms and the lender's rights over the collateral (3 December 2026)](https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan)
+- [CNBC: bitcoin sell-off tests Trump Media's new loan (4 December 2026)](https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html)
+- [Crypto Briefing: liquidation risk (4 December 2026)](https://cryptobriefing.com/trump-media-bitcoin-liquidation-risk/)
+- [FinancialMarkets.com: the range where the lender can sell collateral (4 December 2026)](https://www.financialmarkets.com/article/bitcoins-slide-reached-the-range-where-analysts-estimate-trump-medias-lender-can)
+
 ---
 
 ## What Is Bitcoin? A Plain-English Guide for Beginners
@@ -148,6 +156,24 @@ The internet has many versions of "why", so we stay with what can be read in the
 
 Full article: https://cryptoczechia.com/articles/what-is-bitcoin/
 
+Sources:
+- [ECB: What is bitcoin?](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-bitcoin.en.html)
+- [ČNB: MiCA, three months after the end of the transitional period (19 Oct 2026, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [Zákony pro lidi: Act No. 586/1992 Coll., on Income Taxes (Section 4, in Czech)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [policie.gov.cz](https://policie.gov.cz/kyberkriminalita/pomoc-v-nouzi-4)
+- [cnb.cz](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/12-veci-ktere-byste-meli-vedet-o-kryptoaktivech/)
+- [Financial Administration](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+- [Bitcoin: A Peer-to-Peer Electronic Cash System (white paper, Satoshi Nakamoto, 2008)](https://bitcoin.org/bitcoin.pdf)
+- [Wikipedia: Bitcoin](https://en.wikipedia.org/wiki/Bitcoin)
+- [Wikipedia: Satoshi Nakamoto](https://en.wikipedia.org/wiki/Satoshi_Nakamoto)
+- [Nakamoto's P2P Foundation post, 11 Feb 2009](https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/)
+- [Bitcoin.org: Halving](https://bitcoin.org/en/halving)
+- [Bitcoin.org: How does Bitcoin work?](https://bitcoin.org/en/how-it-works)
+- [Bitcoin.org: Some things you need to know](https://bitcoin.org/en/you-need-to-know)
+- [Bitcoin.org: Securing your wallet](https://bitcoin.org/en/secure-your-wallet)
+- [Wikipedia: Dogecoin](https://en.wikipedia.org/wiki/Dogecoin)
+- [Bitcoin Wiki: Difficulty](https://en.bitcoin.it/wiki/Difficulty)
+
 ---
 
 ## 50 BTC from 2009 on the move: the "Satoshi" label is being called fake. What the blockchain shows
@@ -209,6 +235,21 @@ This case differs: block 30,178 is on the pattern list. That still does not make
 
 Full article: https://cryptoczechia.com/articles/50-btc-from-2009-on-the-move-is-it-satoshi-blockchain/
 
+Sources:
+- [PANews](https://panews.io/articles/01a245d4-98c4-73f3-8b9c-17fe72bea569)
+- [TechFlow](https://www.techflowpost.com/en-US/newsletter/148460/arkham-system-hacked-fake-satoshi-labels)
+- [ChainCatcher](https://www.chaincatcher.com/en/article/2310576)
+- [Crypto Briefing](https://cryptobriefing.com/arkham-hack-adds-fake-labels-no-bitcoin-moved-from-satoshi-wallets/)
+- [mempool.space](https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140)
+- [blockstream.info](https://blockstream.info/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140)
+- [Bitcoin Sistemi](https://en.bitcoinsistemi.com/breaking-satoshi-nakamoto-is-allegedly-moving-his-bitcoins/)
+- [noticed in 2013](https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/)
+- [Cointelegraph](https://cointelegraph.com/magazine/big-questions-does-satoshi-actually-own-1-million-bitcoin)
+- [bensig/patoshi-addresses on GitHub](https://github.com/bensig/patoshi-addresses)
+- [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
+- [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
+- [CoinDesk](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
 ---
 
 ## Special issue 4: who holds your bitcoin after MiCA, and what 165,000 Prague flats really mean
@@ -269,6 +310,24 @@ If a firm is not regulated in the EU at all, there may be no protection under Eu
 | What to do | Ask who legally holds the assets and how they are segregated | Update your devices, use unique passwords, do not log in to accounts over open Wi-Fi (ESAs) |
 
 Full article: https://cryptoczechia.com/articles/issue-3-crypto-custody-165000-flats-2026/
+
+Sources:
+- [warned](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [announced](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [added](https://www.cnb.cz/en/cnb-news/press-releases/MiCA-Three-months-after-the-transitional-period-for-crypto-asset-service-providers-ends-new-applications-are-up-but-the-risks-of-investing-in-crypto-assets-remain/)
+- [Regulation 2023/1114](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114)
+- [Act No. 31/2025 Coll.](https://www.zakonyprolidi.cz/cs/2025-31)
+- [ESMA's warning](https://www.esma.europa.eu/sites/default/files/2024-12/ESMA35-1872330276-1971_Warning_on_crypto-assets.pdf)
+- [joint warning of the ESAs](https://www.esma.europa.eu/sites/default/files/2025-10/Joint_ESAs_revised_warning_on_crypto-assets.pdf)
+- [Act No. 32/2025 Coll.](https://www.zakonyprolidi.cz/cs/2025-32)
+- [Act No. 586/1992 Coll.](https://www.zakonyprolidi.cz/cs/1992-586)
+- [JERRS](https://jerrs.cnb.cz/apljerrsdad/JERRS.WEB07.INTRO_PAGE?p_lang=cz)
+- [ESMA page on MiCA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- ["Upozornění ČNB na aktivity"](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/)
+- [ARES](https://ares.gov.cz/)
+- [ČNB list](https://www.cnb.cz/cs/platebni-styk/ucty-kody-bank/)
+- [Act No. 254/2004 Coll.](https://www.zakonyprolidi.cz/cs/2004-254)
+- [No. 253/2008 Coll.](https://www.zakonyprolidi.cz/cs/2008-253)
 
 ---
 
@@ -333,6 +392,24 @@ The main reason is petrol and diesel. Fuel prices fell 8.5% over the month, alth
 
 Full article: https://cryptoczechia.com/articles/week-in-czechia-12-december-2026-bitcoin-inflation-mortgages/
 
+Sources:
+- [rate sheet no. 238](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=11.12.2026)
+- [ČSÚ, 10 Dec 2026](https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026)
+- [ČNB](https://www.cnb.cz/cs/)
+- [ČNB](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1793865600000/?tab=statement)
+- [ČNB](https://www.cnb.cz/cs/cnb-news/kalendar/Jednani-bankovni-rady-menovepoliticke-jednani-00015)
+- [ECB](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html)
+- [Ministry of Finance, 2 Dec 2026](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085)
+- [Cointelegraph, 7 Dec 2026](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week)
+- [CoinDesk, 7 Dec 2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)
+- [StockAnalysis, citing Farside, 7 Dec 2026](https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/)
+- [Federal Reserve, 9 Dec 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+- [Měšec.cz, 9 Dec 2026](https://www.mesec.cz/aktuality/hypoteky-poprve-po-osmi-mesicich-zlevnily-banky-mohou-pristi-rok-prekvapit/)
+- [ČBA Hypomonitor](https://www.cbamonitor.cz/aktuality/cba-hypomonitor-pokracujici-podzimni-sila-pri-mirne-vyssi-sazbe-524)
+- [Deloitte, 23 Nov 2026](https://www.deloitte.com/cz-sk/cs/about/press-room/najmy-opet-zdrazuji-nejvice-v-usti-nad-labem-a-brne.html)
+- [ČTK / České noviny, 10 Dec 2026](https://www.ceskenoviny.cz/zpravy/2913823)
+- [Seznam Zprávy, 1 Dec 2026](https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-novela-stavebni-zakon-2026-co-se-zmeni-321814)
+
 ---
 
 ## Partners Banka Becomes First Traditional Czech Bank With a ČNB MiCA Entry: Bank Rails vs. Bitcoin ETPs vs. Exchanges (2026)
@@ -388,6 +465,11 @@ Exchanges listed in our [MiCA licensed providers register](https://cryptoczechia
 - [Partners Banka: Partners Banka jako první banka v Česku umožní nákup bitcoinu, 05.08.2026](https://www.partnersbanka.cz/partners-banka-jako-prvni-banka-v-cesku-umozni-nakup-bitcoinu)
 - [Partners Banka: Bitcoin v bankovní apce (podmínky služby)](https://www.partnersbanka.cz/bitcoin)
 - [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+
+Sources:
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Partners Banka: Partners Banka jako první banka v Česku umožní nákup bitcoinu, 05.08.2026](https://www.partnersbanka.cz/partners-banka-jako-prvni-banka-v-cesku-umozni-nakup-bitcoinu)
+- [Partners Banka: Bitcoin v bankovní apce (podmínky služby)](https://www.partnersbanka.cz/bitcoin)
 
 ---
 
@@ -462,6 +544,11 @@ This walkthrough is for information only and is not investment, legal or tax adv
 - [Financial Administration of the Czech Republic: crypto taxation and records](https://financnisprava.gov.cz/)
 - [EUR-Lex: Council Directive (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/)
 
+Sources:
+- [Czech National Bank (ČNB): MiCA supervision and registers](https://www.cnb.cz/)
+- [Financial Administration of the Czech Republic: crypto taxation and records](https://financnisprava.gov.cz/)
+- [EUR-Lex: Council Directive (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/)
+
 ---
 
 ## First Steps in Crypto in Czechia (2026): 10 Beginner Mistakes That Cost Real Money
@@ -526,6 +613,11 @@ MiCA imposed strict reserve, issuer authorization, and e-money token (EMT) requi
 Beginners opening leveraged perpetuals or paying for private Telegram "trading signals" almost always subsidize someone else's risk. One routine crypto volatility swing liquidates leveraged positions before manual stops execute; November 2026 showed how fast it happens, see [leverage and liquidations: lessons of November](https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/).
 
 Full article: https://cryptoczechia.com/articles/first-steps-crypto-czechia-10-beginner-mistakes-2026/
+
+Sources:
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
 
 ---
 
@@ -607,6 +699,11 @@ Taxable gains outside these exemptions are taxed at **15%** (or **23%** above th
 
 Full article: https://cryptoczechia.com/articles/complete-practical-handbook-crypto-banks-taxes-czechia-2026-2027/
 
+Sources:
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+
 ---
 
 ## Where to sell bitcoin for Czech crowns — 12 ATMs in 9 cities
@@ -669,6 +766,23 @@ We checked the two listings in sequence around 5 pm Prague time on 19 December 2
 
 Full article: https://cryptoczechia.com/articles/how-to-buy-and-sell-crypto-safely-in-czechia-2026-mica-guide/
 
+Sources:
+- [ČNB — MiCA](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Galerie Myšák](https://bitcoinmat.org/en/bitcoinmat/praha-mysak-gallery-prizemi-pri-vstupu)
+- [NC Eden](https://bitcoinmat.org/en/bitcoinmat/praha-nc-eden-prizemi-pri-vstupu-od-stadionu-oproti-dr.max-vedle-euronet-atm)
+- [OC Letmo](https://bitcoinmat.org/en/bitcoinmat/brno-oc-letmo-prizemi-pri-vytazich-naproti-dolores)
+- [Hlavní nádraží](https://bitcoinmat.org/en/bitcoinmat/brno-hlavni-nadrazi-nadrazni-418-1-vpravo-od-hlavneho-vstupu)
+- [OC Futurum](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-futurum-bankomatova-zona)
+- [Shopland (Třebovice)](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-galeria-tesco-pri-vstupu-z-bocniho-vchodu-oproti-h&m)
+- [Galerie Slovany](https://bitcoinmat.org/en/bitcoinmat/plzen-galerie-slovany)
+- [NG Plaza](https://bitcoinmat.org/en/bitcoinmat/liberec-ng-plaza-prizemi-v-bankomatove-zone-naproti-becool)
+- [Galerie Moritz](https://bitcoinmat.org/en/bitcoinmat/olomouc-oc-galerie-moritz)
+- [OC Géčko – Sinsay](https://bitcoinmat.org/en/bitcoinmat/ceske-budejovice-prizemi-budova-sinsay-oproti-oc-gecko-oproti-kik)
+- [Aupark](https://bitcoinmat.org/en/bitcoinmat/hradec-kralove-aupark-3.-patro-pri-vstupu-do-oc-vedle-wc)
+- [OC Palác](https://bitcoinmat.org/en/bitcoinmat/pardubice-palac-atrium-1.-patro-vedle-fotolab-a-o2)
+- [Bit.plus map](https://bit.plus/cz/bitcoinmaty/)
+- [Bitcoinmat directory](https://bitcoinmat.org/en/bitcoinmat)
+
 ---
 
 ## Cyberattacks Hit Czech Interior Ministry and Tax Office: What the eDoklady Outage Teaches Crypto Holders
@@ -726,6 +840,10 @@ The attack on Finanční správa comes just weeks before the 2026 tax filing win
 ## Sources
 
 Full article: https://cryptoczechia.com/articles/czech-interior-ministry-tax-office-cyberattack-crypto-security-lessons/
+
+Sources:
+- [ISVS.cz: Kyberútok na Ministerstvo vnitra: v pátek nelze vyřídit doklady ani úkony evid...](https://www.isvs.cz/kyberutok-na-ministerstvo-vnitra-v-patek-nelze-vyridit-doklady-ani-ukony-evidence-obyvatel/)
+- [Novinky.cz: Přehledně: Co víme o kyberútoku, který vrátil Česko do „doby kamenné“, 15.1...](https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-prehledne-co-vime-o-kyberutoku-ktery-vratil-cesko-do-doby-kamenne-40613890)
 
 ---
 
@@ -795,6 +913,11 @@ An ETP trades only during exchange hours on weekdays (on Xetra, 9:00–17:30). I
 
 Full article: https://cryptoczechia.com/articles/bitcoin-self-custody-vs-spot-etf-etp-5-year-cost-tax-czechia-2026/
 
+Sources:
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Garanční systém finančního trhu: Výše náhrady (pojištění vkladů do 100 000 EUR)](https://www.garancnisystem.cz/vyse-nahrady)
+- [Garanční fond obchodníků s cennými papíry: náhrada klientům do 20 000 EUR](https://www.gfo.cz/)
+
 ---
 
 ## Czech Bank Account for Foreigners & Cross-Border Transfers (2026–2027): Fees, SEPA/SWIFT, AML & Account Freezes
@@ -848,6 +971,11 @@ The critical variable is the **FX spread**. Most traditional Czech banks (Česk�
 
 Full article: https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/
 
+Sources:
+- [Zákony pro lidi: Zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů...](https://www.zakonyprolidi.cz/cs/2008-253)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 2 odst. 4 (znění od 01.08....](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Zákony pro lidi: Zákon č. 326/1999 Sb., o pobytu cizinců na území České republiky (zněn...](https://www.zakonyprolidi.cz/cs/1999-326)
+
 ---
 
 ## 4 Czech money numbers changing in 2027: 24,900 CZK wage, 4,750 CZK Lítačka, 40M crypto cap & 50 CZK/day landlord penalty
@@ -881,6 +1009,12 @@ Under Czech Act No. 67/2013 Coll., landlords must deliver the annual utility set
 - [Prague Integrated Transport (PID): Lítačka Tariff Information](https://pid.cz/)
 - [Czech Financial Administration (Finanční správa)](https://www.financnisprava.cz/)
 - [Act No. 67/2013 Coll. on Residential Services](https://www.zakonyprolidi.cz/cs/2013-67)
+
+Sources:
+- [Act No. 67/2013 Coll. on Residential Services](https://www.zakonyprolidi.cz/cs/2013-67)
+- [Ministry of Labour and Social Affairs (MPSV): Minimum Wage 2027](https://www.mpsv.cz/)
+- [Prague Integrated Transport (PID): Lítačka Tariff Information](https://pid.cz/)
+- [Czech Financial Administration (Finanční správa)](https://www.financnisprava.cz/)
 
 ---
 
@@ -969,6 +1103,12 @@ The landlord cannot pick a more favourable Czech Statistical Office figure than 
 
 Full article: https://cryptoczechia.com/articles/rent-increase-czech-republic-2026-how-much-can-a-landlord-raise/
 
+Sources:
+- [Civil Code, Section 2249 — rent increase (in Czech)](https://www.kurzy.cz/zakony/89-2012-obcansky-zakonik/paragraf-2249/)
+- [Civil Code, Section 2248 — agreed yearly increases (in Czech)](https://www.kurzy.cz/zakony/89-2012-obcansky-zakonik/paragraf-2248/)
+- [Realita kroku: Zvýšení nájemného v roce 2026 — limit 20 %, inflace, nesouhlas nájemce](https://www.realitakroku.cz/aktuality/zvyseni-najemneho-pravidla-limit-20-procent-inflace)
+- [České noviny (ČTK): Index: Nájmy ve 3. čtvrtletí zdražily](https://www.ceskenoviny.cz/zpravy/index-najmy-ve-3-ctvrtleti-zdrazily/2905878)
+
 ---
 
 ## Cost of living in Prague 2027 (Live Calculator): real rents, 24,900 CZK minimum wage, Lítačka hike & savings hacks
@@ -1015,6 +1155,12 @@ Tick the five switches inside the interactive calculator above to see the immedi
 - [Ministry of Labour and Social Affairs (MPSV): Minimum Wage 2027](https://www.mpsv.cz/)
 - [Prague Integrated Transport (PID): Lítačka Fares](https://pid.cz/)
 - [Czech National Bank (ČNB): Consumer Protection](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+
+Sources:
+- [Czech Statistical Office (ČSÚ): Average Wages Q3 2026](https://csu.gov.cz/)
+- [Czech National Bank (ČNB): Consumer Protection](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+- [Ministry of Labour and Social Affairs (MPSV): Minimum Wage 2027](https://www.mpsv.cz/)
+- [Prague Integrated Transport (PID): Lítačka Fares](https://pid.cz/)
 
 ---
 
@@ -1071,6 +1217,13 @@ Thinner order books mean the exact same market order produces significantly larg
 
 Full article: https://cryptoczechia.com/articles/bitcoin-tokyo-london-new-york-sessions-liquidity-2026/
 
+Sources:
+- [Bank for International Settlements (BIS): Crypto Market Microstructure & Fragmentation](https://www.bis.org/)
+- [U.S. Securities and Exchange Commission (SEC): Spot Bitcoin ETP Filings & Reference Rat...](https://www.sec.gov/)
+- [European Central Bank (ECB): Market Structure & Digital Asset Liquidity Analysis](https://www.ecb.europa.eu/)
+- [Kaiko Research: Bitcoin Market Microstructure & Intraday Liquidity Reports](https://research.kaiko.com/)
+- [CME Group](https://investor.cmegroup.com/news-releases/news-release-details/cme-group-launch-247-cryptocurrency-futures-and-options-trading)
+
 ---
 
 ## Czech apartment utilities settlement (vyúčtování) in 2026: April 30 deadline, refunds within 4 months and the CZK 50/day penalty
@@ -1125,6 +1278,12 @@ Never simply refuse to pay without filing a written objection, and never wait pa
 ## Can a landlord avoid vyúčtování by charging a flat-rate fee?
 
 Full article: https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/
+
+Sources:
+- [e-Sbírka: Act No. 67/2013 Coll. on Services Connected with the Use of Flats (§ 7, § 8,...](https://www.e-sbirka.cz/sb/2013/67)
+- [e-Sbírka: Act No. 89/2012 Coll., Civil Code (§ 2247, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
+- [Ministry of Regional Development of the Czech Republic (MMR): Housing & Utility Settlem...](https://mmr.gov.cz/cs/ministerstvo/bytova-politika)
+- [Czech Trade Inspection Authority (ČOI): Consumer Dispute Resolution](https://www.coi.cz/)
 
 ---
 
@@ -1182,6 +1341,12 @@ Time is critical for fiat payments: call your bank's **24/7 emergency line** imm
 
 Full article: https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/
 
+Sources:
+- [National Cyber and Information Security Agency (NÚKIB): Public Advisories](https://nukib.gov.cz/)
+- [Czech National Bank (ČNB): Consumer Protection & Unlicensed Entity Warnings](https://www.cnb.cz/en/supervision-financial-market/consumer-protection/)
+- [Policie ČR: Cybercrime Prevention & Fake Banker Warnings](https://www.policie.cz/clanek/kyberkriminalita.aspx)
+- [Czech Banking Association (ČBA): Cyber Test & Safe Banking Rules](https://cbaonline.cz/)
+
 ---
 
 ## Verified crypto market data in 2026: how to separate real trading turnover from wash trading and misleading performance claims
@@ -1234,6 +1399,12 @@ In fast-moving markets, a quote delayed by even 60 seconds, or a cached dashboar
 - [NBER Working Paper 30783: Crypto Wash Trading (Cong, Li, Tang, Yang)](https://www.nber.org/papers/w30783)
 - [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
 - [European Securities and Markets Authority (ESMA): MiCA Market Integrity & Transparency Guidelines](https://www.esma.europa.eu/)
+- [Kaiko Research: Market Data & Exchange Liquidity Methodology](https://research.kaiko.com/)
+
+Sources:
+- [NBER Working Paper 30783: Crypto Wash Trading (Cong, Li, Tang, Yang)](https://www.nber.org/papers/w30783)
+- [European Securities and Markets Authority (ESMA): MiCA Market Integrity & Transparency...](https://www.esma.europa.eu/)
+- [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
 - [Kaiko Research: Market Data & Exchange Liquidity Methodology](https://research.kaiko.com/)
 
 ---
@@ -1316,6 +1487,24 @@ For one outer zone, the electronic student coupon (50 % of the full price) costs
 
 Full article: https://cryptoczechia.com/articles/prague-student-money-saving-guide-2026/
 
+Sources:
+- [Income Tax Act](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Labour Code](https://www.zakonyprolidi.cz/cs/2006-262)
+- [MPSV 396/2025](https://www.zakonyprolidi.cz/cs/2025-396)
+- [MPSV 184/2026](https://www.zakonyprolidi.cz/cs/2026-184)
+- [Tax Q&A](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi/2026/aktualni-dotazy-a-odpovedi-k-dani-z)
+- [MPSV students](https://mpsv.gov.cz/mam-praci-studenti-staziste-pravo)
+- [Act 180/2026](https://www.zakonyprolidi.cz/cs/2026-180)
+- [PID students](https://pid.cz/tarif-web/stud.php?cat=STU&lt=0&range=P-7&noprg=&nolt=&lang=)
+- [DPP news](https://www.dpp.cz/spolecnost/aktuality/detail/66_3223-souhrn-tarifnich-a-prepravnich-novinek-pid-od-1-ledna-2026)
+- [Leo Express](https://www.leoexpress.com/cs/nase-sluzby/jizdenky-a-tarify/slevy-pro-studenty)
+- [ISIC card](https://www.isic.cz/en/cards/isic-card)
+- [ISIC renewal](https://www.isic.cz/en/article/how-to-extend-the-validity-of-your-card-and-not-lose-the-benefits)
+- [ISIC transport](https://www.isic.cz/en/discounts-in-transportation)
+- [ISIC partners](https://www.isic.cz/en/discounts/discounts-in-the-czech-republic)
+- [UK other universities](https://kam.cuni.cz/KAM-352.html)
+- [ČVUT canteens](https://suz.cvut.cz/en/canteens-catering/faq)
+
 ---
 
 ## Ending a lease in Czechia (výpověď z nájmu): notice periods, rules and a template for 2026
@@ -1392,6 +1581,17 @@ For defects the tenant is not responsible for, [§ 2266](https://www.zakonyproli
 
 Full article: https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-template/
 
+Sources:
+- [§ 2231 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89#p2231)
+- [§ 2286(1)](https://www.zakonyprolidi.cz/cs/2012-89#p2286)
+- [§ 570(1)](https://www.zakonyprolidi.cz/cs/2012-89#p570)
+- [§ 561(1)](https://www.zakonyprolidi.cz/cs/2012-89#p561)
+- [§ 562(1)](https://www.zakonyprolidi.cz/cs/2012-89#p562)
+- [§ 2232](https://www.zakonyprolidi.cz/cs/2012-89#p2232)
+- [§ 2266](https://www.zakonyprolidi.cz/cs/2012-89#p2266)
+- [§ 2288](https://www.zakonyprolidi.cz/cs/2012-89#p2288)
+- [§ 2254](https://www.zakonyprolidi.cz/cs/2012-89#p2254)
+
 ---
 
 ## Scam SMS in Czechia: how to spot them and what to do if you clicked
@@ -1462,6 +1662,13 @@ Police advice: do not rush, verify the sender by calling the original number or 
 
 Full article: https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/
 
+Sources:
+- [Policie ČR – smishing](https://archiv.policie.gov.cz/clanek/prevence-rady-a-doporuceni-smishing.aspx)
+- [Policie ČR – fake SMS posing as ČSSZ](https://archiv.policie.gov.cz/clanek/pozor-na-podvodne-sms-58163.aspx)
+- [Policie ČR – a "child" asking for money](https://archiv.policie.gov.cz/clanek/jak-se-zachovat-kdyz-vam-pise-dite-o-penize.aspx)
+- [ČTÚ – anti-spoofing measures and number 7726](https://ctu.gov.cz/opatreni-uradu-proti-spoofingu-funguji-blokovany-jsou-miliony-hovoru-mesicne-pocet-podvodu-klesa)
+- [Exekutorská komora ČR](https://ekcr.cz/aktuality/2024/05/24/podvodne-sms-upozorneni)
+
 ---
 
 ## How to check a landlord and apartment ownership for free in the Czech Land Registry (ČÚZK) in 2 minutes
@@ -1491,6 +1698,10 @@ Under Section 2254 of the Czech Civil Code, a residential security deposit (*kau
 
 - [ČÚZK: Official Czech Land Registry Public Lookup](https://nahlizenidokn.cuzk.cz/)
 - [e-Sbírka: Czech Civil Code Act No. 89/2012 Coll. (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
+
+Sources:
+- [e-Sbírka: Czech Civil Code Act No. 89/2012 Coll. (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
+- [ČÚZK Land Registry Lookup (nahlizenidokn.cuzk.cz)](https://nahlizenidokn.cuzk.cz/)
 
 ---
 
@@ -1528,6 +1739,12 @@ More practical guides to life in the city are in our [Prague section](https://cr
 - [DPP (Prague Public Transit Company): Ticket Inspection and Fines](https://www.dpp.cz/en/fares/ticket-inspection)
 - [Prague Integrated Transport (PID): Tariff and Conditions](https://pid.cz/en/tariff/)
 - [PID Lítačka: Official Portal and Mobile App](https://www.pidlitacka.cz/)
+
+Sources:
+- [DPP (Prague Public Transit Company): Ticket Inspection and Fines](https://www.dpp.cz/en/fares/ticket-inspection)
+- [Prague Integrated Transport (PID): Tariff and Conditions](https://pid.cz/en/tariff/)
+- [PID Lítačka: Official Portal and Mobile App](https://www.pidlitacka.cz/)
+- [PID: Fines](https://pid.cz/jizdne-a-tarif/pokuty/)
 
 ---
 
@@ -1610,6 +1827,13 @@ For a general overview of scenarios in Czechia and warning signs, see our articl
 
 Full article: https://cryptoczechia.com/articles/fake-crypto-exchange-support-scam-6-million/
 
+Sources:
+- [ČNB: Fraudsters try new tricks, protect your money! (10 September 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
+- [Police of the Czech Republic: Fraudsters keep inventing new ways to get your money](https://archiv.policie.gov.cz/clanek/podvodnici-vymysli-stale-nove-zpusoby-jak-si-prijit-k-penezum.aspx)
+- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud...](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
+- [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
+- [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
+
 ---
 
 ## Ethereum Foundation warns BN254 curve is insecure: what it means for SNARK protocols and regular ETH holders
@@ -1641,6 +1865,10 @@ For general wallet hygiene and spotting phishing sites, see our [hardware wallet
 - [Ethereum Foundation Blog: A security warning about the BN254 curve (6 December 2026, Justin Drake & Antonio Sanso)](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
 - [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Withdraw, 06.12.2026](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
 
+Sources:
+- [Ethereum Foundation Blog: A security warning about the BN254 curve (6 December 2026, Ju...](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
+- [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Wi...](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
+
 ---
 
 ## Bitcoin rebounds above $47,000 (+13.9% in 24 hours): how long can this bounce last?
@@ -1670,6 +1898,11 @@ Track live rates in Czech crowns and euros on our [Bitcoin price page](https://c
 
 - [CoinGecko: live Bitcoin price and market data](https://www.coingecko.com/en/coins/bitcoin)
 - [Kyodo News: Bank of Japan policy rate reporting](https://english.kyodonews.net/)
+
+Sources:
+- [CoinGecko: live Bitcoin price and market data](https://www.coingecko.com/en/coins/bitcoin)
+- [Kyodo News: Bank of Japan policy rate reporting](https://english.kyodonews.net/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -1728,6 +1961,13 @@ Keep in mind that e-money tokens are excluded from these exemptions, and deducti
 
 ## Sources
 
+- [e-Sbírka: Act No. 277/2013 Coll. on Bureau-de-Change Activity](https://www.e-sbirka.cz/sb/2013/277)
+- [e-Sbírka: Act No. 89/2012 Coll., Civil Code (§ 1829, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
+- [Czech National Bank: Consumer Protection & Currency Exchange](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+- [Czech Trade Inspection Authority (ČOI): Risky E-Shops](https://www.coi.cz/pro-spotrebitele/rizikove-e-shopy/)
+- [Czech Financial Administration](https://www.financnisprava.cz/)
+
+Sources:
 - [e-Sbírka: Act No. 277/2013 Coll. on Bureau-de-Change Activity](https://www.e-sbirka.cz/sb/2013/277)
 - [e-Sbírka: Act No. 89/2012 Coll., Civil Code (§ 1829, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
 - [Czech National Bank: Consumer Protection & Currency Exchange](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
@@ -1795,6 +2035,11 @@ This is not investment advice or a forecast: we retell published trades.
 
 Full article: https://cryptoczechia.com/articles/ark-buys-crypto-stocks-bitcoin-etf-slump-3-december/
 
+Sources:
+- [Decrypt: Cathie Wood's ARK buys $37 million of crypto stocks and a bitcoin ETF (4 Decem...](https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf)
+- [CoinDesk: ARK buys the market slump with biggest Coinbase and Circle purchases in month...](https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months)
+- [The Block: ARK sells $21.7 million in Cloudflare shares, buys $13 million each in Coinb...](https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140)
+
 ---
 
 ## Post-quantum cryptography explained: what is happening to the locks of the internet (Part 2)
@@ -1860,6 +2105,21 @@ For an ordinary person the bottom line is this: no lock has been publicly broken
 
 Full article: https://cryptoczechia.com/articles/post-quantum-cryptography-explained-part-2/
 
+Sources:
+- [NÚKIB: Minimální požadavky na kryptografické algoritmy v4.1 (March 2026)](https://portal.nukib.gov.cz/storage/uploads/2026/03/04/doporuceni-kryptograficka-bezpecnost-v4-1_uid_69a8216e3deb1.pdf)
+- [NÚKIB: Harvest now, decrypt later (April 2025)](https://nukib.gov.cz/download/publikace/analyzy/HNDL-FINAL.pdf)
+- [Bl4ckSheepzStudio, Instagram @bl4cksheepzstudio: the video this explainer is based on](https://www.instagram.com/bl4cksheepzstudio/)
+- [Breaking Defense: NSA urges immediate shift to post-quantum encryption for national sec...](https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/)
+- [CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilitie...](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
+- [Anthropic: Joint statement on post-quantum cryptography (2 December 2026)](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
+- [Federal News Network: NSA's cryptography warning, a strategic call to arms (December 2026)](https://federalnewsnetwork.com/cybersecurity/2026/12/nsas-cryptography-warning-a-strategic-call-to-arms/)
+- [NIST: Statement on the implications of recent research for cryptographic security (3 De...](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)
+- [NIST: Post-quantum cryptography FIPS approved (13 August 2024)](https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved)
+- [The Block: Anthropic releases lattice cryptography research, says findings pose no prac...](https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218)
+- [Cloudflare: Project Quantum Leap (3 December 2026)](https://blog.cloudflare.com/project-quantum-leap/)
+- [Signal: Triple Ratchet (SPQR) (2 October 2025)](https://signal.org/blog/spqr/)
+- [Cointribune: Quantum risk, 8 to 35% of bitcoin exposed (2026)](https://www.cointribune.com/en/quantum-risk-8-to-35-of-bitcoin-exposed/)
+
 ---
 
 ## Quantum computer and bitcoin: where the "encryption is broken" noise came from (Part 1)
@@ -1910,6 +2170,22 @@ Two threats need to be kept apart. One is a large quantum computer running Shor'
 Bitcoin signatures rest on elliptic curves, exactly what Shor's algorithm threatens in theory. The key question is which coins have a visible public key. A key is revealed when you spend from an address, and in old formats (P2PK) it is visible from the start.
 
 Full article: https://cryptoczechia.com/articles/quantum-computer-bitcoin-why-the-noise-part-1/
+
+Sources:
+- [NÚKIB: Doporučení kryptografická bezpečnost v4.1 (March 2026)](https://portal.nukib.gov.cz/storage/uploads/2026/03/04/doporuceni-kryptograficka-bezpecnost-v4-1_uid_69a8216e3deb1.pdf)
+- [NÚKIB: HNDL (16 April 2025)](https://nukib.gov.cz/download/publikace/analyzy/HNDL-FINAL.pdf)
+- [Government of the Czech Republic: National Strategy for Quantum Technologies 2026-2030](https://vlada.gov.cz/assets/vlada/clenove-vlady/pri-uradu-vlady/marek_zenisek/aktualne/Narodni-strategie-CR-pro-kvantove-technologie-2026-2030.pdf)
+- [Breaking Defense: NSA urges immediate shift to post-quantum encryption for national sec...](https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/)
+- [Federal News Network: NSA's cryptography warning, a strategic call to arms (December 2026)](https://federalnewsnetwork.com/cybersecurity/2026/12/nsas-cryptography-warning-a-strategic-call-to-arms/)
+- [CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilitie...](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
+- [Anthropic: Joint statement on post-quantum cryptography (2 December 2026)](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
+- [The Block: A complete nothingburger, Anthropic releases lattice cryptography research (...](https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218)
+- [NIST: Statement on implications of recent research for cryptographic security (3 Decemb...](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)
+- [Cloudflare: Project Quantum Leap (3 December 2026)](https://blog.cloudflare.com/project-quantum-leap/)
+- [ethereum.org: Quantum resistance roadmap](https://ethereum.org/content/roadmap/security/quantum-resistance/index.md)
+- [Signal: Triple Ratchet, SPQR (2025)](https://signal.org/blog/spqr/)
+- [Mastercard: Migration to post-quantum cryptography, white paper (2025)](https://www.mastercard.com/content/dam/mccom/shared/news-and-trends/stories/2025/quantum-explainer-and-white-paper/Migration-to-post-quantum-cryptography-WhitePaper_2025.pdf)
+- [Four Week MBA: 6.26M Bitcoin sit in quantum-exposed addresses](https://fourweekmba.com/ai-6-26m-bitcoin-sit-in-quantum-exposed-addresses-worth-331b/)
 
 ---
 
@@ -1981,5 +2257,201 @@ If you are waiting for an online order, check the delivery date, since carriers 
 The times on the site are approximate and may differ by type of transport. Check your own line in the app or on pid.cz. For tickets and payment rules, see [Prague metro tickets](https://cryptoczechia.com/articles/prague-metro-ticket-prices-how-to-buy/).
 
 Full article: https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/
+
+Sources:
+- [Act No. 223/2016 Sb.](https://www.zakonyprolidi.cz/cs/2016-223)
+- [Czech Trade Inspection (*Česká obchodní inspekce*, ČOI)](https://www.coi.gov.cz/)
+- [PID Christmas and New Year operation notice](https://pid.cz/vanocni-a-novorocni-provoz-pid/)
+
+---
+
+## How to return or exchange a Christmas gift in the Czech Republic: 14 days, the receipt and your rights
+URL: https://cryptoczechia.com/articles/return-christmas-gift-czech-republic-14-days/ | Category: praha | Updated: 2026-12-20
+
+On 27 December the jumper your mother-in-law gave you turns out to be two sizes too small, and the receipt is in her handbag. What you can do depends on one question: where was the jumper bought?
+
+**You can return without giving a reason only what was bought at a distance (online or by phone), and for that the law gives you 14 days.** An ordinary shop has no such obligation, and the shop's own policy decides.
+
+The 14 days run from receipt of the parcel, not from Christmas Eve, and start counting the next day. A parcel received on 24 December can be returned until 7 January 2027.
+
+## 📦 Online purchase: 14 days to withdraw
+
+The right to withdraw from a distance contract is set out in [§ 1829 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89). The period is 14 days and you do not have to state a reason. For goods it runs from the day you, or a person you named (not the carrier), received the parcel, not from the day of the order. With several parcels, count from the last one.
+
+You can withdraw by any unambiguous statement to the seller (§ 1830): a letter or the form on the website. Send the goods back without delay, no later than 14 days after withdrawing. Handing the parcel in at the post office in time is enough (§ 1831).
+
+If the seller never told you about the right to withdraw, you get an extra year on top of the usual period (§ 1829).
+
+If the last day falls on a weekend or public holiday, the deadline moves to the next working day. It is enough to send the notice on the last day, but you must be able to prove you sent it. A longer "Christmas" period is a voluntary perk set by the e-shop, so what counts is what the seller wrote in its terms.
+
+## Who pays for postage and when you get your money back
+
+The seller returns all the money received, including delivery, without delay and no later than 14 days after withdrawal (§ 1832). If you chose a dearer delivery method than the cheapest offered, delivery is refunded at the cheapest price.
+
+You normally pay for return shipping, unless the seller failed to mention this before the purchase (§ 1832, para. 3). The seller may hold back the money until the goods arrive or you prove you sent them (§ 1832, para. 4).
+
+You may inspect and try the item, but not use it as your own: you are liable only for loss of value from handling beyond what is needed to judge the goods (§ 1833).
+
+## ⚖️ What you cannot return under this rule
+
+The exceptions are listed in § 1837. For gifts these matter most:
+
+- goods made to your order or to your specification (engraving, a printed mug, made-to-measure tailoring);
+- perishable food;
+- sealed goods that cannot be returned once opened for hygiene reasons (underwear, cosmetics), and sealed recordings or software you have opened;
+- tickets and services for a specific date: a concert, a weekend hotel stay;
+- digital content you started to download with your consent.
+
+## Ordinary shop: no law on returns
+
+Czech law does not oblige a shop to take back intact goods that simply did not suit. The ČOI says plainly that an ordinary shop purchase carries no 14-day right of withdrawal, and complaining to the inspectorate is pointless because the seller has broken no rule.
+
+Some chains announce their own December exchange policy, sometimes extended into January. Some refund the money, others issue a gift card or offer an exchange, so check the shop's website before you go. Which shops are open on the holidays themselves is covered in our piece on [Czech shop opening hours at Christmas and New Year](https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/).
+
+## 🎁 The receipt and who may return a gift
+
+The right to withdraw belongs to the buyer, who made the contract. The recipient is not a party to it, so in practice the giver files the withdrawal, and a shop that accepts a return voluntarily usually asks for the receipt.
+
+Ask the giver for a gift receipt (*dárkový doklad*) or at least a photo of the ordinary one. For a complaint the receipt is not essential: a card statement, an order confirmation e-mail or a warranty card also proves the purchase. If the gift is pricey tech such as an iPhone, there is a separate piece on [iPhone prices in Prague and tax free](https://cryptoczechia.com/articles/where-to-buy-iphone-prague-prices-tax-free/).
+
+## Return versus complaint: two different things
+
+A return is for when the item is fine but does not suit you. A complaint (*reklamace*) is for when the item has a defect.
+
+A defect that appears within two years of receiving the goods can be raised with the seller (§ 2165). You choose between a replacement and a repair, unless that is impossible or disproportionately costly compared with the other option (§ 2169). If the defect is not fixed, keeps recurring or is serious, you can ask for a reasonable discount or withdraw from the contract (§ 2171). For a second-hand item the period can be shortened to one year (§ 2168). Ordinary wear is not a defect (§ 2167).
+
+The seller must confirm the complaint in writing and settle it within 30 days unless you agree on longer. After that you may withdraw from the contract or demand a discount (§ 19 of the Consumer Protection Act, 634/1992 Sb.), in shops and online alike.
+
+## Where you bought it and whether you can return it
+
+| Where bought | Return without a reason? | If the item is defective |
+|---|---|---|
+| Online shop | Yes, 14 days from receipt | Complaint, 2 years |
+| Ordinary shop | No, only if the shop promised it | Complaint, 2 years |
+| Made-to-order item (engraving, tailoring) | No | Complaint |
+| Concert ticket, hotel for a date | No | Depends on the terms |
+
+## From 1 January 2027: the withdrawal button
+
+Act No. 159/2026 Sb. adds § 1830a to the Civil Code. From 1 January 2027 e-shops must offer withdrawal by a button and confirm it in text form. It creates no new right, it only makes the existing one easier to use. Until then an e-mail or form works.
+
+## What to do
+
+- Ask the giver where the gift was bought: online or in a shop.
+- If online, count 14 days from receipt and send your withdrawal in writing.
+- If in a shop, check its exchange terms online, then go with the receipt.
+- If there is a defect, get written confirmation of the complaint and note the date.
+
+## If the shop refuses
+
+Full article: https://cryptoczechia.com/articles/return-christmas-gift-czech-republic-14-days/
+
+Sources:
+- [§ 1829 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89)
+- [ČOI](https://www.coi.gov.cz/pro-spotrebitele/mimosoudni-reseni-spotrebitelskych-sporu-adr/)
+
+---
+
+## Christmas scams in Czechia 2026: fake e-shops, courier SMS and bazaar fraud — how to spot them
+URL: https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/ | Category: bezpecnost | Updated: 2026-12-20
+
+**On 30 November 2026 Česká pošta warned about an e-mail claiming a parcel is waiting and that you must pay 647 CZK "via a link".** Such messages arrive right now, when people really are expecting gifts and do not stop to question a delivery notice.
+
+> **Key points:** Before Christmas the most common traps are fake parcel SMS and e-mails, fake e-shops and bazaar "buyers" asking for card details. The ČNB runs no "safe accounts", and neither the police nor a bank will ask for a payment through a bitcoin ATM. If you have already paid, call your bank at once, then the police on 158.
+
+Scammers invent nothing new. They use haste, low prices and trust in familiar brands. Below are seven schemes from official warnings by [Policie ČR](https://www.policie.cz/), the [ČOI](https://www.coi.gov.cz/), the [ČNB](https://www.cnb.cz/) and carriers, a checklist and the steps after a payment.
+
+## 📦 1. SMS or e-mail "about a parcel" with a link
+
+In December 2025 Policie ČR noted that before Christmas fake e-mails and SMS "from Česká pošta" or couriers become more common. They ask you to "complete personal data" or "pay postage". The link leads to a fake page that harvests card details.
+
+Česká pošta lists specific waves on its website: an SMS of 7 October 2026 about a parcel held at customs with a 220.99 EUR payment, an SMS of 1 October about a "missing signature" and an e-mail of 12 October about a "debt" of 3,000 CZK for local delivery. The post office stresses it is not the author of these messages.
+
+Carriers say the same. PPL never asks for surcharges (only cash on delivery you ordered is paid) and its SMS come from the sender "PPL" with a link to ppl.cz. A link outside the official domain is a clear sign of fraud. More warning signs are collected in [Scam SMS in Czechia: how to spot them](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/).
+
+## 2. A fake e-shop with prices that are too low
+
+Police advise watching for suspiciously low prices and checking reviews, contacts and the exact web address. A shop with no contacts or no terms and conditions is a warning in itself.
+
+The Czech Trade Inspection (ČOI) keeps a list called "Rizikové e-shopy" (risky e-shops). It includes sites with no operator contact, non-EU operators that break legal duties, and shops that draw many complaints. The newest entry on the list is dated 8 December 2026. The ČOI also stresses that a shop missing from the list is not guaranteed safe.
+
+## 3. A fake buyer on a bazaar
+
+On Vinted, Bazoš or Facebook Marketplace a "buyer" contacts you and asks for your payment card details. Policie ČR advises never entering passwords or card data, meaning the PIN and CVC, anywhere.
+
+Police also describe a 2022 case from Děčín: a woman shared her account and card details in a marketplace chat, the fraudster got into her internet banking and tried to send 160,000 CZK in total. The bank blocked the account in time.
+
+## 4. A fake seller: payment in advance
+
+The other side: a "seller" offers goods at a good price and asks for a deposit. Police advise never paying in advance, checking the seller's phone and address, and opening a cash-on-delivery parcel before accepting it. Police also warn about parcels nobody ordered and different goods inside.
+
+## 🏦 5. The fake banker and the "safe account"
+
+On 5 May 2026 the ČNB reminded the public that it runs no "safe accounts". Fraudsters misuse the name of the ČNB and its staff, send forged documents and claim your account is at risk. Some tell victims not to cooperate with bank staff when withdrawing cash.
+
+According to the ČNB, its employees never contact people about fraud, never ask you to withdraw money, move it to a "safe account" or install remote-access software. Police add that neither they nor a bank will ever ask for a payment through a bitcoin ATM. More in [Crypto scams in Czechia](https://cryptoczechia.com/articles/crypto-scams-czech-republic/).
+
+On 2 December 2026 police in the Plzeň region said the biggest losses, almost 2 million CZK, came from fake bankers and fake investments. They also advise not to accept or pay for parcels you did not order, and to choose cash on delivery with unknown shops.
+
+## 6. "Investments" with a celebrity in the ad
+
+On 12 February 2026 the ČNB warned about a fake report imitating a news programme that used the likeness of the governor and the prime minister to promote an investment platform. The photos were AI-generated and the aim was to steal passwords and card details.
+
+Beware of ads where a famous person promises quick profit, and of counters such as "7 places left". Check any firm offering financial services in the ČNB database of regulated entities. See [ČNB register and warnings](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/) and [How to check a crypto service licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
+
+## 7. A message from "Delivery Service" in a chat app
+
+Police in Štětí handled the case of a woman who got a message from "Delivery Service" in a messaging app demanding a fee for document processing and a "tracking chip" for a parcel from abroad. She paid and the fraudster demanded further "transport" fees. Her bank stopped the second transfer.
+
+Scammers target people who are waiting for parcels. Know [which shops are open over the holidays](https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/) and the rules for [returning a gift within 14 days](https://cryptoczechia.com/articles/return-christmas-gift-czech-republic-14-days/) before you order. For what to do in the capital, see [Christmas in Prague 2026 (in Czech)](https://cryptoczechia.com/cs/clanky/vanoce-v-praze-2026-program-trhy-akce-pro-deti/).
+
+## Checklist: how to spot a scam
+
+Full article: https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/
+
+Sources:
+- [ČOI](https://www.coi.gov.cz/)
+- [ČNB](https://www.cnb.cz/)
+- [Policie ČR](https://www.policie.cz/)
+
+---
+
+## Parent of a US crypto exchange gets conditional approval for a national trust bank
+URL: https://cryptoczechia.com/articles/crypto-exchange-parent-conditional-us-trust-bank-approval/ | Category: trhy | Updated: 2026-12-05
+
+**The US Office of the Comptroller of the Currency (OCC) has granted conditional approval to charter Payward National Trust Company, a national trust bank planned by Payward, Inc., the parent company of the crypto exchange Kraken.** CoinDesk reported it on 4 December 2026, and the company's own release is dated 5 December. The approval is conditional: there is no final decision yet and the bank is not operating.
+
+## What was approved
+
+According to the Payward release, the company, based in Cheyenne, Wyoming, would use the new bank to provide fiduciary custody and related services, mainly for digital assets. It is aimed at institutional clients and individuals who want regulated, bank-level custody. Payward applied in May 2026.
+
+Neither the release nor CoinDesk lists the conditions. Before launch Payward must meet the OCC's pre-opening requirements and obtain final approval. No launch date has been given. For Czech clients nothing changes for now: Kraken serves Czechia through its Irish MiCA entity, as our [crypto exchange comparison](https://cryptoczechia.com/articles/crypto-exchanges-compared-czech-users-2026/) shows, and any provider can be checked in the [list of licensed crypto providers](https://cryptoczechia.com/licensed-crypto-providers/).
+
+## Why a second bank
+
+The company already has a Wyoming-chartered bank, which received a limited master account at the Federal Reserve in March. Co-CEO Arjun Sethi says in the release that clients need different charters and none fits all of them. The national trust bank would operate under OCC supervision alongside the Wyoming one.
+
+## Industry context
+
+CoinDesk notes that the OCC gave final approval to another large US crypto firm's national trust company in November and to Ripple's national trust bank in October; Agora received preliminary conditional approval in September. Separately, by the same account, Payward agreed in October to buy Lithuania's Saldo Bank (closing expected in 2027, subject to regulatory approval).
+
+## What is unknown
+
+- which conditions the OCC attached and by when they must be met;
+- when a final decision will come;
+- how the bank will change terms for clients: neither the release nor CoinDesk says.
+
+How to check whether a crypto service holds a MiCA licence for Czechia is explained in [our separate guide](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
+
+This is not investment advice or a forecast.
+
+## Sources
+
+- [CoinDesk: crypto exchange parent wins conditional approval for a US national trust charter (4 December 2026)](https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank)
+- [Payward release (Business Wire, mirrored by 01net.it): Payward receives conditional approval to charter Payward National Trust Company (5 December 2026)](https://www.01net.it/payward-receives-conditional-approval-to-charter-payward-national-trust-company/)
+
+Sources:
+- [CoinDesk: crypto exchange parent wins conditional approval for a US national trust char...](https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank)
+- [Payward release (Business Wire, mirrored by 01net.it): Payward receives conditional app...](https://www.01net.it/payward-receives-conditional-approval-to-charter-payward-national-trust-company/)
 
 ---

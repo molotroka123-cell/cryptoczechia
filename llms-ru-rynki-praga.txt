@@ -64,6 +64,15 @@ URL: https://cryptoczechia.com/ru/stati/trump-media-margin-call-25-mln-bitkoin-z
 - [SEC EDGAR: Trump Media & Technology Group, форма 8-K (2 декабря 2026)](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
 - Фото: официальный президентский портрет, Дэниел Торок / Исполнительный офис президента США, общественное достояние, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg)
 
+Sources:
+- [SEC EDGAR: Trump Media & Technology Group, форма 8-K (2 декабря 2026)](https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm)
+- [Reuters (через 104.9 The Wolf): Trump Media переводит 25 млн долларов на покрытие margi...](https://www.1049thewolf.com/2026/12/04/trump-media-transfers-25-million-to-cover-blockchain-com-margin-call-source-says/)
+- [CoinDesk: условия займа и права кредитора на залог (3 декабря 2026)](https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan)
+- [CNBC: распродажа биткоина проверяет новый заём Trump Media (4 декабря 2026)](https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html)
+- [Crypto Briefing: риск ликвидации (4 декабря 2026)](https://cryptobriefing.com/trump-media-bitcoin-liquidation-risk/)
+- [FinancialMarkets.com: диапазон, в котором кредитор может продать залог (4 декабря 2026)](https://www.financialmarkets.com/article/bitcoins-slide-reached-the-range-where-analysts-estimate-trump-medias-lender-can)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Пора узнать, что такое биткоин: простой гид с нуля
@@ -154,6 +163,24 @@ URL: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/ | Category: trhy | U
 
 Full article: https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/
 
+Sources:
+- [ECB: What is bitcoin?](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-bitcoin.en.html)
+- [ČNB: 12 вещей, которые стоит знать о криптоактивах (на чешском)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/12-veci-ktere-byste-meli-vedet-o-kryptoaktivech/)
+- [ČNB: MiCA, три месяца после окончания переходного периода (19.10.2026, на чешском)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [Zákony pro lidi: закон № 586/1992 Sb. о подоходном налоге (§ 4, на чешском)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [oznámení trestného činu на policie.gov.cz](https://policie.gov.cz/clanek/oznameni-trestneho-cinu.aspx)
+- [Finanční správa](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+- [Bitcoin: A Peer-to-Peer Electronic Cash System (white paper, Сатоси Накамото, 2008)](https://bitcoin.org/bitcoin.pdf)
+- [Википедия: Bitcoin](https://en.wikipedia.org/wiki/Bitcoin)
+- [Википедия: Satoshi Nakamoto](https://en.wikipedia.org/wiki/Satoshi_Nakamoto)
+- [Сообщение Накамото на P2P Foundation, 11.02.2009](https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/)
+- [Bitcoin.org: Halving](https://bitcoin.org/en/halving)
+- [Bitcoin.org: How does Bitcoin work?](https://bitcoin.org/en/how-it-works)
+- [Bitcoin.org: Some things you need to know](https://bitcoin.org/en/you-need-to-know)
+- [Bitcoin.org: Securing your wallet](https://bitcoin.org/en/secure-your-wallet)
+- [Bitcoin Wiki: Difficulty](https://en.bitcoin.it/wiki/Difficulty)
+- [Bitcoin Wiki: Confirmation](https://en.bitcoin.it/wiki/Confirmation)
+
 ---
 
 ## 50 BTC из 2009 года пришли в движение: метку «Сатоши» называют ложной. Что видно в блокчейне
@@ -214,6 +241,22 @@ URL: https://cryptoczechia.com/ru/stati/50-btc-2009-goda-v-dvizhenii-satoshi-blo
 ## ⚛️ Связано ли это с квантовыми компьютерами?
 
 Full article: https://cryptoczechia.com/ru/stati/50-btc-2009-goda-v-dvizhenii-satoshi-blokchein/
+
+Sources:
+- [PANews](https://panews.io/articles/01a245d4-98c4-73f3-8b9c-17fe72bea569)
+- [TechFlow](https://www.techflowpost.com/en-US/newsletter/148460/arkham-system-hacked-fake-satoshi-labels)
+- [ChainCatcher](https://www.chaincatcher.com/en/article/2310576)
+- [Crypto Briefing](https://cryptobriefing.com/arkham-hack-adds-fake-labels-no-bitcoin-moved-from-satoshi-wallets/)
+- [mempool.space](https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140)
+- [blockstream.info](https://blockstream.info/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140)
+- [Bitcoin Sistemi](https://en.bitcoinsistemi.com/breaking-satoshi-nakamoto-is-allegedly-moving-his-bitcoins/)
+- [в 2013 году](https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/)
+- [Cointelegraph](https://cointelegraph.com/magazine/big-questions-does-satoshi-actually-own-1-million-bitcoin)
+- [bensig/patoshi-addresses на GitHub](https://github.com/bensig/patoshi-addresses)
+- [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
+- [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
+- [CoinDesk](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -280,6 +323,24 @@ Key facts: 11 - разрешений выдал ČNB к 1 июля 2026; 100 000
 
 Full article: https://cryptoczechia.com/ru/stati/vypusk-3-hranenie-bitkoina-165-tysyach-kvartir-2026/
 
+Sources:
+- [предупредил](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [сообщил](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [добавил](https://www.cnb.cz/en/cnb-news/press-releases/MiCA-Three-months-after-the-transitional-period-for-crypto-asset-service-providers-ends-new-applications-are-up-but-the-risks-of-investing-in-crypto-assets-remain/)
+- [регламент 2023/1114](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114)
+- [№ 31/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-31)
+- [предупреждению ESMA](https://www.esma.europa.eu/sites/default/files/2024-12/ESMA35-1872330276-1971_Warning_on_crypto-assets.pdf)
+- [Совместное предупреждение ESAs](https://www.esma.europa.eu/sites/default/files/2025-10/Joint_ESAs_revised_warning_on_crypto-assets.pdf)
+- [№ 32/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-32)
+- [№ 586/1992 Sb.](https://www.zakonyprolidi.cz/cs/1992-586)
+- [JERRS](https://jerrs.cnb.cz/apljerrsdad/JERRS.WEB07.INTRO_PAGE?p_lang=cz)
+- [странице ESMA о MiCA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [«Upozornění ČNB na aktivity»](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/)
+- [ARES](https://ares.gov.cz/)
+- [списку ČNB](https://www.cnb.cz/cs/platebni-styk/ucty-kody-bank/)
+- [№ 254/2004 Sb.](https://www.zakonyprolidi.cz/cs/2004-254)
+- [№ 253/2008 Sb.](https://www.zakonyprolidi.cz/cs/2008-253)
+
 ---
 
 ## Неделя в Чехии: биткоин после обвала, инфляция 2,4 % и первое за 8 месяцев снижение ставок по ипотеке
@@ -345,6 +406,24 @@ Key facts: 1,08 млн Kč - биткоин вечером 12.12; 2,4 % - инф
 
 Full article: https://cryptoczechia.com/ru/stati/nedelya-v-chehii-12-dekabrya-2026-bitkoin-inflyaciya-ipoteki/
 
+Sources:
+- [курсовой лист № 238](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=11.12.2026)
+- [ČSÚ, 10.12.2026](https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026)
+- [ČNB](https://www.cnb.cz/cs/)
+- [ČNB](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1793865600000/?tab=statement)
+- [ČNB](https://www.cnb.cz/cs/cnb-news/kalendar/Jednani-bankovni-rady-menovepoliticke-jednani-00015)
+- [ECB](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html)
+- [Министерство финансов, 2.12.2026](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085)
+- [Cointelegraph, 7.12.2026](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week)
+- [CoinDesk, 7.12.2026](https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip)
+- [StockAnalysis по данным Farside, 7.12.2026](https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/)
+- [Federal Reserve, 9.12.2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+- [Měšec.cz, 9.12.2026](https://www.mesec.cz/aktuality/hypoteky-poprve-po-osmi-mesicich-zlevnily-banky-mohou-pristi-rok-prekvapit/)
+- [ČBA Hypomonitor](https://www.cbamonitor.cz/aktuality/cba-hypomonitor-pokracujici-podzimni-sila-pri-mirne-vyssi-sazbe-524)
+- [Deloitte, 23.11.2026](https://www.deloitte.com/cz-sk/cs/about/press-room/najmy-opet-zdrazuji-nejvice-v-usti-nad-labem-a-brne.html)
+- [ČTK / České noviny, 10.12.2026](https://www.ceskenoviny.cz/zpravy/2913823)
+- [Seznam Zprávy, 1.12.2026](https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-novela-stavebni-zakon-2026-co-se-zmeni-321814)
+
 ---
 
 ## Какой банк выбрать в Чехии: 10 банков, счёт за 0 Kč и банкомат от 0 до 125 Kč (2026/2027)
@@ -404,6 +483,18 @@ Key facts: 0 Kč - ведение счёта в базовом тарифе у 1
 Это строка ценника, которая чаще всего съедает деньги. Банк берёт комиссию за снятие в «чужом» банкомате, а владелец банкомата может добавить свою. Собственный сбор оператора банк не контролирует: его показывают на экране до подтверждения, и в этот момент операцию ещё можно отменить.
 
 Full article: https://cryptoczechia.com/ru/stati/kakoj-bank-vybrat-v-chehii-2027-scheta-komissii-karty-perevody/
+
+Sources:
+- [ČNB: курсы валютного рынка на 11.12.2026](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/)
+- [ČNB: конец переходного периода по MiCA к 1.7.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Your Europe: Jak si založit běžný účet v jiné zemi EU](https://europa.eu/youreurope/citizens/consumers/financial-products-and-services/bank-accounts-eu/index_cs.htm)
+- [Garanční systém finančního trhu: Výše náhrady](https://www.garancnisystem.cz/vyse-nahrady)
+- [Garanční systém finančního trhu: Pojištěné instituce](https://www.garancnisystem.cz/pojistene-instituce)
+- [České noviny (ČTK): ČNB: všechny banky v ČR musí od 9. ledna 2027 přijímat okamžité pla...](https://www.ceskenoviny.cz/zpravy/cnb-vsechny-banky-v-cr-musi-od-9-ledna-2027-prijimat-okamzite-platby-v-eurech/2912456)
+- [Apple: Apple Pay participating banks in Europe](https://support.apple.com/en-us/109516)
+- [e15: Banky se vrhají na bitcoin](https://www.e15.cz/byznys/finance-a-bankovnictvi/banky-se-vrhaji-na-bitcoin-umozni-nakup-kryptomeny-pres-mobilni-aplikaci-1434775)
+- [Investiční web: Partners Banka spouští službu přímých nákupů bitcoinu](https://www.investicniweb.cz/kryptomeny/327228-partners-banka-spousti-sluzbu-primych-nakupu-bitcoinu)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -476,6 +567,24 @@ Key facts: 80 % - максимальный LTV по правилам ЧНБ; 5,8
 
 Full article: https://cryptoczechia.com/ru/stati/ipoteka-v-chehii-dlya-inostrancev-2026-2027/
 
+Sources:
+- [ČNB: правила для ипотек и антициклический буфер без изменений (25.11.2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-ponechava-proticyklickou-kapitalovou-rezervu-ipravidla-pro-hypoteky-beze-zmeny/)
+- [ČNB: установление верхней границы показателей LTV, DSTI и DTI](https://www.cnb.cz/cs/financni-stabilita/makroobezretnostni-politika/stanoveni-horni-hranice-uverovych-ukazatelu/)
+- [ČNB: рекомендация по рискам потребительских кредитов на жильё, Věstník 17/2025 (PDF)](https://www.cnb.cz/export/sites/cnb/cs/legislativa/.galleries/Vestnik-CNB/2025/vestnik_2025_17_22225180.pdf)
+- [ČNB: более строгие лимиты для инвестиционных ипотек (27.11.2025)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-doporucuje-prisnejsi-limity-pro-investicni-hypoteky.-Kapitalove-rezervy-se-nemeni/)
+- [ČNB: деактивация лимита DTI с 1.1.2024 (29.11.2023)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-ponechala-zavazny-limit-LTV-pro-hypotecni-uvery-deaktivovala-zavazny-limit-DTI-a-ponechala-proticyklickou-kapitalovou-rezervu-na-2-/)
+- [ČNB: деактивация лимита DSTI с 1.7.2023 (1.6.2023)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-ponechala-zavazne-limity-pro-hypotecni-uvery-s-vyjimkou-DSTI-a-snizila-proticyklickou-kapitalovou-rezervu-na225)
+- [ČNB: повышение ставки репо до 4,00 % (5.11.2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-zvysuje-urokove-sazby-00028/)
+- [Zákony pro lidi: закон о потребительском кредите № 257/2016 Sb.](https://www.zakonyprolidi.cz/cs/2016-257)
+- [Zákony pro lidi: закон № 386/2020 Sb. об отмене налога на приобретение недвижимости](https://www.zakonyprolidi.cz/cs/2020-386)
+- [Министерство финансов: отмена налога на приобретение недвижимости](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2020/zruseni-dane-z-nabyti-nemovitych-veci-se-38157)
+- [Zákony pro lidi: закон о риелторской деятельности № 39/2020 Sb.](https://www.zakonyprolidi.cz/cs/2020-39)
+- [Zákony pro lidi: закон о стройсбережениях № 96/1993 Sb.](https://www.zakonyprolidi.cz/cs/1993-96)
+- [Министерство финансов: изменения 2024 года, включая премию к стройсбережениям](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2023/prehledne-ktere-zmeny-prinese-rok-2024-nejen-pro-o-54178)
+- [ČÚZK: ставки административных сборов](https://cuzk.gov.cz/Katastr-nemovitosti/Poplatky/Sazby-spravnich-poplatku.aspx)
+- [ČÚZK: заявление о внесении записи в кадастр, сроки и порядок](https://cuzk.gov.cz/Je-dobre-vedet/Zivotni-situace/Vybrane-zivotni-situace-katastr-nemovitosti/Navrh-na-zahajeni-rizeni-o-povoleni-vkladu-do-(1)
+- [Kurzy.cz: Swiss Life Hypoindex, декабрь 2026](https://zpravy.kurzy.cz/885127-swiss-life-hypoindex-prosinec-2026-hypoteky-po-osmi-mesicich-zlevnily-sestiprocentni-hranice/)
+
 ---
 
 ## Что на самом деле двигает курс биткоина: 8 сил рынка, которые стоит понять до первой покупки
@@ -532,6 +641,24 @@ Key facts: 21 млн - максимум биткоинов; 3,125 BTC - нагр
 
 Full article: https://cryptoczechia.com/ru/stati/kak-ustroen-kriptorynok-chto-dvigaet-kurs-bitkoina/
 
+Sources:
+- [SEC: заявление председателя Гэри Генслера об одобрении спотовых биткоин-ETP, 10.01.2024](https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023)
+- [SEC: разрешение натурального создания и погашения для криптоETP, 29.07.2025](https://www.sec.gov/newsroom/press-releases/2025-101-sec-permits-kind-creations-redemptions-crypto-etps)
+- [ЕЦБ: ключевые процентные ставки](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html)
+- [ЕЦБ: календарь заседаний Совета управляющих](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html)
+- [ЧНБ: решение банковского совета от 05.11.2026](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1793865600000)
+- [ЧНБ: история 2T repo ставки](https://www.cnb.cz/cs/casto-kladene-dotazy/Jak-se-vyvijela-dvoutydenni-repo-sazba-CNB/)
+- [ЧНБ: инфляционная цель](https://www.cnb.cz/cs/menova-politika/inflacni-cil/)
+- [ЧНБ: курсы валютного рынка](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/)
+- [ЕЦБ: выступление Кристин Лагард о стейблкоинах, 08.05.2026](https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp260508~dd909fbed1.en.html)
+- [Блог ЕЦБ: From hype to hazard: what stablecoins mean for Europe, 28.07.2025](https://www.ecb.europa.eu/press/blog/date/2025/html/ecb.blog20250728~e6cb3cf8b5.en.html)
+- [ESMA: руководство по стейблкоинам, не соответствующим MiCA, 17.01.2025](https://www.esma.europa.eu/press-news/esma-news/esma-and-european-commission-publish-guidance-non-mica-compliant-arts-and-emts)
+- [ЧНБ: предупреждение о платформах с «ИИ-торговлей» криптовалютой, 12.03.2026](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [ЧНБ: онлайн-мошенничество](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/online-podvody-chrante-sve-penize/)
+- [EBA: совместное предупреждение EBA, EIOPA и ESMA о криптоактивах, 06.10.2025](https://www.eba.europa.eu/publications-and-media/press-releases/eu-supervisory-authorities-warn-consumers-risks-and-limited-protection-certain-crypto-assets-and)
+- [Bitcoin.org: Bitcoin Halving](https://bitcoin.org/en/halving)
+- [Bitcoin Developer Guide: Block Chain (пересчёт сложности каждые 2 016 блоков)](https://developer.bitcoin.org/devguide/block_chain.html)
+
 ---
 
 ## Partners Banka стал первым традиционным чешским банком в реестре MiCA ČNB: банковский вход, Bitcoin ETP и биржи в 2026 году
@@ -585,6 +712,12 @@ URL: https://cryptoczechia.com/ru/stati/partners-banka-cheshskie-banki-kripta-mi
 - [Partners Banka: Partners Banka jako první banka v Česku umožní nákup bitcoinu, 05.08.2026](https://www.partnersbanka.cz/partners-banka-jako-prvni-banka-v-cesku-umozni-nakup-bitcoinu)
 - [Partners Banka: Bitcoin v bankovní apce (podmínky služby)](https://www.partnersbanka.cz/bitcoin)
 - [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+
+Sources:
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Partners Banka: Partners Banka jako první banka v Česku umožní nákup bitcoinu, 05.08.2026](https://www.partnersbanka.cz/partners-banka-jako-prvni-banka-v-cesku-umozni-nakup-bitcoinu)
+- [Partners Banka: Bitcoin v bankovní apce (podmínky služby)](https://www.partnersbanka.cz/bitcoin)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -663,6 +796,12 @@ URL: https://cryptoczechia.com/ru/stati/pervaya-pokupka-bitkoina-na-5000-kron-ch
 - [Finanční správa ČR: подоходный налог и учёт криптоактивов](https://financnisprava.gov.cz/)
 - [EUR-Lex: Директива Совета (ЕС) 2023/2226 (DAC8)](https://eur-lex.europa.eu/)
 
+Sources:
+- [Česká národní banka (ČNB): надзор и лицензии MiCA](https://www.cnb.cz/)
+- [Finanční správa ČR: подоходный налог и учёт криптоактивов](https://financnisprava.gov.cz/)
+- [EUR-Lex: Директива Совета (ЕС) 2023/2226 (DAC8)](https://eur-lex.europa.eu/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Первые шаги в криптовалюте в Чехии (2026): 10 ошибок новичка, на которых теряют деньги
@@ -723,6 +862,12 @@ URL: https://cryptoczechia.com/ru/stati/pervye-shagi-v-kripte-chehiya-10-oshibok
 **Как правильно:** не держите крупные сбережения в одном стейблкоине «по привычке». Изучите наш разбор [«Стейблкоины в ЕС после MiCA»](https://cryptoczechia.com/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/).
 
 Full article: https://cryptoczechia.com/ru/stati/pervye-shagi-v-kripte-chehiya-10-oshibok-novichka-2026/
+
+Sources:
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -790,6 +935,12 @@ URL: https://cryptoczechia.com/ru/stati/polnyj-spravochnik-po-kriptovalyute-bank
 
 Full article: https://cryptoczechia.com/ru/stati/polnyj-spravochnik-po-kriptovalyute-bankam-i-nalogam-v-chehii-2026-2027/
 
+Sources:
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Где поменять крипту на кроны в Чехии — 12 адресов в 9 городах
@@ -852,6 +1003,23 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-i-prodat-kriptovalyutu-v-chehi
 
 Full article: https://cryptoczechia.com/ru/stati/kak-kupit-i-prodat-kriptovalyutu-v-chehii-2026-gid-mica/
 
+Sources:
+- [ČNB — MiCA](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Galerie Myšák](https://bitcoinmat.org/en/bitcoinmat/praha-mysak-gallery-prizemi-pri-vstupu)
+- [NC Eden](https://bitcoinmat.org/en/bitcoinmat/praha-nc-eden-prizemi-pri-vstupu-od-stadionu-oproti-dr.max-vedle-euronet-atm)
+- [OC Letmo](https://bitcoinmat.org/en/bitcoinmat/brno-oc-letmo-prizemi-pri-vytazich-naproti-dolores)
+- [Hlavní nádraží](https://bitcoinmat.org/en/bitcoinmat/brno-hlavni-nadrazi-nadrazni-418-1-vpravo-od-hlavneho-vstupu)
+- [OC Futurum](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-futurum-bankomatova-zona)
+- [Shopland (Třebovice)](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-galeria-tesco-pri-vstupu-z-bocniho-vchodu-oproti-h&m)
+- [Galerie Slovany](https://bitcoinmat.org/en/bitcoinmat/plzen-galerie-slovany)
+- [NG Plaza](https://bitcoinmat.org/en/bitcoinmat/liberec-ng-plaza-prizemi-v-bankomatove-zone-naproti-becool)
+- [Galerie Moritz](https://bitcoinmat.org/en/bitcoinmat/olomouc-oc-galerie-moritz)
+- [OC Géčko – Sinsay](https://bitcoinmat.org/en/bitcoinmat/ceske-budejovice-prizemi-budova-sinsay-oproti-oc-gecko-oproti-kik)
+- [Aupark](https://bitcoinmat.org/en/bitcoinmat/hradec-kralove-aupark-3.-patro-pri-vstupu-do-oc-vedle-wc)
+- [OC Palác](https://bitcoinmat.org/en/bitcoinmat/pardubice-palac-atrium-1.-patro-vedle-fotolab-a-o2)
+- [карту другой сети Bit.plus](https://bit.plus/cz/bitcoinmaty/)
+- [каталога Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat)
+
 ---
 
 ## Кибератака на МВД и Налоговую Чехии: как отключились eDoklady и чему это учит владельцев криптоактивов
@@ -899,6 +1067,11 @@ URL: https://cryptoczechia.com/ru/stati/kiberataka-na-mvd-i-nalogovuyu-chekhii-u
 ## ✅ Практический чек-лист: что сделать резидентам ЧР прямо сейчас
 
 Full article: https://cryptoczechia.com/ru/stati/kiberataka-na-mvd-i-nalogovuyu-chekhii-uroki-cifrovoy-bezopasnosti/
+
+Sources:
+- [ISVS.cz: Kyberútok na Ministerstvo vnitra: v pátek nelze vyřídit doklady ani úkony evid...](https://www.isvs.cz/kyberutok-na-ministerstvo-vnitra-v-patek-nelze-vyridit-doklady-ani-ukony-evidence-obyvatel/)
+- [Novinky.cz: Přehledně: Co víme o kyberútoku, který vrátil Česko do „doby kamenné“, 15.1...](https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-prehledne-co-vime-o-kyberutoku-ktery-vratil-cesko-do-doby-kamenne-40613890)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -968,6 +1141,12 @@ ETP торгуется только в часы работы биржи по б�
 
 Full article: https://cryptoczechia.com/ru/stati/svoj-bitkoin-ili-etf-etp-sravnenie-rashodov-i-nalogov-v-chehii-2026/
 
+Sources:
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Garanční systém finančního trhu: Výše náhrady (pojištění vkladů do 100 000 EUR)](https://www.garancnisystem.cz/vyse-nahrady)
+- [Garanční fond obchodníků s cennými papíry: náhrada klientům do 20 000 EUR](https://www.gfo.cz/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Чешский банк для иностранца и переводы за границу (2026–2027): счета, комиссии SEPA/SWIFT, AML-проверки и блокировки
@@ -1032,6 +1211,11 @@ URL: https://cryptoczechia.com/ru/stati/cheshskij-bank-dlya-inostranca-sepa-swif
 
 Full article: https://cryptoczechia.com/ru/stati/cheshskij-bank-dlya-inostranca-sepa-swift-aml-gid-2026/
 
+Sources:
+- [Zákony pro lidi: Zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů...](https://www.zakonyprolidi.cz/cs/2008-253)
+- [Zákony pro lidi: Zákon č. 326/1999 Sb., o pobytu cizinců na území České republiky (zněn...](https://www.zakonyprolidi.cz/cs/1999-326)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## 4 главные цифры в Чехии, которые ударят по кошельку в 2027: минималка 24 900 Kč, Lítačka 4 750 Kč, потолок 40 млн Kč и штраф 50 Kč/день
@@ -1067,6 +1251,13 @@ Key facts: 24 900 Kč - минимальная зарплата с 1.01.2027; 4 
 - [PID: Тарифы Lítačka](https://pid.cz/)
 - [Finanční správa ČR](https://www.financnisprava.cz/)
 - [Закон № 67/2013 Sb. о коммунальных услугах](https://www.zakonyprolidi.cz/cs/2013-67)
+
+Sources:
+- [Закон № 67/2013 Sb. о коммунальных услугах](https://www.zakonyprolidi.cz/cs/2013-67)
+- [MPSV: Минимальная зарплата 2027](https://www.mpsv.cz/)
+- [PID: Тарифы Lítačka](https://pid.cz/)
+- [Finanční správa ČR](https://www.financnisprava.cz/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -1155,6 +1346,13 @@ Key facts: 20 % - потолок всех повышений за три год�
 
 Full article: https://cryptoczechia.com/ru/stati/povyshenie-arendy-v-chehii-2026-skolko-mozhet-podnyat-hozyain/
 
+Sources:
+- [Гражданский кодекс, § 2249 — повышение аренды](https://www.kurzy.cz/zakony/89-2012-obcansky-zakonik/paragraf-2249/)
+- [Гражданский кодекс, § 2248 — ежегодное повышение по соглашению](https://www.kurzy.cz/zakony/89-2012-obcansky-zakonik/paragraf-2248/)
+- [Realita kroku: Zvýšení nájemného v roce 2026 — limit 20 %, inflace, nesouhlas nájemce](https://www.realitakroku.cz/aktuality/zvyseni-najemneho-pravidla-limit-20-procent-inflace)
+- [České noviny (ČTK): Index: Nájmy ve 3. čtvrtletí zdražily](https://www.ceskenoviny.cz/zpravy/index-najmy-ve-3-ctvrtleti-zdrazily/2905878)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
 ---
 
 ## Сколько стоит жизнь в Праге в 2027 году (Live-калькулятор): аренда, минималка 24 900 Kč, подорожание Lítačka и экономия
@@ -1203,6 +1401,13 @@ URL: https://cryptoczechia.com/ru/stati/skolko-stoit-zhizn-v-prage-2027-live-kal
 - [Министерство труда и соцдел ЧР (MPSV): Минимальная зарплата 2027](https://www.mpsv.cz/)
 - [Пражский интегрированный транспорт (PID): Тарифы Lítačka](https://pid.cz/)
 - [Чешский национальный банк (ČNB): Защита потребителей](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+
+Sources:
+- [Чешское статистическое управление (ČSÚ): Средние зарплаты Q3 2026](https://csu.gov.cz/)
+- [Чешский национальный банк (ČNB): Защита потребителей](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+- [Министерство труда и соцдел ЧР (MPSV): Минимальная зарплата 2027](https://www.mpsv.cz/)
+- [Пражский интегрированный транспорт (PID): Тарифы Lítačka](https://pid.cz/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -1259,5 +1464,140 @@ URL: https://cryptoczechia.com/ru/stati/aktualnost-dannyh-oborot-i-proverka-rezu
 - [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
 - [Европейское управление по ценным бумагам и рынкам (ESMA): Правила целостности рынка MiCA](https://www.esma.europa.eu/)
 - [Kaiko Research: Методология оценки рыночных данных и ликвидности](https://research.kaiko.com/)
+
+Sources:
+- [NBER Working Paper 30783: Crypto Wash Trading (Cong, Li, Tang, Yang)](https://www.nber.org/papers/w30783)
+- [Европейское управление по ценным бумагам и рынкам (ESMA): Правила целостности рынка MiCA](https://www.esma.europa.eu/)
+- [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
+- [Kaiko Research: Методология оценки рыночных данных и ликвидности](https://research.kaiko.com/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
+---
+
+## Торговые сессии Биткоина (2026): как Токио, Лондон и Нью-Йорк формируют ликвидность и внутридневную волатильность
+URL: https://cryptoczechia.com/ru/stati/bitkoin-torgovye-sessii-tokio-london-nyu-jork-2026/ | Category: trhy | Updated: 2026-12-09
+
+**Хотя сеть Биткоина работает 24 часа в сутки 365 дней в году, реальная рыночная ликвидность распределена по суткам крайне неравномерно.** Институциональные дески, маркет-мейкеры, регулируемые рынки деривативов и американские спотовые биткоин-ETF работают по традиционному финансовому календарю. Поэтому глубина стакана, спреды и внутридневная волатильность следуют чётким волнам сессий Токио, Лондона и Нью-Йорка.
+
+> **Главное:** На рабочий день США приходится 40–50 % суточного спотового объёма BTC, пик — на пересечении Лондона и Нью-Йорка (14:30–17:30 по пражскому зимнему времени). В выходные глубина стакана в пределах 1 % от цены обычно падает на 20–35 %.
+
+![Мировые финансовые часы Токио, Лондона и Нью-Йорка на фоне графика ликвидности Биткоина](img:btc-sessions-liquidity-2026 "Даже на круглосуточном рынке 24/7 объём торгов и глубина стакана Биткоина достигают пика на пересечении сессий Лондона и Нью-Йорка. Иллюстративное фото.")
+
+## Почему круглосуточный рынок Биткоина зависит от региональных сессий?
+
+Спотовый рынок Биткоина не закрывается никогда, однако крупный капитал по-прежнему привязан к банковским расчётам, графикам комплаенса и лимитам риска фондовых рынков. Исследования микроструктуры от Kaiko и Amberdata стабильно фиксируют, что **от 40 % до 50 % суточного мирового спотового объёма BTC** приходится на рабочий день США, особенно на **открытие американского фондового рынка (15:30 CET)** и **пересечение Лондона с Нью-Йорком**.
+
+За этим стоят три структурных фактора:
+- **Банковские платёжные рельсы:** Институциональные расчёты через Fedwire, SEPA и азиатские банки проходят в местные рабочие часы, стягивая туда арбитраж и ребалансировку.
+- **Межрыночная корреляция:** Алгоритмические дески хеджируют Биткоин относительно фьючерсов на Nasdaq-100, доходности гособлигаций США и индекса доллара (DXY), что вызывает мгновенную переоценку в момент выхода макростатистики США в **14:30 CET (08:30 ET)**.
+- **Механика спотовых ETF:** Авторизованные участники хеджируют притоки и оттоки американских спотовых биткоин-ETF около открытия торгов в США и в часовом окне расчёта референтной цены (**21:00–22:00 CET**).
+
+## 🕒 Каково расписание торговых сессий Биткоина по UTC и пражскому времени (CET)?
+
+Поскольку переход на летнее время в Европе и Северной Америке происходит в разные недели, аналитики фиксируют окна в UTC и переводят их в местное время. В таблице приведены основные сессии в **UTC** и **зимнем пражском времени (CET, UTC+1)**.
+
+| Сессия / окно | Часы UTC | Пражское время (CET, зима) | Типичный профиль ликвидности и волатильности |
+| --- | --- | --- | --- |
+| **Токио / Азия-Тихоокеанский регион** | 00:00 – 09:00 | 01:00 – 10:00 | Умеренная глубина; более спокойные диапазоны без азиатских макроновостей |
+| **Лондон / Европа** | 08:00 – 16:30 | 09:00 – 17:30 | Рост институционального потока; европейская статистика и валютное хеджирование |
+| **Пересечение Лондон – Нью-Йорк** | 13:30 – 16:30 | 14:30 – 17:30 | **Пиковый суточный объём**, максимальная 1% глубина стакана, резкие макроимпульсы |
+| **Открытие США и фиксинг ETF** | 14:30 – 21:00 | 15:30 – 22:00 | Максимальный внутридневной диапазон; пик хеджирования ETF в 21:00–22:00 CET |
+| **Выходные (Сб–Вс)** | 22:00 Пт – 22:00 Вс | 23:00 Пт – 23:00 Вс | **Глубина стакана ниже на 20–35 %**; шире спреды и выше проскальзывание |
+
+Key facts: 40–50 % - объёма BTC в рабочие часы США; 14:30–17:30 - пересечение Лондон – Нью-Йорк (CET); 16:00 ET - фиксинг референтной цены ETF; 20–35 % - тоньше стакан в выходные
+
+## 🇺🇸 Как часы расчётов американских спотовых ETF влияют на волатильность?
+
+После запуска спотовых биткоин-ETF в США в 2024 году и роста их активов до десятков миллиардов долларов к 2026 году две временные точки стали ключевыми в микроструктуре рынка:
+
+1. **Открытие фондового рынка США (14:30 UTC / 15:30 CET):** Ночные ценовые разрывы между регулируемыми американскими фьючерсами, премаркетом ETF и глобальным спотом синхронизируются, регулярно создавая один из самых сильных 15-минутных всплесков реализованной волатильности за сутки.
+2. **Час референтного фиксинга (20:00–21:00 UTC / 21:00–22:00 CET):** Эмитенты спотовых ETF рассчитывают дневную стоимость чистых активов (NAV) по регулируемым индексным ставкам на **16:00 ET**. Хеджирование заявок на выпуск и погашение паёв заметно поднимает спотовый оборот даже после закрытия европейских офисов.
+
+Когда в такие переходные окна на деривативных рынках накоплено избыточное кредитное плечо, резкие импульсы быстро перерастают в каскады принудительных закрытий. Подробнее этот механизм разобран в материалах [кредитное плечо и ликвидации на крипторынке](https://cryptoczechia.com/ru/stati/plecho-i-likvidacii-uroki-noyabrya/) и [каскад ликвидаций при падении Биткоина ниже 42 000 долларов](https://cryptoczechia.com/ru/stati/bitkoin-pod-42000-likvidacii-4-dekabrya/). Термины «плечо», «ликвидация» и «проскальзывание» объяснены в нашем [криптословаре](https://cryptoczechia.com/ru/slovar/).
+
+## 📉 Почему в выходные и между сессиями чаще возникают резкие ценовые тени?
+
+Регулируемые биткоин-фьючерсы на CME с 29 мая 2026 года торгуются круглосуточно, с короткой технической паузой в будни и двухчасовой на выходных ([CME Group](https://investor.cmegroup.com/news-releases/news-release-details/cme-group-launch-247-cryptocurrency-futures-and-options-trading)). Но после закрытия традиционных площадок Лондона и Нью-Йорка в пятницу вечером институциональные маркет-мейкеры сокращают экспозицию. В итоге **1% глубина рынка** (суммарный объём заявок в пределах 1 % от средней цены) по выходным регулярно падает на **20–35 %**.
+
+В более тонком стакане рыночный ордер того же размера вызывает заметно большее проскальзывание в воскресенье утром, чем в среду днём. Схожее расширение спредов наблюдается в тихой зоне между закрытием Нью-Йорка и открытием Токио (**21:00–00:00 UTC**). Следить за этими колебаниями в кронах и евро можно на нашей странице [курс биткоина онлайн](https://cryptoczechia.com/ru/kurs-bitkoina/). Базовые принципы работы самой сети Биткоина разобраны в нашем вводном гиде [что такое Биткоин и как он устроен](https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/).
+
+*Материал носит исключительно образовательный и информационный характер и не является инвестиционной рекомендацией или торговым сигналом.*
+
+**По теме:** [что на самом деле двигает курс биткоина: 8 сил рынка](https://cryptoczechia.com/ru/stati/kak-ustroen-kriptorynok-chto-dvigaet-kurs-bitkoina/).
+
+Full article: https://cryptoczechia.com/ru/stati/bitkoin-torgovye-sessii-tokio-london-nyu-jork-2026/
+
+Sources:
+- [Банк международных расчётов (BIS): Микроструктура и фрагментация крипторынков](https://www.bis.org/)
+- [Комиссия по ценным бумагам и биржам США (SEC): Методология референтных ставок спотовых...](https://www.sec.gov/)
+- [Европейский центральный банк (ECB): Анализ структуры рынка и ликвидности цифровых активов](https://www.ecb.europa.eu/)
+- [Kaiko Research: Исследования микроструктуры и внутридневной ликвидности Биткоина](https://research.kaiko.com/)
+- [CME Group](https://investor.cmegroup.com/news-releases/news-release-details/cme-group-launch-247-cryptocurrency-futures-and-options-trading)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
+---
+
+## Мошенничество с QR-кодами, подмена адреса (address poisoning) и звонки «из банка» в Чехии (2026): признаки Полиции ЧР и ČBA и чек-лист из 5 пунктов
+URL: https://cryptoczechia.com/ru/stati/moshennichestvo-qr-podmena-adresa-banki-chehiya-2026/ | Category: bezpecnost | Updated: 2026-12-09
+
+**По данным Чешской банковской ассоциации (ČBA) и Полиции Чешской Республики (Policie ČR), в 2026 году социальной инженерии и подмене реквизитов принадлежит главная доля финансовых потерь жителей Чехии.** Злоумышленники не взламывают банковское шифрование. Они используют привычки людей: быстрое сканирование **QR Platba**, копирование адреса из истории кошелька и доверие срочному звонку с подменённым номером банка или полиции.
+
+> **Главное:** QR-код нужен для оплаты, а не для получения возврата. Подмена адреса срабатывает, только если копировать его из истории, поэтому сверяйте все символы. Ни банк, ни полиция никогда не попросят перевести деньги на «безопасный счёт».
+
+![Смартфон, сканирующий QR-код оплаты, рядом с аппаратным кошельком и предупреждением о безопасности](img:qr-scam-cz-2026 "Никогда не сканируйте QR-код для получения возврата средств и всегда сверяйте криптоадрес целиком перед подписью. Иллюстративное фото.")
+
+## Как работают схемы с QR-кодами, address poisoning и звонками «из банка»?
+
+Три схемы формируют основную массу инцидентов, о которых регулярно предупреждают Полиция ЧР, ČBA и Национальное управление по кибербезопасности Чехии (NÚKIB):
+
+| Вид атаки | Как работает схема | Признаки по версии Policie ČR / ČBA | Немедленная защита |
+| :--- | :--- | :--- | :--- |
+| **Поддельный QR-код (Quishing / QR Platba)** | Наклейка поверх QR на паркомате или счёте, либо QR «для возврата денег», который формирует исходящий платёж или ведёт на фейковый BankID | Просят отсканировать QR-код, чтобы **получить** деньги; адрес сайта не совпадает с доменом банка | В приложении банка проверяйте IBAN, сумму и получателя; QR служит для оплаты, а не для зачисления |
+| **Address poisoning (Криптоактивы)** | Злоумышленник шлёт нулевую или микротранзакцию с похожего адреса, у которого совпадают первые 4–6 и последние 4–6 символов | Неожиданный нулевой перевод в истории; жертва копирует адрес из истории, а не из адресной книги | Сверяйте **весь** адрес целиком; отправляйте только на сохранённые адреса |
+| **Лжебанкир / лжеполицейский (Вишинг)** | Звонящий подменяет номер чешского банка или полиции, сообщает о «кредите на ваше имя» и требует перевести деньги на «безопасный счёт» (*záchranný účet*) или в криптомат | Искусственная спешка, запрет говорить сотрудникам банка, просьба подтвердить BankID или установить удалённый доступ | Сразу положите трубку и перезвоните по официальному номеру с обратной стороны карты |
+
+## 🔐 Почему address poisoning особенно опасен для владельцев криптокошельков?
+
+В публичных блокчейнах автоматические боты отслеживают исходящие переводы в реальном времени. Через несколько секунд после вашей транзакции мошенник генерирует адрес с теми же начальными и конечными символами и отправляет вам нулевую или копеечную транзакцию, чтобы поддельный адрес оказался наверху истории.
+
+При следующем переводе пользователь копирует адрес из истории, проверяет только первые и последние четыре символа и безвозвратно отправляет средства злоумышленнику. Подробнее о базовой защите личных ключей читайте в материалах [как работает seed-фраза из 12 слов](https://cryptoczechia.com/ru/stati/seed-fraza-12-slov-kak-rabotaet/) и [криптомошенничество в Чехии](https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/).
+
+## Какие красные флаги при звонках «из банка» выделяют Полиция ЧР и ČBA?
+
+Полиция ЧР и ČBA формулируют два жёстких правила для всех жителей Чехии:
+
+- **Ни один чешский банк, Чешский национальный банк (ČNB) или Полиция ЧР никогда не попросят перевести деньги на «безопасный счёт» (*záchranný účet*)**, снять наличные для внесения в криптомат (*bitcoinmat*) или установить программы удалённого доступа (AnyDesk, TeamViewer).
+- **Номер звонящего легко подменить (spoofing).** Даже если на экране отображается настоящий номер вашего банка или отделения полиции, любой неожиданный звонок с требованием срочно подтвердить платёж или вход через BankID, это мошенничество.
+
+Если звонящий или SMS подталкивают к «инвестиционной платформе» или «возврату крипты», проверьте компанию в [списке предупреждений ČNB](https://cryptoczechia.com/ru/stati/preduprezhdeniya-cnb-proverit-licenziyu/) и в [реестре лицензированных криптосервисов](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/) и посмотрите разбор [мошеннические SMS в Чехии: как распознать](https://cryptoczechia.com/ru/stati/moshennicheskie-sms-v-chehii-kak-raspoznat/).
+
+## ✅ Какие 5 пунктов нужно проверить перед подтверждением любого перевода?
+
+Прежде чем нажать «подтвердить» в банковском приложении или на [аппаратном кошельке](https://cryptoczechia.com/ru/stati/bitkoin-koshelek/), выполните пять шагов:
+
+1. **Сверьте адрес полностью:** В криптопереводах проверяйте **все символы** (включая середину строки) на экране аппаратного кошелька и берите реквизиты из сохранённой адресной книги, а не из входящей истории.
+2. **Проверьте расшифровку QR-платежа:** При сканировании чешского *QR Platba* смотрите на номер счёта, код банка, точную сумму в CZK и имя получателя. Помните: **QR-код нужен для списания, а не для получения возврата.**
+3. **Разорвите сценарий спешки:** При тревожном звонке от «банка» или «следователя» положите трубку, подождите 30 секунд и сами наберите официальный номер с оборота вашей карты.
+4. **Не передавайте коды и удалённый доступ:** Никому не диктуйте коды из SMS/BankID, не вводите seed-фразу на сайтах и не включайте демонстрацию экрана по просьбе «поддержки».
+5. **Сделайте тестовый перевод:** Перед отправкой крупной суммы в блокчейне переведите минимальный тест, убедитесь в его получении по другому каналу связи и только затем отправляйте основной объём.
+
+## 🚨 Что делать немедленно, если вы стали жертвой мошенников в Чехии?
+
+Для банковских переводов критична каждая минута: сразу звоните на **круглосуточную линию своего банка**, блокируйте карты и мобильный банкинг и запросите отзыв платежа. Затем обратитесь в **Полицию ЧР (158)**, подготовив все доказательства: номера телефонов, время звонков, скриншоты переписки, номера счетов и хеши транзакций в блокчейне (**TXID**).
+
+Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
+
+*Материал носит информационный характер и не является юридической, налоговой или инвестиционной консультацией.*
+
+## Источники
+
+Full article: https://cryptoczechia.com/ru/stati/moshennichestvo-qr-podmena-adresa-banki-chehiya-2026/
+
+Sources:
+- [Национальное управление по кибербезопасности Чехии (NÚKIB): публичные предупреждения](https://nukib.gov.cz/)
+- [Чешский национальный банк (ČNB): защита прав потребителей и список предупреждений](https://www.cnb.cz/en/supervision-financial-market/consumer-protection/)
+- [Полиция ЧР: киберпреступность и предупреждения о лжебанкирах](https://www.policie.cz/clanek/kyberkriminalita.aspx)
+- [Чешская банковская ассоциация (ČBA): Кибертест и правила безопасного банкинга](https://cbaonline.cz/)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---

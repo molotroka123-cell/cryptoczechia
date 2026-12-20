@@ -58,6 +58,15 @@ On **1 January 2026**, Czechia abolished the 40 million CZK exemption cap for sh
 
 Full article: https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/
 
+Sources:
+- [e-Sbírka: Act No. 32/2025 Sb. (Czech cryptoasset tax amendment)](https://e-sbirka.gov.cz/sb/2025/32)
+- [Finanční správa: Coordination Committee 04/26 — cryptoasset tax exemption (PDF)](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [Finanční správa: 2026 tax changes (40M CZK cryptoasset cap)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-novinky-pro-rok-2026)
+- [EUR-Lex: Council Directive (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [Czech Ministry of Finance: 2027 state budget (386 bn CZK deficit)](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085)
+- [ČSÚ (Czech Statistical Office): AI use in Czech companies and among the population](https://csu.gov.cz/)
+- [ČNB (Czech National Bank): labour market and productivity analysis](https://www.cnb.cz/cs/)
+
 ---
 
 ## Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership (CC-RES-2026-02)
@@ -96,6 +105,13 @@ The paper describes the reported figures without inferring causal relationships 
 **Why these five countries.** Chainalysis's Eastern Europe region has ten countries, six of them EU member states: Bulgaria, Czechia, Hungary, Poland, Romania and Slovakia [R16]. This edition covers five of the six. Hungary is left for the next edition because its national texts were not checked against primary sources by the cut-off date.
 
 Full article: https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/
+
+Sources:
+- [Telegraph, English summary](https://telegra.ph/Crypto-in-Five-Central-and-Eastern-European-Countries-Under-MiCA-Licences-Taxes-and-Ownership-CC-RES-2026-02-12-16)
+- [Medium, column by Daniil Samsonov](https://medium.com/@molotroka228/poland-and-romania-have-zero-home-mica-licences-what-that-means-for-crypto-users-in-central-europe-25216151ba31)
+- [DEV Community, counting method with code](https://dev.to/kbunkovskyi_cryptoczechia/counting-mica-licences-yourself-30-lines-of-python-on-the-esma-register-5479)
+- [Internet Archive copy, English](https://web.archive.org/web/20261216134922/https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
+- [Internet Archive copy of the ESMA file used](https://web.archive.org/web/20261216135103/https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv)
 
 ---
 
@@ -150,6 +166,24 @@ Example. Tomáš paid in 48,000 CZK for six years running and then urgently need
 ### Who offers a DIP
 
 Full article: https://cryptoczechia.com/articles/special-issue-3-dip-staking-parking-prague-2026/
+
+Sources:
+- [Act No. 256/2004 Sb.](https://www.zakonyprolidi.cz/cs/2004-256)
+- [Act No. 586/1992 Sb.](https://www.zakonyprolidi.cz/cs/1992-586)
+- [information of the GFŘ (General Financial Directorate) of 31 March 2022](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/informace-stanoviska-a-sdeleni/2022/informace-gfr-k-danovemu-posouzeni)
+- [Coordination Committee material of 29 April 2026](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [Financial Administration's information](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
+- [Road Traffic Act](https://www.zakonyprolidi.cz/cs/2000-361)
+- [Eligot review of 6 December 2026](https://www.fintag.cz/2026/12/06/dlouhodoby-investicni-produkt-eligot-proveril-39-nabidek/)
+- [Rozbité prasátko comparison](https://rozbiteprasatko.cz/dip-srovnani/)
+- [Portu magazine of 11 February 2026](https://magazin.portu.cz/41-nesmertelny-bitcoin/)
+- [iShares Bitcoin ETP from BlackRock](https://magazin.portu.cz/novinka-blackrock-bitcoin-etp-v-nabidce-portu/)
+- [e15, 6 Aug 2026](https://www.e15.cz/byznys/finance-a-bankovnictvi/banky-se-vrhaji-na-bitcoin-umozni-nakup-kryptomeny-pres-mobilni-aplikaci-1434775)
+- [Taxero](https://taxero.cz/blog/zdaneni-stakingu-defi-kryptomeny)
+- [supported the bill](https://advokatnidenik.cz/2026/09/17/nove-povinnosti-poskytovatelu-sluzeb-s-kryptoaktivy-snemovni-vybor-podporil/)
+- [Chamber print 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
+- [source](https://www.vinegret.cz/727972/sistema-platnoi-parkovki-v-prage-vozobnovila-rabotu-posle-kiberataki)
+- [City Council resolution No. 1376 of 22 June 2026](https://cdn.parking.praha.eu/parking-praha/2026/08/Usneseni-Rady-HMP-c.1376.pdf)
 
 ---
 
@@ -206,6 +240,24 @@ MiCA sets the basic rule in Article 59: no one may provide crypto-asset services
 The NBS describes its own procedure in three stages: before the application, preparing and submitting it, and after submission. Some details:
 
 Full article: https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/
+
+Sources:
+- [ESMA: Markets in Crypto-Assets Regulation and the interim MiCA register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [EUR-Lex: Regulation (EU) 2023/1114 (MiCA)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114)
+- [ČNB: MiCA, the ČNB granted crypto licences to 11 entities (1 July 2026, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: End of the MiCA transitional period as of 1 July 2026 (in Czech)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Zákony pro lidi: Act No. 31/2025 Sb., on the digitalisation of the financial market](https://www.zakonyprolidi.cz/cs/2025-31)
+- [NBS: Crypto-assets, end of the transitional period and new rules from 30.12.2025 (in Sl...](https://nbs.sk/aktuality/kryptoaktiva-koniec-prechodneho-obdobia-a-nove-pravidla-od-30-12-2025/)
+- [NBS: MiCA Act, transitional period shortened to 12 months (in Slovak)](https://nbs.sk/aktuality/mica-zakon-skratenie-prechodneho-obdobia-na-12-mesiacov/)
+- [NBS FAQ: When will it be necessary to obtain a permit to provide crypto-asset services?](https://nbs.sk/en/faq/what-kind-of-authorization-registration-is-necessary-for-the-provision-of-crypto-asset-services-in-slovakia/)
+- [NBS: Before preparation of a request (CASP licensing)](https://nbs.sk/en/before-preparation-of-a-request/)
+- [NBS: Cross-border business in crypto-assets (in Slovak)](https://nbs.sk/dohlad-nad-financnym-trhom/dohlad/kryptoaktiva/cezhranicne-podnikanie/)
+- [NBS: Financial institutions on the crypto-asset market (in Slovak)](https://nbs.sk/dohlad-nad-financnym-trhom/dohlad/kryptoaktiva/posobenie-financnych-institucii-na-trhu-s-kryptoaktivami/)
+- [NBS: Crypto after MiCA, six licensed providers in Slovakia (29 July 2026, in Slovak)](https://nbs.sk/aktuality/kryptoaktiva-po-mica-na-slovensku-posobi-sest-licencovanych-poskytovatelov-investicne-riziko-zostava/)
+- [NBS: Several crypto platforms operate in Slovakia without authorisation (27 April 2026,...](https://nbs.sk/aktuality/viacere-kryptoplatformy-posobia-na-slovensku-bez-opravnenia/)
+- [NBS: Database of supervised entities, crypto-asset market](https://subjekty.nbs.sk/sk/?s=1414)
+- [Slov-Lex: Act No. 248/2024 Z. z. on certain obligations and powers in the area of crypt...](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2024/248/)
+- [TASR / Teraz.sk: From Wednesday, crypto services only by licensed entities (31 December...](https://www.teraz.sk/spravy/nbs-od-stredy-mozu-krypto-sluzby-pos/930541-clanok.html)
 
 ---
 
@@ -269,6 +321,12 @@ Czechia has 12 home records in ESMA's interim MiCA register (CSV file of 10 Dece
 - [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 - [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence. Některým nařídila okamžitě skončit, 28.10.2026](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
 
+Sources:
+- [ČNB: ČNB vydala prvních šest povolení podle nařízení MiCA, 11.02.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vydala-prvnich-sest-povoleni-podle-narizeni-MiCA-00001/)
+- [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence. Některým nařídila okamžitě skon...](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
+
 ---
 
 ## Czech Crypto Tax Year-End Checklist Before 31 December 2026: 100k Cap, 3-Year Lots, EMT Trap & DAC8 Export
@@ -329,6 +387,10 @@ How the three filing deadlines are calculated, and who must file at all, is expl
 - [Finanční správa ČR and GFŘ Coordination Committee 04/26 (29 April 2026)](https://financnisprava.gov.cz/)
 - EUR-Lex: Council Directive (EU) 2023/2226 (DAC8) & Reasoned Opinion INFR(2026)0032 (19 Nov 2026)
 
+Sources:
+- [e-Sbírka: Income Tax Act No. 586/1992 Coll. (§ 4(1)(zj), zk), § 4(3), § 10, § 16, § 38g)](https://www.e-sbirka.cz/sb/1992/586)
+- [Finanční správa ČR and GFŘ Coordination Committee 04/26 (29 April 2026)](https://financnisprava.gov.cz/)
+
 ---
 
 ## MiCA Stablecoin & EMT Compliance Heading Into 2027: Early-January Wind-Downs, 2 Czech EMI Filings, and USDC vs. USDT
@@ -384,6 +446,11 @@ More on MiCA and licensing is in our [regulation section](https://cryptoczechia.
 - [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence. Některým nařídila okamžitě skončit, 28.10.2026](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
 - [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
 
+Sources:
+- [ESMA: ESMA sets out supervisory expectations on services related to unauthorised stable...](https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-supervisory-expectations-services-related-unauthorised)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence. Některým nařídila okamžitě skon...](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
+
 ---
 
 ## Efficiency of the Czech Cryptocurrency Market After MiCA: Supply Structure, Transaction Costs, and Tax Transparency (CC-RES-2026-01 v2.0)
@@ -425,6 +492,24 @@ Direct ČNB licences do not equal total legal supply. Readers can check any prov
 - **202 total active CASPs** legally serving Czechia as of 3 December 2026 (excluding 2 register entries carrying an end date). See our live [Czech MiCA register](https://cryptoczechia.com/licensed-crypto-providers/) and [MiCA register tracker](https://cryptoczechia.com/research/mica-register-tracker/).
 
 Full article: https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/
+
+Sources:
+- [Czech National Bank (ČNB) — JERRS Register & MiCA Transition Disclosures](https://www.cnb.cz/cnb/jerrs)
+- [European Securities and Markets Authority (ESMA) — MiCA Interim Register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [EUR-Lex — Regulation (EU) 2023/1114 on Markets in Crypto-Assets (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
+- [EUR-Lex — Directive (EU) 2023/2226 on Administrative Cooperation in Taxation (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [EUR-Lex — Regulation (EU) 2023/1113 Transfer of Funds Regulation (TFR)](https://eur-lex.europa.eu/eli/reg/2023/1113/oj)
+- [e-Sbírka — Czech Income Tax Act No. 586/1992 Coll. (2026 consolidated text)](https://www.e-sbirka.cz/sb/1992/586)
+- [e-Sbírka — Act No. 164/2013 Coll. on International Cooperation in Tax Administration (D...](https://www.e-sbirka.cz/sb/2013/164)
+- [Financial Administration of the Czech Republic (Finanční správa ČR)](https://financnisprava.gov.cz/)
+- [Ministry of Finance of the Czech Republic (MF ČR)](https://www.mfcr.cz/)
+- [Financial Analytical Office (FAÚ) — AML Act No. 253/2008 Coll.](https://fau.gov.cz/)
+- [Bank for International Settlements (BIS) — Crypto Market Microstructure Research](https://www.bis.org/)
+- [Eurostat — EU Digital & Financial Statistics](https://ec.europa.eu/eurostat)
+- [10.5281/zenodo.25097217](https://doi.org/10.5281/zenodo.25097217)
+- [OECD — Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/en/topics/sub-issues/crypto-asset-reporting-framework.html)
+- [molotroka123-cell/cryptoczechia-research-mica-2026](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026)
+- [cryptoczechia-research-mica-2026](https://molotroka123-cell.github.io/cryptoczechia-research-mica-2026/)
 
 ---
 
@@ -487,6 +572,10 @@ The spouse credit (*sleva na manžela/manželku*) of 24,840 Kč per year (2,070 
 4.  **Documentation:** The working spouse must attach a declaration from the non-working or low-income spouse confirming their income status.
 
 Full article: https://cryptoczechia.com/articles/czech-tax-credits-and-deductions-2026-2027-complete-checklist/
+
+Sources:
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 35ba, § 35bb, § 35c (znění...](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Finanční správa: Daň z příjmů fyzických osob – Obecné informace (slevy na dani, daňové...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/obecne-informace)
 
 ---
 
@@ -558,6 +647,12 @@ Growth of the register copy itself is steady. CASP Tracker's change history show
 
 Full article: https://cryptoczechia.com/articles/mica-register-czech-republic-december-2026/
 
+Sources:
+- [press release of 19 October 2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [ESMA's MiCA page](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [CASP Tracker](https://casptracker.eu)
+- [public repository](https://github.com/CASP-Tracker/mica-register-data)
+
 ---
 
 ## Czech crypto tax audit checklist (2026): exact documents Finanční správa asks for to prove the 3-year test, 100,000 CZK limit and FIFO cost basis
@@ -622,6 +717,13 @@ More guides, deadlines and calculators are collected in our [crypto tax section]
 
 Full article: https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/
 
+Sources:
+- [e-Sbírka: Act No. 586/1992 Coll., Income Taxes Act (§ 4, § 10, § 38)](https://www.e-sbirka.cz/sb/1992/586)
+- [e-Sbírka: Act No. 32/2025 Coll. (Crypto-asset tax exemptions effective 15 February 2025)](https://www.e-sbirka.cz/sb/2025/32)
+- [e-Sbírka: Act No. 280/2009 Coll., Tax Code (§ 92, § 148)](https://www.e-sbirka.cz/sb/2009/280)
+- [EUR-Lex: Council Directive (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [Finanční správa ČR: Unified Exchange Rates & Individual Income Tax](https://www.financnisprava.cz/)
+
 ---
 
 ## EU Travel Rule and self-hosted wallets in Czechia (2026): the €1,000 threshold, CASP checks and ČNB/FAÚ enforcement
@@ -679,6 +781,13 @@ From 2026 onward, Travel Rule records also sit alongside **DAC8** tax reporting 
 ## Sources
 
 Full article: https://cryptoczechia.com/articles/eu-travel-rule-self-hosted-wallets-czechia-2026/
+
+Sources:
+- [EUR-Lex: Regulation (EU) 2023/1113 on information accompanying transfers of funds and c...](https://eur-lex.europa.eu/eli/reg/2023/1113/oj)
+- [European Banking Authority (EBA): Travel Rule Guidelines (EBA/GL/2024/11)](https://www.eba.europa.eu/publications-and-media/press-releases/eba-issues-travel-rule-guidance-tackle-money-laundering-and-terrorist-financing-transfers-funds-and)
+- [e-Sbírka: Act No. 253/2008 Coll. (Czech AML Act)](https://e-sbirka.gov.cz/sb/2008/253)
+- [Czech National Bank (ČNB): Crypto-asset Market Supervision](https://www.cnb.cz/en/supervision-financial-market/)
+- [Financial Analytical Office (FAÚ): AML/CFT Information](https://fau.gov.cz/)
 
 ---
 
@@ -753,6 +862,18 @@ To check the lists, FAÚ recommends the [EU Sanctions Map](https://www.sanctions
 
 Full article: https://cryptoczechia.com/articles/bank-account-frozen-czechia-sanctions-what-to-do/
 
+Sources:
+- [Act No. 69/2006 Coll. on the implementation of international sanctions, Zákony pro lidi...](https://www.zakonyprolidi.cz/cs/2006-69)
+- [FAÚ: Exemptions from sanctions (Czech)](https://www.fau.gov.cz/cs/rozcestnik/mezinarodni-sankce/vyjimky-ze-sankci-173)
+- [FAÚ: Request for removal from the sanctions list (Czech)](https://www.fau.gov.cz/cs/rozcestnik/mezinarodni-sankce/zadost-o-vyneti-z-mezinarodniho-sankcniho-seznamu)
+- [FAÚ: Answers to frequently asked questions on implementing international sanctions (Cze...](https://fau.gov.cz/assets/cs/cmsmedia/Odpov%C4%9Bdi%20na%20%C4%8Dasto%20kladen%C3%A9%20dotazy%2017-03-2.pdf)
+- [FAÚ page on international sanctions](https://www.fau.gov.cz/cs/rozcestnik/mezinarodni-sankce)
+- [Constitutional Court: resolution III. ÚS 2941/26 of 12 Nov 2026 (NALUS, Czech)](https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2941-26_1)
+- [Novinky](https://www.novinky.cz/clanek/domaci-ustavni-soud-odmitl-stiznost-ruskeho-podniku-pro-spravu-majetku-v-zahranici-40612371)
+- [České noviny (ČTK)](https://www.ceskenoviny.cz/zpravy/us-odmitl-stiznost-ruskeho-podniku-kvuli-zmrazeni-penez-na-ceskem-uctu/2911861)
+- [Seznam Zprávy](https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-soud-odmitl-stiznost-ruskeho-podniku-kvuli-zmrazeni-penez-na-ceskem-uctu-322346)
+- [EU Sanctions Map](https://www.sanctionsmap.eu/)
+
 ---
 
 ## How to get a crypto licence in the Czech Republic: CASP authorisation under MiCA (formerly VASP)
@@ -822,6 +943,15 @@ Credit institutions, central securities depositories (for custody only), investm
 - the type of crypto-asset the services relate to.
 
 Full article: https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/
+
+Sources:
+- [Regulation (EU) 2023/1114 (MiCA), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng)
+- [Act No. 31/2025 Coll. on the digitalisation of the financial market, Zákony pro lidi (C...](https://www.zakonyprolidi.cz/cs/2025-31)
+- [ČNB: authorisation and approval proceedings, crypto-asset markets (Czech)](https://www.cnb.cz/cs/dohled-financni-trh/vykon-dohledu/povolovaci-a-schvalovaci-rizeni/trhy-s-kryptoaktivy/)
+- [ČNB: contact point for notifications and applications under MiCA, 4 March 2026 (Czech,...](https://www.cnb.cz/export/sites/cnb/cs/dohled-financni-trh/.galleries/vykon_dohledu/povolovaci_schvalovaci_rizeni/download/kontaktni_misto_MiCA.pdf)
+- [ČNB: end of the MiCA transitional period, notice of 15 June 2026 (Czech)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [ČNB: CNB granted crypto licences to 11 entities, 1 July 2026 (Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: three months after the end of the transitional period, 19 October 2026 (Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 
 ---
 
@@ -916,6 +1046,11 @@ Banks from European Union countries operating in Czechia through a branch are in
 
 Full article: https://cryptoczechia.com/articles/czech-deposit-insurance-100000-euro-what-if-a-bank-fails/
 
+Sources:
+- [GSFT, "Výše náhrady"](https://www.garancnisystem.cz/vyse-nahrady)
+- [GSFT, "Pojištěné vklady"](https://www.garancnisystem.cz/pojistene-vklady)
+- [GSFT, "Probíhající výplaty"](https://www.garancnisystem.cz/probihajici-vyplaty)
+
 ---
 
 ## Tax Return or Annual Settlement: What a Czech Employee Does for 2026
@@ -980,6 +1115,12 @@ The list in the law is longer and depends on the kind of deduction. While it is 
 From the text of the law and the Financial Administration's explanations, these cases follow:
 
 Full article: https://cryptoczechia.com/articles/czech-employee-tax-return-or-annual-settlement-2026/
+
+Sources:
+- [Act No. 586/1992 Coll. on income taxes: sections 35ba, 38g, 38ch, 38j, 38k, 38l (versio...](https://www.zakonyprolidi.cz/cs/1992-586/zneni-20260801)
+- [Act No. 180/2026 Coll.: amendments to section 38g, section 31 (transitional provisions)...](https://www.zakonyprolidi.cz/cs/2026-180)
+- [Financial Administration: general information for employees and employers (page dated 1...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/obecne-informace)
+- [Financial Administration: current questions and answers on tax from employment (page da...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi/2026/aktualni-dotazy-a-odpovedi-k-dani-z)
 
 ---
 
@@ -1065,6 +1206,24 @@ The effect on your bill depends on region, tariff and consumption. A model examp
 
 Full article: https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/
 
+Sources:
+- [MPSV: Minimum wage in 2027 will rise to CZK 24,900](https://mpsv.gov.cz/minimalni-mzda-v-roce-2027-vzroste-na-24-900-korun)
+- [Financial Administration: DAC8 implementation](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
+- [MPSV notice no. 171/2026 Coll.](https://www.zakonyprolidi.cz/cs/2026-171)
+- [no. 356/2025 Coll.](https://www.zakonyprolidi.cz/cs/2025-356)
+- [Financial Administration](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+- [press release](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-177)
+- [MPSV](https://mpsv.gov.cz/vlada-schvalila-valorizaci-duchodu-prumerny-duchod-vzroste-na-22-196-korun-k-tomu-duchodci-obdrzi-jednorazove-2-000-korun-navic)
+- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-221)
+- [md.gov.cz](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Poslanecka-snemovna-schvalila-zmrazeni-cen-dalnicn)
+- [ERÚ](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
+- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-180)
+- [no. 396/2025 Coll.](https://www.zakonyprolidi.cz/cs/2025-396)
+- [no. 184/2026 Coll.](https://www.zakonyprolidi.cz/cs/2026-184)
+- [Financial Administration](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/vlada-schvalila-eet-2-0)
+- [MF ČR](https://mf.gov.cz/cs/dane-a-ucetnictvi/dane/danova-a-celni-legislativa/2026/inflacni-koeficient-pro-dan-z-nemovitych-veci-zust-64563)
+
 ---
 
 ## Bank blocked a crypto transfer in Czechia (2026): SEPA transfers, why banks freeze payments and how to avoid AML issues
@@ -1095,6 +1254,11 @@ Since 1 July 2026 only authorised or properly notified firms may offer crypto se
 
 ## Sources
 
+- [e-Sbírka: Czech AML Act No. 253/2008 Coll.](https://www.e-sbirka.cz/sb/2008/253)
+- [EUR-Lex: Regulation (EU) 2023/1114 (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
+- [Czech National Bank: Financial Market Supervision](https://www.cnb.cz/en/supervision-financial-market/)
+
+Sources:
 - [e-Sbírka: Czech AML Act No. 253/2008 Coll.](https://www.e-sbirka.cz/sb/2008/253)
 - [EUR-Lex: Regulation (EU) 2023/1114 (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
 - [Czech National Bank: Financial Market Supervision](https://www.cnb.cz/en/supervision-financial-market/)
@@ -1162,6 +1326,10 @@ Review broader fiscal adjustments ahead of 2027 in our analysis of [January 2027
 
 Full article: https://cryptoczechia.com/articles/czech-osvc-sro-crypto-tax-accounting-2026-2027/
 
+Sources:
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 2a, § 4, § 7a (znění od 01...](https://www.zakonyprolidi.cz/cs/1992-586)
+- [ČSSZ: OSVČ v paušálním režimu (výše paušálních záloh 2026)](https://www.cssz.gov.cz/osvc-v-pausalnim-rezimu)
+
 ---
 
 ## Czech Banks and Crypto Exchange Transfers (2026–2027): AML Checks, SEPA, and Preventing Account Freezes
@@ -1215,6 +1383,11 @@ New to Czech banking as a foreigner? Our [guide to Czech bank accounts for forei
 - Financial Analytical Office (FAÚ — Czech AML Act No. 253/2008 Coll.): https://fau.gov.cz/
 - ESMA MiCA Interim Register: https://www.esma.europa.eu/
 - [Zákony pro lidi: Zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu, § 9 a § 18 (znění od 01.11.2026)](https://www.zakonyprolidi.cz/cs/2008-253)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+
+Sources:
+- [Zákony pro lidi: Zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů...](https://www.zakonyprolidi.cz/cs/2008-253)
 - [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026, 15.06.2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 - [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
 
@@ -1273,6 +1446,12 @@ DAC8 places obligations on platforms, not individuals. Your own duty to declare 
 - [Grant Thornton: DAC 8 — new obligation for crypto platforms and their users in 2026](https://www.grantthornton.cz/en/news/dac-8-new-obligation-for-crypto-platforms-and-their-users-in-2026/)
 - [ARROWS: MiCA, DAC8, DORA and Travel Rule — 2026 compliance for Czech crypto exchanges](https://arws.cz/news-at-arrows/mica-dac8-dora-and-travel-rule)
 - [Wikipedia: Directive on Administrative Co-operation in the field of Taxation](https://en.wikipedia.org/wiki/Directive_on_Administrative_Co-operation_in_the_field_of_Taxation_(2011/16))
+
+Sources:
+- [crypto.news: EU gives Czechia and Spain two months to act on DAC8](https://crypto.news/eu-dac8-czechia-spain-crypto-tax-reporting/)
+- [Grant Thornton: DAC 8 — new obligation for crypto platforms and their users in 2026](https://www.grantthornton.cz/en/news/dac-8-new-obligation-for-crypto-platforms-and-their-users-in-2026/)
+- [ARROWS: MiCA, DAC8, DORA and Travel Rule — 2026 compliance for Czech crypto exchanges](https://arws.cz/news-at-arrows/mica-dac8-dora-and-travel-rule)
+- [Wikipedia: Directive on Administrative Co-operation in the field of Taxation](https://en.wikipedia.org/wiki/Directive_on_Administrative_Co-operation_in_the_field_of_Taxation_(2011/16)
 
 ---
 
@@ -1338,6 +1517,12 @@ The firm must stop operating in Czechia and move clients' crypto-assets and fund
 - [CNB: End of the MiCA transitional period on 1 July 2026 (Czech)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 - [CMS Expert Guide to Crypto Regulation: Czech Republic](https://cms.law/en/int/expert-guides/cms-expert-guide-to-crypto-regulation/czech-republic)
 
+Sources:
+- [CNB: MiCA — three months after the end of the transitional period for CASPs (19 Oct 202...](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [CNB: MiCA — CNB granted crypto licences to 11 entities (Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [CNB: End of the MiCA transitional period on 1 July 2026 (Czech)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [CMS Expert Guide to Crypto Regulation: Czech Republic](https://cms.law/en/int/expert-guides/cms-expert-guide-to-crypto-regulation/czech-republic)
+
 ---
 
 ## Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap
@@ -1389,6 +1574,15 @@ For 2025, the limit was shared between crypto-assets, securities and business sh
 Because the amendment originated as an MP's amendment and contains no transitional provisions, it raised practical questions. Some of them were resolved by a paper discussed at the coordination committee with the Chamber of Tax Advisers on 29 April 2026. The GFŘ agreed with the conclusions of its authors. In summary:
 
 Full article: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/
+
+Sources:
+- [e-Sbírka (the official Collection of Laws): Act No. 32/2025 Coll.](https://e-sbirka.gov.cz/sb/2025/32)
+- [Financial Administration: Coordination Committee 04/26 — Exemption of income from the t...](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [Financial Administration: Tax changes for 2026 (5 January 2026, in Czech)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-novinky-pro-rok-2026)
+- [Financial Administration: Exemption of income from the transfer of crypto-assets for co...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+- [EUR-Lex: Council Directive (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [Grant Thornton: DAC 8 — new obligation for crypto platforms and their users in 2026](https://www.grantthornton.cz/en/news/dac-8-new-obligation-for-crypto-platforms-and-their-users-in-2026/)
+- [Financial Administration](https://www.financnisprava.cz/)
 
 ---
 
@@ -1450,6 +1644,16 @@ The Financial Administration states:
 ## ⚠️ Typical mistakes
 
 Full article: https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/
+
+Sources:
+- [Financial Administration: general information on personal income tax](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/obecne-informace)
+- [Financial Administration: press release on returns filed in the basic 2026 deadline](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/financni-sprava-v-zakladni-lhute-obdrzela-pres-1-6-mil)
+- [Financial Administration: time is running out to file, electronically until 4 May 2026](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/krati-se-cas-na-podani-danoveho-priznani)
+- [Financial Administration: a week to the end of the paper deadline (penalties and interest)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/dan-z-prijmu-za-rok-2025-tyden-do-konce-lhuty)
+- [Act No. 586/1992 Coll., Income Tax Act, section 2 (taxpayers, 183 days)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Act No. 280/2009 Coll., Tax Code, sections 33 and 36 (counting and extending deadlines)](https://www.zakonyprolidi.cz/cs/2009-280)
+- [MOJE daně](https://adisspr.mfcr.cz/)
+- [Financial Administration (Finanční správa)](https://www.financnisprava.cz/)
 
 ---
 
@@ -1527,6 +1731,16 @@ The European Securities and Markets Authority (**ESMA**) maintains the **Interim
 
 Full article: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/
 
+Sources:
+- [ČNB: MiCA — ČNB granted crypto licences to 11 entities (1 July 2026, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Notice — End of the transitional period under the MiCA regulation as of 1 July 202...](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [ČNB: ČNB issued the first six authorisations under the MiCA regulation (11 February 202...](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vydala-prvnich-sest-povoleni-podle-narizeni-MiCA-00001/)
+- [ČNB: Lists of regulated and registered entities (JERRS)](https://www.cnb.cz/cnb/jerrs)
+- [ESMA: Markets in Crypto-Assets Regulation (MiCA) and the interim register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [EUR-Lex: Regulation (EU) 2023/1114 (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
+- [e-Sbírka (the official Collection of Laws): Act No. 31/2025 Coll., on the digitalisatio...](https://e-sbirka.gov.cz/sb/2025/31)
+- [Kurzy.cz: MiCA — three months after the end of the transitional period (ČNB press relea...](https://zpravy.kurzy.cz/880104-mica-tri-mesice-po-konci-prechodneho-obdobi-pro-poskytovatele-sluzeb-s-kryptoaktivy-casp/)
+
 ---
 
 ## Crypto in the Czech tax return: where to report it, deadlines and records
@@ -1593,6 +1807,14 @@ For the 2025 tax year the Financial Administration publishes these deadlines:
 - **by 1 July 2026**: six months for a tax adviser or attorney (an adviser may also file within the basic deadline).
 
 Full article: https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/
+
+Sources:
+- [Financial Administration: General information on personal income tax (deadlines, filing...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/obecne-informace)
+- [Financial Administration: Annex 2 to the 2025 personal income tax return, form 5405/P2...](https://financnisprava.gov.cz/assets/tiskopisy/5405-P2_21.pdf)
+- [GFŘ: Information on the tax treatment of cryptocurrency transactions (ref. 18809/22/710...](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf)
+- [Financial Administration: Exemption of income from the paid transfer of crypto-assets (...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+- [Financial Administration: Coordination committee 04/26, exemption of income from the tr...](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [e-Sbírka: Act No. 32/2025 Coll.](https://e-sbirka.gov.cz/sb/2025/32)
 
 ---
 
@@ -1668,6 +1890,15 @@ The same principle applies in Europe: checking the licence comes first. How to d
 
 Full article: https://cryptoczechia.com/articles/crypto-in-dubai-2026-tax-vara-moving-from-czechia/
 
+Sources:
+- [Czech Ministry of Finance](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)
+- [Emirates 24|7](https://www.emirates247.com/business/uae-cements-status-as-global-crypto-hub-second-in-world-for-cryptocurrency-adoption-in-2026/5400)
+- [Unlock Blockchain](https://www.unlock-bc.com/en/vara-licensed-vasps-commercial-reality)
+- [Arabian Business](https://www.arabianbusiness.com/finance/dubai-virtual-asset-trading)
+- [Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)
+- [KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)
+- [Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)
+
 ---
 
 ## The Netherlands adopts its new box 3 tax: directly held crypto taxed on yearly value growth from 2029
@@ -1708,6 +1939,13 @@ For a resident of Czechia without Dutch tax status nothing changes before 2029; 
 - [Mr FOB: Box 3 2028, wat verandert er](https://www.financieelonafhankelijkblog.nl/box-3-2028-vermogensbelasting/).
 - [Taxence: Eerste Kamer stemt in met nieuw box 3-stelsel](https://www.taxence.nl/nieuws/eerste-kamer-stemt-in-met-nieuw-box-3-stelsel/).
 - [CryptoCzechia: CC-RES-2026-02](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/).
+
+Sources:
+- [Eerste Kamer: Senaat kiest voor vermogenswinstbelasting](https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor)
+- [Eerste Kamer: Wet werkelijk rendement box 3 (36.748)](https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box)
+- [Bitcoin Magazine: Dutch Senate passes tax on unrealized crypto gains from 2029](https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029)
+- [Mr FOB: Box 3 2028, wat verandert er](https://www.financieelonafhankelijkblog.nl/box-3-2028-vermogensbelasting/)
+- [Taxence: Eerste Kamer stemt in met nieuw box 3-stelsel](https://www.taxence.nl/nieuws/eerste-kamer-stemt-in-met-nieuw-box-3-stelsel/)
 
 ---
 
@@ -1760,6 +1998,11 @@ Absence from the register does not by itself mean the service is fraudulent: it 
 - [ESMA: Statement warning consumers of risks of using unauthorised crypto providers (PDF)](https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf).
 - [ESMA: Markets in Crypto-Assets Regulation (MiCA), interim register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica#InterimMiCARegister).
 - [CryptoCzechia: CC-RES-2026-02](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/), ESMA data of 10 Dec 2026.
+
+Sources:
+- [ESMA: ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
+- [ESMA: Statement warning consumers of risks of using unauthorised crypto providers (PDF)](https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf)
+- [ESMA: Markets in Crypto-Assets Regulation (MiCA), interim register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica#InterimMiCARegister)
 
 ---
 
@@ -1821,5 +2064,9 @@ For long-term holders (>3 years) or small investors (≤100,000 CZK annual proce
 Yes. Under **EU Regulation 2023/1114 (MiCA)**, a CASP authorized by the Czech National Bank (ČNB) can notify its home regulator and passport services across all EU/EEA member states, including Slovakia and Poland, without obtaining a separate local license.
 
 Full article: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/
+
+Sources:
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
 
 ---
