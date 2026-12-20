@@ -670,6 +670,10 @@ Buying 0.01 BTC at Futurum would have cost about **CZK 483 less** at the quoted 
 
 We checked the two listings in sequence around 5 pm Prague time on 19 December 2026. The estimates exclude extra fees and rounding to available banknotes. [Download the rates and calculations for all 12 locations (CSV)](/assets/data/czech-bitcoin-atms-2026-12-19.csv).
 
+**Is the detour worth it?** Suppose the extra trip costs CZK 60. In Ostrava that would wipe out the CZK 58.80 difference when selling 0.01 BTC. When buying, the saving after travel would be CZK 423.03. In Prague, buying at NC Eden cost CZK 53.79 less in our sample, while selling at Galerie Myšák would have paid CZK 43.34 more. In Brno the purchase prices differed by just CZK 0.34.
+
+[Compare all three cities (JSON)](/assets/data/bitcoin-atm-city-pairs-2026-12-19.json). We rounded each amount to two decimal places before subtracting. The travel cost is hypothetical.
+
 ## How to check the provider and keep records
 
 - Find the legal entity in the terms and [check its MiCA authorisation](article:licence). Match the name, domain and permitted services. Ask what identification you will need.
@@ -684,15 +688,7 @@ We selected 12 locations from one network’s [Bitcoinmat directory](https://bit
 
 ### Where can I sell bitcoin for cash in Czechia?
 
-Look for a two-way ATM with a Prodej button. Our sample of the Bitcoinmat network has 12 addresses in Prague, Brno, Ostrava, Plzeň, Liberec, Olomouc, České Budějovice, Hradec Králové and Pardubice. For Prague see our [separate ATM guide](article:atm).
-
-### How much can I cash out without ID?
-
-On Bitcoinmat, Level 0 needs a first name, surname and verified phone number, with a cumulative limit of CZK 24,000. Above that you need ID and a selfie. Other operators, such as Bit.plus, check identity every time.
-
-### How do I know the machine has enough cash?
-
-On the 12 listings we opened on 19 December, the CZK cash balance read N/A. Ask the operator before you go: *Kolik korun dostanu po odečtení
+Look for a two-way ATM with a Prodej button. Our sample of the Bitcoinmat network has 12 addresses in Prague, Brno, Ostrava, Pl
 
 ---
 

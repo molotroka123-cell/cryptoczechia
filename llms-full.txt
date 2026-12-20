@@ -3424,7 +3424,7 @@ The law has no separate rule for buying crypto-assets with cash. A bitcoin ATM o
 ---
 
 ### Czechia vs Slovakia vs Poland: Crypto Taxes & MiCA Licensing Compared (2026–2027)
-URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/ | Published: 2026-12-13 | Updated: 2026-12-15
+URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/ | Published: 2026-12-13 | Updated: 2026-12-20
 
 **Direct answer:** Among Central Europe's three core EU markets in 2026–2027, **Czechia** is the most favorable jurisdiction for long-term individual crypto holders (**0% tax after 3 years** up to 40M CZK/year, plus **0% up to 100,000 CZK** annual proceeds under Act No. 32/2025 Sb.), **Poland** offers simplicity with a **flat 19% PIT-38** and no health insurance surcharge (zero holding exemption), while **Slovakia** taxes crypto gains on its general **19% / 25% / 30% / 35%** scale plus **16% health contributions** in 2026–2027, with no time-test exemption. Under **EU MiCA**, all three states rely on national CASP licensing (ČNB, NBS, KNF) plus cross-border EU passporting.
 
@@ -6882,7 +6882,7 @@ Zvláštní pravidlo pro nákup kryptoměn za hotovost zákon nemá. Provozovate
 ---
 
 ### Daně z kryptoměn a MiCA 2026–2027: srovnání Česka, Slovenska a Polska
-URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko-2026/ | Published: 2026-12-13 | Updated: 2026-12-15
+URL: https://cryptoczechia.com/cs/clanky/dane-krypto-mica-cesko-slovensko-polsko-2026/ | Published: 2026-12-13 | Updated: 2026-12-20
 
 **Přímá odpověď:** Ve střední Evropě má v letech 2026–2027 nejvýhodnější režim pro dlouhodobé držitele **Česko** (**0 % daň po 3 letech** do ročního limitu hrubých příjmů 40 mil. Kč + **0 % do 100 000 Kč** ročně podle zákona č. 32/2025 Sb.). **Polsko** uplatňuje rovnou sazbu **19 % (PIT-38)** bez časového testu, ale krypto-krypto směny nedaní. **Slovensko** daní zisky z kryptoměn obecnou sazbou **19 % / 25 % / 30 % / 35 %** a zdravotním odvodem **16 %** v letech 2026–2027, bez časového testu.
 
@@ -10369,7 +10369,7 @@ Binance в комментарии WuBlockchain признала недостат
 ---
 
 ### Налоги на крипту и MiCA в 2026–2027: сравнение Чехии, Словакии и Польши
-URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptu-i-mica-chehiya-slovakiya-polsha-2026/ | Published: 2026-12-13 | Updated: 2026-12-15
+URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptu-i-mica-chehiya-slovakiya-polsha-2026/ | Published: 2026-12-13 | Updated: 2026-12-20
 
 **Короткий ответ:** Из трёх ключевых стран Центральной Европы в 2026–2027 годах лучшей юрисдикцией для долгосрочных инвесторов остаётся **Чехия** (**0 % после 3 лет владения** с потолком 40 млн Kč/год + **0 % до 100 000 Kč** годовой выручки по закону № 32/2025 Sb.). **Польша** удобна для активных трейдеров (**19 % PIT-38**, обмены крипта-крипта не облагаются до выхода в фиат). В **Словакии** прибыль облагается по общей шкале (**19 / 25 / 30 / 35 %**) плюс **медвзнос 16 %** в 2026–2027 годах, без теста владения.
 

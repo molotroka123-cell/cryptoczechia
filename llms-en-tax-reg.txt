@@ -1797,7 +1797,7 @@ Absence from the register does not by itself mean the service is fraudulent: it 
 ---
 
 ## Czechia vs Slovakia vs Poland: Crypto Taxes & MiCA Licensing Compared (2026–2027)
-URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/ | Category: dane | Updated: 2026-12-15
+URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/ | Category: dane | Updated: 2026-12-20
 
 **Direct answer:** Among Central Europe's three core EU markets in 2026–2027, **Czechia** is the most favorable jurisdiction for long-term individual crypto holders (**0% tax after 3 years** up to 40M CZK/year, plus **0% up to 100,000 CZK** annual proceeds under Act No. 32/2025 Sb.), **Poland** offers simplicity with a **flat 19% PIT-38** and no health insurance surcharge (zero holding exemption), while **Slovakia** taxes crypto gains on its general **19% / 25% / 30% / 35%** scale plus **16% health contributions** in 2026–2027, with no time-test exemption. Under **EU MiCA**, all three states rely on national CASP licensing (ČNB, NBS, KNF) plus cross-border EU passporting.
 
@@ -1859,7 +1859,6 @@ Yes. EU **DAC8** mandates automatic reporting of user identities and crypto tran
 - Czech National Bank (ČNB) — Register of Crypto-Asset Service Providers (MiCA, Dec 2026)
 - National Bank of Slovakia (NBS) — MiCA CASP Supervision Portal
 - Polish Personal Income Tax Act (Ustawa o PIT, Art. 30b — PIT-38) & EU Directive (EU) 2023/2226 (DAC8)
-- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
-- [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subje
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026
 
 ---

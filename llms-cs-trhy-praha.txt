@@ -905,6 +905,10 @@ Kdo chtěl koupit 0,01 BTC, zaplatil by podle zveřejněných kurzů ve Futuru z
 
 Kurzy jsme odečetli postupně 19. prosince 2026 kolem 17. hodiny. Výpočet nezahrnuje případné další poplatky ani zaokrouhlení podle dostupných bankovek. [Stáhnout kurzy a výpočty pro všech 12 míst (CSV)](/assets/data/czech-bitcoin-atms-2026-12-19.csv).
 
+**Vyplatí se kvůli kurzu jet jinam?** Pokud by vás cesta navíc stála 60 Kč, v Ostravě by při prodeji 0,01 BTC spolkla celý rozdíl 58,80 Kč. Při nákupu by po odečtení cesty zůstalo 423,03 Kč. V Praze vycházel nákup v NC Eden o 53,79 Kč levněji, při prodeji byste v Galerii Myšák dostali o 43,34 Kč více. V Brně činil rozdíl při nákupu jen 34 haléřů.
+
+[Porovnání tří měst (JSON)](/assets/data/bitcoin-atm-city-pairs-2026-12-19.json) vychází z částek zaokrouhlených před odečtením na haléře. Cena cesty je modelová.
+
 ## Jak prověřit směnárnu a co si uložit
 
 - V podmínkách najděte provozovatele a [ověřte jeho oprávnění podle MiCA](article:licence). Porovnejte obchodní jméno, doménu a rozsah služeb. Předem se zeptejte, jaký doklad budete potřebovat.
@@ -921,15 +925,7 @@ Z [katalogu Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat) jsme vybrali 12 m�
 
 Hledejte obousměrný bitcoinmat s tlačítkem Prodej. V našem vzorku sítě Bitcoinmat je 12 adres v Praze, Brně, Ostravě, Plzni, Liberci, Olomouci, Českých Budějovicích, Hradci Králové a Pardubicích. Pro Prahu máme [samostatný přehled](article:atm).
 
-### Kolik korun vyberu bez dokladu?
-
-V síti Bitcoinmat vyžaduje úroveň 0 jméno, příjmení a ověřený telefon, souhrnný limit úrovně je 24 000 Kč. Výš je potřeba doklad a selfie. Jiní provozovatelé, například Bit.plus, ověřují totožnost pokaždé.
-
-### Jak zjistím, že má automat dost hotovosti?
-
-U 12 míst, která jsme 19. prosince otevřeli, bylo pole se zůstatkem korun označeno N/A. Před cestou se proto zeptejte provozovatele: *Kolik korun dostanu po odečtení všech poplatků? Je v automatu dost hotovosti?*
-
-### Jak ov
+##
 
 ---
 
