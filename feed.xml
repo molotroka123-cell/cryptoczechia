@@ -28,7 +28,7 @@
   <item><title>Two data-security stories: crypto rushes to post-quantum protection while Czechia's interior ministry recovers from a cyberattack</title><link>https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/</guid>
     <pubDate>Fri, 18 Dec 2026 11:30:00 +0100</pubDate><category>Security</category>
-    <dc:creator>Daniil Samsonov</dc:creator>
+    <dc:creator>Daniil Samsonov</dc:creator><dc:creator>Elle Ceškova</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-pq-race-dec2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Binance, Zcash, Solana and JPMorgan set post-quantum dates, while Czechia's interior ministry needs weeks to months to rebuild after an attack.</description></item>
   <item><title>Cash limits in the Czech Republic 2026: CZK 270,000 a day, EUR 10,000 at the border and what changes in 2027</title><link>https://cryptoczechia.com/articles/cash-limits-czech-republic-2026/</link>
@@ -52,13 +52,13 @@
   <item><title>ESMA asks clients to check whether their crypto provider holds a MiCA licence</title><link>https://cryptoczechia.com/articles/esma-calls-investors-check-crypto-provider-mica-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/esma-calls-investors-check-crypto-provider-mica-2026/</guid>
     <pubDate>Thu, 17 Dec 2026 11:00:00 +0100</pubDate><category>Regulation</category>
-    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator><dc:creator>Daniil Samsonov</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-esma-check-provider-2026-12.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>On 15 December 2026 ESMA asked clients to check that their crypto provider holds a MiCA licence. What they risk and how to find a firm in the register.</description></item>
   <item><title>Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership (CC-RES-2026-02)</title><link>https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/</guid>
     <pubDate>Wed, 16 Dec 2026 14:00:00 +0100</pubDate><category>Research</category>
-    <dc:creator>Roman Belkov (Procházka)</dc:creator>
+    <dc:creator>Roman Belkov (Procházka)</dc:creator><dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-cc-research-2026-02.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Crypto in Czechia, Slovakia, Poland, Romania and Bulgaria under MiCA: register records, tax rules, ownership and exchange data. Paper CC-RES-2026-02.</description></item>
   <item><title>Binance has no trading pairs left in koruna, zloty or leu: what the exchange data shows</title><link>https://cryptoczechia.com/articles/binance-has-no-trading-pairs-in-koruna-zloty-or-leu/</link>
@@ -76,13 +76,13 @@
   <item><title>Special issue 4: who holds your bitcoin after MiCA, and what 165,000 Prague flats really mean</title><link>https://cryptoczechia.com/articles/issue-3-crypto-custody-165000-flats-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/issue-3-crypto-custody-165000-flats-2026/</guid>
     <pubDate>Mon, 14 Dec 2026 19:00:00 +0100</pubDate><category>Markets</category>
-    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <dc:creator>Daniil Samsonov</dc:creator><dc:creator>Kostiantyn Bunkovskyi</dc:creator><dc:creator>Roman Belkov (Procházka)</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-tri-temy-2026-12-13b.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>CryptoCzechia special issue: who holds your coins after MiCA, a checklist for vetting a service, and what is behind the 165,000 flats in Prague's pipeline.</description></item>
   <item><title>Special issue 3: a 48,000 CZK DIP deduction, tax on staking and parking in Prague</title><link>https://cryptoczechia.com/articles/special-issue-3-dip-staking-parking-prague-2026/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/special-issue-3-dip-staking-parking-prague-2026/</guid>
     <pubDate>Sun, 13 Dec 2026 18:00:00 +0100</pubDate><category>Tax</category>
-    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <dc:creator>Daniil Samsonov</dc:creator><dc:creator>Kostiantyn Bunkovskyi</dc:creator><dc:creator>Roman Belkov (Procházka)</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-tri-temy-2026-12-13.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Three stories from CryptoCzechia: the 48,000 CZK DIP deduction and Bitcoin ETPs, tax on staking and airdrops, and parking in Prague: zones, permits, fines.</description></item>
   <item><title>How Eric Trump Lost $1 Billion in 15 Months During the Crypto Crash — and What It Means Under EU MiCA</title><link>https://cryptoczechia.com/articles/eric-trump-lost-1-billion-crypto-crash-2026/</link>
@@ -94,7 +94,7 @@
   <item><title>Czech inflation at 2.4%: what is getting pricier and what it means for your money</title><link>https://cryptoczechia.com/articles/czech-inflation-november-2026-what-is-getting-pricier/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/czech-inflation-november-2026-what-is-getting-pricier/</guid>
     <pubDate>Sun, 13 Dec 2026 14:52:02 +0100</pubDate><category>Markets</category>
-    <dc:creator>Daniil Samsonov</dc:creator>
+    <dc:creator>Daniil Samsonov</dc:creator><dc:creator>Elle Ceškova</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-inflace-listopad-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Czech inflation in November 2026 was 2.4% (ČSÚ). What got pricier and cheaper, why services outpace goods, and what it means for rent and savings.</description></item>
   <item><title>Czechia vs Slovakia vs Poland: Crypto Taxes &amp; MiCA Licensing Compared (2026–2027)</title><link>https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/</link>
@@ -106,13 +106,13 @@
   <item><title>Week in Czechia: should Czechia cut crypto profit taxes and how AI is reshaping Czech jobs in 2026</title><link>https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/</guid>
     <pubDate>Sun, 13 Dec 2026 01:43:12 +0100</pubDate><category>Tax</category>
-    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <dc:creator>Daniil Samsonov</dc:creator><dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-dve-temy-2026-12-13.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Should Czechia cut taxes on crypto profits (3-year test, 100,000 CZK threshold, 15%/23%, 40M CZK cap)? And how AI is changing Czech jobs, per ČSÚ and ČNB.</description></item>
   <item><title>Week in Czechia: bitcoin after the crash, inflation at 2.4% and the first fall in mortgage rates in 8 months</title><link>https://cryptoczechia.com/articles/week-in-czechia-12-december-2026-bitcoin-inflation-mortgages/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/articles/week-in-czechia-12-december-2026-bitcoin-inflation-mortgages/</guid>
     <pubDate>Sat, 12 Dec 2026 19:49:30 +0100</pubDate><category>Markets</category>
-    <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
+    <dc:creator>Daniil Samsonov</dc:creator><dc:creator>Kostiantyn Bunkovskyi</dc:creator><dc:creator>Roman Belkov (Procházka)</dc:creator>
     <media:content url="https://cryptoczechia.com/og/en-tri-temy-2026-12-12.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
     <description>Week in Czechia: bitcoin's crash and rebound, 2.4% inflation in November, the ČNB meeting on 17 December and the first fall in mortgage rates in 8 months.</description></item>
   <item><title>Crypto licence in Slovakia: 6 NBS-authorised firms and how to check any crypto service</title><link>https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/</link>
