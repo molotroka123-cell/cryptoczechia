@@ -49,7 +49,6 @@ On Friday bitcoin dipped to $50,018, its lowest in almost three years (CNBC, Coi
 - A new 8-K or other SEC filing mentioning a margin call, extra collateral or a sale.
 - Statements from the company or the lender.
 - Bitcoin near the $49,200 to $51,500 and $50,000 to $51,000 zones cited by CNBC and the LO:TECH analyst ([live bitcoin price](/bitcoin-price/)); the margin-call level itself is redacted.
-- Where the company's coins are actually held: see [Trump Media's 575 BTC and the custodian dispute](/articles/trump-media-575-btc-anchorage-custodian-dispute/).
 
 This is not investment advice and not a forecast.
 

@@ -49,7 +49,6 @@ URL: https://cryptoczechia.com/ru/stati/trump-media-margin-call-25-mln-bitkoin-z
 - Новый отчёт 8-K или другой документ в SEC с упоминанием margin call, допзалога или продажи.
 - Заявления компании или кредитора.
 - Цена биткоина вблизи уровней 49 200–51 500 и 50 000–51 000, которые назвали CNBC и аналитик LO:TECH ([курс биткоина онлайн](/ru/kurs-bitkoina/)); уровень margin call в документе скрыт.
-- Где на самом деле лежат биткоины компании: см. [Trump Media, 575 BTC и спор о кастодиане](/ru/stati/trump-media-575-btc-anchorage-kastodian/).
 
 Это не инвестиционная рекомендация и не прогноз.
 
