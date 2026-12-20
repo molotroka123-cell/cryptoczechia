@@ -3194,6 +3194,175 @@ No. Authorisation concerns the provider, not the price of the coin. The ČNB rep
 
 ---
 
+### KYC and AML in Czechia: what a crypto exchange can ask, from what amount, and when it is too much
+URL: https://cryptoczechia.com/articles/crypto-exchange-kyc-aml-what-they-can-ask-czechia-2026/ | Published: 2026-12-20 | Updated: 2026-12-20
+
+You walk into a Prague exchange office with EUR 2,500 to buy bitcoin. The cashier takes your passport, then asks for a bank statement for the last three months: "Where does the money come from?" You do not have it, there is a queue behind you, and you wonder: is this normal or too much?
+
+> **Short answer:** above **EUR 1,000** (about CZK 24,500) the service must verify who you are, and for large amounts or higher risk it may ask where the money comes from. A seed phrase, passwords, remote access to your computer and an "unlock fee" are never legitimate, at any amount.
+
+%%facts: EUR 1,000|identification and wallet-check threshold; EUR 15,000|threshold for mandatory customer due diligence on a one-off deal; 10 years|how long the service keeps your data; EUR 0|threshold for data exchange between two licensed services%%
+
+The law states amounts in euros. The CZK figures below are approximate (about CZK 24.5 per euro); the actual rate depends on the day.
+
+## What can anyone be asked from the first crown?
+
+In some cases a service must identify you regardless of the amount. Under Act No. 253/2008 Coll. (Section 7(2)) these are:
+
+- **Starting a business relationship.** You open a permanent account on a platform or sign a contract: ID is required immediately, even if the first purchase is EUR 50.
+- **A suspicious transaction.** If the service has doubts, it checks you even at EUR 100.
+
+A plain question such as "why are you making this transaction" is also part of customer due diligence: the purpose of the transaction is part of the check (Section 9(2)).
+
+For a one-off purchase without an account the general identification threshold is exactly **EUR 1,000** (Section 7(1)). However, the service may set **its own lower threshold** based on its risk assessment (Section 7(4)). So "we ask for ID from EUR 500" may be a company rule, not a violation. The threshold cannot be raised above EUR 1,000.
+
+> **Trap:** "The law doesn't require ID below EUR 1,000, so they have no right to ask." They do: the service sets a lower limit itself and that is legal. Real overreach looks different, see the table below.
+
+## 🔢 What changes at EUR 1,000 and EUR 15,000?
+
+| Amount | In CZK (approx.) | What the service may do |
+| :--- | :--- | :--- |
+| any | any | identification when you open an account (business relationship) or on a suspicious transaction (Section 7(2)) |
+| above **EUR 1,000** | about CZK 24,500 | identification from a document, face matched to the photo (Section 7(1), Section 8) |
+| transfer to your own wallet above **EUR 1,000** | about CZK 24,500 | check that the address is yours (Regulation 2023/1113, Articles 14 and 16) |
+| one-off deal of **EUR 15,000 or more** | about CZK 368,000 | full customer due diligence including source of funds (Section 9(1)(a)) |
+| any amount involving a PEP, high-risk country, suspicion | any | enhanced due diligence (Section 9a) |
+
+Two figures people mix up: **EUR 2,000** is the threshold for casinos and does not apply to crypto exchange, and **EUR 10,000** in the act concerns cash deals and precious metals, not cryptocurrency.
+
+In practice services add up linked transactions. Buy EUR 600 today and EUR 700 an hour later and you may be asked for documents as for a deal above EUR 1,000.
+
+## 💼 Source of funds: when is the question normal?
+
+Establishing the source of funds is part of customer due diligence (Section 9(2)(e)). Whether it is reasonable in your case depends on the amount and your profile.
+
+- **Typical case:** you buy EUR 3,000 and pay from your own Czech account. Often "salary and savings" is enough, and sometimes the service sees it from the bank payment itself.
+- **From EUR 15,000** or when the risk is higher: the service may ask for a document. A bank statement, income confirmation, tax return, sale, gift or inheritance contract, or proof of selling earlier crypto all fit.
+- **PEP** (public officials, their families and close associates, Section 4(5)): the service must also find out the **origin of the wealth** (Section 9(2)(f)) and may not carry out the transaction without knowing the source (Section 15(2)).
+
+A statement covering the amount you are depositing is fine. Five years of statements from every card, or letters from relatives for a small purchase with no risk signs, is too much.
+
+> **Trap:** a document with extra data. They asked for proof of income and you send a full statement with all your shopping, medicine and subscriptions. Black out everything unrelated and leave your name, the period and the relevant payments. Under the GDPR data minimisation principle the service may collect only what the purpose needs.
+
+How Czech banks look at crypto-related money is covered in [Czech banks and crypto in 2026](article:czech-banks-crypto-2026). The related cash side is in [cash limits in Czechia 2026](article:cash-limits-cz-2026).
+
+## 🔑 Transfer to your own wallet: what is the ownership check?
+
+Regulation (EU) 2023/1113 (the Travel Rule) has applied since 30 December 2024. For transfers between a licensed service and a personal (self-hosted) address the rule is this: above **EUR 1,000** the service must take "adequate measures" to assess whether the address is owned or controlled by you (Article 14(5) when sending, Article 16(2) when receiving).
+
+Usually this means you sign a short message with your wallet key or send a small test transfer. Neither the key nor a seed phrase is entered anywhere. The signature proves you hold the key without revealing it.
+
+Between two licensed services, sender and recipient data is passed on from any amount. Full breakdown: [Travel Rule and self-hosted wallets in Czechia](article:travel-rule-cz-2026).
+
+> **Trap:** "To verify your wallet, send us your seed phrase." Ownership is checked by a signature or a test transfer. Only a thief needs the seed phrase.
+
+## 🚫 When can a service refuse, and why may it not explain?
+
+The act obliges a service to refuse a transaction or a business relationship if it cannot complete identification or customer due diligence (Section 15(1)). Typical reasons: you did not show a document, did not explain where the money came from, or for a PEP the source stayed unknown.
+
+Why might the reason not be given? The service and its staff must keep confidential everything related to suspicious transaction reports and their investigation (Section 38(1)). The client may be told that the AML act was applied only after certain deadlines or with the consent of the FAÚ (Section 39). So a bare "we cannot process this" does not mean you are accused of anything. The service may simply have lacked documents.
+
+What you can ask is different: **where and when your money will be returned** if the service already holds it, and what data it keeps. Identification and due diligence data is kept for **10 years** (Section 16(1)), so a request to "delete everything" will not be fulfilled for that part.
+
+> **Trap:** "They refused me, so I'm blacklisted." An AML refusal is not a verdict. Find out what was missing and come back with documents, or choose another licensed service.
+
+## ⛔ What is never legitimate: scam signs
+
+None of these follows from the anti-money-laundering act or the EU regulation. If you hear any of them, you are probably not talking to a service but to a scammer.
+
+- **A seed phrase (12 or 24 words) or a private key.** It is access to all your funds; no regulator or exchange asks for it.
+- **Passwords, SMS codes, two-factor codes.**
+- **Remote access to your computer or phone** (AnyDesk, TeamViewer and similar).
+- **A "verification fee" or an unlock fee.** A legitimate check is free.
+- **A "verification" crypto transfer to somebody else's wallet.** A real check is a signature or a micro-transfer to the **service's** address, with the amount stated by the service inside your account.
+- **A selfie with unrelated documents,** or documents for a third party. They are turning you into a front man for someone else's account.
+- **Urgency and secrecy:** "do it within an hour or we freeze it, tell nobody".
+
+> **Trap:** a call "from the FAÚ" or "from the ČNB". The FAÚ itself publishes warnings about scammers posing as its staff. No authority asks for money, passwords or a seed phrase by phone.
+
+We covered typical schemes in the [guide to crypto scams](article:podvody) and in the case of a [fake exchange support scam for 6 million](article:support-impostor-scam). Before sending documents, check the licence using [how to check a crypto service licence](article:licence).
+
+## ⚖️ Table: legitimate or too much
+
+| What they ask | Verdict |
+| :--- | :--- |
+| Passport or ID above EUR 1,000 | Legitimate |
+| Face matched to the photo | Legitimate |
+| Home address, date of birth | Legitimate |
+| "Why are you making this transaction?" | Legitimate |
+| Source of funds for a large amount (from EUR 15,000) | Legitimate |
+| Message signature or micro-transfer to prove your wallet above EUR 1,000 | Legitimate |
+| A statement for the amount you deposit | Normal |
+| Years of statements from all accounts for a small purchase | Too much |
+| Letters from relatives and tax returns for an ordinary purchase | Too much |
+| Passport copy via messenger or e-mail instead of the account | Too much, leak risk |
+| Seed phrase or private key | Scam |
+| Password, SMS code, 2FA code | Scam |
+| Remote access to your computer | Scam |
+| Fee for verification or unlocking | Scam |
+| Crypto sent to a third-party address "to verify" | Scam |
+| Selfie with unrelated documents | Scam |
+
+## 🛡️ Your rights: what to ask and where to complain
+
+1. **Ask who the operator is.** Name, licence or registration number, contacts. Check the licence in the regulator's register, not from a logo on the site.
+2. **Ask why they need the document.** The service must tell you the purposes of processing (GDPR, Article 13) and may collect only what is necessary (Article 5(1)(c)).
+3. **Request a copy of your data.** GDPR Article 15 gives you the right to know what data about you is processed. The usual deadline for an answer is one month (Article 12(3)).
+4. **Complaint about data processing:** the Office for Personal Data Protection (ÚOOÚ), via the online form on its website, or data box qkbaa2n or posta@uoou.gov.cz.
+5. **Complaint about a financial institution:** the Czech National Bank accepts a detailed description of the problem through the form on cnb.cz, at podatelna@cnb.cz or via data box 8tgaiej; the deadline for a reply is 30 days. The ČNB does not decide individual disputes: those go to the Financial Arbitrator (finarbitr.gov.cz) or a court.
+6. **The FAÚ** supervises compliance with the AML act (Section 35) and publishes warnings for the public. It does not resolve disputes with a specific exchange, so for a complaint about a service start with the ČNB, the ÚOOÚ or the arbitrator.
+
+## ✔️ Quick checklist
+
+- Check the service's licence before sending any documents.
+- Send documents only through the client account, not a messenger.
+- Black out the irrelevant parts of a statement.
+- Seed phrase, passwords, remote access: no, at any amount.
+- Ask why a document is needed and keep the correspondence.
+- Transfer to your own wallet above EUR 1,000: message signature or micro-transfer.
+- Large amount (from EUR 15,000): prepare the source of funds beforehand.
+
+## Frequently asked questions
+
+### Can a crypto exchange in Czechia demand a passport for a EUR 500 purchase?
+
+The general legal threshold is **EUR 1,000** (Section 7(1) of Act No. 253/2008 Coll.), but a service may set a lower one based on risk (Section 7(4)). For a permanent account ID is required regardless of the amount.
+
+### What should I do if an exchange asks me to prove the source of funds?
+
+Show a document that explains exactly that amount: a statement, a sale contract, an income confirmation. Black out unrelated lines and send it through your client account. If in doubt, ask on what basis they ask.
+
+### Do I have to prove that a wallet is mine when withdrawing crypto?
+
+Above EUR 1,000 to a personal address, yes; Regulation (EU) 2023/1113 requires it. A message signature or a test transfer is enough, and no seed phrase is needed.
+
+### Why did the exchange refuse me and not say why?
+
+The service must keep secret anything related to suspicious transaction reports and investigations (Section 38) and may not be able to state the reason. Ask what you need to provide and how your money will be returned.
+
+### Can scammers hide behind KYC?
+
+Yes. A real check never asks for a seed phrase, passwords, remote access, a verification fee or a "verification" transfer to a third-party address.
+
+### How do I get a copy of my data from a service?
+
+Send a GDPR Article 15 request to support or the data protection officer. The deadline is up to a month. If they do not answer, file a complaint with the ÚOOÚ.
+
+*This material is informational and is not legal advice.*
+
+Daily Czechia briefings: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Sources
+
+- [Act No. 253/2008 Coll. on certain measures against money laundering (zakonyprolidi.cz, Czech)](https://www.zakonyprolidi.cz/cs/2008-253)
+- [Regulation (EU) 2023/1113 on information accompanying transfers of funds and crypto-assets (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng)
+- [Financial Analytical Office (FAÚ): information and warnings](https://fau.gov.cz/)
+- [Czech National Bank: complaints about financial institutions](https://www.cnb.cz/cs/verejnost/kontakty/stiznosti-na-financni-instituce/index.html)
+- [ÚOOÚ: online complaint form on personal data protection violations](https://uoou.gov.cz/online-formular-pro-podani-stiznosti-na-poruseni-predpisu-na-ochranu-osobnich-udaju)
+- [Regulation (EU) 2016/679 (GDPR), Articles 5, 12, 13, 15 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+
+---
+
 ### Cash limits in the Czech Republic 2026: CZK 270,000 a day, EUR 10,000 at the border and what changes in 2027
 URL: https://cryptoczechia.com/articles/cash-limits-czech-republic-2026/ | Published: 2026-12-18 | Updated: 2026-12-18
 
@@ -6481,6 +6650,175 @@ Ne. Povolení se týká poskytovatele, ne ceny kryptoměny. ČNB opakuje, že ne
 
 ---
 
+### KYC a AML v Česku: co smí kryptosměnárna chtít, od jaké částky a kdy už je to moc
+URL: https://cryptoczechia.com/cs/clanky/kyc-aml-kryptosmenarna-co-smi-chtit-2026/ | Published: 2026-12-20 | Updated: 2026-12-20
+
+Přijdete do pražské směnárny s 2 500 eur, že si koupíte bitcoin. Pokladní si vezme pas a pak chce ještě výpis z účtu za tři měsíce: „Odkud ty peníze jsou?“ Nemáte ho s sebou, za vámi stojí fronta a ptáte se: je to normální, nebo přehnané?
+
+> **Hlavní věc:** od částky nad **1 000 eur** (zhruba 24 500 Kč) musí služba ověřit vaši totožnost a při vysokých částkách a zvýšeném riziku se smí ptát, odkud peníze jsou. Seed frázi, hesla, vzdálený přístup k počítači a „poplatek za odblokování“ nesmí chtít nikdo a při žádné částce.
+
+%%facts: 1 000 €|limit identifikace a ověření peněženky; 15 000 €|limit povinné kontroly klienta při jednorázovém obchodu; 10 let|doba uchování údajů službou; 0 €|limit pro předávání údajů mezi dvěma licencovanými službami%%
+
+Zákon uvádí částky v eurech. Přepočet na koruny je orientační (zhruba 24,5 Kč za euro), skutečný kurz závisí na dni.
+
+## Na co se smějí ptát každého, od první koruny?
+
+Existují případy, kdy musí služba zjistit totožnost bez ohledu na částku. Podle zákona č. 253/2008 Sb. (§ 7 odst. 2) jde o:
+
+- **Vznik obchodního vztahu.** Založíte si na platformě trvalý účet nebo podepíšete smlouvu: občanský průkaz se chce hned, i když první nákup je za 50 eur.
+- **Podezřelý obchod.** Má-li služba pochybnosti, kontroluje vás i při 100 eurech.
+
+Do kontroly klienta patří i prostá otázka „proč tuto operaci děláte“: účel obchodu je součástí kontroly (§ 9 odst. 2).
+
+U jednorázového nákupu bez účtu je obecný limit identifikace přesně **1 000 eur** (§ 7 odst. 1). Služba si ale smí podle vyhodnocení rizik stanovit **nižší vlastní limit** (§ 7 odst. 4). Věta „u nás se průkaz chce od 500 eur“ tedy může být vnitřní pravidlo firmy, ne porušení. Nad 1 000 eur se limit zvýšit nesmí.
+
+> **Past:** „Zákon nechce doklad do 1 000 eur, takže nemají právo ho chtít.“ Mají: nižší limit si služba nastavuje sama a je to legální. Přehnané vypadá něco jiného, viz tabulka níže.
+
+## 🔢 Co se mění od 1 000 a 15 000 eur?
+
+| Částka | V korunách (přibl.) | Co služba smí |
+| :--- | :--- | :--- |
+| jakákoli | jakákoli | identifikace při založení účtu (obchodní vztah) nebo při podezřelém obchodu (§ 7 odst. 2) |
+| nad **1 000 €** | asi 24 500 Kč | identifikace podle dokladu, porovnání obličeje s fotografií (§ 7 odst. 1, § 8) |
+| převod na vlastní peněženku nad **1 000 €** | asi 24 500 Kč | ověření, že adresa je vaše (nařízení 2023/1113, čl. 14 a 16) |
+| jednorázový obchod od **15 000 €** | asi 368 000 Kč | plná kontrola klienta včetně zdroje peněz (§ 9 odst. 1 písm. a) |
+| jakákoli částka u PEP, rizikové země, podezření | jakákoli | zesílená kontrola (§ 9a) |
+
+Dvě částky, které se pletou: **2 000 eur** je limit pro kasina a pro směnu kryptoměn neplatí, **10 000 eur** se v zákoně týká hotovostních obchodů a drahých kovů, ne kryptoměn.
+
+V praxi služby sčítají související operace. Dnes koupíte za 600 eur a za hodinu za 700 a můžou po vás chtít doklady jako u obchodu nad 1 000.
+
+## 💼 Zdroj peněz: kdy je ta otázka normální?
+
+Zjištění zdroje peněz je součástí kontroly klienta (§ 9 odst. 2 písm. e). Zda je to u vás na místě, závisí na částce a rizikovém profilu.
+
+- **Běžný případ:** kupujete za 3 000 eur a platíte z vlastního českého účtu. Často stačí odpověď „mzda a úspory“, někdy to služba vidí z platby.
+- **Od 15 000 eur** nebo při zvýšeném riziku: služba smí požádat o doklad. Hodí se výpis z účtu, potvrzení o příjmu, daňové přiznání, kupní, darovací nebo dědická smlouva, doklad o prodeji dřívějších kryptoměn.
+- **PEP** (veřejně činné osoby, jejich rodiny a blízcí, § 4 odst. 5): služba musí zjistit i **původ majetku** (§ 9 odst. 2 písm. f) a bez znalosti zdroje obchod provést nesmí (§ 15 odst. 2).
+
+Výpis na částku, kterou vkládáte, je v pořádku. Výpisy za pět let ze všech karet a potvrzení od příbuzných při malém nákupu bez rizika je moc.
+
+> **Past:** doklad s nadbytečnými údaji. Chtěli potvrzení příjmu a vy pošlete celý výpis s nákupy, léky a předplatnými. Zakryjte vše, co s dotazem nesouvisí, nechte jméno, období a relevantní platby. Podle zásady minimalizace údajů v GDPR smí služba sbírat jen to, co je k účelu nutné.
+
+Jak se na peníze z kryptoměn dívají české banky, jsme popsali v článku [české banky a kryptoměny 2026](article:czech-banks-crypto-2026). K otázkám „odkud peníze“ se váží i [limity hotovosti v Česku 2026](article:cash-limits-cz-2026).
+
+## 🔑 Převod na vlastní peněženku: co je ověření vlastnictví?
+
+Od 30. prosince 2024 platí nařízení EU 2023/1113 (Travel Rule). Pro převody mezi licencovanou službou a vlastní (self-hosted) adresou platí: při částce nad **1 000 eur** musí služba přijmout „přiměřená opatření“, aby posoudila, zda adresa patří vám nebo ji ovládáte (čl. 14 odst. 5 při odeslání, čl. 16 odst. 2 při přijetí).
+
+Obvykle to vypadá tak, že podepíšete krátkou zprávu klíčem peněženky nebo pošlete zkušební mikroplatbu. Klíč ani seed fráze se přitom nikam nezadávají. Podpis prokáže, že klíč máte, a neprozradí ho.
+
+Mezi dvěma licencovanými službami se údaje o odesilateli a příjemci předávají od jakékoli částky. Celý rozbor: [Travel Rule a vlastní peněženky v Česku](article:travel-rule-cz-2026).
+
+> **Past:** „K ověření peněženky nám pošlete seed frázi.“ Vlastnictví se ověřuje podpisem nebo zkušebním převodem. Seed fráze je potřeba jen zloději.
+
+## 🚫 Kdy smí služba odmítnout a proč nemusí vysvětlit důvod?
+
+Zákon službě přímo ukládá odmítnout obchod nebo obchodní vztah, pokud nemohla provést identifikaci nebo kontrolu klienta (§ 15 odst. 1). Důvody: neukázali jste doklad, nevysvětlili původ peněz, nebo u PEP zůstal zdroj neznámý.
+
+Proč nemusí říct důvod? Služba a její zaměstnanci musí zachovávat mlčenlivost o skutečnostech týkajících se oznámení a šetření podezřelého obchodu (§ 38 odst. 1). Klientovi lze sdělit, že se postupovalo podle AML zákona, až po určitých lhůtách nebo se souhlasem FAÚ (§ 39). Věta „operaci nemůžeme provést“ bez detailů tedy neznamená, že vás z něčeho viní. Možná jen chyběly doklady.
+
+Ptát se ale smíte na jiné věci: **kam a kdy vám vrátí peníze**, pokud už je služba má, a jaké vaše údaje uchovává. Údaje o identifikaci a kontrole se uchovávají **10 let** (§ 16 odst. 1), takže „smažte všechno“ se v této části nesplní.
+
+> **Past:** „Odmítli mě, takže jsem na černé listině.“ Odmítnutí podle AML není rozsudek. Zjistěte, co chybělo, a přijďte s doklady, nebo zvolte jinou licencovanou službu.
+
+## ⛔ Co není legitimní nikdy: znaky podvodu
+
+Tyto požadavky nevyplývají ani ze zákona proti praní peněz, ani z nařízení EU. Kdykoli je uslyšíte, nejspíš nemluvíte se službou, ale s podvodníkem.
+
+- **Seed fráze (12 nebo 24 slov) nebo soukromý klíč.** Je to přístup ke všem penězům, žádný regulátor ani burza ho nechce.
+- **Hesla, SMS kódy, kódy dvoufázového ověření.**
+- **Vzdálený přístup k počítači nebo telefonu** (AnyDesk, TeamViewer a podobné).
+- **„Poplatek za verifikaci“ nebo odblokování.** Legální kontrola je zdarma.
+- **„Ověřovací“ převod kryptoměn na cizí peněženku.** Skutečné ověření je podpis nebo mikroplatba na adresu **služby**, jejíž výši uvádí sama služba ve vašem účtu.
+- **Selfie s cizími doklady** nebo s doklady pro třetí osobu. Dělají z vás figuranta pro cizí účet.
+- **Spěch a tajnost:** „udělejte to do hodiny, jinak zablokujeme, nikomu nic neříkejte“.
+
+> **Past:** telefonát „z FAÚ“ nebo „z ČNB“. FAÚ sama zveřejňuje varování před podvodníky, kteří se za její zaměstnance vydávají. Žádný úřad po telefonu nechce peníze, hesla ani seed frázi.
+
+Typická schémata jsme rozebrali v [průvodci kryptopodvody](article:podvody) a na případu [falešné podpory burzy za 6 milionů](article:support-impostor-scam). Před odesláním dokladů ověřte licenci podle návodu [jak ověřit licenci kryptoslužby](article:licence).
+
+## ⚖️ Tabulka „v pořádku / moc“
+
+| Co chtějí | Verdikt |
+| :--- | :--- |
+| Pas nebo OP nad 1 000 € | V pořádku |
+| Porovnání obličeje s fotografií | V pořádku |
+| Adresa bydliště, datum narození | V pořádku |
+| Otázka „proč tu operaci děláte“ | V pořádku |
+| Zdroj peněz při vysoké částce (od 15 000 €) | V pořádku |
+| Podpis zprávy nebo mikroplatba pro ověření vlastní peněženky nad 1 000 € | V pořádku |
+| Výpis na částku, kterou vkládáte | Normální |
+| Výpisy za roky ze všech účtů při malém nákupu | Moc |
+| Potvrzení od příbuzných a přiznání při běžném nákupu | Moc |
+| Kopie pasu přes messenger nebo e-mail místo účtu | Moc, riziko úniku |
+| Seed fráze nebo soukromý klíč | Podvod |
+| Heslo, SMS kód, kód 2FA | Podvod |
+| Vzdálený přístup k počítači | Podvod |
+| Poplatek za verifikaci nebo odblokování | Podvod |
+| Převod krypta na cizí adresu „pro ověření“ | Podvod |
+| Selfie s cizími doklady | Podvod |
+
+## 🛡️ Vaše práva: na co se ptát a kam si stěžovat
+
+1. **Zeptejte se, kdo je provozovatel.** Název, číslo licence nebo registrace, kontakty. Licenci ověřujte v registru regulátora, ne podle obrázku na webu.
+2. **Zeptejte se, proč doklad potřebují.** O účelech zpracování musí služba informovat (GDPR, čl. 13) a smí sbírat jen nutné (čl. 5 odst. 1 písm. c).
+3. **Požádejte o kopii svých údajů.** Článek 15 GDPR dává právo vědět, jaké údaje o vás zpracovávají. Lhůta na odpověď je obvykle jeden měsíc (čl. 12 odst. 3).
+4. **Stížnost na zpracování údajů:** Úřad pro ochranu osobních údajů (ÚOOÚ), online formulářem na webu, nebo datovou schránkou qkbaa2n či e-mailem posta@uoou.gov.cz.
+5. **Stížnost na finanční instituci:** Česká národní banka přijímá podrobný popis problému formulářem na cnb.cz, na podatelna@cnb.cz nebo do datové schránky 8tgaiej, lhůta na vyřízení je 30 dnů. Individuální spor ČNB nerozhoduje: ten řeší finanční arbitr (finarbitr.gov.cz) nebo soud.
+6. **FAÚ** dohlíží na dodržování AML zákona (§ 35) a zveřejňuje varování pro veřejnost. Spor s konkrétní směnárnou neřeší, proto se se stížností na službu nejdřív obraťte na ČNB, ÚOOÚ nebo arbitra.
+
+## ✔️ Krátký checklist
+
+- Před odesláním dokladů ověřte licenci služby.
+- Doklady posílejte jen přes klientský účet, ne přes messenger.
+- Ve výpisu zakryjte nadbytečné.
+- Seed fráze, hesla, vzdálený přístup: ne, při žádné částce.
+- Ptejte se, proč doklad potřebují, a uschovejte komunikaci.
+- Převod na vlastní peněženku nad 1 000 €: podpis zprávy nebo mikroplatba.
+- Vysoká částka (od 15 000 €): předem připravte zdroj peněz.
+
+## Časté otázky
+
+### Smí kryptosměnárna v Česku chtít pas při nákupu za 500 eur?
+
+Obecný limit je podle zákona **1 000 eur** (§ 7 odst. 1 zákona č. 253/2008 Sb.), služba si ale smí podle rizik stanovit nižší (§ 7 odst. 4). U trvalého účtu se doklad chce bez ohledu na částku.
+
+### Co dělat, když burza chce doložit zdroj peněz?
+
+Ukažte doklad, který vysvětluje právě tu částku: výpis, kupní smlouvu, potvrzení o příjmu. Zakryjte nadbytečné řádky a posílejte přes klientský účet. Pochybujete-li, zeptejte se, na jakém základě to chtějí.
+
+### Musím při výběru kryptoměn dokazovat, že peněženka je moje?
+
+Nad 1 000 eur na vlastní adresu ano, vyžaduje to nařízení EU 2023/1113. Stačí podpis zprávy klíčem nebo zkušební převod, seed fráze se nechce.
+
+### Proč mě burza odmítla a nechce říct důvod?
+
+Služba musí mlčet o oznámeních a šetřeních podezřelých obchodů (§ 38) a důvod nemusí uvést. Zeptejte se, co doložit a jak vám vrátí peníze.
+
+### Můžou se podvodníci schovávat za KYC?
+
+Ano. Skutečná kontrola nechce seed frázi, hesla, vzdálený přístup, platbu za verifikaci ani „ověřovací“ převod na cizí adresu.
+
+### Jak získat kopii svých údajů od služby?
+
+Napište žádost podle čl. 15 GDPR podpoře nebo pověřenci pro ochranu osobních údajů. Lhůta je až měsíc. Pokud neodpoví, podejte stížnost k ÚOOÚ.
+
+*Text má informativní charakter a není právním poradenstvím.*
+
+Denní rozbory pro Česko: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Zdroje
+
+- [Zákon č. 253/2008 Sb. o některých opatřeních proti legalizaci výnosů z trestné činnosti (zakonyprolidi.cz)](https://www.zakonyprolidi.cz/cs/2008-253)
+- [Nařízení (EU) 2023/1113 o informacích při převodech finančních prostředků a kryptoaktiv (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng)
+- [Finanční analytický úřad (FAÚ): informace a varování](https://fau.gov.cz/)
+- [ČNB: stížnosti na finanční instituce](https://www.cnb.cz/cs/verejnost/kontakty/stiznosti-na-financni-instituce/index.html)
+- [ÚOOÚ: online formulář pro podání stížnosti na porušení předpisů na ochranu osobních údajů](https://uoou.gov.cz/online-formular-pro-podani-stiznosti-na-poruseni-predpisu-na-ochranu-osobnich-udaju)
+- [Nařízení (EU) 2016/679 (GDPR), čl. 5, 12, 13, 15 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+
+---
+
 ### Limity hotovosti v Česku 2026: 270 000 Kč denně, 10 000 eur na hranici a co se změní v roce 2027
 URL: https://cryptoczechia.com/cs/clanky/limity-hotovosti-v-cesku-2026/ | Published: 2026-12-18 | Updated: 2026-12-18
 
@@ -9644,6 +9982,175 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 - [ESMA: Регламент MiCA и временный реестр](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
 - [Ethereum.org: What is Ethereum?](https://ethereum.org/en/what-is-ethereum/)
 - [ČNB: Списки регулируемых и зарегистрированных субъектов (JERRS)](https://www.cnb.cz/cnb/jerrs)
+
+---
+
+### KYC и AML в Чехии: что криптообменник вправе спрашивать, с какой суммы и где начинается перебор
+URL: https://cryptoczechia.com/ru/stati/kyc-aml-kriptoobmennik-chto-imeyut-pravo-sprashivat-2026/ | Published: 2026-12-20 | Updated: 2026-12-20
+
+Вы заходите в пражский обменный пункт с 2 500 евро, чтобы купить биткоин. Кассир берёт паспорт, а потом просит ещё и выписку со счёта за три месяца: «Откуда деньги?» Вы не готовы, за спиной очередь, и возникает вопрос: это порядок или перебор?
+
+> **Главное:** с суммы выше **1 000 евро** (около 24 500 крон) сервис обязан установить вашу личность, а при крупных суммах и повышенном риске вправе спросить, откуда деньги. Сид-фраза, пароли, удалённый доступ к компьютеру и «плата за разблокировку» не законны ни при каких суммах.
+
+%%facts: 1 000 €|порог идентификации и проверки кошелька; 15 000 €|порог обязательной проверки клиента при разовой сделке; 10 лет|срок хранения данных сервисом; 0 €|порог обмена данными между двумя лицензированными сервисами%%
+
+Суммы в законе указаны в евро. Пересчёт в кроны ниже приблизительный (около 24,5 Kč за евро), реальный курс зависит от дня.
+
+## Что можно спросить у любого клиента, с первой кроны?
+
+Есть случаи, когда сервис обязан установить личность независимо от суммы. По закону № 253/2008 Sb. (§ 7 абз. 2) это:
+
+- **Возникновение делового отношения.** Зарегистрировались на платформе с постоянным аккаунтом или подписали договор: паспорт нужен сразу, даже если первая покупка на 50 евро.
+- **Подозрительная сделка.** Если у сервиса есть сомнения, он проверяет вас и при сумме в 100 евро.
+
+К проверке клиента относится и простой вопрос «зачем вам эта операция»: цель сделки входит в контроль клиента (§ 9 абз. 2).
+
+А вот разовая покупка без аккаунта: общий порог идентификации по закону ровно **1 000 евро** (§ 7 абз. 1). Учтите, что сервис вправе установить **свой, более низкий порог** по оценке рисков (§ 7 абз. 4). Поэтому «у нас паспорт с 500 евро» может быть внутренним правилом компании, а не нарушением. Выше 1 000 евро этот порог не поднимется.
+
+> **Ловушка:** «Закон не требует паспорт до 1 000 евро, значит, требовать не имеют права». Имеют: более низкий порог сервис ставит сам, и это законно. Перебор выглядит иначе, смотрите таблицу ниже.
+
+## 🔢 Что меняется с 1 000 и 15 000 евро?
+
+| Сумма | В кронах (прибл.) | Что вправе делать сервис |
+| :--- | :--- | :--- |
+| любая | любая | идентификация при открытии аккаунта (деловое отношение) или при подозрительной сделке (§ 7 абз. 2) |
+| выше **1 000 €** | около 24 500 Kč | идентификация по документу, сверка лица с фото (§ 7 абз. 1, § 8) |
+| перевод на личный кошелёк выше **1 000 €** | около 24 500 Kč | проверка, что адрес ваш (регламент 2023/1113, ст. 14 и 16) |
+| разовая сделка **15 000 € и выше** | около 368 000 Kč | полная проверка клиента, в том числе источник средств (§ 9 абз. 1 а) |
+| любая сумма при PEP, высокорисковой стране, подозрении | любая | усиленная проверка (§ 9a) |
+
+Две цифры, которые часто путают: **2 000 евро** это порог для казино, к обмену крипты он не относится, а **10 000 евро** в законе касается наличных сделок и драгоценных металлов, а не криптовалюты.
+
+На практике сервисы суммируют связанные операции. Купили сегодня на 600 евро и через час на 700, и вам могут предложить документы, как для сделки выше 1 000.
+
+## 💼 Источник средств: когда это нормальный вопрос?
+
+Выяснение источника денег входит в контроль клиента (§ 9 абз. 2 е). Нормально ли это спрашивать у вас, зависит от суммы и профиля.
+
+- **Обычный случай:** вы покупаете на 3 000 евро, платите со своего чешского счёта. Часто хватает ответа «зарплата и накопления», иногда сервис сам видит это по банковскому платежу.
+- **От 15 000 евро** или при повышенном риске: сервис вправе попросить документ. Подходят выписка со счёта, справка о доходе, налоговая декларация, договор купли-продажи, дарения или наследства, подтверждение продажи прежней криптовалюты.
+- **PEP** (публичные лица, их семьи и близкие, § 4 абз. 5): сервис обязан выяснить ещё и **происхождение имущества** (§ 9 абз. 2 f), а без понимания источника сделку проводить нельзя (§ 15 абз. 2).
+
+Выписка на ту сумму, которую вы вносите, это нормально. Выписки за пять лет по всем картам и справки от родственников на небольшую покупку без признаков риска это перебор.
+
+> **Ловушка:** документ с лишними данными. Спросили подтверждение дохода, а вы отправили выписку целиком, со всеми покупками, лекарствами и подписками. Закройте маркером всё, что к вопросу не относится, оставьте имя, период и нужные платежи. По принципу минимизации данных в GDPR сервис вправе собирать только то, что нужно для цели.
+
+О том, как чешские банки смотрят на деньги из крипты, мы писали в материале [банки Чехии и криптовалюта в 2026 году](article:czech-banks-crypto-2026). Про лимиты наличных, которые тоже связаны с вопросами «откуда деньги», читайте [лимиты наличных в Чехии 2026](article:cash-limits-cz-2026).
+
+## 🔑 Перевод на свой кошелёк: что за проверка владения?
+
+С 30 декабря 2024 года действует регламент ЕС 2023/1113 (Travel Rule). Для переводов между лицензированным сервисом и личным (self-hosted) адресом правило такое: при сумме выше **1 000 евро** сервис обязан принять «адекватные меры», чтобы оценить, что адрес принадлежит вам или контролируется вами (ст. 14 абз. 5 при отправке и ст. 16 абз. 2 при получении).
+
+Как это обычно выглядит: вы подписываете короткое сообщение ключом кошелька или отправляете тестовый микроперевод. Сам ключ и сид-фраза при этом нигде не нужны. Подпись доказывает, что ключ у вас, и не раскрывает его.
+
+Между двумя лицензированными сервисами данные об отправителе и получателе передаются с любой суммы. Полный разбор: [Travel Rule и личные кошельки в Чехии](article:travel-rule-cz-2026).
+
+> **Ловушка:** «Для проверки кошелька отправьте нам сид-фразу». Владение проверяют подписью или тестовым переводом. Сид-фраза нужна только вору.
+
+## 🚫 Когда сервис вправе отказать и почему может не объяснить?
+
+Закон прямо обязывает сервис отказать в сделке или деловом отношении, если он не смог выполнить идентификацию или проверку клиента (§ 15 абз. 1). Причины: вы не показали документ, не объяснили происхождение денег, а для PEP источник остался неизвестным.
+
+Почему причину могут не назвать? Сервис и его сотрудники обязаны хранить в тайне всё, что связано с сообщением о подозрительной сделке и её расследованием (§ 38 абз. 1). Клиенту сообщить, что действовали по AML-закону, можно лишь после определённых сроков или с согласия FAÚ (§ 39). Поэтому фраза «не можем провести операцию» без деталей не означает, что вас в чём-то обвиняют. Возможно, сервису просто не хватило документов.
+
+Спрашивать вы вправе другое: **куда и когда вернут ваши деньги**, если они уже у сервиса, и какие ваши данные он хранит. Данные об идентификации и проверке сервис хранит **10 лет** (§ 16 абз. 1), поэтому просьба «удалите всё» в этой части выполнена не будет.
+
+> **Ловушка:** «Отказали, значит, я в чёрном списке». Отказ по AML не приговор. Узнайте, чего не хватило, и приходите с документами или выберите другой лицензированный сервис.
+
+## ⛔ Что не законно никогда: признаки обмана
+
+Эти требования не вытекают ни из закона о борьбе с отмыванием денег, ни из регламента ЕС. Любое из них значит, что вы, скорее всего, говорите не с сервисом, а с мошенником.
+
+- **Сид-фраза (12 или 24 слова) или приватный ключ.** Это доступ ко всем деньгам, ни регулятор, ни биржа его не просят.
+- **Пароли, коды из SMS, коды двухфакторной защиты.**
+- **Удалённый доступ к компьютеру или телефону** (AnyDesk, TeamViewer и подобные программы).
+- **«Плата за верификацию» или разблокировку.** Легальная проверка бесплатна, и платить за разблокировку не нужно.
+- **«Проверочный» перевод крипты на чужой кошелёк.** Настоящая проверка это подпись или микроперевод на адрес **сервиса**, и сумму называет сам сервис в своём кабинете.
+- **Селфи с чужими документами** или с документами для третьего лица. Вас пытаются сделать подставным лицом для чужого аккаунта.
+- **Срочность и тайна:** «сделайте за час, иначе заблокируем, никому не говорите».
+
+> **Ловушка:** звонок «из FAÚ» или «из ČNB». FAÚ сама публикует предупреждения о мошенниках, которые выдают себя за её сотрудников. Ни одно ведомство не просит по телефону деньги, пароли или сид-фразу.
+
+Типичные схемы мы разбирали в [путеводителе по крипто-мошенничеству](article:podvody) и на примере [фальшивой поддержки биржи на 6 млн](article:support-impostor-scam). Перед отправкой документов проверьте лицензию по инструкции [как проверить лицензию криптосервиса](article:licence).
+
+## ⚖️ Таблица «законно / перебор»
+
+| Что просят | Вердикт |
+| :--- | :--- |
+| Паспорт или ID при сумме выше 1 000 € | Законно |
+| Сверка лица с фото на документе | Законно |
+| Адрес проживания, дата рождения | Законно |
+| Вопрос «зачем вам эта операция» | Законно |
+| Источник денег при крупной сумме (от 15 000 €) | Законно |
+| Подпись сообщения или микроперевод для проверки своего кошелька выше 1 000 € | Законно |
+| Выписка на ту сумму, которую вы вносите | Нормально |
+| Выписки за годы по всем счетам при небольшой покупке | Перебор |
+| Справки от родственников и декларации при обычной покупке | Перебор |
+| Копия паспорта по мессенджеру или e-mail вместо кабинета | Перебор, риск утечки |
+| Сид-фраза или приватный ключ | Мошенничество |
+| Пароль, SMS-код, код 2FA | Мошенничество |
+| Удалённый доступ к компьютеру | Мошенничество |
+| Плата за верификацию или разблокировку | Мошенничество |
+| Перевод крипты на чужой адрес «для проверки» | Мошенничество |
+| Селфи с чужими документами | Мошенничество |
+
+## 🛡️ Ваши права: что спросить и куда пожаловаться
+
+1. **Спросите, кто оператор.** Название, номер лицензии или регистрации, контакты. Лицензию проверяйте в реестре регулятора, а не по картинке на сайте.
+2. **Спросите, зачем нужен документ.** О целях обработки данных сервис обязан сообщить (GDPR, ст. 13), а собирать он вправе только необходимое (ст. 5 абз. 1 c).
+3. **Запросите копию своих данных.** Статья 15 GDPR даёт право узнать, какие данные о вас обрабатываются. Срок ответа обычно один месяц (ст. 12 абз. 3).
+4. **Жалоба на обработку данных:** Úřad pro ochranu osobních údajů (ÚOOÚ), через онлайн-форму на сайте, либо datová schránka qkbaa2n или posta@uoou.gov.cz.
+5. **Жалоба на финансовую организацию:** Česká národní banka принимает подробное описание проблемы через форму на cnb.cz, на podatelna@cnb.cz или в datová schránka 8tgaiej, срок ответа 30 дней. Личный спор ČNB не решает: им занимается финансовый арбитр (finarbitr.gov.cz) или суд.
+6. **FAÚ** осуществляет надзор за исполнением AML-закона (§ 35) и публикует предупреждения для населения. Спор с конкретным обменником она не решает, поэтому с жалобой на сервис сначала идите в ČNB, ÚOOÚ или к арбитру.
+
+## ✔️ Короткий чек-лист
+
+- Проверьте лицензию сервиса до отправки документов.
+- Документы отправляйте только через личный кабинет, не в мессенджер.
+- Закрывайте в выписке лишнее.
+- Сид-фраза, пароли, удалённый доступ: нет, при любой сумме.
+- Спрашивайте, зачем нужен документ, и сохраняйте переписку.
+- Перевод на свой кошелёк выше 1 000 €: подпись сообщения или микроперевод.
+- Крупная сумма (от 15 000 €): заранее подготовьте источник средств.
+
+## Частые вопросы
+
+### Может ли криптообменник в Чехии требовать паспорт при покупке на 500 евро?
+
+Общий порог по закону **1 000 евро** (§ 7 абз. 1 закона № 253/2008 Sb.), но сервис вправе взять ниже по оценке рисков (§ 7 абз. 4). Для постоянного аккаунта паспорт нужен независимо от суммы.
+
+### Что делать, если биржа просит подтвердить источник средств?
+
+Покажите документ, который объясняет именно эту сумму: выписку, договор продажи, справку о доходе. Закройте лишние строки и отправляйте через личный кабинет. Сомневаетесь, спросите, по какому основанию просят.
+
+### Нужно ли доказывать, что кошелёк мой, при выводе криптовалюты?
+
+Выше 1 000 евро на личный адрес: да, это требование регламента ЕС 2023/1113. Достаточно подписи сообщения ключом или тестового перевода, сид-фраза не нужна.
+
+### Почему биржа отказала и не объясняет причину?
+
+Сервис обязан хранить тайну о сообщениях и расследованиях подозрительных сделок (§ 38) и не всегда может назвать причину. Спросите, что нужно представить, и как вернуть ваши деньги.
+
+### Могут ли мошенники прикрываться KYC?
+
+Да. Настоящая проверка не просит сид-фразу, пароли, удалённый доступ, оплату за верификацию или «проверочный» перевод на чужой адрес.
+
+### Как получить копию своих данных у сервиса?
+
+Напишите запрос по статье 15 GDPR в поддержку или ответственному за защиту данных. Срок ответа до месяца. Не ответили, подайте жалобу в ÚOOÚ.
+
+*Материал носит информационный характер и не является юридической консультацией.*
+
+Ежедневные разборы для Чехии: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Источники
+
+- [Закон № 253/2008 Sb. о некоторых мерах против легализации доходов от преступной деятельности (zakonyprolidi.cz)](https://www.zakonyprolidi.cz/cs/2008-253)
+- [Регламент (EU) 2023/1113 о данных, сопровождающих переводы средств и криптоактивов (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1113/oj/eng)
+- [Финансовое аналитическое управление (FAÚ): информация и предупреждения](https://fau.gov.cz/)
+- [ČNB: жалобы на финансовые учреждения](https://www.cnb.cz/cs/verejnost/kontakty/stiznosti-na-financni-instituce/index.html)
+- [ÚOOÚ: онлайн-форма жалобы на нарушение защиты персональных данных](https://uoou.gov.cz/online-formular-pro-podani-stiznosti-na-poruseni-predpisu-na-ochranu-osobnich-udaju)
+- [Регламент (EU) 2016/679 (GDPR), ст. 5, 12, 13, 15 (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 
 ---
 
