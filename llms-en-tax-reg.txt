@@ -508,7 +508,7 @@ The numbers below come from two snapshots of the same data set. The first is the
 
 That is the complete diff for entries serving Czechia. In numbers:
 
-- **Authorised in Czechia (home state CZ):** 12 before, 12 after. No new authorisations, none removed.
+- **Czechia as home state (CZ):** 12 entries before, 12 after. None added, none removed.
 - **EU firms passported into Czechia:** 189 before, 190 after. One new firm (Depa), none removed, none dropped Czechia from its passport list.
 - **Changes in services** for entries serving Czechia: none.
 - **Entries with an end date** that serve Czechia: 2 before, 2 after.
@@ -519,7 +519,7 @@ Across the whole register, 9 entries were added and 1 removed. Eight are genuine
 
 The Czech National Bank said in its [press release of 19 October 2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi) that 11 crypto-asset service providers it licensed were active in Czechia. We covered the background in [Five months after the MiCA transition ended](https://cryptoczechia.com/articles/mica-transition-over-11-licences/).
 
-Our register copy lists **12** entries with a Czech authorisation. Eleven carry an authorisation date on or before 1 July 2026. The twelfth, Partners Banka, a.s., is dated 29 July 2026 and is listed for one service, order transmission.
+Our register copy lists **12** entries with Czechia as the home state. Eleven carry an authorisation date on or before 1 July 2026. The twelfth, Partners Banka, a.s., is dated 29 July 2026 and is listed for one service, order transmission.
 
 The register does not state on what basis a firm appears, so we cannot say whether the difference of one comes from that entry, from timing, or from how the CNB counts. The figures are not in conflict; they answer slightly different questions, and the official list remains the CNB's own. Our [list of licensed crypto providers in Czechia](https://cryptoczechia.com/licensed-crypto-providers/) shows the Czech entries in one place.
 
@@ -1203,7 +1203,7 @@ When a Czech bank requests *prokázání původu finančních prostředků* (pro
 1. Confirm the provider holds an active CASP license via our [MiCA register](https://cryptoczechia.com/licensed-crypto-providers/). Step by step: [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 2. Compare total spreads and fees first in our [Czech crypto exchange fee comparison](https://cryptoczechia.com/articles/crypto-exchange-fees-czech-republic/).
 3. Withdraw via direct **EUR SEPA** or domestic **CZK transfer** strictly to your personal bank account.
-4. Store PDF receipts and CSV logs locally for both bank compliance and tax reporting.
+4. Save the withdrawal receipt as a PDF and export your trade history as a CSV. At year-end, use the [crypto records checklist in Chapter 7](https://cryptoczechia.com/articles/complete-practical-handbook-crypto-banks-taxes-czechia-2026-2027/#cast-7) to check that your archive covers the full year.
 
 New to Czech banking as a foreigner? Our [guide to Czech bank accounts for foreigners](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/) covers SEPA, SWIFT and AML checks for cross-border transfers.
 
@@ -1784,6 +1784,8 @@ URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-
 
 Correction, 20 December 2026. We previously counted the Partners Banka notification as a twelfth licence. The [ESMA data for 10 December](https://cryptoczechia.com/contact/#press-data) distinguish the two procedures.
 
+**Which providers listed Poland?** In the ESMA file dated 10 December 2026, five of the eleven Czech firms and all six Slovak firms authorised under Article 63 of MiCA listed Poland (PL). This shows where firms intended to provide services. It does not show whether they accepted Polish customers or how many they had. [Check all 17 entries and their source row numbers (CSV)](https://cryptoczechia.com/assets/data/mica-cz-sk-poland-2026-12-10.csv)
+
 ## 2. Czechia: Europe's clearest holding incentive, plus 11 ČNB-licensed CASPs
 
 Czechia's Act No. 32/2025 Sb. put crypto on a clear statutory footing alongside securities, though one gap remains: Parliament lifted the 40 million CZK annual cap for equities from 2026 while keeping it for cryptoassets. For everyday investors selling under 100,000 CZK per year — or holding Bitcoin for more than three years — Czechia beats both Slovakia and Poland by a wide margin.
@@ -1817,9 +1819,6 @@ For long-term holders (>3 years) or small investors (≤100,000 CZK annual proce
 
 ### Can a MiCA CASP licensed in Czechia serve clients in Slovakia and Poland?
 Yes. Under **EU Regulation 2023/1114 (MiCA)**, a CASP authorized by the Czech National Bank (ČNB) can notify its home regulator and passport services across all EU/EEA member states, including Slovakia and Poland, without obtaining a separate local license.
-
-### Do Czech, Slovak, and Polish tax offices receive crypto exchange data in 2026?
-Yes. EU **DAC8** mandates automatic reporting of user identities and crypto transactions by licensed CASPs to tax authorities across Czechia, Slovakia, and Poland.
 
 Full article: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/
 

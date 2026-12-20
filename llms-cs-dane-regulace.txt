@@ -604,7 +604,7 @@ Mezi daty registru z 25. listopadu 2026 a 3. prosince 2026 vzrostl počet zázna
 
 To je úplný výčet změn u záznamů sloužících Česku. V číslech:
 
-- **Povolení v Česku (domovský stát CZ):** před 12, po 12. Žádná nová povolení, žádné odebrané.
+- **Česko jako domovský stát (CZ):** před 12 záznamů, po 12. Žádný nepřibyl, žádný neubyl.
 - **Firmy z EU s pasem do Česka:** před 189, po 190. Jedna nová firma (Depa), žádná odebraná, žádná nevyřadila Česko ze svého seznamu pasů.
 - **Změny služeb** u záznamů sloužících Česku: žádné.
 - **Záznamy s datem ukončení** sloužící Česku: před 2, po 2.
@@ -615,7 +615,7 @@ V celém registru přibylo 9 záznamů a 1 ubyl. Osm jsou skutečně nové firmy
 
 Česká národní banka v [tiskové zprávě z 19. října 2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi) uvedla, že v Česku působí 11 poskytovatelů kryptoaktivových služeb, kterým udělila povolení. Souvislosti jsme popsali v článku [Pět měsíců po konci přechodného období MiCA](https://cryptoczechia.com/cs/clanky/mica-konec-prechodneho-obdobi-11-licenci/).
 
-Naše kopie registru vede **12** záznamů s českým povolením. Jedenáct z nich má datum povolení nejpozději 1. července 2026. Dvanáctý, Partners Banka, a.s., je datován 29. července 2026 a je veden s jedinou službou, předáváním pokynů. Registr neuvádí, na jakém základě se firma objevila, takže nelze říct, zda rozdíl jedné firmy plyne z tohoto záznamu, z časového rozdílu, nebo ze způsobu počítání ČNB. Čísla si neodporují, odpovídají na mírně odlišné otázky; směrodatný zůstává oficiální seznam ČNB. České záznamy přehledně ukazuje náš [seznam licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/).
+Naše kopie registru vede **12** záznamů s Českem jako domovským státem. Jedenáct z nich má datum povolení nejpozději 1. července 2026. Dvanáctý, Partners Banka, a.s., je datován 29. července 2026 a je veden s jedinou službou, předáváním pokynů. Registr neuvádí, na jakém základě se firma objevila, takže nelze říct, zda rozdíl jedné firmy plyne z tohoto záznamu, z časového rozdílu, nebo ze způsobu počítání ČNB. Čísla si neodporují, odpovídají na mírně odlišné otázky; směrodatný zůstává oficiální seznam ČNB. České záznamy přehledně ukazuje náš [seznam licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/).
 
 Mnohem vyšší číslo, 202, zahrnuje firmy povolené jinde v EU, které Česko oznámily přes evropský pas. Roste hlavně s licencemi udělenými v zahraničí, ne s rozhodnutími ČNB. Jak libovolnou firmu ověřit sami, popisuje článek [Jak ověřit licenci kryptoslužby podle MiCA](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/); pohled z druhé strany nabízí [jak získat licenci CASP v Česku](https://cryptoczechia.com/cs/clanky/licence-casp-mica-cesko-jak-ziskat/).
 
@@ -1360,7 +1360,7 @@ Pokud banka zašle výzvu k **prokázání původu finančních prostředků**, 
 1. Ověřte licenci CASP u ČNB / ESMA v [registru MiCA](https://cryptoczechia.com/cs/licencovane-kryptosluzby/). Postup krok za krokem: [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
 2. Porovnejte celkové poplatky a spready ve [srovnání českých kryptosměnáren a burz](https://cryptoczechia.com/cs/clanky/kryptoburza-poplatky-srovnani/).
 3. Zvolte přímý **SEPA převod v EUR** nebo tuzemský **CZK převod** výhradně na vlastní účet.
-4. Uložte si PDF potvrzení a CSV historii lokálně. Ochrání vás při kontrole banky i finančního úřadu.
+4. Uložte si potvrzení o výběru ve formátu PDF a historii obchodů ve formátu CSV. Na konci roku si podle [seznamu v 7. kapitole průvodce](https://cryptoczechia.com/cs/clanky/kompletni-pruvodce-kryptomenami-bankami-danemi-v-cesku-2026-2027/#cast-7) ověřte, že máte záznamy za celý rok.
 
 Jste v Česku jako cizinec? Náš průvodce [český bankovní účet pro cizince](https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/) vysvětluje SEPA, SWIFT a AML kontroly u zahraničních převodů.
 
