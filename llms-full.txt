@@ -2410,6 +2410,368 @@ Part of the Interim MiCA Register in which ESMA publishes entities that provide 
 
 ---
 
+### Czech Taxes for Foreigners, 2026 Income: Tax Return, Annual Settlement, Credits and Foreign Income
+URL: https://cryptoczechia.com/articles/czech-taxes-for-foreigners-2026-tax-return-deductions/ | Published: 2026-12-20 | Updated: 2026-12-20
+
+> **This issue: three topics, three editors.**
+> **Taxes.** Kostiantyn Bunkovskyi: how not to lose money on your 2026 return and not to pay tax twice.
+> **Housing.** Roman Belkov: why a "safe" mortgage in Prague ends at CZK 6.4 million while flats cost 11.3 million.
+> **Crypto.** Daniil Samsonov: what is behind Saturday's 6 % bitcoin jump and why it is not yet a reversal.
+
+Picture 20 February 2027, an office in Prague's Karlín. Dima, a programmer from Kharkiv, is in his third year in the city. This morning an email arrived from payroll: "The request for the annual tax settlement had to be filed by 15 February. You missed it, so we cannot do it for you." Dima reads it twice. Two questions run through his head: "Did I lose something?" and "Does the state actually owe me anything?"
+
+The answer to both is: it depends. On how much he earned, from where, and whether he files a return himself. In Dima's case he lost nothing, because he has until 1 April 2027. But stories like this are common among foreigners in Czechia, and not all of them end so calmly.
+
+**What you will learn.** When you become a Czech tax resident and what it costs you. When a request to your employer is enough and when you must file a return yourself. Which credits and deductions apply for 2026, with exact amounts. How to avoid paying tax twice if you earn abroad. Which penalties are real and how to file online. At the end: three worked examples and a one-evening checklist.
+
+> **In short:** a Czech tax resident (183 days in a year or a permanent home) is taxed on worldwide income at 15 %, and at 23 % on the part of the annual base above CZK 1,762,812. An employee with a single employer can usually just ask for an annual settlement by 15 February 2027. The return for 2026 is due on 1 April (paper), 3 May (electronic) or 1 July 2027 (via an adviser).
+
+Key facts: 183 days - residency threshold; 15 % and 23 % - tax rates; CZK 30,840 - basic credit for 2026; CZK 1,762,812 - 23 % threshold; 15 Feb 2027 - settlement request; 3 May 2027 - electronic return deadline
+
+## 🧭 Resident or not: two tests, not one
+
+Everything in Czech tax starts with the question of who you are under the Income Tax Act (No. 586/1992 Coll., section 2). A Czech tax resident is someone who meets **at least one** of two conditions:
+
+- **Home.** You have a permanent home in Czechia, in circumstances that show an intention to live there permanently.
+- **Time.** You spent at least 183 days in Czechia in a calendar year, continuously or in several periods. Every started day counts.
+
+Why it matters. A resident pays tax on income **from any country**: a salary in Prague, rent from a flat in Kyiv, dividends from Poland, remote work for a German company. A non-resident pays tax only on income from Czech sources. The difference in cost is huge.
+
+> **Trap: "but I am registered in another country".** Registration and citizenship decide nothing here. If you live in a rented Prague flat for almost the whole year, you are a resident even if your passport, driving licence and bank card come from elsewhere. And the other way round: you can reach 183 days without any flat at all, just by being in the country.
+
+The law has one exception, but an important one. People who stay in Czechia **solely for study or medical treatment** are tax non-residents and are taxed only on Czech-source income, even if they spend more than 183 days here. If you study and work part-time, your situation may be special, so check it separately.
+
+What if you are a resident of two countries under their own laws? Then article 4 of the double tax treaty between them decides: its criteria (where you have a permanent home, where your centre of vital interests is, and so on) are applied strictly in the order listed. On your request the tax office can assess your residency and issue a certificate. You do not need to report a change of tax residency anywhere, but the Financial Administration recommends attaching a certificate of residency in another state to your return if you file one.
+
+### What about non-residents?
+
+A non-resident with a Czech salary is taxed only on that salary. Month by month the employer can apply only the **basic taxpayer credit**. The other credits, deductions and the child tax benefit are available only if two conditions are met: the person is a tax resident of an EU or EEA state, and at least 90 % of their income comes from Czechia. This is proven by a certificate from the foreign tax authority. In that case you file your own return.
+
+## 🧾 Two roads: the employer or your own return
+
+The words **roční zúčtování** ("annual settlement") from Dima's email mean this. During the year your employer withholds advance income tax and passes it to the state. It does not know all your credits and incomes, so after the year ends the tax is recalculated. Either the employer does it, or you do it yourself with a return.
+
+If in 2026 you have **only a salary**, you do not have to file a return provided that:
+
+1. You earned from one employer, or from several one after another (you changed jobs).
+2. You signed the "Prohlášení poplatníka" (taxpayer declaration) with each, confirming that it is your main employer.
+3. Your other income (rent, self-employment, other income under sections 7 to 10) was no more than CZK 20,000 for the year, not counting exempt income and income taxed separately.
+
+> **Trap: the declaration to your employer and the request for annual settlement are two different papers.** The first ("Prohlášení k dani") is signed when you start, and gives you monthly credits. The second, the request for annual settlement, is filed after the year ends. Without the first, the employer does not perform the settlement at all (it says so in section 38ch). If a whole year passed without a declaration, you can claim the CZK 30,840 taxpayer credit only through a return.
+
+### Settlement deadlines with the employer
+
+- By **15 February** after the year ends you ask the employer for the settlement and hand over the documents. In 2027 that is Monday, 15 February. (In 2026 the 15th fell on a Sunday and the deadline moved to 16 February, so check the calendar.)
+- If you changed jobs during the year, give the last employer certificates of taxable income from the previous ones.
+- The employer performs the settlement **by 31 March**. An overpayment is returned no later than with the March salary if it exceeds CZK 50.
+- If you **owe** tax after the settlement, it is not collected from your pay.
+
+The employer **does not** perform the settlement for someone who files a return or is obliged to. And a small detail: if you worked for two employers at the same time, the law no longer treats that as "successive" and you need your own return.
+
+### Who must always file
+
+Under section 38g of the Act and the Financial Administration's (GFŘ, Generální finanční ředitelství) explanations, you file if you have:
+
+- annual taxable income above **CZK 50,000**, unless the exception for pure employees applies (see above);
+- a tax **loss**;
+- other income above CZK 20,000 besides your salary: rent, sale of securities and similar;
+- more than CZK 50,000 in a year from occasional activity, a prize (other than a lottery) or a gift from a more distant relative (the Financial Administration reminds people of this in a press release);
+- income from abroad (except a salary fully exempted from Czech tax by treaty);
+- a wish for a refund, but the employer did not perform the settlement (you missed the deadline, there was no declaration, two employers at once).
+
+Many people file simply because it is easier: all papers in one place, and the refund arrives in your account.
+
+## 💸 Credits for 2026: amounts without sugar-coating
+
+Now the money. All amounts below come from the law and from the Financial Administration's explanations for 2026. Tax is computed like this: first 15 % (or 23 %) of the base, then the credits are subtracted from the tax.
+
+| Credit | Amount for 2026 |
+|---|---|
+| Taxpayer (yourself) | CZK 30,840, i.e. CZK 2,570 per month |
+| Spouse / partner | CZK 24,840 (CZK 49,680 if the spouse holds a ZTP/P card) |
+| Disability, 1st and 2nd degree | CZK 2,520 |
+| Disability, 3rd degree | CZK 5,040 |
+| ZTP/P card holder | CZK 16,140 |
+
+What to know about each.
+
+**The taxpayer credit** is not reduced by months: in the annual settlement or return you get the full CZK 30,840, even if you worked half a year.
+
+**The spouse credit** (CZK 24,840) applies only if all of these are true: you live with your spouse and your child **under 3 years** in one household, and the spouse's own income for the year did not exceed **CZK 68,000**. The Financial Administration warns specifically that sickness benefits, unemployment benefits and maternity cash benefits count towards the spouse's income. This is the most common mistake with this credit. It is claimed for the months at whose start the conditions were met.
+
+**The student credit and the "kindergarten" credit no longer exist.** They were abolished and are not claimed in the return.
+
+> **Trap: the student credit from old articles.** The internet is full of texts that list a "student credit" next to the others. It has been dead for years. If an adviser or forum mentions it, check the date of the material.
+
+### Children: the tax benefit (daňové zvýhodnění)
+
+Unchanged from last year. Amounts for 2026:
+
+| Child | Per year | Per month |
+|---|---|---|
+| First | CZK 15,204 | CZK 1,267 |
+| Second | CZK 22,320 | CZK 1,860 |
+| Third and each further | CZK 27,840 | CZK 2,320 |
+
+Where the catches are:
+
+- The child must live with you in a joint household **in an EU or EEA state**. A child who stayed in Ukraine, Moldova or Georgia does not give you the benefit; a child in Poland or Slovakia does.
+- One parent claims the benefit for each child. The Financial Administration names it as a common mistake when both claim it.
+- The child of a partner you are not married to does not count as your child for this purpose.
+- If your tax is lower than the benefit, the difference is paid as a **tax bonus** (from CZK 100), but only if your income from employment or business for the year reached at least six times the minimum wage. The minimum wage for 2026 is CZK 22,400, so the threshold is CZK 134,400 a year. A monthly bonus is paid when monthly income is at least half the minimum wage (CZK 11,200) and from CZK 50.
+
+### Deductions from the tax base
+
+They reduce the amount the tax is computed from. For 2026:
+
+- **Gifts** to science, education, health care, social and charitable purposes, animal protection and other purposes listed in the law: from 2 % of the tax base or at least CZK 1,000 a year. Check the upper limit as a percentage of the base in the instructions to the 2026 form: we do not quote a number until we find it identical in both sources.
+- **Mortgage interest** on housing for your own needs: up to CZK 150,000 a year (earlier rules apply to housing acquired before 2021).
+- **Old-age savings** and long-term care insurance: up to CZK 48,000 a year in total. This covers pension savings, DIP, life insurance and long-term care insurance.
+
+For documents, deadlines and examples see [tax credits and deductions in Czechia](https://cryptoczechia.com/articles/czech-tax-credits-and-deductions-2026-2027-complete-checklist/). And for the choice "settlement or return" we have a short cheat sheet: [return or annual settlement](https://cryptoczechia.com/articles/czech-employee-tax-return-or-annual-settlement-2026/).
+
+## 📖 Story one: Katya changed jobs and forgot a paper
+
+A mini-story with numbers. From January to June Katya worked at one company for CZK 50,000 a month; from July she moved to another for CZK 70,000. At the first she signed the declaration right away. At the new one she forgot and remembered only in October.
+
+Month by month it looks like this:
+
+- January to June: tax 15 % of 50,000 is 7,500, minus the credit 2,570, so 4,930 a month, 29,580 for the half year.
+- July to September without the declaration: 15 % of 70,000 is 10,500 a month with no credit at all, CZK 31,500 for three months.
+- October to December with the credit: 10,500 − 2,570 = 7,930, CZK 23,790 for three months.
+- Total withheld: **CZK 84,870**.
+
+And the tax for the year: income 300,000 + 420,000 = 720,000, 15 % is 108,000, minus the taxpayer credit 30,840 is **CZK 77,160**.
+
+The difference is CZK 7,710, exactly three months of the missing credit (3 × 2,570). Katya can recover it through the annual settlement at her second employer: she did sign the declaration in the end, and she hands over the documents from the first employer by 15 February. Had she never signed, that route would be closed and she would have to file a return herself.
+
+Now a pause. Next come two things that make foreigners overpay most often: **income from abroad** and **crypto**. But first, the story of a family where one credit looks like a miracle.
+
+## 👨‍👩‍👧 Story two: Oleg and the credit his accountant never mentioned
+
+Oleg earns CZK 90,000 a month (CZK 1,080,000 for 2026). His wife is on parental leave with no income of her own in 2026. Two children: one a year old and one aged five. Oleg signed the declaration and claims monthly credits for himself and the children, but not for his wife, because the spouse credit is annual only.
+
+Monthly calculation. Advance of 15 % of 90,000: 13,500. Minus the taxpayer credit 2,570. Minus the child benefit 1,267 + 1,860 = 3,127. That leaves 7,803 a month, **CZK 93,636** for the year.
+
+Now the real tax for the year. 15 % of 1,080,000 is 162,000. Minus the taxpayer credit 30,840, minus the spouse credit 24,840 (conditions met: a joint child under 3 and the wife's income below CZK 68,000). Minus the child benefit 37,524. Result: **CZK 68,796**.
+
+The difference of CZK 24,840 comes back to Oleg in the annual settlement or return. If he forgets to ask, the money stays with the state.
+
+## 🌍 Income from abroad: how not to pay twice
+
+A resident is taxed on worldwide income. That means you can owe tax both where the income arises and in Czechia. To prevent paying twice, an international double tax treaty applies (section 38f of the Act). The list of treaties in force is kept by the Ministry of Finance and includes, for example, Ukraine, Slovakia, Germany, Belarus, Kazakhstan, Turkey, Vietnam and dozens of other states. A treaty existing does not mean it works the way you expect, so open the text of the specific treaty, articles 22 or 23 (that is usually where the method is stated).
+
+There are two methods:
+
+- **The credit method.** You pay in both countries, but tax paid abroad is **subtracted** from Czech tax. You can subtract no more than the Czech tax attributable to that foreign income. With the "simple credit" this is calculated separately for each state.
+- **The exemption method with progression.** Foreign income is not taxed in Czechia, but it is taken into account when determining the rate on your other income.
+
+For a salary earned abroad from a foreign employer in a treaty state, the law (section 38f(4)) provides for exemption if it was taxed in the source state. If a credit is better for you, you can choose that instead.
+
+### Annex 3 and certificates
+
+The calculation is made on **Annex 3** (Příloha č. 3) to the return. For 2026 the form is DAP No. 30 and Annex 3 No. 22. First you include all foreign income in the main part of the return and its annexes, then you compute the credit or exemption in Annex 3. For each state with the credit method you need a **separate sheet**.
+
+> **Trap: tax paid, no proof.** Foreign tax is credited only if you can **prove** it. The law requires a certificate from the foreign tax authority. In justified cases a certificate from the payer of the income or the depositary is accepted. Request the certificate early: the timing depends on the foreign authority, and in April there will be no time left.
+
+Two technical details from the form instructions. If you do not keep accounts, currency is converted with the **uniform rate** published by the Ministry of Finance. Tax that could not be credited can be deducted as an expense in the following year.
+
+### Story three: Ira and a flat in Bratislava
+
+Ira works in Prague, with a salary of CZK 840,000 a year. She also rents out a flat in Slovakia: rental income of CZK 240,000 converted to crowns. She claims expenses as a flat 30 % (the law allows this for rent, capped at CZK 600,000). Slovakia withheld **CZK 20,000** of tax on the rent. Assume the treaty uses the credit method and that the Slovak tax does not exceed what the treaty lets the source state charge.
+
+The calculation.
+
+- Rental income after 30 % expenses: 240,000 − 72,000 = **CZK 168,000**.
+- Tax base: 840,000 + 168,000 = **CZK 1,008,000**.
+- Tax at 15 %: **CZK 151,200**.
+- Maximum credit: Czech tax on the foreign income, i.e. 15 % of 168,000 = **CZK 25,200**. Ira paid 20,000 in Slovakia, so the whole amount is credited.
+- Result: 151,200 − 20,000 = 131,200; minus the taxpayer credit 30,840 is **CZK 100,360**.
+
+Her employer withheld 10,500 × 12 = 126,000 minus 30,840 (declaration signed) = **CZK 95,160**. Ira pays an extra **CZK 5,200** (that is 25,200 minus the 20,000 already paid in Slovakia). If she did not file, that tax would stay unpaid, and she is not entitled to the annual settlement because she has other income above CZK 20,000. The example is simplified: insurance contributions and currency conversion are left out.
+
+## ₿ And crypto? A separate chapter
+
+Crypto has its own rules in Czechia: a three-year time test, a CZK 100,000 annual proceeds limit and a CZK 40 million cap on exempt income. We do not repeat them here so as not to duplicate the detailed guides:
+
+- when a sale is exempt and when it is not: [crypto tax in Czechia](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/);
+- where to put the income and expenses: [crypto in the tax return](https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/);
+- which documents the Financial Administration asks for in an audit: [crypto tax audit](https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/);
+- why exchanges now pass data on: [DAC8 and what it means for holders](https://cryptoczechia.com/articles/dac8-czechia-two-months/).
+
+For this article one thing matters: a non-exempt crypto sale is **other income** under section 10. Above CZK 20,000 the annual settlement at the employer then no longer works, and you file a full return.
+
+## 💻 How to file through MOJE daně
+
+The MOJE daně portal (its Online finanční úřad section, DIS+) accepts an individual's return free of charge. According to the Financial Administration, electronic filings through the portal contain markedly fewer errors, because the form wizard explains each step.
+
+**How to log in.** Three options: Identita občana (bank identity, eObčanka, eGovernment mobile key, NIA, MojeID, I.CA); data-box (datová schránka) credentials; access data issued by the Financial Administration. If you have neither a citizen identity nor a data box (common for new arrivals), you can **request a username and password from the tax office**: you need a phone and an e-mail address, and a code arrives by SMS at login.
+
+**How to file.** In DIS+ open a new electronic form for individual income tax, go through it with the wizard and send it straight from DIS+. Nothing needs signing separately. The sent copy is saved in the Sent folder. Annex 3 can be filed the same way.
+
+Deadlines (section 136 of the Tax Code and Financial Administration explanations):
+
+- **1 April 2027** on paper;
+- **3 May 2027** electronically (1 May is a Saturday, so the deadline moves to Monday);
+- **1 July 2027** via a tax adviser or lawyer.
+
+Tax is due on the last day of the filing deadline (section 135). If you file on 1 April, you pay on 1 April too. For deadline details and common questions see [the 2026 return](https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/).
+
+## ⚠️ Penalties: what being late costs
+
+- If you are **more than 5 working days** late, the penalty is 0.05 % of the tax for each day, at most 5 % of the tax. Amounts under CZK 1,000 are not collected. If you never file, the minimum penalty is CZK 500. The cap on any such penalty is CZK 300,000.
+- If you file within 30 days after the deadline and there was no other delay that year, the penalty is halved.
+- Late payment carries interest from the fourth day after the due date (at the rate set by the Civil Code).
+- If an audit assesses additional tax, the law adds a 20 % penalty (penále) on the additional amount. But if you correct the error yourself and file an additional return, no penalty arises on tax assessed that way.
+
+> **Trap: silence costs more than a mistake.** Found an error or a forgotten income? File an additional return right away, before an audit arrives: tax paid on that basis carries no 20 % penalty (interest on late payment still applies).
+
+## 🚫 Five foreigners' mistakes worth checking before you submit
+
+1. **Uncounted days.** You flew in and out during the year: keep a calendar. Every started day counts.
+2. **A child credit for a child living outside the EU and EEA.** Not allowed.
+3. **A child credit claimed by both parents.** The Financial Administration finds such duplicates.
+4. **A spouse credit with income above CZK 68,000 or without a child under three.** Sickness and unemployment benefits count towards the limit.
+5. **Forgetting the 23 % threshold.** In 2026 it is CZK 1,762,812: 36 × CZK 48,967 (the average wage for 2026 was set by Government Regulation No. 365/2025 Coll.). But 23 % is paid **only on the part above the threshold**, not on the whole income.
+
+And a sixth, especially for remote workers: **income from a foreign employer**. A resident must report it in the Czech return even if the foreign company withheld no tax.
+
+## ✅ A one-evening checklist
+
+1. **Count your days** in Czechia for 2026 and decide whether you are a resident.
+2. **Collect certificates:** from each employer (certificate of taxable income), for the mortgage, savings contributions, gifts, tax paid abroad.
+3. **By 15 February 2027** give your employer the request for annual settlement (if you have only a salary) with your documents.
+4. **If there is no settlement**, test your MOJE daně login in advance, not on the last day.
+5. **Pick a deadline:** 1 April if you expect a refund and want it faster; 3 May if you file electronically and are in no hurry.
+6. **Request early** the certificates of foreign taxes.
+7. **Keep copies** of what you sent and the payment confirmation: the period for assessing additional tax is normally three years, and you must prove the data in your return (section 92 of the Tax Code).
+
+Daily breakdowns for Czechia: [@crypto_czechi](https://t.me/crypto_czechi). And for the wider picture around taxes, see [what changes from 1 January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/).
+
+## 🏠 Part 2. Housing: Prague sells flats at 11.3 million, the bank "safely" lends against 6.4
+
+*Roman Belkov, editor of the Housing section*
+
+Almost five million crowns. That is the gap between the average price of a flat in Prague and the sum a middle-income household can borrow without undue risk, according to the Czech National Bank's calculations. The figures came out on Friday, 19 December, as reported by Novinky.cz (author Adam Kotrbatý): the "safe" ceiling for the capital is around CZK 6.4 million, while actual prices average CZK 11.3 million.
+
+### What the ČNB calls a "safe" mortgage
+
+The terms are simple and worth testing against your own situation. At least 20 % of the price in your own money, and repayments of no more than 35 % of the household's net income. The calculation uses second-quarter prices. The conclusion: across the country, flats cost roughly 63 % more than a typical household can "safely" finance. ČNB board member Jakub Seidler says buying a home with a mortgage remains hard for most households.
+
+The mismatch is greatest in Prague. In the South Moravian Region the safe threshold is around CZK 5 million, while prices are above 9 million. Only three regions are described as manageable for a middle-income household: Ústí, Karlovy Vary and Moravian-Silesian. The situation is best in the Ústí Region.
+
+What does this mean for someone who has moved to Prague and is thinking of buying? Not a ban, but a benchmark: this is how banks and the ČNB look at the market. Run your income through this rule before you go for a pre-approval.
+
+### Rates: what the ČNB decided and what banks made of it
+
+To keep the dates straight: the ČNB decided on its base rate on Thursday, 17 December. All seven board members voted to leave the two-week repo rate at 4 %. Inflation in November was 2.4 % year on year, above the 2 % target. Prime Minister Babiš and Finance Minister Schillerová publicly criticised the ČNB for expensive mortgages. Governor Aleš Michl described the inflation risks as mainly on the upside: credit growth, wages outpacing productivity, rising service prices and the budget (the government plans a deficit of CZK 386 billion next year against CZK 310 billion this year). The European Central Bank raised its deposit rate by 0.25 points to 2.75 % the same day. The ČNB's next meeting is in February, and Michl did not confirm that the choice would be between "hold" and "hike".
+
+Your mortgage rate is not tied directly to the repo rate. According to the Swiss Life Hypoindex (early December), the average offered rate is 5.81 %, 0.15 points below November, the first fall in eight months. For a model mortgage of CZK 3.5 million over 25 years at 80 % LTV, the payment fell by CZK 319 to CZK 22,145 a month. It is still CZK 1,860 higher than last December. For ten-year fixes the average rate fell from 6.56 to 6.10 %. In March it was at a four-year low of 4.89 %, so mortgages have become almost a full point (0.98) more expensive since. David Eim of Gepard Finance cautions that the drop reflects how the average is calculated more than real cheapening.
+
+Novinky on 19 December adds: house price growth should slow to roughly 4–5 % next year, and some sellers are already cutting prices by up to 10 %.
+
+### Renting: the main story for those not yet buying
+
+For foreigners who rent, the most important news of the week is not about rates. The Supreme Court (a case from České Budějovice, reports of 16 and 17 December) said explicitly for the first time that if a landlord signs very short leases with the same tenant for years, this can be circumvention of the law. The woman lived in the flat for over three years on leases of six, then three months. The court held that the tenancy continues and the demand to vacate was unfounded.
+
+What are the numbers alongside? According to Sreality (release of 15 December), flat rents for January to November rose by about 6 % nationally and 5 % in Prague. Offers of rooms rose by about a fifth, while their prices stayed at last year's level.
+
+> **Trap: the Supreme Court ruling does not mean "my lease is now open-ended".** The law does not ban fixed-term leases and sets no minimum length. The court set no line: the whole history is judged, meaning how long you have lived there, the term of each contract, how many times it was renewed and whether the landlord had an objective reason. Lawyers disagree: one regards anything under a year as suspect, another sees no problem in a chain of "3 months, 6 months, a year". Student and seasonal housing is outside this regime. What to do: keep every lease, addendum and message, and if you are told to leave, see a lawyer instead of quietly packing.
+
+### What is next on the legal side
+
+The government expects the new building law to simplify permitting: officials will start assessing large housing projects from January, and the law will be fully in force from 2028. Do not expect quick price relief from it: prices depend on rates, incomes and the number of new flats, and the last of these takes years to ramp up.
+
+The Sunday summary. If you are considering buying, run it through the ČNB rule (20 % own money, repayments no more than 35 % of net income) before talking to a bank. If you rent, put your contracts into one folder today.
+
+## ₿ Part 3. Crypto: 350 thousand crowns down in three days and 6 % up in a single day
+
+*Daniil Samsonov, editor of the Security section*
+
+Open a bitcoin chart in crowns for December. On 3 December the coin cost about CZK 1,321,000; by 6 December it had fallen to roughly CZK 970,000. That is about CZK 351,000 lost per coin in three days (CoinGecko daily points at midnight UTC). On Saturday, 19 December, the market won back part of it: according to CoinDesk, bitcoin rose more than 6 % in a day and traded above $47,000. On Sunday morning CoinGecko shows CZK 1,067,891 for bitcoin ($46,512) and CZK 35,582 for ether ($1,549.77). Over the last 24 hours both have slipped back by about 1.6 %.
+
+For scale. From the last month's high on 24 November (about CZK 1,371,000) to the low on 6 December (about CZK 970,000), bitcoin lost roughly 29 %. From that low, today's price is about 10 % higher. So Saturday gave back something, not everything (CoinGecko data, daily points).
+
+### What happened on Saturday
+
+Not a news item and not a regulator's decision. According to CoinDesk (author Francisco Rodrigues), Saturday was a day of forced buying. Bitcoin shorts worth $171.6 million were liquidated, 78 % of all bitcoin liquidations, along with ether shorts worth $141.8 million (85 %). In total more than $313 million of bets on a fall were closed automatically. Ether rose 8.5 % to about $1,565, while [Solana](https://cryptoczechia.com/solana-price/) and Dogecoin gained more than 9 %.
+
+How it works, plainly. A trader bets on a fall with leverage. The price goes up, the collateral melts, and the exchange closes the position itself, which means it **buys** the asset. This forced buying pushes the price higher still. Hence the sharpness.
+
+### A sign that this is not "new money"
+
+Open interest in bitcoin futures was $36.8 billion in dollars (CoinGlass) but fell 1.74 % measured in coins. CoinDesk reads this as the rise being explained by short covering, not by new positions arriving. Glassnode had already warned on Friday that leverage in bitcoin is "high for a market this size" and that moves in either direction could be amplified significantly.
+
+ETF money does not call for a reversal either. US spot bitcoin ETFs took in $12.6 million on Friday after six straight sessions of outflows (about $1.15 billion over the streak). Ether ETFs took in $43 million, and weekly flows turned positive for the first time in 11 weeks (SoSoValue).
+
+One more detail from the CoinDesk text: ether open interest was $21.2 billion and rose 0.71 % measured in ether. The ether picture is mixed, the bitcoin one clearer: the price was pulled up by position closures, not by new buyers.
+
+### What this means for someone in Czechia
+
+Your result is counted in crowns. If you bought in early December at CZK 1.3 million a coin and it is worth 1.07 million today, you are down, however nice "six percent in a day" looks. The tax rules (exemption after three years of holding, or with receipts under CZK 100,000 a year) are covered in [crypto taxes in Czechia](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/) and [DAC8](https://cryptoczechia.com/articles/dac8-czechia-two-months/). The dollar-crown rate these days is around 23: per CoinGecko the Tether stablecoin costs CZK 22.95, so "$47,000" and "CZK 1.07 million" are the same price in different currencies. For your return, record every trade in crowns, not dollars.
+
+### Three questions to ask yourself before any decision on a day like this
+
+1. **Where does the move come from: news or liquidations?** Today's comes from liquidations. Such moves arrive fast and leave just as fast: a day after Saturday's jump bitcoin has already given back about 1.6 %.
+2. **What is my entry price in crowns?** Not in dollars but in the currency in which you count money and tax.
+3. **Do I use leverage?** If so, your position can end up in such liquidation tables too, just on the other side.
+
+> **Trap: after a fall, a sharp bounce looks like a "return".** It may be just other people's shorts being closed. If you enter with leverage, you are liquidated the same way, only in the opposite direction. Do not trade with leverage using money you cannot live without for a month, and do not buy a bounce only because it "will keep rising".
+
+We give no price forecasts: where the market will be on Monday, nobody knows. We know what happened. Forced buying pushed the price up, and the market has not yet shown an inflow of new money. For a holder this means one thing: watch the price in crowns, remember the tax and do not decide by a headline.
+
+*Design: Elle Češková*
+
+## Frequently asked questions
+
+### Do I have to file a return if I have only a salary?
+
+Usually not: if you worked for one employer, or for several in succession, signed the declaration with each, and had other income of no more than CZK 20,000, a request for annual settlement by 15 February 2027 is enough.
+
+### I worked in Czechia for six months. Am I a tax resident?
+
+Not necessarily. Residency is determined by 183 days in a calendar year or a permanent home. Six months is around 183 days, so count exactly: every started day counts. If you came only to study, the law treats you as a non-resident.
+
+### My child lives with grandma in Ukraine. Do I get the benefit?
+
+No: by law the child must live with you in a joint household in an EU or EEA state. Ukraine is not one of them.
+
+### How do I avoid paying tax twice on foreign income?
+
+Tax on foreign income is either credited in Czechia or the income is exempted, depending on the treaty between the countries. It is calculated on Annex 3 to the return. Tax paid abroad must be proven with a certificate from the foreign tax authority.
+
+### What if I missed 15 February?
+
+You lost the annual settlement with your employer, but you can file a return yourself by 1 April, electronically by 3 May, or via an adviser by 1 July, and get the refund there.
+
+### Do I have to show crypto in the return?
+
+Only if the sale is not exempt (under CZK 100,000 of proceeds a year or held over 3 years). More in [our guide](https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/).
+
+## Sources
+
+- [Financial Administration: questions and answers on tax from employment for 2025 and 2026 (credits, children, settlement)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi/2026/aktualni-dotazy-a-odpovedi-k-dani-z)
+- [Financial Administration: general information for employees and employers (2026 average wage, limits)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/obecne-informace)
+- [Financial Administration: tax return for 2025, common mistakes (press release, March 2026)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-priznani-za-rok-2025-pripominame)
+- [Financial Administration: tax residency and certificate of tax domicile](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/danova-rezidence-a-potvrzeni-danoveho-domicilu-1465)
+- [Financial Administration: Annex 3 to the return (form for 2026)](https://financnisprava.gov.cz/assets/tiskopisy/5405-P3_22.pdf)
+- [Ministry of Finance: overview of double tax treaties in force](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)
+- [MOJE daně support: logging in to Online finanční úřad (DIS+)](https://podpora.mojedane.gov.cz/cs/seznam-okruhu/danova-informacni-schranka-plus/prihlaseni-do-dis/jak-se-prihlasim-do-danove-informacni-sc-4580)
+- [Act No. 586/1992 Coll. on income taxes: sections 2, 15, 16, 35ba, 35c, 38f, 38g, 38ch](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Ministry of Labour notice on the 2026 minimum wage, CZK 22,400 (No. 356/2025 Coll.)](https://www.zakonyprolidi.cz/cs/2025-356)
+- [Act No. 280/2009 Coll., Tax Code: sections 92, 135, 136, 148, 250, 251, 252](https://www.zakonyprolidi.cz/cs/2009-280)
+- [Novinky.cz, 19 Dec 2026: only three regions are safely affordable on a mortgage (ČNB analysis, Q2 prices)](https://www.novinky.cz/clanek/ekonomika-na-hypoteku-dosahne-bezna-domacnost-bezpecne-jen-ve-trech-krajich-40612992)
+- [České noviny/ČTK, 17 Dec 2026: ČNB leaves the rate at 4 %](https://www.ceskenoviny.cz/zpravy/-cnb-podle-ocekavani-uroky-nezmenila-babis-vysi-sazeb-kritizoval/2914855)
+- [iROZHLAS/ČTK: Hypoindex, average mortgage rate in December 5.81 %](https://www.irozhlas.cz/ekonomika/hypoindex-prumerna-sazba-hypotek-v-prosinci-klesla-na-581-procenta_2612090955_cen)
+- [Seznam Zprávy, 17 Dec 2026: Supreme Court acts against endless short leases](https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-nejvyssi-soud-zasahl-proti-nekonecnemu-opakovani-kratkych-najmu-jasno-ale-neni-323182)
+- [Sreality, 15 Dec 2026: final 2026 real estate market data](https://blog.seznam.cz/2026/12/zaverecna-data-vyvoje-na-realitnim-trhu-v-roce-2026-ceny-bytu-narazily-na-strop-narostl-pocet-pokoju-v-nabidce-a-zdrazily-garaze/)
+- [CoinDesk, 19 Dec 2026: Bitcoin tops $47,000, $313m of shorts liquidated](https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts)
+- [CoinGecko: BTC and ETH prices in CZK as of 20 Dec 2026](https://www.coingecko.com/en/coins/bitcoin)
+
+*This is general information, not tax advice. Amounts and deadlines reflect the law and Financial Administration explanations as of 20 December 2026. Tax obligations depend on your situation, especially with foreign income, rent or a business. For larger sums and complex cases, consult a tax adviser.*
+
+---
+
 ### Stablecoins in the EU after MiCA: why USDT is disappearing and what USDC and EURC mean
 URL: https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-12-08
 
@@ -5874,6 +6236,368 @@ Součást prozatímního registru MiCA, kde ESMA zveřejňuje subjekty, které p
 
 ---
 
+### Daně v Česku pro cizince za rok 2026: přiznání, roční zúčtování, slevy a příjmy ze zahraničí
+URL: https://cryptoczechia.com/cs/clanky/dane-v-cesku-pro-cizince-2026-priznani-slevy/ | Published: 2026-12-20 | Updated: 2026-12-20
+
+> **V tomto vydání tři témata a tři redaktoři.**
+> **Daně.** Kostiantyn Bunkovskyi: jak nepřijít o peníze při přiznání za rok 2026 a neplatit daň dvakrát.
+> **Bydlení.** Roman Belkov: proč „bezpečná“ hypotéka v Praze končí na 6,4 mil. Kč, zatímco byty stojí 11,3 mil.
+> **Krypto.** Daniil Samsonov: co stojí za sobotním skokem bitcoinu o 6 % a proč to ještě není obrat.
+
+Představte si 20. února 2027, kancelář v pražském Karlíně. Dima, programátor z Charkova, žije v Praze třetí rok. Dopoledne mu přijde mail od mzdové účtárny: „Žádost o roční zúčtování bylo nutné podat do 15. února. Nestihl jste to, zúčtování vám provést nemůžeme.“ Dima si to přečte dvakrát. V hlavě má dvě otázky: „Přišel jsem o něco?“ a „Vlastně mi stát něco dluží?“
+
+Odpověď na obě zní: záleží. Na tom, kolik vydělal, kde ještě, a jestli stihne podat přiznání sám. V Dimově případě o nic nepřišel, má čas do 1. dubna 2027. Takových příběhů je mezi cizinci v Česku spousta a ne všechny končí tak klidně.
+
+**Co se dozvíte.** Kdy se stanete daňovým rezidentem a co to znamená. Kdy stačí žádost zaměstnavateli a kdy musíte podat přiznání sami. Jaké slevy a odpočty platí za rok 2026, s přesnými částkami. Jak neplatit daň dvakrát, když máte příjem v zahraničí. Jaké pokuty hrozí a jak podat přiznání online. Nakonec tři příklady s výpočtem a kontrolní seznam na jeden večer.
+
+> **Stručně:** daňový rezident ČR (183 dnů v roce nebo stálý byt) platí daň ze světových příjmů sazbou 15 %, z části ročního základu nad 1 762 812 Kč sazbou 23 %. Zaměstnanci s jedním zaměstnavatelem obvykle stačí žádost o roční zúčtování do 15. února 2027. Přiznání za rok 2026 se podává do 1. dubna (papírově), 3. května (elektronicky) nebo 1. července 2027 (přes poradce).
+
+Key facts: 183 dnů - hranice rezidenta; 15 % a 23 % - sazby daně; 30 840 Kč - sleva na poplatníka 2026; 1 762 812 Kč - hranice sazby 23 %; 15. 2. 2027 - žádost o zúčtování; 3. 5. 2027 - elektronické přiznání
+
+## 🧭 Rezident, nebo ne: dva testy, ne jeden
+
+Všechno v českých daních začíná otázkou, kým jste podle zákona o daních z příjmů (č. 586/1992 Sb., § 2). Daňovým rezidentem ČR je ten, kdo splňuje **alespoň jednu** ze dvou podmínek:
+
+- **Bydliště.** Máte v Česku stálý byt a okolnosti ukazují na úmysl se v něm trvale zdržovat.
+- **Čas.** V zemi jste strávili alespoň 183 dnů v kalendářním roce, souvisle nebo v několika obdobích. Každý započatý den se počítá.
+
+Proč na tom záleží. Rezident platí daň z příjmů **z jakékoli země**: mzda v Praze, nájem bytu v Kyjevě, dividendy z Polska, práce na dálku pro německou firmu. Nerezident platí jen z příjmů ze zdrojů v Česku. Rozdíl v ceně je obrovský.
+
+> **Pozor: „vždyť jsem hlášený v jiné zemi“.** Trvalý pobyt ani občanství o tom nerozhodují. Když skoro celý rok bydlíte v pronajatém pražském bytě, jste rezident, i když pas, řidičák a platební karta jsou z jiné země. A naopak: 183 dnů lze nasbírat i bez jakéhokoli bytu, prostě tím, že tu strávíte čas.
+
+Zákon má jednu výjimku, ale důležitou. Lidé, kteří se v Česku zdržují **pouze za účelem studia nebo léčení**, jsou daňovými nerezidenty a daní jen příjmy z českých zdrojů, i když tu strávili víc než 183 dnů. Pokud studujete a přitom brigádničíte, je vaše situace možná zvláštní, ověřte si ji zvlášť.
+
+A co když jste podle zákonů dvou států rezidentem obou? Pak rozhoduje článek 4 smlouvy o zamezení dvojímu zdanění: jeho kritéria (kde máte stálý byt, kde je středisko životních zájmů a další) se posuzují přesně v pořadí, v jakém jsou uvedena. Finanční úřad může na vaši žádost rezidenci posoudit a vydat potvrzení. Změnu daňové rezidence nikam hlásit nemusíte, ale potvrzení o rezidenci v jiném státě Finanční správa doporučuje přiložit k přiznání, pokud ho podáváte.
+
+### A nerezidenti?
+
+Nerezident s českou mzdou daní jen ji. Měsíčně u zaměstnavatele si může uplatnit pouze **základní slevu na poplatníka**. Ostatní slevy, odpočty a daňové zvýhodnění na děti mu patří jen při splnění dvou podmínek: je daňovým rezidentem státu EU nebo EHP a nejméně 90 % jeho příjmů pochází z Česka. Prokazuje to potvrzením zahraničního správce daně. V takovém případě musí podat přiznání sám.
+
+## 🧾 Dvě cesty: zaměstnavatel, nebo vlastní přiznání
+
+Za slovy **roční zúčtování** z Dimova mailu se skrývá tohle. Během roku vám zaměstnavatel strhává zálohy na daň a odvádí je státu. Nezná všechny vaše slevy a příjmy, proto se po konci roku daň přepočítá. Udělá to buď zaměstnavatel, nebo vy sami přiznáním.
+
+Máte-li v roce 2026 **jen mzdu**, přiznání podávat nemusíte, pokud platí:
+
+1. Příjmy máte od jednoho zaměstnavatele, nebo od více, ale **postupně** (změnili jste práci).
+2. U každého jste podepsali „Prohlášení poplatníka“, tedy že je to váš hlavní zaměstnavatel.
+3. Jiné příjmy (nájem, samostatná činnost, ostatní podle § 7 až 10) nejsou za rok vyšší než 20 000 Kč, nepočítáme-li osvobozené a ty, z nichž se daň vybírá zvlášť.
+
+> **Pozor: prohlášení k dani a žádost o roční zúčtování jsou dva různé papíry.** První („Prohlášení k dani“) podepisujete při nástupu a dává vám měsíční slevy. Druhé, žádost o roční zúčtování, podáváte po konci roku. Bez prvního zaměstnavatel zúčtování vůbec neprovede (je to přímo v § 38ch). Pokud celý rok proběhl bez prohlášení, slevu na poplatníka 30 840 Kč získáte jen přiznáním.
+
+### Termíny zúčtování u zaměstnavatele
+
+- Do **15. února** po skončení roku požádáte zaměstnavatele o zúčtování a předáte mu doklady. V roce 2027 to připadá na pondělí 15. února. (V roce 2026 vyšlo 15. na neděli a termín se posunul na 16. února, takže ověřte kalendář.)
+- Pokud jste během roku měnili zaměstnání, musíte poslednímu zaměstnavateli předat potvrzení o zdanitelných příjmech od předchozích.
+- Zaměstnavatel zúčtování provede **do 31. března**. Přeplatek vrátí nejpozději při zúčtování mzdy za březen, pokud je vyšší než 50 Kč.
+- Vyjde-li **nedoplatek**, ze mzdy se vám nestrhává.
+
+Zaměstnavatel zúčtování **neprovede** tomu, kdo podává přiznání nebo má povinnost ho podat. A ještě drobnost: pokud jste pracovali u dvou zaměstnavatelů současně, zákon to už za „postupnou“ práci nepovažuje a potřebujete vlastní přiznání.
+
+### Kdo musí podat přiznání vždy
+
+Podle § 38g zákona a vysvětlení Finanční správy (GFŘ) podává ten, kdo má:
+
+- roční příjmy předmětem daně vyšší než **50 000 Kč**, pokud se nevztahuje výjimka pro čisté zaměstnance (viz výše);
+- daňovou **ztrátu**;
+- vedle mzdy další příjmy nad 20 000 Kč: nájem, prodej cenných papírů a podobně;
+- za rok nad 50 000 Kč z nahodilé činnosti, výhru (jinou než loterijní) nebo dar od vzdálenějšího člena rodiny (připomíná to Finanční správa v tiskové zprávě);
+- příjmy ze zahraničí (kromě mzdy, kterou smlouva zcela osvobozuje od české daně);
+- zájem o vrácení peněz, ale zaměstnavatel zúčtování neprovedl (nestihli jste, nebylo prohlášení, dva zaměstnavatelé najednou).
+
+Mnoho lidí podává přiznání i proto, že je to jednodušší: všechny doklady na jednom místě a vratka přijde na účet.
+
+## 💸 Slevy za rok 2026: částky bez zkrášlování
+
+Teď o penězích. Všechny částky níže jsou ze zákona a z vysvětlení Finanční správy pro rok 2026. Daň se počítá takto: nejdřív 15 % (nebo 23 %) ze základu, pak se od daně odečtou slevy.
+
+| Sleva | Částka za rok 2026 |
+|---|---|
+| Na poplatníka | 30 840 Kč, tedy 2 570 Kč měsíčně |
+| Na manžela / partnera | 24 840 Kč (49 680 Kč, má-li manžel průkaz ZTP/P) |
+| Invalidita I. a II. stupně | 2 520 Kč |
+| Invalidita III. stupně | 5 040 Kč |
+| Držitel průkazu ZTP/P | 16 140 Kč |
+
+Co je třeba vědět o každé z nich.
+
+**Sleva na poplatníka** se nekrátí podle měsíců: v ročním zúčtování nebo v přiznání dostanete celých 30 840 Kč, i když jste pracovali půl roku.
+
+**Sleva na manžela** (24 840 Kč) náleží jen když současně platí: žijete s manželem a s vaším dítětem **do 3 let věku** ve společně hospodařící domácnosti a vlastní příjem manžela za rok nepřesáhl **68 000 Kč**. Finanční správa výslovně upozorňuje, že se do příjmu manžela počítají i nemocenské dávky, podpora v nezaměstnanosti a peněžitá pomoc v mateřství. Je to nejčastější chyba u této slevy. Uplatňuje se za měsíce, na jejichž počátku byly podmínky splněny.
+
+**Slevy na studenta a „školkovné“ už neexistují.** Byly zrušeny a v přiznání se neuplatňují.
+
+> **Pozor: studentská sleva ze starých článků.** Na internetu je spousta textů, kde u slev stojí i „sleva na studenta“. To už dávno neplatí. Pokud ji zmiňuje poradce nebo diskuzní fórum, zkontrolujte datum materiálu.
+
+### Děti: daňové zvýhodnění
+
+Oproti loňsku se nic nemění. Částky na rok 2026:
+
+| Dítě | Za rok | Za měsíc |
+|---|---|---|
+| První | 15 204 Kč | 1 267 Kč |
+| Druhé | 22 320 Kč | 1 860 Kč |
+| Třetí a každé další | 27 840 Kč | 2 320 Kč |
+
+Kde bývá háček:
+
+- Dítě musí s vámi žít ve společně hospodařící domácnosti **na území státu EU nebo EHP**. Dítě, které zůstalo na Ukrajině, v Moldavsku nebo v Gruzii, zvýhodnění nezakládá, dítě v Polsku nebo na Slovensku ano.
+- Zvýhodnění na jedno dítě uplatňuje jeden z rodičů. Finanční správa jako častou chybu výslovně uvádí, když ho uplatní oba.
+- Dítě druha nebo družky, s níž nejste ženatí nebo vdané, se pro tyto účely za vaše dítě nepovažuje.
+- Je-li daň nižší než zvýhodnění, rozdíl se vyplatí jako **daňový bonus** (od 100 Kč), ale jen když váš příjem z práce nebo podnikání za rok dosáhl alespoň šestinásobku minimální mzdy. Minimální mzda 2026 je 22 400 Kč, hranice tedy 134 400 Kč za rok. Měsíční bonus se vyplácí při příjmu za měsíc alespoň v půli minimální mzdy (11 200 Kč) a od 50 Kč.
+
+### Odpočty ze základu daně
+
+Snižují částku, ze které se daň počítá. Za rok 2026 platí:
+
+- **Dary** na vědu, vzdělávání, zdravotnictví, sociální a charitativní účely, ochranu zvířat a další účely ze zákona: od 2 % základu daně nebo alespoň 1 000 Kč za rok. Horní limit v procentech základu si ověřte v pokynech k tiskopisu za rok 2026: číslo neuvádíme, dokud ho neseženeme z obou zdrojů stejně.
+- **Úroky z hypotéky** na bydlení pro vlastní potřebu: až 150 000 Kč za rok (u bydlení pořízeného do roku 2021 platí dřívější pravidla).
+- **Spoření na stáří** a pojištění dlouhodobé péče: celkem do 48 000 Kč za rok. Patří sem penzijní spoření, DIP, životní pojištění a pojištění dlouhodobé péče.
+
+Podrobně s doklady, termíny a příklady: [daňové slevy a odpočty v Česku](https://cryptoczechia.com/cs/clanky/danove-slevy-a-odpocty-v-cesku-2026-2027-kompletni-prehled/). A k samotné volbě „zúčtování, nebo přiznání“ máme stručný tahák: [přiznání, nebo roční zúčtování](https://cryptoczechia.com/cs/clanky/danove-priznani-nebo-rocni-zuctovani-zamestnanec-2026/).
+
+## 📖 Příběh první: Káťa změnila práci a zapomněla na papír
+
+Mini-příběh s čísly. Káťa pracovala od ledna do června v jedné firmě za 50 000 Kč měsíčně, od července přešla do jiné za 70 000 Kč. V první firmě podepsala prohlášení hned. V nové zapomněla a vzpomněla si až v říjnu.
+
+Jak to vypadá po měsících:
+
+- Leden až červen: daň 15 % z 50 000 je 7 500, minus sleva 2 570, tedy 4 930 měsíčně, za půl roku 29 580 Kč.
+- Červenec až září bez prohlášení: 15 % ze 70 000 je 10 500 měsíčně bez jakékoli slevy, za tři měsíce 31 500 Kč.
+- Říjen až prosinec už se slevou: 10 500 − 2 570 = 7 930, za tři měsíce 23 790 Kč.
+- Celkem sraženo: **84 870 Kč**.
+
+A daň za celý rok: příjem 300 000 + 420 000 = 720 000 Kč, 15 % je 108 000, minus sleva na poplatníka 30 840 je **77 160 Kč**.
+
+Rozdíl 7 710 Kč, přesně tři měsíce chybějící slevy (3 × 2 570). Káťa si ho může vrátit v ročním zúčtování u druhého zaměstnavatele: prohlášení nakonec podepsala a doklady od prvního zaměstnavatele předá do 15. února. Kdyby je nepodepsala vůbec, tahle cesta by byla uzavřená a musela by podávat přiznání sama.
+
+A teď pauza. Dál se dozvíte o dvou věcech, kvůli kterým cizinci nejčastěji platí zbytečně: **příjmy ze zahraničí** a **krypto**. Ale nejdřív příběh rodiny, u které jedna sleva vypadá jako zázrak.
+
+## 👨‍👩‍👧 Příběh druhý: Oleg a sleva, o které mlčela účetní
+
+Oleg vydělává 90 000 Kč měsíčně (1 080 000 Kč za rok 2026). Manželka je na rodičovské, vlastní příjem v roce 2026 nemá. Dvě děti: roční a pětileté. Oleg podepsal prohlášení, měsíčně si uplatňuje slevu na sebe a na děti, na manželku ne, protože sleva na manžela je jen roční.
+
+Počítáme měsíčně. Záloha 15 % z 90 000: 13 500. Minus sleva na poplatníka 2 570. Minus zvýhodnění na děti 1 267 + 1 860 = 3 127. Zbývá 7 803 měsíčně, za rok **93 636 Kč**.
+
+Teď skutečná daň za rok. 15 % z 1 080 000 je 162 000. Minus sleva na poplatníka 30 840, minus sleva na manželku 24 840 (podmínky splněny: společné dítě do 3 let, příjem manželky pod 68 000 Kč). Minus zvýhodnění na děti 37 524. Výsledek **68 796 Kč**.
+
+Rozdíl 24 840 Kč se Olegovi vrátí v ročním zúčtování nebo v přiznání. Zapomene-li o něj požádat, peníze zůstanou u státu.
+
+## 🌍 Příjmy ze zahraničí: jak neplatit dvakrát
+
+Rezident má daňovou povinnost z celého světa. To znamená, že vám může vzniknout daň v zemi, kde příjem plyne, i v Česku. Aby se neplatilo dvakrát, platí mezinárodní smlouva o zamezení dvojímu zdanění (§ 38f zákona). Seznam platných smluv vede ministerstvo financí a najdete v něm například Ukrajinu, Slovensko, Německo, Bělorusko, Kazachstán, Turecko, Vietnam a desítky dalších států. Existence smlouvy ještě neznamená, že se použije tak, jak čekáte, proto otevřete text konkrétní smlouvy, články 22 nebo 23 (obvykle tam je způsob uveden).
+
+Způsoby jsou dva:
+
+- **Metoda zápočtu (credit).** Platíte v obou zemích, ale daň zaplacená v zahraničí se **odečte** od české. Odečíst lze nejvýše českou daň, která na tento zahraniční příjem připadá. U „prostého zápočtu“ se to počítá zvlášť za každý stát.
+- **Metoda vynětí s výhradou progrese.** Zahraniční příjem se v Česku nezdaňuje, ale zohlední se při určení sazby daně z ostatních příjmů.
+
+U mzdy vydělané v zahraničí od zahraničního zaměstnavatele ve státě se smlouvou zákon (§ 38f odst. 4) počítá s vynětím, pokud byla ve státě zdroje zdaněna. Je-li pro vás výhodnější zápočet, můžete zvolit ten.
+
+### Příloha č. 3 a potvrzení
+
+Výpočet se dělá na **Příloze č. 3** k přiznání. Pro rok 2026 platí tiskopis DAP vzor č. 30 a Příloha č. 3 vzor č. 22. Všechny zahraniční příjmy nejdřív zahrnete do základní části přiznání a příloh, a pak v Příloze č. 3 spočítáte zápočet nebo vynětí. Za každý stát s metodou zápočtu potřebujete **samostatný list**.
+
+> **Pozor: daň zaplacená, ale bez dokladu.** Zahraniční daň se započítá jen tehdy, když ji umíte **prokázat**. Zákon vyžaduje potvrzení zahraničního správce daně. V odůvodněných případech se přijímá potvrzení plátce příjmu nebo depozitáře. Požádejte o potvrzení s předstihem: doba závisí na zahraničním úřadu a v dubnu už čas nebude.
+
+Dva technické detaily z pokynů k tiskopisu. Pokud nevedete účetnictví, přepočítává se měna **jednotným kurzem**, který zveřejňuje ministerstvo financí. Daň, kterou se nepodařilo započítat, lze uplatnit jako výdaj v následujícím roce.
+
+### Příběh třetí: Ira a byt v Bratislavě
+
+Ira pracuje v Praze, mzda 840 000 Kč za rok. Navíc pronajímá byt na Slovensku: příjem z nájmu 240 000 Kč v přepočtu na koruny. Výdaje uplatňuje paušálem 30 % (zákon to u nájmu dovoluje, strop 600 000 Kč). Na Slovensku jí z nájmu strhli daň **20 000 Kč**. Předpokládejme, že smlouva používá metodu zápočtu a že slovenská daň nepřekračuje, co smlouva státu zdroje dovoluje.
+
+Počítáme.
+
+- Příjem z nájmu po 30 % výdajů: 240 000 − 72 000 = **168 000 Kč**.
+- Základ daně: 840 000 + 168 000 = **1 008 000 Kč**.
+- Daň 15 %: **151 200 Kč**.
+- Maximum k zápočtu: česká daň připadající na zahraniční příjem, tedy 15 % ze 168 000 = **25 200 Kč**. Ira na Slovensku zaplatila 20 000, započte se tedy celá částka.
+- Výsledek: 151 200 − 20 000 = 131 200; minus sleva na poplatníka 30 840 je **100 360 Kč**.
+
+Zaměstnavatel za rok strhl 10 500 × 12 = 126 000 minus 30 840 (prohlášení podepsáno) = **95 160 Kč**. Ira doplácí **5 200 Kč** (tedy 25 200 minus 20 000 už zaplacených na Slovensku). Kdyby přiznání nepodala, daň by zůstala nezaplacená, a roční zúčtování jí nepříslušelo, protože má jiné příjmy přes 20 000 Kč. Příklad je zjednodušený: pojistné a přepočet měny jsou vynechány.
+
+## ₿ A kryptoměny? Samostatná kapitola
+
+Kryptoměny mají v Česku vlastní pravidla: tříletý časový test, limit příjmů 100 000 Kč za rok a strop osvobozeného příjmu 40 mil. Kč. Nebudeme je tu opakovat, abychom neduplikovali podrobné články:
+
+- kdy je prodej osvobozen a kdy ne: [daně z kryptoměn v Česku](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/);
+- kam příjem a výdaje zapsat: [kryptoměna v daňovém přiznání](https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/);
+- jaké doklady při kontrole žádá Finanční správa: [daňová kontrola kryptoměn](https://cryptoczechia.com/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/);
+- proč burzy data předávají: [DAC8 a co znamená pro držitele](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/).
+
+Pro tento text je důležité jedno: neosvobozený prodej kryptoměn je **jiný příjem** podle § 10. Roční zúčtování u zaměstnavatele pak při částce nad 20 000 Kč ztrácí smysl a podává se plné přiznání.
+
+## 💻 Jak podat přes MOJE daně
+
+Portál MOJE daně (část Online finanční úřad, DIS+) přijímá přiznání fyzické osoby zdarma. Podle Finanční správy je u elektronických podání přes portál výrazně méně chyb, protože průvodce formulářem vysvětluje každý krok.
+
+**Jak se přihlásit.** Tři možnosti: Identita občana (bankovní identita, eObčanka, mobilní klíč eGovernmentu, NIA, MojeID, I.CA); přístupové údaje do datové schránky; údaje vydané Finanční správou. Pokud nemáte ani Identitu občana, ani datovou schránku (u nově příchozích běžné), můžete si u finanční správy **vyžádat jméno a heslo**: potřebujete telefon a e-mail, při přihlášení přijde kód v SMS.
+
+**Jak podat.** V DIS+ otevřete nový elektronický formulář pro daň z příjmů fyzických osob, projděte ho s průvodcem a odešlete rovnou z DIS+. Nic dalšího podepisovat nemusíte. Odeslaná kopie se uloží do složky Odeslané. Stejně lze podat i Přílohu č. 3.
+
+Termíny (§ 136 daňového řádu a vysvětlení Finanční správy):
+
+- **1. dubna 2027** papírově;
+- **3. května 2027** elektronicky (1. května je sobota, lhůta se přesouvá na pondělí);
+- **1. července 2027** přes daňového poradce nebo advokáta.
+
+Daň je splatná v poslední den lhůty pro podání (§ 135). Podáte-li 1. dubna, platíte také 1. dubna. Podrobnosti k termínům a časté dotazy: [přiznání za rok 2026](https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/).
+
+## ⚠️ Pokuty: kolik stojí zpoždění
+
+- Při zpoždění **delším než 5 pracovních dnů** pokuta 0,05 % daně za každý den, nejvýše 5 % daně. Pod 1 000 Kč se nevybírá. Pokud přiznání nepodáte vůbec, je minimum pokuty 500 Kč. Strop pro jakoukoli takovou pokutu je 300 000 Kč.
+- Podáte-li do 30 dnů po termínu a v tomto roce nebylo jiné zpoždění, pokuta se snižuje na polovinu.
+- Za pozdní platbu se počítá úrok z prodlení od čtvrtého dne po splatnosti (sazba podle občanského zákoníku).
+- Když kontrola daň doměří, přičítá se podle zákona penále 20 % z doměřené částky. Pokud ale chybu opravíte sami a podáte dodatečné přiznání, penále z takto doměřené daně nevzniká.
+
+> **Pozor: mlčení vyjde dráž než chyba.** Našli jste u sebe chybu nebo zapomenutý příjem? Podejte dodatečné přiznání hned, než dorazí kontrola: z daně doplacené na jeho základě se penále 20 % nevybírá (úrok z prodlení platby ale zůstává).
+
+## 🚫 Pět chyb cizinců, které stojí za kontrolu před odesláním
+
+1. **Nespočítané dny.** Přilétali jste a odlétali během roku: veďte kalendář. Každý započatý den se počítá.
+2. **Sleva na dítě, které žije mimo EU a EHP.** Nepříslušela.
+3. **Sleva na dítě uplatněná oběma rodiči.** Finanční správa takové duplicity nachází.
+4. **Sleva na manžela při příjmu nad 68 000 Kč nebo bez dítěte do tří let.** Nemocenská a podpora v nezaměstnanosti se do limitu počítají.
+5. **Zapomenutá hranice 23 %.** V roce 2026 je to 1 762 812 Kč: 36 × 48 967 Kč (průměrnou mzdu na rok 2026 stanovilo nařízení vlády č. 365/2025 Sb.). Ale 23 % se platí **jen z části nad hranicí**, ne z celého příjmu.
+
+A šestá, hlavně pro lidi pracující na dálku: **příjem od zahraničního zaměstnavatele**. Rezident ho musí v českém přiznání uvést, i když zahraniční firma žádnou daň nestrhla.
+
+## ✅ Kontrolní seznam na jeden večer
+
+1. **Spočítejte dny** v Česku za rok 2026 a rozhodněte, jestli jste rezident.
+2. **Sežeňte potvrzení:** od každého zaměstnavatele (potvrzení o zdanitelných příjmech), k hypotéce, příspěvkům na spoření, darům, k dani zaplacené v zahraničí.
+3. **Do 15. února 2027** podejte zaměstnavateli žádost o roční zúčtování (máte-li jen mzdu) spolu s doklady.
+4. **Není-li zúčtování**, vyzkoušejte přihlášení do MOJE daně předem, ne poslední den.
+5. **Zvolte termín:** 1. dubna, pokud čekáte vratku a chcete ji rychleji; 3. května, pokud podáváte elektronicky a nespěcháte.
+6. **Včas požádejte** o potvrzení o zahraničních daních.
+7. **Uschovejte kopie** odeslaného a potvrzení o platbě: lhůta pro doměření daně je obvykle tři roky a údaje v přiznání musíte prokázat vy (§ 92 daňového řádu).
+
+Každodenní rozbory pro Česko: [@crypto_czechi](https://t.me/crypto_czechi). A pokud vás zajímá širší obrázek kolem daní, podívejte se, [co se mění od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
+
+## 🏠 Část 2. Bydlení: Praha prodává byty za 11,3 milionu a banka „bezpečně“ půjčí na 6,4
+
+*Roman Belkov, redaktor rubriky „Bydlení“*
+
+Skoro pět milionů korun. Tolik dělí průměrnou cenu bytu v Praze od částky, kterou si podle výpočtů České národní banky může domácnost se středním příjmem vzít na hypotéku bez rizika. Čísla vyšla v pátek 19. prosince v podání Novinek.cz (autor Adam Kotrbatý): „bezpečný“ strop pro hlavní město je kolem 6,4 mil. Kč, skutečné ceny v průměru 11,3 mil. Kč.
+
+### Co ČNB označuje za „bezpečnou“ hypotéku
+
+Podmínky jsou jednoduché a stojí za to je přiložit k vlastní situaci. Vlastní peníze minimálně 20 % ceny a splátka nejvýše 35 % čistého příjmu domácnosti. Výpočet vychází z cen za druhé čtvrtletí. Závěr: v celé zemi jsou byty zhruba o 63 % dražší, než co typická domácnost zvládne „bezpečně“ financovat. Člen bankovní rady ČNB Jakub Seidler říká, že koupě bydlení na hypotéku zůstává pro většinu domácností těžká.
+
+Nejvíc se to rozchází v Praze. V Jihomoravském kraji je hranice bezpečnosti kolem 5 mil. Kč a ceny přes 9 milionů. Za zvládnutelné pro domácnost se středním příjmem jsou označeny jen tři kraje: Ústecký, Karlovarský a Moravskoslezský. Nejlépe je na tom Ústecký kraj.
+
+Co z toho plyne pro člověka, který přijel do Prahy a přemýšlí o koupi? Žádný zákaz, ale orientace: právě s takovými čísly se na trh dívají banky i ČNB. Spočítejte si příjem podle tohoto pravidla dřív, než půjdete pro předběžné schválení.
+
+### Sazby: co rozhodla ČNB a co z toho mají banky
+
+Aby se nepletla data: o základní sazbě ČNB rozhodla ve čtvrtek 17. prosince. Všech sedm členů bankovní rady hlasovalo pro ponechání dvoutýdenní repo sazby na 4 %. Inflace v listopadu činila 2,4 % meziročně, nad cílem 2 %. Premiér Babiš a ministryně financí Schillerová veřejně kritizovali ČNB za drahé hypotéky. Guvernér Aleš Michl označil rizika inflace převážně za proinflační: růst úvěrů, mzdy rostoucí rychleji než produktivita, zdražování služeb a rozpočet (vláda plánuje na příští rok schodek 386 mld. Kč oproti letošním 310 mld.). Evropská centrální banka ten samý den zvýšila depozitní sazbu o 0,25 bodu na 2,75 %. Příští zasedání ČNB je v únoru a Michl nepotvrdil, že půjde o volbu mezi „držet“ a „zvyšovat“.
+
+Sazba hypotéky není vázána přímo na repo sazbu. Podle Swiss Life Hypoindexu (začátek prosince) je průměrná nabízená sazba 5,81 %, o 0,15 bodu méně než v listopadu, poprvé po osmi měsících pokles. U modelové hypotéky 3,5 mil. Kč na 25 let při LTV 80 % klesla splátka o 319 Kč na 22 145 Kč měsíčně. Oproti loňskému prosinci je ale pořád o 1 860 Kč vyšší. U desetileté fixace klesla průměrná sazba z 6,56 na 6,10 %. V březnu byla nejnižší za čtyři roky, 4,89 %, takže od té doby hypotéky zdražily téměř o bod (0,98). David Eim z Gepard Finance upozorňuje: pokles je spíš věcí způsobu výpočtu průměru než skutečného zlevnění.
+
+Novinky z 19. prosince doplňují: růst cen bydlení by měl příští rok zpomalit zhruba na 4 až 5 % a část prodávajících už slevuje až o 10 %.
+
+### Nájem: hlavní zpráva pro ty, kdo zatím nekupují
+
+Pro cizince, kteří bydlí v nájmu, není nejdůležitější zpráva týdne o sazbách. Nejvyšší soud (případ z Českých Budějovic, zprávy z 16. a 17. prosince) poprvé výslovně uvedl: když pronajímatel roky podepisuje s týmž nájemcem velmi krátké smlouvy, může jít o obcházení zákona. Žena v bytě bydlela přes tři roky na smlouvy nejdřív na šest, pak na tři měsíce. Soud rozhodl, že nájem trvá a požadavek na vyklizení je neopodstatněný.
+
+Jaká čísla stojí vedle? Podle Sreality (zpráva z 15. prosince) vzrostlo nájemné bytů za leden až listopad zhruba o 6 % v celé zemi a o 5 % v Praze. Nabídek pokojů přibylo asi o pětinu, ceny zůstaly na úrovni loňska.
+
+> **Pozor: rozsudek Nejvyššího soudu neznamená „moje smlouva je teď na dobu neurčitou“.** Zákon smlouvy na dobu určitou nezakazuje a minimální délku nestanoví. Soud hranici nestanovil: posuzuje se celá historie, tedy jak dlouho bydlíte, na jak dlouho byla každá smlouva, kolikrát se prodlužovala a zda měl pronajímatel objektivní důvod. Právníci se rozcházejí: jeden považuje za problematické vše pod jeden rok, druhý v řetězci „3 měsíce, 6 měsíců, rok“ problém nevidí. Studentské a sezonní ubytování do tohoto režimu nespadá. Co dělat: uschovejte všechny smlouvy, dodatky a komunikaci, a když po vás někdo chce vyklidit byt, jděte za právníkem místo tichého balení.
+
+### Co dál se zákony
+
+Vláda očekává, že nový stavební zákon zjednoduší povolování: velké bytové projekty začnou úřady posuzovat od ledna, naplno zákon začne fungovat od roku 2028. Rychlé zlevnění bydlení z toho čekat nelze: ceny závisí na sazbách, příjmech a počtu nových bytů a to se rozjíždí roky.
+
+Shrnutí na neděli. Pokud o koupi uvažujete, spočítejte ji podle pravidla ČNB (20 % vlastních peněz, splátka nejvýše 35 % čistého příjmu) dřív, než oslovíte banku. Pokud bydlíte v nájmu, složku se smlouvami si připravte ještě dnes.
+
+## ₿ Část 3. Krypto: 350 tisíc korun dolů za tři dny a 6 % nahoru za jediný den
+
+*Daniil Samsonov, redaktor rubriky „Bezpečnost“*
+
+Otevřete graf bitcoinu v korunách za prosinec. Třetího prosince stála mince kolem 1 321 000 Kč, do šestého klesla zhruba na 970 000 Kč. To je minus asi 351 000 Kč na jednu minci za tři dny (denní body CoinGecko k půlnoci UTC). V sobotu 19. prosince trh část ztrát vrátil: podle CoinDesk bitcoin za den vzrostl o víc než 6 % a obchodoval se nad 47 000 dolary. V neděli ráno ukazuje CoinGecko 1 067 891 Kč za bitcoin (46 512 USD) a 35 582 Kč za ether (1 549,77 USD). Za posledních 24 hodin oba znovu ustoupily asi o 1,6 %.
+
+Pro měřítko. Od maxima posledního měsíce, 24. listopadu (kolem 1 371 000 Kč), do minima 6. prosince (kolem 970 000 Kč) bitcoin ztratil zhruba 29 %. Od toho minima je dnešní cena asi o 10 % výš. Sobota tedy vrátila něco, ne všechno (data CoinGecko, denní body).
+
+### Co se stalo v sobotu
+
+Žádná zpráva ani rozhodnutí regulátora. Podle CoinDesk (autor Francisco Rodrigues) proběhla sobota v režimu nucených nákupů. Zlikvidovaly se shorty na bitcoin za 171,6 mil. dolarů, tedy 78 % všech likvidací bitcoinu, a shorty na ether za 141,8 mil. dolarů (85 %). Celkem se přes 313 mil. dolarů sázek „na pokles“ uzavřelo automaticky. Ether vzrostl o 8,5 % na zhruba 1 565 dolarů, [Solana](https://cryptoczechia.com/cs/kurz-solana/) a Dogecoin přidaly přes 9 %.
+
+Jak to funguje po lopatě. Obchodník sází na pokles s pákou. Cena jde nahoru, záruka taje a burza pozici zavře sama, to znamená, že aktivum **koupí**. Tyto nucené nákupy tlačí cenu ještě výš. Odtud ta prudkost.
+
+### Znamení, že nejde o „nové peníze“
+
+Otevřený zájem u futures na bitcoin činil v dolarech 36,8 mld. (CoinGlass), v samotných mincích ale klesl o 1,74 %. CoinDesk to čte tak, že růst vysvětlilo zavírání shortů, ne příchod nových pozic. Glassnode už v pátek varoval, že páka v bitcoinu je „vysoká na trh takové velikosti“ a pohyby oběma směry se mohou výrazně zesilovat.
+
+Ani peníze v ETF nevolají po obratu. Americké spotové bitcoinové ETF v pátek získaly 12,6 mil. dolarů po šesti sezeních odlivu v řadě (zhruba 1,15 mld. dolarů za sérii). Etherová ETF získala 43 mil. dolarů a poprvé po 11 týdnech jsou týdenní toky kladné (SoSoValue).
+
+Ještě detail z textu CoinDesk: otevřený zájem u etheru činil 21,2 mld. dolarů a v samotných etherech vzrostl o 0,71 %. U etheru je obraz smíšený, u bitcoinu jednoznačnější: cenu táhla nahoru zavírání pozic, ne noví kupci.
+
+### Co to znamená pro člověka v Česku
+
+Váš výsledek se počítá v korunách. Pokud jste začátkem prosince koupili za 1,3 mil. Kč za minci a dnes stojí 1,07 mil., jste v minusu, ať vypadá „šest procent za den“ jakkoli hezky. Daňová pravidla (osvobození po třech letech držení nebo při příjmu do 100 000 Kč za rok) jsou rozebrána v textech [daně z kryptoměn v Česku](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/) a [DAC8](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/). Kurz dolaru ke koruně je v těchto dnech kolem 23: podle CoinGecko stojí stablecoin Tether 22,95 Kč, takže „47 000 dolarů“ a „1,07 mil. Kč“ je táž cena, jen v jiné měně. Pro přiznání zapisujte každý obchod v korunách, ne v dolarech.
+
+### Tři otázky pro sebe před jakýmkoli rozhodnutím v takový den
+
+1. **Odkud pohyb: ze zpráv, nebo z likvidací?** Dnešní je z likvidací. Takové pohyby rychle přijdou a stejně rychle odejdou: za den po sobotním skoku už bitcoin vrátil asi 1,6 %.
+2. **Jakou mám vstupní cenu v korunách?** Ne v dolarech, ale v měně, ve které počítáte peníze a daň.
+3. **Mám páku?** Pokud ano, vaše pozice se může ocitnout v takových tabulkách likvidací, jen na druhé straně.
+
+> **Pozor: po propadu vypadá prudký odraz jako „návrat“.** Může jít jen o zavírání cizích shortů. Když vstupujete s pákou, zlikvidují vás stejně, jen opačným směrem. Neobchodujte s pákou penězi, bez kterých nepřežijete měsíc, a nekupujte na odrazu jen proto, že „ještě poroste“.
+
+Předpovědi ceny nedáváme: kde bude trh v pondělí, neví nikdo. Víme, co se stalo. Nucené nákupy zatlačily cenu nahoru a příliv nových peněz trh zatím neukázal. Pro držitele z toho plyne jedno: sledujte cenu v korunách, pamatujte na daň a nerozhodujte se podle titulku.
+
+*Design: Elle Češková*
+
+## Časté dotazy
+
+### Musím podávat přiznání, když mám jen mzdu?
+
+Obvykle ne: pokud jste pracovali u jednoho zaměstnavatele nebo u více postupně, u každého jste podepsali prohlášení a další příjmy nepřesáhly 20 000 Kč, stačí žádost o roční zúčtování do 15. února 2027.
+
+### Pracoval jsem v Česku půl roku. Jsem daňový rezident?
+
+Nemusíte být. Rezidenci určuje 183 dnů v kalendářním roce nebo stálé bydliště. Půl roku je kolem 183 dnů, proto počítejte přesně: započítává se každý započatý den. Pokud jste přijeli jen studovat, zákon vás řadí mezi nerezidenty.
+
+### Dítě žije u babičky na Ukrajině. Mám nárok na zvýhodnění?
+
+Ne: podle zákona musí dítě žít s vámi ve společné domácnosti na území státu EU nebo EHP. Ukrajina mezi ně nepatří.
+
+### Jak neplatit daň dvakrát z příjmů ze zahraničí?
+
+Daň ze zahraničního příjmu se v Česku buď započte, nebo se příjem vyjme, podle smlouvy mezi státy. Počítá se na Příloze č. 3 k přiznání. Daň zaplacenou v zahraničí je potřeba doložit potvrzením zahraničního správce daně.
+
+### Co když jsem zmeškal 15. únor?
+
+Roční zúčtování u zaměstnavatele jste ztratili, ale můžete podat přiznání sami do 1. dubna, elektronicky do 3. května nebo přes poradce do 1. července a přeplatek získat tam.
+
+### Mám uvádět krypto v přiznání?
+
+Jen pokud prodej není osvobozen (do 100 000 Kč příjmů za rok nebo držení nad 3 roky). Více v [našem rozboru](https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/).
+
+## Zdroje
+
+- [Finanční správa: dotazy a odpovědi k dani ze závislé činnosti za rok 2025 a 2026 (slevy, děti, zúčtování)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi/2026/aktualni-dotazy-a-odpovedi-k-dani-z)
+- [Finanční správa: obecné informace pro zaměstnance a zaměstnavatele (průměrná mzda 2026, limity)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/obecne-informace)
+- [Finanční správa: Daňové přiznání za rok 2025, časté chyby (tisková zpráva, březen 2026)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-priznani-za-rok-2025-pripominame)
+- [Finanční správa: daňová rezidence a potvrzení daňového domicilu](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/danova-rezidence-a-potvrzeni-danoveho-domicilu-1465)
+- [Finanční správa: Příloha č. 3 k přiznání (tiskopis za rok 2026)](https://financnisprava.gov.cz/assets/tiskopisy/5405-P3_22.pdf)
+- [Ministerstvo financí: přehled platných smluv o zamezení dvojímu zdanění](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)
+- [Podpora MOJE daně: přihlášení do Online finančního úřadu (DIS+)](https://podpora.mojedane.gov.cz/cs/seznam-okruhu/danova-informacni-schranka-plus/prihlaseni-do-dis/jak-se-prihlasim-do-danove-informacni-sc-4580)
+- [Zákon č. 586/1992 Sb. o daních z příjmů: § 2, § 15, § 16, § 35ba, § 35c, § 38f, § 38g, § 38ch](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Sdělení MPSV o minimální mzdě na rok 2026, 22 400 Kč (č. 356/2025 Sb.)](https://www.zakonyprolidi.cz/cs/2025-356)
+- [Zákon č. 280/2009 Sb., daňový řád: § 92, § 135, § 136, § 148, § 250, § 251, § 252](https://www.zakonyprolidi.cz/cs/2009-280)
+- [Novinky.cz, 19. 12. 2026: Na hypotéku dosáhne běžná domácnost bezpečně jen ve třech krajích (analýza ČNB, ceny za 2. čtvrtletí)](https://www.novinky.cz/clanek/ekonomika-na-hypoteku-dosahne-bezna-domacnost-bezpecne-jen-ve-trech-krajich-40612992)
+- [České noviny/ČTK, 17. 12. 2026: ČNB ponechala sazbu na 4 %](https://www.ceskenoviny.cz/zpravy/-cnb-podle-ocekavani-uroky-nezmenila-babis-vysi-sazeb-kritizoval/2914855)
+- [iROZHLAS/ČTK: Hypoindex, průměrná sazba hypoték v prosinci 5,81 %](https://www.irozhlas.cz/ekonomika/hypoindex-prumerna-sazba-hypotek-v-prosinci-klesla-na-581-procenta_2612090955_cen)
+- [Seznam Zprávy, 17. 12. 2026: Nejvyšší soud zasáhl proti nekonečnému opakování krátkých nájmů](https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-nejvyssi-soud-zasahl-proti-nekonecnemu-opakovani-kratkych-najmu-jasno-ale-neni-323182)
+- [Sreality, 15. 12. 2026: závěrečná data realitního trhu 2026](https://blog.seznam.cz/2026/12/zaverecna-data-vyvoje-na-realitnim-trhu-v-roce-2026-ceny-bytu-narazily-na-strop-narostl-pocet-pokoju-v-nabidce-a-zdrazily-garaze/)
+- [CoinDesk, 19. 12. 2026: Bitcoin nad 47 000 dolary, likvidace shortů za 313 mil.](https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts)
+- [CoinGecko: kurzy BTC a ETH v korunách k 20. 12. 2026](https://www.coingecko.com/en/coins/bitcoin)
+
+*Jde o obecné informace, nikoli o daňové poradenství. Částky a termíny odpovídají zákonu a vysvětlením Finanční správy k 20. prosinci 2026. Daňové povinnosti závisí na vaší situaci, zejména u příjmů ze zahraničí, nájmu nebo podnikání. U vyšších částek a složitých případů se obraťte na daňového poradce.*
+
+---
+
 ### Stablecoiny v EU po MiCA: proč mizí USDT a co znamenají USDC a EURC
 URL: https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/ | Published: 2026-11-30 | Updated: 2026-12-08
 
@@ -9192,6 +9916,368 @@ MiCA обозначает поставщиков услуг в сфере кри
 - [ESMA: Markets in Crypto-Assets Regulation (MiCA) и временный реестр](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
 - [EUR-Lex: регламент (ЕС) 2023/1114 (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
 - [e-Sbírka (официальный сборник законов): закон № 31/2025 Sb. о цифровизации финансового рынка](https://e-sbirka.gov.cz/sb/2025/31)
+
+---
+
+### Налоги в Чехии для иностранца за 2026 год: декларация, пересчёт у работодателя, вычеты и доходы из-за границы
+URL: https://cryptoczechia.com/ru/stati/nalogi-v-chehii-dlya-inostrancev-2026-deklaraciya-vychety/ | Published: 2026-12-20 | Updated: 2026-12-20
+
+> **В этом выпуске три темы и три редактора.**
+> **Налоги.** Костянтин Буньковский: как не потерять деньги на декларации за 2026 год и не заплатить налог дважды.
+> **Жильё.** Роман Белков: почему «безопасная» ипотека в Праге заканчивается на 6,4 млн Kč, а квартиры стоят 11,3 млн.
+> **Крипта.** Даниил Самсонов: что стоит за прыжком биткоина на 6 % в субботу и почему это ещё не разворот.
+
+Представьте двадцатое февраля 2027 года, офис в Карлине. Дима, программист из Харькова, третий год живёт в Праге. Утром ему пришло письмо от бухгалтерии: «Для ежегодного пересчёта налога нужно было подать заявление до 15 февраля. Вы не успели, пересчёт мы сделать не можем». Дима перечитывает письмо дважды. В голове две мысли: «Я что-то потерял?» и «А мне вообще что-то должны?»
+
+Ответ на обе: зависит. От того, сколько он заработал, где ещё, и успеет ли он подать декларацию сам. В этой истории Дима ничего не потерял, у него есть время до 1 апреля 2027. Но таких историй у иностранцев в Чехии десятки, и не все заканчиваются так спокойно.
+
+**Что вы узнаете.** Станете ли вы налоговым резидентом Чехии и чем это грозит. Когда достаточно заявления работодателю, а когда придётся подавать декларацию самому. Какие скидки и вычеты действуют за 2026 год, с точными суммами. Как не платить налог дважды, если у вас есть доход за границей. Какие штрафы реальны и как подать декларацию онлайн. В конце: три примера с расчётом и чек-лист на один вечер.
+
+> **Коротко:** налоговый резидент Чехии (183 дня в году или постоянное жильё) платит налог с мировых доходов по ставке 15 %, а с части годового дохода выше 1 762 812 Kč по ставке 23 %. Работнику с единственным работодателем обычно хватает заявления о годовом пересчёте до 15 февраля 2027. Декларация за 2026 год подаётся до 1 апреля (бумага), 3 мая (электронно) или 1 июля 2027 (через консультанта).
+
+Key facts: 183 дня - порог резидента; 15 % и 23 % - ставки налога; 30 840 Kč - скидка на себя в 2026; 1 762 812 Kč - граница ставки 23 %; 15.2.2027 - заявление о пересчёте; 3.5.2027 - срок электронной декларации
+
+## 🧭 Резидент или нет: два теста, а не один
+
+Всё в чешских налогах начинается с вопроса, кто вы для закона о подоходном налоге (№ 586/1992 Sb., § 2). Налоговый резидент Чехии это человек, у которого выполняется **хотя бы одно** из двух условий:
+
+- **Жильё.** У вас в Чехии есть постоянная квартира, и обстоятельства говорят о намерении жить в ней постоянно.
+- **Время.** Вы провели в стране не менее 183 дней в календарном году, подряд или с перерывами. Каждый начатый день считается целым.
+
+Почему это важно. Резидент платит налог с доходов **из любых стран**: зарплата в Праге, аренда квартиры в Киеве, дивиденды из Польши, удалённая работа на компанию в Германии. Нерезидент платит только с доходов из чешских источников. Разница в цене огромная.
+
+> **Ловушка: «я же прописан в другой стране».** Прописка и гражданство тут ничего не решают. Если вы почти весь год живёте в арендованной пражской квартире, вы резидент, даже если паспорт, права и банковская карта из другой страны. И наоборот: 183 дня можно набрать без всякой квартиры, просто отсидев их в Чехии.
+
+Исключение в законе одно, зато важное. Люди, которые живут в Чехии **только ради учёбы или лечения**, считаются нерезидентами и платят налог только с чешских доходов, даже если провели здесь больше 183 дней. Если вы учитесь и параллельно подрабатываете, ваша ситуация может оказаться особой. Проверьте её отдельно.
+
+А если вы по закону резидент сразу двух стран? Тогда работает статья 4 договора об избежании двойного налогообложения между этими странами: её критерии (где постоянное жильё, где центр жизненных интересов и так далее) проверяются строго в том порядке, в каком они перечислены. Налоговая инспекция может по вашему заявлению оценить резидентство и выдать справку. Сообщать о смене налогового резидентства никуда не нужно, но справку об иностранном резидентстве Налоговое управление советует приложить к декларации, если вы её подаёте.
+
+### А нерезидентам что?
+
+Нерезидент с чешской зарплатой платит налог только с неё. Помесячно у работодателя он может применить лишь **базовую скидку на себя**. Остальные скидки, вычеты и детское налоговое преимущество доступны ему только при двух условиях: он налоговый резидент страны ЕС или ЕЭЗ и не менее 90 % его доходов приходится на Чехию. Подтверждается это справкой иностранной налоговой. Тогда нужна собственная декларация.
+
+## 🧾 Две дороги: работодатель или своя декларация
+
+Слово **roční zúčtování** («годовой пересчёт»), которое Дима получил в письме, означает вот что. В течение года работодатель удерживает с вас авансы по налогу и отдаёт государству. Он не знает всех ваших скидок и доходов, поэтому после конца года можно пересчитать налог. Это делает либо работодатель, либо вы сами через декларацию.
+
+Если у вас в 2026 году **только зарплата**, декларация не нужна, когда выполнены условия:
+
+1. Доход от одного работодателя или от нескольких, но **последовательно** (сменили работу).
+2. У каждого вы подписали «Prohlášení poplatníka», заявление о том, что этот работодатель ваш основной.
+3. Других доходов (аренда, самостоятельная деятельность, прочее по § 7–10 закона) не больше 20 000 Kč за год, не считая освобождённых и тех, с которых налог удерживается отдельно.
+
+> **Ловушка: заявление работодателю и заявление о пересчёте это два разных документа.** Первое («Prohlášení k dani») вы подписываете, когда устраиваетесь, оно даёт помесячные скидки. Второе, просьба о годовом пересчёте, подаётся после конца года. Без первого пересчёт у работодателя не делается вовсе (так прямо написано в § 38ch). Прошёл год без Prohlášení, значит, скидку на себя 30 840 Kč можно вернуть только декларацией.
+
+### Сроки пересчёта у работодателя
+
+- До **15 февраля** после года вы просите работодателя сделать пересчёт и приносите документы. В 2027 году это понедельник, 15 февраля. (В 2026 году 15-е выпало на воскресенье, и срок сдвинулся на 16 февраля, так что сверяйте календарь.)
+- Если за год сменили работу, последнему работодателю нужно отдать справки («Potvrzení o zdanitelných příjmech») от прежних.
+- Работодатель делает расчёт **до 31 марта**. Переплата возвращается не позднее зарплаты за март, если она больше 50 Kč.
+- Если выходит **недоплата**, с вас её не удерживают.
+
+Работодатель **не делает** пересчёт тому, кто подаёт декларацию или обязан её подать. И ещё нюанс: если вы работали у двух работодателей одновременно, закон считает это уже не «последовательной» работой. Вам нужна своя декларация.
+
+### Кому декларация нужна обязательно
+
+По § 38g закона и пояснениям Налогового управления (GFŘ, Generální finanční ředitelství) подаёт тот, у кого:
+
+- общий годовой доход, облагаемый налогом, выше **50 000 Kč**, если нет освобождения для чистых работников (см. выше);
+- налоговый **убыток**;
+- кроме зарплаты есть другие доходы свыше 20 000 Kč: аренда, продажа ценных бумаг и тому подобное;
+- за год вы получили свыше 50 000 Kč от случайной деятельности, выигрыша (не лотерейного) или подарка от не самого близкого родственника (так Налоговое управление напоминает в пресс-релизе);
+- есть доходы из-за границы (кроме зарплаты, которая по договору полностью освобождена от налога в Чехии);
+- вы хотите что-то вернуть, а работодатель пересчёт не сделал (не успели, не было Prohlášení, два работодателя сразу).
+
+Многие подают декларацию просто потому, что так проще: все бумаги в одном месте, а возврат приходит на счёт.
+
+## 💸 Скидки на 2026 год: суммы без лукавства
+
+Теперь про деньги. Все суммы ниже взяты из закона и из разъяснений Налогового управления для 2026 года. Налог считается так: сначала 15 % (или 23 %) с базы, потом из налога вычитаются скидки.
+
+| Скидка | Сумма за 2026 год |
+|---|---|
+| На налогоплательщика (на себя) | 30 840 Kč, то есть 2 570 Kč в месяц |
+| На супруга или партнёра | 24 840 Kč (49 680 Kč, если у супруга карта ZTP/P) |
+| Инвалидность I и II степени | 2 520 Kč |
+| Инвалидность III степени | 5 040 Kč |
+| Держатель карты ZTP/P | 16 140 Kč |
+
+Что нужно знать про каждую.
+
+**Скидка на себя** сокращается не по месяцам: в годовом пересчёте или декларации вы получаете её целиком, 30 840 Kč, даже если работали полгода.
+
+**Скидка на супруга** (24 840 Kč) положена только если одновременно: вы живёте с супругом и с вашим ребёнком **младше трёх лет** в одном хозяйстве, а собственный доход супруга за год не превысил **68 000 Kč**. Налоговое управление отдельно предупреждает: в доход супруга считаются и больничные, и пособие по безработице, и денежная помощь по материнству. Это самая частая ошибка с этой скидкой. Применяется она за те месяцы, на начало которых условия выполнены.
+
+**Скидок на студента и «школкове» (за детский сад) больше нет.** Их отменили, и в декларации они не заявляются.
+
+> **Ловушка: студенческая скидка из старых статей.** В интернете полно текстов, где рядом стоит «скидка на студента». Это давно неактуально. Если консультант или форум её упоминает, перепроверьте дату материала.
+
+### Дети: налоговое преимущество (daňové zvýhodnění)
+
+Ничего не изменилось с прошлого года. Суммы на 2026:
+
+| Ребёнок | В год | В месяц |
+|---|---|---|
+| Первый | 15 204 Kč | 1 267 Kč |
+| Второй | 22 320 Kč | 1 860 Kč |
+| Третий и каждый следующий | 27 840 Kč | 2 320 Kč |
+
+Что здесь подвох:
+
+- Ребёнок должен жить с вами в общем хозяйстве **на территории государства ЕС или ЕЭЗ**. Ребёнок, оставшийся в Украине, Молдове или Грузии, преимущества не даёт, а в Польше или Словакии даёт.
+- Преимущество получает один из родителей на одного ребёнка. Налоговое управление прямо называет частой ошибкой, когда его заявляют оба.
+- Ребёнок партнёра, с которым вы не в браке, не считается вашим для этой цели.
+- Если налог меньше суммы преимущества, остаток выплачивается как **налоговый бонус** (от 100 Kč), но только если ваш доход от работы или бизнеса за год составил не менее шестикратной минимальной зарплаты. Минимальная зарплата 2026 года 22 400 Kč, значит, порог 134 400 Kč за год. Помесячный бонус выплачивается при доходе за месяц не менее половины минималки (11 200 Kč) и от 50 Kč.
+
+### Вычеты из базы налога
+
+Они уменьшают сумму, с которой считается налог. Работают за 2026 год:
+
+- **Подарки** (пожертвования) на науку, образование, здравоохранение, социальные и благотворительные цели, защиту животных и другие цели из закона: от 2 % базы налога или не менее 1 000 Kč за год. Верхний предел в процентах от базы уточните в инструкции к форме за 2026 год: мы не называем число, пока не нашли его в обоих источниках одинаково.
+- **Проценты по ипотеке** на жильё для собственных нужд: до 150 000 Kč за год (для жилья, купленного до 2021 года, прежние правила).
+- **Накопления на старость** и страхование долговременного ухода: до 48 000 Kč за год в сумме. Сюда входят пенсионное накопление, DIP, страхование жизни и страхование долговременного ухода.
+
+Подробнее с документами, сроками и примерами: [налоговые скидки и вычеты в Чехии](https://cryptoczechia.com/ru/stati/nalogovye-lgoty-i-vychety-v-chehii-2026-2027-polnyj-chek-list/). А про сам порядок «пересчёт или декларация» у нас есть отдельная короткая шпаргалка: [декларация или годовой пересчёт](https://cryptoczechia.com/ru/stati/deklaraciya-ili-godovoi-pereschet-u-rabotodatelya-chehiya-2026/).
+
+## 📖 История первая: Катя сменила работу и забыла бумагу
+
+Мини-история с цифрами. Катя с января по июнь работала в одной компании за 50 000 Kč в месяц, с июля перешла в другую за 70 000 Kč. На первой работе подписала Prohlášení сразу. На новой забыла и спохватилась только в октябре.
+
+Что получилось по месяцам:
+
+- Январь–июнь: налог 15 % от 50 000 = 7 500, минус скидка 2 570, итого 4 930 в месяц, за полгода 29 580 Kč.
+- Июль–сентябрь без Prohlášení: 15 % от 70 000 = 10 500 в месяц без всякой скидки, за три месяца 31 500 Kč.
+- Октябрь–декабрь уже со скидкой: 10 500 − 2 570 = 7 930, за три месяца 23 790 Kč.
+- Всего удержано: **84 870 Kč**.
+
+А налог по году: доход 300 000 + 420 000 = 720 000 Kč, 15 % это 108 000, минус скидка на себя 30 840 равно **77 160 Kč**.
+
+Разница 7 710 Kč, то есть ровно три месяца пропущенной скидки (3 × 2 570). Вернуть её Катя может через годовой пересчёт у второго работодателя: она в итоге Prohlášení подписала, и документы от первого работодателя отдаст до 15 февраля. Если бы она так и не подписала бумагу в течение года, этот путь был бы закрыт, и ей пришлось бы подавать декларацию сама.
+
+А теперь пауза. Дальше две вещи, из-за которых иностранцы чаще всего платят лишнее: **доходы из-за границы** и **крипта**. Но сначала история семьи, в которой одна скидка выглядит как чудо.
+
+## 👨‍👩‍👧 История вторая: Олег и скидка, о которой молчал бухгалтер
+
+Олег зарабатывает 90 000 Kč в месяц (1 080 000 Kč за 2026 год). Жена в декрете, собственного дохода в 2026 году у неё нет. Двое детей: годовалый и пятилетний. Олег подписал Prohlášení, на детей и на себя берёт помесячные скидки, на жену нет, потому что скидка на супруга только годовая.
+
+Считаем помесячно. Аванс 15 % от 90 000: 13 500. Минус скидка на себя 2 570. Минус преимущество на детей: 1 267 + 1 860 = 3 127. Остаётся 7 803 в месяц, за год **93 636 Kč**.
+
+Теперь честный налог за год. 15 % от 1 080 000 это 162 000. Минус скидка на себя 30 840, минус скидка на жену 24 840 (условия выполнены: общий ребёнок младше трёх лет, доход жены ниже 68 000 Kč). Минус детское преимущество 37 524. Итого **68 796 Kč**.
+
+Разница 24 840 Kč вернётся Олегу при годовом пересчёте или декларации. Если он забудет попросить, деньги так и останутся у государства.
+
+## 🌍 Доходы из-за границы: как не заплатить дважды
+
+У резидента налоговая обязанность распространяется на весь мир. Значит, у вас может возникнуть налог и там, где доход получен, и в Чехии. Чтобы налог не платился дважды, действует международный договор об избежании двойного налогообложения (§ 38f закона). Список действующих договоров ведёт Минфин, в нём есть, например, Украина, Словакия, Германия, Белоруссия, Казахстан, Турция, Вьетнам и десятки других стран. Наличие договора ещё не значит, что он применяется так, как вы ожидаете, поэтому открывайте текст конкретного договора, статьи 22 или 23 (обычно там указан способ).
+
+Способов два:
+
+- **Метод зачёта (credit).** Вы платите налог в обеих странах, но налог, уплаченный за границей, **вычитается** из чешского. Вычесть можно не больше, чем чешский налог, приходящийся на этот иностранный доход. При «простом зачёте» это считается отдельно по каждой стране.
+- **Метод освобождения с прогрессией (vynětí).** Иностранный доход в Чехии не облагается, но учитывается при определении ставки налога на остальные доходы.
+
+Для зарплаты, заработанной за рубежом у иностранного работодателя в стране с договором, закон (§ 38f абз. 4) предусматривает освобождение, если с неё уплачен налог в стране источника. Если зачёт выгоднее, можно выбрать его.
+
+### Příloha 3 и справки
+
+Расчёт делается на **Приложении № 3** (Příloha č. 3) к декларации. Для 2026 года действует форма DAP № 30 и Příloha 3 № 22. Все иностранные доходы вы сначала включаете в основную часть декларации и в приложения, а потом в Приложении 3 считаете зачёт или освобождение. Для каждой страны с методом зачёта нужен **отдельный лист**.
+
+> **Ловушка: налог заплачен, а подтверждения нет.** Иностранный налог засчитывается только тогда, когда вы можете его **доказать**. Закон требует справку от налогового органа той страны. В обоснованных случаях принимают справку от того, кто выплатил доход, или от депозитария. Заказывайте справку заранее: срок зависит от иностранного органа, а в апреле времени уже не будет.
+
+Две технические детали из инструкции к форме. Если вы не ведёте бухгалтерию, валюту переводят по **единому курсу**, который публикует Минфин. Налог, который не удалось засчитать, можно учесть как расход в следующем году.
+
+### История третья: Ира и квартира в Братиславе
+
+Ира работает в Праге, её зарплата 840 000 Kč за год. Ещё она сдаёт квартиру в Словакии: доход от аренды 240 000 Kč в пересчёте на кроны. Расходы она заявляет паушально, 30 % (так допускает закон для аренды, предел 600 000 Kč). В Словакии с аренды удержали налог **20 000 Kč**. Допустим, что по договору применяется метод зачёта, и что налог в Словакии не больше того, что договор позволяет брать государству источника.
+
+Считаем.
+
+- Арендный доход после 30 % расходов: 240 000 − 72 000 = **168 000 Kč**.
+- Налоговая база: 840 000 + 168 000 = **1 008 000 Kč**.
+- Налог 15 %: **151 200 Kč**.
+- Максимум к зачёту: чешский налог с иностранного дохода, то есть 15 % от 168 000 = **25 200 Kč**. Ира заплатила в Словакии 20 000, значит, зачтётся вся сумма.
+- Итог: 151 200 − 20 000 = 131 200; минус скидка на себя 30 840 равно **100 360 Kč**.
+
+Работодатель уже удержал за год 10 500 × 12 = 126 000 минус 30 840 (Prohlášení подписано) = **95 160 Kč**. Ира доплачивает **5 200 Kč** (это те же 25 200 минус 20 000, уже уплаченные в Словакии). Если бы она не подала декларацию, этот налог остался бы неуплаченным, и годовой пересчёт ей не положен, потому что у неё другие доходы свыше 20 000 Kč. Пример упрощён: страховые взносы и перевод валют опущены.
+
+## ₿ А крипта? Отдельная история
+
+С криптой в Чехии свои правила: тест времени в три года, лимит выручки 100 000 Kč за год и потолок освобождённого дохода 40 млн Kč. Мы не повторяем это здесь, чтобы не противоречить самим себе и не дублировать подробные материалы:
+
+- когда продажа освобождена и когда нет: [налоги на криптовалюту в Чехии](https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/);
+- куда вписывать доход и расходы: [криптовалюта в налоговой декларации](https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/);
+- какие документы просит Налоговое управление при проверке: [налоговая проверка крипты](https://cryptoczechia.com/ru/stati/nalogovaya-proverka-kripty-chehiya-dokumenty-2026/);
+- почему биржи теперь передают данные: [DAC8 и что он значит для владельцев](https://cryptoczechia.com/ru/stati/dac8-chehiya-dva-mesyaca/).
+
+Для этой статьи важно одно: если у вас неосвобождённая продажа крипты, это **другие доходы** по § 10. Годовой пересчёт у работодателя при них теряет смысл, если сумма выше 20 000 Kč, и подавать нужно полную декларацию.
+
+## 💻 Как подать через MOJE daně
+
+Портал MOJE daně (его раздел «Online finanční úřad», DIS+) принимает декларацию физлица бесплатно. По словам Налогового управления, при электронной подаче через портал ошибок заметно меньше, потому что мастер формы объясняет каждый шаг.
+
+**Как войти.** Три варианта: Identita občana (банковская идентификация, eObčanka, мобильный ключ eGovernment, NIA, MojeID, I.CA); данные от datové schránky; доступ, выданный самой налоговой. Если у вас нет ни идентификации гражданина, ни datové schránky (бывает у недавно приехавших), можно **запросить у налоговой логин и пароль**: нужны телефон и e-mail, при входе придёт код из SMS.
+
+**Как подать.** В DIS+ откройте новую электронную форму для налога на доходы физлиц, ведите её по вопросам мастера и отправьте прямо из DIS+. Подписывать отдельно ничего не нужно. Отправленная копия сохранится в разделе «Отправленные». Так же можно подать и Приложение № 3.
+
+Сроки (§ 136 налогового кодекса и разъяснения Налогового управления):
+
+- **1 апреля 2027** бумага;
+- **3 мая 2027** электронно (1 мая суббота, срок переходит на понедельник);
+- **1 июля 2027** через налогового консультанта или адвоката.
+
+Налог платится в последний день срока подачи (§ 135). Если вы подали 1 апреля, платить тоже надо 1 апреля. Подробности и частые вопросы по срокам: [декларация за 2026 год](https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-god-sroki/).
+
+## ⚠️ Штрафы: сколько стоит опоздание
+
+- При опоздании **больше чем на 5 рабочих дней** штраф 0,05 % налога за каждый день, максимум 5 % налога. Меньше 1 000 Kč не взыскивают. Если декларация так и не подана, минимум штрафа 500 Kč. Верхний предел для любого штрафа 300 000 Kč.
+- Если подали в течение 30 дней после срока и больше опозданий в этом году не было, штраф уменьшается вдвое.
+- За просрочку платежа начисляется процент с четвёртого дня после срока (ставка по Гражданскому кодексу).
+- Если проверка доначисляет налог, то по закону добавляется штраф («penále») 20 % от доначисленной суммы. Но если вы сами исправили декларацию и подали дополнительную («dodatečné přiznání»), штрафа за доначисление нет.
+
+> **Ловушка: молчание дороже ошибки.** Нашли у себя ошибку или забытый доход? Подавайте дополнительную декларацию сразу, пока не пришла проверка: с налога, доплаченного по ней, штраф 20 % не берут (проценты за просрочку платежа при этом остаются).
+
+## 🚫 Пять ошибок иностранцев, которые стоит проверить перед подачей
+
+1. **Не посчитали дни.** Прилетали и улетали в течение года: ведите календарь. Каждый начатый день считается.
+2. **Заявили скидку на ребёнка, который живёт в стране вне ЕС и ЕЭЗ.** Не положено.
+3. **Заявили скидку на ребёнка вдвоём.** Налоговое управление находит такие дубли.
+4. **Скидка на супруга при доходе больше 68 000 Kč или без ребёнка до трёх лет.** Больничные и пособие по безработице в этот лимит входят.
+5. **Забыли про границу 23 %.** В 2026 году она 1 762 812 Kč: 36 × 48 967 Kč (среднюю зарплату на 2026 год установило постановление правительства № 365/2025 Sb.). Но 23 % платят **только с части выше**, а не со всего дохода.
+
+И шестая, особенно для работающих удалённо: **доход от иностранного работодателя**. Резидент обязан показывать его в чешской декларации, даже если иностранная компания налог не удерживала.
+
+## ✅ Чек-лист на вечер
+
+1. **Посчитайте дни** в Чехии за 2026 год и решите, резидент вы или нет.
+2. **Соберите справки:** от каждого работодателя (Potvrzení o zdanitelných příjmech), по ипотеке, взносам на накопления, подаркам, налогу за границей.
+3. **До 15 февраля 2027** подайте работодателю заявление о пересчёте (если у вас только зарплата) вместе с документами.
+4. **Если пересчёта нет**, зайдите в MOJE daně заранее и проверьте вход. Не в последний день.
+5. **Выберите срок:** 1 апреля, если ждёте возврата и хотите деньги быстрее; 3 мая, если подаёте электронно и не торопитесь.
+6. **Заранее закажите** справки об иностранных налогах.
+7. **Сохраните копии** отправленного и подтверждения оплаты: срок для доначисления налога обычно три года, а доказывать данные декларации (§ 92 налогового кодекса) придётся вам.
+
+Ежедневные разборы для Чехии: [@crypto_czechi](https://t.me/crypto_czechi). Если нужна ещё картина вокруг налогов, смотрите, [что меняется с 1 января 2027](https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/).
+
+## 🏠 Часть 2. Жильё: Прага продаёт квартиры за 11,3 млн, а банк «безопасно» даст на 6,4
+
+*Роман Белков, редактор рубрики «Жильё»*
+
+Почти пять миллионов крон. Столько отделяет среднюю цену квартиры в Праге от суммы, которую семья со средним доходом, по расчётам Чешского национального банка, может взять в ипотеку без риска. Цифры вышли в пятницу, 19 декабря, в пересказе Novinky.cz (автор Адам Котрбатый): «безопасный» потолок для столицы около 6,4 млн Kč, а реальные цены в среднем 11,3 млн Kč.
+
+### Что в ЧНБ называют «безопасной» ипотекой
+
+Условия простые, и их полезно примерить на себя. Своих денег не меньше 20 % цены, а платёж по кредиту не больше 35 % чистого дохода семьи. Расчёт сделан по ценам второго квартала. Вывод: в целом по стране квартиры примерно на 63 % дороже того, что типичная семья может «безопасно» профинансировать. Член правления ЧНБ Якуб Сейдлер говорит, что покупка жилья в кредит остаётся для большинства домохозяйств трудной.
+
+Сильнее всего перекос в Праге. В Южноморавском крае порог безопасности около 5 млн Kč, а цены выше 9 млн. Комфортными для семьи со средним доходом названы только три региона: Устецкий, Карловарский и Моравскосилезский. Лучше всего ситуация в Устецком крае.
+
+Что из этого следует тому, кто приехал в Прагу и думает о покупке? Не запрет, а ориентир: именно с такими цифрами банк и ЧНБ смотрят на рынок. Прикиньте свой доход по этому правилу до того, как идти за предварительным одобрением.
+
+### Ставки: что решил ЧНБ и что получилось у банков
+
+Чтобы не путать даты: решение по базовой ставке ЧНБ принял в четверг, 17 декабря. Все семь членов банковского совета проголосовали за то, чтобы оставить двухнедельную репо-ставку на 4 %. Инфляция в ноябре составила 2,4 % в годовом выражении, выше цели в 2 %. Премьер Бабиш и министр финансов Шиллерова публично критиковали ЧНБ за дорогую ипотеку. Губернатор Алеш Михл назвал риски инфляции в основном «вверх»: рост кредитования, зарплаты быстрее производительности, дорожающие услуги и бюджет (правительство планирует дефицит 386 млрд Kč на следующий год против 310 млрд в этом). Европейский центробанк в тот же день поднял депозитную ставку на 0,25 пункта до 2,75 %. Следующее заседание ЧНБ в феврале, и Михл не стал подтверждать, что выбор будет между «держать» и «повышать».
+
+Ставка по ипотеке привязана не к репо-ставке напрямую. По Swiss Life Hypoindex (начало декабря) средняя предлагаемая ставка 5,81 %, на 0,15 пункта ниже ноябрьской, первое снижение за восемь месяцев. Для модельной ипотеки в 3,5 млн Kč на 25 лет при залоге 80 % платёж упал на 319 Kč, до 22 145 Kč в месяц. Но на декабрь прошлого года он всё равно выше на 1 860 Kč. Для десятилетней фиксации средняя ставка снизилась с 6,56 до 6,10 %. В марте этого года она была минимальной за четыре года, 4,89 %, так что с тех пор ипотека подорожала почти на пункт (0,98). Давид Эйм из Gepard Finance предупреждает: снижение больше про способ расчёта среднего, чем про реальное подешевление.
+
+В Novinky от 19 декабря добавляют: рост цен на жильё в следующем году должен замедлиться примерно до 4–5 %, а часть продавцов уже снижает цену до 10 %.
+
+### Аренда: главная новость для тех, кто пока не покупает
+
+Для иностранцев, которые снимают, самая важная новость недели не про ставки. Верховный суд (дело из Ческе-Будеёвице, сообщения 16 и 17 декабря) впервые прямо сказал: если арендодатель годами подписывает с одним и тем же жильцом очень короткие договоры, это может быть обходом закона. Женщина жила в квартире больше трёх лет по договорам на шесть, а потом на три месяца. Суд признал, что аренда продолжается, а требование освободить квартиру необоснованно.
+
+Какие цифры рядом? По данным Sreality (релиз от 15 декабря), аренда квартир за январь–ноябрь выросла примерно на 6 % по стране и на 5 % в Праге. Предложений комнат стало больше примерно на пятую часть, а цены на них остались на уровне прошлого года.
+
+> **Ловушка: решение Верховного суда не значит «ваш договор теперь бессрочный».** Закон не запрещает договоры на определённый срок и не называет минимальный срок. Суд границу не установил: смотрят на всю историю, то есть сколько вы живёте, на какой срок каждый договор, сколько раз продлевали и была ли у арендодателя объективная причина. Юристы расходятся: один считает подозрительным всё короче года, другой не видит проблемы в цепочке «3 месяца, 6 месяцев, год». Студенческое и сезонное жильё в этот режим не входит. Что делать: хранить все договоры, допсоглашения и переписку, а при требовании выехать идти к юристу, а не молча собирать вещи.
+
+### Что дальше с законами
+
+Правительство ждёт, что новый стройзакон упростит разрешения: крупные жилые проекты чиновники начнут рассматривать с января, а полностью закон заработает с 2028 года. Быстрого удешевления жилья отсюда ждать не стоит: цены зависят от ставок, доходов и числа новых квартир, а последнее раскручивается годами.
+
+Итог на воскресенье. Если думаете о покупке, посчитайте её по правилу ЧНБ (20 % своих денег, платёж не выше 35 % чистого дохода) до разговора с банком. Если снимаете, соберите папку с договорами уже сегодня.
+
+## ₿ Часть 3. Крипта: 350 тысяч крон вниз за три дня и 6 % вверх за одни сутки
+
+*Даниил Самсонов, редактор рубрики «Безопасность»*
+
+Откройте график биткоина в кронах за декабрь. 3 декабря монета стоила около 1 321 000 Kč, к 6 декабря упала примерно до 970 000 Kč. Это минус около 351 000 Kč на одну монету за три дня (дневные точки CoinGecko на полночь UTC). В субботу, 19 декабря, рынок отыграл часть потерь: по данным CoinDesk, биткоин за сутки вырос больше чем на 6 % и торговался выше 47 000 долларов. Утром в воскресенье CoinGecko показывает 1 067 891 Kč за биткоин (46 512 USD) и 35 582 Kč за эфир (1 549,77 USD). За последние 24 часа оба снова откатились примерно на 1,6 %.
+
+Для масштаба. С максимума последнего месяца, 24 ноября (около 1 371 000 Kč), до минимума 6 декабря (около 970 000 Kč) биткоин потерял примерно 29 %. От этого минимума нынешняя цена выше примерно на 10 %. То есть суббота вернула немного, а не всё (данные CoinGecko, дневные точки).
+
+### Что произошло в субботу
+
+Не новость и не решение регулятора. По CoinDesk (автор Франсиско Родригес), суббота прошла в режиме вынужденных покупок. Ликвидировали шорты по биткоину на 171,6 млн долларов, это 78 % всех ликвидаций по биткоину, и шорты по эфиру на 141,8 млн долларов (85 %). Всего больше 313 млн долларов ставок «на падение» закрылись автоматически. Эфир вырос на 8,5 % до примерно 1 565 долларов, а [Solana](https://cryptoczechia.com/ru/kurs-solana/) и Dogecoin прибавили больше 9 %.
+
+Как это работает, если по-простому. Трейдер ставит на падение с кредитным плечом. Цена идёт вверх, залог тает, и биржа закрывает позицию сама, то есть **покупает** актив. Эти вынужденные покупки толкают цену ещё выше. Отсюда и резкость.
+
+### Признак, что это не «новые деньги»
+
+Открытый интерес по фьючерсам на биткоин в долларах составил 36,8 млрд (CoinGlass), а в самих монетах снизился на 1,74 %. CoinDesk читает это так: рост объяснили закрытием шортов, а не приходом новых позиций. Glassnode ещё в пятницу предупреждал, что плечо в биткоине «высокое для рынка такого размера» и движения в обе стороны могут сильно усиливаться.
+
+Деньги в ETF тоже не кричат о развороте. Американские спотовые биткоин-ETF получили в пятницу 12,6 млн долларов после шести сессий оттока подряд (около 1,15 млрд долларов за серию). Эфир-ETF получили 43 млн долларов, и впервые за 11 недель недельные потоки стали положительными (SoSoValue).
+
+Ещё одна деталь из текста CoinDesk: в долларах открытый интерес по эфиру составил 21,2 млрд, и в самих монетах он вырос на 0,71 %. Картина по эфиру смешанная, а по биткоину однозначнее: цену тянули вверх закрытия, а не новые покупатели.
+
+### Что это значит для человека в Чехии
+
+Ваш результат считается в кронах. Если вы купили в начале декабря по 1,3 млн Kč за монету, а сейчас она стоит 1,07 млн, вы в минусе, как бы красиво ни выглядели «шесть процентов за сутки». Налоговые правила (освобождение после трёх лет владения или при выручке до 100 000 Kč в год) разобраны в материалах [налоги на криптовалюту в Чехии](https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/) и [DAC8](https://cryptoczechia.com/ru/stati/dac8-chehiya-dva-mesyaca/). Курс доллара к кроне в эти дни около 23: по CoinGecko, стейблкоин Tether стоит 22,95 Kč, поэтому «47 000 долларов» и «1,07 млн Kč» это одна и та же цена, просто в разной валюте. Для декларации записывайте каждую сделку в кронах, а не в долларах.
+
+### Три вопроса себе перед любым решением в такой день
+
+1. **Откуда движение: из новостей или из ликвидаций?** Сегодняшнее из ликвидаций. Такое быстро приходит и так же быстро уходит: за сутки после субботнего скачка биткоин уже отдал около 1,6 %.
+2. **Какая у меня цена входа в кронах?** Не в долларах, а в той валюте, в которой вы считаете деньги и налог.
+3. **Есть ли плечо?** Если есть, ваша позиция тоже может оказаться в таких таблицах ликвидаций, только с другой стороны.
+
+> **Ловушка: после падения резкий отскок выглядит как «возврат».** Он может быть просто закрытием чужих шортов. Если вы заходите с кредитным плечом, вас ликвидируют точно так же, только в обратную сторону. Не торгуйте с плечом деньгами, без которых вам не прожить месяц, и не покупайте на отскоке только потому, что «ещё вырастет».
+
+Прогнозов цены мы не даём: где будет рынок в понедельник, не знает никто. Мы знаем, что случилось. Вынужденные покупки толкнули цену вверх, а притока новых денег рынок пока не показал. Для владельца вывод один: смотрите цену в кронах, помните про налог и не принимайте решение по заголовку.
+
+*Оформление: Элле Чешкова*
+
+## Частые вопросы
+
+### Мне нужно подавать декларацию, если у меня только зарплата?
+
+Обычно нет: если вы работали у одного работодателя или у нескольких последовательно, подписали Prohlášení у каждого, а других доходов не больше 20 000 Kč, достаточно заявления о годовом пересчёте до 15 февраля 2027.
+
+### Я проработал в Чехии полгода. Налоговый резидент ли я?
+
+Не обязательно. Резидентство определяют по 183 дням в календарном году или по постоянному жилью. Полгода это около 183 дней, поэтому считайте точно: каждый начатый день идёт в счёт. Если вы приехали только учиться, закон считает вас нерезидентом.
+
+### Мой ребёнок живёт у бабушки в Украине. Положено ли преимущество?
+
+Нет: по закону ребёнок должен жить с вами в общем хозяйстве в государстве ЕС или ЕЭЗ. Украина к ним не относится.
+
+### Как не платить налог дважды с доходов из-за границы?
+
+Налог с иностранного дохода зачитывается в Чехии или освобождается в зависимости от договора между странами. Рассчитывается на Приложении № 3 к декларации. Налог, заплаченный за рубежом, нужно подтвердить справкой иностранной налоговой.
+
+### Что будет, если я пропустил 15 февраля?
+
+Годовой пересчёт у работодателя вы потеряли, но можете подать декларацию сами до 1 апреля, до 3 мая электронно или до 1 июля через консультанта и вернуть переплату там.
+
+### Нужно ли показывать крипту в декларации?
+
+Только если продажа не освобождена (меньше 100 000 Kč выручки за год или более 3 лет владения). Подробнее в [нашем разборе](https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/).
+
+## Источники
+
+- [Налоговое управление: вопросы и ответы по налогу с зарплаты за 2025 и 2026 год (скидки, дети, пересчёт)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi/2026/aktualni-dotazy-a-odpovedi-k-dani-z)
+- [Налоговое управление: общая информация для работников и работодателей (средняя зарплата 2026, лимиты)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/obecne-informace)
+- [Налоговое управление: «Daňové přiznání za rok 2025: частые ошибки» (пресс-релиз, март 2026)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-priznani-za-rok-2025-pripominame)
+- [Налоговое управление: налоговое резидентство и справка о налоговом домициле](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/danova-rezidence-a-potvrzeni-danoveho-domicilu-1465)
+- [Налоговое управление: Приложение № 3 к декларации (форма за 2026 год)](https://financnisprava.gov.cz/assets/tiskopisy/5405-P3_22.pdf)
+- [Министерство финансов: обзор действующих договоров об избежании двойного налогообложения](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)
+- [Поддержка MOJE daně: как войти в Online finanční úřad (DIS+)](https://podpora.mojedane.gov.cz/cs/seznam-okruhu/danova-informacni-schranka-plus/prihlaseni-do-dis/jak-se-prihlasim-do-danove-informacni-sc-4580)
+- [Закон № 586/1992 Sb. о подоходном налоге: § 2, § 15, § 16, § 35ba, § 35c, § 38f, § 38g, § 38ch](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Сообщение Минтруда о минимальной зарплате на 2026 год, 22 400 Kč (сообщение № 356/2025 Sb.)](https://www.zakonyprolidi.cz/cs/2025-356)
+- [Закон № 280/2009 Sb., налоговый кодекс: § 92, § 135, § 136, § 148, § 250, § 251, § 252](https://www.zakonyprolidi.cz/cs/2009-280)
+- [Novinky.cz, 19.12.2026: «На ипотеку безопасно хватает лишь в трёх краях» (анализ ЧНБ по ценам Q2)](https://www.novinky.cz/clanek/ekonomika-na-hypoteku-dosahne-bezna-domacnost-bezpecne-jen-ve-trech-krajich-40612992)
+- [České noviny/ČTK, 17.12.2026: ЧНБ оставил ставку на 4 %](https://www.ceskenoviny.cz/zpravy/-cnb-podle-ocekavani-uroky-nezmenila-babis-vysi-sazeb-kritizoval/2914855)
+- [iROZHLAS/ČTK: Hypoindex, средняя ставка ипотеки в декабре 5,81 %](https://www.irozhlas.cz/ekonomika/hypoindex-prumerna-sazba-hypotek-v-prosinci-klesla-na-581-procenta_2612090955_cen)
+- [Seznam Zprávy, 17.12.2026: Верховный суд против бесконечных коротких договоров аренды](https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-nejvyssi-soud-zasahl-proti-nekonecnemu-opakovani-kratkych-najmu-jasno-ale-neni-323182)
+- [Sreality, 15.12.2026: итоги года на рынке недвижимости](https://blog.seznam.cz/2026/12/zaverecna-data-vyvoje-na-realitnim-trhu-v-roce-2026-ceny-bytu-narazily-na-strop-narostl-pocet-pokoju-v-nabidce-a-zdrazily-garaze/)
+- [CoinDesk, 19.12.2026: Bitcoin выше 47 000 долларов, ликвидации шортов на 313 млн](https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts)
+- [CoinGecko: курсы BTC и ETH в кронах на 20.12.2026](https://www.coingecko.com/en/coins/bitcoin)
+
+*Это общая информация, а не налоговая консультация. Суммы и сроки соответствуют закону и разъяснениям Налогового управления на 20 декабря 2026 года. Налоговые обязательства зависят от вашей ситуации, особенно при доходах из-за границы, аренде или бизнесе. При крупных суммах и сложных случаях обратитесь к налоговому консультанту.*
 
 ---
 

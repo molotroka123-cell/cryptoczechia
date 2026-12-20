@@ -1743,6 +1743,84 @@ Sources:
 
 ---
 
+## Czech Taxes for Foreigners, 2026 Income: Tax Return, Annual Settlement, Credits and Foreign Income
+URL: https://cryptoczechia.com/articles/czech-taxes-for-foreigners-2026-tax-return-deductions/ | Category: dane | Updated: 2026-12-20
+
+> **This issue: three topics, three editors.**
+> **Taxes.** Kostiantyn Bunkovskyi: how not to lose money on your 2026 return and not to pay tax twice.
+> **Housing.** Roman Belkov: why a "safe" mortgage in Prague ends at CZK 6.4 million while flats cost 11.3 million.
+> **Crypto.** Daniil Samsonov: what is behind Saturday's 6 % bitcoin jump and why it is not yet a reversal.
+
+Picture 20 February 2027, an office in Prague's Karlín. Dima, a programmer from Kharkiv, is in his third year in the city. This morning an email arrived from payroll: "The request for the annual tax settlement had to be filed by 15 February. You missed it, so we cannot do it for you." Dima reads it twice. Two questions run through his head: "Did I lose something?" and "Does the state actually owe me anything?"
+
+The answer to both is: it depends. On how much he earned, from where, and whether he files a return himself. In Dima's case he lost nothing, because he has until 1 April 2027. But stories like this are common among foreigners in Czechia, and not all of them end so calmly.
+
+**What you will learn.** When you become a Czech tax resident and what it costs you. When a request to your employer is enough and when you must file a return yourself. Which credits and deductions apply for 2026, with exact amounts. How to avoid paying tax twice if you earn abroad. Which penalties are real and how to file online. At the end: three worked examples and a one-evening checklist.
+
+> **In short:** a Czech tax resident (183 days in a year or a permanent home) is taxed on worldwide income at 15 %, and at 23 % on the part of the annual base above CZK 1,762,812. An employee with a single employer can usually just ask for an annual settlement by 15 February 2027. The return for 2026 is due on 1 April (paper), 3 May (electronic) or 1 July 2027 (via an adviser).
+
+Key facts: 183 days - residency threshold; 15 % and 23 % - tax rates; CZK 30,840 - basic credit for 2026; CZK 1,762,812 - 23 % threshold; 15 Feb 2027 - settlement request; 3 May 2027 - electronic return deadline
+
+## 🧭 Resident or not: two tests, not one
+
+Everything in Czech tax starts with the question of who you are under the Income Tax Act (No. 586/1992 Coll., section 2). A Czech tax resident is someone who meets **at least one** of two conditions:
+
+- **Home.** You have a permanent home in Czechia, in circumstances that show an intention to live there permanently.
+- **Time.** You spent at least 183 days in Czechia in a calendar year, continuously or in several periods. Every started day counts.
+
+Why it matters. A resident pays tax on income **from any country**: a salary in Prague, rent from a flat in Kyiv, dividends from Poland, remote work for a German company. A non-resident pays tax only on income from Czech sources. The difference in cost is huge.
+
+> **Trap: "but I am registered in another country".** Registration and citizenship decide nothing here. If you live in a rented Prague flat for almost the whole year, you are a resident even if your passport, driving licence and bank card come from elsewhere. And the other way round: you can reach 183 days without any flat at all, just by being in the country.
+
+The law has one exception, but an important one. People who stay in Czechia **solely for study or medical treatment** are tax non-residents and are taxed only on Czech-source income, even if they spend more than 183 days here. If you study and work part-time, your situation may be special, so check it separately.
+
+What if you are a resident of two countries under their own laws? Then article 4 of the double tax treaty between them decides: its criteria (where you have a permanent home, where your centre of vital interests is, and so on) are applied strictly in the order listed. On your request the tax office can assess your residency and issue a certificate. You do not need to report a change of tax residency anywhere, but the Financial Administration recommends attaching a certificate of residency in another state to your return if you file one.
+
+### What about non-residents?
+
+A non-resident with a Czech salary is taxed only on that salary. Month by month the employer can apply only the **basic taxpayer credit**. The other credits, deductions and the child tax benefit are available only if two conditions are met: the person is a tax resident of an EU or EEA state, and at least 90 % of their income comes from Czechia. This is proven by a certificate from the foreign tax authority. In that case you file your own return.
+
+## 🧾 Two roads: the employer or your own return
+
+The words **roční zúčtování** ("annual settlement") from Dima's email mean this. During the year your employer withholds advance income tax and passes it to the state. It does not know all your credits and incomes, so after the year ends the tax is recalculated. Either the employer does it, or you do it yourself with a return.
+
+If in 2026 you have **only a salary**, you do not have to file a return provided that:
+
+1. You earned from one employer, or from several one after another (you changed jobs).
+2. You signed the "Prohlášení poplatníka" (taxpayer declaration) with each, confirming that it is your main employer.
+3. Your other income (rent, self-employment, other income under sections 7 to 10) was no more than CZK 20,000 for the year, not counting exempt income and income taxed separately.
+
+> **Trap: the declaration to your employer and the request for annual settlement are two different papers.** The first ("Prohlášení k dani") is signed when you start, and gives you monthly credits. The second, the request for annual settlement, is filed after the year ends. Without the first, the employer does not perform the settlement at all (it says so in section 38ch). If a whole year passed without a declaration, you can claim the CZK 30,840 taxpayer credit only through a return.
+
+### Settlement deadlines with the employer
+
+- By **15 February** after the year ends you ask the employer for the settlement and hand over the documents. In 2027 that is Monday, 15 February. (In 2026 the 15th fell on a Sunday and the deadline moved to 16 February, so check the calendar.)
+- If you changed jobs during the year, give the last employer certificates of taxable income from the previous ones.
+- The employer performs the settlement **by 31 March**. An overpayment is returned no later than with the March salary if it exceeds CZK 50.
+- If you **owe** tax after the settlement, it is not collected from your pay.
+
+Full article: https://cryptoczechia.com/articles/czech-taxes-for-foreigners-2026-tax-return-deductions/
+
+Sources:
+- [Financial Administration: questions and answers on tax from employment for 2025 and 202...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi/2026/aktualni-dotazy-a-odpovedi-k-dani-z)
+- [Financial Administration: general information for employees and employers (2026 average...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/obecne-informace)
+- [Financial Administration: tax return for 2025, common mistakes (press release, March 2026)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-priznani-za-rok-2025-pripominame)
+- [Financial Administration: tax residency and certificate of tax domicile](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/danova-rezidence-a-potvrzeni-danoveho-domicilu-1465)
+- [Financial Administration: Annex 3 to the return (form for 2026)](https://financnisprava.gov.cz/assets/tiskopisy/5405-P3_22.pdf)
+- [Ministry of Finance: overview of double tax treaties in force](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)
+- [MOJE daně support: logging in to Online finanční úřad (DIS+)](https://podpora.mojedane.gov.cz/cs/seznam-okruhu/danova-informacni-schranka-plus/prihlaseni-do-dis/jak-se-prihlasim-do-danove-informacni-sc-4580)
+- [Act No. 586/1992 Coll. on income taxes: sections 2, 15, 16, 35ba, 35c, 38f, 38g, 38ch](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Ministry of Labour notice on the 2026 minimum wage, CZK 22,400 (No. 356/2025 Coll.)](https://www.zakonyprolidi.cz/cs/2025-356)
+- [Act No. 280/2009 Coll., Tax Code: sections 92, 135, 136, 148, 250, 251, 252](https://www.zakonyprolidi.cz/cs/2009-280)
+- [Novinky.cz, 19 Dec 2026: only three regions are safely affordable on a mortgage (ČNB an...](https://www.novinky.cz/clanek/ekonomika-na-hypoteku-dosahne-bezna-domacnost-bezpecne-jen-ve-trech-krajich-40612992)
+- [České noviny/ČTK, 17 Dec 2026: ČNB leaves the rate at 4 %](https://www.ceskenoviny.cz/zpravy/-cnb-podle-ocekavani-uroky-nezmenila-babis-vysi-sazeb-kritizoval/2914855)
+- [iROZHLAS/ČTK: Hypoindex, average mortgage rate in December 5.81 %](https://www.irozhlas.cz/ekonomika/hypoindex-prumerna-sazba-hypotek-v-prosinci-klesla-na-581-procenta_2612090955_cen)
+- [Seznam Zprávy, 17 Dec 2026: Supreme Court acts against endless short leases](https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-nejvyssi-soud-zasahl-proti-nekonecnemu-opakovani-kratkych-najmu-jasno-ale-neni-323182)
+- [Sreality, 15 Dec 2026: final 2026 real estate market data](https://blog.seznam.cz/2026/12/zaverecna-data-vyvoje-na-realitnim-trhu-v-roce-2026-ceny-bytu-narazily-na-strop-narostl-pocet-pokoju-v-nabidce-a-zdrazily-garaze/)
+- [CoinDesk, 19 Dec 2026: Bitcoin tops $47,000, $313m of shorts liquidated](https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts)
+
+---
+
 ## Crypto in the Czech tax return: where to report it, deadlines and records
 URL: https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/ | Category: dane | Updated: 2026-12-02
 
