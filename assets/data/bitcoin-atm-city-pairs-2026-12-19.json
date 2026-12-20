@@ -1,0 +1,117 @@
+{
+  "publisher": "CryptoCzechia",
+  "observed_date": "2026-12-19",
+  "approximate_local_time": "17:00",
+  "time_zone": "Europe/Prague",
+  "method": "Sequential reading of 12 selected public Bitcoinmat location pages in nine Czech cities. Buy and Sell refer to the displayed BTC/CZK columns. Observation time is not the price update time. N/A means no numeric CZK balance shown. Availability, final payout, fees and operating status were not tested. No transaction or on-site visit. Not a complete list or a ranking.",
+  "source": "https://cryptoczechia.com/assets/data/czech-bitcoin-atms-2026-12-19.json",
+  "amount_btc": "0.01",
+  "calculation": "Multiply each displayed BTC price by 0.01, round each amount to 0.01 CZK, then subtract the smaller amount from the larger. Lower purchase cost and higher sale proceeds are separate comparisons. The difference is the break-even additional travel cost before other fees, not a quoted commission.",
+  "pairs": [
+    {
+      "city": "Brno",
+      "buy": {
+        "amounts": [
+          {
+            "place": "OC Letmo",
+            "czk": "12507.37",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/brno-oc-letmo-prizemi-pri-vytazich-naproti-dolores"
+          },
+          {
+            "place": "Hlavní nádraží",
+            "czk": "12507.71",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/brno-hlavni-nadrazi-nadrazni-418-1-vpravo-od-hlavneho-vstupu"
+          }
+        ],
+        "difference_czk": "0.34",
+        "lower_cost_or_higher_payout": "OC Letmo"
+      },
+      "sell": {
+        "amounts": [
+          {
+            "place": "OC Letmo",
+            "czk": "10188.37",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/brno-oc-letmo-prizemi-pri-vytazich-naproti-dolores"
+          },
+          {
+            "place": "Hlavní nádraží",
+            "czk": "10186.97",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/brno-hlavni-nadrazi-nadrazni-418-1-vpravo-od-hlavneho-vstupu"
+          }
+        ],
+        "difference_czk": "1.40",
+        "lower_cost_or_higher_payout": "OC Letmo"
+      }
+    },
+    {
+      "city": "Ostrava",
+      "buy": {
+        "amounts": [
+          {
+            "place": "OC Futurum",
+            "czk": "12021.85",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-futurum-bankomatova-zona"
+          },
+          {
+            "place": "Shopland (Třebovice)",
+            "czk": "12504.88",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-galeria-tesco-pri-vstupu-z-bocniho-vchodu-oproti-h&m"
+          }
+        ],
+        "difference_czk": "483.03",
+        "lower_cost_or_higher_payout": "OC Futurum"
+      },
+      "sell": {
+        "amounts": [
+          {
+            "place": "OC Futurum",
+            "czk": "10126.57",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-futurum-bankomatova-zona"
+          },
+          {
+            "place": "Shopland (Třebovice)",
+            "czk": "10185.37",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-galeria-tesco-pri-vstupu-z-bocniho-vchodu-oproti-h&m"
+          }
+        ],
+        "difference_czk": "58.80",
+        "lower_cost_or_higher_payout": "Shopland (Třebovice)"
+      }
+    },
+    {
+      "city": "Praha",
+      "buy": {
+        "amounts": [
+          {
+            "place": "Galerie Myšák",
+            "czk": "12507.37",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/praha-mysak-gallery-prizemi-pri-vstupu"
+          },
+          {
+            "place": "NC Eden",
+            "czk": "12453.58",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/praha-nc-eden-prizemi-pri-vstupu-od-stadionu-oproti-dr.max-vedle-euronet-atm"
+          }
+        ],
+        "difference_czk": "53.79",
+        "lower_cost_or_higher_payout": "NC Eden"
+      },
+      "sell": {
+        "amounts": [
+          {
+            "place": "Galerie Myšák",
+            "czk": "10188.37",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/praha-mysak-gallery-prizemi-pri-vstupu"
+          },
+          {
+            "place": "NC Eden",
+            "czk": "10145.03",
+            "source": "https://bitcoinmat.org/en/bitcoinmat/praha-nc-eden-prizemi-pri-vstupu-od-stadionu-oproti-dr.max-vedle-euronet-atm"
+          }
+        ],
+        "difference_czk": "43.34",
+        "lower_cost_or_higher_payout": "Galerie Myšák"
+      }
+    }
+  ]
+}
