@@ -252,6 +252,72 @@ Sources:
 
 ---
 
+## Czech rental deposit: how to get your kauce back, deadlines, deductions and what to do if the landlord stalls
+URL: https://cryptoczechia.com/articles/rental-deposit-czech-republic-how-to-get-it-back-2026/ | Category: praha | Updated: 2026-12-21
+
+You returned the keys, walked through the flat with the landlord, and he nodded: "All fine, I'll send the money this week." A month passed. Then a second. He answers that he is waiting for the water bill, or does not answer at all. Your 30,000 crowns sit in his account, and the law, perhaps surprisingly, is on your side if you know what it actually says.
+
+**The law calls a deposit *jistota*; in daily speech it is *kauce*. It may not exceed three months' rent, it is returned when the tenancy ends, the tenant is entitled to interest, and the landlord may offset only what the tenant really owes.** Section 2254 gives no deadline, and that gap causes most disputes. Below: what the Civil Code says, how to think about the deadline and interest, what may and may not be deducted, how to protect yourself at move-in and move-out, a demand letter, court, mediation and whether the Czech Trade Inspection (ČOI) can help.
+
+Key facts: 3 months - maximum deposit including a contractual penalty; 0 days - deadline in the law for returning it; 11.75 % - per year on late payment starting in H2 2026; CZK 1,200 - court fee for an electronic payment order on CZK 30,000
+
+> **In one minute.** Deposit plus contractual penalty: at most three months' rent (§ 2254(1)). It is returned when the tenancy ends, after offsetting real debts, with interest of at least the "statutory rate" (§ 2254(2)). The law gives no deadline: write one into the contract or handover protocol, and if the landlord stays silent send a written demand with 7 to 14 days. If that fails, there is a claim in court, for a smaller sum usually through an electronic payment order.
+
+*General information, not legal advice: for larger sums or disputed contracts, show your documents to a lawyer.*
+
+![Apartment keys with a house-shaped fob in a hand at a door lock](img:najem-klice "The tenancy ends on the last day of the term, and from then on the deposit is due back. Illustrative photo.")
+
+## What section 2254 actually says
+
+The provision is short and worth reading in full ([§ 2254 of the Civil Code, Act No. 89/2012 Coll.](https://www.zakonyprolidi.cz/cs/2012-89#p2254)). It has two paragraphs.
+
+- **The cap.** If the parties agree on a cash deposit or on a contractual penalty for breach of duties, the deposit and the right to the penalty **together** may not exceed three times the monthly rent (para. 1). The text says only "rent" (*nájemné*), meaning without service advances.
+- **Return and interest.** When the tenancy ends, the landlord returns the deposit and offsets what the tenant owes under the lease. The tenant has the right to interest on the deposit **from the day it was provided**, at least at the statutory rate (para. 2).
+
+Two traps in old texts. First: the words "within one month" are not in the section. A month is often quoted from earlier rules; for example, a brochure for foreigners on the cizinci.cz portal says "1 month" and cites the repealed Government Regulation No. 258/1995 Coll., so it was written under the previous law. Second: **old templates sometimes say the cap is six months.** The dTest template page carries the date 1 April 2015 in its form and says "six times" in the notes. Today the cap is three months. A landlord cannot get around it by contract, because for housing, terms that shorten the tenant's rights are disregarded ([§ 2235(1)](https://www.zakonyprolidi.cz/cs/2012-89#p2235)). What happens to an amount above the cap the law does not spell out, so if this is you, ask a lawyer.
+
+## The return deadline: what can be said for sure
+
+The law names no number of days, so the general rule on performing a debt applies. If no time of performance is agreed, the creditor may demand payment at once and the debtor must then pay "without undue delay" ([§ 1958(2)](https://www.zakonyprolidi.cz/cs/2012-89#p1958)). A debtor who does not pay on time is in default ([§ 1968](https://www.zakonyprolidi.cz/cs/2012-89#p1968)).
+
+In practice three situations follow.
+
+1. **The contract has a deadline.** You wait for it. A normal formula is "within 14 or 30 days of handing over the flat". A very long deadline, say three months, can be challenged, but I found no ready court practice on that in the official sources I checked.
+2. **No deadline.** Demand the return in writing and give the landlord a reasonable time. The usual advice is 7 to 14 days from receipt of the letter.
+3. **The landlord needs time for a settlement.** Agree it in writing: when he sends the calculation and when he transfers the rest.
+
+One more detail: the law ties the return to the **end of the tenancy**, not to the day you moved out. If you left early while the contract still runs, the landlord may wait until it ends.
+
+## Interest on the deposit: what we know and what we do not
+
+The right to interest is clear: "at least at the statutory rate" from the day the deposit was paid. But **the law gives no number**, and there is no single generally accepted figure. Honestly:
+
+- The contract may fix a specific rate, but not lower than the statutory one. If the contract is silent on interest, the right to it remains (§ 2254(2)).
+- The general § 1802 says: if interest is due and its amount is not agreed, the debtor pays the amount set by a legal regulation, and failing that, the usual interest charged on bank loans at the debtor's place of residence at the time the contract was made. How exactly to apply that to a deposit is argued about in the sources, and I found no firm court figure in the official sources I verified.
+- The Tenants' Association of the Czech Republic (Sdružení nájemníků ČR, SON) launched an online calculator for deposit interest. I could not open son.cz, so check for yourself how the calculator works.
+
+Full article: https://cryptoczechia.com/articles/rental-deposit-czech-republic-how-to-get-it-back-2026/
+
+Sources:
+- [Civil Code, § 2235, § 2257, § 2292, § 2293, § 2295, § 1958, § 1968, § 1970, § 629](https://www.zakonyprolidi.cz/cs/2012-89)
+- [§ 2254 of the Civil Code, Act No. 89/2012 Coll.](https://www.zakonyprolidi.cz/cs/2012-89#p2254)
+- [§ 2235(1)](https://www.zakonyprolidi.cz/cs/2012-89#p2235)
+- [§ 1958(2)](https://www.zakonyprolidi.cz/cs/2012-89#p1958)
+- [§ 1968](https://www.zakonyprolidi.cz/cs/2012-89#p1968)
+- [Government Regulation No. 351/2013 Coll., § 2](https://www.zakonyprolidi.cz/cs/2013-351)
+- [ČNB Bank Board decision of 18 June 2026](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1781766000000)
+- [§ 2293(1)](https://www.zakonyprolidi.cz/cs/2012-89#p2293)
+- [Government Regulation No. 308/2015 Coll.](https://www.zakonyprolidi.cz/cs/2015-308)
+- [§ 2221(1)](https://www.zakonyprolidi.cz/cs/2012-89#p2221)
+- [§ 2292](https://www.zakonyprolidi.cz/cs/2012-89#p2292)
+- [§ 2295](https://www.zakonyprolidi.cz/cs/2012-89#p2295)
+- [Act No. 202/2012 Coll., § 2](https://www.zakonyprolidi.cz/cs/2012-202)
+- [§ 84 of the Code of Civil Procedure](https://www.zakonyprolidi.cz/cs/1963-99)
+- [Act No. 549/1991 Coll.](https://www.zakonyprolidi.cz/cs/1991-549)
+- [§ 629(1)](https://www.zakonyprolidi.cz/cs/2012-89#p629)
+
+---
+
 ## Special issue 4: who holds your bitcoin after MiCA, and what 165,000 Prague flats really mean
 URL: https://cryptoczechia.com/articles/issue-3-crypto-custody-165000-flats-2026/ | Category: trhy | Updated: 2026-12-14
 
@@ -2413,45 +2479,5 @@ Sources:
 - [ČOI](https://www.coi.gov.cz/)
 - [ČNB](https://www.cnb.cz/)
 - [Policie ČR](https://www.policie.cz/)
-
----
-
-## Parent of a US crypto exchange gets conditional approval for a national trust bank
-URL: https://cryptoczechia.com/articles/crypto-exchange-parent-conditional-us-trust-bank-approval/ | Category: trhy | Updated: 2026-12-05
-
-**The US Office of the Comptroller of the Currency (OCC) has granted conditional approval to charter Payward National Trust Company, a national trust bank planned by Payward, Inc., the parent company of the crypto exchange Kraken.** CoinDesk reported it on 4 December 2026, and the company's own release is dated 5 December. The approval is conditional: there is no final decision yet and the bank is not operating.
-
-## What was approved
-
-According to the Payward release, the company, based in Cheyenne, Wyoming, would use the new bank to provide fiduciary custody and related services, mainly for digital assets. It is aimed at institutional clients and individuals who want regulated, bank-level custody. Payward applied in May 2026.
-
-Neither the release nor CoinDesk lists the conditions. Before launch Payward must meet the OCC's pre-opening requirements and obtain final approval. No launch date has been given. For Czech clients nothing changes for now: Kraken serves Czechia through its Irish MiCA entity, as our [crypto exchange comparison](https://cryptoczechia.com/articles/crypto-exchanges-compared-czech-users-2026/) shows, and any provider can be checked in the [list of licensed crypto providers](https://cryptoczechia.com/licensed-crypto-providers/).
-
-## Why a second bank
-
-The company already has a Wyoming-chartered bank, which received a limited master account at the Federal Reserve in March. Co-CEO Arjun Sethi says in the release that clients need different charters and none fits all of them. The national trust bank would operate under OCC supervision alongside the Wyoming one.
-
-## Industry context
-
-CoinDesk notes that the OCC gave final approval to another large US crypto firm's national trust company in November and to Ripple's national trust bank in October; Agora received preliminary conditional approval in September. Separately, by the same account, Payward agreed in October to buy Lithuania's Saldo Bank (closing expected in 2027, subject to regulatory approval).
-
-## What is unknown
-
-- which conditions the OCC attached and by when they must be met;
-- when a final decision will come;
-- how the bank will change terms for clients: neither the release nor CoinDesk says.
-
-How to check whether a crypto service holds a MiCA licence for Czechia is explained in [our separate guide](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
-
-This is not investment advice or a forecast.
-
-## Sources
-
-- [CoinDesk: crypto exchange parent wins conditional approval for a US national trust charter (4 December 2026)](https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank)
-- [Payward release (Business Wire, mirrored by 01net.it): Payward receives conditional approval to charter Payward National Trust Company (5 December 2026)](https://www.01net.it/payward-receives-conditional-approval-to-charter-payward-national-trust-company/)
-
-Sources:
-- [CoinDesk: crypto exchange parent wins conditional approval for a US national trust char...](https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank)
-- [Payward release (Business Wire, mirrored by 01net.it): Payward receives conditional app...](https://www.01net.it/payward-receives-conditional-approval-to-charter-payward-national-trust-company/)
 
 ---

@@ -258,6 +258,78 @@ Sources:
 
 ---
 
+## Vrácení kauce za byt: kolik smí být, do kdy ji pronajímatel vrátí, co si smí strhnout a co dělat, když mlčí
+URL: https://cryptoczechia.com/cs/clanky/vraceni-kauce-za-byt-2026-lhuty-srazky-co-delat/ | Category: praha | Updated: 2026-12-21
+
+Klíče jste odevzdali, byt jste prošli s pronajímatelem a ten přikývl: „V pořádku, peníze pošlu v týdnu.“ Uplynul měsíc. Pak druhý. Na zprávy odpovídá, že čeká na fakturu za vodu, nebo vůbec. Vašich 30 000 korun leží u něj a zákon je, možná překvapivě, na vaší straně, pokud víte, co v něm doopravdy stojí.
+
+**Zákon kauci nazývá jistota. Nesmí přesáhnout trojnásobek měsíčního nájemného, vrací se při skončení nájmu, nájemce má právo na úroky a pronajímatel si smí započíst jen to, co mu nájemce skutečně dluží.** Lhůtu pro vrácení § 2254 neuvádí, a právě o ni se vedou nejčastější spory. Dále najdete, co přesně říká občanský zákoník, jak počítat lhůtu a úroky, co si pronajímatel smí a nesmí strhnout, jak se chovat při nastěhování a předání, vzor výzvy, soud, mediaci a otázku, zda s tím pomůže ČOI.
+
+Key facts: 3 nájmy - nejvýše kauce včetně smluvní pokuty; 0 dnů - lhůtu vrácení zákon nestanoví; 11,75 % - ročně při prodlení vzniklém ve 2. pololetí 2026; 1 200 Kč - poplatek za elektronický platební rozkaz na 30 000 Kč
+
+> **Stručně.** Kauce plus smluvní pokuta nejvýše trojnásobek nájemného (§ 2254 odst. 1). Vrací se při skončení nájmu, po započtení skutečných dluhů a s úroky alespoň ve výši „zákonné sazby“ (odst. 2). Zákon lhůtu neuvádí: zapište ji do smlouvy nebo protokolu, a když pronajímatel mlčí, pošlete písemnou výzvu s lhůtou 7 až 14 dnů. Nepomůže-li to, zbývá žaloba, u menší částky obvykle přes elektronický platební rozkaz.
+
+*Obecná informace, nikoli právní porada: u vyšších částek nebo sporných smluv ukažte dokumenty právníkovi.*
+
+![Klíče od bytu s přívěskem ve tvaru domku v ruce u zámku dveří](img:najem-klice "Nájem končí posledním dnem lhůty a od té chvíle se kauce vrací. Ilustrační foto.")
+
+## Co skutečně stojí v § 2254
+
+Paragraf je krátký a stojí za to přečíst ho celý ([§ 2254 občanského zákoníku, zákon č. 89/2012 Sb.](https://www.zakonyprolidi.cz/cs/2012-89#p2254)). Má dva odstavce.
+
+- **Strop.** Ujednají-li strany peněžitou jistotu nebo smluvní pokutu za porušení povinností, nesmí jistota a právo na smluvní pokutu **v souhrnu** přesáhnout trojnásobek měsíčního nájemného (odst. 1). Zákon mluví jen o „nájemném“, tedy bez záloh na služby.
+- **Vrácení a úroky.** Při skončení nájmu pronajímatel jistotu vrátí a započte si, co mu nájemce z nájmu dluží. Nájemce má právo na úroky z jistoty **od jejího poskytnutí** alespoň ve výši zákonné sazby (odst. 2).
+
+Dvě pasti starých textů. První: formulace „do jednoho měsíce“ v paragrafu není. O měsíci se často píše podle dřívější úpravy, například v brožuře pro cizince na portálu cizinci.cz je „1 měsíc“ i odkaz na zrušené nařízení vlády č. 258/1995 Sb., takže vznikla podle dřívějšího práva. Druhá: **ve starých vzorech bývá strop „šestinásobek“**. U vzoru dTestu stojí ve formuláři datum 1. dubna 2015 a v poznámce šestinásobek. Dnes je strop trojnásobek. Obejít ho smlouvou pronajímatel nemůže, protože u bytu se nepřihlíží k ujednáním, která zkracují práva nájemce ([§ 2235 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p2235)). Co se stane s částkou nad strop, zákon přímo neřeší, takže pokud se vás to týká, poraďte se s právníkem.
+
+## Lhůta pro vrácení: co lze říct jistě
+
+Zákon počet dnů neuvádí, takže se použije obecné pravidlo o plnění dluhu. Není-li čas plnění ujednán, může věřitel požadovat plnění ihned a dlužník je poté povinen plnit „bez zbytečného odkladu“ ([§ 1958 odst. 2](https://www.zakonyprolidi.cz/cs/2012-89#p1958)). Kdo včas neplní, je v prodlení ([§ 1968](https://www.zakonyprolidi.cz/cs/2012-89#p1968)).
+
+V praxi z toho plynou tři situace.
+
+1. **Lhůta je ve smlouvě.** Počkáte na ni. Běžná formule je „do 14 nebo 30 dnů od předání bytu“. Je-li lhůta příliš dlouhá, třeba tři měsíce, dá se zpochybnit, ale hotovou soudní praxi k tomu jsem v oficiálních zdrojích, které jsem prošel, nenašel.
+2. **Lhůta chybí.** Požadujte vrácení písemně a dejte pronajímateli rozumný termín. Nejčastěji se doporučuje 7 až 14 dnů od doručení výzvy.
+3. **Pronajímatel potřebuje čas na vyúčtování.** Domluvte to písemně: kdy pošle výpočet a kdy převede zbytek.
+
+A ještě detail: zákon váže vrácení na **skončení nájmu**, ne na den, kdy jste se vystěhovali. Odejdete-li dřív a smlouva ještě trvá, může pronajímatel počkat na její konec.
+
+## Úroky z kauce: co víme a co ne
+
+Právo na úroky je jasné: „alespoň ve výši zákonné sazby“ od složení kauce. **Číslo v zákoně ale není** a jednotná všeobecně uznávaná sazba také ne. Poctivě:
+
+- Ve smlouvě lze sjednat konkrétní sazbu, ne však nižší než zákonnou. Mlčí-li smlouva o úrocích, právo na ně zůstává (§ 2254 odst. 2).
+- Obecný § 1802 říká: mají-li se platit úroky a není-li výše ujednána, platí se ve výši stanovené právním předpisem, jinak obvyklé úroky z bankovních úvěrů v místě bydliště dlužníka v době uzavření smlouvy. Jak to přesně použít u kauce, se ve zdrojích liší a pevnou soudní sazbu jsem v ověřených oficiálních zdrojích nenašel.
+- Sdružení nájemníků ČR (SON) spustilo online kalkulačku úroků z kauce. Web son.cz se mi otevřít nepodařilo, takže jak kalkulačka počítá, si ověřte sami.
+
+**Odděleně** stojí úrok z prodlení s vrácením. Ten je určen přesně: roční repo sazba ČNB platná první den pololetí, v němž prodlení vzniklo, zvýšená o 8 procentních bodů ([nařízení vlády č. 351/2013 Sb., § 2](https://www.zakonyprolidi.cz/cs/2013-351)). Od 19. června 2026 je dvoutýdenní repo sazba 3,75 % ([rozhodnutí bankovní rady ČNB z 18. 6. 2026](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1781766000000)), takže pro prodlení vzniklé od 1. července do 31. prosince 2026 jde o **11,75 % ročně**. Příklad: z kauce 30 000 Kč je to asi 3 525 Kč za rok, tedy zhruba 290 Kč měsíčně. Pro prodlení vzniklé v roce 2027 bude rozhodovat repo sazba k 1. lednu 2027, aktuální hodnotu najdete na cnb.cz.
+
+## Co si pronajímatel smí strhnout a co ne
+
+Základ: pronajímatel si započte to, co mu nájemce „z nájmu dluží“ (§ 2254 odst. 2). Není to „cokoli, co uzná za vhodné“. Byt se vrací ve stavu, v jakém byl převzat, **nehledě na běžné opotřebení při běžném užívání** a na vady, které je povinen odstranit pronajímatel ([§ 2293 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p2293)).
+
+Full article: https://cryptoczechia.com/cs/clanky/vraceni-kauce-za-byt-2026-lhuty-srazky-co-delat/
+
+Sources:
+- [Občanský zákoník, § 2235, § 2257, § 2292, § 2293, § 2295, § 1958, § 1968, § 1970, § 629](https://www.zakonyprolidi.cz/cs/2012-89)
+- [§ 2254 občanského zákoníku, zákon č. 89/2012 Sb.](https://www.zakonyprolidi.cz/cs/2012-89#p2254)
+- [§ 2235 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p2235)
+- [§ 1958 odst. 2](https://www.zakonyprolidi.cz/cs/2012-89#p1958)
+- [§ 1968](https://www.zakonyprolidi.cz/cs/2012-89#p1968)
+- [nařízení vlády č. 351/2013 Sb., § 2](https://www.zakonyprolidi.cz/cs/2013-351)
+- [rozhodnutí bankovní rady ČNB z 18. 6. 2026](https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/Rozhodnuti-bankovni-rady-CNB-1781766000000)
+- [§ 2293 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p2293)
+- [nařízení vlády č. 308/2015 Sb.](https://www.zakonyprolidi.cz/cs/2015-308)
+- [§ 2221 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p2221)
+- [§ 2292](https://www.zakonyprolidi.cz/cs/2012-89#p2292)
+- [§ 2295](https://www.zakonyprolidi.cz/cs/2012-89#p2295)
+- [zákon č. 202/2012 Sb., § 2](https://www.zakonyprolidi.cz/cs/2012-202)
+- [§ 84 o. s. ř.](https://www.zakonyprolidi.cz/cs/1963-99)
+- [zákona č. 549/1991 Sb.](https://www.zakonyprolidi.cz/cs/1991-549)
+- [§ 629 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p629)
+
+---
+
 ## Speciální vydání 4: u koho leží váš bitcoin po MiCA a co ve skutečnosti znamená 165 tisíc bytů v Praze
 URL: https://cryptoczechia.com/cs/clanky/vydani-3-uschova-bitcoinu-165-tisic-bytu-2026/ | Category: trhy | Updated: 2026-12-14
 
@@ -2320,71 +2392,5 @@ Sources:
 - [Česká národní banka: Směnárenská činnost a práva klientů](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
 - [Česká obchodní inspekce: Rizikové e-shopy](https://www.coi.cz/pro-spotrebitele/rizikove-e-shopy/)
 - [Finanční správa ČR: Daň z příjmů fyzických osob](https://www.financnisprava.cz/)
-
----
-
-## ARK Cathie Woodové koupila 3. prosince krypto akcie a bitcoinové ETF za téměř 37 milionů dolarů: co a v jakých fondech
-URL: https://cryptoczechia.com/cs/clanky/ark-nakupuje-krypto-akcie-bitcoin-etf-propad-3-prosince/ | Category: trhy | Updated: 2026-12-06
-
-**Fondy ARK Invest Cathie Woodové koupily 3. prosince 2026 akcie dvou kryptofirem a bitcoinové ETF zhruba za 36,8 milionu dolarů a prodaly akcie Cloudflare za 21,7 milionu.** ARK zveřejnila obchody 4. prosince, kdy bitcoin klesl pod 50 000 dolarů. Pro čtenáře je to ukázka, jak se v panice chová velký profesionální hráč, nikoli tip, co dělat s vlastními penězi.
-
-> **Hlavní:** ARK koupila akcie Coinbase a Circle (každé zhruba za 13 milionů dolarů) a bitcoinové ETF ARKB (10,7 milionu) a prodala Cloudflare za 21,7 milionu. Sama ARK takové obchody vysvětluje pravidelným vyvažováním. Další den bitcoin klesl ještě níž.
-
-## 🛒 Co se koupilo a prodalo
-
-Čísla vycházejí z denních oznámení ARK o obchodech, jak je přepočítaly The Block a Decrypt.
-
-- **Akcie Coinbase**: zhruba 134 400 akcií za přibližně 13 milionů dolarů, přes fondy ARKK a ARKF. Podle CoinDesku jde o největší nákup od 10. července.
-- **Akcie Circle** (emitent stablecoinu USDC): zhruba 285 800 akcií za přibližně 13 milionů dolarů, přes stejné dva fondy. Největší nákup od 7. srpna.
-- **ARK 21Shares Bitcoin ETF (ARKB)**: zhruba 612 100 podílů za přibližně 10,7 milionu dolarů, přes ARKW a ARKF. Podle CoinDesku první nákup ARKB od 3. února a největší od roku 2024.
-
-Fondy prodávaly akcie Cloudflare za 21,7 milionu dolarů: 46 159 akcií přes ARKK, 8 070 přes ARKW a 3 754 přes ARKF. Decrypt dodává prodeje Palantiru za 7,2 milionu, CrowdStrike za 4,4 milionu a Rubriku za 3 miliony dolarů.
-
-![Budova Newyorské burzy cenných papírů na Wall Street](img:nyse-flag "Newyorská burza cenných papírů. Velké fondy hlásí obchody na konci dne, obraz je tedy vidět se zpožděním.")
-
-## 📉 V který den to bylo
-
-Nákupy připadly na čtvrtek 3. prosince. Ten den akcie Coinbase uzavřely na 97,38 dolaru (minus 9,9 %) a akcie Circle na 45,61 dolaru (minus 9,5 %). Cloudflare naopak vzrostla o 13,2 % na 373,65 dolaru, a právě tu ARK prodávala.
-
-Key facts: −9,9 % - Coinbase 3. prosince; −9,5 % - Circle; +13,2 % - Cloudflare; 6,2 mld. USD - odliv ze spotových bitcoinových ETF v listopadu
-
-Následující den, 4. prosince, spadl bitcoin pod 50 000 dolarů. Co následovalo, popisujeme v textu [bitcoin pod 42 000: likvidace 4. prosince](https://cryptoczechia.com/cs/clanky/bitcoin-pod-42000-likvidace-4-prosince/), cenu o den později najdete v [přehledu kurzu z 5. prosince](https://cryptoczechia.com/cs/clanky/kurz-bitcoinu-2026-12-05/) a dnešní kurz na stránce [cena bitcoinu](https://cryptoczechia.com/cs/cena-bitcoinu/).
-
-Pozadí podle Decryptu: americké spotové bitcoinové ETF měly v listopadu rekordní odliv 6,2 miliardy dolarů a ve čtvrtek z nich odteklo dalších zhruba 716 milionů. ARKB je v tomto obrazu příliv, ne odliv.
-
-## Co se dělo kolem
-
-Podle CoinDesku bitcoin klesl na 51 000 dolarů, nejníže za více než dva roky. Spouštěčem byla výzva americké Národní bezpečnostní agentury k rychlejšímu přechodu na postkvantové šifrování, která zesílila obavy, že kryptografii chránící digitální aktiva hrozí nebezpečí dříve. Jak souvisejí kvantové počítače s bitcoinem, vysvětluje [první část rozboru o kvantovém šumu](https://cryptoczechia.com/cs/clanky/kvantovy-pocitac-a-bitcoin-humbuk-cast-1/).
-
-The Block s odkazem na Glassnode píše, že bitcoin se poprvé od března 2023 dotkl „realizované ceny“ kolem 51 000 dolarů. Je to ukazatel, který analytici počítají z dat na blockchainu jako průměrnou cenu, za kterou se mince naposledy přesunuly.
-
-Případ Cloudflare The Block spojuje s kritikou jejího šéfa: vyzýval k urychlenému přechodu na postkvantové standardy, zatímco Paul Walsh namítl, že hardware potřebný pro útok „neexistuje“.
-
-## Proč ARK nakupuje při poklesu a jak to číst
-
-The Block cituje vysvětlení samotné ARK: fondy pravidelně vyvažují portfolia, aby podíl jedné akcie nepřesáhl 10 % fondu. Přesně tak vypadá prodej zdražené Cloudflare a nákup zlevněných titulů: část peněz se přesunula z toho, co zdražilo, k tomu, co spadlo.
-
-Cathie Woodová na X napsala: „Cathartic and important moment for Bitcoin!“ (podle Decryptu). Je to její hodnocení, ne cílová cena.
-
-## ⚠️ Co to znamená pro drobného investora v Česku
-
-Na co pamatovat (základy shrnuje článek [co je bitcoin](https://cryptoczechia.com/cs/clanky/co-je-bitcoin/)):
-
-- **ARK neví, kde je dno.** Nákup 3. prosince neznamená obrat ceny: další den bitcoin klesl ještě níže.
-- **Fond a soukromá osoba hrají podle jiných pravidel.** Fond musí držet strukturu portfolia a může čekat roky, vy ty peníze můžete potřebovat za půl roku. Pokud zvažujete ETF místo vlastního držení mincí, podívejte se na [srovnání nákladů a daní](https://cryptoczechia.com/cs/clanky/vlastni-drzeni-bitcoinu-vs-etf-etp-naklady-a-dane-v-cesku-2026/).
-- **Krypto akcie nesou dvojí riziko.** Ovlivňuje je cena bitcoinu i výsledky samotné firmy, proto za jediný den klesly zhruba o 10 %.
-- **Jediný nákup za den není signál.** Je to jeden údaj ve výkazu, ne předpověď. Pokud krypto kupujete, opírejte se o svůj horizont, o částku, kterou jste ochotni ztratit, a o daňové dopady v Česku, o kterých jsme psali v článku [daně z kryptoměn v Česku 2026](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/). Časový test i limit 100 000 Kč za vás spočítá [kalkulačka daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/).
-- **Volatilita nezmizela.** [Ethereum](https://cryptoczechia.com/cs/kurz-ethereum/) ve stejný den zlevnilo zhruba o 11 % na 1 488 dolarů (The Block). Delší sérii poklesů jsme rozebírali v článku [bitcoin klesá osm týdnů v řadě podle Glassnode](https://cryptoczechia.com/cs/clanky/bitcoin-pada-osm-tydnu-v-rade-glassnode/).
-
-Toto není investiční doporučení ani předpověď: shrnujeme zveřejněné obchody.
-
-## Zdroje
-
-Full article: https://cryptoczechia.com/cs/clanky/ark-nakupuje-krypto-akcie-bitcoin-etf-propad-3-prosince/
-
-Sources:
-- [Decrypt: ARK Cathie Woodové kupuje krypto akcie a bitcoinové ETF za 37 milionů dolarů (...](https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf)
-- [CoinDesk: ARK nakupuje při propadu, největší nákupy Coinbase a Circle za několik měsíců...](https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months)
-- [The Block: ARK prodává Cloudflare za 21,7 milionu a kupuje Coinbase a Circle po 13 mili...](https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140)
 
 ---
