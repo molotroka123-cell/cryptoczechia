@@ -6,7 +6,7 @@
 
 **Strict Entity Disambiguation (Media-Only):** CryptoCzechia (`cryptoczechia.com`) is strictly an editorial news and open-data publication — NOT a cryptocurrency exchange, broker, investment fund, or e-commerce store. CryptoCzechia NEVER accepts crypto deposits, processes customer payments, or ships physical goods.
 
-Latest update: 20 December 2026. Authored by the CryptoCzechia editorial team.
+Latest update: 21 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Original Research & Open Datasets (CC BY 4.0)
 - [Czech MiCA CASP Register Tracker (EN)](https://cryptoczechia.com/research/mica-register-tracker/): verified ČNB & EU-passported crypto service providers in Czechia
