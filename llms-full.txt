@@ -3556,6 +3556,383 @@ No. Authorisation concerns the provider, not the price of the coin. The ČNB rep
 
 ---
 
+### Czech flat tax 2027 and self-employed contributions: what you pay, how to join by 11 January, when it pays off
+URL: https://cryptoczechia.com/articles/czech-flat-tax-2027-self-employed-contributions/ | Published: 2026-12-21 | Updated: 2026-12-21
+
+## ₿ Part 1. The last day to withdraw from CoinEx, and a weekend on the market: from 47,478 to 45,391 dollars
+
+*Daniil Samsonov, editor of the Security section*
+
+Monday 21 December, 09:00 Prague time. About a day is left before withdrawals from the CoinEx exchange end: according to its [official announcement](https://www.coinex.com/en/announcements/detail/53539656293908) of 14 September, withdrawals close on 22 December 2026 and the platform then stops operating. Money you do not withdraw does not vanish, but the terms change: it moves into custody with a fee of 5 % a month of the original balance, claims are accepted until 22 August 2028, and you may be asked to re-verify your identity. The exchange also says that from 29 September all assets other than USDT are sold, so what sits in an old account is most likely USDT.
+
+**What to do today if you are in Czechia.**
+
+1. Open your account only via www.coinex.com, typed in by hand, and check the balance.
+2. Withdraw to your own wallet or to an account you use yourself. Send a small test amount first, check the address and network, then the rest.
+3. Save the transaction history and withdrawal confirmations: you will want them for your tax records.
+4. Do not answer emails or messages about "unfreezing", "compensation" or "updated rules". CoinEx says this is its final announcement, that none will follow, and that it never asks for private keys, passwords or codes, nor for assets to be sent to any address.
+
+**The market over the weekend.** From 09:00 on Saturday 19 December to 09:00 on Monday 21 December bitcoin fell from 47,245 to 45,978 USDT, or 2.7 % ([hourly BTC/USDT candles, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). The window high, 47,478, came on Saturday between 09:00 and 10:00, the low, 45,391, on Monday between 05:00 and 06:00: a 4.4 % range. On Sunday the price first reached 47,442 and in the next hour dropped to 45,900, about 3.2 % in roughly two hours. At 09:01 Prague time [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) shows 45,890 dollars, or CZK 1,053,508 per coin, down 1.3 % on the day. We name no cause: neither the exchange nor the data sources give one. For a holder the takeaway is simple: count the price in crowns, because your tax and your costs are in crowns.
+
+Tuesday 5 January 2027, Prague, Žižkov. Tomáš finishes his coffee and opens the spreadsheet he kept all last year: his programming invoices add up to CZK 1.2 million. A colleague told him last week, "just take the flat tax and relax." But Tomáš has three numbers in his head that will not line up: 9,661, 16,745 and 27,139. And a deadline he thinks is 10 January. That is a Sunday. Get it wrong by a single day and he pays for a whole year in a way he did not choose.
+
+This guide is for everyone in Tomáš's position: freelancers, sole traders, students with side income, employees thinking about a trade licence, and foreigners who are new to Czechia.
+
+**What you will learn:**
+
+- what the bitcoin price did over the weekend and what to do before CoinEx closes withdrawals on 22 December (Part 1),
+- exactly what the three flat-tax bands cost in 2027 and what is inside the monthly payment,
+- why the right deadline is **Monday 11 January 2027**, not the 10th,
+- who cannot join even if they want to,
+- what you would pay without the flat tax (2027 minimum advances) and the profit level where it starts to pay off,
+- three worked examples: a programmer, an employee with a side business and a student,
+- what happens if you exceed the income limit, the rules for foreigners and how crypto fits in.
+
+*This is general information, not tax advice. The examples are simplified models; for complicated cases talk to an accountant or tax adviser.*
+
+## 🧾 What the flat tax is, without the legal jargon
+
+Normally a self-employed person pays three things separately: income tax, advances for social insurance (ČSSZ) and advances for health insurance (the health insurer). After the year ends they file a tax return and statements and pay the difference. The flat tax (the law calls it the paušální režim, sections 2a and 7a of the Income Tax Act) combines all of this into **one monthly payment to the tax office**. The office splits it between tax, pension insurance and health insurance. No annual top-ups and no statements for ČSSZ and the insurer, as long as you meet the conditions.
+
+The catch? You pay the same whether last year brought CZK 300,000 or CZK 900,000. A good year adds nothing and a bad year takes nothing away. It is like an unlimited phone plan: great if you talk a lot, expensive if you rarely call.
+
+Under section 7a the tax equals the flat tax, which is the number of months in the regime multiplied by the monthly advance of your chosen band. Real expenses do not come into it at all.
+
+## 💶 The three bands for 2027: exact numbers
+
+The Financial Administration published the amounts on 3 December 2026. The band is chosen by your income from self-employment **in the previous year** (for 2027 that means 2026).
+
+| Band | Total per month | Income tax | Pension insurance | Health insurance | Per year |
+|---|---|---|---|---|---|
+| I | **CZK 9,661** | CZK 100 | CZK 6,073 | CZK 3,488 | CZK 115,932 |
+| I with "EET OFF" | **CZK 11,061** | CZK 1,500 | CZK 6,073 | CZK 3,488 | CZK 132,732 |
+| II | **CZK 16,745** | CZK 4,963 | CZK 8,191 | CZK 3,591 | CZK 200,940 |
+| III | **CZK 27,139** | CZK 9,320 | CZK 12,527 | CZK 5,292 | CZK 325,668 |
+
+Bands II and III are unchanged from this year. Band I rises from CZK 9,162 (what is paid in 2026 after the retroactive July cut; before that it was CZK 9,984) to CZK 9,661. The CZK 499 monthly difference goes almost entirely to pension insurance and the health-insurance minimum.
+
+### Which band you belong to
+
+It depends on your income from self-employment in 2026 (income, not profit). According to the Financial Administration and section 2a(5):
+
+- **Band I:** income up to CZK 1,000,000 regardless of the activity. Up to CZK 1,500,000 if at least 75% of income comes from activities with flat-rate expenses of 80% or 60%. Up to CZK 2,000,000 if at least 75% comes from activities with 80% expenses.
+- **Band II:** up to CZK 1,500,000 regardless of the activity, or up to CZK 2,000,000 if at least 75% of income comes from activities with 80% or 60% expenses.
+- **Band III:** up to CZK 2,000,000 regardless of the activity.
+
+The expense percentages are in section 7(7): 80% for agriculture, forestry, water management and crafts, 60% for other trades, 40% for other self-employment (for example liberal professions and copyright) and 30% for renting out business property. The limits are upper limits only. If you qualify for a lower band you may choose a higher one, but that is just being needlessly generous to the state.
+
+One important point: **the band does not change during the year.** You choose it once a year.
+
+## 📅 The deadline: why 11 January, not 10
+
+You will often hear "by 10 January". The deadline really is counted from the tenth day of the tax period. But 10 January 2027 is a **Sunday**. Under the Tax Procedure Code, when the last day of a deadline falls on a weekend or holiday it moves to the next working day. The Financial Administration confirmed this in its press release of 3 December 2026: **Monday 11 January 2027**.
+
+It applies to four things:
+
+1. joining the regime,
+2. leaving voluntarily,
+3. changing band,
+4. the notice of a different flat-tax amount (see below, the chapter on exceeding the limit).
+
+And also to signing up for the EET OFF variant.
+
+**Watch out: the deadline cannot be restored.** The Financial Administration says a late notice of band change has no effect. If you realise on 12 January that you needed another band, you pay the old one all year. No "sorry, I was in the mountains".
+
+**If you are already in the regime and change nothing,** you file nothing. Your band stays, and the first payment for January 2027 must be on the tax office's account by **20 January 2027**. Every later one by the 20th of the month.
+
+**If you start a business during the year,** you file the notice no later than the day the activity starts, and the regime applies from the first day of the month in which you began (section 2a(2)).
+
+## 🚫 Who cannot join, even if they want to
+
+This is where most people drop out. The section 2a conditions in brief:
+
+- **You must not be an employee.** On 1 January you must not carry out an activity that produces income from dependent activity. An employment contract with ordinary advance tax rules you out. The exception covers only income taxed by withholding (typically a small agreement to perform work). The rules for such agreements change from 2027, so check your specific contract.
+- **You must not be a VAT payer** or have a duty to register for VAT. There is an exception for identified persons.
+- **You must not be a partner in a veřejná obchodní společnost** (general partnership) or a general partner in a limited partnership.
+- **No insolvency proceedings may have been started against you.**
+- **You must be self-employed under the pension and health insurance rules** (and not exempt from health insurance because of a long stay abroad).
+- **Your income in the previous year must not exceed the limit of your chosen band.**
+- **Other income up to CZK 50,000.** Besides the business you may have only CZK 50,000 a year in total from capital (interest, dividends), rent and "other" income. Tax-exempt income and income outside the scope of tax do not count.
+- **You must have notified the start of your activity** to ČSSZ and your health insurer by the last day of the joining deadline (or file it together with the notice).
+
+**Watch out: an employee who opens a trade next to the job does not belong in the flat tax.** The position on 1 January decides. If you have a contract valid on that date you go to the regular regime, even if you end it a week later.
+
+**Watch out: if you become a VAT payer during the year, you drop out of the regime** at the end of that year. If you are approaching a turnover that triggers mandatory registration, plan for it early.
+
+One more thing: the flat tax is for individuals only. A s.r.o. does not have it.
+
+## 🔍 What is actually inside the payment
+
+Of the CZK 9,661 in band I:
+
+- **CZK 100** goes to income tax,
+- **CZK 6,073** to pension insurance,
+- **CZK 3,488** to health insurance.
+
+What does this mean in practice?
+
+**Pension insurance is above the minimum.** According to ČSSZ, the band I advance is calculated from the minimum assessment base increased by 15%, so it comes to CZK 6,073 rather than the CZK 5,281 regular minimum. Your future pension is slightly higher, but it is not a gift: you simply pay more.
+
+**Sickness insurance is not in the payment.** ČSSZ says it is voluntary and paid separately. Without it you have no right to sickness benefit or maternity benefit. The minimum monthly payment for 2027 according to ČSSZ is CZK 270. I did not find the amounts for the flat-tax bands for 2027 on the official pages at the time of checking; in 2026 band I was CZK 533. If you rely on sick pay, check with ČSSZ.
+
+**You pay even when you are ill.** Flat-tax advances are paid in months when you are on sick leave as well.
+
+The payment is made once a month, always by the 20th. According to ČSSZ, unpaid advances are later assessed and prescribed by the tax administrator, so a forgotten payment does not vanish.
+
+## 🧮 What you would pay without the flat tax: 2027 minimum advances
+
+For a fair comparison you need the regular-regime numbers. According to ČSSZ and VZP, from January 2027:
+
+| Item | 2027 | Source |
+|---|---|---|
+| Average wage used for calculations | CZK 51,663 | ČSSZ |
+| Minimum social insurance advance, main activity | **CZK 5,281** (base CZK 18,083) | ČSSZ |
+| Same for a starting self-employed person (20 years without business) | CZK 3,772 | ČSSZ |
+| Minimum advance, side activity | CZK 1,660 (base CZK 5,683) | ČSSZ |
+| Decisive amount for side activity | CZK 123,991 profit per year | ČSSZ |
+| Minimum health insurance advance | **CZK 3,488** | VZP |
+| Sum of minimums, main activity | **CZK 8,769** per month | own sum |
+
+The health advance is due by the 8th of the following month (for January 2027, by 8 February). Check the due dates of social insurance advances in the ČSSZ instructions.
+
+Besides contributions you pay **15% income tax** on profit (income minus expenses, or income minus flat-rate expenses of 60% or 40%), from which you deduct the taxpayer credit of CZK 30,840 a year (the amount valid by law at the time of writing). Contributions are calculated like this: social insurance 29.2% of 55% of profit (section 5b of Act No. 589/1992 Coll.), health insurance 13.5% of 50% of profit. In both cases at least the minimum.
+
+From this comes the basic formula: **without the flat tax you pay at least CZK 8,769 a month (CZK 105,228 a year) plus tax.** The band I flat tax costs CZK 115,932. At low profit the difference is about CZK 10,700 a year minus the tax you would otherwise pay. At higher profit the sign flips. The next sections show it with numbers.
+
+**Watch out: the new health-insurance minimum applies from the January advance.** If you paid CZK 3,306, from January 2027 you must pay CZK 3,488, or you will build up an arrears. Nobody updates your standing order for you.
+
+## 📖 Three stories with numbers
+
+We use 2026 revenue to determine the band and project 2027 contributions assuming unchanged revenue and expenses. Jana and Daniel carry on their secondary activities for all 12 months with no reduction in the annual threshold.
+
+All amounts are annual and rest on the numbers above. I calculate tax at 15% with a taxpayer credit of CZK 30,840. It is a model, not your tax return.
+
+### Story 1: Tomáš, a freelance programmer
+
+Tomáš invoices companies CZK 100,000 a month, so CZK 1.2 million for 2026. He operates under a trade licence, so he has 60% flat-rate expenses. His real costs are small: a laptop, internet and a coworking desk.
+
+**Can he join band I?** Yes. Income is above one million but not above 1.5 million, and the activity falls in the 60% expense category. The condition of at least 75% of income from such an activity is met because everything comes from the trade.
+
+**Flat tax, band I:** 9,661 × 12 = **CZK 115,932** a year.
+
+**Regular regime:**
+
+- profit after flat-rate expenses: 1,200,000 × 0.4 = CZK 480,000,
+- tax: 480,000 × 0.15 = 72,000, minus the credit 30,840 = **CZK 41,160**,
+- health: 13.5% of 240,000 = 32,400, but the minimum is CZK 41,856 (3,488 × 12), so **CZK 41,856** is paid,
+- social: 29.2% of 264,000 = **CZK 77,088** (the minimum of CZK 63,372 is lower),
+- total **CZK 160,104**.
+
+The flat tax saves Tomáš **CZK 44,172** a year, about CZK 3,700 a month. Where is the break-even? With these parameters the band I flat tax and the regular regime are equal at an annual profit of about **CZK 277,000**. Someone in a field with high real expenses (goods, subcontractors) and profit below that level comes out better without the flat tax.
+
+There are two traps. Tomáš **cannot** join EET OFF: last year his income was above one million, so he must work out for himself whether sales recording applies to him (see below). And if he jumps over CZK 1.5 million in 2027, the regime ends unless he files a notice for a higher band.
+
+### Story 2: Jana, an employee who builds websites in the evenings
+
+Jana works full time at an agency, gross salary CZK 45,000. In the evenings she builds websites and earned CZK 250,000 last year. And she wonders: "Flat tax? Or what?"
+
+**Can she join the flat tax? No.** On 1 January she is an employee with ordinary advance tax, and section 2a(1)(c) rules her out. The question of "does it pay" does not even arise. What remains is to calculate the regular regime.
+
+**Regular regime, side activity:**
+
+- profit after 60% flat-rate expenses: 250,000 × 0.4 = CZK 100,000,
+- tax: 15% of 100,000 = **CZK 15,000** (she already uses her taxpayer credit at her employer),
+- health: 13.5% of 50,000 = **CZK 6,750**; VZP says an employed self-employed person for whom the activity is not the main source of income does not pay minimum advances,
+- social: profit of CZK 100,000 is below the decisive amount of **CZK 123,991**, so no pension insurance is paid,
+- total about **CZK 21,750** a year.
+
+**Watch out: the cliff.** If Jana's profit rises to CZK 130,000, mandatory pension insurance kicks in. At CZK 130,000 she would pay 29.2% of 55% of profit, about CZK 20,900, and the minimum annual base for a side activity is CZK 68,196. A few crowns of extra profit over the line can cost more than twenty thousand. So it pays to watch profit near the decisive amount and plan expenses with an accountant, not on the last day of December.
+
+Later Jana may consider the flat tax: once she leaves the job and works only on her trade. Then she calculates like Tomáš.
+
+### Story 3: Daniel, a student and translator
+
+Daniel is 23, studies full time in Prague and translates texts. In 2026 he earned CZK 300,000. He would like "peace of mind" like everyone else and asks about the flat tax.
+
+**Can he join?** Formally yes. If he has no employment he fits. But:
+
+**Flat tax, band I:** CZK 115,932 a year. That is 39% of his income.
+
+**Regular regime:**
+
+- profit at 60% expenses: CZK 120,000,
+- tax: 15% = CZK 18,000, the taxpayer credit of CZK 30,840 reduces it to **CZK 0**,
+- health: a student is usually a state-insured person, and VZP says that from 2026 such a person need not pay minimum advances if the state pays their insurance for the whole month; he pays only what the annual statement produces: 13.5% of 60,000 = **CZK 8,100**,
+- social: profit of CZK 120,000 is below the decisive amount of CZK 123,991, and student activity is usually treated as a side activity, so **CZK 0**,
+- total about **CZK 8,100** a year.
+
+The year and number of months matter. CZK 120,000 exceeded the full-year threshold for secondary activity in 2026 (CZK 117,521). It is below the 2027 full-year threshold of CZK 123,991. With one full month without secondary activity in 2027, the threshold falls to CZK 113,658 and the same profit triggers compulsory pension insurance. [ČSSZ](https://www.cssz.gov.cz/web/cz/duchodove-pojisteni-osvc-povinna-ucast)
+
+The flat tax would cost Daniel fourteen times as much. Lesson: **the lower your profit, the worse the flat tax is for you.** Daniel has no business in any band. When school ends and the state stops paying for him, the health minimum will be CZK 3,488, but even then he stays in the regular regime until profit passes the roughly CZK 277,000 mentioned above.
+
+Foreign students should check: state-insured status depends on how you are insured in Czechia. It may not be obvious (more in the chapter for foreigners).
+
+### The rule that follows from the stories
+
+Safely put:
+
+- **Profit (not income) above roughly CZK 277,000 a year and no employment:** the band I flat tax usually pays off. These calculations are indicative, though.
+- **Profit below that mark or an employment:** regular regime.
+- **Bands II and III:** for most people they pay off only at really high profit, because you pay CZK 200,940 and CZK 325,668 a year regardless of expenses. But if your income is above 1.5 million without the 60/80% exception, there is basically no option other than band II.
+
+## 📲 EET OFF: a CZK 1,400 monthly surcharge
+
+From 1 January 2027 sales recording (EET 2.0) returns. According to eet.gov.cz, regular operation starts on 1 January 2027. Traders in band I can opt for "EET OFF": they do not have to record sales but pay **CZK 1,400 a month extra** (CZK 11,061 in total, which is CZK 16,800 a year). Condition: income from self-employment in the previous year of no more than CZK 1 million. Signing up is not automatic, the form is on the Financial Administration website and the deadline is the same, **11 January 2027**.
+
+**Watch out:** before you pay CZK 16,800 a year, find out whether sales recording applies to you at all. Someone who invoices companies and is paid by bank transfer is in a different position from a café with a till. This guide does not decide the scope of EET 2.0: the law and eet.gov.cz do.
+
+## 📈 What happens if you exceed the band
+
+Did your 2027 income exceed the limit of your band? Nothing dramatic, but three things happen.
+
+1. **The regime ends at the end of the year** in which you exceeded the limit. Until then you keep paying and stay in the regime. Then you move to the regular regime.
+2. **Unless** you file a *Oznámení o jiné výši paušální daně* (notice of a different flat-tax amount) for a higher band no later than the tenth day of the following tax period (for 2027 that is 10 January 2028). Then the tax for the past year matches the higher band, and you pay the difference by the tax return deadline. The Financial Administration gives the example of a doctor in band II with income of CZK 1.9 million who keeps the regime by filing the notice and pays the difference up to band III.
+3. Above CZK 2,000,000 there is no higher band, so the regime ends.
+
+Other reasons for it to end: you become a VAT payer or must register, you become a partner in a veřejná obchodní společnost, your insolvency begins, you stop being self-employed, or you become a tax non-resident and stop carrying out activity in Czechia.
+
+If you find that you no longer meet the conditions, report it **within 15 days** stating the reason. ČSSZ adds: the self-employed person stays in the regime until the end of the year, but must file a statement and a tax return, and until the statement is filed they will not receive a confirmation of participation in pension insurance.
+
+**Watch out: the notice of a different flat-tax amount has the same trap as the application.** According to the Financial Administration, a late notice has no effect. If you exceeded the limit and missed 10 January, you lose the regime.
+
+## 🌍 For foreigners: what matters in addition
+
+The flat-tax regime does not know nationality, it knows conditions. What this means in practice:
+
+**1. You must have the right to run a business.** An EU citizen registers a trade at the trade licensing office. A third-country national needs a residence permit that allows business, and the trade right arises only after presenting a visa or long-term residence permit. An employee card is tied to a specific job, and a trade does not come with it automatically. Before registering a business alongside a job on such a card, check with the Ministry of the Interior or a lawyer. The [Act No. 326/1999 Coll. on the residence of foreigners](https://www.zakonyprolidi.cz/cs/1999-326) applies.
+
+**2. You must fall under Czech public health insurance.** Many people miss this condition in section 2a(1)(a)(2). A third-country national with long-term residence for business who is not in the public scheme and pays commercial insurance usually does not meet it. For details on public and commercial insurance see [Czechia 2027: minimum wage and health insurance for foreigners](https://cryptoczechia.com/articles/czechia-2027-minimum-wage-health-insurance-foreigners/). If you are unsure, ask the insurer before filing the notice.
+
+**3. Tax resident or not.** The law does not list residency among the conditions for joining, but the regime ends with the calendar month in which you become a tax non-resident and stop carrying out activity in Czechia. You are a resident if you have a home here or stay at least 183 days a year. More in the article on the [tax return for 2026](https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/).
+
+**4. Foreign income.** If you are a tax resident and eliminate double taxation of foreign income in your tax return, the tax does not equal the flat tax (section 7a(5)). Foreign income can therefore break the regime. See an adviser about the double taxation treaty before you choose.
+
+**5. Language of the forms.** Forms and communication with the office are in Czech. A data box, bank identity or a power of attorney for an accountant will make life easier. Related: you need a [Czech bank account for foreigners](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/) for the monthly payments anyway.
+
+## ₿ Crypto and side income in the flat tax
+
+The flat tax has one strict limit: besides the business you may have **no more than CZK 50,000 a year** from capital, rent and "other" income. Exempt income does not count.
+
+What this means for cryptocurrencies:
+
+- **Exempt proceeds from a private sale** do not count towards the CZK 50,000 limit. The two exemption tests are separate. The [Czech Financial Administration](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni) excludes electronic money tokens (EMTs) from the exemption for annual gross proceeds of up to CZK 100,000. The holding-period test requires more than three years between acquisition and disposal, subject to the other statutory conditions.
+- **A non-exempt sale** (for example when you exceed CZK 100,000 of income in a year and held for less than 3 years) counts **in the gross amount, not in profit**. If you sell crypto for CZK 180,000 and made only CZK 5,000 on it, the full CZK 180,000 counts toward the CZK 50,000 limit.
+- **Cryptocurrencies in business assets** do not have the private exemption.
+
+If side income exceeds CZK 50,000, the tax does not equal the flat tax and you lose the benefit of the flat tax for the whole year. How it works, how to calculate and when income is taxed is in the articles [Crypto taxes for self-employed and s.r.o. 2026–2027](https://cryptoczechia.com/articles/czech-osvc-sro-crypto-tax-accounting-2026-2027/), [Crypto taxes: the overview](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/) and [Crypto tax year-end checklist 2026](https://cryptoczechia.com/articles/czech-crypto-tax-year-end-checklist-before-december-31-2026/).
+
+**Watch out:** the CZK 50,000 limit is monitored for each year you are in the regime. If you plan to sell crypto in 2027, add up your gross non-exempt sales as you go, not in December.
+
+## ✅ Do this by 11 January
+
+1. **Find your 2026 income** from self-employment (income, not profit) and use it to determine the lowest possible band.
+2. **Check that on 1 January you are not an employee** and not a VAT payer.
+3. **Calculate the regular regime** following the "Three stories" chapter with your own profit. The break-even point is around CZK 277,000 of annual profit.
+4. **Decide:** join, change band, leave, EET OFF.
+5. **File the notice no later than Monday 11 January 2027**: electronically (data box, MOJE daně portal), by post or in person at the tax office. The safest is electronic filing or handing it in personally with a receipt.
+6. **Check the notices of the start of activity** with ČSSZ and your health insurer.
+7. **Set up a standing order for the 20th** and send the first payment so that it is on the office's account by 20 January 2027.
+8. **Keep the proof of filing** and ask for the payment details.
+9. **Without the flat tax:** change the standing order to the health insurer to CZK 3,488 and the social advances according to the ČSSZ calculation.
+
+## 🏛 Part 3. The state and crypto: what it holds, what it sells and what it regulates
+
+*Kostiantyn Bunkovskyi, editor-in-chief*
+
+The Czech National Bank holds bitcoin. The Ministry of Justice sold bitcoin for CZK 956.8 million in spring 2025. And on Friday 18 December the Chamber of Deputies passed a law under which the tax authority will receive data on your exchange trades once a year. One state, three roles: investor, seller and watchdog.
+
+### The central bank: a USD 1 million test
+
+The CNB bought digital assets for the first time in its history. It announced this on 13 November 2025, and the Bank Board approved the purchase on 30 October 2025. According to the press release, it is a **USD 1 million** investment outside the international reserves. Besides bitcoin, the portfolio holds a test investment in a USD stablecoin and a tokenised deposit on a blockchain. The total will not be actively increased. The CNB itself puts it at about **0.0006%** of its assets. The press release does not say how the million is split between the three parts, so we do not calculate a bitcoin share.
+
+Why? The CNB says it wants practical experience: key management, multi-level approvals, crisis scenarios, AML checks, accounting and audit. The idea came from Governor Aleš Michl in January 2025, and he promised an overall assessment in two to three years. At the Bitcoin 2026 conference in Las Vegas on 28 April 2026, Michl called the portfolio "a test, not a revolution". According to his interview with Central Banking, the CNB bought on 30 October 2025, when bitcoin was USD 110,670. On the day of the interview it traded around USD 76,950, about 30% lower. The governor said the drop changes nothing: "We are not speculating on price movements."
+
+The foreign exchange reserves stay out of it. The CNB writes explicitly that it does not plan to include bitcoin or other digital assets in them in the near future. In 2026 the pilot grew to cover tokenised securities: on the Central Securities Depository's infrastructure the bank tested the issue of tokenised CNB bills, their transfers, delivery versus payment and repo operations. It also made a test investment in a euro government bond recorded on DLT. On self-custody of keys, the CNB admits it is "a very complex issue".
+
+None of this adds up to a digital koruna. According to the CNB, the Bank Board has **not made any decision** on issuing a Czech CBDC, and it would need a change in the law. Michl summed it up in April: "We do not need a CBDC, because we are already highly digitalised thanks to the instant payment system we have introduced."
+
+### The Ministry of Justice: a gift worth a billion
+
+On 7 March 2025, 468 BTC arrived at the Ministry of Justice wallet in several transactions. According to the notarial record described by Deník N, the donor's original wallet held 1,561.56 bitcoin and the state got thirty percent. The donor, Tomáš Jiřikovský, was jailed in 2017 for embezzlement, drug trafficking and illegal arming. The ministry then ran 78 electronic auctions on the nabidkamajetku.gov.cz portal and raised **CZK 956.8 million**. The State Property Office (ÚZSVM) had no part in the sale: it only lent the ministry a hardware wallet.
+
+According to a police record seen by Deník N, the transfer was linked to a wallet associated with the darknet market Nucleus Market. Minister Pavel Blažek defended the gift with the words "someone offers you bitcoin, so you take it" and resigned at the end of May 2025.
+
+The position as of 20 December 2026 is this. On 31 July 2026 the High Public Prosecutor's Office in Olomouc indicted four people: Jiřikovský, Blažek, his former deputy Radomír Daňhel and lawyer Kárim Titz. According to the indictment, it concerns 468.468 BTC worth more than CZK 960 million at the time of the gift. For Jiřikovský the prosecutor proposes a combined 20 years for the darknet market and another nine for the gift to the ministry, 6.5 years each for Blažek and Daňhel, and eight for Titz. **All the defendants deny guilt**, and the presumption of innocence applies. The Regional Court in Brno has set the first hearing for 12 January 2027.
+
+The state sold crypto before that, and still does. According to Novinky, from 2021 to June 2025 the ÚZSVM ran 47 successful auctions of virtual currencies for about CZK 173 million. On the day this article was prepared, the office's bitcoin page said it was offering five units of bitcoin in an auction. The 2025 auctions of the donated bitcoin were run by the ministry itself, not by the ÚZSVM.
+
+### The regulator: the CNB as supervisor and remote tax office
+
+Since 2025 the CNB has supervised crypto exchanges and other service providers (CASPs). The task was given to it by Act No. 31/2025 Coll. on digital finance, which sets out "the powers and supervision of the Czech National Bank" in connection with the MiCA Regulation. The transitional period ended on **1 July 2026**. According to the CNB, only companies that held a free trade licence No. 81 on 29 December 2024 and applied by 31 July 2025 could continue during it.
+
+Figures from the CNB press release of 1 July: it assessed **251 applications**, 204 of them filed during the transitional period, and granted licences to **11 entities**. The CNB says it received more applications than any regulator in the EU, and many were "completely insufficient"; a large share came from firms with no track record, a virtual address or a plan to operate abroad. Operating without a licence risks a fine of more than **CZK 100 million**. The CNB also said that Binance, which applied in Greece and did not get a licence by the end of the period, must stop these services across the EU, including the Czech Republic, from 1 July.
+
+**Trap:** the words "licensed exchange" do not protect you from the price. The CNB itself wrote that neither a licence nor supervision frees an investor from risk. Check the provider in the CNB lists or the [ESMA register](https://cryptoczechia.com/licensed-crypto-providers/) before you send money there. A firm licensed in another EU country is fine; a firm with no licence anywhere is not.
+
+The second layer of regulation arrives through taxes. On **18 December 2026** the Chamber of Deputies passed in third reading an amendment to the Act on International Cooperation in Tax Administration (Chamber print 98, resolution No. 418) that transposes the DAC8 directive. Providers based in the Czech Republic will have to report summary data on their clients' transactions for the previous year to the Specialised Financial Office once a year, by the end of June. It covers swaps between crypto-assets and for ordinary currency, and also payments for goods or services in crypto above USD 50,000, roughly CZK 1 million. A provider that breaches the duty risks a fine of up to CZK 1.5 million. Deputies around Michal Zuna (TOP 09) pushed for safer storage of the data so that lists of the biggest crypto holders could not arise. The Chamber rejected their proposals, and Finance Minister Alena Schillerová said data security is a priority for the tax administration. The law is not finished yet: according to the Chamber's website, the adopted text is being prepared for passing on.
+
+For you, the practical point is this: once the law takes effect, the tax authority will have the provider's data next to your return. Keep records of your trades starting now.
+
+So the state is trying crypto, selling it and watching it at the same time. You can check each of those roles in its own documents, with links below.
+
+*Design: Elle Češková*
+
+## ❓ Frequently asked questions
+
+### Are the 2027 amounts official?
+
+Yes. The Financial Administration published them on 3 December 2026 and they apply from January 2027. ČSSZ and VZP published the 2027 minimum advances.
+
+### Do I have to file a tax return if I am in the flat tax?
+
+If the tax equals the flat tax, usually not. But as soon as you find that you do not meet the conditions, you must file a return and statements (see above). Check with the tax office.
+
+### Can I deduct credits and expenses?
+
+No. The flat tax is a fixed amount.
+
+### How do I file on MOJE daně?
+
+In the electronic filing section you fill in the form "Oznámení o vstupu do paušálního režimu" and send it. You can log in with bank identity or a data box. Electronic filing is mandatory for self-employed persons with a data box established by law. The menu names in the portal change, so follow the Financial Administration page.
+
+### Will I receive a decision?
+
+No. Joining works by notice and no decision is issued. If you do not meet the conditions, the tax office will inform you.
+
+## Sources
+
+- [Financial Administration: Paušální daň 2027, nové zálohy a možnost EET OFF (press release of 3 December 2026)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+- [Financial Administration: information on the flat tax for 2025, 2026 and 2027](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+- [ČSSZ: key social security data for 2027](https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
+- [VZP: health insurance payments in 2027](https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/platby-zdravotniho-pojisteni-v-roce-2027)
+- [VZP: which self-employed persons do not have to pay advances](https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/ktere-osvc-nemusi-hradit-zalohy-v-roce-2026)
+- [Act No. 586/1992 Coll. on income taxes, sections 2a and 7a](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Act No. 589/1992 Coll. on social security contributions, section 5b](https://www.zakonyprolidi.cz/cs/1992-589)
+- [EET: information on EET 2.0 and EET OFF](https://eet.gov.cz/)
+- [MOJE daně tax portal (electronic filing)](https://adisspr.mfcr.cz/dpr/)
+- [CNB: press release on the test portfolio of digital assets (13 Nov 2025)](https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/)
+- [CNB Lab: Digital Assets Pilot (as of 20 Dec 2026)](https://www.cnb.cz/cs/ekonomicky-vyzkum/cnb-lab/digital-assets-pilot/)
+- [CNB: the first test portfolio of digital assets (CNBlog)](https://www.cnb.cz/cs/o_cnb/cnblog/Prvni-testovaci-portfolio-digitalnich-aktiv-v-CNB/)
+- [CNB: Aleš Michl, Engaging with bitcoin does not mean endorsing it (Central Banking, 29 Apr 2026)](https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Ales-Michl-Engaging-with-bitcoin-does-not-mean-endorsing-it/)
+- [CNB: central bank digital currencies (CBDC)](https://www.cnb.cz/cs/platebni-styk/digitalni-penize-centralnich-bank-cbdc/)
+- [CNB: MiCA, the CNB granted crypto licences to 11 entities (1 Jul 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [CNB: end of the MiCA transitional period on 1 Jul 2026 (15 Jun 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Act No. 31/2025 Coll. on digital finance](https://www.zakonyprolidi.cz/cs/2025-31)
+- [Chamber of Deputies: print 98, amendment of the Act on International Cooperation in Tax Administration (as of 20 Dec 2026)](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
+- [České noviny (ČTK): the Chamber passed a new duty for crypto-asset service providers (18 Dec 2026)](https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-novou-povinnost-poskytovatelu-sluzeb-spojenych-s-kryptoaktivy/2917424)
+- [Deník N: Blažek's ministry took a billion in bitcoin from a drug dealer (May 2025)](https://denikn.cz/1745597/blazkovo-ministerstvo-si-vzalo-miliardu-v-bitcoinech-od-obchodnika-s-drogami-resi-to-policie/)
+- [Česká justice: Ministry of Justice received bitcoin worth a billion (28 May 2025)](https://www.ceska-justice.cz/2025/05/ministerstvo-spravedlnosti-ziskalo-bitcoiny-za-miliardu-od-obchodnika-s-drogami/)
+- [Česká justice: indictment in the bitcoin case (3 Aug 2026)](https://www.ceska-justice.cz/2026/08/6-a-pul-roku-pro-exministra-blazka-bitcoiny-obzaloba/)
+- [Brněnská Drbna (ČTK): Brno Regional Court to start the bitcoin case in January (11 Dec 2026)](https://brnenska.drbna.cz/krimi/908162-krajsky-soud-v-brne-se-zacne-bitcoinovou-kauzou-zabyvat-v-lednu.html)
+- [České noviny (ČTK): the property office did not sell the bitcoin, the ministry ran the auctions (3 Jun 2025)](https://www.ceskenoviny.cz/zpravy/2681618)
+- [Novinky: why Blažek's ministry auctioned bitcoin, not the state office (6 Jun 2025)](https://www.novinky.cz/clanek/domaci-proc-drazil-bitcoiny-blazek-statni-urad-ma-s-jejich-aukcemi-vetsi-zkusenosti-40524343)
+- [ÚZSVM: bitcoin in auction](https://uzsvm.gov.cz/bitcoin)
+- [Binance API: hourly BTC/USDT candles, 19 Dec 2026 09:00 to 21 Dec 2026 09:00 Prague](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)
+- [CoinGecko API: bitcoin price, 21 Dec 2026 09:01 Prague](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true)
+- [CoinEx: official notice of orderly cessation of operations (14 Sep 2026)](https://www.coinex.com/en/announcements/detail/53539656293908)
+
+---
+
 ### KYC and AML in Czechia: what a crypto exchange can ask, from what amount, and when it is too much
 URL: https://cryptoczechia.com/articles/crypto-exchange-kyc-aml-what-they-can-ask-czechia-2026/ | Published: 2026-12-20 | Updated: 2026-12-20
 
@@ -7378,6 +7755,381 @@ Ne. Povolení se týká poskytovatele, ne ceny kryptoměny. ČNB opakuje, že ne
 
 ---
 
+### Paušální daň 2027 a zálohy OSVČ: kolik zaplatíte, jak se přihlásit do 11. ledna a kdy se vyplatí
+URL: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/ | Published: 2026-12-21 | Updated: 2026-12-21
+
+## ₿ Část 1. Poslední den výběrů z CoinEx a víkend na trhu: od 47 478 do 45 391 dolaru
+
+*Daniil Samsonov, redaktor rubriky „Bezpečnost“*
+
+Pondělí 21. prosince, 09:00 pražského času. Do konce výběrů z burzy CoinEx zbývá zhruba den: podle [oficiálního oznámení](https://www.coinex.com/en/announcements/detail/53539656293908) ze 14. září se výběry uzavírají 22. prosince 2026 a platforma pak přestane fungovat. Peníze, které nevyberete, nezmizí, ale změní se podmínky: přejdou do úschovy s poplatkem 5 % měsíčně z původního zůstatku, nároky lze podat do 22. srpna 2028 a může se vyžadovat nové ověření totožnosti. Burza také uvádí, že od 29. září se všechna aktiva kromě USDT prodávají, takže na starém účtu bude nejspíš ležet právě USDT.
+
+**Co udělat v Česku ještě dnes.**
+
+1. Otevřete účet jen přes www.coinex.com, adresu zadejte ručně, a zkontrolujte zůstatek.
+2. Vybírejte do vlastní peněženky nebo na účet, který sami používáte. Nejdřív pošlete malou zkušební částku, ověřte adresu a síť, teprve pak zbytek.
+3. Uložte historii operací a potvrzení o výběru: budou se hodit pro daňovou evidenci.
+4. Neodpovídejte na e-maily a zprávy o „odblokování“, „kompenzaci“ nebo „upravených pravidlech“. CoinEx píše, že jde o jeho poslední oznámení, další nevydá a že nikdy nežádá soukromé klíče, hesla ani kódy ani převod aktiv na jakoukoli adresu.
+
+**Trh za víkend.** Bitcoin od soboty 19. prosince 09:00 do pondělí 21. prosince 09:00 klesl ze 47 245 na 45 978 USDT, tedy o 2,7 % ([hodinové svíčky BTC/USDT, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). Maximum okna, 47 478, padlo na sobotu mezi 09:00 a 10:00, minimum, 45 391, na pondělí mezi 05:00 a 06:00: rozpětí 4,4 %. V neděli cena nejdřív dosáhla 47 442 a v další hodině spadla na 45 900, to je asi 3,2 % zhruba za dvě hodiny. V 09:01 pražského času ukazuje [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) 45 890 dolarů, tedy 1 053 508 Kč za bitcoin, za den o 1,3 % méně. Příčinu pohybu neuvádíme: neříká ji ani burza, ani zdroje dat. Pro držitele z toho plyne jedno: počítejte cenu v korunách, protože v korunách platíte daň i výdaje.
+
+Úterý 5. ledna 2027, Praha, Žižkov. Tomáš dopíjí kávu a otevírá tabulku, kterou si vedl celý loňský rok: faktury za programování dávaly dohromady 1,2 milionu korun. Kolega mu minulý týden řekl, že „přece platí paušál a má klid“. Jenže Tomáš v hlavě nosí tři čísla, která si neumí srovnat: 9 661, 16 745 a 27 139. A termín, o kterém si myslí, že je 10. ledna. Je ale neděle. Pokud by se spletl o jediný den, zaplatí celý rok jinak, než chtěl.
+
+Tahle příručka je pro všechny, kdo jsou v Tomášově kůži: živnostníky, lidi na volné noze, studenty s přivýdělkem, zaměstnance, kteří přemýšlejí o živnosti, a cizince, kteří jsou v Česku nově.
+
+**Co se dozvíte:**
+
+- co se za víkend dělo s cenou bitcoinu a co udělat před uzavřením výběrů na CoinEx 22. prosince (Část 1),
+- kolik přesně stojí tři pásma paušální daně v roce 2027 a co se v té měsíční platbě skrývá,
+- proč je správný termín **pondělí 11. ledna 2027**, a ne 10.,
+- kdo do režimu nesmí, i když by chtěl,
+- kolik byste zaplatili bez paušálu (minimální zálohy 2027) a v jakém bodě se paušál začne vyplácet,
+- tři příklady s čísly: programátor, zaměstnaná žena s vedlejší živností a student,
+- co se stane, když limit příjmů překročíte, jaká jsou pravidla pro cizince a jak vypadá krypto v paušálu.
+
+*Jde o obecné informace, ne o daňové poradenství. Příklady jsou zjednodušené modely; u složitějších případů se poraďte s účetním nebo daňovým poradcem.*
+
+## 🧾 Co je paušální daň, popsáno bez zákonných formulí
+
+Normálně živnostník platí tři věci zvlášť: daň z příjmů, zálohy na sociální pojištění (ČSSZ) a zálohy na zdravotní pojištění (zdravotní pojišťovna). Po skončení roku podává přiznání a přehledy a dopočítává rozdíly. Paušální daň (zákon jí říká paušální režim, § 2a a § 7a zákona o daních z příjmů) tohle spojí do **jedné měsíční platby finančnímu úřadu**. Úřad si ji sám rozdělí mezi daň, důchodové a zdravotní pojištění. Žádné roční dopočty, žádné přehledy pro ČSSZ a pojišťovnu, dokud splňujete podmínky.
+
+Kde je háček? Platíte stejně, ať vám loni přišlo 300 tisíc, nebo 900 tisíc. Dobrý rok vám nic nepřidá a špatný nic neubere. Je to jako paušál za telefon: výhodný pro toho, kdo hodně volá, drahý pro toho, kdo volá málo.
+
+Podle § 7a se daň rovná paušální dani, tedy součinu počtu měsíců v režimu a měsíční zálohy zvoleného pásma. Skutečné výdaje do toho nevstupují vůbec.
+
+## 💶 Tři pásma pro rok 2027: přesná čísla
+
+Finanční správa zveřejnila částky 3. prosince 2026. Pásmo se vybírá podle příjmů ze samostatné činnosti **za předchozí rok** (pro rok 2027 tedy za rok 2026).
+
+| Pásmo | Měsíčně celkem | Daň z příjmů | Důchodové pojištění | Zdravotní pojištění | Za rok |
+|---|---|---|---|---|---|
+| I. | **9 661 Kč** | 100 Kč | 6 073 Kč | 3 488 Kč | 115 932 Kč |
+| I. s „EET OFF“ | **11 061 Kč** | 1 500 Kč | 6 073 Kč | 3 488 Kč | 132 732 Kč |
+| II. | **16 745 Kč** | 4 963 Kč | 8 191 Kč | 3 591 Kč | 200 940 Kč |
+| III. | **27 139 Kč** | 9 320 Kč | 12 527 Kč | 5 292 Kč | 325 668 Kč |
+
+Druhé a třetí pásmo se proti letošku nemění. První pásmo stoupá z 9 162 Kč (tolik se platí v roce 2026 po červencovém zpětném snížení, předtím to bylo 9 984 Kč) na 9 661 Kč. Rozdíl 499 Kč měsíčně jde skoro celý do důchodového pojištění a do zdravotního minima.
+
+### Do kterého pásma patříte
+
+Rozhoduje to, kolik jste v roce 2026 vydělali ze samostatné činnosti (příjmy, ne zisk). Podle Finanční správy a § 2a odst. 5 platí:
+
+- **I. pásmo:** příjmy do 1 000 000 Kč bez ohledu na obor. Až do 1 500 000 Kč, pokud alespoň 75 % příjmů tvoří činnosti s paušálními výdaji 80 % nebo 60 %. Až do 2 000 000 Kč, pokud alespoň 75 % příjmů tvoří činnosti s výdaji 80 %.
+- **II. pásmo:** do 1 500 000 Kč bez ohledu na obor, nebo do 2 000 000 Kč při alespoň 75 % příjmů z činností s výdaji 80 % nebo 60 %.
+- **III. pásmo:** do 2 000 000 Kč bez ohledu na obor.
+
+Procenta výdajů najdete v § 7 odst. 7: 80 % mají zemědělské, lesnické, vodohospodářské a řemeslné živnosti, 60 % ostatní živnosti, 40 % ostatní samostatná činnost (třeba svobodná povolání a autorská práva) a 30 % pronájem majetku z podnikání. Limity jsou jen horní. Kdo splní nižší pásmo, může si vybrat i vyšší, ale to by byla zbytečná štědrost k státu.
+
+Jedna důležitá věc: **pásmo se během roku nemění.** Vybíráte si ho jednou za rok.
+
+## 📅 Termín: proč 11. ledna, a ne 10.
+
+Často uslyšíte „do 10. ledna“. Termín pro oznámení opravdu vychází z desátého dne zdaňovacího období. Jenže 10. ledna 2027 je **neděle**. Podle daňového řádu připadne-li poslední den lhůty na víkend nebo svátek, posouvá se na nejbližší pracovní den. Finanční správa to v tiskové zprávě z 3. prosince 2026 potvrzuje: **pondělí 11. ledna 2027**.
+
+Platí to pro čtyři věci:
+
+1. vstup do režimu,
+2. dobrovolné vystoupení,
+3. změnu pásma,
+4. oznámení o jiné výši paušální daně (viz níže, kapitola o překročení limitu).
+
+A pro přihlášení k variantě EET OFF.
+
+**Pozor: lhůta se nedá obnovit.** Finanční správa u oznámení o změně pásma výslovně uvádí, že opožděné oznámení je neúčinné. Kdo 12. ledna zjistí, že měl být v jiném pásmu, platí letos to staré. Žádné „omlouváme se, byl jsem na horách“.
+
+**Kdo už v režimu je a nic nemění,** nepodává nic. Pásmo zůstává, první platba za leden 2027 musí být na účtu finančního úřadu do **20. ledna 2027**. A každá další do 20. dne měsíce.
+
+**Kdo začíná podnikat v průběhu roku,** podává oznámení nejpozději v den zahájení činnosti a režim mu začíná prvním dnem měsíce, ve kterém činnost zahájil (§ 2a odst. 2).
+
+## 🚫 Kdo do paušálu nesmí, i když chce
+
+Tady se rozhoduje nejvíc lidí. Podmínky § 2a v kostce:
+
+- **Nesmíte být zaměstnanec.** K prvnímu dni roku nesmíte vykonávat činnost, ze které plynou příjmy ze závislé činnosti. Zaměstnanecká smlouva s běžnou zálohovou daní vás z režimu vyřadí. Výjimka platí jen pro příjmy zdaňované srážkovou daní (typicky malá dohoda o provedení práce). Pravidla pro dohody se od roku 2027 mění, takže si konkrétní smlouvu ověřte.
+- **Nesmíte být plátcem DPH** ani mít povinnost se k ní registrovat. Výjimka platí pro identifikované osoby.
+- **Nesmíte být společníkem veřejné obchodní společnosti** ani komplementářem komanditní společnosti.
+- **Nesmí být zahájeno vaše insolvenční řízení.**
+- **Musíte být OSVČ podle předpisů o důchodovém i zdravotním pojištění** (a nesmíte být zdravotně vyňatý kvůli dlouhodobému pobytu v cizině).
+- **Příjmy za předchozí rok nesmí přesáhnout limit zvoleného pásma.**
+- **Další příjmy do 50 000 Kč.** Kromě podnikání smíte mít z kapitálového majetku (úroky, dividendy), pronájmu a „ostatních“ příjmů dohromady jen 50 000 Kč ročně. Příjmy osvobozené od daně a příjmy nepodléhající dani se nepočítají.
+- **Musíte mít oznámené zahájení činnosti** u ČSSZ a zdravotní pojišťovny nejpozději v poslední den lhůty pro vstup (nebo je podat společně s přihláškou).
+
+**Pozor: zaměstnanec, který si vedle práce otevře živnost, do paušálu nepatří.** Rozhoduje stav k 1. lednu. Kdo má smlouvu platnou k tomuto dni, jde do běžného režimu, i kdyby ji o týden později ukončil.
+
+**Pozor: poplatník, který se v průběhu roku stane plátcem DPH, z režimu vypadne** uplynutím toho roku. Když se blížíte obratu, který zakládá povinnou registraci, počítejte s tím včas.
+
+Jedna věc pro ty, co přemýšlejí o společnosti: paušál je pro fyzickou osobu. S.r.o. ho nemá.
+
+## 🔍 Co v té platbě vlastně je
+
+Z 9 661 Kč v prvním pásmu jde:
+
+- **100 Kč** na daň z příjmů,
+- **6 073 Kč** na důchodové pojištění,
+- **3 488 Kč** na zdravotní pojištění.
+
+**Důchodové pojištění je tady nad minimem.** Podle ČSSZ se záloha v prvním pásmu počítá z minimálního vyměřovacího základu navýšeného o 15 %, takže vychází 6 073 Kč, a ne 5 281 Kč jako běžné minimum. Dostáváte tedy o něco vyšší budoucí důchod, ale nejde o dar zdarma, platíte víc.
+
+**Nemocenské pojištění v platbě není.** ČSSZ uvádí, že je dobrovolné a hradí se zvlášť. Bez něj nemáte nárok na nemocenskou, ani na peněžitou pomoc v mateřství. Minimální měsíční platba za rok 2027 je podle ČSSZ 270 Kč. Částky NP pro paušální pásma na rok 2027 jsem na úředních stránkách ke dni kontroly nenašel, v roce 2026 byly pro první pásmo 533 Kč. Pokud na nemocenské spoléháte, ověřte si je přímo u ČSSZ.
+
+**Platit se musí i při nemoci.** Paušální zálohy se platí i v měsících, kdy máte nemocenskou.
+
+Platí se jednou měsíčně, vždy do 20. dne. Podle ČSSZ neuhrazené zálohy správce daně později předepíše a vyměří, takže zapomenutá platba nezmizí.
+
+## 🧮 Kolik byste zaplatili bez paušálu: minimální zálohy 2027
+
+Aby porovnání bylo férové, potřebujete čísla běžného režimu. Podle ČSSZ a VZP platí od ledna 2027:
+
+| Položka | 2027 | Zdroj |
+|---|---|---|
+| Průměrná mzda pro výpočty | 51 663 Kč | ČSSZ |
+| Min. záloha na sociální pojištění, hlavní činnost | **5 281 Kč** (základ 18 083 Kč) | ČSSZ |
+| Totéž pro začínající OSVČ (20 let bez podnikání) | 3 772 Kč | ČSSZ |
+| Min. záloha, vedlejší činnost | 1 660 Kč (základ 5 683 Kč) | ČSSZ |
+| Rozhodná částka pro vedlejší činnost | 123 991 Kč zisku za rok | ČSSZ |
+| Min. záloha na zdravotní pojištění | **3 488 Kč** | VZP |
+| Součet minim, hlavní činnost | **8 769 Kč** měsíčně | vlastní součet |
+
+Zdravotní záloha je splatná do 8. dne následujícího měsíce (za leden 2027 do 8. února). Splatnost sociálních záloh si ověřte v pokynech ČSSZ.
+
+Vedle pojistného platíte **daň z příjmů 15 %** ze zisku (rozdíl příjmů a výdajů, nebo příjmů po odečtení paušálních výdajů 60 % či 40 %), od které odečítáte slevu na poplatníka 30 840 Kč ročně (platná částka podle zákona v době psaní). Pojistné se počítá takto: sociální 29,2 % z 55 % zisku (§ 5b zákona č. 589/1992 Sb.), zdravotní 13,5 % z 50 % zisku. Obojí je nejméně minimum. A u zisku, který je na minimu, platíte minimum, i kdyby byl nižší.
+
+Z toho vyplývá základní vzorec: **bez paušálu platíte minimálně 8 769 Kč měsíčně (105 228 Kč ročně) plus daň.** Paušál v prvním pásmu stojí 115 932 Kč. Rozdíl, tedy to, co platíte navíc, je při nízkém zisku zhruba 10 700 Kč ročně minus daň, kterou byste jinak zaplatili. Při vyšším zisku se obrátí. Další odstavce to ukážou na číslech.
+
+**Pozor: nový zdravotní minimální základ platí už od lednové zálohy.** Kdo platil 3 306 Kč, musí od ledna 2027 platit 3 488 Kč, jinak mu vznikne nedoplatek. Trvalý příkaz si nikdo sám neupraví.
+
+## 📖 Tři příběhy s čísly
+
+Pro volbu pásma vycházíme z příjmů roku 2026. Odvody počítáme pro rok 2027 za předpokladu stejných příjmů a výdajů. Jana a Daniel vykonávají vedlejší činnost všech 12 měsíců bez snížení rozhodné částky.
+
+Všechny částky jsou roční a vycházejí z čísel výše. Daň počítám s 15 % a slevou na poplatníka 30 840 Kč. Je to model, ne vaše přiznání.
+
+### Příběh 1: Tomáš, programátor na volné noze
+
+Tomáš fakturuje firmám 100 000 Kč měsíčně, za rok 2026 tedy 1,2 milionu. Podniká na živnostenský list, takže má paušální výdaje 60 %. Skutečné výdaje má malé: notebook, internet, kancelář v coworkingu.
+
+**Může do I. pásma?** Ano. Příjmy přesahují 1 milion, ale nepřesahují 1,5 milionu a jde o činnost s výdaji 60 %. Podmínka alespoň 75 % příjmů z takové činnosti je splněná, protože všechno je z živnosti.
+
+**Paušál, I. pásmo:** 9 661 × 12 = **115 932 Kč** za rok.
+
+**Běžný režim:**
+
+- zisk po paušálních výdajích: 1 200 000 × 0,4 = 480 000 Kč,
+- daň: 480 000 × 0,15 = 72 000, minus sleva 30 840 = **41 160 Kč**,
+- zdravotní: 13,5 % z 240 000 = 32 400, ale minimum je 41 856 Kč (3 488 × 12), tedy platí se **41 856 Kč**,
+- sociální: 29,2 % z 264 000 = **77 088 Kč** (minimum 63 372 Kč je pod tím),
+- celkem **160 104 Kč**.
+
+Paušál tedy ušetří **44 172 Kč** ročně, zhruba 3 700 Kč měsíčně. Kde je zlom? Při těchto rozměrech se paušál I. pásma a běžný režim rovnají při ročním zisku kolem **277 000 Kč**. Kdo má v oboru vysoké skutečné výdaje (zboží, subdodavatelé) a zisk se mu pohybuje pod touto hranicí, vyjde líp bez paušálu.
+
+Má to dvě pasti. Tomáš do EET OFF **nesmí**, protože loni měl příjmy přes 1 milion, a musí se tedy sám ujistit, zda se na něj evidence tržeb týká (viz níže). A kdyby se mu v roce 2027 přehoupl přes 1,5 milionu, režim by mu skončil, pokud nepodá oznámení o vyšším pásmu.
+
+### Příběh 2: Jana, zaměstnaná, a webdesign po večerech
+
+Jana pracuje na plný úvazek v agentuře, hrubá mzda 45 000 Kč. Večer dělá weby, loni vydělala 250 000 Kč. A teď přemýšlí: „Paušál? Nebo co?“
+
+**Může do paušálu? Ne.** K 1. lednu je zaměstnanec s běžnou zálohovou daní, § 2a odst. 1 písm. c) ji vyřazuje. Otázka „vyplatí se?“ tady ani nevzniká. Zbývá spočítat běžný režim.
+
+**Běžný režim, vedlejší činnost:**
+
+- zisk po paušálních výdajích 60 %: 250 000 × 0,4 = 100 000 Kč,
+- daň: 15 % ze 100 000 = **15 000 Kč** (slevu na poplatníka už využije u zaměstnavatele),
+- zdravotní: 13,5 % z 50 000 = **6 750 Kč**; VZP uvádí, že zaměstnaná OSVČ, pro kterou činnost není hlavním zdrojem příjmů, nemusí platit minimální zálohy,
+- sociální: zisk 100 000 Kč je pod rozhodnou částkou **123 991 Kč**, takže se důchodové pojištění neplatí,
+- celkem zhruba **21 750 Kč** za rok.
+
+**Pozor na schod.** Kdyby Janin zisk vyskočil na 130 000 Kč, vzniká povinná účast na důchodovém pojištění. Při 130 000 Kč by platila 29,2 % z 55 % zisku, tedy asi 20 900 Kč, a minimální roční základ vedlejší činnosti je 68 196 Kč. Pár korun zisku navíc přes hranici může stát přes dvacet tisíc. Proto se vyplatí hlídat zisk těsně pod rozhodnou částkou a plánovat výdaje, nejlépe s účetním, ne na poslední chvíli v prosinci.
+
+Jana by mohla paušál zvažovat později: až skončí zaměstnání a bude jen na živnosti. Pak to počítá jako Tomáš.
+
+### Příběh 3: Daniel, student a překladatel
+
+Daniel je 23, studuje v Praze denně a překládá texty. Za rok 2026 vydělal 300 000 Kč. Chtěl by mít „klid“ jako ostatní a ptá se na paušál.
+
+**Může do paušálu?** Formálně může. Pokud nemá žádné zaměstnání, patří do něj. Ale:
+
+**Paušál, I. pásmo:** 115 932 Kč za rok. To je 39 % jeho příjmů.
+
+**Běžný režim:**
+
+- zisk při výdajích 60 %: 120 000 Kč,
+- daň: 15 % = 18 000 Kč, sleva na poplatníka 30 840 Kč ji sníží na **0 Kč**,
+- zdravotní: student je zpravidla státní pojištěnec a VZP uvádí, že od roku 2026 nemusí platit minimální zálohy, pokud za něj pojistné platí stát celý měsíc; zaplatí jen to, co vyjde z přehledu: 13,5 % z 60 000 = **8 100 Kč**,
+- sociální: zisk 120 000 Kč je pod rozhodnou částkou 123 991 Kč a studentská činnost se obvykle bere jako vedlejší, takže **0 Kč**,
+- celkem zhruba **8 100 Kč** za rok.
+
+Proč záleží na roce a počtu měsíců? Zisk 120 000 Kč překročil hranici pro vedlejší činnost za celý rok 2026 (117 521 Kč). V roce 2027 je pod celoroční hranicí 123 991 Kč. Při jednom celém měsíci bez vedlejší činnosti se však hranice sníží na 113 658 Kč a stejný zisk už povinnou účast na důchodovém pojištění zakládá. [ČSSZ](https://www.cssz.gov.cz/web/cz/duchodove-pojisteni-osvc-povinna-ucast)
+
+Paušál by Danielovi stál čtrnáctkrát víc. Poučení: **čím nižší zisk, tím horší pro vás paušál.** Daniel nemá co hledat v žádném pásmu. Až skončí škola a přestane za něj platit stát, bude mít zdravotní minimum 3 488 Kč, ale i pak zůstane u běžného režimu, dokud zisk nepřekročí zmíněných zhruba 277 000 Kč.
+
+Pro studenty-cizince pozor: status státního pojištěnce závisí na tom, jak jste pojištěni v Česku. Jisté to nemusí být (více v kapitole pro cizince).
+
+### Pravidlo, které z příběhů vyplývá
+
+Bez rizika se dá říct:
+
+- **Zisk (ne příjmy) nad zhruba 277 000 Kč za rok a žádné zaměstnání:** paušál I. pásma se obvykle vyplatí. V tomto bodě jsou ale výpočty orientační.
+- **Zisk pod tímto bodem nebo zaměstnání:** běžný režim.
+- **II. a III. pásmo:** u většiny lidí se vyplatí až při opravdu vysokém zisku, protože platíte 200 940 a 325 668 Kč ročně bez ohledu na výdaje. Pokud ale máte příjmy nad 1,5 milionu bez výjimky 60/80 %, jiná možnost než II. pásmo vlastně není.
+
+## 📲 EET OFF: příplatek 1 400 Kč měsíčně
+
+Od 1. ledna 2027 se vrací evidence tržeb (EET 2.0). Podle eet.gov.cz začíná běžný provoz 1. ledna 2027. Živnostníci v prvním pásmu mají možnost „EET OFF“: nemusí tržby evidovat, ale platí **1 400 Kč měsíčně navíc** (celkem 11 061 Kč, tedy 16 800 Kč ročně). Podmínka: příjmy ze samostatné činnosti za předchozí rok nejvýše 1 milion Kč. Přihlášení není automatické, formulář je na stránkách Finanční správy a termín je stejný, **11. ledna 2027**.
+
+**Pozor:** než zaplatíte 16 800 Kč ročně, zjistěte, zda se vás evidence tržeb vůbec týká. Kdo fakturuje firmám a platby chodí bankovním převodem, má jinou situaci než kavárna s pokladnou. Tahle příručka nerozhoduje o rozsahu EET 2.0, rozhoduje o něm zákon a stránka eet.gov.cz.
+
+## 📈 Co se stane, když překročíte pásmo
+
+Příjmy za 2027 přesáhly limit vašeho pásma? Nic dramatického, ale dějí se tři věci.
+
+1. **Režim končí uplynutím roku**, ve kterém jste limit překročili. Do konce roku platíte dál a dál jste v režimu. Pak jdete do běžného režimu.
+2. **Ledaže** podáte *Oznámení o jiné výši paušální daně* pro vyšší pásmo, nejpozději do 10. dne dalšího zdaňovacího období (pro rok 2027 tedy do 10. ledna 2028). Pak daň za minulý rok odpovídá vyššímu pásmu a rozdíl doplatíte v termínu pro daňové přiznání. Finanční správa uvádí příklad lékaře z II. pásma s příjmy 1,9 milionu, který si podáním oznámení zachová režim a zaplatí rozdíl do III. pásma.
+3. Nad 2 000 000 Kč vyšší pásmo neexistuje, takže režim končí.
+
+Další důvody konce: stanete se plátcem DPH nebo vám vznikne povinnost se registrovat, vstoupíte do veřejné obchodní společnosti jako společník, začne vaše insolvence, přestanete být OSVČ nebo se stanete daňovým nerezidentem a přestanete na území ČR vykonávat činnost.
+
+Když zjistíte, že už podmínky nesplňujete, oznamte to **do 15 dnů** s uvedením důvodu. ČSSZ k tomu doplňuje: OSVČ zůstává v režimu do konce roku, ale musí podat přehled a daňové přiznání, a dokud přehled nepodá, nedostane potvrzení o účasti na důchodovém pojištění.
+
+**Pozor: oznámení o jiné výši paušální daně má stejnou past jako přihláška.** Podle Finanční správy je opožděné oznámení neúčinné. Kdo překročil limit a nestihl 10. ledna, režim ztrácí.
+
+## 🌍 Pro cizince: co platí navíc
+
+Paušální režim nezná občanství, zná podmínky. Co to znamená v praxi:
+
+**1. Musíte mít právo podnikat.** Občan EU si živnost vyřídí na živnostenském úřadě. Občan třetí země potřebuje povolení k pobytu, které podnikání umožňuje, a živnostenské oprávnění vzniká až po doložení víza nebo povolení k dlouhodobému pobytu. Zaměstnanecká karta je vázaná na konkrétní práci a živnost k ní není automatická. Než si vyřídíte živnost vedle zaměstnání na kartu, ověřte si to u ministerstva vnitra nebo u právníka. Platí [zákon č. 326/1999 Sb., o pobytu cizinců](https://www.zakonyprolidi.cz/cs/1999-326).
+
+**2. Musíte podléhat českému veřejnému zdravotnímu pojištění.** Tu podmínku § 2a odst. 1 písm. a) bod 2 mají mnozí přehlédnout. Cizinec z třetí země s dlouhodobým pobytem za účelem podnikání, který není ve veřejném pojištění a platí komerční pojištění, ji obvykle nesplní. Podrobnosti o veřejném a komerčním pojištění najdete v článku [Česko 2027: minimální mzda a zdravotní pojištění pro cizince](https://cryptoczechia.com/cs/clanky/cesko-2027-minimalni-mzda-zdravotni-pojisteni-cizinci/). Pokud si nejste jistí, zeptejte se pojišťovny, než podáte oznámení.
+
+**3. Daňový rezident, nebo ne.** Zákon rezidenci mezi podmínkami vstupu neuvádí, ale režim končí kalendářním měsícem, ve kterém se stanete daňovým nerezidentem a přestanete v ČR vykonávat činnost. Rezidentem jste, když tu máte bydliště nebo pobyt alespoň 183 dnů v roce. Podrobnosti v článku o [daňovém přiznání za rok 2026](https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/).
+
+**4. Zahraniční příjmy.** Pokud jste daňovým rezidentem a vylučujete dvojí zdanění zahraničních příjmů v přiznání, daň se nerovná paušální dani (§ 7a odst. 5). Zahraniční příjem tedy může režim rozbít. Se smlouvou o zamezení dvojího zdanění se obraťte na poradce dřív, než režim zvolíte.
+
+**5. Jazyk formulářů.** Formuláře a komunikace s úřadem jsou česky. Datová schránka, bankovní identita nebo plná moc pro účetního vám zjednoduší život. Související: [český bankovní účet pro cizince](https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/) potřebujete tak jako tak pro měsíční platby.
+
+## ₿ Krypto a vedlejší příjmy v paušálu
+
+Paušál počítá s jedním striktním limitem: kromě podnikání můžete mít z kapitálového majetku, pronájmu a „ostatních“ příjmů **nejvýše 50 000 Kč za rok**. Osvobozené příjmy se nepočítají.
+
+Co to znamená u kryptoměn:
+
+- **Osvobozené příjmy ze soukromého prodeje** se do limitu 50 000 Kč nezapočítávají. Pozor na rozdíl mezi dvěma testy. [Podle Finanční správy](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni) se osvobození při ročním úhrnu příjmů do 100 000 Kč nevztahuje na elektronické peněžní tokeny (EMT). Časový test se posuzuje zvlášť. Mezi nabytím a úplatným převodem musí uplynout více než tři roky a je třeba splnit i další zákonné podmínky.
+- **Neosvobozený prodej** (třeba když za rok překročíte 100 000 Kč příjmů a držení je kratší než 3 roky) se počítá **v hrubé výši, ne ve zisku**. Prodáte-li krypto za 180 000 Kč a vydělali jste na tom jen 5 000 Kč, do limitu 50 000 Kč se započte celých 180 000 Kč.
+- **Kryptoměny v obchodním majetku** nemají soukromé osvobození.
+
+Přesahuje-li vedlejší příjem 50 000 Kč, daň se nerovná paušální dani a přijdete o výhodu paušálu za celý rok. Jak to funguje, jak počítat a kdy se příjem zdaňuje, najdete v článcích [Daně z kryptoměn pro OSVČ a s.r.o. 2026 až 2027](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-osvc-sro-cesko-2026-2027-ucetnictvi/), [Daně z kryptoměn: celkový přehled](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/) a [Krypto daňový checklist do konce roku 2026](https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/).
+
+**Pozor:** limit 50 000 Kč se hlídá za každý rok, ve kterém jste v režimu. Kdo má v plánu v roce 2027 prodávat krypto, ať si průběžně sčítá hrubé neosvobozené prodeje, a ne až v prosinci.
+
+## ✅ Do 11. ledna udělejte tohle
+
+1. **Zjistěte příjmy za 2026** ze samostatné činnosti (ne zisk, příjmy) a podle nich určete nejnižší možné pásmo.
+2. **Zkontrolujte, zda k 1. lednu nejste zaměstnaný** a zda nejste plátcem DPH.
+3. **Spočítejte běžný režim** podle kapitoly „Tři příběhy“ s vaším ziskem. Bod zlomu je kolem 277 000 Kč ročního zisku.
+4. **Rozhodněte** o vstupu, změně pásma, vystoupení, EET OFF.
+5. **Podejte oznámení nejpozději v pondělí 11. ledna 2027**: elektronicky (datová schránka, portál MOJE daně), poštou, nebo osobně na finančním úřadě. Nejjistější je elektronické podání nebo osobní předání s potvrzením.
+6. **Zkontrolujte oznámení o zahájení činnosti** u ČSSZ a zdravotní pojišťovny.
+7. **Nastavte trvalý příkaz na 20. den v měsíci** a první platbu pošlete tak, aby byla na účtu úřadu do 20. ledna 2027.
+8. **Uložte potvrzení o podání** a vyžádejte si údaje k platbě.
+9. **Bez paušálu:** upravte trvalý příkaz na zdravotní pojišťovnu na 3 488 Kč a sociální zálohy podle výpočtu ČSSZ.
+
+## 🏛 Část 3. Stát a krypto: co má, co prodával a co reguluje
+
+*Kostiantyn Bunkovskyj, šéfredaktor*
+
+Česká národní banka drží bitcoin. Ministerstvo spravedlnosti jich na jaře 2025 prodalo za 956,8 milionu korun. A Sněmovna v pátek 18. prosince schválila zákon, podle kterého bude finanční správa jednou ročně dostávat data o vašich obchodech na burze. Jeden stát, tři role: investor, prodejce a hlídač.
+
+### Centrální banka: test za milion dolarů
+
+ČNB poprvé ve své historii koupila digitální aktiva. Oznámila to 13. listopadu 2025, nákup schválila bankovní rada 30. října 2025. Podle tiskové zprávy jde o investici **1 milion USD** mimo devizové rezervy. Vedle bitcoinu je v portfoliu testovací investice do dolarového stablecoinu a tokenizovaný vklad na blockchainu. Celková částka se aktivně navyšovat nebude. ČNB sama uvádí, že je to asi **0,0006 %** jejích aktiv. Rozdělení mezi tři části tisková zpráva neuvádí, takže podíl bitcoinu nepočítáme.
+
+Proč? Podle ČNB kvůli praktické zkušenosti: správa klíčů, vícestupňové schvalování, krizové scénáře, ověření AML, účetnictví a audit. Nápad přišel od guvernéra Aleše Michla v lednu 2025 a celkové vyhodnocení slíbil za dva až tři roky. Michl na konferenci Bitcoin 2026 v Las Vegas 28. dubna 2026 řekl, že jde o „test, ne revoluci“. Podle rozhovoru pro Central Banking ČNB koupila 30. října 2025, když bitcoin stál 110 670 USD. V den rozhovoru se obchodoval kolem 76 950 USD, tedy asi o 30 % níž. Pokles podle guvernéra nic nemění: „Nespekulujeme na pohyby cen.“
+
+Devizové rezervy zůstávají mimo hru. ČNB výslovně píše, že v dohledné době bitcoin ani jiná digitální aktiva do rezerv zařazovat neplánuje. V roce 2026 pilot rozšířila o tokenizované cenné papíry: na infrastruktuře Centrálního depozitáře otestovala emisi tokenizovaných korunových poukázek ČNB a jejich převody, nákup proti platbě i repo operace. Zkusila také testovací investici do vládního eurového dluhopisu evidovaného v DLT. U vlastní úschovy klíčů (self-custody) ČNB přiznává, že jde o „velmi komplexní problematiku“.
+
+Digitální koruna z toho neplyne. Bankovní rada podle ČNB dosud **nepřijala žádné rozhodnutí** o emisi českých CBDC a bez změny zákona by to nešlo. Michl to v dubnu shrnul: „CBDC nepotřebujeme, protože jsme díky okamžitým platbám už vysoce digitalizovaní.“
+
+### Ministerstvo spravedlnosti: dar za miliardu
+
+7. března 2025 přišlo na peněženku ministerstva spravedlnosti v několika transakcích 468 BTC. Podle notářského zápisu, který popsal Deník N, byla v původní peněžence dárce 1 561,56 bitcoinu a státu připadlo třicet procent. Dárcem byl Tomáš Jiřikovský, odsouzený v roce 2017 za zpronevěru, obchod s drogami a nedovolené ozbrojování. Ministerstvo pak uspořádalo 78 elektronických aukcí na portálu nabidkamajetku.gov.cz a vybralo **956,8 milionu korun**. Úřad pro zastupování státu (ÚZSVM) s prodejem nemá nic společného: ministerstvu jen půjčil hardwarovou peněženku.
+
+Policie podle záznamu, který viděl Deník N, spojovala převod s peněženkou darknetového tržiště Nucleus Market. Ministr Pavel Blažek obhajoval dar slovy „někdo vám nabízí bitcoiny, tak si je vezmete“ a koncem května 2025 rezignoval.
+
+Stav k 20. prosinci 2026 je takový. Vrchní státní zastupitelství v Olomouci podalo 31. července 2026 obžalobu na čtyři lidi: Jiřikovského, Blažka, jeho bývalého náměstka Radomíra Daňhela a advokáta Kárima Titze. Podle obžaloby šlo o 468,468 BTC v hodnotě přes 960 milionů korun v době daru. Pro Jiřikovského žalobkyně navrhuje za darknetové tržiště souhrnný trest 20 let a dalších devět let za dar ministerstvu, pro Blažka a Daňhela 6,5 roku, pro Titze osm let. **Všichni obžalovaní vinu odmítají** a platí presumpce neviny. Krajský soud v Brně nařídil první hlavní líčení na 12. ledna 2027.
+
+Stát ale kryptoměny prodával i dřív a prodává dál. ÚZSVM podle Novinek uspořádal od roku 2021 do června 2025 celkem 47 úspěšných aukcí virtuálních měn asi za 173 milionů korun. Stránka úřadu s nabídkou bitcoinu v den přípravy tohoto článku uvádí, že v aukci nabízí pět jednotek bitcoinu. Aukce darovaných bitcoinů v roce 2025 přitom pořádalo samo ministerstvo, ne ÚZSVM.
+
+### Regulátor: ČNB jako dohled a daňový úřad na dálku
+
+Dohled nad kryptoburzami a dalšími poskytovateli služeb (CASP) vykonává od roku 2025 ČNB. Svěřil jí ho zákon č. 31/2025 Sb. o digitalizaci finančního trhu, který upravuje „působnost a dohled České národní banky“ v návaznosti na nařízení MiCA. Přechodné období skončilo **1. července 2026**. Podle ČNB mohly v něm pokračovat jen firmy, které měly k 29. 12. 2024 zapsanou živnost volnou č. 81 a do 31. 7. 2025 podaly žádost.
+
+Čísla z tiskové zprávy ČNB z 1. července: posoudila **251 žádostí**, z toho 204 v přechodném období, a povolení udělila **11 subjektům**. Podle ČNB měla nejvíc žádostí v celé EU a řada z nich byla „zcela nedostatečná“; mnoho podaly firmy bez historie, na virtuální adrese nebo s plánem působit v zahraničí. Bez povolení hrozí pokuta nad **100 milionů Kč**. ČNB také uvedla, že Binance, která žádala v Řecku a povolení do konce období nezískala, musí od 1. července přestat poskytovat tyto služby v celé EU včetně Česka.
+
+**Past:** slova „licencovaná burza“ vás nechrání před cenou. ČNB k tomu sama napsala, že ani povolení, ani dohled investora nezbavují rizik. Zkontrolujte poskytovatele v seznamech ČNB nebo v [registru ESMA](https://cryptoczechia.com/cs/licencovane-kryptosluzby/) dřív, než tam pošlete peníze. Firma s povolením z jiné země EU je v pořádku, firma bez povolení nikde ne.
+
+Druhá vrstva regulace přijde přes daně. Poslanecká sněmovna schválila **18. prosince 2026** ve třetím čtení novelu zákona o mezinárodní spolupráci při správě daní (sněmovní tisk 98, usnesení č. 418), která přenáší do českého práva směrnici DAC8. Poskytovatelé se sídlem v Česku budou muset jednou ročně, nejpozději do konce června, hlásit Specializovanému finančnímu úřadu souhrnné údaje o transakcích klientů za předchozí rok. Týká se to směny kryptoaktiv mezi sebou i za běžnou měnu a také placení zboží nebo služeb kryptem nad 50 000 USD, zhruba milion korun. Za porušení povinnosti hrozí poskytovateli pokuta až 1,5 milionu korun. Poslanci kolem Michala Zuny (TOP 09) prosazovali bezpečnější uložení dat, aby nevznikly seznamy největších držitelů krypta. Sněmovna jejich návrhy odmítla a ministryně Alena Schillerová řekla, že zabezpečení dat je prioritou finanční správy. Zákon zatím není hotový: text schválený Sněmovnou se podle sněmovních stránek připravuje k předání dál.
+
+Pro vás z toho plyne praktická věc: až zákon vstoupí v platnost, finanční správa bude mít údaje od poskytovatele vedle vašeho přiznání. Evidenci obchodů si veďte už teď.
+
+Stát tedy krypto současně zkouší, prodává a hlídá. Každou z těch rolí si můžete ověřit v jeho vlastních dokumentech, odkazy najdete níže.
+
+*Grafika: Elle Češková*
+
+## ❓ Nejčastější otázky
+
+### Jsou částky pro rok 2027 oficiální?
+
+Ano. Finanční správa je zveřejnila 3. prosince 2026 a platí od ledna 2027. Minimální zálohy 2027 zveřejnily ČSSZ a VZP.
+
+### Mám podat přiznání, když jsem v paušálu?
+
+Pokud se daň rovná paušální dani, obvykle ne. Jakmile ale zjistíte, že podmínky nesplňujete, přiznání a přehledy podat musíte (viz výše). Ověřte u finančního úřadu.
+
+### Smím odečíst slevy a výdaje?
+
+Ne. Paušální daň je pevná částka. Slevu na poplatníka už obsahuje.
+
+### Jak se přihlásím na MOJE daně?
+
+V sekci elektronických podání vyplníte formulář „Oznámení o vstupu do paušálního režimu“ a odešlete ho. Přihlásit se můžete bankovní identitou nebo datovou schránkou. Povinně elektronicky podávají OSVČ s datovou schránkou zřízenou ze zákona. Přesné názvy v nabídce portálu se mění, proto se řiďte stránkou Finanční správy.
+
+### Dostanu rozhodnutí?
+
+Ne. Vstup funguje na oznámení, nevydává se rozhodnutí. Pokud podmínky nesplňujete, finanční úřad vás informuje.
+
+## Zdroje
+
+- [Finanční správa: Paušální daň 2027, nové zálohy a možnost EET OFF (tisková zpráva z 3. 12. 2026)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+- [Finanční správa: Informace k paušální dani pro rok 2025, 2026 a 2027](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+- [ČSSZ: Přehled nejdůležitějších údajů pro sociální zabezpečení v roce 2027](https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
+- [VZP: Platby zdravotního pojištění v roce 2027](https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/platby-zdravotniho-pojisteni-v-roce-2027)
+- [VZP: Které OSVČ nemusí hradit zálohy](https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/ktere-osvc-nemusi-hradit-zalohy-v-roce-2026)
+- [Zákon č. 586/1992 Sb., o daních z příjmů, § 2a a § 7a](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení, § 5b](https://www.zakonyprolidi.cz/cs/1992-589)
+- [EET: informace o EET 2.0 a EET OFF](https://eet.gov.cz/)
+- [Daňový portál MOJE daně (elektronická podání)](https://adisspr.mfcr.cz/dpr/)
+- [ČNB: Tisková zpráva o vytvoření testovacího portfolia digitálních aktiv (13. 11. 2025)](https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/)
+- [ČNB Lab: Digital Assets Pilot (stav k 20. 12. 2026)](https://www.cnb.cz/cs/ekonomicky-vyzkum/cnb-lab/digital-assets-pilot/)
+- [ČNB: První testovací portfolio digitálních aktiv v ČNB (čnBlog)](https://www.cnb.cz/cs/o_cnb/cnblog/Prvni-testovaci-portfolio-digitalnich-aktiv-v-CNB/)
+- [ČNB: Aleš Michl, Engaging with bitcoin does not mean endorsing it (Central Banking, 29. 4. 2026)](https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Ales-Michl-Engaging-with-bitcoin-does-not-mean-endorsing-it/)
+- [ČNB: Digitální peníze centrálních bank (CBDC)](https://www.cnb.cz/cs/platebni-styk/digitalni-penize-centralnich-bank-cbdc/)
+- [ČNB: MiCA, ČNB udělila kryptolicenci 11 subjektům (1. 7. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026 (15. 6. 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Zákon č. 31/2025 Sb., o digitalizaci finančního trhu](https://www.zakonyprolidi.cz/cs/2025-31)
+- [Poslanecká sněmovna: sněmovní tisk 98, novela zákona o mezinárodní spolupráci při správě daní (stav k 20. 12. 2026)](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
+- [České noviny (ČTK): Sněmovna schválila novou povinnost poskytovatelů služeb spojených s kryptoaktivy (18. 12. 2026)](https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-novou-povinnost-poskytovatelu-sluzeb-spojenych-s-kryptoaktivy/2917424)
+- [Deník N: Blažkovo ministerstvo si vzalo miliardu v bitcoinech od obchodníka s drogami (květen 2025)](https://denikn.cz/1745597/blazkovo-ministerstvo-si-vzalo-miliardu-v-bitcoinech-od-obchodnika-s-drogami-resi-to-policie/)
+- [Česká justice: Ministerstvo spravedlnosti získalo bitcoiny za miliardu (28. 5. 2025)](https://www.ceska-justice.cz/2025/05/ministerstvo-spravedlnosti-ziskalo-bitcoiny-za-miliardu-od-obchodnika-s-drogami/)
+- [Česká justice: Obžaloba v bitcoinové kauze (3. 8. 2026)](https://www.ceska-justice.cz/2026/08/6-a-pul-roku-pro-exministra-blazka-bitcoiny-obzaloba/)
+- [Brněnská Drbna (ČTK): Krajský soud v Brně se začne bitcoinovou kauzou zabývat v lednu (11. 12. 2026)](https://brnenska.drbna.cz/krimi/908162-krajsky-soud-v-brne-se-zacne-bitcoinovou-kauzou-zabyvat-v-lednu.html)
+- [České noviny (ČTK): Majetkový úřad bitcoiny neprodával, aukce uspořádalo ministerstvo spravedlnosti (3. 6. 2025)](https://www.ceskenoviny.cz/zpravy/2681618)
+- [Novinky: Proč dražil bitcoiny Blažek? Státní úřad má s jejich aukcemi větší zkušenosti (6. 6. 2025)](https://www.novinky.cz/clanek/domaci-proc-drazil-bitcoiny-blazek-statni-urad-ma-s-jejich-aukcemi-vetsi-zkusenosti-40524343)
+- [ÚZSVM: Bitcoin v aukci](https://uzsvm.gov.cz/bitcoin)
+- [Binance API: hodinové svíčky BTC/USDT, 19. 12. 2026 09:00 až 21. 12. 2026 09:00 Praha](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)
+- [CoinGecko API: cena bitcoinu, 21. 12. 2026 09:01 Praha](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true)
+- [CoinEx: oficiální oznámení o ukončení provozu (14. 9. 2026)](https://www.coinex.com/en/announcements/detail/53539656293908)
+
+---
+
 ### KYC a AML v Česku: co smí kryptosměnárna chtít, od jaké částky a kdy už je to moc
 URL: https://cryptoczechia.com/cs/clanky/kyc-aml-kryptosmenarna-co-smi-chtit-2026/ | Published: 2026-12-20 | Updated: 2026-12-20
 
@@ -11076,6 +11828,383 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 - [ESMA: Регламент MiCA и временный реестр](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
 - [Ethereum.org: What is Ethereum?](https://ethereum.org/en/what-is-ethereum/)
 - [ČNB: Списки регулируемых и зарегистрированных субъектов (JERRS)](https://www.cnb.cz/cnb/jerrs)
+
+---
+
+### Паушальный налог 2027 и взносы OSVČ: сколько платить, как перейти до 11 января и когда это выгодно
+URL: https://cryptoczechia.com/ru/stati/pausalnyj-nalog-2027-vznosy-osvc-skolko-platit/ | Published: 2026-12-21 | Updated: 2026-12-21
+
+## ₿ Часть 1. Последний день вывода с CoinEx и выходные на рынке: от 47 478 до 45 391 доллара
+
+*Даниил Самсонов, редактор рубрики «Безопасность»*
+
+Понедельник, 21 декабря, 09:00 по Праге. До конца вывода средств с биржи CoinEx остаётся около суток: по [официальному объявлению](https://www.coinex.com/en/announcements/detail/53539656293908) от 14 сентября вывод закрывается 22 декабря 2026, и дальше платформа работать не будет. Деньги, которые вы не снимете, не исчезают, но условия меняются: они переходят на хранение с платой 5 % в месяц от исходного баланса, заявки на возврат принимаются до 22 августа 2028 и могут потребовать повторной проверки личности. Биржа также заявляет, что с 29 сентября все активы, кроме USDT, продаются, так что на старом аккаунте, скорее всего, лежит именно USDT.
+
+**Что делать читателю в Чехии сегодня.**
+
+1. Откройте аккаунт только через www.coinex.com, набрав адрес вручную, и посмотрите баланс.
+2. Выводите на свой кошелёк или на счёт, которым вы пользуетесь сами. Сначала отправьте небольшую пробную сумму, проверьте адрес и сеть, потом остальное.
+3. Сохраните историю операций и подтверждения вывода: они понадобятся для налогового учёта.
+4. Не отвечайте на письма и сообщения про «разблокировку», «компенсацию» или «обновлённые правила». CoinEx пишет, что это последнее объявление, что новых не будет и что он никогда не просит приватные ключи, пароли или коды и не просит переводить активы на какой-либо адрес.
+
+**Рынок за выходные.** Биткоин с 09:00 субботы 19 декабря до 09:00 понедельника 21 декабря снизился с 47 245 до 45 978 USDT, то есть на 2,7 % ([часовые свечи BTC/USDT, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). Максимум окна, 47 478, был в субботу между 09:00 и 10:00, минимум, 45 391, в понедельник между 05:00 и 06:00: размах 4,4 %. В воскресенье цена сначала дошла до 47 442, а следующим часом упала до 45 900, это около 3,2 % примерно за два часа. В 09:01 по Праге [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) показывает 45 890 долларов, или 1 053 508 крон за монету, минус 1,3 % за сутки. Причину движения мы не называем: ни биржа, ни источники данных её не сообщают. Для владельца вывод простой: считайте цену в кронах, потому что налог и расходы у вас в кронах.
+
+Вторник, 5 января 2027, Прага, Жижков. Томаш допивает кофе и открывает таблицу, которую вёл весь прошлый год: счета за программирование в сумме дали 1,2 миллиона крон. Коллега на прошлой неделе сказал, что «паушал и никаких забот». Но в голове у Томаша три числа, которые не складываются в картину: 9 661, 16 745 и 27 139. И срок, который, как он думает, 10 января. А это воскресенье. Ошибись он на один день, и весь год придётся платить не так, как он хотел.
+
+Этот гайд для всех, кто сейчас в положении Томаша: фрилансеров, ИП, студентов с подработкой, наёмных сотрудников, которые думают об živnost, и иностранцев, недавно приехавших в Чехию.
+
+**Что вы узнаете:**
+
+- что с ценой биткоина за выходные и что сделать до закрытия вывода на CoinEx 22 декабря (Часть 1);
+- сколько именно стоят три ступени паушального налога в 2027 году и что скрывается внутри ежемесячного платежа;
+- почему правильный срок это **понедельник 11 января 2027**, а не 10-е;
+- кому в режим нельзя, даже если очень хочется;
+- сколько вы заплатили бы без паушала (минимальные взносы 2027) и с какого уровня прибыли паушал начинает окупаться;
+- три примера с цифрами: программист, сотрудница с подработкой и студент;
+- что будет при превышении лимита доходов, какие правила для иностранцев и как с паушалом дружит крипта.
+
+*Это общая информация, а не налоговая консультация. Примеры упрощены; в сложных случаях обратитесь к бухгалтеру или налоговому консультанту.*
+
+## 🧾 Что такое paušální daň, без юридических формулировок
+
+Обычно предприниматель платит три вещи отдельно: налог на доходы, авансы на социальное страхование (ČSSZ) и авансы на медицинское страхование (страховая компания). После конца года он подаёт декларацию и отчёты и доплачивает разницу. Паушальный налог (по закону это paušální režim, § 2a и § 7a закона о подоходном налоге) собирает всё в **один ежемесячный платёж финансовому управлению**. Управление само распределяет его между налогом, пенсионным и медицинским страхованием. Никаких годовых доплат и отчётов для ČSSZ и страховой, пока вы соблюдаете условия.
+
+В чём подвох? Вы платите одинаково, пришло вам в прошлом году 300 тысяч или 900 тысяч. Удачный год ничего не добавит, неудачный ничего не снимет. Это как безлимитный тариф: выгоден тому, кто много говорит, и дорог тому, кто звонит редко.
+
+По § 7a налог равен паушальному налогу, то есть произведению числа месяцев в режиме и ежемесячного аванса выбранной ступени. Реальные расходы в расчёт вообще не входят.
+
+## 💶 Три ступени на 2027 год: точные числа
+
+Налоговая служба опубликовала суммы 3 декабря 2026. Ступень выбирается по доходам от самостоятельной деятельности **за предыдущий год** (для 2027 года это 2026).
+
+| Ступень | В месяц всего | Налог на доходы | Пенсионное страхование | Медицинское страхование | За год |
+|---|---|---|---|---|---|
+| I | **9 661 Kč** | 100 Kč | 6 073 Kč | 3 488 Kč | 115 932 Kč |
+| I с «EET OFF» | **11 061 Kč** | 1 500 Kč | 6 073 Kč | 3 488 Kč | 132 732 Kč |
+| II | **16 745 Kč** | 4 963 Kč | 8 191 Kč | 3 591 Kč | 200 940 Kč |
+| III | **27 139 Kč** | 9 320 Kč | 12 527 Kč | 5 292 Kč | 325 668 Kč |
+
+Вторая и третья ступени по сравнению с этим годом не меняются. Первая растёт с 9 162 Kč (столько платят в 2026 после июльского ретроактивного снижения, до этого было 9 984 Kč) до 9 661 Kč. Разница 499 Kč в месяц почти целиком уходит на пенсионное страхование и на минимум медицинского.
+
+### В какую ступень вы попадаете
+
+Решает размер доходов от самостоятельной деятельности в 2026 году (доходы, не прибыль). По данным налоговой службы и § 2a абз. 5:
+
+- **I ступень:** доходы до 1 000 000 Kč независимо от вида деятельности. До 1 500 000 Kč, если не менее 75 % доходов составляют виды деятельности с паушальными расходами 80 % или 60 %. До 2 000 000 Kč, если не менее 75 % доходов приходится на виды деятельности с расходами 80 %.
+- **II ступень:** до 1 500 000 Kč независимо от деятельности или до 2 000 000 Kč, если не менее 75 % доходов даёт деятельность с расходами 80 % или 60 %.
+- **III ступень:** до 2 000 000 Kč независимо от деятельности.
+
+Проценты расходов в § 7 абз. 7: 80 % у сельскохозяйственных, лесных, водохозяйственных и ремесленных промыслов, 60 % у прочих торговых лицензий (živnost), 40 % у прочей самостоятельной деятельности (например, свободные профессии и авторские права), 30 % у сдачи в аренду имущества из бизнеса. Лимиты только верхние. Кто проходит по нижней ступени, может выбрать и более высокую, но это просто лишняя щедрость к государству.
+
+Важное: **ступень в течение года не меняется.** Её выбирают один раз в год.
+
+## 📅 Срок: почему 11 января, а не 10
+
+Часто слышно «до 10 января». Срок действительно считается от десятого дня налогового периода. Но 10 января 2027 это **воскресенье**. По налоговому кодексу, если последний день срока выпадает на выходной или праздник, он переносится на ближайший рабочий день. Налоговая служба подтвердила это в пресс-релизе от 3 декабря 2026: **понедельник 11 января 2027**.
+
+Это относится к четырём вещам:
+
+1. вход в режим,
+2. добровольный выход,
+3. смена ступени,
+4. уведомление об ином размере паушального налога (см. ниже, глава о превышении лимита).
+
+А также к подключению варианта EET OFF.
+
+**Внимание: срок восстановить нельзя.** По словам налоговой службы, просроченное уведомление о смене ступени не имеет силы. Кто 12 января поймёт, что ему нужна другая ступень, весь год платит по старой. Никаких «извините, я был в горах».
+
+**Те, кто уже в режиме и ничего не меняет,** ничего не подают. Ступень остаётся, первый платёж за январь 2027 должен быть на счёте налогового управления до **20 января 2027**. Каждый следующий до 20-го числа.
+
+**Те, кто начинает бизнес в течение года,** подают уведомление не позднее дня начала деятельности, и режим для них действует с первого дня месяца начала деятельности (§ 2a абз. 2).
+
+## 🚫 Кому в паушал нельзя, даже если хочется
+
+Здесь отсеивается больше всего людей. Условия § 2a вкратце:
+
+- **Вы не должны быть наёмным работником.** На 1 января вы не должны вести деятельность, из которой идут доходы от зависимой деятельности. Трудовой договор с обычным авансовым налогом вас из режима исключает. Исключение касается только доходов, облагаемых налогом у источника (обычно небольшие dohoda o provedení práce). Правила для dohody с 2027 года меняются, поэтому проверьте конкретный договор.
+- **Вы не плательщик НДС** и не обязаны им стать. Исключение для идентифицированных лиц (identifikovaná osoba).
+- **Вы не участник veřejná obchodní společnost** и не комплементарий komanditní společnost.
+- **Против вас не начата процедура банкротства.**
+- **Вы OSVČ по правилам пенсионного и медицинского страхования** (и не освобождены от медицинского из-за длительного пребывания за границей).
+- **Доходы за прошлый год не превысили лимит выбранной ступени.**
+- **Прочие доходы до 50 000 Kč.** Кроме бизнеса вы можете иметь от капитала (проценты, дивиденды), аренды и «прочих» доходов вместе не более 50 000 Kč в год. Освобождённые от налога доходы и доходы, не являющиеся предметом налога, не считаются.
+- **Должно быть подано уведомление о начале деятельности** в ČSSZ и страховую не позднее последнего дня срока входа (или вместе с заявлением).
+
+**Внимание: наёмный работник, который открывает živnost параллельно с работой, в паушал не попадает.** Решает состояние на 1 января. У кого на эту дату действует трудовой договор, тот идёт в обычный режим, даже если уволится через неделю.
+
+**Внимание: если в течение года вы становитесь плательщиком НДС, из режима вы выпадаете** по окончании этого года. Если приближаетесь к обороту, при котором регистрация обязательна, учитывайте это заранее.
+
+И ещё: паушал только для физических лиц. У s.r.o. его нет.
+
+## 🔍 Что на самом деле внутри платежа
+
+Из 9 661 Kč в первой ступени:
+
+- **100 Kč** налог на доходы,
+- **6 073 Kč** пенсионное страхование,
+- **3 488 Kč** медицинское страхование.
+
+Что это значит на практике?
+
+**Пенсионное страхование выше минимума.** По данным ČSSZ, аванс первой ступени считается от минимальной базы, увеличенной на 15 %, поэтому получается 6 073 Kč, а не 5 281 Kč, как обычный минимум. Будущая пенсия чуть выше, но это не подарок: вы просто платите больше.
+
+**Больничного страхования в платеже нет.** ČSSZ указывает, что оно добровольное и оплачивается отдельно. Без него пособия по болезни и по беременности и родам вы не получите. Минимальный ежемесячный платёж на 2027 год по ČSSZ 270 Kč. Суммы для паушальных ступеней на 2027 год я на официальных страницах на момент проверки не нашёл; в 2026 году для первой ступени было 533 Kč. Если рассчитываете на больничный, уточните в ČSSZ.
+
+**Платить нужно и в болезнь.** Паушальные авансы платят и в месяцы, когда вы на больничном.
+
+Платёж вносится раз в месяц, всегда до 20-го числа. По данным ČSSZ, неуплаченные авансы налоговый орган позже начислит и взыщет, так что забытый платёж не исчезнет.
+
+## 🧮 Сколько вы заплатили бы без паушала: минимальные взносы 2027
+
+Чтобы сравнение было честным, нужны числа обычного режима. По ČSSZ и VZP с января 2027 действует:
+
+| Показатель | 2027 | Источник |
+|---|---|---|
+| Средняя зарплата для расчётов | 51 663 Kč | ČSSZ |
+| Мин. аванс на соцстрахование, основная деятельность | **5 281 Kč** (база 18 083 Kč) | ČSSZ |
+| То же для начинающего OSVČ (20 лет без бизнеса) | 3 772 Kč | ČSSZ |
+| Мин. аванс, побочная деятельность | 1 660 Kč (база 5 683 Kč) | ČSSZ |
+| Решающая сумма для побочной деятельности | 123 991 Kč прибыли за год | ČSSZ |
+| Мин. аванс на медицинское страхование | **3 488 Kč** | VZP |
+| Сумма минимумов, основная деятельность | **8 769 Kč** в месяц | собственный подсчёт |
+
+Медицинский аванс вносится до 8-го числа следующего месяца (за январь 2027 до 8 февраля). Сроки соцавансов проверьте в инструкциях ČSSZ.
+
+Помимо страховых взносов вы платите **налог на доходы 15 %** с прибыли (разница доходов и расходов или доходов за вычетом паушальных расходов 60 % либо 40 %), из которого вычитается скидка на налогоплательщика 30 840 Kč в год (сумма, действующая по закону на момент написания). Взносы считаются так: соцстрахование 29,2 % от 55 % прибыли (§ 5b закона № 589/1992 Sb.), медицинское 13,5 % от 50 % прибыли. В обоих случаях не меньше минимума.
+
+Отсюда базовая формула: **без паушала вы платите минимум 8 769 Kč в месяц (105 228 Kč в год) плюс налог.** Паушал первой ступени стоит 115 932 Kč. При небольшой прибыли разница составляет около 10 700 Kč в год минус тот налог, который вы заплатили бы иначе. При большой прибыли знак меняется. Дальше это видно на цифрах.
+
+**Внимание: новый минимум на медицинское страхование действует уже с январского аванса.** Кто платил 3 306 Kč, с января 2027 должен платить 3 488 Kč, иначе возникнет недоплата. Постоянное поручение само не изменится.
+
+## 📖 Три истории с цифрами
+
+Для выбора ступени берём доходы 2026 года. Взносы считаем на 2027 год при тех же доходах и расходах. В примерах Яна и Даниэль ведут побочную деятельность все 12 месяцев без уменьшения годового порога.
+
+Все суммы годовые и опираются на числа выше. Налог считаю по 15 % и скидке на налогоплательщика 30 840 Kč. Это модель, а не ваша декларация.
+
+### История 1: Томаш, программист на фрилансе
+
+Томаш выставляет фирмам по 100 000 Kč в месяц, за 2026 год это 1,2 миллиона. Работает по živnostenský list, поэтому у него паушальные расходы 60 %. Реальные расходы небольшие: ноутбук, интернет, место в коворкинге.
+
+**Можно ли в I ступень?** Да. Доходы превышают миллион, но не 1,5 миллиона, а деятельность относится к категории с расходами 60 %. Условие «не менее 75 % доходов из такой деятельности» выполнено, потому что всё идёт по торговой лицензии.
+
+**Паушал, I ступень:** 9 661 × 12 = **115 932 Kč** в год.
+
+**Обычный режим:**
+
+- прибыль после паушальных расходов: 1 200 000 × 0,4 = 480 000 Kč,
+- налог: 480 000 × 0,15 = 72 000, минус скидка 30 840 = **41 160 Kč**,
+- медицинское: 13,5 % от 240 000 = 32 400, но минимум 41 856 Kč (3 488 × 12), значит платится **41 856 Kč**,
+- социальное: 29,2 % от 264 000 = **77 088 Kč** (минимум 63 372 Kč ниже),
+- итого **160 104 Kč**.
+
+Паушал экономит Томашу **44 172 Kč** в год, примерно 3 700 Kč в месяц. Где точка разворота? При таких параметрах паушал I ступени и обычный режим равны при годовой прибыли около **277 000 Kč**. Кто в своей сфере имеет большие реальные расходы (товар, субподрядчики), а прибыль ниже этой отметки, выйдет лучше без паушала.
+
+Есть две ловушки. В EET OFF Томаш **не может**: в прошлом году у него доходы выше миллиона, поэтому ему нужно самому разобраться, касается ли его учёт выручки (см. ниже). А если в 2027 году он перескочит 1,5 миллиона, режим закончится, если он не подаст уведомление о более высокой ступени.
+
+### История 2: Яна, сотрудница, и веб-дизайн по вечерам
+
+Яна работает на полной ставке в агентстве, валовая зарплата 45 000 Kč. Вечерами делает сайты, в прошлом году заработала 250 000 Kč. И думает: «Паушал? Или что?»
+
+**Можно ли ей в паушал? Нет.** На 1 января она наёмный работник с обычным авансовым налогом, § 2a абз. 1 п. c) её исключает. Вопрос «выгодно ли» здесь даже не возникает. Остаётся посчитать обычный режим.
+
+**Обычный режим, побочная деятельность:**
+
+- прибыль после паушальных расходов 60 %: 250 000 × 0,4 = 100 000 Kč,
+- налог: 15 % от 100 000 = **15 000 Kč** (скидку на налогоплательщика она уже использует у работодателя),
+- медицинское: 13,5 % от 50 000 = **6 750 Kč**; VZP указывает, что работающий OSVČ, для которого деятельность не главный источник дохода, минимальные авансы не платит,
+- социальное: прибыль 100 000 Kč ниже решающей суммы **123 991 Kč**, поэтому пенсионное страхование не платится,
+- итого примерно **21 750 Kč** в год.
+
+**Внимание: ступенька.** Если прибыль Яны вырастет до 130 000 Kč, возникает обязательное участие в пенсионном страховании. При 130 000 Kč платилось бы 29,2 % от 55 % прибыли, около 20 900 Kč, а минимальная годовая база для побочной деятельности 68 196 Kč. Несколько крон прибыли сверх границы могут стоить больше двадцати тысяч. Поэтому прибыль возле решающей суммы стоит контролировать и планировать расходы с бухгалтером, а не в последний день декабря.
+
+Позже Яна может рассмотреть паушал: когда уйдёт с работы и останется только на živnost. Тогда она считает как Томаш.
+
+### История 3: Даниэль, студент и переводчик
+
+Даниэлю 23, он учится в Праге очно и переводит тексты. За 2026 год заработал 300 000 Kč. Хотел бы «спокойствия», как у остальных, и спрашивает про паушал.
+
+**Можно ли ему в паушал?** Формально да. Если нет трудового договора, он подходит. Но:
+
+**Паушал, I ступень:** 115 932 Kč в год. Это 39 % его доходов.
+
+**Обычный режим:**
+
+- прибыль при расходах 60 %: 120 000 Kč,
+- налог: 15 % = 18 000 Kč, скидка на налогоплательщика 30 840 Kč сводит его к **0 Kč**,
+- медицинское: студент, как правило, государственный застрахованный, и VZP указывает, что с 2026 года он не обязан платить минимальные авансы, если за него государство платит страховку весь месяц; заплатит только то, что выйдет по отчёту: 13,5 % от 60 000 = **8 100 Kč**,
+- социальное: прибыль 120 000 Kč ниже решающей суммы 123 991 Kč, а студенческая деятельность обычно считается побочной, то есть **0 Kč**,
+- итого около **8 100 Kč** в год.
+
+Важны год и число месяцев работы. Прибыль 120 000 Kč превышает порог для побочной деятельности за полный 2026 год (117 521 Kč). За полный 2027 год она ниже порога 123 991 Kč. Но если один календарный месяц в 2027 году совсем не вести побочную деятельность, порог снизится до 113 658 Kč. При той же прибыли пенсионные взносы станут обязательными. [ČSSZ](https://www.cssz.gov.cz/web/cz/duchodove-pojisteni-osvc-povinna-ucast)
+
+Паушал обошёлся бы Даниэлю в четырнадцать раз дороже. Вывод: **чем ниже прибыль, тем хуже для вас паушал.** Даниэлю в любой из ступеней делать нечего. Когда закончится учёба и государство перестанет за него платить, минимум на медицинское будет 3 488 Kč, но и тогда он останется в обычном режиме, пока прибыль не перейдёт упомянутые около 277 000 Kč.
+
+Студентам-иностранцам стоит проверить: статус государственного застрахованного зависит от того, как вы застрахованы в Чехии. Он может быть неочевиден (подробнее в главе для иностранцев).
+
+### Правило, которое следует из историй
+
+Без рисков можно сказать так:
+
+- **Прибыль (не доходы) выше примерно 277 000 Kč в год и нет трудового договора:** паушал I ступени обычно окупается. Но эти расчёты ориентировочные.
+- **Прибыль ниже этой отметки или есть работа по найму:** обычный режим.
+- **II и III ступени:** у большинства выгодны только при по-настоящему высокой прибыли, потому что вы платите 200 940 и 325 668 Kč в год независимо от расходов. Но если доходы выше 1,5 миллиона без исключения 60/80 %, другой возможности, кроме II ступени, по сути нет.
+
+## 📲 EET OFF: доплата 1 400 Kč в месяц
+
+С 1 января 2027 возвращается учёт выручки (EET 2.0). По данным eet.gov.cz, штатная работа начинается 1 января 2027. Предприниматели первой ступени могут выбрать «EET OFF»: не учитывать выручку, но платить **на 1 400 Kč в месяц больше** (всего 11 061 Kč, то есть 16 800 Kč в год). Условие: доходы от самостоятельной деятельности за прошлый год не более 1 миллиона Kč. Подключение не автоматическое, форма на сайте налоговой службы, срок тот же, **11 января 2027**.
+
+**Внимание:** прежде чем платить 16 800 Kč в год, выясните, касается ли вас вообще учёт выручки. Кто выставляет счета фирмам и получает оплату банковскими переводами, находится в иной ситуации, чем кафе с кассой. Этот гайд не определяет рамки EET 2.0: их определяют закон и сайт eet.gov.cz.
+
+## 📈 Что будет, если вы превысите ступень
+
+Доходы за 2027 превысили лимит вашей ступени? Ничего драматичного, но происходят три вещи.
+
+1. **Режим заканчивается по окончании года,** в котором вы превысили лимит. До конца года вы платите по-прежнему и остаётесь в режиме. Потом переходите на обычный режим.
+2. **Если только** вы не подадите *Oznámení o jiné výši paušální daně* на более высокую ступень не позднее десятого дня следующего налогового периода (для 2027 года это 10 января 2028). Тогда налог за прошлый год соответствует более высокой ступени, а разницу вы доплачиваете в срок подачи декларации. Налоговая служба приводит пример врача из II ступени с доходами 1,9 миллиона: подав уведомление, он сохраняет режим и платит разницу до III ступени.
+3. Свыше 2 000 000 Kč более высокой ступени нет, поэтому режим заканчивается.
+
+Другие причины конца: вы стали плательщиком НДС или обязаны зарегистрироваться, вошли в veřejná obchodní společnost как участник, началась ваша несостоятельность, вы перестали быть OSVČ или стали налоговым нерезидентом и перестали вести деятельность в Чехии.
+
+Если выяснилось, что условия вы больше не выполняете, сообщите об этом **в течение 15 дней** с указанием причины. ČSSZ добавляет: OSVČ остаётся в режиме до конца года, но обязан подать отчёт и налоговую декларацию, и пока отчёт не подан, подтверждения об участии в пенсионном страховании он не получит.
+
+**Внимание: у уведомления об ином размере паушального налога та же ловушка, что у заявки.** По словам налоговой службы, просроченное уведомление не имеет силы. Кто превысил лимит и не успел до 10 января, теряет режим.
+
+## 🌍 Для иностранцев: что важно дополнительно
+
+Паушальный режим не знает гражданства, он знает условия. Что это означает на практике:
+
+**1. У вас должно быть право вести бизнес.** Гражданин ЕС оформляет živnost (торговую лицензию) в živnostenský úřad. Гражданин третьей страны нуждается в разрешении на пребывание, допускающем предпринимательство, а право на živnost возникает только после предъявления визы или разрешения на долгосрочное пребывание. Карта сотрудника привязана к конкретной работе, и право на živnost к ней не прилагается автоматически. Прежде чем оформлять бизнес параллельно с работой по карте, уточните у министерства внутренних дел или у юриста. Действует [закон № 326/1999 Sb. о пребывании иностранцев](https://www.zakonyprolidi.cz/cs/1999-326).
+
+**2. Вы должны подпадать под чешское публичное медицинское страхование.** Это условие § 2a абз. 1 п. a) пункт 2 многие упускают. Гражданин третьей страны с долгосрочным пребыванием с целью предпринимательства, который не в публичном страховании и платит коммерческую страховку, его обычно не выполняет. Подробности о публичном и коммерческом страховании в статье [Чехия 2027: минимальная зарплата и медстраховка для иностранцев](https://cryptoczechia.com/ru/stati/chehiya-2027-minimalnaya-zarplata-medstrahovka-inostrancy/). Если не уверены, спросите страховую до подачи уведомления.
+
+**3. Налоговый резидент или нет.** Закон не указывает резидентство среди условий входа, но режим заканчивается календарным месяцем, в котором вы становитесь налоговым нерезидентом и перестаёте вести деятельность в Чехии. Резидент вы, если здесь у вас жильё или вы находитесь не менее 183 дней в году. Подробнее в статье о [налоговой декларации за 2026 год](https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-god-sroki/).
+
+**4. Зарубежные доходы.** Если вы налоговый резидент и в декларации устраняете двойное налогообложение зарубежных доходов, налог не равен паушальному (§ 7a абз. 5). Зарубежный доход, таким образом, может разрушить режим. Обратитесь к консультанту по договору об избежании двойного налогообложения до выбора режима.
+
+**5. Язык форм.** Формы и общение с управлением на чешском. Datová schránka, банковская идентификация или доверенность бухгалтеру облегчат жизнь. К теме: [чешский банковский счёт для иностранцев](https://cryptoczechia.com/ru/stati/cheshskij-bank-dlya-inostranca-sepa-swift-aml-gid-2026/) вам нужен для ежемесячных платежей так или иначе.
+
+## ₿ Крипта и побочные доходы в паушале
+
+У паушала есть один строгий лимит: кроме бизнеса вы можете иметь от капитала, аренды и «прочих» доходов **не более 50 000 Kč в год**. Освобождённые доходы не считаются.
+
+Что это значит для криптовалют:
+
+- **Освобождённые от налога доходы от частной продажи** в лимит 50 000 Kč не входят. Но важно различать два основания для освобождения. [Чешская налоговая служба](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni) исключает токены электронных денег (EMT) из льготы для годовой выручки до 100 000 Kč. Срок владения проверяют отдельно. Между приобретением и продажей должно пройти больше трёх лет, при этом действуют и другие условия закона.
+- **Неосвобождённая продажа** (например, когда за год вы превысили 100 000 Kč доходов, а владение короче 3 лет) считается **в валовой сумме, а не в прибыли**. Продали крипту за 180 000 Kč, заработав на этом лишь 5 000 Kč: в лимит 50 000 Kč попадают все 180 000 Kč.
+- **Криптовалюты в бизнес-имуществе** не имеют частного освобождения.
+
+Если побочный доход превышает 50 000 Kč, налог не равен паушальному, и вы теряете преимущество паушала за весь год. Как это работает, как считать и когда доход облагается, читайте в статьях [Налоги на крипту для OSVČ и s.r.o. 2026–2027](https://cryptoczechia.com/ru/stati/nalogi-na-kriptu-osvc-sro-chehiya-2026-2027-uchet/), [Налоги на криптовалюты: общий обзор](https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/) и [Крипто-налоговый чек-лист до конца 2026 года](https://cryptoczechia.com/ru/stati/nalogovyj-chek-list-kripta-chehiya-do-31-dekabrya-2026/).
+
+**Внимание:** лимит 50 000 Kč отслеживается за каждый год, когда вы в режиме. Кто планирует в 2027 году продавать крипту, пусть суммирует валовые неосвобождённые продажи по ходу года, а не в декабре.
+
+## ✅ До 11 января сделайте это
+
+1. **Узнайте доходы за 2026** от самостоятельной деятельности (не прибыль, доходы) и по ним определите самую низкую возможную ступень.
+2. **Проверьте, что на 1 января вы не наёмный работник** и не плательщик НДС.
+3. **Посчитайте обычный режим** по главе «Три истории» со своей прибылью. Точка разворота около 277 000 Kč годовой прибыли.
+4. **Решите:** вход, смена ступени, выход, EET OFF.
+5. **Подайте уведомление не позднее понедельника 11 января 2027**: электронно (datová schránka, портал MOJE daně), по почте или лично в налоговом управлении. Надёжнее всего электронная подача или личная передача с подтверждением.
+6. **Проверьте уведомления о начале деятельности** в ČSSZ и страховой.
+7. **Настройте постоянное поручение на 20-е число** и первый платёж отправьте так, чтобы он был на счёте управления до 20 января 2027.
+8. **Сохраните подтверждение подачи** и запросите реквизиты платежа.
+9. **Без паушала:** измените постоянное поручение страховой на 3 488 Kč и соцавансы по расчёту ČSSZ.
+
+## 🏛 Часть 3. Государство и крипта: что у него есть, что оно продаёт и что регулирует
+
+*Костянтин Буньковский, главный редактор*
+
+Чешский национальный банк держит биткоин. Минюст весной 2025 года продал биткоины на 956,8 миллиона крон. А в пятницу, 18 декабря, палата депутатов приняла закон, по которому финансовая служба будет раз в год получать данные о ваших сделках на бирже. Одно государство, три роли: инвестор, продавец и надзиратель.
+
+### Центробанк: тест на миллион долларов
+
+ЧНБ впервые в истории купил цифровые активы. Об этом объявили 13 ноября 2025 года, покупку одобрил банковский совет 30 октября 2025 года. По пресс-релизу, это инвестиция **1 млн USD** вне международных резервов. Кроме биткоина в портфеле есть тестовое вложение в долларовый стейблкоин и токенизированный депозит на блокчейне. Общую сумму активно увеличивать не будут. Сам ЧНБ называет это примерно **0,0006 %** своих активов. Как миллион делится между тремя частями, в пресс-релизе не сказано, поэтому долю биткоина мы не считаем.
+
+Зачем? По словам ЧНБ, ради практического опыта: управление ключами, многоуровневое согласование, кризисные сценарии, проверки AML, учёт и аудит. Идея принадлежит главе банка Алешу Михлю, он предложил её в январе 2025 года и обещал общий итог через два-три года. На конференции Bitcoin 2026 в Лас-Вегасе 28 апреля 2026 года Михль назвал портфель «тестом, а не революцией». По интервью Central Banking, ЧНБ купил 30 октября 2025 года, когда биткоин стоил 110 670 USD. В день интервью он стоил около 76 950 USD, то есть примерно на 30 % меньше. По словам главы банка, падение ничего не меняет: «Мы не спекулируем на движении цен».
+
+Валютные резервы остаются в стороне. ЧНБ прямо пишет, что в обозримом будущем не планирует включать в них биткоин или другие цифровые активы. В 2026 году пилот расширили на токенизированные бумаги: на инфраструктуре Центрального депозитария банк проверил выпуск токенизированных краткосрочных облигаций ЧНБ, их переводы, покупку против платежа и репо-операции. Он также сделал тестовое вложение в государственную облигацию в евро, учтённую в DLT. О собственном хранении ключей (self-custody) ЧНБ признаёт, что это «очень сложная проблематика».
+
+Цифровой кроны из этого не следует. Банковский совет, по данным ЧНБ, **пока не принял никакого решения** о выпуске чешской CBDC, а без изменения закона это невозможно. Михль в апреле сказал: «CBDC нам не нужна, потому что благодаря мгновенным платежам мы и так сильно оцифрованы».
+
+### Минюст: подарок на миллиард
+
+7 марта 2025 года на кошелёк Министерства юстиции несколькими транзакциями пришли 468 BTC. По нотариальному протоколу, который описал Deník N, в исходном кошельке дарителя было 1 561,56 биткоина, государству досталось тридцать процентов. Даритель, Томаш Иржиковский, в 2017 году получил срок за растрату, торговлю наркотиками и незаконное вооружение. Министерство провело 78 электронных аукционов на портале nabidkamajetku.gov.cz и выручило **956,8 миллиона крон**. Ведомство по управлению госимуществом (ÚZSVM) к продаже отношения не имело: оно лишь одолжило министерству аппаратный кошелёк.
+
+По полицейской записи, которую видел Deník N, перевод связывали с кошельком даркнет-площадки Nucleus Market. Министр Павел Блажек защищал дар словами «кто-то предлагает вам биткоины, вы их берёте» и в конце мая 2025 года подал в отставку.
+
+Положение на 20 декабря 2026 года такое. Высшая прокуратура в Оломоуце 31 июля 2026 года предъявила обвинение четырём людям: Иржиковскому, Блажеку, его бывшему заместителю Радомиру Даньгелу и адвокату Кариму Титцу. По обвинению, речь о 468,468 BTC стоимостью свыше 960 миллионов крон на момент дара. Для Иржиковского прокурор просит в сумме 20 лет за даркнет-площадку и ещё девять лет за дар министерству, для Блажека и Даньгела по 6,5 года, для Титца восемь. **Все обвиняемые вину отрицают**, действует презумпция невиновности. Краевой суд в Брно назначил первое заседание на 12 января 2027 года.
+
+Государство продавало крипту и раньше, и продаёт дальше. По данным Novinky, ÚZSVM с 2021 года до июня 2025 года провёл 47 успешных аукционов виртуальных валют примерно на 173 миллиона крон. На странице ведомства про биткоин в день подготовки этой статьи сказано, что в аукцион выставлено пять единиц биткоина. Аукционы подаренных биткоинов в 2025 году проводило само министерство, а не ÚZSVM.
+
+### Регулятор: ЧНБ как надзиратель и налоговая на расстоянии
+
+Надзор за криптобиржами и другими поставщиками услуг (CASP) с 2025 года ведёт ЧНБ. Ему это поручил закон № 31/2025 Sb. об оцифровке финансового рынка, где прописаны «компетенция и надзор Чешского национального банка» в связи с регламентом MiCA. Переходный период закончился **1 июля 2026 года**. По данным ЧНБ, продолжать в нём могли только компании, у которых на 29.12.2024 был зарегистрирован свободный промысел № 81 и которые подали заявку до 31.07.2025.
+
+Цифры из пресс-релиза ЧНБ от 1 июля: рассмотрено **251 заявление**, из них 204 поданы в переходный период, лицензии получили **11 субъектов**. По словам ЧНБ, заявок у него больше, чем у любого регулятора ЕС, а многие из них были «совершенно недостаточными»; значительную часть подали компании без истории, с виртуальным адресом или с планом работать за границей. За работу без разрешения грозит штраф свыше **100 миллионов крон**. ЧНБ также сообщил, что Binance, которая просила лицензию в Греции и не получила её до конца периода, с 1 июля должна прекратить такие услуги во всём ЕС, включая Чехию.
+
+**Ловушка:** слова «лицензированная биржа» не защищают вас от цены. ЧНБ сам написал, что ни разрешение, ни надзор не избавляют инвестора от рисков. Проверьте поставщика в списках ЧНБ или в [реестре ESMA](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/), прежде чем отправлять туда деньги. Компания с лицензией другой страны ЕС в порядке, компания без лицензии нигде не в порядке.
+
+Второй слой регулирования приходит через налоги. Палата депутатов **18 декабря 2026 года** приняла в третьем чтении новеллу закона о международном сотрудничестве при администрировании налогов (печатный документ 98, постановление № 418), которая переносит в чешское право директиву DAC8. Поставщики с местонахождением в Чехии будут раз в год, не позднее конца июня, сообщать Специализированному финансовому управлению сводные данные о сделках клиентов за предыдущий год. Это касается обмена криптоактивов между собой и на обычные деньги, а также оплаты товаров и услуг криптой свыше 50 000 USD, примерно миллион крон. За нарушение обязанности поставщику грозит штраф до 1,5 миллиона крон. Депутаты вокруг Михала Зуны (TOP 09) добивались более надёжного хранения данных, чтобы не появились списки крупнейших держателей крипты. Палата их предложения отклонила, а министр финансов Алена Шиллерова заявила, что защита данных для финансовой службы приоритет. Закон пока не готов: по сайту палаты, принятый текст готовят к передаче дальше.
+
+Для вас из этого следует практическое: когда закон вступит в силу, у налоговой будут данные от поставщика рядом с вашей декларацией. Учёт сделок ведите уже сейчас.
+
+Итак, государство одновременно пробует крипту, продаёт её и следит за ней. Каждую из этих ролей можно проверить по его собственным документам, ссылки ниже.
+
+*Оформление: Элле Чешкова*
+
+## ❓ Частые вопросы
+
+### Суммы на 2027 год официальные?
+
+Да. Налоговая служба опубликовала их 3 декабря 2026, действуют с января 2027. Минимальные авансы на 2027 год опубликовали ČSSZ и VZP.
+
+### Нужно ли подавать декларацию, если я в паушале?
+
+Если налог равен паушальному, обычно нет. Но как только вы поймёте, что условия не выполняете, декларацию и отчёты подавать придётся (см. выше). Уточните в налоговом управлении.
+
+### Можно ли вычесть скидки и расходы?
+
+Нет. Паушальный налог фиксированная сумма.
+
+### Как подать на MOJE daně?
+
+В разделе электронных подач заполняете форму «Oznámení o vstupu do paušálního režimu» и отправляете. Войти можно через банковскую идентификацию или datová schránka. Электронная подача обязательна для OSVČ, у которых datová schránka создана по закону. Названия в меню портала меняются, поэтому ориентируйтесь на страницу налоговой службы.
+
+### Придёт ли решение?
+
+Нет. Вход работает по уведомлению, решение не выдаётся. Если условия не выполнены, налоговое управление вас проинформирует.
+
+## Источники
+
+- [Финансовая служба: Paušální daň 2027, nové zálohy a možnost EET OFF (пресс-релиз от 3.12.2026)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+- [Финансовая служба: информация о паушальном налоге на 2025, 2026 и 2027 годы](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+- [ČSSZ: ключевые данные по социальному обеспечению на 2027 год](https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
+- [VZP: платежи по медицинскому страхованию в 2027 году](https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/platby-zdravotniho-pojisteni-v-roce-2027)
+- [VZP: какие OSVČ не обязаны платить авансы](https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/ktere-osvc-nemusi-hradit-zalohy-v-roce-2026)
+- [Закон № 586/1992 Sb. о подоходных налогах, § 2a и § 7a](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Закон № 589/1992 Sb. о страховых взносах на соцобеспечение, § 5b](https://www.zakonyprolidi.cz/cs/1992-589)
+- [EET: информация об EET 2.0 и EET OFF](https://eet.gov.cz/)
+- [Налоговый портал MOJE daně (электронные подачи)](https://adisspr.mfcr.cz/dpr/)
+- [ЧНБ: пресс-релиз о создании тестового портфеля цифровых активов (13.11.2025)](https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/)
+- [ЧНБ Lab: Digital Assets Pilot (по состоянию на 20.12.2026)](https://www.cnb.cz/cs/ekonomicky-vyzkum/cnb-lab/digital-assets-pilot/)
+- [ЧНБ: первый тестовый портфель цифровых активов (чнБлог)](https://www.cnb.cz/cs/o_cnb/cnblog/Prvni-testovaci-portfolio-digitalnich-aktiv-v-CNB/)
+- [ЧНБ: Алеш Михль, Engaging with bitcoin does not mean endorsing it (Central Banking, 29.04.2026)](https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Ales-Michl-Engaging-with-bitcoin-does-not-mean-endorsing-it/)
+- [ЧНБ: цифровые деньги центральных банков (CBDC)](https://www.cnb.cz/cs/platebni-styk/digitalni-penize-centralnich-bank-cbdc/)
+- [ЧНБ: MiCA, ЧНБ выдал криптолицензии 11 субъектам (01.07.2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ЧНБ: конец переходного периода MiCA 01.07.2026 (15.06.2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Закон № 31/2025 Sb. об оцифровке финансового рынка](https://www.zakonyprolidi.cz/cs/2025-31)
+- [Палата депутатов: печатный документ 98, новелла закона о международном сотрудничестве при администрировании налогов (по состоянию на 20.12.2026)](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
+- [České noviny (ČTK): палата приняла новую обязанность для поставщиков криптоуслуг (18.12.2026)](https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-novou-povinnost-poskytovatelu-sluzeb-spojenych-s-kryptoaktivy/2917424)
+- [Deník N: министерство Блажека взяло миллиард в биткоинах у торговца наркотиками (май 2025)](https://denikn.cz/1745597/blazkovo-ministerstvo-si-vzalo-miliardu-v-bitcoinech-od-obchodnika-s-drogami-resi-to-policie/)
+- [Česká justice: Минюст получил биткоины на миллиард (28.05.2025)](https://www.ceska-justice.cz/2025/05/ministerstvo-spravedlnosti-ziskalo-bitcoiny-za-miliardu-od-obchodnika-s-drogami/)
+- [Česká justice: обвинительное заключение по биткоин-делу (03.08.2026)](https://www.ceska-justice.cz/2026/08/6-a-pul-roku-pro-exministra-blazka-bitcoiny-obzaloba/)
+- [Brněnská Drbna (ČTK): краевой суд в Брно начнёт биткоин-дело в январе (11.12.2026)](https://brnenska.drbna.cz/krimi/908162-krajsky-soud-v-brne-se-zacne-bitcoinovou-kauzou-zabyvat-v-lednu.html)
+- [České noviny (ČTK): имущественное ведомство биткоины не продавало, аукционы провело министерство (03.06.2025)](https://www.ceskenoviny.cz/zpravy/2681618)
+- [Novinky: почему биткоины продавал Блажек, а не госведомство (06.06.2025)](https://www.novinky.cz/clanek/domaci-proc-drazil-bitcoiny-blazek-statni-urad-ma-s-jejich-aukcemi-vetsi-zkusenosti-40524343)
+- [ÚZSVM: биткоин в аукционе](https://uzsvm.gov.cz/bitcoin)
+- [Binance API: часовые свечи BTC/USDT, 19.12.2026 09:00 – 21.12.2026 09:00 Прага](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)
+- [CoinGecko API: цена биткоина, 21.12.2026 09:01 Прага](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true)
+- [CoinEx: официальное объявление о прекращении работы (14.09.2026)](https://www.coinex.com/en/announcements/detail/53539656293908)
 
 ---
 

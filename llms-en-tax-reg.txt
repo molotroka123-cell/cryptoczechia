@@ -1896,6 +1896,87 @@ Sources:
 
 ---
 
+## Czech flat tax 2027 and self-employed contributions: what you pay, how to join by 11 January, when it pays off
+URL: https://cryptoczechia.com/articles/czech-flat-tax-2027-self-employed-contributions/ | Category: dane | Updated: 2026-12-21
+
+## ₿ Part 1. The last day to withdraw from CoinEx, and a weekend on the market: from 47,478 to 45,391 dollars
+
+*Daniil Samsonov, editor of the Security section*
+
+Monday 21 December, 09:00 Prague time. About a day is left before withdrawals from the CoinEx exchange end: according to its [official announcement](https://www.coinex.com/en/announcements/detail/53539656293908) of 14 September, withdrawals close on 22 December 2026 and the platform then stops operating. Money you do not withdraw does not vanish, but the terms change: it moves into custody with a fee of 5 % a month of the original balance, claims are accepted until 22 August 2028, and you may be asked to re-verify your identity. The exchange also says that from 29 September all assets other than USDT are sold, so what sits in an old account is most likely USDT.
+
+**What to do today if you are in Czechia.**
+
+1. Open your account only via www.coinex.com, typed in by hand, and check the balance.
+2. Withdraw to your own wallet or to an account you use yourself. Send a small test amount first, check the address and network, then the rest.
+3. Save the transaction history and withdrawal confirmations: you will want them for your tax records.
+4. Do not answer emails or messages about "unfreezing", "compensation" or "updated rules". CoinEx says this is its final announcement, that none will follow, and that it never asks for private keys, passwords or codes, nor for assets to be sent to any address.
+
+**The market over the weekend.** From 09:00 on Saturday 19 December to 09:00 on Monday 21 December bitcoin fell from 47,245 to 45,978 USDT, or 2.7 % ([hourly BTC/USDT candles, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). The window high, 47,478, came on Saturday between 09:00 and 10:00, the low, 45,391, on Monday between 05:00 and 06:00: a 4.4 % range. On Sunday the price first reached 47,442 and in the next hour dropped to 45,900, about 3.2 % in roughly two hours. At 09:01 Prague time [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) shows 45,890 dollars, or CZK 1,053,508 per coin, down 1.3 % on the day. We name no cause: neither the exchange nor the data sources give one. For a holder the takeaway is simple: count the price in crowns, because your tax and your costs are in crowns.
+
+Tuesday 5 January 2027, Prague, Žižkov. Tomáš finishes his coffee and opens the spreadsheet he kept all last year: his programming invoices add up to CZK 1.2 million. A colleague told him last week, "just take the flat tax and relax." But Tomáš has three numbers in his head that will not line up: 9,661, 16,745 and 27,139. And a deadline he thinks is 10 January. That is a Sunday. Get it wrong by a single day and he pays for a whole year in a way he did not choose.
+
+This guide is for everyone in Tomáš's position: freelancers, sole traders, students with side income, employees thinking about a trade licence, and foreigners who are new to Czechia.
+
+**What you will learn:**
+
+- what the bitcoin price did over the weekend and what to do before CoinEx closes withdrawals on 22 December (Part 1),
+- exactly what the three flat-tax bands cost in 2027 and what is inside the monthly payment,
+- why the right deadline is **Monday 11 January 2027**, not the 10th,
+- who cannot join even if they want to,
+- what you would pay without the flat tax (2027 minimum advances) and the profit level where it starts to pay off,
+- three worked examples: a programmer, an employee with a side business and a student,
+- what happens if you exceed the income limit, the rules for foreigners and how crypto fits in.
+
+*This is general information, not tax advice. The examples are simplified models; for complicated cases talk to an accountant or tax adviser.*
+
+## 🧾 What the flat tax is, without the legal jargon
+
+Normally a self-employed person pays three things separately: income tax, advances for social insurance (ČSSZ) and advances for health insurance (the health insurer). After the year ends they file a tax return and statements and pay the difference. The flat tax (the law calls it the paušální režim, sections 2a and 7a of the Income Tax Act) combines all of this into **one monthly payment to the tax office**. The office splits it between tax, pension insurance and health insurance. No annual top-ups and no statements for ČSSZ and the insurer, as long as you meet the conditions.
+
+The catch? You pay the same whether last year brought CZK 300,000 or CZK 900,000. A good year adds nothing and a bad year takes nothing away. It is like an unlimited phone plan: great if you talk a lot, expensive if you rarely call.
+
+Under section 7a the tax equals the flat tax, which is the number of months in the regime multiplied by the monthly advance of your chosen band. Real expenses do not come into it at all.
+
+## 💶 The three bands for 2027: exact numbers
+
+The Financial Administration published the amounts on 3 December 2026. The band is chosen by your income from self-employment **in the previous year** (for 2027 that means 2026).
+
+| Band | Total per month | Income tax | Pension insurance | Health insurance | Per year |
+|---|---|---|---|---|---|
+| I | **CZK 9,661** | CZK 100 | CZK 6,073 | CZK 3,488 | CZK 115,932 |
+| I with "EET OFF" | **CZK 11,061** | CZK 1,500 | CZK 6,073 | CZK 3,488 | CZK 132,732 |
+| II | **CZK 16,745** | CZK 4,963 | CZK 8,191 | CZK 3,591 | CZK 200,940 |
+| III | **CZK 27,139** | CZK 9,320 | CZK 12,527 | CZK 5,292 | CZK 325,668 |
+
+Bands II and III are unchanged from this year. Band I rises from CZK 9,162 (what is paid in 2026 after the retroactive July cut; before that it was CZK 9,984) to CZK 9,661. The CZK 499 monthly difference goes almost entirely to pension insurance and the health-insurance minimum.
+
+### Which band you belong to
+
+It depends on your income from self-employment in 2026 (income, not profit). According to the Financial Administration and section 2a(5):
+
+Full article: https://cryptoczechia.com/articles/czech-flat-tax-2027-self-employed-contributions/
+
+Sources:
+- [Financial Administration: Paušální daň 2027, nové zálohy a možnost EET OFF (press relea...](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+- [Financial Administration: information on the flat tax for 2025, 2026 and 2027](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+- [ČSSZ: key social security data for 2027](https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
+- [Act No. 586/1992 Coll. on income taxes, sections 2a and 7a](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Act No. 589/1992 Coll. on social security contributions, section 5b](https://www.zakonyprolidi.cz/cs/1992-589)
+- [EET: information on EET 2.0 and EET OFF](https://eet.gov.cz/)
+- [MOJE daně tax portal (electronic filing)](https://adisspr.mfcr.cz/dpr/)
+- [CNB: press release on the test portfolio of digital assets (13 Nov 2025)](https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/)
+- [CNB Lab: Digital Assets Pilot (as of 20 Dec 2026)](https://www.cnb.cz/cs/ekonomicky-vyzkum/cnb-lab/digital-assets-pilot/)
+- [CNB: the first test portfolio of digital assets (CNBlog)](https://www.cnb.cz/cs/o_cnb/cnblog/Prvni-testovaci-portfolio-digitalnich-aktiv-v-CNB/)
+- [CNB: Aleš Michl, Engaging with bitcoin does not mean endorsing it (Central Banking, 29...](https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Ales-Michl-Engaging-with-bitcoin-does-not-mean-endorsing-it/)
+- [CNB: central bank digital currencies (CBDC)](https://www.cnb.cz/cs/platebni-styk/digitalni-penize-centralnich-bank-cbdc/)
+- [CNB: MiCA, the CNB granted crypto licences to 11 entities (1 Jul 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [CNB: end of the MiCA transitional period on 1 Jul 2026 (15 Jun 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Act No. 31/2025 Coll. on digital finance](https://www.zakonyprolidi.cz/cs/2025-31)
+- [ÚZSVM: bitcoin in auction](https://uzsvm.gov.cz/bitcoin)
+
+---
+
 ## Crypto capital of the world? Tax-free crypto in Dubai and what it means if you live in Czechia
 URL: https://cryptoczechia.com/articles/crypto-in-dubai-2026-tax-vara-moving-from-czechia/ | Category: dane | Updated: 2026-12-19
 

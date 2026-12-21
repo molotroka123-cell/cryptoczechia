@@ -2094,6 +2094,93 @@ Sources:
 
 ---
 
+## Paušální daň 2027 a zálohy OSVČ: kolik zaplatíte, jak se přihlásit do 11. ledna a kdy se vyplatí
+URL: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/ | Category: dane | Updated: 2026-12-21
+
+## ₿ Část 1. Poslední den výběrů z CoinEx a víkend na trhu: od 47 478 do 45 391 dolaru
+
+*Daniil Samsonov, redaktor rubriky „Bezpečnost“*
+
+Pondělí 21. prosince, 09:00 pražského času. Do konce výběrů z burzy CoinEx zbývá zhruba den: podle [oficiálního oznámení](https://www.coinex.com/en/announcements/detail/53539656293908) ze 14. září se výběry uzavírají 22. prosince 2026 a platforma pak přestane fungovat. Peníze, které nevyberete, nezmizí, ale změní se podmínky: přejdou do úschovy s poplatkem 5 % měsíčně z původního zůstatku, nároky lze podat do 22. srpna 2028 a může se vyžadovat nové ověření totožnosti. Burza také uvádí, že od 29. září se všechna aktiva kromě USDT prodávají, takže na starém účtu bude nejspíš ležet právě USDT.
+
+**Co udělat v Česku ještě dnes.**
+
+1. Otevřete účet jen přes www.coinex.com, adresu zadejte ručně, a zkontrolujte zůstatek.
+2. Vybírejte do vlastní peněženky nebo na účet, který sami používáte. Nejdřív pošlete malou zkušební částku, ověřte adresu a síť, teprve pak zbytek.
+3. Uložte historii operací a potvrzení o výběru: budou se hodit pro daňovou evidenci.
+4. Neodpovídejte na e-maily a zprávy o „odblokování“, „kompenzaci“ nebo „upravených pravidlech“. CoinEx píše, že jde o jeho poslední oznámení, další nevydá a že nikdy nežádá soukromé klíče, hesla ani kódy ani převod aktiv na jakoukoli adresu.
+
+**Trh za víkend.** Bitcoin od soboty 19. prosince 09:00 do pondělí 21. prosince 09:00 klesl ze 47 245 na 45 978 USDT, tedy o 2,7 % ([hodinové svíčky BTC/USDT, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). Maximum okna, 47 478, padlo na sobotu mezi 09:00 a 10:00, minimum, 45 391, na pondělí mezi 05:00 a 06:00: rozpětí 4,4 %. V neděli cena nejdřív dosáhla 47 442 a v další hodině spadla na 45 900, to je asi 3,2 % zhruba za dvě hodiny. V 09:01 pražského času ukazuje [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) 45 890 dolarů, tedy 1 053 508 Kč za bitcoin, za den o 1,3 % méně. Příčinu pohybu neuvádíme: neříká ji ani burza, ani zdroje dat. Pro držitele z toho plyne jedno: počítejte cenu v korunách, protože v korunách platíte daň i výdaje.
+
+Úterý 5. ledna 2027, Praha, Žižkov. Tomáš dopíjí kávu a otevírá tabulku, kterou si vedl celý loňský rok: faktury za programování dávaly dohromady 1,2 milionu korun. Kolega mu minulý týden řekl, že „přece platí paušál a má klid“. Jenže Tomáš v hlavě nosí tři čísla, která si neumí srovnat: 9 661, 16 745 a 27 139. A termín, o kterém si myslí, že je 10. ledna. Je ale neděle. Pokud by se spletl o jediný den, zaplatí celý rok jinak, než chtěl.
+
+Tahle příručka je pro všechny, kdo jsou v Tomášově kůži: živnostníky, lidi na volné noze, studenty s přivýdělkem, zaměstnance, kteří přemýšlejí o živnosti, a cizince, kteří jsou v Česku nově.
+
+**Co se dozvíte:**
+
+- co se za víkend dělo s cenou bitcoinu a co udělat před uzavřením výběrů na CoinEx 22. prosince (Část 1),
+- kolik přesně stojí tři pásma paušální daně v roce 2027 a co se v té měsíční platbě skrývá,
+- proč je správný termín **pondělí 11. ledna 2027**, a ne 10.,
+- kdo do režimu nesmí, i když by chtěl,
+- kolik byste zaplatili bez paušálu (minimální zálohy 2027) a v jakém bodě se paušál začne vyplácet,
+- tři příklady s čísly: programátor, zaměstnaná žena s vedlejší živností a student,
+- co se stane, když limit příjmů překročíte, jaká jsou pravidla pro cizince a jak vypadá krypto v paušálu.
+
+*Jde o obecné informace, ne o daňové poradenství. Příklady jsou zjednodušené modely; u složitějších případů se poraďte s účetním nebo daňovým poradcem.*
+
+## 🧾 Co je paušální daň, popsáno bez zákonných formulí
+
+Normálně živnostník platí tři věci zvlášť: daň z příjmů, zálohy na sociální pojištění (ČSSZ) a zálohy na zdravotní pojištění (zdravotní pojišťovna). Po skončení roku podává přiznání a přehledy a dopočítává rozdíly. Paušální daň (zákon jí říká paušální režim, § 2a a § 7a zákona o daních z příjmů) tohle spojí do **jedné měsíční platby finančnímu úřadu**. Úřad si ji sám rozdělí mezi daň, důchodové a zdravotní pojištění. Žádné roční dopočty, žádné přehledy pro ČSSZ a pojišťovnu, dokud splňujete podmínky.
+
+Kde je háček? Platíte stejně, ať vám loni přišlo 300 tisíc, nebo 900 tisíc. Dobrý rok vám nic nepřidá a špatný nic neubere. Je to jako paušál za telefon: výhodný pro toho, kdo hodně volá, drahý pro toho, kdo volá málo.
+
+Podle § 7a se daň rovná paušální dani, tedy součinu počtu měsíců v režimu a měsíční zálohy zvoleného pásma. Skutečné výdaje do toho nevstupují vůbec.
+
+## 💶 Tři pásma pro rok 2027: přesná čísla
+
+Finanční správa zveřejnila částky 3. prosince 2026. Pásmo se vybírá podle příjmů ze samostatné činnosti **za předchozí rok** (pro rok 2027 tedy za rok 2026).
+
+| Pásmo | Měsíčně celkem | Daň z příjmů | Důchodové pojištění | Zdravotní pojištění | Za rok |
+|---|---|---|---|---|---|
+| I. | **9 661 Kč** | 100 Kč | 6 073 Kč | 3 488 Kč | 115 932 Kč |
+| I. s „EET OFF“ | **11 061 Kč** | 1 500 Kč | 6 073 Kč | 3 488 Kč | 132 732 Kč |
+| II. | **16 745 Kč** | 4 963 Kč | 8 191 Kč | 3 591 Kč | 200 940 Kč |
+| III. | **27 139 Kč** | 9 320 Kč | 12 527 Kč | 5 292 Kč | 325 668 Kč |
+
+Druhé a třetí pásmo se proti letošku nemění. První pásmo stoupá z 9 162 Kč (tolik se platí v roce 2026 po červencovém zpětném snížení, předtím to bylo 9 984 Kč) na 9 661 Kč. Rozdíl 499 Kč měsíčně jde skoro celý do důchodového pojištění a do zdravotního minima.
+
+### Do kterého pásma patříte
+
+Rozhoduje to, kolik jste v roce 2026 vydělali ze samostatné činnosti (příjmy, ne zisk). Podle Finanční správy a § 2a odst. 5 platí:
+
+- **I. pásmo:** příjmy do 1 000 000 Kč bez ohledu na obor. Až do 1 500 000 Kč, pokud alespoň 75 % příjmů tvoří činnosti s paušálními výdaji 80 % nebo 60 %. Až do 2 000 000 Kč, pokud alespoň 75 % příjmů tvoří činnosti s výdaji 80 %.
+- **II. pásmo:** do 1 500 000 Kč bez ohledu na obor, nebo do 2 000 000 Kč při alespoň 75 % příjmů z činností s výdaji 80 % nebo 60 %.
+- **III. pásmo:** do 2 000 000 Kč bez ohledu na obor.
+
+Procenta výdajů najdete v § 7 odst. 7: 80 % mají zemědělské, lesnické, vodohospodářské a řemeslné živnosti, 60 % ostatní živnosti, 40 % ostatní samostatná činnost (třeba svobodná povolání a autorská práva) a 30 % pronájem majetku z podnikání. Limity jsou jen horní. Kdo splní nižší pásmo, může si vybrat i vyšší, ale to by byla zbytečná štědrost k státu.
+
+Full article: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/
+
+Sources:
+- [Finanční správa: Paušální daň 2027, nové zálohy a možnost EET OFF (tisková zpráva z 3....](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+- [Finanční správa: Informace k paušální dani pro rok 2025, 2026 a 2027](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+- [ČSSZ: Přehled nejdůležitějších údajů pro sociální zabezpečení v roce 2027](https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
+- [Zákon č. 586/1992 Sb., o daních z příjmů, § 2a a § 7a](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení, § 5b](https://www.zakonyprolidi.cz/cs/1992-589)
+- [EET: informace o EET 2.0 a EET OFF](https://eet.gov.cz/)
+- [Daňový portál MOJE daně (elektronická podání)](https://adisspr.mfcr.cz/dpr/)
+- [ČNB: Tisková zpráva o vytvoření testovacího portfolia digitálních aktiv (13. 11. 2025)](https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/)
+- [ČNB Lab: Digital Assets Pilot (stav k 20. 12. 2026)](https://www.cnb.cz/cs/ekonomicky-vyzkum/cnb-lab/digital-assets-pilot/)
+- [ČNB: První testovací portfolio digitálních aktiv v ČNB (čnBlog)](https://www.cnb.cz/cs/o_cnb/cnblog/Prvni-testovaci-portfolio-digitalnich-aktiv-v-CNB/)
+- [ČNB: Aleš Michl, Engaging with bitcoin does not mean endorsing it (Central Banking, 29....](https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Ales-Michl-Engaging-with-bitcoin-does-not-mean-endorsing-it/)
+- [ČNB: Digitální peníze centrálních bank (CBDC)](https://www.cnb.cz/cs/platebni-styk/digitalni-penize-centralnich-bank-cbdc/)
+- [ČNB: MiCA, ČNB udělila kryptolicenci 11 subjektům (1. 7. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026 (15. 6. 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Zákon č. 31/2025 Sb., o digitalizaci finančního trhu](https://www.zakonyprolidi.cz/cs/2025-31)
+- [ÚZSVM: Bitcoin v aukci](https://uzsvm.gov.cz/bitcoin)
+
+---
+
 ## Krypto hlavní město světa? Kryptoměny v Dubaji bez daně a co to znamená pro Čechy
 URL: https://cryptoczechia.com/cs/clanky/krypto-v-dubaji-2026-dane-vara-prestehovani-z-ceska/ | Category: dane | Updated: 2026-12-19
 
@@ -2176,110 +2263,5 @@ Sources:
 - [Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)
 - [KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)
 - [Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)
-
----
-
-## Nizozemsko schválilo nový systém daně box 3: přímé krypto se od roku 2029 zdaní za růst hodnoty
-URL: https://cryptoczechia.com/cs/clanky/nizozemsko-dan-z-papirovych-zisku-krypto-2029/ | Category: dane | Updated: 2026-12-17
-
-Horní komora nizozemského parlamentu, Eerste Kamer, schválila 15. prosince 2026 dva zákony o zdanění v „boxu 3“: Wet werkelijk rendement box 3 (36.748) a novelu rozšiřující daň z kapitálových zisků (37.053). To je ověřený fakt z webu komory. Podrobnosti o kryptoměnách níže pocházejí z nizozemského a mezinárodního tisku, protože oficiální zpráva komory je přímo nerozepisuje.
-
-> **Hlavní věc:** nový systém má začít platit 1. ledna 2029. Akcie a dluhopisy se budou zdaňovat při prodeji, přímo držená kryptoaktiva podle tisku zatím zůstávají pod roční daní z růstu hodnoty, i když nic neprodáte. Zákon se týká daňových poplatníků v Nizozemsku, ne obyvatel Česka.
-
-## Co bylo schváleno
-
-Box 3 je kategorie daně z úspor a investic fyzických osob. Komora oba zákony schválila hlasováním povstáním. Pro hlasovaly mimo jiné CDA, D66, VVD, JA21 a BBB, proti PVV, SP, Volt a další frakce. Návrh odložit hlasování „do získání více informací“ neprošel: 23 pro, 52 proti. Vyplývá to ze zprávy komory.
-
-## Sazby a výpočet
-
-Podle Bitcoin Magazine a nizozemských médií (jejich čísla se shodují, nejde však o oficiální text):
-
-- sazba 35,5 % ze zdanitelného výnosu do 60 000 eur a 38,5 % z částky nad tuto hranici;
-- prvních 1 800 eur výsledku ročně se nezdaňuje;
-- přímo držená kryptoaktiva zůstávají do samostatného zákona, stejně jako některé pojistné produkty, pod systémem daně z ročního růstu hodnoty, akcie a fondy se zdaňují při prodeji a podíl ve fondu držícím krypto spadá pod daň z kapitálových zisků;
-- samostatný návrh zákona, který má zbytek převést pod daň z kapitálových zisků od roku 2030, má dorazit do dolní komory v roce 2027.
-
-Příklad z Bitcoin Magazine, pokud je to jediný výsledek v boxu 3: růst o 10 000 eur po odečtu 1 800 eur dává 8 200 eur, daň při sazbě 35,5 % je 2 911 eur a platí se, i když mince neprodáte. Pokud cena potom klesne, daň je zaplacena ze zisku, který už neexistuje. Státní tajemník Eerenberg podle komory přislíbil neomezený přenos ztrát a použití vyšší hodnoty při přechodu mezi systémy.
-
-## Kritika
-
-Senátor za PVV označil daň z papírových zisků u přímého krypta a pojistných produktů za nespravedlivou. Zazněla i otázka, jak platit daň bez příjmu: vláda se podle převyprávění tisku odvolala na „různé možnosti odkladu platby“.
-
-## Co to znamená pro Česko
-
-Pro obyvatele Česka s nizozemským daňovým statusem se do roku 2029 nic nemění, pro ostatní je to příklad, jak sousedé řeší nerealizovaný zisk. V Česku se podle naší studie [CC-RES-2026-02](https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/) výnos z krypta v roce 2026 zdaňuje podle obecné sazby 15 % a 23 % a daň vzniká při prodeji. Jde o srovnání faktů, ne o žebříček zemí ani daňové poradenství. Jak se krypto v Česku daní dnes, popisuje [průvodce daněmi z kryptoměn](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/) a co stihnout do konce roku [daňový checklist do 31. prosince](https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/).
-
-## Zdroje
-
-- [Eerste Kamer: Senaat kiest voor vermogenswinstbelasting](https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor), 15. 12. 2026.
-- [Eerste Kamer: Wet werkelijk rendement box 3 (36.748)](https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box).
-- [Bitcoin Magazine: Dutch Senate passes tax on unrealized crypto gains from 2029](https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029), 15. 12. 2026.
-- [Mr FOB: Box 3 2028, wat verandert er](https://www.financieelonafhankelijkblog.nl/box-3-2028-vermogensbelasting/).
-- [Taxence: Eerste Kamer stemt in met nieuw box 3-stelsel](https://www.taxence.nl/nieuws/eerste-kamer-stemt-in-met-nieuw-box-3-stelsel/).
-- [CryptoCzechia: CC-RES-2026-02](https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/).
-
-Sources:
-- [Eerste Kamer: Senaat kiest voor vermogenswinstbelasting](https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor)
-- [Eerste Kamer: Wet werkelijk rendement box 3 (36.748)](https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box)
-- [Bitcoin Magazine: Dutch Senate passes tax on unrealized crypto gains from 2029](https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029)
-- [Mr FOB: Box 3 2028, wat verandert er](https://www.financieelonafhankelijkblog.nl/box-3-2028-vermogensbelasting/)
-- [Taxence: Eerste Kamer stemt in met nieuw box 3-stelsel](https://www.taxence.nl/nieuws/eerste-kamer-stemt-in-met-nieuw-box-3-stelsel/)
-
----
-
-## ESMA vyzývá klienty, aby si ověřili, zda má jejich kryptoslužba licenci MiCA
-URL: https://cryptoczechia.com/cs/clanky/esma-vyzva-overit-poskytovatele-kryptoaktiv-mica-2026/ | Category: regulace | Updated: 2026-12-17
-
-Evropský orgán pro cenné papíry a trhy (ESMA) zveřejnil 15. prosince 2026 prohlášení pro spotřebitele: ověřte si, že je vaše kryptoslužba v EU autorizovaná, a pokud ne, zvažte, jak postupovat. Prohlášení se jmenuje „Statement warning consumers of risks of using unauthorised crypto providers“ (číslo ESMA74-1505669079-10896).
-
-> **Hlavní věc:** podle MiCA smějí kryptoslužby v EU nabízet jen autorizovaní poskytovatelé. Klienti neautorizovaných firem mohou mít omezenou ochranu, pokud firma zkrachuje, zmrazí výběry nebo špatně nakládá s majetkem. Ověřovat je třeba přesnou právnickou osobu, ne název aplikace.
-
-## Co ESMA konkrétně říká
-
-Podle textu na stránce ESMA:
-
-- **Ověřte.** Najděte v [registru ESMA](https://cryptoczechia.com/cs/licencovane-kryptosluzby/) přesnou právnickou osobu, která vám služby poskytuje.
-- **Jednejte.** Pokud poskytovatel není autorizovaný, zvažte možnosti a případné lhůty. Konkrétní lhůty stránka s novinkou neuvádí.
-- **Buďte ostražití.** Podvodníci jsou aktivní zejména ve chvíli, kdy klient převádí kryptoaktiva nebo ruší účet.
-- **Riziko zůstává.** ESMA připomíná, že kryptoaktiva jsou riziková i u autorizovaného poskytovatele.
-
-Samotné prohlášení má podle svých oddílů návod, jak ověřit autorizaci poskytovatele, část o tom, co dělat u neautorizované firmy, varování před oslovením od neautorizovaných firem a část o krocích ESMA a národních orgánů. Celý text najdete v odkazech níže.
-
-## Jak firmu ověřit v českém kontextu
-
-1. Otevřete prozatímní registr MiCA na webu ESMA (odkaz níže) a stáhněte tabulku poskytovatelů, soubor CSV.
-2. Vyhledejte firmu podle názvu nebo identifikátoru LEI. Hledejte **právnickou osobu** ze smlouvy nebo obchodních podmínek: značka v aplikaci může patřit jiné firmě.
-3. Podívejte se do sloupce s datem ukončení. Řádek s datem ukončení znamená, že záznam už neplatí.
-4. Rozlišujte dva druhy záznamů: firma, která získala povolení přímo v Česku (u nás ČNB), a firma z jiného státu EU, která uvedla Českou republiku mezi zeměmi poskytování služeb. Není to totéž.
-
-V naší studii [CC-RES-2026-02](https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/) je podle souboru ESMA z 10. prosince 2026 u České republiky 12 záznamů poskytovatelů s povolením v zemi. Záznam není firma: jedna firma může mít záznamů více. Metoda výpočtu i data jsou otevřená.
-
-## Co to znamená pro klienta
-
-Prohlášení ESMA nejmenuje žádné firmy a nezavádí nová pravidla: připomíná platné pravidlo MiCA a žádá klienty, aby své služby zkontrolovali. Pokud svého poskytovatele v registru nenajdete, je to důvod pečlivě si přečíst podmínky, zeptat se služby, na jakém základě působí, a včas zvážit převod prostředků do vlastní peněženky. Rozhodnutí závisí na situaci, ne na jediném prohlášení, a nejde o právní poradenství.
-
-## Pokud váš poskytovatel v registru není: postup krok za krokem
-
-*Část připravil Daniil Samsonov.* Jde o doporučení redakce, ne o požadavky ESMA.
-
-1. **Přečtěte si podmínky výběru.** Poplatek, minimální částka, doba zpracování, denní limity. Výběr na vlastní peněženku bývá povolen vždy, řeší se jen poplatek a čas.
-2. **Udělejte zkušební výběr.** Malá částka na vlastní peněženku, počkejte na připsání. Ověříte adresu i síť: převod na špatnou síť bývá nevratný.
-3. **Zkontrolujte adresu znak po znaku.** Kopírujte ji ze své peněženky, ne ze zprávy nebo e-mailu. Porovnejte začátek, konec a síť (například ERC-20 nebo Tron).
-4. **Neodpovídejte těm, kdo píší jako první.** Skutečná podpora nechce seed frázi, heslo ani vzdálený přístup a nespěchá „do hodiny, jinak zablokujeme“. Odpovídejte jen přes oficiální aplikaci nebo web, který jste otevřeli sami.
-5. **Uložte historii operací.** Exportujte obchody a výběry do CSV: budou potřeba k daňovému přiznání.
-
-Absence v registru sama o sobě neznamená, že je služba podvodná: mohla být zapsána pod jinou právnickou osobou. Proto nejdřív kontrola, potom zkušební výběr, potom zbytek. Postup kontroly v registrech ČNB a ESMA popisuje průvodce [jak ověřit licenci MiCA](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
-
-## Zdroje
-
-- [ESMA: ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers), 15. 12. 2026.
-- [ESMA: Statement warning consumers of risks of using unauthorised crypto providers (PDF)](https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf).
-- [ESMA: Markets in Crypto-Assets Regulation (MiCA), prozatímní registr](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica#InterimMiCARegister).
-- [CryptoCzechia: CC-RES-2026-02](https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/), data ESMA z 10. 12. 2026.
-
-Sources:
-- [ESMA: ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
-- [ESMA: Statement warning consumers of risks of using unauthorised crypto providers (PDF)](https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf)
-- [ESMA: Markets in Crypto-Assets Regulation (MiCA), prozatímní registr](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica#InterimMiCARegister)
 
 ---
