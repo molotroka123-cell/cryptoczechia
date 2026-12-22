@@ -97,8 +97,8 @@ vec3 render(vec2 fc){
   vec3 ta=vec3(0.,mix(.52,.10,tt),0.),ro=ta+mix(6.4,5.35,tt)*Z*normalize(vec3(sin(orb),mix(.36,.80,tt)+B,cos(orb)));
   vec3 f=normalize(ta-ro),s=normalize(cross(f,vec3(0,1,0))),u=cross(s,f);
   vec2 v=uv-C;vec3 rd=normalize(f*1.95+s*v.x+u*v.y);
-  float far=length(ro-ta),t=max(1.,far-4.4),d=1.;bool hit=false;
-  for(int i=0;i<110;i++){vec3 p=ro+rd*t;d=gold(p);if(d<.0004*min(t,5.4)){hit=true;break;}t+=d*.74;if(t>far+6.5)break;}
+  float far=length(ro-ta),t=max(1.,far-4.4),d=1.,mn=1e5,tm=0.;bool hit=false;
+  for(int i=0;i<110;i++){vec3 p=ro+rd*t;d=gold(p);if(d<.0004*min(t,5.4)){hit=true;break;}if(d<mn*t){mn=d/t;tm=t;}t+=d*.74;if(t>far+6.5)break;}
   float tg=rd.y<0.?-ro.y/rd.y:1e5;
   vec3 c;
   if(hit&&t<tg+.02){vec3 p=ro+rd*t;c=metal(p,rd,nrm(p,.0026));}
@@ -115,6 +115,9 @@ vec3 render(vec2 fc){
     c+=vec3(1.5,.46,.09)*heat()*.34*exp(-max(a-cr,0.)*2.3)*(.55+.35*n1+.5*(n2-.4))*ss(.45,1.1,T);
     c=mix(c,backdrop(uv),ss(4.,11.,tg-ro.y));
   }else c=backdrop(uv);
+  // a ray that only grazes the metal takes a share of it by how close it came, one pixel wide: the rim and the thread get a soft edge instead of steps
+  float px=1.2/(R.y*1.95);
+  if(!(hit&&t<tg+.02)&&mn<px&&tm<tg+.02){vec3 p=ro+rd*tm;c=mix(c,metal(p,rd,nrm(p,.0026)),1.-ss(0.,px,mn));}
   // sparks thrown up by the pour
   if(T<6.5)for(int i=0;i<14;i++){float f=float(i),cy=T*(.55+.35*h1(f+3.))+h1(f*7.),life=fract(cy),k=pour()+.35*(1.-ss(4.3,6.5,T))*step(4.3,T);vec2 w=uv-C-vec2((h1(f+floor(cy)*3.1)-.5)*.62*life,.02+.50*life-.34*life*life);c+=vec3(1.9,.85,.22)*exp(-dot(w,w)*(26000.+30000.*h1(f)))*(1.-life)*k*2.2;}
   // steam once the pouring stops
@@ -145,7 +148,7 @@ for(i=0;i<n*n;i++){o[i*2]=a[i];if(i%200000===199999)yield;}
 out({n:n,d:o});}
 function draw(d){if(!gl)return;var r=box.getBoundingClientRect();if(r.width<20)return;W=r.width;H=r.height;mob=W<680;var w=Math.round(W*d),h=Math.round(H*d);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;}gl.viewport(0,0,w,h);var sg=box.querySelector(".stage").getBoundingClientRect(),ph=sg.width>W*.8,cw=ph?W*.99:Math.min(sg.width*1.02,sg.height*1.22);gl.uniform2f(U.C,(sg.left-r.left+sg.width/2-W/2)/H,.5-(sg.top-r.top+sg.height*(ph?.50:.47))/H);gl.uniform1f(U.Z,1.06*H/cw);gl.uniform2f(U.R,w,h);gl.uniform1f(U.T,T);gl.uniform1f(U.A,A);gl.uniform1f(U.B,B);gl.drawArrays(gl.TRIANGLES,0,3);}
 function dpr(m){return Math.min(window.devicePixelRatio||1,m);}
-function fine(){draw(2);}
+function fine(){var r=box.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,3);if(r.width>20)d=Math.max(Math.min(d,2),Math.min(d,Math.sqrt(2.6e6/(r.width*r.height))));draw(d);}
 function label(){again.hidden=!gl||still;again.textContent=run?CFG.stop:CFG.again;}
 function frame(n){raf=0;if(!run||!on||document.hidden||!gl){prev=0;return;}
 if(prev){var dt=n-prev;T+=Math.min(dt,100)/1000;seen++;if(seen>3&&dt>36)slow++;if(slow>5&&scale>.42){scale*=.8;slow=0;}}

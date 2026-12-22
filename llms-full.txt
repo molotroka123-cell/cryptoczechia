@@ -3718,11 +3718,11 @@ The return for 2026 is filed in 2027. Deadlines: **1 April 2027** on paper, **3 
 
 Whoever stayed under CZK 100,000 of proceeds for the year, or sold only what they held for more than three years, has nothing to file for those sales. For everyone else it is the main date of the year.
 
-### 30 April, or the end of June: the first exchange reports to the tax office
+### 30 April: the first exchange reports to the tax office
 
 Care is needed here because sources differ. The DAC8 directive requires EU tax authorities to exchange data for the first time by **30 September 2027**. Before that, Czech providers are to report to the Specialised Financial Office for 2026. The draft law and Financial Administration statements from December 2025 mentioned **30 April 2027**. The banky.cz portal wrote in October that the text of the section gives a deadline of 30 April, while the explanatory report assumes 30 June. And the Czech News Agency on 18 December, the day of the Chamber vote, writes of a deadline "no later than the end of June".
 
-We checked the original government bill ([Chamber print 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)): "Oznámení se podává do 30. dubna kalendářního roku následujícího po oznamovaném období" (the report is filed by 30 April of the year after the reporting period). So under the bill the first report for 2026 is due by **30 April 2027**; "the end of June" appears in the general part of the explanatory memorandum and in the Czech News Agency report on the passed law. We have not verified the wording the Chamber passed on 18 December 2026, so confirm the deadline once the law is signed; the Senate and the President's signature are still to come. For you as a client it is not an obligation: DAC8 puts duties on providers, not private individuals. But data for the **whole** of 2026 is already being collected, so your statements and your return should match.
+We checked the original government bill ([Chamber print 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)): "Oznámení se podává do 30. dubna kalendářního roku následujícího po oznamovaném období" (the report is filed by 30 April of the year after the reporting period). We also read the amendments and the stenographic record: none touches § 15zg, only two other amendments were adopted in the 18 December 2026 vote, and the Chamber passed the law (104 votes for, none against). So the first report for 2026 is due by **30 April 2027**; "the end of June" appeared only in the explanatory memorandum and in the Czech News Agency report. The final text is not yet published, and the law still needs the Senate and the President's signature. For you as a client it is not an obligation: DAC8 puts duties on providers, not private individuals. But data for the **whole** of 2026 is already being collected, so your statements and your return should match.
 
 ### Further out: not 2027, but later
 
@@ -3761,7 +3761,7 @@ A practical block. Each item takes from ten minutes to a couple of hours, and ea
 4. **Check where your stablecoins sit.** If it is USDT or another token without MiCA status, decide in advance whether to sell it on the exchange or withdraw it to your own wallet before the "last day" arrives.
 5. **Check every exchange by legal entity** in the ESMA or CNB register. The app name and the company name in the contract can differ. Guide: [how to check a licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 6. **Prepare documents for your bank**: the exchange contract, a withdrawal statement, confirmation that the exchange account is in your name. It is calmer when the folder is already assembled.
-7. **Put the 2027 dates in your calendar**: 8 January (stablecoins), 1 April, 3 May and 1 July (tax return), 30 April (first exchange report under DAC8 for 2026, deadline per § 15zg of the original bill, per the Czech News Agency it may be as late as the end of June; the Senate and the President must still act).
+7. **Put the 2027 dates in your calendar**: 8 January (stablecoins), 1 April, 3 May and 1 July (tax return), 30 April (first exchange report under DAC8 for 2026, deadline per § 15zg as passed by the Chamber on 18.12.2026; the Senate and the President must still act).
 8. **Check your security**: two-factor authentication not by SMS, the seed phrase written down and not stored as a photo in the cloud, withdrawal addresses on the exchange's whitelist. If you still do not know where to keep things, [our wallet guide](https://cryptoczechia.com/articles/hardware-wallet-guide/) helps.
 9. **Memorise three scammer phrases**: "urgent", "exchange security department", "safe wallet". Hear any of them, hang up and call the number on the official website.
 10. **If in doubt, see a tax adviser** before spring, not after filing. It is cheaper than correcting a return.
@@ -8251,11 +8251,11 @@ Přiznání za rok 2026 se podává v roce 2027. Termíny: **1. dubna 2027** v l
 
 Kdo za rok nepřekročil 100 000 Kč tržeb nebo prodával jen to, co držel déle než tři roky, nemusí k těmto obchodům nic podávat. Pro ostatní je to hlavní datum roku.
 
-### 30. dubna, nebo konec června: první hlášení burz finanční správě
+### 30. dubna: první hlášení burz finanční správě
 
 Tady je třeba být opatrný, protože se zdroje rozcházejí. Směrnice DAC8 vyžaduje, aby si daňové správy členských států poprvé vyměnily data do **30. září 2027**. Do té doby mají čeští poskytovatelé podat hlášení Specializovanému finančnímu úřadu za rok 2026. V návrhu zákona a ve sděleních Finanční správy z prosince 2025 figuroval termín **30. dubna 2027**. Portál banky.cz v říjnu psal, že paragrafové znění dává lhůtu do 30. dubna, zatímco důvodová zpráva počítá s 30. červnem. A ČTK 18. prosince, v den hlasování ve Sněmovně, píše o lhůtě „nejpozději do konce června“.
 
-Ověřili jsme původní vládní návrh ([sněmovní tisk 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)): „Oznámení se podává do 30. dubna kalendářního roku následujícího po oznamovaném období“. Podle návrhu je tedy první hlášení za rok 2026 do **30. dubna 2027**; „konec června“ je v obecné části důvodové zprávy a ve zprávě ČTK o schváleném zákoně. Znění, které Sněmovna schválila 18. prosince 2026, jsme neověřili, takže termín potvrďte po podpisu zákona; čeká ho Senát a podpis prezidenta. Pro vás jako klienta to povinnost není: DAC8 ukládá povinnosti poskytovatelům, ne soukromým osobám. Data za **celý** rok 2026 se ale už sbírají, takže vaše výpisy a vaše přiznání by se měly shodovat.
+Ověřili jsme původní vládní návrh ([sněmovní tisk 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)): „Oznámení se podává do 30. dubna kalendářního roku následujícího po oznamovaném období“. Přečetli jsme i pozměňovací návrhy a stenozáznam: žádný se § 15zg nedotýká, v hlasování 18. prosince 2026 prošly jen dva jiné a Sněmovna zákon schválila (104 hlasů pro, nikdo proti). První hlášení za rok 2026 je tedy do **30. dubna 2027**; „konec června“ uváděla jen důvodová zpráva a zpráva ČTK. Konečné znění zatím není zveřejněno a zákon čeká na Senát a podpis prezidenta. Pro vás jako klienta to povinnost není: DAC8 ukládá povinnosti poskytovatelům, ne soukromým osobám. Data za **celý** rok 2026 se ale už sbírají, takže vaše výpisy a vaše přiznání by se měly shodovat.
 
 ### Dál: ne rok 2027, ale později
 
@@ -8294,7 +8294,7 @@ Praktický blok. Všechno zabere od deseti minut po pár hodin a každý bod uza
 4. **Zkontrolujte, kde leží vaše stablecoiny.** Pokud je to USDT nebo jiný token bez statusu MiCA, rozhodněte předem, zda ho prodáte na burze, nebo vyberete na vlastní peněženku, dřív než přijde „poslední den“.
 5. **Ověřte každou burzu podle právnické osoby** v registru ESMA nebo ČNB. Název aplikace a název firmy ve smlouvě se mohou lišit. Návod: [jak ověřit licenci](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
 6. **Připravte doklady pro banku**: smlouvu s burzou, výpis o výběru, potvrzení, že účet na burze je na vaše jméno. Je to klidnější, když je složka hotová.
-7. **Zapište si data roku 2027** do kalendáře: 8. ledna (stablecoiny), 1. dubna, 3. května a 1. července (přiznání), 30. dubna (první hlášení burz podle DAC8 za rok 2026, lhůta podle § 15zg původního návrhu, podle ČTK může být až konec června; zákon ještě musí projít Senátem a prezidentem).
+7. **Zapište si data roku 2027** do kalendáře: 8. ledna (stablecoiny), 1. dubna, 3. května a 1. července (přiznání), 30. dubna (první hlášení burz podle DAC8 za rok 2026, lhůta podle § 15zg ve znění schváleném Sněmovnou 18. 12. 2026; zákon ještě musí projít Senátem a prezidentem).
 8. **Zkontrolujte zabezpečení**: dvoufázové ověření ne přes SMS, seed fráze zapsaná a ne jako fotka v cloudu, adresy pro výběr na bílé listině burzy. Pokud stále nevíte, kde co držet, pomůže [náš průvodce peněženkami](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
 9. **Zapamatujte si tři věty podvodníků**: „naléhavě“, „bezpečnostní oddělení burzy“, „bezpečná peněženka“. Uslyšíte-li kteroukoli, zavěste a volejte na číslo z oficiálního webu.
 10. **Pokud váháte, jděte k daňovému poradci** před jarem, ne po podání. Je to levnější než opravovat přiznání.
@@ -12661,11 +12661,11 @@ Key facts: −40 % - биткоин в кронах с 1.1 по 19.12.2026; 11 -
 
 Для тех, кто за год не превысил 100 000 крон выручки или продавал только то, что держал дольше трёх лет, ничего подавать по этим сделкам не нужно. Для остальных это главная дата года.
 
-### 30 апреля или конец июня: первый отчёт бирж налоговой
+### 30 апреля: первый отчёт бирж налоговой
 
 Здесь надо быть аккуратными, потому что источники расходятся. Директива DAC8 требует, чтобы налоговые службы стран ЕС впервые обменялись данными до **30 сентября 2027 года**. До этого чешские провайдеры должны отчитаться перед Специализированным финансовым управлением за 2026 год. В проекте закона и в сообщениях Финансовой службы от декабря 2025 года фигурировало **30 апреля 2027 года**. Банковский портал banky.cz в октябре писал, что в самом тексте статьи срок до 30 апреля, а пояснительная записка считает с 30 июня. А ЧТК 18 декабря, в день голосования в Палате, пишет про срок «не позднее конца июня».
 
-Мы проверили исходный правительственный законопроект ([sněmovní tisk 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)): «Oznámení se podává do 30. dubna kalendářního roku následujícího po oznamovaném období». Значит, по законопроекту первый отчёт за 2026 год — до **30 апреля 2027 года**; «конец июня» есть в общей части пояснительной записки и в сообщении ЧТК о принятом законе. Текст, который Палата депутатов приняла 18 декабря 2026 года, мы не проверяли, поэтому срок уточните после подписи закона; впереди Сенат и подпись президента. Для вас, как для клиента, это не обязанность: DAC8 возлагает обязанности на провайдеров, а не на частных лиц. Но данные за **весь** 2026 год уже собираются, так что ваши выписки и ваша декларация должны совпадать.
+Мы проверили исходный правительственный законопроект ([sněmovní tisk 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)): «Oznámení se podává do 30. dubna kalendářního roku následujícího po oznamovaném období». Мы прочитали и поправки со стенограммой: ни одна не касается § 15zg, в голосовании 18 декабря 2026 года прошли только две другие, а закон Палата приняла (104 голоса за, против никого). Значит, первый отчёт за 2026 год — до **30 апреля 2027 года**; «конец июня» было только в пояснительной записке и в сообщении ЧТК. Итоговый текст пока не опубликован, закону ещё нужны Сенат и подпись президента. Для вас, как для клиента, это не обязанность: DAC8 возлагает обязанности на провайдеров, а не на частных лиц. Но данные за **весь** 2026 год уже собираются, так что ваши выписки и ваша декларация должны совпадать.
 
 ### Дальше: не 2027, а дальше
 
@@ -12704,7 +12704,7 @@ Key facts: −40 % - биткоин в кронах с 1.1 по 19.12.2026; 11 -
 4. **Проверьте, где лежат ваши стейблкоины.** Если там USDT или другой токен без MiCA-статуса, решите заранее, продавать ли его на бирже или выводить на свой кошелёк, пока не наступил «последний день».
 5. **Проверьте каждую биржу по юридическому лицу** в реестре ESMA или ЧНБ. Название приложения и название компании из договора могут отличаться. Инструкция: [как проверить лицензию](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/).
 6. **Подготовьте документы для банка**: договор с биржей, выписку о выводе, подтверждение, что счёт на бирже на ваше имя. Спокойнее, когда папка уже собрана.
-7. **Выпишите даты на 2027 год** в календарь: 8 января (стейблкоины), 1 апреля, 3 мая и 1 июля (декларация), 30 апреля (первый отчёт бирж по DAC8 за 2026 год, срок по § 15zg исходного законопроекта, по данным ЧТК может быть и конец июня; закон ещё должны рассмотреть Сенат и президент).
+7. **Выпишите даты на 2027 год** в календарь: 8 января (стейблкоины), 1 апреля, 3 мая и 1 июля (декларация), 30 апреля (первый отчёт бирж по DAC8 за 2026 год, срок по § 15zg в редакции, принятой Палатой 18.12.2026; закон ещё должны рассмотреть Сенат и президент).
 8. **Проверьте безопасность**: двухфакторная защита не по SMS, seed-фраза записана и не лежит в фото в облаке, адреса для вывода занесены в белый список биржи. Если вы всё ещё не знаете, где хранить, [наш гид по кошелькам](https://cryptoczechia.com/ru/stati/bitkoin-koshelek/) поможет.
 9. **Запомните три фразы мошенников**: «срочно», «служба безопасности биржи», «безопасный кошелёк». Услышали любую из них, кладите трубку и звоните по номеру с официального сайта.
 10. **Если сомневаетесь, идите к налоговому консультанту** до весны, а не после подачи. Это дешевле, чем исправлять декларацию.
