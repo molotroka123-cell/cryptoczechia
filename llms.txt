@@ -347,9 +347,9 @@ Latest update: 22 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Modular AI Reference Shards (100–200 KB each, recommended for RAG)
 - [English Guides: Crypto Tax, MiCA Regulation & Research (237 KB)](https://cryptoczechia.com/llms-en-tax-reg.txt)
-- [English Guides: Markets, Czech Banks, Security & Prague Life (238 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
+- [English Guides: Markets, Czech Banks, Security & Prague Life (240 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
 - [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (235 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
-- [České průvodce: Trhy, banky, bezpečnost a život v Praze (237 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
+- [České průvodce: Trhy, banky, bezpečnost a život v Praze (235 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
 - [Русские гайды: Налоги на крипту, MiCA регулирование и исследования (236 KB)](https://cryptoczechia.com/llms-ru-nalogi-regulirovanie.txt)
 - [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (244 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)
 

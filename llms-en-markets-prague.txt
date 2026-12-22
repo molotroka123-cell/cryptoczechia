@@ -252,6 +252,102 @@ Sources:
 
 ---
 
+## Special issue 5: fuel caps end, a permit trap and an old phone as a wallet
+URL: https://cryptoczechia.com/articles/issue-5-fuel-caps-end-czech-permit-trap-2026/ | Category: praha | Updated: 2026-12-22
+
+Two things end in Czechia on 31 December: the price cap on fuel and the lower tax on diesel. For diesel that means 2.35 CZK more per litre if filling stations pass on the whole tax. The tax on petrol does not change.
+
+The second story matters more than the price at the pump. Interior Ministry offices are only partly working after the cyberattack, and many people have concluded that every deadline is on hold. It is not. If your application can go by post, the clock keeps running, and you can miss it right in the middle of the holidays.
+
+The third one is short. Plenty of people will find a new phone under the tree. Can the old one become a crypto wallet?
+
+> **Key takeaway:** from 1 January 2027 there is no fuel price cap, diesel tax is 2.35 CZK a litre higher including VAT, and petrol tax stays the same. Extensions of long-term residence and employee cards are accepted by post, and the deadline does not stop. If your permit ends between 24 and 28 December, post the letter on 23 December.
+
+Key facts: 2.35 CZK - extra tax per litre of diesel including VAT from 1 January; 2.8% - average rise in the regulated part of the electricity price; 17 - ministry offices for foreigners open on the 22 December list; 131 CZK - registered A4 letter up to 500 g with a delivery receipt
+
+## Story 1. Money: petrol without a cap and the power bill in the new year
+
+![Story cover: BENZÍN, petrol without a cap](img:iss5-benzin "Petrol without a cap. Collage by CryptoCzechia.")
+
+*Led by Daniil Samsonov, analytics and crypto markets editor.*
+
+### What the government decided
+
+On Monday 21 December the cabinet [decided](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-rozhodla-o-ukonceni-regulace-cen-pohonnych-h-66310) that both temporary measures end on 31 December. The Finance Ministry will stop announcing maximum prices, and stations will again set their own margins. Diesel tax returns to its usual rate of 9.95 CZK a litre from 8.011 CZK now. The difference is 1.939 CZK, or 2.35 CZK with VAT.
+
+The tax part does not touch petrol. Its excise duty was never cut, so there is nothing to put back. Petrol only loses the cap.
+
+| | Petrol | Diesel |
+|---|---|---|
+| Average price on 20 December (CCS) | 37.55 CZK | 39.21 CZK |
+| Cap for 23 December | 39.09 CZK | 40.76 CZK |
+| Tax from 1 January | no change | 2.35 CZK a litre more, with VAT |
+| Cap from 1 January | none | none |
+
+The average station already sells below the cap, so ending it does not have to push the average up. But the upper limit is gone, and an expensive motorway station can become more expensive still.
+
+### Why January may surprise you
+
+Something similar happened in summer. The cap and the tax cut ended on 19 July. According to the [Czech Statistical Office](https://data.csu.gov.cz/opendata/sady/CENPHMT/distribuce/csv), a litre of diesel cost 36.79 CZK on average on 13 July and 41.30 CZK on 20 July. That is 4.51 CZK more in a week, almost twice the tax itself. Wholesale prices were rising in the same days, though, so the tax alone is not to blame.
+
+Nobody knows what January will bring. July is a warning, not a forecast.
+
+### What it does to your wallet
+
+Take someone who commutes from outside Prague: 15,000 km a year at 6 litres per 100 km. That is 900 litres of diesel. If the full tax reaches the pump, driving will cost **2,115 CZK more a year**, or 176 CZK a month. Every 100 km gets 14.10 CZK dearer.
+
+Is it worth filling up on 31 December? A full 50-litre tank of diesel saves 117.50 CZK, once. A 50 km detour to a cheaper station eats the whole saving. With petrol there is no tax reason to hurry.
+
+Do not stock canisters in the cellar of a block of flats. In a private or row garage you [may keep](https://www.zakonyprolidi.cz/cs/2001-246) at most 40 litres of fuel for passenger cars, in unbreakable portable containers. In a shared garage, only what is in the tank.
+
+### Power and gas: fixed contracts rise too
+
+The part of the bill set by the regulator also changes on 1 January. The [regulated price](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027) of electricity for homes and small firms goes up by 2.8% on average, and of gas by 3.6%. Fixed contracts are included. Your whole bill will not rise by 2.8%: the regulated part is about 35% of the electricity price and 20% of the gas price.
+
+Our calculation from the regulator's tariffs, including VAT:
+
+| Household | Rise of the regulated part per year |
+|---|---|
+| Flat, 2.1 MWh of electricity, Prague (PRE network) | 80 to 124 CZK |
+| The same flat, EG.D network | 166 to 268 CZK |
+| The same flat, ČEZ network | 249 to 322 CZK |
+| House heated with gas, 20 MWh | 186 to 648 CZK |
+
+The spread depends on your main breaker and your network. It hurts far more when the supplier itself raises prices. Czech media report that ČEZ customers without a fixed price will see electricity for an ordinary flat go from 3,860 to 4,190 CZK per MWh. E.ON speaks of about 1,800 CZK a year at 2.2 MWh.
+
+### Your supplier raised the price: when you can leave
+
+- **Until the end of 22 December.** If a supplier raises its own price from 1 January, you can end the contract without a penalty up to the tenth day before the rise. Here that is 22 December, and it is enough to send the notice that day ([section 11a of the Energy Act](https://www.zakonyprolidi.cz/cs/2000-458)).
+- **After 22 December.** An open-ended contract can be ended in the usual way, with three months' notice counted from the first day of the next month. If your notice is delivered by 31 December, the contract ends on 31 March 2027.
+- **You were not properly told?** Object in writing. A rise that was not announced by the rules does not apply once you object, and the old price stays.
+- **Only the regulated part went up?** That is no reason to leave without a penalty, because it is the same with every supplier.
+
+One more step takes a minute: photograph your meters on 31 December. You can report the reading (electricity within 30 days, gas within 14), and your use before New Year is then billed at the old price instead of being estimated from an average profile. Our [guide to utility bills](https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/) explains the yearly settlement, and [what changes on 1 January](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/) covers the rest.
+
+## Story 2. Law: the permit trap, or the deadline nobody stopped
+
+Full article: https://cryptoczechia.com/articles/issue-5-fuel-caps-end-czech-permit-trap-2026/
+
+Sources:
+- [maximum prices](https://mf.gov.cz/cs/kontrola-a-regulace/cenova-regulace-a-kontrola/maximalni-pripustne-ceny-benzinu-a-nafty)
+- [the ministry's emergency page](https://mv.gov.cz/_vypadek/krizova-pracoviste-pro-cizince.html)
+- [Act No. 326/1999](https://www.zakonyprolidi.cz/cs/1999-326)
+- [decided](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/vlada-rozhodla-o-ukonceni-regulace-cen-pohonnych-h-66310)
+- [Czech Statistical Office](https://data.csu.gov.cz/opendata/sady/CENPHMT/distribuce/csv)
+- [may keep](https://www.zakonyprolidi.cz/cs/2001-246)
+- [regulated price](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
+- [section 11a of the Energy Act](https://www.zakonyprolidi.cz/cs/2000-458)
+- [In 2023](https://www.zakonyprolidi.cz/judikat/msph/3-a-61-2022-24)
+- [list of offices by district](https://mv.gov.cz/_vypadek/prilohy/pracoviste-pro-cizince.pdf)
+- [Novinky, CCS average prices](https://www.novinky.cz/clanek/ekonomika-regulace-cen-benzinu-a-nafty-od-noveho-roku-skonci-40614955)
+- [Měšec, supplier prices](https://www.mesec.cz/clanky/energie-zdrazi-u-peti-dodavatelu-prehled-novych-cen-a-dopadu-na-domacnosti/)
+- [bitcoin.org, securing your wallet](https://bitcoin.org/en/secure-your-wallet)
+- [18 December](https://www.facebook.com/oampMV.IPC)
+- [110 branches in the whole country](https://www.ceskaposta.cz/-/oteviraci-doba-post-o-vanocnich-svatcich-silvestru-a-novem-roce-2026_2027)
+- [in the settings](https://support.google.com/android/answer/7680439?hl=en)
+
+---
+
 ## Czech rental deposit: how to get your kauce back, deadlines, deductions and what to do if the landlord stalls
 URL: https://cryptoczechia.com/articles/rental-deposit-czech-republic-how-to-get-it-back-2026/ | Category: praha | Updated: 2026-12-21
 
@@ -2415,69 +2511,5 @@ Full article: https://cryptoczechia.com/articles/return-christmas-gift-czech-rep
 Sources:
 - [§ 1829 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89)
 - [ČOI](https://www.coi.gov.cz/pro-spotrebitele/mimosoudni-reseni-spotrebitelskych-sporu-adr/)
-
----
-
-## Christmas scams in Czechia 2026: fake e-shops, courier SMS and bazaar fraud — how to spot them
-URL: https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/ | Category: bezpecnost | Updated: 2026-12-20
-
-**On 30 November 2026 Česká pošta warned about an e-mail claiming a parcel is waiting and that you must pay 647 CZK "via a link".** Such messages arrive right now, when people really are expecting gifts and do not stop to question a delivery notice.
-
-> **Key points:** Before Christmas the most common traps are fake parcel SMS and e-mails, fake e-shops and bazaar "buyers" asking for card details. The ČNB runs no "safe accounts", and neither the police nor a bank will ask for a payment through a bitcoin ATM. If you have already paid, call your bank at once, then the police on 158.
-
-Scammers invent nothing new. They use haste, low prices and trust in familiar brands. Below are seven schemes from official warnings by [Policie ČR](https://www.policie.cz/), the [ČOI](https://www.coi.gov.cz/), the [ČNB](https://www.cnb.cz/) and carriers, a checklist and the steps after a payment.
-
-## 📦 1. SMS or e-mail "about a parcel" with a link
-
-In December 2025 Policie ČR noted that before Christmas fake e-mails and SMS "from Česká pošta" or couriers become more common. They ask you to "complete personal data" or "pay postage". The link leads to a fake page that harvests card details.
-
-Česká pošta lists specific waves on its website: an SMS of 7 October 2026 about a parcel held at customs with a 220.99 EUR payment, an SMS of 1 October about a "missing signature" and an e-mail of 12 October about a "debt" of 3,000 CZK for local delivery. The post office stresses it is not the author of these messages.
-
-Carriers say the same. PPL never asks for surcharges (only cash on delivery you ordered is paid) and its SMS come from the sender "PPL" with a link to ppl.cz. A link outside the official domain is a clear sign of fraud. More warning signs are collected in [Scam SMS in Czechia: how to spot them](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/).
-
-## 2. A fake e-shop with prices that are too low
-
-Police advise watching for suspiciously low prices and checking reviews, contacts and the exact web address. A shop with no contacts or no terms and conditions is a warning in itself.
-
-The Czech Trade Inspection (ČOI) keeps a list called "Rizikové e-shopy" (risky e-shops). It includes sites with no operator contact, non-EU operators that break legal duties, and shops that draw many complaints. The newest entry on the list is dated 8 December 2026. The ČOI also stresses that a shop missing from the list is not guaranteed safe.
-
-## 3. A fake buyer on a bazaar
-
-On Vinted, Bazoš or Facebook Marketplace a "buyer" contacts you and asks for your payment card details. Policie ČR advises never entering passwords or card data, meaning the PIN and CVC, anywhere.
-
-Police also describe a 2022 case from Děčín: a woman shared her account and card details in a marketplace chat, the fraudster got into her internet banking and tried to send 160,000 CZK in total. The bank blocked the account in time.
-
-## 4. A fake seller: payment in advance
-
-The other side: a "seller" offers goods at a good price and asks for a deposit. Police advise never paying in advance, checking the seller's phone and address, and opening a cash-on-delivery parcel before accepting it. Police also warn about parcels nobody ordered and different goods inside.
-
-## 🏦 5. The fake banker and the "safe account"
-
-On 5 May 2026 the ČNB reminded the public that it runs no "safe accounts". Fraudsters misuse the name of the ČNB and its staff, send forged documents and claim your account is at risk. Some tell victims not to cooperate with bank staff when withdrawing cash.
-
-According to the ČNB, its employees never contact people about fraud, never ask you to withdraw money, move it to a "safe account" or install remote-access software. Police add that neither they nor a bank will ever ask for a payment through a bitcoin ATM. More in [Crypto scams in Czechia](https://cryptoczechia.com/articles/crypto-scams-czech-republic/).
-
-On 2 December 2026 police in the Plzeň region said the biggest losses, almost 2 million CZK, came from fake bankers and fake investments. They also advise not to accept or pay for parcels you did not order, and to choose cash on delivery with unknown shops.
-
-## 6. "Investments" with a celebrity in the ad
-
-On 12 February 2026 the ČNB warned about a fake report imitating a news programme that used the likeness of the governor and the prime minister to promote an investment platform. The photos were AI-generated and the aim was to steal passwords and card details.
-
-Beware of ads where a famous person promises quick profit, and of counters such as "7 places left". Check any firm offering financial services in the ČNB database of regulated entities. See [ČNB register and warnings](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/) and [How to check a crypto service licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
-
-## 7. A message from "Delivery Service" in a chat app
-
-Police in Štětí handled the case of a woman who got a message from "Delivery Service" in a messaging app demanding a fee for document processing and a "tracking chip" for a parcel from abroad. She paid and the fraudster demanded further "transport" fees. Her bank stopped the second transfer.
-
-Scammers target people who are waiting for parcels. Know [which shops are open over the holidays](https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/) and the rules for [returning a gift within 14 days](https://cryptoczechia.com/articles/return-christmas-gift-czech-republic-14-days/) before you order. For what to do in the capital, see [Christmas in Prague 2026 (in Czech)](https://cryptoczechia.com/cs/clanky/vanoce-v-praze-2026-program-trhy-akce-pro-deti/).
-
-## Checklist: how to spot a scam
-
-Full article: https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/
-
-Sources:
-- [ČOI](https://www.coi.gov.cz/)
-- [ČNB](https://www.cnb.cz/)
-- [Policie ČR](https://www.policie.cz/)
 
 ---
