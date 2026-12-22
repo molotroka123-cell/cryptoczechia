@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-22. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-23. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
 URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
@@ -259,7 +259,7 @@ Sources:
 ---
 
 ## Speciál 5: benzin bez stropu, past vnitra a starý telefon místo peněženky
-URL: https://cryptoczechia.com/cs/clanky/vydani-5-benzin-bez-stropu-past-vnitra-2026/ | Category: praha | Updated: 2026-12-22
+URL: https://cryptoczechia.com/cs/clanky/vydani-5-benzin-bez-stropu-past-vnitra-2026/ | Category: praha | Updated: 2026-12-23
 
 S koncem prosince skončí v Česku hned dvě věci: cenový strop na pohonné hmoty a nižší daň z nafty. U nafty to znamená o 2,35 Kč na litr víc, pokud pumpy přenesou celou daň na nás. U benzinu se daň nemění.
 
@@ -290,7 +290,7 @@ Benzinu se daňová část netýká. Spotřební daň z něj nikdo nesnížil, t
 | Daň od 1. ledna | beze změny | o 2,35 Kč na litr víc včetně DPH |
 | Strop od 1. ledna | není | není |
 
-Průměrná cena je už teď pod stropem. Samotný konec stropu tedy průměr zvednout nemusí. Pokud se ale celá daň promítne do ceny, vychází z dnešních 39,21 Kč u nafty zhruba 41,56 Kč. Horní hranice ale zmizí a drahá pumpa u dálnice může být ještě dražší.
+Průměrná cena je už teď pod stropem. Samotný konec stropu tedy průměr zvednout nemusí. Pokud se ale celá daň promítne do ceny, vychází z průměrných 39,21 Kč u nafty zhruba 41,56 Kč. Horní hranice ale zmizí a drahá pumpa u dálnice může být ještě dražší.
 
 ### Proč může leden překvapit
 
@@ -323,8 +323,8 @@ Rozptyl závisí na jističi a na síti. Mnohem víc zabolí, když zdraží sá
 
 ### Dodavatel zdražil: kdy můžete odejít
 
-- **Do konce dne 22. prosince.** Zvyšuje-li dodavatel od 1. ledna svou cenu, můžete smlouvu ukončit bez sankce do desátého dne před zdražením. Pro zdražení od 1. ledna je to 22. prosinec a stačí v ten den oznámení odeslat ([§ 11a energetického zákona](https://www.zakonyprolidi.cz/cs/2000-458)). Nejdřív si ale vyberte nového dodavatele, bez smlouvy zůstat nechcete.
-- **Po 22. prosinci.** Smlouvu na dobu neurčitou lze vypovědět řádně, s tříměsíční výpovědní dobou od prvního dne dalšího měsíce. Doručíte-li výpověď do 31. prosince, smlouva skončí 31. března 2027.
+- **Odejít bez sankce kvůli zdražení od 1. ledna už nejde.** Lhůta skončila 22. prosince, zákon ji dává do desátého dne před zdražením ([§ 11a energetického zákona](https://www.zakonyprolidi.cz/cs/2000-458)). Odeslali jste oznámení včas? Schovejte si potvrzení o odeslání.
+- **Běžná výpověď zůstává.** Smlouvu na dobu neurčitou lze vypovědět řádně, s tříměsíční výpovědní dobou od prvního dne dalšího měsíce. Doručíte-li výpověď do 31. prosince, smlouva skončí 31. března 2027.
 - **Dodavatel vás řádně neupozornil?** Písemně namítněte neúčinnost změny. Zdražení, které nebylo oznámeno podle pravidel, pak neplatí a zůstává původní cena.
 - **Zdražila jen regulovaná část?** To důvod k odchodu bez sankce není, platí totiž pro všechny dodavatele.
 

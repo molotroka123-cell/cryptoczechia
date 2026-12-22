@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Markets, Czech Banks, Security & Prague Life
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-22. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-23. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not
 URL: https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/ | Category: trhy | Updated: 2026-12-05
@@ -253,7 +253,7 @@ Sources:
 ---
 
 ## Special issue 5: fuel caps end, a permit trap and an old phone as a wallet
-URL: https://cryptoczechia.com/articles/issue-5-fuel-caps-end-czech-permit-trap-2026/ | Category: praha | Updated: 2026-12-22
+URL: https://cryptoczechia.com/articles/issue-5-fuel-caps-end-czech-permit-trap-2026/ | Category: praha | Updated: 2026-12-23
 
 Two things end in Czechia on 31 December: the price cap on fuel and the lower tax on diesel. For diesel that means 2.35 CZK more per litre if filling stations pass on the whole tax. The tax on petrol does not change.
 
@@ -284,7 +284,7 @@ The tax part does not touch petrol. Its excise duty was never cut, so there is n
 | Tax from 1 January | no change | 2.35 CZK a litre more, with VAT |
 | Cap from 1 January | none | none |
 
-The average station already sells below the cap, so ending it does not have to push the average up. If the whole tax reaches the pump, though, today's 39.21 CZK for diesel becomes about 41.56 CZK. But the upper limit is gone, and an expensive motorway station can become more expensive still.
+The average station already sells below the cap, so ending it does not have to push the average up. If the whole tax reaches the pump, though, the average 39.21 CZK for diesel becomes about 41.56 CZK. But the upper limit is gone, and an expensive motorway station can become more expensive still.
 
 ### Why January may surprise you
 
@@ -317,8 +317,8 @@ The spread depends on your main breaker and your network. It hurts far more when
 
 ### Your supplier raised the price: when you can leave
 
-- **Until the end of 22 December.** If a supplier raises its own price from 1 January, you can end the contract without a penalty up to the tenth day before the rise. Here that is 22 December, and it is enough to send the notice that day ([section 11a of the Energy Act](https://www.zakonyprolidi.cz/cs/2000-458)). Choose a new supplier first, so you are not left without a contract.
-- **After 22 December.** An open-ended contract can be ended in the usual way, with three months' notice counted from the first day of the next month. If your notice is delivered by 31 December, the contract ends on 31 March 2027.
+- **It is too late to leave without a penalty over a rise from 1 January.** That deadline passed on 22 December, because the law gives you until the tenth day before the rise ([section 11a of the Energy Act](https://www.zakonyprolidi.cz/cs/2000-458)). Did you send your notice in time? Keep the proof of sending.
+- **The usual notice still works.** An open-ended contract can be ended at any time, with three months' notice counted from the first day of the next month. If your notice is delivered by 31 December, the contract ends on 31 March 2027.
 - **You were not properly told?** Object in writing. A rise that was not announced by the rules does not apply once you object, and the old price stays.
 - **Only the regulated part went up?** That is no reason to leave without a penalty, because it is the same with every supplier.
 
