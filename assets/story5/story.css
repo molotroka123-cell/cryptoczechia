@@ -222,3 +222,17 @@ html.has-gl { touch-action: manipulation; -webkit-user-select: none; user-select
 
 /* words over bright rooms on a phone: a deeper pool of shade */
 @media (max-width: 899px) { .beat::before { background: radial-gradient(closest-side, rgba(3, 3, 8, .8) 0%, rgba(3, 3, 8, .62) 50%, rgba(3, 3, 8, 0) 100%); } .beat.at-cover::before { background: radial-gradient(closest-side, rgba(3, 3, 6, .5) 0%, rgba(3, 3, 6, .34) 50%, rgba(3, 3, 6, 0) 100%); } }
+
+/* Codex audit 22.12.2026 */
+/* the text is there until the film runs, so a lost script never leaves an endless spinner; the first picture is the cover itself */
+.read { display: block; } html.boot-on .read { display: none; } html.is-read .read, html.no-gl .read { display: block; }
+.boot { background: #07070a url(iss5-cover-tall.webp) center / cover no-repeat; } .boot i { background: rgba(0, 0, 0, .35); }
+@media (min-aspect-ratio: 4/5) { .boot { background-image: url(iss5-cover-full.webp); background-position: 50% 0; } }
+html:not(.boot-on) .boot { animation: bootGone .4s 9s forwards; } @keyframes bootGone { to { opacity: 0; visibility: hidden; } }
+/* the way to the text from the first moment */
+.totext { position: fixed; z-index: 30; left: calc(var(--pad) + env(safe-area-inset-left, 0px)); top: calc(env(safe-area-inset-top, 0px) + 14px); min-height: 40px; display: inline-flex; align-items: center; font: 600 1rem/1 "Onest", system-ui, sans-serif; color: #fff; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .28em; text-shadow: 0 1px 10px rgba(0, 0, 0, .8); transition: opacity .3s, visibility 0s; }
+html.is-away .totext, html.is-read .totext { opacity: 0; visibility: hidden; transition: opacity .3s, visibility 0s .3s; }
+/* small tablets held upright */
+@media (min-width: 600px) and (max-width: 899px) { html .beat h1, html .beat h2, html .at-cover h1 { font-size: 5rem; } html .beat h2.sm { font-size: 3.8rem; } .beat { max-width: 34rem; } }
+@media (max-width: 899px) { .beat::before { background: radial-gradient(closest-side, rgba(3, 3, 8, .88) 0%, rgba(3, 3, 8, .74) 55%, rgba(3, 3, 8, 0) 100%); } .beat.at-cover::before { background: radial-gradient(closest-side, rgba(3, 3, 6, .5) 0%, rgba(3, 3, 6, .34) 50%, rgba(3, 3, 6, 0) 100%); } }
+@media (min-width: 900px) { .beat::before { background: radial-gradient(closest-side, rgba(3, 3, 8, .74) 0%, rgba(3, 3, 8, .56) 52%, rgba(3, 3, 8, 0) 100%); } }

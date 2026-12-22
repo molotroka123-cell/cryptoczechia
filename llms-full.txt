@@ -3716,7 +3716,7 @@ In practice this means exchanges in the EU will stop offering non-compliant stab
 
 The return for 2026 is filed in 2027. Deadlines: **1 April 2027** on paper, **3 May 2027** electronically (1 May falls on a Saturday, so the deadline moves to Monday) and **1 July 2027** through a tax adviser. The tax is payable the same day. Details: [return deadlines for 2026](https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/).
 
-Whoever stayed under CZK 100,000 of proceeds for the year, or sold only what they held for more than three years, has nothing to file for those sales. For everyone else it is the main date of the year.
+If your proceeds for the year stayed under CZK 100,000 (not counting electronic money tokens such as USDC and EURC), or you sold only what you had held for more than three years and stayed within CZK 40 million, that income is exempt and does not go into the return. For everyone else it is the main date of the year.
 
 ### 30 April: the first exchange reports to the tax office
 
@@ -3846,7 +3846,7 @@ The two topics look far apart, but one question joins them: where is your money 
 
 ### Is crypto taxed in Czechia in 2026?
 
-Tax is payable only when neither of two tests is met: proceeds from sales in the year exceeded CZK 100,000 and the holding period is no longer than three years. Taxable profit is taxed at 15 % (23 % above the higher-rate threshold). The amount-based exemption does not cover electronic money tokens such as USDC and EURC.
+Tax is payable when neither of two tests is met: proceeds from sales in the year exceeded CZK 100,000 and the holding period is no longer than three years. The three-year test has a ceiling of CZK 40 million of exempt income a year, and the rest is taxed. Taxable profit is taxed at 15 % (23 % above the higher-rate threshold). The amount-based exemption does not cover electronic money tokens such as USDC and EURC.
 
 ### When is the tax return for 2026 due?
 
@@ -8249,7 +8249,7 @@ V praxi to znamená, že burzy v EU přestanou klientům nabízet nevyhovující
 
 Přiznání za rok 2026 se podává v roce 2027. Termíny: **1. dubna 2027** v listinné podobě, **3. května 2027** elektronicky (1. květen vychází na sobotu, proto se lhůta posouvá na pondělí) a **1. července 2027** přes daňového poradce. Daň se platí ve stejný den. Podrobně: [termíny přiznání za rok 2026](https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/).
 
-Kdo za rok nepřekročil 100 000 Kč tržeb nebo prodával jen to, co držel déle než tři roky, nemusí k těmto obchodům nic podávat. Pro ostatní je to hlavní datum roku.
+Pokud tržby za rok nepřekročily 100 000 Kč (bez tokenů elektronických peněz, jako jsou USDC a EURC) nebo jste prodávali jen to, co jste drželi déle než tři roky, a vešli se do 40 mil. Kč, jsou tyto příjmy osvobozené a do přiznání nepatří. Pro ostatní je to hlavní datum roku.
 
 ### 30. dubna: první hlášení burz finanční správě
 
@@ -8379,11 +8379,11 @@ Obě témata se zdají vzdálená, ale spojuje je jedna otázka: kam míří va�
 
 ### Zdaňují se kryptoměny v Česku v roce 2026?
 
-Daň se platí jen tehdy, když není splněn ani jeden ze dvou testů: příjmy z prodejů za rok překročily 100 000 Kč a zároveň doba držení není delší než tři roky. Zdanitelný zisk se zdaňuje sazbou 15 % (23 % nad hranicí zvýšené sazby). Osvobození podle částky se netýká tokenů elektronických peněz, jako jsou USDC a EURC.
+Daň se platí, když není splněn ani jeden ze dvou testů: příjmy z prodejů za rok překročily 100 000 Kč a zároveň doba držení není delší než tři roky. Tříletý test má strop 40 mil. Kč osvobozených příjmů ročně, zbytek se daní. Zdanitelný zisk se zdaňuje sazbou 15 % (23 % nad hranicí zvýšené sazby). Osvobození podle částky se netýká tokenů elektronických peněz, jako jsou USDC a EURC.
 
 ### Kdy podat přiznání za rok 2026?
 
-1. dubna 2027 v listinné podobě, 3. května 2027 elektronicky a 1. července 2027 přes daňového poradce. Daň je třeba zaplatit ve stejný den.
+Do 1. dubna 2027 v listinné podobě, do 3. května 2027 elektronicky a do 1. července 2027 přes daňového poradce. Daň je třeba zaplatit ve stejný den.
 
 ### Co je DAC8 a týká se mě?
 
@@ -12659,7 +12659,7 @@ Key facts: −40 % - биткоин в кронах с 1.1 по 19.12.2026; 11 -
 
 Декларацию за 2026 год подают в 2027-м. Сроки: **1 апреля 2027** на бумаге, **3 мая 2027** электронно (1 мая приходится на субботу, поэтому срок сдвигается на понедельник) и **1 июля 2027** через налогового консультанта. Налог платится в тот же день. Подробнее: [сроки декларации за 2026 год](https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-god-sroki/).
 
-Для тех, кто за год не превысил 100 000 крон выручки или продавал только то, что держал дольше трёх лет, ничего подавать по этим сделкам не нужно. Для остальных это главная дата года.
+Если за год выручка не превысила 100 000 крон (без токенов электронных денег вроде USDC и EURC) или вы продавали только то, что держали дольше трёх лет, и уложились в 40 млн крон, эти доходы освобождены и в декларацию не идут. Для остальных это главная дата года.
 
 ### 30 апреля: первый отчёт бирж налоговой
 
@@ -12789,7 +12789,7 @@ Deloitte называет не все районы: Праги 5, 6, 7 и 9 в �
 
 ### Облагается ли налогом крипта в Чехии в 2026 году?
 
-Налог платится, только если не выполнен ни один из двух тестов: доход от продаж за год превысил 100 000 крон, и при этом срок владения не больше трёх лет. Облагаемая прибыль идёт по ставке 15 % (23 % выше порога повышенной ставки). Освобождение по сумме не касается токенов электронных денег, таких как USDC и EURC.
+Налог платится, если не выполнен ни один из двух тестов: доход от продаж за год превысил 100 000 крон, и при этом срок владения не больше трёх лет. Для трёхлетнего теста есть предел: 40 млн крон освобождённого дохода в год, остальное облагается. Облагаемая прибыль идёт по ставке 15 % (23 % выше порога повышенной ставки). Освобождение по сумме не касается токенов электронных денег, таких как USDC и EURC.
 
 ### Когда подавать декларацию за 2026 год?
 
