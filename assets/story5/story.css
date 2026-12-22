@@ -83,7 +83,7 @@ a { color: inherit; }
 
 /* progress: one hairline at the top, moved by the scroll, nothing else */
 .prog { position: fixed; z-index: 20; left: 0; right: 0; top: 0; height: 2px; pointer-events: none;
-  background: linear-gradient(90deg, var(--accent), #ff9a5c); transform-origin: 0 50%; transform: scaleX(var(--p)); opacity: .9; }
+  background: linear-gradient(90deg, var(--accent), #ff9a5c); transform-origin: 0 50%; transform: scaleX(0); opacity: .9; }
 
 /* close: a small round control back to the article, thumb-size touch area */
 .close { position: fixed; z-index: 30; top: calc(10px + var(--sat)); right: calc(10px + var(--sar)); width: 44px; height: 44px; border-radius: 50%;
@@ -207,3 +207,18 @@ html.f2 .beat h1, html.f2 .beat h2, html.f2 .days b { font-family: "Unbounded", 
 html.f2 .beat h1, html.f2 .beat h2 { font-size: clamp(1.9rem, 9.3vw, 4.6rem); margin-bottom: .36em; } html.f2 .at-cover h1 { font-size: clamp(2.1rem, 10.4vw, 5rem); } html.f2 .beat h2.sm { font-size: clamp(1.6rem, 7.4vw, 3.4rem); } html.f2 .days b { font-size: 1.05rem; }
 html.f3 .beat h1, html.f3 .beat h2, html.f3 .days b { font-family: "Montserrat", sans-serif; font-weight: 900; text-transform: none; letter-spacing: -.04em; line-height: .96; }
 html.f3 .beat h1, html.f3 .beat h2 { font-size: clamp(2.3rem, 11.4vw, 5.6rem); margin-bottom: .32em; } html.f3 .at-cover h1 { font-size: clamp(2.6rem, 12.6vw, 6rem); } html.f3 .beat h2.sm { font-size: clamp(1.8rem, 8.6vw, 3.8rem); } html.f3 .days b { font-size: 1.2rem; }
+
+html.has-gl { touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+
+/* art director 22.12.2026: no heading breaks inside a word, words never touch the pictures on wide screens */
+.beat h1, .beat h2, .beat h3 { overflow-wrap: normal; word-break: keep-all; line-height: .86; }
+.beat h2.sm { font-size: clamp(2.7rem, 12.5vw, 4.6rem); }
+@media (min-width: 900px) {
+  html .beat h1, html .beat h2, html .beat h3, html .at-cover h1 { font-size: clamp(4rem, 6.8vw, 8.8rem); }
+  html .beat h2.sm { font-size: clamp(3.6rem, 5.4vw, 6.4rem); }
+  .beat { max-width: min(44rem, 46vw); } .at-c { width: min(60rem, 100% - 2 * var(--pad)); max-width: none; } .at-cover { max-width: min(40rem, 32vw); top: auto; bottom: calc(var(--pad) + 40px); }
+  .beat p { font-size: 1.5rem; }
+}
+
+/* words over bright rooms on a phone: a deeper pool of shade */
+@media (max-width: 899px) { .beat::before { background: radial-gradient(closest-side, rgba(3, 3, 8, .8) 0%, rgba(3, 3, 8, .62) 50%, rgba(3, 3, 8, 0) 100%); } .beat.at-cover::before { background: radial-gradient(closest-side, rgba(3, 3, 6, .5) 0%, rgba(3, 3, 6, .34) 50%, rgba(3, 3, 6, 0) 100%); } }
