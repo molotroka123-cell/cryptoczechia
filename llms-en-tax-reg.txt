@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Crypto Tax, MiCA Regulation & Research
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-21. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-22. Index: https://cryptoczechia.com/llms.txt
 
 ## Week in Czechia: should Czechia cut crypto profit taxes and how AI is reshaping Czech jobs in 2026
 URL: https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/ | Category: dane | Updated: 2026-12-13
@@ -1893,6 +1893,86 @@ Sources:
 - [Financial Administration: Exemption of income from the paid transfer of crypto-assets (...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
 - [Financial Administration: Coordination committee 04/26, exemption of income from the tr...](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
 - [e-Sbírka: Act No. 32/2025 Coll.](https://e-sbirka.gov.cz/sb/2025/32)
+
+---
+
+## Czech Chamber of Deputies approves DAC8: crypto exchanges to report client transactions yearly
+URL: https://cryptoczechia.com/articles/czech-parliament-approves-dac8-crypto-exchanges-report-tax/ | Category: dane | Updated: 2026-12-22
+
+On Friday 18 December 2026 at 9:55 a.m. deputy speaker Barbora Urbanová put the act to a final vote, the one the Chamber had been working on since February. 126 deputies were present. **104 voted for, nobody against, 22 abstained.** The DAC8 amendment cleared its third reading.
+
+**The Czech Chamber of Deputies approved an amendment to Act No. 164/2013 Coll. on international cooperation in tax administration (print 98). It transposes the EU directive DAC8: crypto-asset service providers must report clients' transactions to the tax administration once a year.** Below, from primary sources: what exactly was voted, who is covered and what is reported, when the first report is due, the penalties and what remains before the act takes effect.
+
+Key facts: 104 - votes for, 0 against, 22 abstained; 98 - print number; 30.4.2027 - first reporting deadline, for 2026; CZK 1.5m - maximum fine for a provider
+
+> **In short.** On 18.12.2026 the Chamber approved the DAC8 act (vote no. 646, 104 for, 0 against). Exchanges and other crypto providers will file an annual notification on clients' transactions. The first reporting period is 2026, the deadline under section 15zg is 30.4.2027. The Senate has not yet dealt with it and the president has not signed.
+
+*General information, not legal or tax advice.*
+
+## What exactly was voted
+
+The government submitted the bill on 5 February 2026 as print 98. First reading was on 14 July, second on 3 December, third on 18 December at the 37th session. The whole path is on psp.cz ([print 98 page](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)).
+
+Vote no. 646 was the final one: the Chamber consented to the bill "as approved by the Chamber of Deputies". Six votes on amendments came before it, and all but two technical corrections from the budget committee failed ([transcript](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm), [final vote](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)):
+
+- shortening record keeping from 10 to 5 years: 53 for, 66 against;
+- a ban on sending abroad data on a client found to be tax resident only in Czechia: 42 for, 61 against;
+- no fine for failures caused by the act taking effect only during 2026: 53 for, 63 against;
+- a data protection package from deputy Michal Zuna (separate databases, access logs, independent verification of the system): 62 for, 61 against. With 125 present it missed by one vote.
+
+That matters: neither relief for providers nor extra data safeguards made it in. The act stays close to the government's text.
+
+## Who reports
+
+The act sorts providers into groups (section 15c). The following must report:
+
+- crypto-asset service providers licensed by the Czech National Bank;
+- providers that notified the ČNB under Article 60 of the MiCA regulation;
+- Czech branches of foreign providers;
+- crypto-asset operators (entities without a CASP licence that carry out exchange transactions for clients) with a registration duty in Czechia, and their branches.
+
+One point is easy to misread. The Czech act directly regulates those who operate from Czechia or hold a licence, a branch or a registration here. A foreign platform from another EU state reports in **its own** state, which passes the data on Czech residents to the Czech tax administration through automatic exchange. DAC8 also provides for registration of operators from outside the EU, but we could not establish from the Czech text how that will work for specific exchanges. That point remains unverified.
+
+## What data goes to the tax office
+
+Under section 15zf the notification contains:
+
+- on the client: name, address, state of tax residence, tax identification number (TIN) for each state, date and place of birth from the self-certification;
+- for each type of crypto-asset over the year: how much was bought and sold for ordinary money (amounts, units, number of transactions);
+- crypto-to-crypto exchanges at market value;
+- retail payments made in crypto;
+- transfers to and from the client, broken down by type where the provider knows it;
+- transfers to external addresses that the provider does not know to belong to another regulated provider.
+
+Annual totals are reported, not each trade on its own line. The provider does not compute your tax base; that is still on you.
+
+## When the first report is due
+
+Here we re-checked what we wrote earlier. The bill has a single deadline: the notification is filed **by 30 April of the calendar year following the reporting period** (section 15zg). The transitional provision (Article II, point 5) names **2026** as the first reporting period. So the first report, for 2026, is due by 30 April 2027. The Financial Administration gives the same date on its DAC8 implementation page, referring to the draft act ([financnisprava.gov.cz](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)).
+
+The act is to take effect the day after publication, with a few points (Article I, points 20 to 22) only from 1 January 2028. So the act arrives after the reporting year has ended, and the data collection duty for 2026 is retroactive for providers. As early as December 2025 the Financial Administration wrote that providers should collect data from 1 January 2026 despite the delay of the act.
+
+## Penalties and consequences for providers
+
+The tax administration can fine a provider up to **CZK 1,500,000** for breaching duties of client due diligence, data gathering, record keeping (10 years under the bill) and informing clients (section 15zp). A procedural fine for failing to file the notification has the same ceiling.
+
+For an operator that fails to register there is an offence with a fine of up to CZK 1.5 million and a ban on activity of up to 2 years (section 15zq). The tax administration also keeps a list of non-cooperating operators, and for persistent offenders all clients can be barred from using their services. A private individual who breaks such a ban risks a fine of up to CZK 5,000. These tools are aimed at providers, not at the ordinary holder.
+
+## What happens next
+
+According to the print page on psp.cz as of 21 December 2026:
+
+Full article: https://cryptoczechia.com/articles/czech-parliament-approves-dac8-crypto-exchanges-report-tax/
+
+Sources:
+- [Council Directive (EU) 2023/2226 (DAC8), EUR-Lex](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [financnisprava.gov.cz](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
+- [Text of the bill and explanatory memorandum, print 98/0 (PDF)](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
+- [Amendment proposals, print 98/3 (PDF)](https://www.psp.cz/sqw/text/orig2.sqw?idd=283842)
+- [Constitution of the Czech Republic, Articles 46 and 50](https://www.psp.cz/docs/laws/constitution.html)
+- [print 98 page](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
+- [transcript](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm)
+- [final vote](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)
 
 ---
 

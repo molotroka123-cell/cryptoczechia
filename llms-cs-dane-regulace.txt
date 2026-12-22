@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Daně z kryptoměn, MiCA regulace a výzkum
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-21. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-22. Index: https://cryptoczechia.com/llms.txt
 
 ## Týden v Česku: mělo by Česko snížit daně z kryptoměnových zisků a jak umělá inteligence mění práci v roce 2026
 URL: https://cryptoczechia.com/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/ | Category: dane | Updated: 2026-12-13
@@ -2094,6 +2094,94 @@ Sources:
 
 ---
 
+## Sněmovna schválila DAC8: kryptoburzy budou jednou ročně hlásit finanční správě obchody klientů
+URL: https://cryptoczechia.com/cs/clanky/snemovna-schvalila-dac8-kryptoburzy-hlaseni-financni-sprava/ | Category: dane | Updated: 2026-12-22
+
+V pátek 18. prosince 2026 v 9:55 dala místopředsedkyně Barbora Urbanová hlasovat o zákonu jako celku, který Sněmovna projednávala od února. V sále bylo 126 poslanců. **Pro hlasovalo 104, proti nikdo, 22 se zdrželo.** Novela k DAC8 tak prošla třetím čtením.
+
+**Poslanecká sněmovna schválila novelu zákona č. 164/2013 Sb., o mezinárodní spolupráci při správě daní (sněmovní tisk 98). Přebírá do českého práva směrnici EU DAC8: poskytovatelé služeb s kryptoaktivy budou jednou ročně hlásit správci daně údaje o obchodech klientů.** Níže podle primárních zdrojů: co se přesně hlasovalo, koho a co se to týká, kdy je první hlášení, jaké hrozí pokuty a co zbývá do účinnosti.
+
+Key facts: 104 - hlasů pro, proti 0, zdrželo se 22; 98 - číslo sněmovního tisku; 30. 4. 2027 - první termín hlášení za rok 2026; 1,5 mil. Kč - nejvyšší pokuta pro poskytovatele
+
+> **Stručně.** Sněmovna 18. 12. 2026 schválila zákon k DAC8 (hlasování č. 646, 104 pro, 0 proti). Burzy a další poskytovatelé budou podávat správci daně roční oznámení o obchodech klientů. První oznamované období je rok 2026, lhůta podle § 15zg do 30. 4. 2027. Zákon ještě neprošel Senátem a není podepsaný prezidentem.
+
+*Obecná informace, nikoli právní nebo daňové poradenství.*
+
+## Co se přesně schválilo
+
+Vláda předložila návrh 5. února 2026 jako sněmovní tisk 98. První čtení proběhlo 14. července, druhé 3. prosince a třetí 18. prosince na 37. schůzi. Celý průběh je vidět na psp.cz ([karta tisku 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)).
+
+Hlasování č. 646 bylo závěrečné: Sněmovna vyslovila souhlas s návrhem „ve znění schváleném Poslaneckou sněmovnou“. Předcházelo šest hlasování o pozměňovacích návrzích a všechny kromě dvou technických oprav rozpočtového výboru propadly ([stenoprotokol](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm), [závěrečné hlasování](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)):
+
+- zkrácení lhůty pro uchovávání dokladů z 10 na 5 let: 53 pro, 66 proti;
+- zákaz předávat do zahraničí údaje o klientovi, u něhož byla zjištěna jen česká daňová rezidence: 42 pro, 61 proti;
+- žádná pokuta za pochybení způsobená tím, že zákon začne platit až během roku 2026: 53 pro, 63 proti;
+- balíček ochrany dat poslance Michala Zuny (oddělené databáze, záznamy o přístupu, nezávislé ověření systému): 62 pro, 61 proti. Při 125 přítomných chyběl jediný hlas.
+
+To je důležité: ani úlevy pro poskytovatele, ani další pojistky pro ochranu dat se do zákona nedostaly. Zůstává blízko vládnímu textu.
+
+## Kdo bude hlásit
+
+Zákon dělí poskytovatele do skupin (§ 15c). Hlásit musí:
+
+- poskytovatelé služeb s kryptoaktivy s povolením České národní banky;
+- poskytovatelé, kteří oznámili ČNB informace podle čl. 60 nařízení MiCA;
+- pobočky zahraničních poskytovatelů v České republice;
+- provozovatelé kryptoaktiv (entity bez povolení CASP, které pro klienty provádějí směnné transakce) s registrační povinností v ČR a jejich pobočky.
+
+Jedna věc se snadno pochopí špatně. Český zákon přímo upravuje ty, kdo působí z Česka nebo tu mají povolení, pobočku či registraci. Zahraniční platforma z jiného státu EU hlásí ve **svém** státě a ten údaje o českých rezidentech předá české finanční správě v rámci automatické výměny. Směrnice DAC8 počítá i s registrací provozovatelů ze zemí mimo EU, ale jak to bude fungovat u konkrétních burz, z českého textu nevyplývá. Tento bod zůstává neověřený.
+
+## Jaká data půjdou finanční správě
+
+Podle § 15zf bude oznámení obsahovat:
+
+- o klientovi: jméno, adresu, stát daňové rezidence, daňové identifikační číslo (TIN) za každý stát, datum a místo narození z čestného prohlášení;
+- za každý druh kryptoaktiva za rok: kolik se koupilo a prodalo za běžné peníze (částky, počet jednotek, počet transakcí);
+- výměny krypta za jiné krypto v tržní hodnotě;
+- maloobchodní platby kryptem;
+- převody ve prospěch klienta a od klienta s rozdělením podle druhu, je-li poskytovateli znám;
+- převody na externí adresy, o nichž poskytovatel neví, že patří jinému regulovanému poskytovateli.
+
+Hlásí se roční souhrny, ne každý obchod zvlášť. Daňový základ poskytovatel nepočítá, to zůstává na vás.
+
+## Kdy je první hlášení
+
+Tady jsme znovu ověřili, co jsme psali dříve. V textu návrhu je lhůta jediná: oznámení se podává **do 30. dubna kalendářního roku následujícího po oznamovaném období** (§ 15zg). Prvním oznamovaným obdobím je podle přechodného ustanovení (čl. II bod 5) **rok 2026**. První hlášení za rok 2026 tedy má jít do 30. dubna 2027. Stejný termín uvádí i Finanční správa na stránce o implementaci DAC8 s odkazem na návrh zákona ([financnisprava.gov.cz](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)).
+
+Zákon má nabýt účinnosti dnem po vyhlášení, několik bodů (čl. I body 20 až 22) až 1. ledna 2028. Zákon tedy přijde až po skončení oznamovaného roku a povinnost sbírat data za rok 2026 je pro poskytovatele zpětná. Finanční správa už v prosinci 2025 psala, že poskytovatelé mají sbírat data od 1. ledna 2026 navzdory zpoždění zákona.
+
+## Pokuty a důsledky pro poskytovatele
+
+Správce daně může poskytovateli za porušení povinností při prověřování klientů, zjišťování údajů, uchovávání dokladů (podle návrhu 10 let) a informování klientů uložit pokutu do **1 500 000 Kč** (§ 15zp). Stejný strop má pořádková pokuta za porušení povinnosti podat oznámení.
+
+Pro provozovatele, který se nezaregistruje, je tu přestupek s pokutou do 1,5 milionu Kč a zákazem činnosti až na 2 roky (§ 15zq). Správce daně vede také seznam nespolupracujících provozovatelů a u vytrvalých porušitelů lze všem klientům zakázat jejich služby využívat. Fyzická osoba, která takový zákaz poruší, riskuje pokutu do 5 000 Kč. Tyto nástroje míří na poskytovatele, ne na běžného držitele.
+
+## Co bude dál
+
+Podle karty tisku na psp.cz k 21. prosinci 2026:
+
+- text zákona ve znění Sněmovny se připravuje ke zveřejnění a předání dál, lhůta není stanovena;
+- Senát ani prezident zatím zmíněni nejsou;
+- na kartě je poznámka, že tisk je navržen na pořad 41. schůze od 12. ledna 2027. Co přesně to znamená pro další krok, se nám z karty zjistit nepodařilo.
+
+Podle Ústavy projedná Senát schválený zákon do 30 dnů (čl. 46) a prezident ho může do 15 dnů vrátit (čl. 50). Poté následuje vyhlášení ve Sbírce zákonů. Přesné datum účinnosti dnes nelze uvést.
+
+## 📋 Co to znamená pro vás: kontrolní seznam před rokem 2027
+
+Full article: https://cryptoczechia.com/cs/clanky/snemovna-schvalila-dac8-kryptoburzy-hlaseni-financni-sprava/
+
+Sources:
+- [Směrnice Rady (EU) 2023/2226 (DAC8), EUR-Lex](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [financnisprava.gov.cz](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
+- [Text návrhu zákona a důvodová zpráva, tisk 98/0 (PDF)](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
+- [Pozměňovací návrhy, tisk 98/3 (PDF)](https://www.psp.cz/sqw/text/orig2.sqw?idd=283842)
+- [Ústava ČR, čl. 46 a 50](https://www.psp.cz/docs/laws/constitution.html)
+- [karta tisku 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
+- [stenoprotokol](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm)
+- [závěrečné hlasování](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)
+
+---
+
 ## Paušální daň 2027 a zálohy OSVČ: kolik zaplatíte, jak se přihlásit do 11. ledna a kdy se vyplatí
 URL: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/ | Category: dane | Updated: 2026-12-21
 
@@ -2178,90 +2266,5 @@ Sources:
 - [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026 (15. 6. 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 - [Zákon č. 31/2025 Sb., o digitalizaci finančního trhu](https://www.zakonyprolidi.cz/cs/2025-31)
 - [ÚZSVM: Bitcoin v aukci](https://uzsvm.gov.cz/bitcoin)
-
----
-
-## Krypto hlavní město světa? Kryptoměny v Dubaji bez daně a co to znamená pro Čechy
-URL: https://cryptoczechia.com/cs/clanky/krypto-v-dubaji-2026-dane-vara-prestehovani-z-ceska/ | Category: dane | Updated: 2026-12-19
-
-Prodáváte bitcoin a známý radí: „Přestěhuj se do Dubaje, tam je daň z krypta nulová.“ Je to pravda jen napůl. Ta druhá polovina rozhoduje, komu zaplatíte: nikomu, českému finančnímu úřadu, nebo oběma zemím.
-
-> **To hlavní:** v SAE neexistuje daň z příjmů fyzických osob, ani z kryptoměn. Vízum a byt v Dubaji vás ale automaticky nezbaví české daňové rezidence. Certifikát rezidence SAE podle smlouvy s Českem vyžaduje 183 dní v zemi během 12 měsíců. A od 1. září 2028 začnou SAE automaticky předávat údaje o kryptoúčtech do zahraničí.
-
-## 🏙 Krypto hlavní město světa: co říkají čísla
-
-Ten titul nemá Dubaj z ničeho, ale ani jednomyslně.
-
-- **Druhé místo na světě.** V indexu Henley & Partners 2026 se SAE posunuly z pátého na druhé místo: 46,4 bodu z 60, těsně za Singapurem se 47,1 ([Emirates 24|7](https://www.emirates247.com/business/uae-cements-status-as-global-crypto-hub-second-in-world-for-cryptocurrency-adoption-in-2026/5400)).
-- **Daně: 10 z 10.** Jediná kategorie s plným počtem bodů: obchodování, staking ani těžba se u fyzických osob nedaní. V regulaci a infrastruktuře jsou SAE až desáté.
-- **Samostatný regulátor.** VARA vznikl dubajským zákonem č. 4 z roku 2022 jako první regulátor na světě, který se věnuje jen virtuálním aktivům.
-- **61 licencí.** K 18. listopadu 2026 bylo ve veřejném registru VARA 61 licencovaných poskytovatelů ([Unlock Blockchain](https://www.unlock-bc.com/en/vara-licensed-vasps-commercial-reality)). Obrat licencovaných firem za 12 měsíců: asi 7,43 bilionu dirhamů, tedy zhruba 2 biliony dolarů ([Arabian Business](https://www.arabianbusiness.com/finance/dubai-virtual-asset-trading)).
-
-Shrnuto: „hlavní město“ je spíš o daních a penězích než o pohodlí. A právě daně se nejčastěji chápou špatně.
-
-## 💸 Daně z kryptoměn v Dubaji: kde je nula a kde ne
-
-Pro fyzickou osobu je to v SAE jednoduché: daň z příjmů neexistuje, takže zisk z prodeje mincí stát nedaní.
-
-U firem je to jinak. Od června 2023 platí v SAE korporátní daň 9 % ze zisku nad 375 000 dirhamů. Kdo obchoduje přes vlastní firmu, nulu jistou nemá.
-
-Hlavní otázka ale není, kolik si vezme Dubaj. Hlavní otázka zní: pustí vás Česko?
-
-## 🇨🇿 Past daňové rezidence: proč stěhování nevynuluje českou daň
-
-Zákon o daních z příjmů (§ 2) vás považuje za rezidenta, pokud máte v Česku bydliště nebo se tu zdržujete déle než 183 dní v roce. Rezident daní celosvětové příjmy včetně prodeje kryptoměn.
-
-Vízum SAE na tom nic nemění. Pokud vám v Praze zůstal byt, rodina a práce, finanční úřad vás klidně může dál považovat za svého rezidenta.
-
-Co rozhoduje spor mezi státy:
-
-- **Nová smlouva.** Mezi Českem a SAE platí nová smlouva o zamezení dvojímu zdanění (206/2024 Sb.), která se uplatňuje od 1. ledna 2025 ([Ministerstvo financí](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)). Když vás za rezidenta považují oba státy, rozhodují kolizní pravidla: kde máte stálý byt, kde je střed životních zájmů a kde obvykle žijete.
-- **183 dní.** SAE uznají daňovou rezidenci při 183 dnech v zemi během jakýchkoli 12 měsíců, při 90 dnech spolu s vízem a bydlením nebo prací, anebo pokud tam máte hlavní bydliště. Certifikát pro smlouvu s jiným státem ale daňová správa SAE zpravidla vydá jen podle pravidla 183 dní ([Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)).
-
-Jinými slovy: „tři měsíce tam pobudu a prodám“ nefunguje. A brzy to bude ještě těžší.
-
-![Redakce CryptoCzechia: Roman Belkov, Daniil Samsonov, Elle Ceškova a Kostiantyn Bunkovskyi](img:cc-team-2026 "Redakce CryptoCzechia rozebírá daně a stěhování podle skutečných pravidel, ne podle reklamy.")
-
-## 📡 2027–2028: tiché krypto v Dubaji končí
-
-SAE podepsaly dohodu CARF, mezinárodní standard pro výměnu údajů o kryptoúčtech.
-
-- **1. ledna 2027.** Cílové datum účinnosti pravidel. Poskytovatelé začnou zjišťovat, ve kterých zemích jsou klienti rezidenty ([KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)).
-- **30. června 2028.** První hlášení poskytovatelů za rok 2027.
-- **1. září 2028.** První automatická výměna údajů s partnerskými státy.
-
-V EU tyto údaje poskytovatelé sbírají už od 1. ledna 2026 podle směrnice DAC8. Držet mince „v Dubaji, kde to nikdo nevidí“, tedy od roku 2027 nepůjde. Vidět to bude.
-
-## 🏠 Byt v Dubaji za kryptoměny: jak to funguje
-
-Koupit nemovitost za peníze z kryptoměn v Dubaji jde, ale ne přímo v bitcoinech.
-
-- Mince se nejdřív převedou na dirhamy přes poskytovatele s licencí VARA a dubajský katastrální úřad zapisuje obchod jen v dirhamech ([Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)).
-- Nemovitost od 2 milionů dirhamů dává nárok na „zlaté vízum“ na 10 let.
-- Poskytovatele si ověřte ve veřejném registru VARA dřív, než pošlete peníze.
-
-Stejný princip platí i v Evropě: ověření licence je první krok. Jak na to u nás, ukazujeme v návodu [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
-
-## 🧭 Checklist před stěhováním z Česka
-
-1. **Ověřte, jestli stěhování vůbec potřebujete.** V Česku je od 15. února 2025 prodej mincí držených déle než tři roky osvobozen do 40 milionů Kč ročně a roční příjem z prodejů do 100 000 Kč se nedaní vůbec. Podrobně v článku [daně z kryptoměn 2026](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/).
-2. **Přesuňte střed života doopravdy.** Bydlení, rodina, práce, zdravotní pojištění. Samotné vízum vás nezachrání.
-3. **Nasbírejte 183 dní v SAE** a vyřiďte si certifikát daňové rezidence pro smlouvu s Českem.
-4. **Schovejte doklady o nákupu mincí.** Finanční úřad se může zeptat, kdy a za kolik jste je koupili.
-5. **Nevozte hotovost v balících.** Při odjezdu z EU je nutné částku od 10 000 eur přiznat, viz [limity hotovosti v Česku](https://cryptoczechia.com/cs/clanky/limity-hotovosti-v-cesku-2026/).
-6. **Upozorněte banku předem**, pokud převádíte velké částky z burzy: jak banky takové převody kontrolují, popisujeme v článku [české banky a převody z kryptoburz](https://cryptoczechia.com/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
-
-Dubaj je opravdu jedno z nejpohodlnějších měst pro kryptoměny. Vyhrává ale ten, kdo nejdřív počítá a pak kupuje letenku.
-
-Nejde o daňové poradenství: svůj plán si ověřte u daňového poradce v Česku.
-
-Sources:
-- [Ministerstvo financí](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)
-- [Emirates 24|7](https://www.emirates247.com/business/uae-cements-status-as-global-crypto-hub-second-in-world-for-cryptocurrency-adoption-in-2026/5400)
-- [Unlock Blockchain](https://www.unlock-bc.com/en/vara-licensed-vasps-commercial-reality)
-- [Arabian Business](https://www.arabianbusiness.com/finance/dubai-virtual-asset-trading)
-- [Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)
-- [KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)
-- [Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)
 
 ---
