@@ -1979,34 +1979,19 @@ Sources:
 ## Czech flat tax 2027 and self-employed contributions: what you pay, how to join by 11 January, when it pays off
 URL: https://cryptoczechia.com/articles/czech-flat-tax-2027-self-employed-contributions/ | Category: dane | Updated: 2026-12-21
 
-## ₿ Part 1. The last day to withdraw from CoinEx, and a weekend on the market: from 47,478 to 45,391 dollars
-
-*Daniil Samsonov, editor of the Security section*
-
-Monday 21 December, 09:00 Prague time. About a day is left before withdrawals from the CoinEx exchange end: according to its [official announcement](https://www.coinex.com/en/announcements/detail/53539656293908) of 14 September, withdrawals close on 22 December 2026 and the platform then stops operating. Money you do not withdraw does not vanish, but the terms change: it moves into custody with a fee of 5 % a month of the original balance, claims are accepted until 22 August 2028, and you may be asked to re-verify your identity. The exchange also says that from 29 September all assets other than USDT are sold, so what sits in an old account is most likely USDT.
-
-**What to do today if you are in Czechia.**
-
-1. Open your account only via www.coinex.com, typed in by hand, and check the balance.
-2. Withdraw to your own wallet or to an account you use yourself. Send a small test amount first, check the address and network, then the rest.
-3. Save the transaction history and withdrawal confirmations: you will want them for your tax records.
-4. Do not answer emails or messages about "unfreezing", "compensation" or "updated rules". CoinEx says this is its final announcement, that none will follow, and that it never asks for private keys, passwords or codes, nor for assets to be sent to any address.
-
-**The market over the weekend.** From 09:00 on Saturday 19 December to 09:00 on Monday 21 December bitcoin fell from 47,245 to 45,978 USDT, or 2.7 % ([hourly BTC/USDT candles, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). The window high, 47,478, came on Saturday between 09:00 and 10:00, the low, 45,391, on Monday between 05:00 and 06:00: a 4.4 % range. On Sunday the price first reached 47,442 and in the next hour dropped to 45,900, about 3.2 % in roughly two hours. At 09:01 Prague time [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) shows 45,890 dollars, or CZK 1,053,508 per coin, down 1.3 % on the day. We name no cause: neither the exchange nor the data sources give one. For a holder the takeaway is simple: count the price in crowns, because your tax and your costs are in crowns.
-
 Tuesday 5 January 2027, Prague, Žižkov. Tomáš finishes his coffee and opens the spreadsheet he kept all last year: his programming invoices add up to CZK 1.2 million. A colleague told him last week, "just take the flat tax and relax." But Tomáš has three numbers in his head that will not line up: 9,661, 16,745 and 27,139. And a deadline he thinks is 10 January. That is a Sunday. Get it wrong by a single day and he pays for a whole year in a way he did not choose.
 
 This guide is for everyone in Tomáš's position: freelancers, sole traders, students with side income, employees thinking about a trade licence, and foreigners who are new to Czechia.
 
 **What you will learn:**
 
-- what the bitcoin price did over the weekend and what to do before CoinEx closes withdrawals on 22 December (Part 1),
 - exactly what the three flat-tax bands cost in 2027 and what is inside the monthly payment,
 - why the right deadline is **Monday 11 January 2027**, not the 10th,
 - who cannot join even if they want to,
 - what you would pay without the flat tax (2027 minimum advances) and the profit level where it starts to pay off,
 - three worked examples: a programmer, an employee with a side business and a student,
-- what happens if you exceed the income limit, the rules for foreigners and how crypto fits in.
+- what happens if you exceed the income limit, the rules for foreigners and how crypto fits in,
+- what the bitcoin price did over the weekend and what to do before CoinEx closes withdrawals on 22 December.
 
 *This is general information, not tax advice. The examples are simplified models; for complicated cases talk to an accountant or tax adviser.*
 
@@ -2034,6 +2019,37 @@ Bands II and III are unchanged from this year. Band I rises from CZK 9,162 (what
 ### Which band you belong to
 
 It depends on your income from self-employment in 2026 (income, not profit). According to the Financial Administration and section 2a(5):
+
+- **Band I:** income up to CZK 1,000,000 regardless of the activity. Up to CZK 1,500,000 if at least 75% of income comes from activities with flat-rate expenses of 80% or 60%. Up to CZK 2,000,000 if at least 75% comes from activities with 80% expenses.
+- **Band II:** up to CZK 1,500,000 regardless of the activity, or up to CZK 2,000,000 if at least 75% of income comes from activities with 80% or 60% expenses.
+- **Band III:** up to CZK 2,000,000 regardless of the activity.
+
+The expense percentages are in section 7(7): 80% for agriculture, forestry, water management and crafts, 60% for other trades, 40% for other self-employment (for example liberal professions and copyright) and 30% for renting out business property. The limits are upper limits only. If you qualify for a lower band you may choose a higher one, but that is just being needlessly generous to the state.
+
+One important point: **the band does not change during the year.** You choose it once a year.
+
+## 📅 The deadline: why 11 January, not 10
+
+You will often hear "by 10 January". The deadline really is counted from the tenth day of the tax period. But 10 January 2027 is a **Sunday**. Under the Tax Procedure Code, when the last day of a deadline falls on a weekend or holiday it moves to the next working day. The Financial Administration confirmed this in its press release of 3 December 2026: **Monday 11 January 2027**.
+
+It applies to four things:
+
+1. joining the regime,
+2. leaving voluntarily,
+3. changing band,
+4. the notice of a different flat-tax amount (see below, the chapter on exceeding the limit).
+
+And also to signing up for the EET OFF variant.
+
+**Watch out: the deadline cannot be restored.** The Financial Administration says a late notice of band change has no effect. If you realise on 12 January that you needed another band, you pay the old one all year. No "sorry, I was in the mountains".
+
+**If you are already in the regime and change nothing,** you file nothing. Your band stays, and the first payment for January 2027 must be on the tax office's account by **20 January 2027**. Every later one by the 20th of the month.
+
+**If you start a business during the year,** you file the notice no later than the day the activity starts, and the regime applies from the first day of the month in which you began (section 2a(2)).
+
+## 🚫 Who cannot join, even if they want to
+
+This is where most people drop out. The section 2a conditions in brief:
 
 Full article: https://cryptoczechia.com/articles/czech-flat-tax-2027-self-employed-contributions/
 

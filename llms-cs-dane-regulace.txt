@@ -2185,34 +2185,19 @@ Sources:
 ## Paušální daň 2027 a zálohy OSVČ: kolik zaplatíte, jak se přihlásit do 11. ledna a kdy se vyplatí
 URL: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/ | Category: dane | Updated: 2026-12-21
 
-## ₿ Část 1. Poslední den výběrů z CoinEx a víkend na trhu: od 47 478 do 45 391 dolaru
-
-*Daniil Samsonov, redaktor rubriky „Bezpečnost“*
-
-Pondělí 21. prosince, 09:00 pražského času. Do konce výběrů z burzy CoinEx zbývá zhruba den: podle [oficiálního oznámení](https://www.coinex.com/en/announcements/detail/53539656293908) ze 14. září se výběry uzavírají 22. prosince 2026 a platforma pak přestane fungovat. Peníze, které nevyberete, nezmizí, ale změní se podmínky: přejdou do úschovy s poplatkem 5 % měsíčně z původního zůstatku, nároky lze podat do 22. srpna 2028 a může se vyžadovat nové ověření totožnosti. Burza také uvádí, že od 29. září se všechna aktiva kromě USDT prodávají, takže na starém účtu bude nejspíš ležet právě USDT.
-
-**Co udělat v Česku ještě dnes.**
-
-1. Otevřete účet jen přes www.coinex.com, adresu zadejte ručně, a zkontrolujte zůstatek.
-2. Vybírejte do vlastní peněženky nebo na účet, který sami používáte. Nejdřív pošlete malou zkušební částku, ověřte adresu a síť, teprve pak zbytek.
-3. Uložte historii operací a potvrzení o výběru: budou se hodit pro daňovou evidenci.
-4. Neodpovídejte na e-maily a zprávy o „odblokování“, „kompenzaci“ nebo „upravených pravidlech“. CoinEx píše, že jde o jeho poslední oznámení, další nevydá a že nikdy nežádá soukromé klíče, hesla ani kódy ani převod aktiv na jakoukoli adresu.
-
-**Trh za víkend.** Bitcoin od soboty 19. prosince 09:00 do pondělí 21. prosince 09:00 klesl ze 47 245 na 45 978 USDT, tedy o 2,7 % ([hodinové svíčky BTC/USDT, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). Maximum okna, 47 478, padlo na sobotu mezi 09:00 a 10:00, minimum, 45 391, na pondělí mezi 05:00 a 06:00: rozpětí 4,4 %. V neděli cena nejdřív dosáhla 47 442 a v další hodině spadla na 45 900, to je asi 3,2 % zhruba za dvě hodiny. V 09:01 pražského času ukazuje [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) 45 890 dolarů, tedy 1 053 508 Kč za bitcoin, za den o 1,3 % méně. Příčinu pohybu neuvádíme: neříká ji ani burza, ani zdroje dat. Pro držitele z toho plyne jedno: počítejte cenu v korunách, protože v korunách platíte daň i výdaje.
-
 Úterý 5. ledna 2027, Praha, Žižkov. Tomáš dopíjí kávu a otevírá tabulku, kterou si vedl celý loňský rok: faktury za programování dávaly dohromady 1,2 milionu korun. Kolega mu minulý týden řekl, že „přece platí paušál a má klid“. Jenže Tomáš v hlavě nosí tři čísla, která si neumí srovnat: 9 661, 16 745 a 27 139. A termín, o kterém si myslí, že je 10. ledna. Je ale neděle. Pokud by se spletl o jediný den, zaplatí celý rok jinak, než chtěl.
 
 Tahle příručka je pro všechny, kdo jsou v Tomášově kůži: živnostníky, lidi na volné noze, studenty s přivýdělkem, zaměstnance, kteří přemýšlejí o živnosti, a cizince, kteří jsou v Česku nově.
 
 **Co se dozvíte:**
 
-- co se za víkend dělo s cenou bitcoinu a co udělat před uzavřením výběrů na CoinEx 22. prosince (Část 1),
 - kolik přesně stojí tři pásma paušální daně v roce 2027 a co se v té měsíční platbě skrývá,
 - proč je správný termín **pondělí 11. ledna 2027**, a ne 10.,
 - kdo do režimu nesmí, i když by chtěl,
 - kolik byste zaplatili bez paušálu (minimální zálohy 2027) a v jakém bodě se paušál začne vyplácet,
 - tři příklady s čísly: programátor, zaměstnaná žena s vedlejší živností a student,
-- co se stane, když limit příjmů překročíte, jaká jsou pravidla pro cizince a jak vypadá krypto v paušálu.
+- co se stane, když limit příjmů překročíte, jaká jsou pravidla pro cizince a jak vypadá krypto v paušálu,
+- co se za víkend dělo s cenou bitcoinu a co udělat před uzavřením výběrů na CoinEx 22. prosince.
 
 *Jde o obecné informace, ne o daňové poradenství. Příklady jsou zjednodušené modely; u složitějších případů se poraďte s účetním nebo daňovým poradcem.*
 
@@ -2247,6 +2232,31 @@ Rozhoduje to, kolik jste v roce 2026 vydělali ze samostatné činnosti (příjm
 
 Procenta výdajů najdete v § 7 odst. 7: 80 % mají zemědělské, lesnické, vodohospodářské a řemeslné živnosti, 60 % ostatní živnosti, 40 % ostatní samostatná činnost (třeba svobodná povolání a autorská práva) a 30 % pronájem majetku z podnikání. Limity jsou jen horní. Kdo splní nižší pásmo, může si vybrat i vyšší, ale to by byla zbytečná štědrost k státu.
 
+Jedna důležitá věc: **pásmo se během roku nemění.** Vybíráte si ho jednou za rok.
+
+## 📅 Termín: proč 11. ledna, a ne 10.
+
+Často uslyšíte „do 10. ledna“. Termín pro oznámení opravdu vychází z desátého dne zdaňovacího období. Jenže 10. ledna 2027 je **neděle**. Podle daňového řádu připadne-li poslední den lhůty na víkend nebo svátek, posouvá se na nejbližší pracovní den. Finanční správa to v tiskové zprávě z 3. prosince 2026 potvrzuje: **pondělí 11. ledna 2027**.
+
+Platí to pro čtyři věci:
+
+1. vstup do režimu,
+2. dobrovolné vystoupení,
+3. změnu pásma,
+4. oznámení o jiné výši paušální daně (viz níže, kapitola o překročení limitu).
+
+A pro přihlášení k variantě EET OFF.
+
+**Pozor: lhůta se nedá obnovit.** Finanční správa u oznámení o změně pásma výslovně uvádí, že opožděné oznámení je neúčinné. Kdo 12. ledna zjistí, že měl být v jiném pásmu, platí letos to staré. Žádné „omlouváme se, byl jsem na horách“.
+
+**Kdo už v režimu je a nic nemění,** nepodává nic. Pásmo zůstává, první platba za leden 2027 musí být na účtu finančního úřadu do **20. ledna 2027**. A každá další do 20. dne měsíce.
+
+**Kdo začíná podnikat v průběhu roku,** podává oznámení nejpozději v den zahájení činnosti a režim mu začíná prvním dnem měsíce, ve kterém činnost zahájil (§ 2a odst. 2).
+
+## 🚫 Kdo do paušálu nesmí, i když chce
+
+Tady se rozhoduje nejvíc lidí. Podmínky § 2a v kostce:
+
 Full article: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/
 
 Sources:
@@ -2266,5 +2276,90 @@ Sources:
 - [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026 (15. 6. 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 - [Zákon č. 31/2025 Sb., o digitalizaci finančního trhu](https://www.zakonyprolidi.cz/cs/2025-31)
 - [ÚZSVM: Bitcoin v aukci](https://uzsvm.gov.cz/bitcoin)
+
+---
+
+## Krypto hlavní město světa? Kryptoměny v Dubaji bez daně a co to znamená pro Čechy
+URL: https://cryptoczechia.com/cs/clanky/krypto-v-dubaji-2026-dane-vara-prestehovani-z-ceska/ | Category: dane | Updated: 2026-12-19
+
+Prodáváte bitcoin a známý radí: „Přestěhuj se do Dubaje, tam je daň z krypta nulová.“ Je to pravda jen napůl. Ta druhá polovina rozhoduje, komu zaplatíte: nikomu, českému finančnímu úřadu, nebo oběma zemím.
+
+> **To hlavní:** v SAE neexistuje daň z příjmů fyzických osob, ani z kryptoměn. Vízum a byt v Dubaji vás ale automaticky nezbaví české daňové rezidence. Certifikát rezidence SAE podle smlouvy s Českem vyžaduje 183 dní v zemi během 12 měsíců. A od 1. září 2028 začnou SAE automaticky předávat údaje o kryptoúčtech do zahraničí.
+
+## 🏙 Krypto hlavní město světa: co říkají čísla
+
+Ten titul nemá Dubaj z ničeho, ale ani jednomyslně.
+
+- **Druhé místo na světě.** V indexu Henley & Partners 2026 se SAE posunuly z pátého na druhé místo: 46,4 bodu z 60, těsně za Singapurem se 47,1 ([Emirates 24|7](https://www.emirates247.com/business/uae-cements-status-as-global-crypto-hub-second-in-world-for-cryptocurrency-adoption-in-2026/5400)).
+- **Daně: 10 z 10.** Jediná kategorie s plným počtem bodů: obchodování, staking ani těžba se u fyzických osob nedaní. V regulaci a infrastruktuře jsou SAE až desáté.
+- **Samostatný regulátor.** VARA vznikl dubajským zákonem č. 4 z roku 2022 jako první regulátor na světě, který se věnuje jen virtuálním aktivům.
+- **61 licencí.** K 18. listopadu 2026 bylo ve veřejném registru VARA 61 licencovaných poskytovatelů ([Unlock Blockchain](https://www.unlock-bc.com/en/vara-licensed-vasps-commercial-reality)). Obrat licencovaných firem za 12 měsíců: asi 7,43 bilionu dirhamů, tedy zhruba 2 biliony dolarů ([Arabian Business](https://www.arabianbusiness.com/finance/dubai-virtual-asset-trading)).
+
+Shrnuto: „hlavní město“ je spíš o daních a penězích než o pohodlí. A právě daně se nejčastěji chápou špatně.
+
+## 💸 Daně z kryptoměn v Dubaji: kde je nula a kde ne
+
+Pro fyzickou osobu je to v SAE jednoduché: daň z příjmů neexistuje, takže zisk z prodeje mincí stát nedaní.
+
+U firem je to jinak. Od června 2023 platí v SAE korporátní daň 9 % ze zisku nad 375 000 dirhamů. Kdo obchoduje přes vlastní firmu, nulu jistou nemá.
+
+Hlavní otázka ale není, kolik si vezme Dubaj. Hlavní otázka zní: pustí vás Česko?
+
+## 🇨🇿 Past daňové rezidence: proč stěhování nevynuluje českou daň
+
+Zákon o daních z příjmů (§ 2) vás považuje za rezidenta, pokud máte v Česku bydliště nebo se tu zdržujete déle než 183 dní v roce. Rezident daní celosvětové příjmy včetně prodeje kryptoměn.
+
+Vízum SAE na tom nic nemění. Pokud vám v Praze zůstal byt, rodina a práce, finanční úřad vás klidně může dál považovat za svého rezidenta.
+
+Co rozhoduje spor mezi státy:
+
+- **Nová smlouva.** Mezi Českem a SAE platí nová smlouva o zamezení dvojímu zdanění (206/2024 Sb.), která se uplatňuje od 1. ledna 2025 ([Ministerstvo financí](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)). Když vás za rezidenta považují oba státy, rozhodují kolizní pravidla: kde máte stálý byt, kde je střed životních zájmů a kde obvykle žijete.
+- **183 dní.** SAE uznají daňovou rezidenci při 183 dnech v zemi během jakýchkoli 12 měsíců, při 90 dnech spolu s vízem a bydlením nebo prací, anebo pokud tam máte hlavní bydliště. Certifikát pro smlouvu s jiným státem ale daňová správa SAE zpravidla vydá jen podle pravidla 183 dní ([Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)).
+
+Jinými slovy: „tři měsíce tam pobudu a prodám“ nefunguje. A brzy to bude ještě těžší.
+
+![Redakce CryptoCzechia: Roman Belkov, Daniil Samsonov, Elle Ceškova a Kostiantyn Bunkovskyi](img:cc-team-2026 "Redakce CryptoCzechia rozebírá daně a stěhování podle skutečných pravidel, ne podle reklamy.")
+
+## 📡 2027–2028: tiché krypto v Dubaji končí
+
+SAE podepsaly dohodu CARF, mezinárodní standard pro výměnu údajů o kryptoúčtech.
+
+- **1. ledna 2027.** Cílové datum účinnosti pravidel. Poskytovatelé začnou zjišťovat, ve kterých zemích jsou klienti rezidenty ([KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)).
+- **30. června 2028.** První hlášení poskytovatelů za rok 2027.
+- **1. září 2028.** První automatická výměna údajů s partnerskými státy.
+
+V EU tyto údaje poskytovatelé sbírají už od 1. ledna 2026 podle směrnice DAC8. Držet mince „v Dubaji, kde to nikdo nevidí“, tedy od roku 2027 nepůjde. Vidět to bude.
+
+## 🏠 Byt v Dubaji za kryptoměny: jak to funguje
+
+Koupit nemovitost za peníze z kryptoměn v Dubaji jde, ale ne přímo v bitcoinech.
+
+- Mince se nejdřív převedou na dirhamy přes poskytovatele s licencí VARA a dubajský katastrální úřad zapisuje obchod jen v dirhamech ([Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)).
+- Nemovitost od 2 milionů dirhamů dává nárok na „zlaté vízum“ na 10 let.
+- Poskytovatele si ověřte ve veřejném registru VARA dřív, než pošlete peníze.
+
+Stejný princip platí i v Evropě: ověření licence je první krok. Jak na to u nás, ukazujeme v návodu [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+
+## 🧭 Checklist před stěhováním z Česka
+
+1. **Ověřte, jestli stěhování vůbec potřebujete.** V Česku je od 15. února 2025 prodej mincí držených déle než tři roky osvobozen do 40 milionů Kč ročně a roční příjem z prodejů do 100 000 Kč se nedaní vůbec. Podrobně v článku [daně z kryptoměn 2026](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/).
+2. **Přesuňte střed života doopravdy.** Bydlení, rodina, práce, zdravotní pojištění. Samotné vízum vás nezachrání.
+3. **Nasbírejte 183 dní v SAE** a vyřiďte si certifikát daňové rezidence pro smlouvu s Českem.
+4. **Schovejte doklady o nákupu mincí.** Finanční úřad se může zeptat, kdy a za kolik jste je koupili.
+5. **Nevozte hotovost v balících.** Při odjezdu z EU je nutné částku od 10 000 eur přiznat, viz [limity hotovosti v Česku](https://cryptoczechia.com/cs/clanky/limity-hotovosti-v-cesku-2026/).
+6. **Upozorněte banku předem**, pokud převádíte velké částky z burzy: jak banky takové převody kontrolují, popisujeme v článku [české banky a převody z kryptoburz](https://cryptoczechia.com/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
+
+Dubaj je opravdu jedno z nejpohodlnějších měst pro kryptoměny. Vyhrává ale ten, kdo nejdřív počítá a pak kupuje letenku.
+
+Nejde o daňové poradenství: svůj plán si ověřte u daňového poradce v Česku.
+
+Sources:
+- [Ministerstvo financí](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)
+- [Emirates 24|7](https://www.emirates247.com/business/uae-cements-status-as-global-crypto-hub-second-in-world-for-cryptocurrency-adoption-in-2026/5400)
+- [Unlock Blockchain](https://www.unlock-bc.com/en/vara-licensed-vasps-commercial-reality)
+- [Arabian Business](https://www.arabianbusiness.com/finance/dubai-virtual-asset-trading)
+- [Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)
+- [KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)
+- [Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)
 
 ---

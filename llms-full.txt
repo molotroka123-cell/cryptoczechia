@@ -3559,34 +3559,19 @@ No. Authorisation concerns the provider, not the price of the coin. The ČNB rep
 ### Czech flat tax 2027 and self-employed contributions: what you pay, how to join by 11 January, when it pays off
 URL: https://cryptoczechia.com/articles/czech-flat-tax-2027-self-employed-contributions/ | Published: 2026-12-21 | Updated: 2026-12-21
 
-## ₿ Part 1. The last day to withdraw from CoinEx, and a weekend on the market: from 47,478 to 45,391 dollars
-
-*Daniil Samsonov, editor of the Security section*
-
-Monday 21 December, 09:00 Prague time. About a day is left before withdrawals from the CoinEx exchange end: according to its [official announcement](https://www.coinex.com/en/announcements/detail/53539656293908) of 14 September, withdrawals close on 22 December 2026 and the platform then stops operating. Money you do not withdraw does not vanish, but the terms change: it moves into custody with a fee of 5 % a month of the original balance, claims are accepted until 22 August 2028, and you may be asked to re-verify your identity. The exchange also says that from 29 September all assets other than USDT are sold, so what sits in an old account is most likely USDT.
-
-**What to do today if you are in Czechia.**
-
-1. Open your account only via www.coinex.com, typed in by hand, and check the balance.
-2. Withdraw to your own wallet or to an account you use yourself. Send a small test amount first, check the address and network, then the rest.
-3. Save the transaction history and withdrawal confirmations: you will want them for your tax records.
-4. Do not answer emails or messages about "unfreezing", "compensation" or "updated rules". CoinEx says this is its final announcement, that none will follow, and that it never asks for private keys, passwords or codes, nor for assets to be sent to any address.
-
-**The market over the weekend.** From 09:00 on Saturday 19 December to 09:00 on Monday 21 December bitcoin fell from 47,245 to 45,978 USDT, or 2.7 % ([hourly BTC/USDT candles, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). The window high, 47,478, came on Saturday between 09:00 and 10:00, the low, 45,391, on Monday between 05:00 and 06:00: a 4.4 % range. On Sunday the price first reached 47,442 and in the next hour dropped to 45,900, about 3.2 % in roughly two hours. At 09:01 Prague time [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) shows 45,890 dollars, or CZK 1,053,508 per coin, down 1.3 % on the day. We name no cause: neither the exchange nor the data sources give one. For a holder the takeaway is simple: count the price in crowns, because your tax and your costs are in crowns.
-
 Tuesday 5 January 2027, Prague, Žižkov. Tomáš finishes his coffee and opens the spreadsheet he kept all last year: his programming invoices add up to CZK 1.2 million. A colleague told him last week, "just take the flat tax and relax." But Tomáš has three numbers in his head that will not line up: 9,661, 16,745 and 27,139. And a deadline he thinks is 10 January. That is a Sunday. Get it wrong by a single day and he pays for a whole year in a way he did not choose.
 
 This guide is for everyone in Tomáš's position: freelancers, sole traders, students with side income, employees thinking about a trade licence, and foreigners who are new to Czechia.
 
 **What you will learn:**
 
-- what the bitcoin price did over the weekend and what to do before CoinEx closes withdrawals on 22 December (Part 1),
 - exactly what the three flat-tax bands cost in 2027 and what is inside the monthly payment,
 - why the right deadline is **Monday 11 January 2027**, not the 10th,
 - who cannot join even if they want to,
 - what you would pay without the flat tax (2027 minimum advances) and the profit level where it starts to pay off,
 - three worked examples: a programmer, an employee with a side business and a student,
-- what happens if you exceed the income limit, the rules for foreigners and how crypto fits in.
+- what happens if you exceed the income limit, the rules for foreigners and how crypto fits in,
+- what the bitcoin price did over the weekend and what to do before CoinEx closes withdrawals on 22 December.
 
 *This is general information, not tax advice. The examples are simplified models; for complicated cases talk to an accountant or tax adviser.*
 
@@ -3835,7 +3820,22 @@ If side income exceeds CZK 50,000, the tax does not equal the flat tax and you l
 8. **Keep the proof of filing** and ask for the payment details.
 9. **Without the flat tax:** change the standing order to the health insurer to CZK 3,488 and the social advances according to the ČSSZ calculation.
 
-## 🏛 Part 3. The state and crypto: what it holds, what it sells and what it regulates
+## ₿ The last day to withdraw from CoinEx, and a weekend on the market: from 47,478 to 45,391 dollars
+
+*Daniil Samsonov, editor of the Security section*
+
+Monday 21 December, 09:00 Prague time. About a day is left before withdrawals from the CoinEx exchange end: according to its [official announcement](https://www.coinex.com/en/announcements/detail/53539656293908) of 14 September, withdrawals close on 22 December 2026 and the platform then stops operating. Money you do not withdraw does not vanish, but the terms change: it moves into custody with a fee of 5 % a month of the original balance, claims are accepted until 22 August 2028, and you may be asked to re-verify your identity. The exchange also says that from 29 September all assets other than USDT are sold, so what sits in an old account is most likely USDT.
+
+**What to do today if you are in Czechia.**
+
+1. Open your account only via www.coinex.com, typed in by hand, and check the balance.
+2. Withdraw to your own wallet or to an account you use yourself. Send a small test amount first, check the address and network, then the rest.
+3. Save the transaction history and withdrawal confirmations: you will want them for your tax records.
+4. Do not answer emails or messages about "unfreezing", "compensation" or "updated rules". CoinEx says this is its final announcement, that none will follow, and that it never asks for private keys, passwords or codes, nor for assets to be sent to any address.
+
+**The market over the weekend.** From 09:00 on Saturday 19 December to 09:00 on Monday 21 December bitcoin fell from 47,245 to 45,978 USDT, or 2.7 % ([hourly BTC/USDT candles, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). The window high, 47,478, came on Saturday between 09:00 and 10:00, the low, 45,391, on Monday between 05:00 and 06:00: a 4.4 % range. On Sunday the price first reached 47,442 and in the next hour dropped to 45,900, about 3.2 % in roughly two hours. At 09:01 Prague time [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) shows 45,890 dollars, or CZK 1,053,508 per coin, down 1.3 % on the day. We name no cause: neither the exchange nor the data sources give one. For a holder the takeaway is simple: count the price in crowns, because your tax and your costs are in crowns.
+
+## 🏛 The state and crypto: what it holds, what it sells and what it regulates
 
 *Kostiantyn Bunkovskyi, editor-in-chief*
 
@@ -7758,34 +7758,19 @@ Ne. Povolení se týká poskytovatele, ne ceny kryptoměny. ČNB opakuje, že ne
 ### Paušální daň 2027 a zálohy OSVČ: kolik zaplatíte, jak se přihlásit do 11. ledna a kdy se vyplatí
 URL: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/ | Published: 2026-12-21 | Updated: 2026-12-21
 
-## ₿ Část 1. Poslední den výběrů z CoinEx a víkend na trhu: od 47 478 do 45 391 dolaru
-
-*Daniil Samsonov, redaktor rubriky „Bezpečnost“*
-
-Pondělí 21. prosince, 09:00 pražského času. Do konce výběrů z burzy CoinEx zbývá zhruba den: podle [oficiálního oznámení](https://www.coinex.com/en/announcements/detail/53539656293908) ze 14. září se výběry uzavírají 22. prosince 2026 a platforma pak přestane fungovat. Peníze, které nevyberete, nezmizí, ale změní se podmínky: přejdou do úschovy s poplatkem 5 % měsíčně z původního zůstatku, nároky lze podat do 22. srpna 2028 a může se vyžadovat nové ověření totožnosti. Burza také uvádí, že od 29. září se všechna aktiva kromě USDT prodávají, takže na starém účtu bude nejspíš ležet právě USDT.
-
-**Co udělat v Česku ještě dnes.**
-
-1. Otevřete účet jen přes www.coinex.com, adresu zadejte ručně, a zkontrolujte zůstatek.
-2. Vybírejte do vlastní peněženky nebo na účet, který sami používáte. Nejdřív pošlete malou zkušební částku, ověřte adresu a síť, teprve pak zbytek.
-3. Uložte historii operací a potvrzení o výběru: budou se hodit pro daňovou evidenci.
-4. Neodpovídejte na e-maily a zprávy o „odblokování“, „kompenzaci“ nebo „upravených pravidlech“. CoinEx píše, že jde o jeho poslední oznámení, další nevydá a že nikdy nežádá soukromé klíče, hesla ani kódy ani převod aktiv na jakoukoli adresu.
-
-**Trh za víkend.** Bitcoin od soboty 19. prosince 09:00 do pondělí 21. prosince 09:00 klesl ze 47 245 na 45 978 USDT, tedy o 2,7 % ([hodinové svíčky BTC/USDT, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). Maximum okna, 47 478, padlo na sobotu mezi 09:00 a 10:00, minimum, 45 391, na pondělí mezi 05:00 a 06:00: rozpětí 4,4 %. V neděli cena nejdřív dosáhla 47 442 a v další hodině spadla na 45 900, to je asi 3,2 % zhruba za dvě hodiny. V 09:01 pražského času ukazuje [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) 45 890 dolarů, tedy 1 053 508 Kč za bitcoin, za den o 1,3 % méně. Příčinu pohybu neuvádíme: neříká ji ani burza, ani zdroje dat. Pro držitele z toho plyne jedno: počítejte cenu v korunách, protože v korunách platíte daň i výdaje.
-
 Úterý 5. ledna 2027, Praha, Žižkov. Tomáš dopíjí kávu a otevírá tabulku, kterou si vedl celý loňský rok: faktury za programování dávaly dohromady 1,2 milionu korun. Kolega mu minulý týden řekl, že „přece platí paušál a má klid“. Jenže Tomáš v hlavě nosí tři čísla, která si neumí srovnat: 9 661, 16 745 a 27 139. A termín, o kterém si myslí, že je 10. ledna. Je ale neděle. Pokud by se spletl o jediný den, zaplatí celý rok jinak, než chtěl.
 
 Tahle příručka je pro všechny, kdo jsou v Tomášově kůži: živnostníky, lidi na volné noze, studenty s přivýdělkem, zaměstnance, kteří přemýšlejí o živnosti, a cizince, kteří jsou v Česku nově.
 
 **Co se dozvíte:**
 
-- co se za víkend dělo s cenou bitcoinu a co udělat před uzavřením výběrů na CoinEx 22. prosince (Část 1),
 - kolik přesně stojí tři pásma paušální daně v roce 2027 a co se v té měsíční platbě skrývá,
 - proč je správný termín **pondělí 11. ledna 2027**, a ne 10.,
 - kdo do režimu nesmí, i když by chtěl,
 - kolik byste zaplatili bez paušálu (minimální zálohy 2027) a v jakém bodě se paušál začne vyplácet,
 - tři příklady s čísly: programátor, zaměstnaná žena s vedlejší živností a student,
-- co se stane, když limit příjmů překročíte, jaká jsou pravidla pro cizince a jak vypadá krypto v paušálu.
+- co se stane, když limit příjmů překročíte, jaká jsou pravidla pro cizince a jak vypadá krypto v paušálu,
+- co se za víkend dělo s cenou bitcoinu a co udělat před uzavřením výběrů na CoinEx 22. prosince.
 
 *Jde o obecné informace, ne o daňové poradenství. Příklady jsou zjednodušené modely; u složitějších případů se poraďte s účetním nebo daňovým poradcem.*
 
@@ -8032,7 +8017,22 @@ Přesahuje-li vedlejší příjem 50 000 Kč, daň se nerovná paušální dani 
 8. **Uložte potvrzení o podání** a vyžádejte si údaje k platbě.
 9. **Bez paušálu:** upravte trvalý příkaz na zdravotní pojišťovnu na 3 488 Kč a sociální zálohy podle výpočtu ČSSZ.
 
-## 🏛 Část 3. Stát a krypto: co má, co prodával a co reguluje
+## ₿ Poslední den výběrů z CoinEx a víkend na trhu: od 47 478 do 45 391 dolaru
+
+*Daniil Samsonov, redaktor rubriky „Bezpečnost“*
+
+Pondělí 21. prosince, 09:00 pražského času. Do konce výběrů z burzy CoinEx zbývá zhruba den: podle [oficiálního oznámení](https://www.coinex.com/en/announcements/detail/53539656293908) ze 14. září se výběry uzavírají 22. prosince 2026 a platforma pak přestane fungovat. Peníze, které nevyberete, nezmizí, ale změní se podmínky: přejdou do úschovy s poplatkem 5 % měsíčně z původního zůstatku, nároky lze podat do 22. srpna 2028 a může se vyžadovat nové ověření totožnosti. Burza také uvádí, že od 29. září se všechna aktiva kromě USDT prodávají, takže na starém účtu bude nejspíš ležet právě USDT.
+
+**Co udělat v Česku ještě dnes.**
+
+1. Otevřete účet jen přes www.coinex.com, adresu zadejte ručně, a zkontrolujte zůstatek.
+2. Vybírejte do vlastní peněženky nebo na účet, který sami používáte. Nejdřív pošlete malou zkušební částku, ověřte adresu a síť, teprve pak zbytek.
+3. Uložte historii operací a potvrzení o výběru: budou se hodit pro daňovou evidenci.
+4. Neodpovídejte na e-maily a zprávy o „odblokování“, „kompenzaci“ nebo „upravených pravidlech“. CoinEx píše, že jde o jeho poslední oznámení, další nevydá a že nikdy nežádá soukromé klíče, hesla ani kódy ani převod aktiv na jakoukoli adresu.
+
+**Trh za víkend.** Bitcoin od soboty 19. prosince 09:00 do pondělí 21. prosince 09:00 klesl ze 47 245 na 45 978 USDT, tedy o 2,7 % ([hodinové svíčky BTC/USDT, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). Maximum okna, 47 478, padlo na sobotu mezi 09:00 a 10:00, minimum, 45 391, na pondělí mezi 05:00 a 06:00: rozpětí 4,4 %. V neděli cena nejdřív dosáhla 47 442 a v další hodině spadla na 45 900, to je asi 3,2 % zhruba za dvě hodiny. V 09:01 pražského času ukazuje [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) 45 890 dolarů, tedy 1 053 508 Kč za bitcoin, za den o 1,3 % méně. Příčinu pohybu neuvádíme: neříká ji ani burza, ani zdroje dat. Pro držitele z toho plyne jedno: počítejte cenu v korunách, protože v korunách platíte daň i výdaje.
+
+## 🏛 Stát a krypto: co má, co prodával a co reguluje
 
 *Kostiantyn Bunkovskyj, šéfredaktor*
 
@@ -11834,34 +11834,19 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 ### Паушальный налог 2027 и взносы OSVČ: сколько платить, как перейти до 11 января и когда это выгодно
 URL: https://cryptoczechia.com/ru/stati/pausalnyj-nalog-2027-vznosy-osvc-skolko-platit/ | Published: 2026-12-21 | Updated: 2026-12-21
 
-## ₿ Часть 1. Последний день вывода с CoinEx и выходные на рынке: от 47 478 до 45 391 доллара
-
-*Даниил Самсонов, редактор рубрики «Безопасность»*
-
-Понедельник, 21 декабря, 09:00 по Праге. До конца вывода средств с биржи CoinEx остаётся около суток: по [официальному объявлению](https://www.coinex.com/en/announcements/detail/53539656293908) от 14 сентября вывод закрывается 22 декабря 2026, и дальше платформа работать не будет. Деньги, которые вы не снимете, не исчезают, но условия меняются: они переходят на хранение с платой 5 % в месяц от исходного баланса, заявки на возврат принимаются до 22 августа 2028 и могут потребовать повторной проверки личности. Биржа также заявляет, что с 29 сентября все активы, кроме USDT, продаются, так что на старом аккаунте, скорее всего, лежит именно USDT.
-
-**Что делать читателю в Чехии сегодня.**
-
-1. Откройте аккаунт только через www.coinex.com, набрав адрес вручную, и посмотрите баланс.
-2. Выводите на свой кошелёк или на счёт, которым вы пользуетесь сами. Сначала отправьте небольшую пробную сумму, проверьте адрес и сеть, потом остальное.
-3. Сохраните историю операций и подтверждения вывода: они понадобятся для налогового учёта.
-4. Не отвечайте на письма и сообщения про «разблокировку», «компенсацию» или «обновлённые правила». CoinEx пишет, что это последнее объявление, что новых не будет и что он никогда не просит приватные ключи, пароли или коды и не просит переводить активы на какой-либо адрес.
-
-**Рынок за выходные.** Биткоин с 09:00 субботы 19 декабря до 09:00 понедельника 21 декабря снизился с 47 245 до 45 978 USDT, то есть на 2,7 % ([часовые свечи BTC/USDT, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). Максимум окна, 47 478, был в субботу между 09:00 и 10:00, минимум, 45 391, в понедельник между 05:00 и 06:00: размах 4,4 %. В воскресенье цена сначала дошла до 47 442, а следующим часом упала до 45 900, это около 3,2 % примерно за два часа. В 09:01 по Праге [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) показывает 45 890 долларов, или 1 053 508 крон за монету, минус 1,3 % за сутки. Причину движения мы не называем: ни биржа, ни источники данных её не сообщают. Для владельца вывод простой: считайте цену в кронах, потому что налог и расходы у вас в кронах.
-
 Вторник, 5 января 2027, Прага, Жижков. Томаш допивает кофе и открывает таблицу, которую вёл весь прошлый год: счета за программирование в сумме дали 1,2 миллиона крон. Коллега на прошлой неделе сказал, что «паушал и никаких забот». Но в голове у Томаша три числа, которые не складываются в картину: 9 661, 16 745 и 27 139. И срок, который, как он думает, 10 января. А это воскресенье. Ошибись он на один день, и весь год придётся платить не так, как он хотел.
 
 Этот гайд для всех, кто сейчас в положении Томаша: фрилансеров, ИП, студентов с подработкой, наёмных сотрудников, которые думают об živnost, и иностранцев, недавно приехавших в Чехию.
 
 **Что вы узнаете:**
 
-- что с ценой биткоина за выходные и что сделать до закрытия вывода на CoinEx 22 декабря (Часть 1);
 - сколько именно стоят три ступени паушального налога в 2027 году и что скрывается внутри ежемесячного платежа;
 - почему правильный срок это **понедельник 11 января 2027**, а не 10-е;
 - кому в режим нельзя, даже если очень хочется;
 - сколько вы заплатили бы без паушала (минимальные взносы 2027) и с какого уровня прибыли паушал начинает окупаться;
 - три примера с цифрами: программист, сотрудница с подработкой и студент;
-- что будет при превышении лимита доходов, какие правила для иностранцев и как с паушалом дружит крипта.
+- что будет при превышении лимита доходов, какие правила для иностранцев и как с паушалом дружит крипта;
+- что с ценой биткоина за выходные и что сделать до закрытия вывода на CoinEx 22 декабря.
 
 *Это общая информация, а не налоговая консультация. Примеры упрощены; в сложных случаях обратитесь к бухгалтеру или налоговому консультанту.*
 
@@ -12110,7 +12095,22 @@ URL: https://cryptoczechia.com/ru/stati/pausalnyj-nalog-2027-vznosy-osvc-skolko-
 8. **Сохраните подтверждение подачи** и запросите реквизиты платежа.
 9. **Без паушала:** измените постоянное поручение страховой на 3 488 Kč и соцавансы по расчёту ČSSZ.
 
-## 🏛 Часть 3. Государство и крипта: что у него есть, что оно продаёт и что регулирует
+## ₿ Последний день вывода с CoinEx и выходные на рынке: от 47 478 до 45 391 доллара
+
+*Даниил Самсонов, редактор рубрики «Безопасность»*
+
+Понедельник, 21 декабря, 09:00 по Праге. До конца вывода средств с биржи CoinEx остаётся около суток: по [официальному объявлению](https://www.coinex.com/en/announcements/detail/53539656293908) от 14 сентября вывод закрывается 22 декабря 2026, и дальше платформа работать не будет. Деньги, которые вы не снимете, не исчезают, но условия меняются: они переходят на хранение с платой 5 % в месяц от исходного баланса, заявки на возврат принимаются до 22 августа 2028 и могут потребовать повторной проверки личности. Биржа также заявляет, что с 29 сентября все активы, кроме USDT, продаются, так что на старом аккаунте, скорее всего, лежит именно USDT.
+
+**Что делать читателю в Чехии сегодня.**
+
+1. Откройте аккаунт только через www.coinex.com, набрав адрес вручную, и посмотрите баланс.
+2. Выводите на свой кошелёк или на счёт, которым вы пользуетесь сами. Сначала отправьте небольшую пробную сумму, проверьте адрес и сеть, потом остальное.
+3. Сохраните историю операций и подтверждения вывода: они понадобятся для налогового учёта.
+4. Не отвечайте на письма и сообщения про «разблокировку», «компенсацию» или «обновлённые правила». CoinEx пишет, что это последнее объявление, что новых не будет и что он никогда не просит приватные ключи, пароли или коды и не просит переводить активы на какой-либо адрес.
+
+**Рынок за выходные.** Биткоин с 09:00 субботы 19 декабря до 09:00 понедельника 21 декабря снизился с 47 245 до 45 978 USDT, то есть на 2,7 % ([часовые свечи BTC/USDT, Binance API](https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1h&startTime=1797667200000&endTime=1797840000000&limit=100)). Максимум окна, 47 478, был в субботу между 09:00 и 10:00, минимум, 45 391, в понедельник между 05:00 и 06:00: размах 4,4 %. В воскресенье цена сначала дошла до 47 442, а следующим часом упала до 45 900, это около 3,2 % примерно за два часа. В 09:01 по Праге [CoinGecko](https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,czk&include_24hr_change=true&include_last_updated_at=true) показывает 45 890 долларов, или 1 053 508 крон за монету, минус 1,3 % за сутки. Причину движения мы не называем: ни биржа, ни источники данных её не сообщают. Для владельца вывод простой: считайте цену в кронах, потому что налог и расходы у вас в кронах.
+
+## 🏛 Государство и крипта: что у него есть, что оно продаёт и что регулирует
 
 *Костянтин Буньковский, главный редактор*
 
