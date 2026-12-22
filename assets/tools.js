@@ -39,7 +39,8 @@ if(dots&&coms){sep=m.lastIndexOf(".")>m.lastIndexOf(",")?".":",";if((sep==="."?d
 parts=m.split(sep);ip=groups(parts[0],sep==="."?",":".");dp=parts[1];if(ip===null){R.amb=true;return R;}}else if(dots+coms>1){ip=groups(m,dots?".":",");if(ip===null){R.amb=true;return R;}}else if(dots+coms===1){sep=dots?".":",";parts=m.split(sep);if(parts[1].length===3&&/^\d{1,3}$/.test(parts[0])&&parts[0]!=="0"){if(sep===ds){R.amb=true;return R;}
 ip=parts[0]+parts[1];}else{ip=parts[0];dp=parts[1];}}
 if(!/^\d*$/.test(ip)||(dp!==null&&!/^\d{0,2}$/.test(dp))||(ip===""&&!dp)){R.amb=true;return R;}
-ip=ip.replace(/^0+(?=\d)/,"")||"0";R.n=parseFloat(ip+(dp?"."+dp:""));R.s=ip.replace(/\B(?=(\d{3})+$)/g,gs)+(dp?ds+dp:"");R.e=ip+(dp===null?"":ds+dp);return R;}
+ip=ip.replace(/^0+(?=\d)/,"")||"0";if(ip.length>12){R.amb=true;return R;}
+R.n=parseFloat(ip+(dp?"."+dp:""));R.s=ip.replace(/\B(?=(\d{3})+$)/g,gs)+(dp?ds+dp:"");R.e=ip+(dp===null?"":ds+dp);return R;}
 function note(s){var p=document.createElement("p");p.className="tool-note";p.textContent=s;return p;}
 function put(k,s){var e=els[k];if(e&&e.textContent!==s){e.textContent=s;e.classList.remove("tx-t");void e.offsetWidth;e.classList.add("tx-t");}}
 function money(v){return fmt(lang,v,"czk");}

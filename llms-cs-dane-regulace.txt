@@ -2094,6 +2094,93 @@ Sources:
 
 ---
 
+## Krypto v Česku: rok 2026 a co přinese 2027 – daně, MiCA, banky, burzy, podvodníci
+URL: https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/ | Category: regulace | Updated: 2026-12-22
+
+Prosincový večer. Člověk žije v Praze, dva roky po troškách nakupoval bitcoin a teď si s kávou otevírá aplikaci burzy. V lednu stála jedna mince asi 1,8 milionu korun. Dnes asi 1,08 milionu. V poště leží e-mail od burzy o „aktualizaci podmínek“, v bankovní aplikaci visí starý dotaz „odkud jsou peníze“ a v hlavě se točí jediné: „Co se vlastně za ten rok stalo a co mám teď dělat?“
+
+Pokud jste se v tom poznali, tenhle text je pro vás. Prošli jsme rok 2026 měsíc po měsíci a každé číslo ověřili u primárního zdroje: na webu ČNB, u ESMA, v českých médiích a v našich datových archivech. Bez předpovědí ceny a bez vymyšlených událostí, jen to, co jde zkontrolovat.
+
+> **Hlavní:** Rok 2026 byl prvním celým rokem daňových úlev pro krypto (od 15. února 2025), rokem konce přechodného období MiCA (1. července) a rokem, kdy burzy začaly sbírat data pro finanční správu podle DAC8 (od 1. ledna). Cena bitcoinu v korunách za rok klesla zhruba o 40 %. V roce 2027 je nejdůležitější: první hlášení burz finanční správě, lednový termín ESMA u stablecoinů a přiznání za rok 2026.
+
+## Co se dozvíte
+
+- jak rok probíhal po měsících: cena, regulátoři, licence a velká varování;
+- co se doopravdy stalo s firmami bez licence po 1. červenci;
+- co dělá česká centrální banka se svým testovacím bitcoinem a co nedělá;
+- jaká tři pravidla platí u finanční správy a co se změnilo právě teď, v prosinci;
+- jaké pasti číhají v lednu a checklist „co udělat do 31. ledna 2027“.
+
+Key facts: −40 % - bitcoin v korunách od 1. 1. do 19. 12. 2026; 11 - českých licencí ČNB k 1. 7. 2026; 426 - profilů v datech CASP Tracker k 10. 12. 2026; 100 000 Kč - limit osvobození podle úhrnu prodejů za rok
+
+## 📅 Leden: nejhlasitější vrchol a nejtišší zpráva
+
+V lednu žil kryptotrh obvyklým životem. Bitcoin v korunách rostl: podle CoinGecko stál první den roku asi **1,80 mil. Kč** a **15. ledna** dosáhl ročního maxima, zhruba **2,02 mil. Kč**. Je to nejvyšší bod roku 2026 v našich datech a poté se obraz změnil.
+
+Nejdůležitější lednovou zprávu pro českého držitele skoro nikdo nezaznamenal. Od **1. ledna 2026** platí v EU směrnice **DAC8**: poskytovatelé kryptoslužeb musí evidovat údaje o klientech a jejich operacích, aby je daňové správy členských států mohly vyměňovat. Daně směrnice nemění. Mění něco jiného: finanční správa má možnost vidět to, co se dřív dalo jen přiznat na slovo. Jak to funguje, popisujeme v článku [DAC8: Brusel dal Česku dva měsíce](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/).
+
+Daňová část roku začala ještě dřív. Novela zákona o daních z příjmů (zákon č. 32/2025 Sb.) vstoupila v účinnost **15. února 2025**. Rok 2026 byl tedy **prvním celým kalendářním rokem**, kdy mají fyzické osoby při prodeji kryptoaktiv dvě cesty k osvobození: podle částky a podle času. Podrobnosti v našem hlavním daňovém průvodci: [Daně z kryptoměn v Česku](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/).
+
+## ⚖️ Tři pravidla, která určují váš daňový život
+
+Aby se dál nic nepletlo, stručně, jak to funguje dnes. Není to daňové poradenství, jen převyprávění normy: u větších částek patří věc daňovému poradci.
+
+1. **Časový test.** Prodej po **více než třech letech** držení je osvobozen, v rámci **40 mil. Kč** osvobozených příjmů ročně.
+2. **Částkový test.** Pokud úhrn příjmů z prodeje kryptoaktiv za kalendářní rok nepřesáhne **100 000 Kč**, je osvobozen. Počítá se tržba, ne zisk.
+3. **Všechno ostatní** se zdaňuje sazbou **15 %** (23 % nad hranicí zvýšené sazby) a musí se uvést v přiznání.
+
+> **Past č. 1: stablecoiny.** Osvobození podle částky se nevztahuje na tokeny elektronických peněz (EMT), například USDC a EURC. Směna „bitcoin za USDC“ a prodej USDC za koruny se za limitem 100 000 Kč neschovají. Pokud mezi obchody klidně „parkujete“ peníze ve stablecoinech, počítejte je zvlášť.
+
+> **Past č. 2: limit je z tržby, ne ze zisku.** Prodali jste za 140 000 Kč to, co jste koupili za 135 000, zisk je skoro nulový, ale limit 100 000 Kč jste už překročili. Pak vás zachrání jen časový test, a ten vyžaduje doklady o datu nákupu.
+
+Kam příjem v přiznání zapsat, jsme rozebrali v článku [Kryptoměny v daňovém přiznání](https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/). Pokud vaše tržby za rok 100 000 Kč nepřekročily, osvobozený příjem se v přiznání neuvádí.
+
+## 🕯️ Únor: první licence a první propad
+
+Únor přinesl dvě věci. První: ČNB udělila **první licence CASP** (poskytovatele kryptoslužeb podle MiCA) a seznam se začal prodlužovat. Jak jsme psali v [rozboru dohledu ČNB](https://cryptoczechia.com/cs/clanky/dohled-cnb-mica-q4-2026-248-zadosti-ai-kontrola/), prvních šest licencí vyšlo právě v únoru.
+
+Druhá: cena. Na konci února stál bitcoin v korunách zhruba **1,35 mil.**, tedy asi o třetinu pod lednovým vrcholem. Únorové minimum, asi **1,29 mil.**, ještě vypadalo jako dno. Později se ukázalo, že to byl jen první schod.
+
+## 🔍 Březen: ČNB varuje před „AI investory“
+
+Dne 12. března 2026 vydala ČNB varování před podvodnými online platformami, které slibují vysoký a „bezrizikový“ výnos z obchodování s kryptoměnami pomocí umělé inteligence. Co je důležité z textu samotné banky:
+
+- tyto platformy **nemají povolení ČNB** k poskytování finančních služeb v Česku;
+- často **mění název, značku a webovou adresu**, aby je bylo těžší dohledat;
+- stejná nabídka se objevuje pod různými názvy (banka uvádí například Qubiquant, TradeVision, Trader AI).
+
+Scénáře jsme podrobně popsali v článku [Kryptopodvody v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/). Hlavní znak je vždy stejný: slibují vám výsledek, o rizicích nemluví. Cena se v březnu pohybovala mezi 1,36 a 1,59 mil. Kč: peníze byly a panika ještě ne, a to je pro podvodníky ideální doba.
+
+## 🌱 Duben a květen: nejklidnější úsek roku
+
+Od dubna do poloviny května bitcoin v korunách rostl: z asi **1,44 mil.** k 1. dubnu na asi **1,69 mil.** k 15. květnu. Bylo to příhodné okno, kdy si šlo bez spěchu uspořádat vlastní data. Pak se rok zvedl hlasitěji, a ne vždy příjemně.
+
+> **Past č. 3: „stihnu to potom“.** Výpisy z burz jsou k dispozici nejdéle ve chvíli, kdy na ně nemyslíte. Za tři roky, až budete potřebovat doložit datum nákupu pro časový test, už burza třeba nebude existovat. Export CSV jednou ročně zabere pět minut. Zvyk zachrání víc než jakákoli kalkulačka.
+
+## 🚦 Červen a červenec: den, kdy skončilo přechodné období
+
+Full article: https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/
+
+Sources:
+- [ČNB: MiCA, tři měsíce po konci přechodného období pro CASP (19. 10. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [ČNB: MiCA, ČNB udělila kryptolicenci 11 subjektům (1. 7. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Konec přechodného období MiCA 1. 7. 2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [ČNB: testovací portfolio digitálních aktiv (13. 11. 2025)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vytvorila-testovaci-portfolio-digitalnich-aktiv/)
+- [ČNB: varování před platformami s „AI obchodováním“ (12. 3. 2026)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [ESMA: dohledová očekávání ke stablecoinům bez autorizace (8. 10. 2026)](https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-supervisory-expectations-services-related-unauthorised)
+- [České noviny: Sněmovna schválila novou povinnost poskytovatelů služeb spojených s krypt...](https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-novou-povinnost-poskytovatelu-sluzeb-spojenych-s-kryptoaktivy/2917424)
+- [banky.cz: Hlášení krypto obchodů finanční správě za rok 2026 (5. 10. 2026)](https://www.banky.cz/clanky/krypto-obchody-za-rok-2026-maji-burzy-hlasit-financnimu-uradu/)
+- [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence (28. 10. 2026)](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
+- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud...](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
+- [CoinGecko: cena bitcoinu v CZK za 365 dní (staženo 19. 12. 2026)](https://www.coingecko.com/en/coins/bitcoin)
+- [CASP Tracker, podle registru ESMA (data k 10. 12. 2026, CC BY 4.0)](https://casptracker.eu)
+- [Deloitte Rent Index Q3 2026: Nájmy opět zdražují (23. 11. 2026)](https://www.deloitte.com/cz-sk/cs/about/press-room/najmy-opet-zdrazuji-nejvice-v-usti-nad-labem-a-brne.html)
+- [Deloitte Rent Index Q2 2026 (17. 8. 2026)](https://www.deloitte.com/cz-sk/cs/about/press-room/najemne-v-praze-i-vetsine-krajskych-mest-mirne-zlevnilo.html)
+- [finance.cz: jistota u nájmu, § 2254 občanského zákoníku](https://www.finance.cz/528662-vratna-jistota-najem/)
+- [sněmovní tisk 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
+
+---
+
 ## Sněmovna schválila DAC8: kryptoburzy budou jednou ročně hlásit finanční správě obchody klientů
 URL: https://cryptoczechia.com/cs/clanky/snemovna-schvalila-dac8-kryptoburzy-hlaseni-financni-sprava/ | Category: dane | Updated: 2026-12-22
 
@@ -2179,187 +2266,5 @@ Sources:
 - [karta tisku 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
 - [stenoprotokol](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm)
 - [závěrečné hlasování](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)
-
----
-
-## Paušální daň 2027 a zálohy OSVČ: kolik zaplatíte, jak se přihlásit do 11. ledna a kdy se vyplatí
-URL: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/ | Category: dane | Updated: 2026-12-21
-
-Úterý 5. ledna 2027, Praha, Žižkov. Tomáš dopíjí kávu a otevírá tabulku, kterou si vedl celý loňský rok: faktury za programování dávaly dohromady 1,2 milionu korun. Kolega mu minulý týden řekl, že „přece platí paušál a má klid“. Jenže Tomáš v hlavě nosí tři čísla, která si neumí srovnat: 9 661, 16 745 a 27 139. A termín, o kterém si myslí, že je 10. ledna. Je ale neděle. Pokud by se spletl o jediný den, zaplatí celý rok jinak, než chtěl.
-
-Tahle příručka je pro všechny, kdo jsou v Tomášově kůži: živnostníky, lidi na volné noze, studenty s přivýdělkem, zaměstnance, kteří přemýšlejí o živnosti, a cizince, kteří jsou v Česku nově.
-
-**Co se dozvíte:**
-
-- kolik přesně stojí tři pásma paušální daně v roce 2027 a co se v té měsíční platbě skrývá,
-- proč je správný termín **pondělí 11. ledna 2027**, a ne 10.,
-- kdo do režimu nesmí, i když by chtěl,
-- kolik byste zaplatili bez paušálu (minimální zálohy 2027) a v jakém bodě se paušál začne vyplácet,
-- tři příklady s čísly: programátor, zaměstnaná žena s vedlejší živností a student,
-- co se stane, když limit příjmů překročíte, jaká jsou pravidla pro cizince a jak vypadá krypto v paušálu,
-- co se za víkend dělo s cenou bitcoinu a co udělat před uzavřením výběrů na CoinEx 22. prosince.
-
-*Jde o obecné informace, ne o daňové poradenství. Příklady jsou zjednodušené modely; u složitějších případů se poraďte s účetním nebo daňovým poradcem.*
-
-## 🧾 Co je paušální daň, popsáno bez zákonných formulí
-
-Normálně živnostník platí tři věci zvlášť: daň z příjmů, zálohy na sociální pojištění (ČSSZ) a zálohy na zdravotní pojištění (zdravotní pojišťovna). Po skončení roku podává přiznání a přehledy a dopočítává rozdíly. Paušální daň (zákon jí říká paušální režim, § 2a a § 7a zákona o daních z příjmů) tohle spojí do **jedné měsíční platby finančnímu úřadu**. Úřad si ji sám rozdělí mezi daň, důchodové a zdravotní pojištění. Žádné roční dopočty, žádné přehledy pro ČSSZ a pojišťovnu, dokud splňujete podmínky.
-
-Kde je háček? Platíte stejně, ať vám loni přišlo 300 tisíc, nebo 900 tisíc. Dobrý rok vám nic nepřidá a špatný nic neubere. Je to jako paušál za telefon: výhodný pro toho, kdo hodně volá, drahý pro toho, kdo volá málo.
-
-Podle § 7a se daň rovná paušální dani, tedy součinu počtu měsíců v režimu a měsíční zálohy zvoleného pásma. Skutečné výdaje do toho nevstupují vůbec.
-
-## 💶 Tři pásma pro rok 2027: přesná čísla
-
-Finanční správa zveřejnila částky 3. prosince 2026. Pásmo se vybírá podle příjmů ze samostatné činnosti **za předchozí rok** (pro rok 2027 tedy za rok 2026).
-
-| Pásmo | Měsíčně celkem | Daň z příjmů | Důchodové pojištění | Zdravotní pojištění | Za rok |
-|---|---|---|---|---|---|
-| I. | **9 661 Kč** | 100 Kč | 6 073 Kč | 3 488 Kč | 115 932 Kč |
-| I. s „EET OFF“ | **11 061 Kč** | 1 500 Kč | 6 073 Kč | 3 488 Kč | 132 732 Kč |
-| II. | **16 745 Kč** | 4 963 Kč | 8 191 Kč | 3 591 Kč | 200 940 Kč |
-| III. | **27 139 Kč** | 9 320 Kč | 12 527 Kč | 5 292 Kč | 325 668 Kč |
-
-Druhé a třetí pásmo se proti letošku nemění. První pásmo stoupá z 9 162 Kč (tolik se platí v roce 2026 po červencovém zpětném snížení, předtím to bylo 9 984 Kč) na 9 661 Kč. Rozdíl 499 Kč měsíčně jde skoro celý do důchodového pojištění a do zdravotního minima.
-
-### Do kterého pásma patříte
-
-Rozhoduje to, kolik jste v roce 2026 vydělali ze samostatné činnosti (příjmy, ne zisk). Podle Finanční správy a § 2a odst. 5 platí:
-
-- **I. pásmo:** příjmy do 1 000 000 Kč bez ohledu na obor. Až do 1 500 000 Kč, pokud alespoň 75 % příjmů tvoří činnosti s paušálními výdaji 80 % nebo 60 %. Až do 2 000 000 Kč, pokud alespoň 75 % příjmů tvoří činnosti s výdaji 80 %.
-- **II. pásmo:** do 1 500 000 Kč bez ohledu na obor, nebo do 2 000 000 Kč při alespoň 75 % příjmů z činností s výdaji 80 % nebo 60 %.
-- **III. pásmo:** do 2 000 000 Kč bez ohledu na obor.
-
-Procenta výdajů najdete v § 7 odst. 7: 80 % mají zemědělské, lesnické, vodohospodářské a řemeslné živnosti, 60 % ostatní živnosti, 40 % ostatní samostatná činnost (třeba svobodná povolání a autorská práva) a 30 % pronájem majetku z podnikání. Limity jsou jen horní. Kdo splní nižší pásmo, může si vybrat i vyšší, ale to by byla zbytečná štědrost k státu.
-
-Jedna důležitá věc: **pásmo se během roku nemění.** Vybíráte si ho jednou za rok.
-
-## 📅 Termín: proč 11. ledna, a ne 10.
-
-Často uslyšíte „do 10. ledna“. Termín pro oznámení opravdu vychází z desátého dne zdaňovacího období. Jenže 10. ledna 2027 je **neděle**. Podle daňového řádu připadne-li poslední den lhůty na víkend nebo svátek, posouvá se na nejbližší pracovní den. Finanční správa to v tiskové zprávě z 3. prosince 2026 potvrzuje: **pondělí 11. ledna 2027**.
-
-Platí to pro čtyři věci:
-
-1. vstup do režimu,
-2. dobrovolné vystoupení,
-3. změnu pásma,
-4. oznámení o jiné výši paušální daně (viz níže, kapitola o překročení limitu).
-
-A pro přihlášení k variantě EET OFF.
-
-**Pozor: lhůta se nedá obnovit.** Finanční správa u oznámení o změně pásma výslovně uvádí, že opožděné oznámení je neúčinné. Kdo 12. ledna zjistí, že měl být v jiném pásmu, platí letos to staré. Žádné „omlouváme se, byl jsem na horách“.
-
-**Kdo už v režimu je a nic nemění,** nepodává nic. Pásmo zůstává, první platba za leden 2027 musí být na účtu finančního úřadu do **20. ledna 2027**. A každá další do 20. dne měsíce.
-
-**Kdo začíná podnikat v průběhu roku,** podává oznámení nejpozději v den zahájení činnosti a režim mu začíná prvním dnem měsíce, ve kterém činnost zahájil (§ 2a odst. 2).
-
-## 🚫 Kdo do paušálu nesmí, i když chce
-
-Tady se rozhoduje nejvíc lidí. Podmínky § 2a v kostce:
-
-Full article: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/
-
-Sources:
-- [Finanční správa: Paušální daň 2027, nové zálohy a možnost EET OFF (tisková zpráva z 3....](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
-- [Finanční správa: Informace k paušální dani pro rok 2025, 2026 a 2027](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
-- [ČSSZ: Přehled nejdůležitějších údajů pro sociální zabezpečení v roce 2027](https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
-- [Zákon č. 586/1992 Sb., o daních z příjmů, § 2a a § 7a](https://www.zakonyprolidi.cz/cs/1992-586)
-- [Zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení, § 5b](https://www.zakonyprolidi.cz/cs/1992-589)
-- [EET: informace o EET 2.0 a EET OFF](https://eet.gov.cz/)
-- [Daňový portál MOJE daně (elektronická podání)](https://adisspr.mfcr.cz/dpr/)
-- [ČNB: Tisková zpráva o vytvoření testovacího portfolia digitálních aktiv (13. 11. 2025)](https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/)
-- [ČNB Lab: Digital Assets Pilot (stav k 20. 12. 2026)](https://www.cnb.cz/cs/ekonomicky-vyzkum/cnb-lab/digital-assets-pilot/)
-- [ČNB: První testovací portfolio digitálních aktiv v ČNB (čnBlog)](https://www.cnb.cz/cs/o_cnb/cnblog/Prvni-testovaci-portfolio-digitalnich-aktiv-v-CNB/)
-- [ČNB: Aleš Michl, Engaging with bitcoin does not mean endorsing it (Central Banking, 29....](https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Ales-Michl-Engaging-with-bitcoin-does-not-mean-endorsing-it/)
-- [ČNB: Digitální peníze centrálních bank (CBDC)](https://www.cnb.cz/cs/platebni-styk/digitalni-penize-centralnich-bank-cbdc/)
-- [ČNB: MiCA, ČNB udělila kryptolicenci 11 subjektům (1. 7. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
-- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026 (15. 6. 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [Zákon č. 31/2025 Sb., o digitalizaci finančního trhu](https://www.zakonyprolidi.cz/cs/2025-31)
-- [ÚZSVM: Bitcoin v aukci](https://uzsvm.gov.cz/bitcoin)
-
----
-
-## Krypto hlavní město světa? Kryptoměny v Dubaji bez daně a co to znamená pro Čechy
-URL: https://cryptoczechia.com/cs/clanky/krypto-v-dubaji-2026-dane-vara-prestehovani-z-ceska/ | Category: dane | Updated: 2026-12-19
-
-Prodáváte bitcoin a známý radí: „Přestěhuj se do Dubaje, tam je daň z krypta nulová.“ Je to pravda jen napůl. Ta druhá polovina rozhoduje, komu zaplatíte: nikomu, českému finančnímu úřadu, nebo oběma zemím.
-
-> **To hlavní:** v SAE neexistuje daň z příjmů fyzických osob, ani z kryptoměn. Vízum a byt v Dubaji vás ale automaticky nezbaví české daňové rezidence. Certifikát rezidence SAE podle smlouvy s Českem vyžaduje 183 dní v zemi během 12 měsíců. A od 1. září 2028 začnou SAE automaticky předávat údaje o kryptoúčtech do zahraničí.
-
-## 🏙 Krypto hlavní město světa: co říkají čísla
-
-Ten titul nemá Dubaj z ničeho, ale ani jednomyslně.
-
-- **Druhé místo na světě.** V indexu Henley & Partners 2026 se SAE posunuly z pátého na druhé místo: 46,4 bodu z 60, těsně za Singapurem se 47,1 ([Emirates 24|7](https://www.emirates247.com/business/uae-cements-status-as-global-crypto-hub-second-in-world-for-cryptocurrency-adoption-in-2026/5400)).
-- **Daně: 10 z 10.** Jediná kategorie s plným počtem bodů: obchodování, staking ani těžba se u fyzických osob nedaní. V regulaci a infrastruktuře jsou SAE až desáté.
-- **Samostatný regulátor.** VARA vznikl dubajským zákonem č. 4 z roku 2022 jako první regulátor na světě, který se věnuje jen virtuálním aktivům.
-- **61 licencí.** K 18. listopadu 2026 bylo ve veřejném registru VARA 61 licencovaných poskytovatelů ([Unlock Blockchain](https://www.unlock-bc.com/en/vara-licensed-vasps-commercial-reality)). Obrat licencovaných firem za 12 měsíců: asi 7,43 bilionu dirhamů, tedy zhruba 2 biliony dolarů ([Arabian Business](https://www.arabianbusiness.com/finance/dubai-virtual-asset-trading)).
-
-Shrnuto: „hlavní město“ je spíš o daních a penězích než o pohodlí. A právě daně se nejčastěji chápou špatně.
-
-## 💸 Daně z kryptoměn v Dubaji: kde je nula a kde ne
-
-Pro fyzickou osobu je to v SAE jednoduché: daň z příjmů neexistuje, takže zisk z prodeje mincí stát nedaní.
-
-U firem je to jinak. Od června 2023 platí v SAE korporátní daň 9 % ze zisku nad 375 000 dirhamů. Kdo obchoduje přes vlastní firmu, nulu jistou nemá.
-
-Hlavní otázka ale není, kolik si vezme Dubaj. Hlavní otázka zní: pustí vás Česko?
-
-## 🇨🇿 Past daňové rezidence: proč stěhování nevynuluje českou daň
-
-Zákon o daních z příjmů (§ 2) vás považuje za rezidenta, pokud máte v Česku bydliště nebo se tu zdržujete déle než 183 dní v roce. Rezident daní celosvětové příjmy včetně prodeje kryptoměn.
-
-Vízum SAE na tom nic nemění. Pokud vám v Praze zůstal byt, rodina a práce, finanční úřad vás klidně může dál považovat za svého rezidenta.
-
-Co rozhoduje spor mezi státy:
-
-- **Nová smlouva.** Mezi Českem a SAE platí nová smlouva o zamezení dvojímu zdanění (206/2024 Sb.), která se uplatňuje od 1. ledna 2025 ([Ministerstvo financí](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)). Když vás za rezidenta považují oba státy, rozhodují kolizní pravidla: kde máte stálý byt, kde je střed životních zájmů a kde obvykle žijete.
-- **183 dní.** SAE uznají daňovou rezidenci při 183 dnech v zemi během jakýchkoli 12 měsíců, při 90 dnech spolu s vízem a bydlením nebo prací, anebo pokud tam máte hlavní bydliště. Certifikát pro smlouvu s jiným státem ale daňová správa SAE zpravidla vydá jen podle pravidla 183 dní ([Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)).
-
-Jinými slovy: „tři měsíce tam pobudu a prodám“ nefunguje. A brzy to bude ještě těžší.
-
-![Redakce CryptoCzechia: Roman Belkov, Daniil Samsonov, Elle Ceškova a Kostiantyn Bunkovskyi](img:cc-team-2026 "Redakce CryptoCzechia rozebírá daně a stěhování podle skutečných pravidel, ne podle reklamy.")
-
-## 📡 2027–2028: tiché krypto v Dubaji končí
-
-SAE podepsaly dohodu CARF, mezinárodní standard pro výměnu údajů o kryptoúčtech.
-
-- **1. ledna 2027.** Cílové datum účinnosti pravidel. Poskytovatelé začnou zjišťovat, ve kterých zemích jsou klienti rezidenty ([KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)).
-- **30. června 2028.** První hlášení poskytovatelů za rok 2027.
-- **1. září 2028.** První automatická výměna údajů s partnerskými státy.
-
-V EU tyto údaje poskytovatelé sbírají už od 1. ledna 2026 podle směrnice DAC8. Držet mince „v Dubaji, kde to nikdo nevidí“, tedy od roku 2027 nepůjde. Vidět to bude.
-
-## 🏠 Byt v Dubaji za kryptoměny: jak to funguje
-
-Koupit nemovitost za peníze z kryptoměn v Dubaji jde, ale ne přímo v bitcoinech.
-
-- Mince se nejdřív převedou na dirhamy přes poskytovatele s licencí VARA a dubajský katastrální úřad zapisuje obchod jen v dirhamech ([Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)).
-- Nemovitost od 2 milionů dirhamů dává nárok na „zlaté vízum“ na 10 let.
-- Poskytovatele si ověřte ve veřejném registru VARA dřív, než pošlete peníze.
-
-Stejný princip platí i v Evropě: ověření licence je první krok. Jak na to u nás, ukazujeme v návodu [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
-
-## 🧭 Checklist před stěhováním z Česka
-
-1. **Ověřte, jestli stěhování vůbec potřebujete.** V Česku je od 15. února 2025 prodej mincí držených déle než tři roky osvobozen do 40 milionů Kč ročně a roční příjem z prodejů do 100 000 Kč se nedaní vůbec. Podrobně v článku [daně z kryptoměn 2026](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/).
-2. **Přesuňte střed života doopravdy.** Bydlení, rodina, práce, zdravotní pojištění. Samotné vízum vás nezachrání.
-3. **Nasbírejte 183 dní v SAE** a vyřiďte si certifikát daňové rezidence pro smlouvu s Českem.
-4. **Schovejte doklady o nákupu mincí.** Finanční úřad se může zeptat, kdy a za kolik jste je koupili.
-5. **Nevozte hotovost v balících.** Při odjezdu z EU je nutné částku od 10 000 eur přiznat, viz [limity hotovosti v Česku](https://cryptoczechia.com/cs/clanky/limity-hotovosti-v-cesku-2026/).
-6. **Upozorněte banku předem**, pokud převádíte velké částky z burzy: jak banky takové převody kontrolují, popisujeme v článku [české banky a převody z kryptoburz](https://cryptoczechia.com/cs/clanky/ceske-banky-a-prevody-z-kryptoburz-2026-aml-sepa-kontrola/).
-
-Dubaj je opravdu jedno z nejpohodlnějších měst pro kryptoměny. Vyhrává ale ten, kdo nejdřív počítá a pak kupuje letenku.
-
-Nejde o daňové poradenství: svůj plán si ověřte u daňového poradce v Česku.
-
-Sources:
-- [Ministerstvo financí](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)
-- [Emirates 24|7](https://www.emirates247.com/business/uae-cements-status-as-global-crypto-hub-second-in-world-for-cryptocurrency-adoption-in-2026/5400)
-- [Unlock Blockchain](https://www.unlock-bc.com/en/vara-licensed-vasps-commercial-reality)
-- [Arabian Business](https://www.arabianbusiness.com/finance/dubai-virtual-asset-trading)
-- [Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)
-- [KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)
-- [Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)
 
 ---

@@ -3556,6 +3556,340 @@ No. Authorisation concerns the provider, not the price of the coin. The ČNB rep
 
 ---
 
+### Crypto in Czechia: 2026 in review and what changes in 2027 (taxes, MiCA, banks, exchanges, scams)
+URL: https://cryptoczechia.com/articles/crypto-in-czechia-2026-review-what-changes-2027/ | Published: 2026-12-22 | Updated: 2026-12-22
+
+A December evening. Someone in Prague has been buying small amounts of bitcoin for a couple of years and is now sitting with a coffee, opening the exchange app. In January one coin cost about 1.8 million crowns. Today it is about 1.08 million. There is an email from the exchange about "updated terms", an old "where does the money come from" question is still sitting in the banking app, and one thought keeps looping: "What actually happened this year, and what should I do now?"
+
+If that sounds like you, this article is for you. We went through 2026 month by month and checked every figure against a primary source: the CNB website, ESMA, Czech media and our own data archives. No price predictions and no invented events, only what can be verified.
+
+> **Key points:** 2026 was the first full year of tax exemptions for crypto (in force since 15 February 2025), the year the MiCA transition ended (1 July) and the year exchanges began collecting data for the tax authority under DAC8 (from 1 January). Bitcoin's price in crowns fell by about 40 % over the year. The big items for 2027: the first exchange reports to the tax office, ESMA's January deadline on stablecoins and the tax return for 2026.
+
+## What you will learn
+
+- how the year went month by month: price, regulators, licences and the big warnings;
+- what really happened to firms without a licence after 1 July;
+- what the Czech central bank is doing with its test bitcoin, and what it is not doing;
+- which three tax rules apply and what changed just now, in December;
+- which traps wait in January, and a checklist of "what to do before 31 January 2027".
+
+Key facts: −40 % - bitcoin in CZK from 1 Jan to 19 Dec 2026; 11 - Czech licences granted by the CNB by 1 Jul 2026; 426 - profiles in CASP Tracker data on 10 Dec 2026; CZK 100,000 - annual sales threshold for the exemption
+
+## 📅 January: the loudest peak and the quietest news
+
+In January the crypto market went about its business. Bitcoin rose in crowns: according to CoinGecko it cost about **CZK 1.80 million** on the first day of the year and on **15 January** it hit its annual high, roughly **CZK 2.02 million**. That is the highest point of 2026 in our data, and after it the picture changed.
+
+The most important January news for a Czech holder went almost unnoticed. From **1 January 2026** the EU directive **DAC8** applies: crypto-asset service providers must record data on clients and their transactions so that national tax authorities can exchange it. The directive does not change taxes. It changes something else: the tax authority can now see what used to be taken on trust. How it works is explained in [DAC8: Brussels gave Czechia two months](https://cryptoczechia.com/articles/dac8-czechia-two-months/).
+
+The tax side of the year had started even earlier. The amendment to the Income Tax Act (Act No. 32/2025 Coll.) took effect on **15 February 2025**. So 2026 was the **first full calendar year** in which private individuals have two routes to an exemption when selling crypto-assets: by amount and by time. Details are in our main tax guide: [Crypto tax in Czechia](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/).
+
+## ⚖️ Three rules that shape your tax life
+
+So that nothing gets mixed up later, here is how it works today. This is not tax advice, only a summary of the rule: for larger sums, see a tax adviser.
+
+1. **Time test.** A sale after **more than three years** of holding is exempt, up to **CZK 40 million** of exempt income per year.
+2. **Amount test.** If total income from selling crypto-assets in a calendar year does not exceed **CZK 100,000**, it is exempt. What counts is gross proceeds, not profit.
+3. **Everything else** is taxed at **15 %** (23 % above the higher-rate threshold) and must be declared in your return.
+
+> **Trap no. 1: stablecoins.** The amount-based exemption does not cover electronic money tokens (EMTs) such as USDC and EURC. Swapping "bitcoin for USDC" or selling USDC for crowns does not hide behind the CZK 100,000 limit. If you calmly "park" money in stablecoins between trades, count them separately.
+
+> **Trap no. 2: the limit is about proceeds, not profit.** You sold for CZK 140,000 what you bought for CZK 135,000. The profit is almost nil, but you have already crossed the CZK 100,000 threshold. Then only the time test can save you, and it needs proof of the purchase date.
+
+Where to put the income in your return is covered in [Crypto in the Czech tax return](https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/). If your proceeds for the year stayed under CZK 100,000, the exempt income is not reported in the return.
+
+## 🕯️ February: the first licences and the first slump
+
+February brought two things. First, the CNB granted its **first CASP licences** (crypto-asset service providers under MiCA) and the list began to grow. As we wrote in our [review of CNB supervision](https://cryptoczechia.com/articles/cnb-mica-enforcement-q4-2026-248-applications-ai-supervision/), the first six licences came out in February.
+
+Second, the price. At the end of February bitcoin cost roughly **CZK 1.35 million**, about a third below the January peak. February's low, around **CZK 1.29 million**, still looked like a bottom. It later turned out to be only the first step down.
+
+## 🔍 March: the CNB warns about "AI investors"
+
+On 12 March 2026 the CNB issued a warning about fraudulent online platforms promising high, "risk-free" returns from crypto trading supposedly powered by artificial intelligence. What matters from the bank's own text:
+
+- these platforms **hold no CNB authorisation** to provide financial services in Czechia;
+- they often **change their name, brand and web address** to make them harder to trace;
+- the same offer shows up under different names (the bank cites, for example, Qubiquant, TradeVision, Trader AI).
+
+We described the scenarios in detail in [Crypto scams in Czechia](https://cryptoczechia.com/articles/crypto-scams-czech-republic/). The main sign is always the same: they promise you a result and say nothing about the risks. In March the price moved between CZK 1.36 and 1.59 million: there was money and no panic yet, which is the ideal time for scammers.
+
+## 🌱 April and May: the calmest stretch of the year
+
+From April to mid-May bitcoin rose in crowns: from about **CZK 1.44 million** on 1 April to about **CZK 1.69 million** by 15 May. It was a convenient window to tidy up your own records without a rush. After that the year got louder, and not always pleasantly.
+
+> **Trap no. 3: "I'll do it later".** Exchange statements are easiest to get at the moment you are not thinking about them. In three years, when you need to prove a purchase date for the time test, the exchange may no longer exist. A CSV export once a year takes five minutes. The habit saves more than any calculator.
+
+## 🚦 June and July: the day the transition ended
+
+Now the main regulatory event of the year. On **1 July 2026** the MiCA transitional period ended. Czechia used the longest possible period: firms operating under an ordinary trade licence (code 81) could carry on until that date if they had applied for authorisation in time. The application deadline was **31 July 2025**.
+
+Against that background the price behaved like this: on **1 June** bitcoin cost about **CZK 1.53 million**, and by **1 July** it had slid to roughly **CZK 1.24 million**. The coincidence of dates is only a coincidence: we have no data showing the price fell because of MiCA, and we will not invent a link.
+
+What the CNB reports as the result as of 1 July, in its press release of that day:
+
+- the CNB assessed **251 applications** and notifications for crypto services, more than any other supervisory authority in the EU;
+- of these, **204** were filed during the transitional period;
+- **11 firms** received authorisation.
+
+In the same release the CNB notes that a significant share of applications were substantively inadequate and that some applicants applied repeatedly. Only a very small share had a real, transparent business model, ownership structure and source of funding. That is the key part of the whole story: out of hundreds of hopefuls, only a handful got a licence.
+
+## 🏚️ What happened to those who did not make it
+
+"Where did the rest go?" is the question readers ask most. Here is what the primary sources say.
+
+A firm without authorisation must stop providing crypto services in Czechia. It must move clients' crypto-assets and money to a licensed provider or to wallets the client controls, and keep complying with anti-money-laundering rules until it closes. Before 1 July the CNB wrote that such firms were to adopt a wind-down plan, including a timetable for informing clients and transferring assets, and that fines under the law can exceed **CZK 100 million**.
+
+In its press release of **19 October 2026** the CNB reported what came next:
+
+- where firms carried on without a licence, the bank **ordered them to stop immediately**; the bank does not say how many such firms there are;
+- in the more than three months after the transition ended, **five new applications** arrived, two of them repeat applications;
+- **two applications** from electronic-money institutions wishing to issue electronic money tokens (EMTs) and **four** crypto-asset white-paper notifications are being handled;
+- there are still **11** licensed CASPs, and only **2** of them may give investment advice.
+
+The CNB adds a sober thought in the text: the transition has ended, some firms had to leave the market, but the risk for investors has not disappeared. A licence means supervision, not a guaranteed profit and not deposit insurance. More: [Five months after the end of the MiCA transition](https://cryptoczechia.com/articles/mica-transition-over-11-licences/).
+
+## 📊 The register: what it showed on 10 December
+
+The 10 December 2026 CASP Tracker dataset, based on the ESMA register, contained 426 profiles. Our Czech directory included 203 of them. Twelve organisations were based in Czechia and another 191 based abroad listed Czechia among the countries they served. The profile count differs from the number of licences issued by the Czech National Bank.
+
+**12 entries** are registered in Czechia, among them COINMATE a.s., Simple Coin s.r.o., Invity Finance s.r.o. and Partners Banka, a.s. The gap between "12" in the register and "11" at the CNB is simple: Partners Banka, a.s. appears in the register as a bank that notified the CNB under Article 60 of MiCA, not as a licensed CASP. That is also why you should not add up numbers from different sources without reading the footnote.
+
+How to check a specific firm is in the [licence check guide](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/), and all the data is in our [list of licensed crypto services](https://cryptoczechia.com/licensed-crypto-providers/). The register week by week: [December report](https://cryptoczechia.com/articles/mica-register-czech-republic-december-2026/).
+
+## 🍂 August to October: the rally most people missed
+
+While the news talked about regulators, the price went up. On 15 August bitcoin cost about **CZK 1.32 million**, by **1 September** roughly **CZK 1.63 million** and by **1 October** roughly **CZK 1.80 million**. October's high in our data, about **CZK 1.88 million**, was the second highest of the year after January's.
+
+For regulation these were routine months: the CNB took in applications, issued warnings (among others about promises of high returns, "staking" with long coin lock-ups and rewards for bringing in new clients) and prepared the ground for the next step. On **8 October** ESMA published its position on stablecoins that do not comply with MiCA. It reads dryly, but its consequences are real, and we come to them in the 2027 section.
+
+If you bought in this period for "the return of growth", you were in good company. But the calendar had November next.
+
+## 🍁 November: a year after the CNB's test bitcoin
+
+On 13 November 2025 the CNB announced it had created a [test portfolio of digital assets worth USD 1 million](https://cryptoczechia.com/articles/cnb-bitcoin-test-portfolio-one-year/); the bank board had decided on it on 30 October 2025. The portfolio holds bitcoin, a test investment in a dollar stablecoin and a tokenised deposit on a blockchain. A year has passed. What do we know?
+
+- The portfolio is **held separately** from the foreign-exchange reserves, and the bank stressed it does not plan to add bitcoin or other digital assets to the reserves in the foreseeable future.
+- The total volume **will not be actively increased**.
+- The bank will report on the project as it goes and present an overall evaluation **roughly two to three years** after the start.
+- The project tests the whole chain: purchase, custody, key management, crisis scenarios, security measures. It is not a bet on price.
+
+What the bank has not published is how the million is split between bitcoin, the stablecoin and the deposit. That is why we give no figure for a "loss": the market rate fell, but the size of the bitcoin part is unknown. Full analysis: [A year with bitcoin at the CNB](https://cryptoczechia.com/articles/cnb-bitcoin-test-portfolio-one-year/).
+
+November itself was harsh on the market. From **1 November** (about **CZK 1.69 million**) to **1 December** (about **CZK 1.33 million**) bitcoin lost roughly **21 %**. A chronicle of the month is in [Bitcoin in November 2026](https://cryptoczechia.com/articles/bitcoin-november-2026-crash/).
+
+And one more November event: on **19 November** the European Commission sent Czechia and Spain reasoned opinions for not yet fully transposing DAC8 into national law. Czechia was given two months. Then comes the liveliest part of December.
+
+## ❄️ December: the bottom of the year, new rules and a loud case
+
+**Price.** The lowest daily level of 2026 in CoinGecko data fell on **6 December**: about **CZK 970,000** per bitcoin. That is almost half the January peak. As of **19 December** the coin costs about **CZK 1.08 million**, roughly **40 %** below 1 January (CZK 1.80 million). No forecasts here: the price in crowns depends on the dollar rate and the market, and is no reason for tax decisions.
+
+**DAC8 reached the Chamber of Deputies.** On **18 December 2026** the Chamber passed an amendment to the Act on International Cooperation in Tax Administration that transposes DAC8 into Czech law. What we know from the Czech News Agency report of that day:
+
+- Czech crypto-asset service providers must **report once a year** to the Specialised Financial Office on their clients' transactions for the previous year;
+- reportable are crypto-to-crypto exchanges, exchanges for ordinary currency and retail payments in crypto above **USD 50,000** (about a million crowns);
+- the penalty for breaches is up to **CZK 1.5 million**, and the tax administration can put a provider on a list of non-cooperating entities and, in the extreme, ban its activity in Czechia;
+- the Chamber rejected amendments meant to improve the security of the data collected and to protect more crypto-asset holders.
+
+For the law to take effect the Senate and the President's signature are still needed, and we found no confirmation that this has happened. In addition, reports differ on the deadline for the first report (see below). So check the final text once it is signed.
+
+**ESMA and a warning to clients.** On **15 December** ESMA issued a statement for consumers about the risks of unauthorised crypto providers: check the exact legal entity serving you in the ESMA register. According to the text, scammers are especially active when a client is moving assets or closing an account. We summarised it in [ESMA: check your crypto provider](https://cryptoczechia.com/articles/esma-calls-investors-check-crypto-provider-mica-2026/).
+
+**A loud case.** On 3 December federal prosecutors in New York made public an indictment against a Bronx resident: according to investigators, posing as Coinbase support he and accomplices took more than **USD 6 million** from more than **50 customers**. The defendant's guilt has not been established by a court. For Czechia it matters exactly as for any country: the scheme needs no exchange hack, a convincing phone call is enough. We described what it looks like: [Fake exchange support](https://cryptoczechia.com/articles/fake-crypto-exchange-support-scam-6-million/).
+
+Now to what many people are waiting for most.
+
+## 👀 Now it gets interesting: what in 2027 affects you personally
+
+From here on, dates. We collected only those that have a primary source and marked separately what is not yet approved. The nearest one arrives in three weeks, and it is the one least talked about in December.
+
+## 🗓️ 2027: what changes and when
+
+### Around 8 January: stablecoins without MiCA
+
+On 8 October 2026 ESMA published an opinion that crypto service providers in the EU should stop providing any services related to stablecoins that do not comply with MiCA. Supervisors should require remaining exposures to be remedied "as soon as possible and no later than three months after publication". Three months from 8 October is roughly **8 January 2027**. Only activities necessary for liquidation, conversion, withdrawal, transfer or safekeeping of these assets are allowed, and only for a limited time under supervision.
+
+In practice this means exchanges in the EU will stop offering non-compliant stablecoins to clients. USDC and EURC are issued by an issuer with a European electronic money licence; other tokens, such as USDT, do not have that status in the EU. If you hold such tokens on an exchange, do not wait for the last day. Analysis: [Stablecoins after MiCA](https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/) and [MiCA rules for EMTs ahead of 2027](https://cryptoczechia.com/articles/mica-stablecoin-emt-rules-czechia-2027-usdc-eurc-usdt/).
+
+> **Trap no. 4: withdrawing on the last day.** When everyone has the same "last deadline", network fees rise, exchange support answers slowly and scammers send "urgent transfer instructions". Withdraw to **your own** wallet and to an address you have checked by hand: [3 checks before sending crypto](https://cryptoczechia.com/articles/3-checks-before-sending-crypto-wrong-address/).
+
+### Spring: the tax return for 2026
+
+The return for 2026 is filed in 2027. Deadlines: **1 April 2027** on paper, **3 May 2027** electronically (1 May falls on a Saturday, so the deadline moves to Monday) and **1 July 2027** through a tax adviser. The tax is payable the same day. Details: [return deadlines for 2026](https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/).
+
+Whoever stayed under CZK 100,000 of proceeds for the year, or sold only what they held for more than three years, has nothing to file for those sales. For everyone else it is the main date of the year.
+
+### 30 April, or the end of June: the first exchange reports to the tax office
+
+Care is needed here because sources differ. The DAC8 directive requires EU tax authorities to exchange data for the first time by **30 September 2027**. Before that, Czech providers are to report to the Specialised Financial Office for 2026. The draft law and Financial Administration statements from December 2025 mentioned **30 April 2027**. The banky.cz portal wrote in October that the text of the section gives a deadline of 30 April, while the explanatory report assumes 30 June. And the Czech News Agency on 18 December, the day of the Chamber vote, writes of a deadline "no later than the end of June".
+
+We checked the original government bill ([Chamber print 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)): "Oznámení se podává do 30. dubna kalendářního roku následujícího po oznamovaném období" (the report is filed by 30 April of the year after the reporting period). So under the bill the first report for 2026 is due by **30 April 2027**; "the end of June" appears in the general part of the explanatory memorandum and in the Czech News Agency report on the passed law. We have not verified the wording the Chamber passed on 18 December 2026, so confirm the deadline once the law is signed; the Senate and the President's signature are still to come. For you as a client it is not an obligation: DAC8 puts duties on providers, not private individuals. But data for the **whole** of 2026 is already being collected, so your statements and your return should match.
+
+### Further out: not 2027, but later
+
+- **The CNB and bitcoin.** The overall evaluation of the test portfolio is expected roughly two to three years after the start, so not before the end of 2027. It changes nothing about the reserves.
+- **The post-quantum race.** There is no publicly confirmed quantum computer able to forge bitcoin or [Ethereum](https://cryptoczechia.com/ethereum-price/) signatures, but the timetable discussion has sped up. What we know: [The crypto industry's post-quantum race](https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/).
+- **Licensing.** The CNB is assessing new applications and two EMT applications, so the number 11 may change. Follow the register, not retellings.
+
+And if you work or handle money in Czechia, ordinary sums change from 1 January 2027 too: minimum wage, health insurance, flat-rate tax. Summary: [what changes in Czechia from 1 January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/).
+
+## 🏦 Banks and exchanges: what changed quietly
+
+For most readers the year ended not with regulatory news but with a practical question: "Will my bank let a transfer from an exchange through?" According to our analysis, after the transition ended banks look first at the provider's status: does the exchange hold a CASP licence in the CNB or ESMA register? Accounts were most often blocked because of P2P payments from strangers and a mismatch between the sender's name and the account holder. The practical advice is one: withdraw to an account **in your own name** and keep documents on the origin of funds at hand. We summarised it in [Czech banks and crypto in 2026](https://cryptoczechia.com/articles/czech-banks-and-crypto-2026-sepa-transfers-aml-checks-mica/).
+
+With exchanges it is both simpler and stricter. Simpler, because there are many providers with a European passport. Stricter, because you must check the **legal entity**, not the app brand: the brand on your phone may belong to a different one, and MiCA protection, as the CNB reminds us, does not extend to other companies in the same group or to companies outside the EU. Platform comparison for Czechia: [exchanges for users in Czechia](https://cryptoczechia.com/articles/crypto-exchanges-compared-czech-users-2026/).
+
+## 🕵️ Scammers: what changed over the year
+
+The schemes of 2026 fall into four groups, and none needs a "hack".
+
+| Scheme | What it looks like | What to do |
+|---|---|---|
+| "AI platform" | promise of high risk-free profit, changing names | look the firm up in the CNB and ESMA registers; the CNB warned on 12 March 2026 |
+| Fake "support" | call or SMS: "your account is hacked, transfer now" | never move crypto at the request of "support"; the Coinbase case of 3 December |
+| Address poisoning and QR | a lookalike address in your wallet history, a QR "for a refund" | check the whole address; [QR codes and address poisoning](https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/) |
+| Unauthorised "exchange" | operates after 1 July without authorisation | check the exact legal entity; ESMA, 15 December |
+
+If the money has already gone: call your bank first, then the police on **158**. The CNB never calls about "fraud on your account" and never asks you to transfer money: [CNB warnings](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/).
+
+## ✅ What to do before 31 January 2027
+
+A practical block. Each item takes from ten minutes to a couple of hours, and each closes a specific risk.
+
+1. **Export your transaction history for 2026** from all exchanges and wallets (CSV and PDF) and keep a copy away from the exchange. Holding periods and purchase prices are needed for tax and for any bank question.
+2. **Add up your proceeds for 2026** across all sales. If they are under CZK 100,000, the exempt income is not reported in the return. If over, check which sales fall under the time test (more than three years). The [crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/) helps.
+3. **Find stablecoin trades separately.** USDC and EURC do not qualify for the amount-based exemption.
+4. **Check where your stablecoins sit.** If it is USDT or another token without MiCA status, decide in advance whether to sell it on the exchange or withdraw it to your own wallet before the "last day" arrives.
+5. **Check every exchange by legal entity** in the ESMA or CNB register. The app name and the company name in the contract can differ. Guide: [how to check a licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
+6. **Prepare documents for your bank**: the exchange contract, a withdrawal statement, confirmation that the exchange account is in your name. It is calmer when the folder is already assembled.
+7. **Put the 2027 dates in your calendar**: 8 January (stablecoins), 1 April, 3 May and 1 July (tax return), 30 April (first exchange report under DAC8 for 2026, deadline per § 15zg of the original bill, per the Czech News Agency it may be as late as the end of June; the Senate and the President must still act).
+8. **Check your security**: two-factor authentication not by SMS, the seed phrase written down and not stored as a photo in the cloud, withdrawal addresses on the exchange's whitelist. If you still do not know where to keep things, [our wallet guide](https://cryptoczechia.com/articles/hardware-wallet-guide/) helps.
+9. **Memorise three scammer phrases**: "urgent", "exchange security department", "safe wallet". Hear any of them, hang up and call the number on the official website.
+10. **If in doubt, see a tax adviser** before spring, not after filing. It is cheaper than correcting a return.
+
+## 🏠 Part 2. Housing: what a Prague rental costs at the end of 2026 and where it is up to 30% cheaper
+
+*Roman Belkov, Housing editor*
+
+A Sunday evening in Prague. Picture a couple, Anna and Pavel, reading a listing: 55 square metres, Prague 2, a handsome building, renovated. The landlord wants 28,000 crowns a month plus a deposit. Pavel shrugs: "Well, it's the centre." Anna opens three more tabs and ten minutes later finds nearly the same flat in Prague 4 for 24,000. Then, out of curiosity, she tries a town in the Central Bohemian Region, 25 minutes by train from the centre: 18,000. The gap between the first and the last tab adds up to 120,000 crowns a year. That is more than many people spend on a holiday.
+
+This part is about where such gaps come from, what the fresh numbers show and how not to overpay. We picked rents because they have what most housing topics lack: fresh, checkable data. The Deloitte Rent Index for the third quarter of 2026 came out on 23 November, less than a month ago.
+
+> **The short version:** according to the Deloitte Rent Index, average rent in Prague in Q3 2026 was **476 CZK per m² a month**, 3% above Q2 (462). Every district the index tracks got more expensive. The cheapest of those named, Prague 4 (449), is 12% below Prague 2 (512). A panel-block flat in Prague costs 431 CZK per m², a developer project 511. And the Central Bohemian Region, at 330 CZK, is roughly 31% cheaper than Prague.
+
+### The Q3 2026 numbers
+
+Deloitte collects data from real-estate portals and calculates the average asking rent per square metre. That is an important caveat: these are listing prices, not signed contracts. Negotiated discounts are not in them.
+
+| Where | CZK per m² a month | Change vs Q2 2026 |
+|---|---|---|
+| Prague 2 | 512 | +6.2% |
+| Prague 3 | 502 | +4.6% |
+| Prague 1 | 500 | not stated |
+| Prague 8 | 488 | +4.9% |
+| **Prague overall** | **476** | **+3.0%** |
+| Prague 10 | 460 | +4.1% |
+| Prague 4 | 449 | not stated |
+| Central Bohemian Region | 330 | +0.6% |
+| Whole of Czechia | 352 | +2.6% |
+
+Deloitte does not name every district: Prague 5, 6, 7 and 9 are absent from the release, so we do not compare them. In Q2 the picture was different: Prague then got cheaper by 0.9% to 462 CZK, and the priciest named district was Prague 7 (493). In one quarter the city went from a small dip to growth of three percent. So the summer was a pause, not a turn.
+
+### Where you overpay and where you do not
+
+The table shows three gaps, and each can be turned into money. The calculations below are ours, for a 55 m² flat, rounded.
+
+| Choice | Per month | Versus the Prague average (26,180 CZK) |
+|---|---|---|
+| Prague 2 | 28,160 CZK | +1,980 CZK |
+| Prague 4 | 24,695 CZK | −1,485 CZK |
+| Panel block in Prague (431 CZK/m²) | 23,705 CZK | −2,475 CZK |
+| Developer project (511 CZK/m²) | 28,105 CZK | +1,925 CZK |
+| Central Bohemian Region (330 CZK/m²) | 18,150 CZK | −8,030 CZK |
+
+**District.** Between Prague 2 and Prague 4 the gap is 63 CZK per m², or 12%. On 55 metres that is about 3,500 CZK a month and 42,000 a year.
+
+**Building type.** According to Deloitte, a panel-block flat in Prague costs 431 CZK per m², a developer one 511. The gap is 16%. A panel block does not mean "bad": it simply gives more metres for the same money. Brick buildings average 476.
+
+**Commuter belt.** The Central Bohemian Region is 31% cheaper than Prague. But count honestly: the travel pass, the time on the road, and the fact that rents there are rising too (+0.6%), just more slowly than in Prague.
+
+> **The trap:** you cannot compare the "price per m²" in the table with a specific listing without accounting for service charges. Czech listings often show two amounts: rent (nájem) and fees (poplatky, services and energy). A flat at 22,000 + 5,000 in fees costs more than one at 25,000 with services included. Always add both amounts and ask for last year's energy bills.
+
+### Why it matters right now
+
+Growth of 3% in a quarter and higher rents in every district of the index show the market turning up again. We have no forecast for 2027, and Deloitte gives none in this release. The practical conclusion is simple: if your lease ends in spring, start looking in January or February, not April. And compare district with district and building type with building type, not centre with centre.
+
+One more caveat. The index is built from listings, not signed contracts, so the real price after negotiation can be lower. Asking for a discount or more flexible terms is normal.
+
+### How to use these numbers in five minutes
+
+Take the area from the listing and multiply by the figure for the district in the table. For 45 metres in Prague 3 that gives 502 × 45 = 22,590 CZK. If the landlord asks noticeably more, ask directly what the extra pays for: renovation, furniture, appliances, parking, a view. With no sensible answer you have an argument for the negotiation. If the ask is below average, check what the price includes and whether there are separate charges, discussed above. An average does not say what is "right", but it shows where the question begins.
+
+### Checklist: renting a flat without overpaying
+
+1. **Set your budget in crowns per m²**, not "up to 25,000". It is easier to compare with floor area: 476 per m² average in Prague, 449 in Prague 4, 431 in a panel block.
+2. **View at least three districts** with the same commute time. Mark metro and tram routes, not just the address.
+3. **Check both amounts**: rent and poplatky. Ask for a breakdown: water, heating, repair fund, electricity.
+4. **Deposit (kauce)**: under section 2254 of the Civil Code it may not exceed three months' rent (excluding service advances) and is returned when the lease ends. Confirm receipt in writing.
+5. **A written contract only**, with a handover protocol, photos of the flat's condition and meter readings on move-in day.
+6. **Check the owner**: ask for an extract from the land register (výpis z katastru nemovitostí) and match the name to the ID of the person signing.
+7. **Never pay in advance** for a viewing or a "reservation" to an unknown account. It is a common scam.
+8. **Negotiate terms**, not only price: length, indexation, pets, included services.
+9. **Write down the lease end date** and set a reminder three months ahead: that is when to look at the market again.
+
+### How this connects to Part 1
+
+The two topics look far apart, but one question joins them: where is your money going and what can you verify yourself. A crypto tax filing and a rental contract both demand documents, dates and a check against the primary source. If you are collecting exchange statements in January, save copies of your lease and payments too: they come in handy at a bank when you next apply for a loan or mortgage.
+
+*This is not investment or legal advice. Deloitte Rent Index figures reflect asking rents in listings, not concluded deals. Check current terms in specific listings and in your contract.*
+
+## Frequently asked questions
+
+### Is crypto taxed in Czechia in 2026?
+
+Tax is payable only when neither of two tests is met: proceeds from sales in the year exceeded CZK 100,000 and the holding period is no longer than three years. Taxable profit is taxed at 15 % (23 % above the higher-rate threshold). The amount-based exemption does not cover electronic money tokens such as USDC and EURC.
+
+### When is the tax return for 2026 due?
+
+1 April 2027 on paper, 3 May 2027 electronically and 1 July 2027 through a tax adviser. The tax must be paid the same day.
+
+### What is DAC8 and does it affect me?
+
+DAC8 is an EU directive on automatic exchange of crypto-transaction data between tax authorities. The duties fall on providers, not private individuals. Data has been collected since 1 January 2026 and the directive does not change tax rules for private investors.
+
+### How many MiCA licences has the CNB granted?
+
+Eleven by 1 July 2026. The CNB assessed 251 applications and notifications, more than any other EU authority. In October the bank reported five new applications after the transition ended.
+
+### What if my exchange did not get a licence?
+
+A firm without authorisation must stop operating in Czechia and move clients' assets to a licensed provider or to the clients' wallets. Check it yourself in the register, withdraw your assets to your own wallet in advance and watch for messages from the firm.
+
+### Does the CNB buy bitcoin for its reserves?
+
+No. The CNB created a USD 1 million test portfolio outside the foreign-exchange reserves and said it does not plan to add bitcoin to the reserves in the foreseeable future.
+
+Daily briefings for Czechia: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Sources
+
+- [CNB: MiCA, three months after the end of the CASP transitional period (19 Oct 2026, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [CNB: MiCA, CNB granted crypto licences to 11 entities (1 Jul 2026, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [CNB: End of the MiCA transitional period on 1 Jul 2026 (in Czech)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [CNB: test portfolio of digital assets (13 Nov 2025, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vytvorila-testovaci-portfolio-digitalnich-aktiv/)
+- [CNB: warning about "AI trading" platforms (12 Mar 2026, in Czech)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [ESMA: supervisory expectations on services related to unauthorised stablecoins (8 Oct 2026)](https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-supervisory-expectations-services-related-unauthorised)
+- [Ceske noviny: Sněmovna schválila novou povinnost poskytovatelů služeb spojených s kryptoaktivy (18 Dec 2026, in Czech)](https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-novou-povinnost-poskytovatelu-sluzeb-spojenych-s-kryptoaktivy/2917424)
+- [banky.cz: Hlášení krypto obchodů finanční správě za rok 2026 (5 Oct 2026, in Czech)](https://www.banky.cz/clanky/krypto-obchody-za-rok-2026-maji-burzy-hlasit-financnimu-uradu/)
+- [Mesec.cz: ČNB zakročila proti kryptofirmám bez licence (28 Oct 2026, in Czech)](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
+- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (5 Dec 2026)](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
+- [CoinGecko: bitcoin price in CZK over 365 days (fetched 19 Dec 2026)](https://www.coingecko.com/en/coins/bitcoin)
+- [CASP Tracker, based on the ESMA register (data as of 10 Dec 2026, CC BY 4.0)](https://casptracker.eu)
+- [Deloitte Rent Index Q3 2026: rents rising again (23.11.2026, in Czech)](https://www.deloitte.com/cz-sk/cs/about/press-room/najmy-opet-zdrazuji-nejvice-v-usti-nad-labem-a-brne.html)
+- [Deloitte Rent Index Q2 2026 (17.8.2026, in Czech)](https://www.deloitte.com/cz-sk/cs/about/press-room/najemne-v-praze-i-vetsine-krajskych-mest-mirne-zlevnilo.html)
+- [finance.cz: rental deposit, Civil Code section 2254 (in Czech)](https://www.finance.cz/528662-vratna-jistota-najem/)
+
+---
+
 ### Czech flat tax 2027 and self-employed contributions: what you pay, how to join by 11 January, when it pays off
 URL: https://cryptoczechia.com/articles/czech-flat-tax-2027-self-employed-contributions/ | Published: 2026-12-21 | Updated: 2026-12-21
 
@@ -7755,6 +8089,340 @@ Ne. Povolení se týká poskytovatele, ne ceny kryptoměny. ČNB opakuje, že ne
 
 ---
 
+### Krypto v Česku: rok 2026 a co přinese 2027 – daně, MiCA, banky, burzy, podvodníci
+URL: https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/ | Published: 2026-12-22 | Updated: 2026-12-22
+
+Prosincový večer. Člověk žije v Praze, dva roky po troškách nakupoval bitcoin a teď si s kávou otevírá aplikaci burzy. V lednu stála jedna mince asi 1,8 milionu korun. Dnes asi 1,08 milionu. V poště leží e-mail od burzy o „aktualizaci podmínek“, v bankovní aplikaci visí starý dotaz „odkud jsou peníze“ a v hlavě se točí jediné: „Co se vlastně za ten rok stalo a co mám teď dělat?“
+
+Pokud jste se v tom poznali, tenhle text je pro vás. Prošli jsme rok 2026 měsíc po měsíci a každé číslo ověřili u primárního zdroje: na webu ČNB, u ESMA, v českých médiích a v našich datových archivech. Bez předpovědí ceny a bez vymyšlených událostí, jen to, co jde zkontrolovat.
+
+> **Hlavní:** Rok 2026 byl prvním celým rokem daňových úlev pro krypto (od 15. února 2025), rokem konce přechodného období MiCA (1. července) a rokem, kdy burzy začaly sbírat data pro finanční správu podle DAC8 (od 1. ledna). Cena bitcoinu v korunách za rok klesla zhruba o 40 %. V roce 2027 je nejdůležitější: první hlášení burz finanční správě, lednový termín ESMA u stablecoinů a přiznání za rok 2026.
+
+## Co se dozvíte
+
+- jak rok probíhal po měsících: cena, regulátoři, licence a velká varování;
+- co se doopravdy stalo s firmami bez licence po 1. červenci;
+- co dělá česká centrální banka se svým testovacím bitcoinem a co nedělá;
+- jaká tři pravidla platí u finanční správy a co se změnilo právě teď, v prosinci;
+- jaké pasti číhají v lednu a checklist „co udělat do 31. ledna 2027“.
+
+Key facts: −40 % - bitcoin v korunách od 1. 1. do 19. 12. 2026; 11 - českých licencí ČNB k 1. 7. 2026; 426 - profilů v datech CASP Tracker k 10. 12. 2026; 100 000 Kč - limit osvobození podle úhrnu prodejů za rok
+
+## 📅 Leden: nejhlasitější vrchol a nejtišší zpráva
+
+V lednu žil kryptotrh obvyklým životem. Bitcoin v korunách rostl: podle CoinGecko stál první den roku asi **1,80 mil. Kč** a **15. ledna** dosáhl ročního maxima, zhruba **2,02 mil. Kč**. Je to nejvyšší bod roku 2026 v našich datech a poté se obraz změnil.
+
+Nejdůležitější lednovou zprávu pro českého držitele skoro nikdo nezaznamenal. Od **1. ledna 2026** platí v EU směrnice **DAC8**: poskytovatelé kryptoslužeb musí evidovat údaje o klientech a jejich operacích, aby je daňové správy členských států mohly vyměňovat. Daně směrnice nemění. Mění něco jiného: finanční správa má možnost vidět to, co se dřív dalo jen přiznat na slovo. Jak to funguje, popisujeme v článku [DAC8: Brusel dal Česku dva měsíce](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/).
+
+Daňová část roku začala ještě dřív. Novela zákona o daních z příjmů (zákon č. 32/2025 Sb.) vstoupila v účinnost **15. února 2025**. Rok 2026 byl tedy **prvním celým kalendářním rokem**, kdy mají fyzické osoby při prodeji kryptoaktiv dvě cesty k osvobození: podle částky a podle času. Podrobnosti v našem hlavním daňovém průvodci: [Daně z kryptoměn v Česku](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/).
+
+## ⚖️ Tři pravidla, která určují váš daňový život
+
+Aby se dál nic nepletlo, stručně, jak to funguje dnes. Není to daňové poradenství, jen převyprávění normy: u větších částek patří věc daňovému poradci.
+
+1. **Časový test.** Prodej po **více než třech letech** držení je osvobozen, v rámci **40 mil. Kč** osvobozených příjmů ročně.
+2. **Částkový test.** Pokud úhrn příjmů z prodeje kryptoaktiv za kalendářní rok nepřesáhne **100 000 Kč**, je osvobozen. Počítá se tržba, ne zisk.
+3. **Všechno ostatní** se zdaňuje sazbou **15 %** (23 % nad hranicí zvýšené sazby) a musí se uvést v přiznání.
+
+> **Past č. 1: stablecoiny.** Osvobození podle částky se nevztahuje na tokeny elektronických peněz (EMT), například USDC a EURC. Směna „bitcoin za USDC“ a prodej USDC za koruny se za limitem 100 000 Kč neschovají. Pokud mezi obchody klidně „parkujete“ peníze ve stablecoinech, počítejte je zvlášť.
+
+> **Past č. 2: limit je z tržby, ne ze zisku.** Prodali jste za 140 000 Kč to, co jste koupili za 135 000, zisk je skoro nulový, ale limit 100 000 Kč jste už překročili. Pak vás zachrání jen časový test, a ten vyžaduje doklady o datu nákupu.
+
+Kam příjem v přiznání zapsat, jsme rozebrali v článku [Kryptoměny v daňovém přiznání](https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/). Pokud vaše tržby za rok 100 000 Kč nepřekročily, osvobozený příjem se v přiznání neuvádí.
+
+## 🕯️ Únor: první licence a první propad
+
+Únor přinesl dvě věci. První: ČNB udělila **první licence CASP** (poskytovatele kryptoslužeb podle MiCA) a seznam se začal prodlužovat. Jak jsme psali v [rozboru dohledu ČNB](https://cryptoczechia.com/cs/clanky/dohled-cnb-mica-q4-2026-248-zadosti-ai-kontrola/), prvních šest licencí vyšlo právě v únoru.
+
+Druhá: cena. Na konci února stál bitcoin v korunách zhruba **1,35 mil.**, tedy asi o třetinu pod lednovým vrcholem. Únorové minimum, asi **1,29 mil.**, ještě vypadalo jako dno. Později se ukázalo, že to byl jen první schod.
+
+## 🔍 Březen: ČNB varuje před „AI investory“
+
+Dne 12. března 2026 vydala ČNB varování před podvodnými online platformami, které slibují vysoký a „bezrizikový“ výnos z obchodování s kryptoměnami pomocí umělé inteligence. Co je důležité z textu samotné banky:
+
+- tyto platformy **nemají povolení ČNB** k poskytování finančních služeb v Česku;
+- často **mění název, značku a webovou adresu**, aby je bylo těžší dohledat;
+- stejná nabídka se objevuje pod různými názvy (banka uvádí například Qubiquant, TradeVision, Trader AI).
+
+Scénáře jsme podrobně popsali v článku [Kryptopodvody v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/). Hlavní znak je vždy stejný: slibují vám výsledek, o rizicích nemluví. Cena se v březnu pohybovala mezi 1,36 a 1,59 mil. Kč: peníze byly a panika ještě ne, a to je pro podvodníky ideální doba.
+
+## 🌱 Duben a květen: nejklidnější úsek roku
+
+Od dubna do poloviny května bitcoin v korunách rostl: z asi **1,44 mil.** k 1. dubnu na asi **1,69 mil.** k 15. květnu. Bylo to příhodné okno, kdy si šlo bez spěchu uspořádat vlastní data. Pak se rok zvedl hlasitěji, a ne vždy příjemně.
+
+> **Past č. 3: „stihnu to potom“.** Výpisy z burz jsou k dispozici nejdéle ve chvíli, kdy na ně nemyslíte. Za tři roky, až budete potřebovat doložit datum nákupu pro časový test, už burza třeba nebude existovat. Export CSV jednou ročně zabere pět minut. Zvyk zachrání víc než jakákoli kalkulačka.
+
+## 🚦 Červen a červenec: den, kdy skončilo přechodné období
+
+Teď hlavní událost roku pro regulaci. **1. července 2026** skončilo přechodné období MiCA. Česko využilo nejdelší možnou lhůtu: firmy, které podnikaly na živnostenský list (kód 81), mohly pokračovat do tohoto data, pokud včas podaly žádost o povolení. Žádost bylo nutné podat do **31. července 2025**.
+
+Ceny se na tomto pozadí chovaly takto: **1. června** stál bitcoin asi **1,53 mil. Kč**, k **1. červenci** klesl na zhruba **1,24 mil.** Shoda dat je jen shoda: nemáme údaje, že cena padala kvůli MiCA, a spojitost si vymýšlet nebudeme.
+
+Co ČNB uvádí jako výsledek k 1. červenci, v tiskové zprávě téhož dne:
+
+- ČNB posoudila **251 žádostí** a oznámení o poskytování kryptoslužeb, nejvíc ze všech dohledových orgánů v EU;
+- z toho **204** bylo podáno v přechodném období;
+- povolení získalo **11 firem**.
+
+ČNB v téže zprávě uvádí, že významná část žádostí byla věcně nedostatečná a někteří žadatelé podávali žádosti opakovaně. Skutečný, transparentní obchodní model, vlastnickou strukturu a zdroj financování měl jen velmi malý podíl žadatelů. To je klíčová část celého příběhu: ze stovek zájemců licenci dostali jednotlivci.
+
+## 🏚️ Co se stalo s těmi, kdo neuspěli
+
+Otázku „kam se poděli ostatní“ čtenáři kladou nejčastěji. Co víme z primárních zdrojů.
+
+Firma bez povolení musí přestat poskytovat kryptoslužby v Česku. Klientská kryptoaktiva a peníze musí převést k licencovanému poskytovateli nebo do peněženek, které klient sám ovládá, a do ukončení dodržovat pravidla proti praní peněz. ČNB ještě před 1. červencem napsala, že takové firmy měly přijmout plán ukončení včetně harmonogramu informování klientů a převodu aktiv a že pokuta podle zákona může přesáhnout **100 mil. Kč**.
+
+V tiskové zprávě z **19. října 2026** ČNB uvedla, co bylo dál:
+
+- tam, kde firmy pokračovaly bez licence, banka **nařídila okamžité ukončení**; kolik takových firem je, banka neuvádí;
+- za více než tři měsíce po skončení přechodného období přišlo **pět nových žádostí**, dvě z nich opakované;
+- v řízení jsou **dvě žádosti** institucí elektronických peněz, které chtějí vydávat tokeny elektronických peněz (EMT), a **čtyři** oznámení „bílých knih“ kryptoaktiv;
+- licencovaných CASP je stále **11** a jen **2** z nich smějí poskytovat investiční poradenství.
+
+ČNB v textu dodává střízlivou myšlenku: přechodné období skončilo, část firem musela z trhu odejít, ale riziko pro investory nezmizelo. Licence znamená dohled, ne záruku zisku a ne pojištění vkladů. Podrobně: [Pět měsíců po konci přechodného období MiCA](https://cryptoczechia.com/cs/clanky/mica-konec-prechodneho-obdobi-11-licenci/).
+
+## 📊 Registr: co v něm bylo k 10. prosinci
+
+K 10. prosinci 2026 jsme v datech CASP Trackeru založených na registru ESMA napočítali celkem 426 profilů. Do našeho přehledu pro Česko jsme zařadili 203 z nich. Dvanáct má sídlo v Česku, u dalších 191 ze zahraničí je Česko uvedeno mezi zeměmi poskytování služeb. Počet profilů nelze zaměňovat s počtem licencí vydaných ČNB.
+
+České sídlo má **12 záznamů**, mimo jiné COINMATE a.s., Simple Coin s.r.o., Invity Finance s.r.o. a Partners Banka, a.s. Rozdíl mezi „12“ v registru a „11“ u ČNB je prostý: Partners Banka, a.s. je v registru vedena jako banka, která oznámila činnost ČNB podle článku 60 MiCA, ne jako licencovaný CASP. Proto také nesčítejte čísla z různých zdrojů, aniž byste přečetli poznámku pod čarou.
+
+Jak ověřit konkrétní firmu, popisuje [návod k licenci](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/), všechna data jsou v našem [seznamu licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/). Vývoj registru po týdnech: [prosincový report](https://cryptoczechia.com/cs/clanky/registr-mica-cesko-prosinec-2026/).
+
+## 🍂 Srpen až říjen: růst, který většina přehlédla
+
+Zatímco se ve zprávách mluvilo o regulátorech, cena šla nahoru. K 15. srpnu stál bitcoin asi **1,32 mil. Kč**, k **1. září** už zhruba **1,63 mil.** a k **1. říjnu** zhruba **1,80 mil.** Říjnové maximum v našich datech, asi **1,88 mil.**, bylo druhé nejvyšší za celý rok po lednovém.
+
+Pro regulaci to byla běžná rutina: ČNB přijímala žádosti, vydávala varování (mimo jiné před sliby vysokých výnosů, „stakingem“ s dlouhým zablokováním mincí a odměnami za získávání nových klientů) a připravovala půdu pro další krok. **8. října** ESMA zveřejnila stanovisko ke stablecoinům, které nesplňují MiCA. Vypadá suše, ale důsledky má živé, a ty probereme v části o roce 2027.
+
+Pokud jste v tomto období nakupovali kvůli „návratu růstu“, byli jste v dobré společnosti. Jenže v kalendáři stál listopad.
+
+## 🍁 Listopad: rok po testovacím bitcoinu ČNB
+
+Dne 13. listopadu 2025 ČNB oznámila, že vytvořila [testovací portfolio digitálních aktiv v hodnotě 1 mil. USD](https://cryptoczechia.com/cs/clanky/cnb-bitcoin-testovaci-portfolio-rok/); rozhodla o něm bankovní rada 30. října 2025. Portfolio tvoří bitcoin, testovací investice do dolarového stablecoinu a tokenizovaný vklad na blockchainu. Uplynul rok. Co víme?
+
+- Portfolio je **vedeno odděleně** od devizových rezerv a banka zdůraznila, že v dohledné době neplánuje bitcoin ani jiná digitální aktiva do rezerv přidávat.
+- Celkový objem **nebude aktivně navyšován**.
+- Banka bude o projektu průběžně informovat a celkové hodnocení předloží **přibližně za dva až tři roky** od startu.
+- Projekt je zkouškou celého řetězce: nákup, úschova, správa klíčů, krizové scénáře, bezpečnostní opatření. Není to sázka na cenu.
+
+Co banka nezveřejnila, je rozdělení milionu mezi bitcoin, stablecoin a vklad. Proto neuvádíme částku „ztráty“: tržní kurz klesl, ale velikost bitcoinové části neznáme. Celý rozbor: [Rok s bitcoinem v ČNB](https://cryptoczechia.com/cs/clanky/cnb-bitcoin-testovaci-portfolio-rok/).
+
+Samotný listopad byl na trhu tvrdý. Od **1. listopadu** (asi **1,69 mil. Kč**) do **1. prosince** (asi **1,33 mil.**) bitcoin ztratil zhruba **21 %**. Kronika měsíce v našem materiálu [Bitcoin v listopadu 2026](https://cryptoczechia.com/cs/clanky/bitcoin-listopad-2026-pad/).
+
+A ještě jedna listopadová událost: **19. listopadu** poslala Evropská komise Česku a Španělsku odůvodněná stanoviska za to, že dosud plně nepřevzaly DAC8 do vnitrostátního práva. Česko dostalo dva měsíce. Pak přichází nejživější část prosince.
+
+## ❄️ Prosinec: dno roku, nová pravidla a hlasitý případ
+
+**Cena.** Nejnižší denní úroveň roku 2026 v datech CoinGecko připadla na **6. prosince**: asi **970 tisíc Kč** za bitcoin. To je téměř poloviční hodnota proti lednovému vrcholu. K **19. prosinci** stojí mince asi **1,08 mil. Kč**, tedy zhruba o **40 %** méně než 1. ledna (1,80 mil.). Předpovědi nebudou: cena v korunách závisí i na kurzu dolaru a na trhu, a není důvodem k daňovým rozhodnutím.
+
+**DAC8 došel do Poslanecké sněmovny.** Dne **18. prosince 2026** Sněmovna schválila novelu zákona o mezinárodní spolupráci při správě daní, která přenáší DAC8 do českého práva. Co víme ze zprávy ČTK z toho dne:
+
+- čeští poskytovatelé kryptoslužeb mají **jednou ročně hlásit** Specializovanému finančnímu úřadu obchody klientů za předchozí rok;
+- hlásí se směna kryptoaktiva za jiné kryptoaktivum, směna za běžnou měnu a maloobchodní platby kryptem nad **50 000 USD** (asi milion korun);
+- pokuta za porušení: až **1,5 mil. Kč**, finanční správa může poskytovatele zařadit na seznam nespolupracujících subjektů a v krajním případě mu zakázat činnost v Česku;
+- Sněmovna zamítla pozměňovací návrhy, které měly zvýšit bezpečnost získaných údajů a chránit více držitelů kryptoaktiv.
+
+Aby zákon začal platit, je zapotřebí ještě Senát a podpis prezidenta, a nenašli jsme potvrzení, že se tak už stalo. Zprávy se navíc rozcházejí v termínu prvního hlášení (viz níže). Proto si ověřte konečné znění, až bude podepsáno.
+
+**ESMA a varování klientům.** **15. prosince** vydala ESMA prohlášení pro spotřebitele o rizicích neautorizovaných kryptoposkytovatelů: ověřte přesnou právnickou osobu, která vám služby poskytuje, v registru ESMA. Podvodníci jsou podle textu zvlášť aktivní ve chvíli, kdy klient převádí aktiva nebo ruší účet. Shrnuli jsme to v článku [ESMA: ověřte si kryptoposkytovatele](https://cryptoczechia.com/cs/clanky/esma-vyzva-overit-poskytovatele-kryptoaktiv-mica-2026/).
+
+**Hlasitý případ.** Dne 3. prosince zveřejnili federální žalobci v New Yorku obžalobu proti obyvateli Bronxu: podle vyšetřovatelů se pod rouškou podpory Coinbase s komplici zmocnil více než **6 mil. USD** od více než **50 klientů**. Vina obviněného nebyla soudem prokázána. Na Česko se to vztahuje stejně jako na kteroukoli zemi: schéma nepotřebuje hackerský útok na burzu, stačí přesvědčivý telefonát. Popsali jsme, jak to vypadá: [Falešná podpora kryptoburz](https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/).
+
+Teď k tomu, na co mnozí čekají nejvíc.
+
+## 👀 Teď to začne být zajímavé: co v roce 2027 zasáhne přímo vás
+
+Dál budou data. Sebrali jsme jen ta, k nimž existuje primární zdroj, a zvlášť jsme označili, co ještě není schváleno. Nejbližší z nich nastává za tři týdny a v prosinci se o ní mluví nejméně.
+
+## 🗓️ Rok 2027: co se mění a kdy
+
+### Kolem 8. ledna: stablecoiny bez MiCA
+
+Dne 8. října 2026 zveřejnila ESMA stanovisko, že poskytovatelé kryptoslužeb v EU mají přestat poskytovat jakékoli služby se stablecoiny, které nesplňují MiCA. Dohledové orgány mají požadovat odstranění zbylých pozic „co nejdříve a nejpozději do tří měsíců od zveřejnění“. Tři měsíce od 8. října jsou zhruba **8. ledna 2027**. Povolené jsou jen činnosti nutné k likvidaci, směně, výběru, převodu nebo úschově těchto aktiv, a to jen po omezenou dobu a pod dohledem.
+
+V praxi to znamená, že burzy v EU přestanou klientům nabízet nevyhovující stablecoiny. USDC a EURC vydává emitent s evropskou licencí pro elektronické peníze, ostatní tokeny, například USDT, takový status v EU nemají. Pokud držíte takové tokeny na burze, nečekejte na poslední den. Rozbor: [Stablecoiny po MiCA](https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/) a [pravidla MiCA pro EMT do roku 2027](https://cryptoczechia.com/cs/clanky/pravidla-mica-stablecoiny-emt-cesko-2027-usdc-eurc-usdt/).
+
+> **Past č. 4: výběr poslední den.** Když mají všichni „poslední termín“ naráz, poplatky v síti rostou, podpora burz odpovídá pomalu a podvodníci rozesílají „naléhavé pokyny k převodu“. Vybírat je třeba na **vlastní** peněženku a na adresu, kterou jste ručně zkontrolovali: [3 kontroly před odesláním](https://cryptoczechia.com/cs/clanky/3-kontroly-pred-odeslanim-kryptomen-podvrzena-adresa/).
+
+### Jaro: přiznání za rok 2026
+
+Přiznání za rok 2026 se podává v roce 2027. Termíny: **1. dubna 2027** v listinné podobě, **3. května 2027** elektronicky (1. květen vychází na sobotu, proto se lhůta posouvá na pondělí) a **1. července 2027** přes daňového poradce. Daň se platí ve stejný den. Podrobně: [termíny přiznání za rok 2026](https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/).
+
+Kdo za rok nepřekročil 100 000 Kč tržeb nebo prodával jen to, co držel déle než tři roky, nemusí k těmto obchodům nic podávat. Pro ostatní je to hlavní datum roku.
+
+### 30. dubna, nebo konec června: první hlášení burz finanční správě
+
+Tady je třeba být opatrný, protože se zdroje rozcházejí. Směrnice DAC8 vyžaduje, aby si daňové správy členských států poprvé vyměnily data do **30. září 2027**. Do té doby mají čeští poskytovatelé podat hlášení Specializovanému finančnímu úřadu za rok 2026. V návrhu zákona a ve sděleních Finanční správy z prosince 2025 figuroval termín **30. dubna 2027**. Portál banky.cz v říjnu psal, že paragrafové znění dává lhůtu do 30. dubna, zatímco důvodová zpráva počítá s 30. červnem. A ČTK 18. prosince, v den hlasování ve Sněmovně, píše o lhůtě „nejpozději do konce června“.
+
+Ověřili jsme původní vládní návrh ([sněmovní tisk 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)): „Oznámení se podává do 30. dubna kalendářního roku následujícího po oznamovaném období“. Podle návrhu je tedy první hlášení za rok 2026 do **30. dubna 2027**; „konec června“ je v obecné části důvodové zprávy a ve zprávě ČTK o schváleném zákoně. Znění, které Sněmovna schválila 18. prosince 2026, jsme neověřili, takže termín potvrďte po podpisu zákona; čeká ho Senát a podpis prezidenta. Pro vás jako klienta to povinnost není: DAC8 ukládá povinnosti poskytovatelům, ne soukromým osobám. Data za **celý** rok 2026 se ale už sbírají, takže vaše výpisy a vaše přiznání by se měly shodovat.
+
+### Dál: ne rok 2027, ale později
+
+- **ČNB a bitcoin.** Celkové hodnocení testovacího portfolia se čeká přibližně za dva až tři roky od startu, tedy nejdřív koncem roku 2027. O rezervách to nic nemění.
+- **Postkvantový závod.** Veřejně potvrzený kvantový počítač, který by dokázal padělat podpisy bitcoinu či etheria, neexistuje, ale diskuse o termínech zrychlila. Co víme: [Postkvantový závod kryptoprůmyslu](https://cryptoczechia.com/cs/clanky/postkvantovy-zavod-kryptoprumyslu-prosinec-2026/).
+- **Licencování.** ČNB posuzuje nové žádosti a dvě žádosti o vydávání EMT, takže číslo 11 se může změnit. Sledujte registr, ne převyprávění.
+
+A pokud pracujete nebo vyřizujete peníze v Česku, od 1. ledna 2027 se mění i běžné částky: minimální mzda, zdravotní pojištění, paušální daň. Přehled: [co se v Česku mění od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
+
+## 🏦 Banky a burzy: co se měnilo potichu
+
+Většině čtenářů rok neskončil regulatorními zprávami, ale praktickou otázkou: „Pustí moje banka převod z burzy?“ Podle našeho rozboru se banky po konci přechodného období dívají především na status poskytovatele: má burza licenci CASP v registru ČNB nebo ESMA? Nejčastěji se účty blokovaly kvůli P2P platbám od cizích lidí a neshodě jména odesílatele. Praktická rada je jedna: vybírat na účet **na své jméno** a mít po ruce doklady o původu prostředků. Shrnuli jsme to v článku [České banky a kryptoměny v roce 2026](https://cryptoczechia.com/cs/clanky/ceske-banky-a-kryptomeny-2026-sepa-platby-blokace-uctu-mica/).
+
+S burzami je to zároveň jednodušší i přísnější. Jednodušší, protože poskytovatelů s evropským pasem je hodně. Přísnější, protože musíte ověřovat **právnickou osobu**, ne značku aplikace: u značky v telefonu může být jiná, a ochrana MiCA se, jak připomíná ČNB, nevztahuje na jiné firmy téže skupiny ani na firmy mimo EU. Srovnání platforem pro Česko: [burzy pro uživatele v Česku](https://cryptoczechia.com/cs/clanky/srovnani-kryptoburz-pro-cesko-2026/).
+
+## 🕵️ Podvodníci: co se změnilo za rok
+
+Schémata roku 2026 lze rozdělit do čtyř skupin a žádná nepotřebuje „hackerský útok“.
+
+| Schéma | Jak vypadá | Co dělat |
+|---|---|---|
+| „Platforma s AI“ | slib vysokého bezrizikového zisku, měnící se názvy | hledat firmu v registrech ČNB a ESMA; ČNB varovala 12. 3. 2026 |
+| Falešná „podpora“ | telefonát či SMS: „váš účet je hacknutý, ihned převeďte“ | nikdy nepřevádět krypto na žádost „podpory“; případ Coinbase z 3. prosince |
+| Podvržená adresa a QR | podobná adresa v historii peněženky, QR „pro vrácení peněz“ | kontrolovat adresu celou; [QR kódy a podvržené adresy](https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/) |
+| Neautorizovaná „burza“ | funguje po 1. červenci bez povolení | ověřit přesnou právnickou osobu; ESMA, 15. prosince |
+
+Pokud už peníze odešly: nejdřív volejte banku, pak policii na čísle **158**. ČNB nikdy nevolá kvůli „podvodu na vašem účtu“ a nežádá o převod peněz: [varování ČNB](https://cryptoczechia.com/cs/clanky/cnb-registr-varovani/).
+
+## ✅ Co udělat do 31. ledna 2027
+
+Praktický blok. Všechno zabere od deseti minut po pár hodin a každý bod uzavírá konkrétní riziko.
+
+1. **Exportujte historii obchodů za rok 2026** ze všech burz a peněženek (CSV i PDF) a kopii uložte mimo burzu. Doby držení a nákupní ceny potřebujete pro daň i pro jakýkoli dotaz banky.
+2. **Spočítejte tržby za rok 2026** ze všech prodejů. Pokud jsou pod 100 000 Kč, osvobozený příjem se v přiznání neuvádí. Pokud nad, ověřte, které prodeje spadají pod časový test (déle než tři roky). Pomůže [kalkulačka daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/).
+3. **Zvlášť najděte obchody se stablecoiny.** USDC a EURC pod osvobození podle částky nespadají.
+4. **Zkontrolujte, kde leží vaše stablecoiny.** Pokud je to USDT nebo jiný token bez statusu MiCA, rozhodněte předem, zda ho prodáte na burze, nebo vyberete na vlastní peněženku, dřív než přijde „poslední den“.
+5. **Ověřte každou burzu podle právnické osoby** v registru ESMA nebo ČNB. Název aplikace a název firmy ve smlouvě se mohou lišit. Návod: [jak ověřit licenci](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+6. **Připravte doklady pro banku**: smlouvu s burzou, výpis o výběru, potvrzení, že účet na burze je na vaše jméno. Je to klidnější, když je složka hotová.
+7. **Zapište si data roku 2027** do kalendáře: 8. ledna (stablecoiny), 1. dubna, 3. května a 1. července (přiznání), 30. dubna (první hlášení burz podle DAC8 za rok 2026, lhůta podle § 15zg původního návrhu, podle ČTK může být až konec června; zákon ještě musí projít Senátem a prezidentem).
+8. **Zkontrolujte zabezpečení**: dvoufázové ověření ne přes SMS, seed fráze zapsaná a ne jako fotka v cloudu, adresy pro výběr na bílé listině burzy. Pokud stále nevíte, kde co držet, pomůže [náš průvodce peněženkami](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
+9. **Zapamatujte si tři věty podvodníků**: „naléhavě“, „bezpečnostní oddělení burzy“, „bezpečná peněženka“. Uslyšíte-li kteroukoli, zavěste a volejte na číslo z oficiálního webu.
+10. **Pokud váháte, jděte k daňovému poradci** před jarem, ne po podání. Je to levnější než opravovat přiznání.
+
+## 🏠 Část 2. Bydlení: kolik stojí pronájem bytu v Praze na konci roku 2026 a kde ušetříte až 30 %
+
+*Roman Belkov, editor rubriky „Bydlení“*
+
+Nedělní večer v Praze. Představme si dvojici, Annu a Pavla, jak prochází inzerát: 55 metrů, Praha 2, pěkný dům, po rekonstrukci. Majitel chce 28 000 korun měsíčně plus kauci. Pavel řekne: „No, centrum, jasné.“ Anna otevře další tři záložky a za deset minut najde skoro stejný byt na Praze 4 za 24 000. Pak ze zvědavosti zkusí městečko ve Středočeském kraji, pětadvacet minut vlakem do centra: 18 000. Rozdíl mezi první a poslední záložkou dělá za rok 120 000 korun. To je víc, než kolik mnoho lidí utratí za dovolenou.
+
+Tahle část je o tom, odkud se takové rozdíly berou, co ukazují čerstvá čísla a jak nepřeplatit. Vybrali jsme nájmy, protože mají to, co většina bytových témat nemá: čerstvá a ověřitelná data. Deloitte Rent Index za třetí čtvrtletí 2026 vyšel 23. listopadu, tedy před méně než měsícem.
+
+> **Hlavní věc:** podle Deloitte Rent Indexu činilo průměrné nájemné v Praze ve třetím čtvrtletí 2026 **476 Kč za m² měsíčně**, o 3 % více než ve druhém čtvrtletí (462). Zdražily všechny sledované čtvrtě. Nejlevnější z uvedených, Praha 4 (449), je o 12 % levnější než Praha 2 (512). Panelový dům v Praze stojí 431 Kč za m², developerský projekt 511. A Středočeský kraj s 330 Kč je levnější než Praha zhruba o 31 %.
+
+### Čísla za třetí čtvrtletí 2026
+
+Deloitte sbírá data z realitních portálů a počítá průměrné požadované nájemné za metr čtvereční. To je důležitá výhrada: jde o ceny z inzerátů, ne z podepsaných smluv. Vyjednané slevy se do nich nepromítají.
+
+| Kde | Kč za m² měsíčně | Změna oproti Q2 2026 |
+|---|---|---|
+| Praha 2 | 512 | +6,2 % |
+| Praha 3 | 502 | +4,6 % |
+| Praha 1 | 500 | neuvedeno |
+| Praha 8 | 488 | +4,9 % |
+| **Praha celkem** | **476** | **+3,0 %** |
+| Praha 10 | 460 | +4,1 % |
+| Praha 4 | 449 | neuvedeno |
+| Středočeský kraj | 330 | +0,6 % |
+| Celá ČR | 352 | +2,6 % |
+
+Deloitte neuvádí všechny čtvrtě: Praha 5, 6, 7 a 9 ve zprávě nejsou, proto je neporovnáváme. Ve druhém čtvrtletí byl obraz jiný: Praha tehdy zlevnila o 0,9 % na 462 Kč a nejdražší z uvedených byla Praha 7 (493). Za jedno čtvrtletí se město přesunulo od mírného poklesu k růstu o tři procenta. Léto tedy bylo pauzou, ne obratem.
+
+### Kde přeplácíte a kde ne
+
+Z tabulky jsou vidět tři rozdíly a každý lze přepočítat na peníze. Výpočty níže jsou naše, na příkladu bytu 55 m², zaokrouhlené.
+
+| Volba | Měsíčně | Rozdíl proti průměru Prahy (26 180 Kč) |
+|---|---|---|
+| Praha 2 | 28 160 Kč | +1 980 Kč |
+| Praha 4 | 24 695 Kč | −1 485 Kč |
+| Panelový dům v Praze (431 Kč/m²) | 23 705 Kč | −2 475 Kč |
+| Developerský projekt (511 Kč/m²) | 28 105 Kč | +1 925 Kč |
+| Středočeský kraj (330 Kč/m²) | 18 150 Kč | −8 030 Kč |
+
+**Čtvrť.** Mezi Prahou 2 a Prahou 4 je rozdíl 63 Kč za m², tedy 12 %. Na 55 metrech je to asi 3 500 Kč měsíčně a 42 000 Kč ročně.
+
+**Typ domu.** Podle Deloitte stojí panelový byt v Praze 431 Kč za m², developerský 511. Rozdíl je 16 %. Panelák neznamená „špatně“: prostě dává víc metrů za stejné peníze. Cihlové domy jsou v průměru na 476.
+
+**Okolí.** Středočeský kraj je o 31 % levnější než Praha. Ale počítejte poctivě: jízdenka, čas na cestě, a také to, že nabídky ve Středočeském kraji rostou (+0,6 %), jen pomaleji než v Praze.
+
+> **Past:** nelze porovnávat „cenu za m²“ z tabulky s konkrétním inzerátem bez ohledu na zálohy za služby. V inzerátech bývají dvě částky: nájem a poplatky (služby a energie). Byt za 22 000 + 5 000 poplatků je dražší než byt za 25 000 se službami v ceně. Vždy sečtěte obě částky a požádejte o loňské vyúčtování energií.
+
+### Proč na tom záleží právě teď
+
+Růst o 3 % za čtvrtletí a zdražení ve všech čtvrtích indexu ukazují, že trh zase míří nahoru. Odhad na rok 2027 nemáme a Deloitte ho v této zprávě nedává. Praktický závěr je jednoduchý: pokud vám smlouva končí na jaře, začněte hledat v lednu až únoru, ne v dubnu. A porovnávejte čtvrť s čtvrtí a typ domu s typem domu, ne centrum s centrem.
+
+Ještě jedna výhrada. Index se počítá z inzerátů, ne z podepsaných smluv, takže skutečná cena po vyjednávání může být nižší. Požádat o slevu nebo flexibilnější podmínky je normální.
+
+### Jak čísla použít za pět minut
+
+Vezměte plochu z inzerátu a vynásobte číslem pro čtvrť z tabulky. Pro 45 metrů na Praze 3 vyjde 502 × 45 = 22 590 Kč. Pokud majitel žádá výrazně víc, zeptejte se přímo, za co je příplatek: rekonstrukce, nábytek, spotřebiče, parkování, výhled. Bez rozumné odpovědi máte argument do jednání. Pokud žádá méně než průměr, ověřte, co cena zahrnuje a zda nejsou zvláštní platby, o kterých je řeč výše. Průměr neříká, co je „správně“, ale ukazuje, kde začíná otázka.
+
+### Checklist: jak si pronajmout byt a nepřeplatit
+
+1. **Stanovte rozpočet v korunách za m²**, ne „do 25 000“. S metráží se srovnává snáz: 476 za m² v Praze v průměru, 449 na Praze 4, 431 v paneláku.
+2. **Prohlédněte alespoň tři čtvrtě** se stejným časem do práce. Sledujte metro a tramvaje, ne jen adresu.
+3. **Zkontrolujte dvě částky**: nájem a poplatky. Žádejte rozpis: voda, topení, fond oprav, elektřina.
+4. **Kauce**: podle § 2254 občanského zákoníku nesmí překročit trojnásobek měsíčního nájemného (bez záloh na služby) a při skončení nájmu se vrací. Převzetí potvrďte písemně.
+5. **Smlouva jen písemně**, s předávacím protokolem, fotkami stavu bytu a stavy měřidel ke dni nastěhování.
+6. **Ověřte vlastníka**: požádejte o výpis z katastru nemovitostí a porovnejte jméno s dokladem osoby, která podepisuje.
+7. **Nic neplaťte předem** za prohlídku ani „rezervaci“ na neznámý účet. To je častý podvodný postup.
+8. **Vyjednávejte podmínky**, nejen cenu: délku, valorizaci, zvíře, služby v ceně.
+9. **Zapište si datum konce smlouvy** a nastavte si připomínku 3 měsíce předem: právě tehdy má smysl znovu projít trh.
+
+### Jak to souvisí s první částí
+
+Obě témata se zdají vzdálená, ale spojuje je jedna otázka: kam míří vaše peníze a co si můžete ověřit sami. Daňové přiznání z krypta i nájemní smlouva vyžadují doklady, data a srovnání s prvotním zdrojem. Pokud v lednu sbíráte výpisy z burz, uložte si zároveň kopie nájemní smlouvy a plateb: hodí se v bance při další žádosti o úvěr nebo hypotéku.
+
+*Toto není investiční ani právní rada. Čísla Deloitte Rent Indexu odrážejí požadované nájemné z inzerátů, ne uzavřené obchody. Aktuální podmínky ověřte v konkrétních inzerátech a ve smlouvě.*
+
+## Časté otázky
+
+### Zdaňují se kryptoměny v Česku v roce 2026?
+
+Daň se platí jen tehdy, když není splněn ani jeden ze dvou testů: příjmy z prodejů za rok překročily 100 000 Kč a zároveň doba držení není delší než tři roky. Zdanitelný zisk se zdaňuje sazbou 15 % (23 % nad hranicí zvýšené sazby). Osvobození podle částky se netýká tokenů elektronických peněz, jako jsou USDC a EURC.
+
+### Kdy podat přiznání za rok 2026?
+
+1. dubna 2027 v listinné podobě, 3. května 2027 elektronicky a 1. července 2027 přes daňového poradce. Daň je třeba zaplatit ve stejný den.
+
+### Co je DAC8 a týká se mě?
+
+DAC8 je směrnice EU o automatické výměně údajů o kryptoobchodech mezi daňovými správami. Povinnosti mají poskytovatelé, ne soukromé osoby. Data se sbírají od 1. ledna 2026 a daňová pravidla pro soukromé investory nemění.
+
+### Kolik licencí MiCA udělila ČNB?
+
+K 1. červenci 2026 jedenáct. ČNB posoudila 251 žádostí a oznámení, nejvíc ze všech orgánů EU. V říjnu banka oznámila pět nových žádostí po konci přechodného období.
+
+### Co dělat, když moje burza licenci nezískala?
+
+Firma bez povolení musí přestat působit v Česku a převést aktiva klientů k licencovanému poskytovateli nebo do peněženek klienta. Sami ji ověřte v registru, aktiva si předem vyberte na vlastní peněženku a sledujte zprávy od firmy.
+
+### Kupuje ČNB bitcoin do rezerv?
+
+Ne. ČNB vytvořila testovací portfolio za 1 mil. USD mimo devizové rezervy a prohlásila, že v dohledné době neplánuje bitcoin do rezerv přidávat.
+
+Denní rozbory pro Česko: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Zdroje
+
+- [ČNB: MiCA, tři měsíce po konci přechodného období pro CASP (19. 10. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [ČNB: MiCA, ČNB udělila kryptolicenci 11 subjektům (1. 7. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Konec přechodného období MiCA 1. 7. 2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [ČNB: testovací portfolio digitálních aktiv (13. 11. 2025)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vytvorila-testovaci-portfolio-digitalnich-aktiv/)
+- [ČNB: varování před platformami s „AI obchodováním“ (12. 3. 2026)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [ESMA: dohledová očekávání ke stablecoinům bez autorizace (8. 10. 2026)](https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-supervisory-expectations-services-related-unauthorised)
+- [České noviny: Sněmovna schválila novou povinnost poskytovatelů služeb spojených s kryptoaktivy (18. 12. 2026)](https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-novou-povinnost-poskytovatelu-sluzeb-spojenych-s-kryptoaktivy/2917424)
+- [banky.cz: Hlášení krypto obchodů finanční správě za rok 2026 (5. 10. 2026)](https://www.banky.cz/clanky/krypto-obchody-za-rok-2026-maji-burzy-hlasit-financnimu-uradu/)
+- [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence (28. 10. 2026)](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
+- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (5. 12. 2026)](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
+- [CoinGecko: cena bitcoinu v CZK za 365 dní (staženo 19. 12. 2026)](https://www.coingecko.com/en/coins/bitcoin)
+- [CASP Tracker, podle registru ESMA (data k 10. 12. 2026, CC BY 4.0)](https://casptracker.eu)
+- [Deloitte Rent Index Q3 2026: Nájmy opět zdražují (23. 11. 2026)](https://www.deloitte.com/cz-sk/cs/about/press-room/najmy-opet-zdrazuji-nejvice-v-usti-nad-labem-a-brne.html)
+- [Deloitte Rent Index Q2 2026 (17. 8. 2026)](https://www.deloitte.com/cz-sk/cs/about/press-room/najemne-v-praze-i-vetsine-krajskych-mest-mirne-zlevnilo.html)
+- [finance.cz: jistota u nájmu, § 2254 občanského zákoníku](https://www.finance.cz/528662-vratna-jistota-najem/)
+
+---
+
 ### Paušální daň 2027 a zálohy OSVČ: kolik zaplatíte, jak se přihlásit do 11. ledna a kdy se vyplatí
 URL: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/ | Published: 2026-12-21 | Updated: 2026-12-21
 
@@ -11828,6 +12496,340 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 - [ESMA: Регламент MiCA и временный реестр](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
 - [Ethereum.org: What is Ethereum?](https://ethereum.org/en/what-is-ethereum/)
 - [ČNB: Списки регулируемых и зарегистрированных субъектов (JERRS)](https://www.cnb.cz/cnb/jerrs)
+
+---
+
+### Крипта в Чехии: итоги 2026 и что изменится в 2027 — налоги, MiCA, банки, биржи, мошенники
+URL: https://cryptoczechia.com/ru/stati/kripta-v-chehii-itogi-2026-chto-izmenitsya-v-2027/ | Published: 2026-12-22 | Updated: 2026-12-22
+
+Вечер, середина декабря. Человек живёт в Праге, пару лет покупал биткоин по чуть-чуть, и сейчас сидит с кофе и открывает приложение биржи. В январе одна монета стоила около 1,8 миллиона крон. Сегодня около 1,08 миллиона. В почте лежит письмо от биржи про «обновление условий», в банковском приложении висит старый вопрос «откуда деньги», а в голове вертится одно: «Что вообще произошло за этот год и что мне теперь делать?»
+
+Если вы узнали себя, эта статья для вас. Мы прошли 2026 год месяц за месяцем и сверили каждую цифру с первоисточником: сайтом ЧНБ, ESMA, чешскими СМИ и нашими же архивами данных. Без прогнозов цены и без выдуманных событий: только то, что можно проверить.
+
+> **Главное:** 2026 стал первым полным годом налоговых льгот для крипты (с 15 февраля 2025 года), годом конца переходного периода MiCA (1 июля) и годом, когда биржи начали собирать данные для налоговой по DAC8 (с 1 января). Цена биткоина в кронах за год упала примерно на 40 %. В 2027 году самое важное: первые отчёты бирж налоговой, январский срок ESMA по стейблкоинам и декларация за 2026 год.
+
+## Что вы узнаете из этой статьи
+
+- как прошёл год по месяцам: цена, регуляторы, лицензии и крупные предупреждения;
+- что на самом деле случилось с компаниями без лицензии после 1 июля;
+- что делает чешский центробанк со своим тестовым биткоином и чего он не делает;
+- какие три правила работают у налоговой в 2027 году и что поменялось именно сейчас, в декабре;
+- какие ловушки подстерегают в январе, и чек-лист «что сделать до 31 января 2027».
+
+Key facts: −40 % - биткоин в кронах с 1.1 по 19.12.2026; 11 - чешских лицензий ЧНБ к 1.7.2026; 426 - профилей в выгрузке CASP Tracker на 10.12.2026; 100 000 Kč - порог освобождения по сумме продаж за год
+
+## 📅 Январь: самый громкий пик и самая тихая новость
+
+В январе крипторынок жил обычной жизнью. Биткоин в кронах дорожал: по данным CoinGecko, в первый день года он стоил около **1,80 млн крон**, а **15 января** достиг годового максимума, примерно **2,02 млн крон**. Это самая высокая точка 2026 года в наших данных, и после неё картина стала другой.
+
+Самую важную для чешского держателя новость января почти никто не заметил. С **1 января 2026 года** в ЕС действует директива **DAC8**: провайдеры криптоуслуг обязаны фиксировать данные о клиентах и их операциях, чтобы налоговые органы стран ЕС могли ими обмениваться. Директива не меняла налоги. Она поменяла другое: у налоговой появилась возможность видеть то, что раньше можно было только декларировать на слово. Как это работает, мы разбирали в статье [DAC8: Брюссель дал Чехии два месяца](https://cryptoczechia.com/ru/stati/dac8-chehiya-dva-mesyaca/).
+
+Налоговая же часть года началась ещё раньше. Поправка к закону о подоходном налоге (закон № 32/2025 Sb.) вступила в силу **15 февраля 2025 года**. Значит, 2026-й стал **первым полным календарным годом**, когда у физических лиц есть два пути к освобождению от налога при продаже криптоактивов: по сумме и по времени. Подробности в нашем главном налоговом гиде: [Налоги на криптовалюту в Чехии](https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/).
+
+## ⚖️ Три правила, которые определяют вашу налоговую жизнь
+
+Чтобы дальше не путаться, коротко, как это работает сейчас. Это не налоговая консультация, а пересказ нормы: при крупных суммах нужен налоговый консультант.
+
+1. **Тест суммы.** Если общий доход от продаж криптоактивов за календарный год не превышает **100 000 крон**, он освобождён от налога. Считается выручка, а не прибыль.
+2. **Тест времени.** Продажа после **более чем трёх лет** владения освобождена от налога, в пределах **40 млн крон** освобождённого дохода в год.
+3. **Всё остальное** облагается налогом по ставке **15 %** (23 % выше порога повышенной ставки), и об этом нужно написать в декларации.
+
+> **Ловушка №1: стейблкоины.** Освобождение по сумме не распространяется на токены электронных денег (EMT), например USDC и EURC. Обмен «биткоин на USDC» и продажа USDC за кроны не прячутся за порогом 100 000 крон. Если вы спокойно «паркуете» деньги в стейблкоинах между сделками, посчитайте их отдельно.
+
+> **Ловушка №2: порог по выручке, а не по прибыли.** Продали за 140 000 крон то, что купили за 135 000, прибыли почти нет, но порог 100 000 по сумме вы уже пробили. Тогда спасает только тест времени, а он требует доказательств даты покупки.
+
+Куда вписывать доход, мы разобрали в статье [Криптовалюта в налоговой декларации Чехии](https://cryptoczechia.com/ru/stati/kak-ukazat-kriptovalyutu-v-nalogovoi-deklaracii-chehii/). Если же ваша выручка за год не превысила 100 000 крон, освобождённый доход в декларации не указывается.
+
+## 🕯️ Февраль: первые лицензии и первая просадка
+
+Февраль принёс сразу две вещи. Первая: чешский центробанк выдал **первые лицензии CASP** (поставщика криптоуслуг по MiCA), и список пошёл расти. Как мы писали в [разборе надзора ЧНБ](https://cryptoczechia.com/ru/stati/nadzor-cnb-mica-q4-2026-248-zayavok-ai-kontrol/), первые шесть лицензий вышли именно в феврале.
+
+Вторая: цена. К концу февраля биткоин в кронах стоил примерно **1,35 млн**, то есть около трети ниже январского пика. Годовой минимум февраля, около **1,29 млн**, ещё казался дном. Позже стало ясно, что это была только первая ступень.
+
+## 🔍 Март: ЧНБ предупреждает об «ИИ-инвесторах»
+
+12 марта 2026 года ЧНБ выпустил предупреждение о мошеннических онлайн-платформах, которые обещают высокую и «безрисковую» прибыль от торговли криптовалютами с помощью искусственного интеллекта. Что важно из текста самого банка:
+
+- у этих платформ **нет разрешения ЧНБ** на оказание финансовых услуг в Чехии;
+- они часто **меняют название, бренд и адрес сайта**, чтобы их труднее было отследить;
+- одно и то же предложение появляется под разными названиями (банк приводит, например, Qubiquant, TradeVision, Trader AI).
+
+Мы подробно разобрали сценарии в статье [Криптомошенничество в Чехии](https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/). Главный признак всегда один: вам обещают результат, а не рассказывают риски. Цена в марте болталась между 1,36 и 1,59 млн крон: деньги были, а паники ещё не было, и это удобное время для мошенников.
+
+## 🌱 Апрель и май: самый спокойный отрезок года
+
+С апреля по середину мая биткоин в кронах поднимался: с примерно **1,44 млн** 1 апреля до примерно **1,69 млн** к 15 мая. Это было удобное окно, чтобы без спешки навести порядок в своих данных. Дальше год стал громче, и не всегда в хорошем смысле.
+
+> **Ловушка №3: «успею потом».** Выписки бирж хранятся дольше всего в тот момент, пока вы о них не думаете. А вот через три года, когда вам понадобится доказать дату покупки для теста времени, биржи может уже не быть. Выгрузка CSV раз в год занимает пять минут. Привычка спасает больше, чем любой калькулятор.
+
+## 🚦 Июнь и июль: день, когда закончился переходный период
+
+Теперь главное событие года для регулирования. **1 июля 2026 года** закончился переходный период MiCA. Чехия использовала максимально длинный срок: компании, работавшие по обычной торговой лицензии (код 81), могли продолжать до этой даты при условии, что вовремя подали заявку на разрешение. Подать нужно было до **31 июля 2025**.
+
+Цены на этом фоне вели себя так: **1 июня** биткоин стоил около **1,53 млн крон**, а к **1 июля** сполз до примерно **1,24 млн**. Совпадение дат тут просто совпадение: у нас нет данных, что цена падала из-за MiCA, и мы не будем придумывать связь.
+
+Вот что ЧНБ называет итогом на 1 июля, в пресс-релизе от того же дня:
+
+- ЧНБ оценил **251 заявку** и уведомление о предоставлении криптоуслуг, больше, чем любой другой надзорный орган в ЕС;
+- из них **204** подали в переходный период;
+- разрешение получили **11 компаний**.
+
+Сам ЧНБ в этом пресс-релизе пишет, что значительная часть заявок была по содержанию недостаточной, а некоторые компании подавали их повторно. Прозрачную бизнес-модель, структуру собственников и источник финансирования имела лишь очень небольшая доля заявителей. Это важнейшая часть всей истории: из сотен желающих лицензию получили единицы.
+
+## 🏚️ Что случилось с теми, кто не прошёл
+
+Вопрос «куда делись остальные» читатели задают чаще всех. Вот что известно из первоисточников.
+
+Компания без разрешения обязана прекратить оказывать криптоуслуги в Чехии. Она должна перевести клиентские криптоактивы и деньги к лицензированному провайдеру или в кошельки, которые клиент контролирует сам, и до закрытия соблюдать правила по борьбе с отмыванием денег. Ещё до 1 июля ЧНБ написал, что такие компании должны были принять план закрытия, включая график уведомления клиентов и график перевода активов, и что штраф по закону может превышать **100 млн крон**.
+
+В пресс-релизе от **19 октября 2026 года** ЧНБ рассказал, что дальше произошло:
+
+- там, где компании продолжили работать без лицензии, банк **приказал немедленно прекратить**; сколько таких компаний, банк не называет;
+- за три с лишним месяца после окончания переходного периода пришло **пять новых заявок**, две из них повторные;
+- в работе находятся **две заявки** учреждений электронных денег, которые хотят выпускать токены электронных денег (EMT), и **четыре** уведомления о «белых книгах» криптоактивов;
+- лицензированных CASP по-прежнему **11**, и только **2** из них вправе давать инвестиционные советы.
+
+Сам ЧНБ в тексте добавляет трезвую мысль: переходный период закончился, часть компаний была вынуждена уйти, но риск для инвесторов никуда не исчез. Лицензия означает надзор, а не гарантию прибыли и не страхование вкладов. Подробнее: [Пять месяцев после конца переходного периода MiCA](https://cryptoczechia.com/ru/stati/mica-konec-perehodnogo-perioda/).
+
+## 📊 Реестр: что в нём на 10 декабря
+
+На 10 декабря 2026 года в выгрузке CASP Tracker на основе реестра ESMA было 426 профилей. В нашу подборку по Чехии вошли 203 из них. У 12 организаций здесь головной офис, ещё у 191 зарубежной организации Чехия указана среди стран оказания услуг. Число профилей нельзя приравнивать к числу лицензий, выданных ЧНБ.
+
+Чешская регистрация есть у **12 записей**: среди них, например, COINMATE a.s., Simple Coin s.r.o., Invity Finance s.r.o. и Partners Banka, a.s. Разница между «12» в реестре и «11» у ЧНБ объясняется просто: Partners Banka, a.s. в реестре стоит как банк, который уведомил ЧНБ по статье 60 MiCA, а не как лицензированный CASP. Вот поэтому, кстати, не стоит складывать числа из разных источников, не прочитав сноску.
+
+Как проверить конкретную компанию, написано в [инструкции по лицензии](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/), а все данные собраны в нашем [списке лицензированных криптосервисов](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/). Динамика реестра по неделям: [отчёт за декабрь](https://cryptoczechia.com/ru/stati/reestr-mica-chehiya-dekabr-2026/).
+
+## 🍂 Август–октябрь: рост, который почти все пропустили
+
+Пока в новостях говорили о регуляторах, цена шла вверх. 15 августа биткоин стоил около **1,32 млн крон**, к **1 сентября** уже около **1,63 млн**, а **1 октября** около **1,80 млн**. Месячный максимум октября в наших данных, около **1,88 млн**, оказался вторым по высоте за весь год после январского.
+
+Для регуляторики эти месяцы были обычной рутиной: ЧНБ принимал заявки, выпускал предупреждения (в том числе об обещаниях высокой доходности, «стейкинге» с долгой блокировкой монет и наградах за привлечение новых клиентов) и готовил почву для следующего шага. **8 октября** ESMA опубликовала позицию о стейблкоинах, которые не соответствуют MiCA. Выглядит она сухо, а последствия у неё живые, о них мы поговорим в разделе про 2027 год.
+
+Если вы покупали в этот период ради «возвращения роста», вы были в хорошей компании. Но дальше в календаре стоял ноябрь.
+
+## 🍁 Ноябрь: год спустя после тестового биткоина ЧНБ
+
+13 ноября 2025 года ЧНБ объявил, что создал [тестовый портфель цифровых активов на 1 млн долларов](https://cryptoczechia.com/ru/stati/cnb-bitkoin-testovyi-portfel-god/), решение совет банка принял 30 октября 2025 года. В портфель входят биткоин, тестовое вложение в долларовый стейблкоин и токенизированный депозит на блокчейне. Прошёл год. Что известно?
+
+- Портфель **хранится отдельно** от валютных резервов, и банк подчёркнул, что не планирует добавлять биткоин или другие цифровые активы в резервы в обозримом будущем.
+- Общий объём **не будет активно увеличиваться**.
+- Банк собирается отчитываться по ходу проекта и дать общую оценку **примерно через два-три года** после старта.
+- Проект работает как проверка всей цепочки: покупка, хранение, управление ключами, кризисные сценарии, меры безопасности. Это не ставка на цену.
+
+Чего банк не публиковал, так это раскладки миллиона между биткоином, стейблкоином и депозитом. Поэтому мы не пишем сумму «убытка»: рыночный курс упал, но размер биткоиновой части неизвестен. Полный разбор: [Год с биткоином в ЧНБ](https://cryptoczechia.com/ru/stati/cnb-bitkoin-testovyi-portfel-god/).
+
+Сам ноябрь на рынке был жёстким. С **1 ноября** (около **1,69 млн крон**) до **1 декабря** (около **1,33 млн**) биткоин потерял примерно **21 %**. Хроника месяца в нашем материале [Биткоин в ноябре 2026](https://cryptoczechia.com/ru/stati/bitkoin-noyabr-2026-padenie/).
+
+И ещё одно событие ноября: **19 ноября** Еврокомиссия направила Чехии и Испании мотивированные заключения за то, что они до сих пор не перенесли DAC8 в национальное право полностью. Чехии дали два месяца. Дальше идёт самая живая часть декабря.
+
+## ❄️ Декабрь: дно года, новые правила и громкое дело
+
+**Цена.** Самый низкий дневной уровень 2026 года в данных CoinGecko пришёлся на **6 декабря**: около **970 тысяч крон** за биткоин. Это почти вдвое ниже январского пика. На **19 декабря** монета стоит около **1,08 млн крон**, то есть примерно на **40 %** ниже, чем 1 января (1,80 млн). Прогнозов не будет: цена в кронах зависит и от курса доллара, и от рынка, и это не повод принимать решения о налогах.
+
+**DAC8 дошёл до Палаты депутатов.** **18 декабря 2026 года** Палата депутатов приняла новеллу закона о международном сотрудничестве при администрировании налогов, которая переносит DAC8 в чешское право. Что известно из сообщения Чешского телеграфного агентства от того дня:
+
+- чешские провайдеры криптоуслуг обязаны **раз в год сообщать** Специализированному финансовому управлению о сделках клиентов за прошлый год;
+- сообщается об обмене криптоактива на другой криптоактив, об обмене на обычную валюту и о розничных платежах криптой на сумму свыше **50 000 долларов** (около миллиона крон);
+- штраф за нарушение: до **1,5 млн крон**, а Налоговая служба может внести провайдера в список несотрудничающих, а в крайнем случае запретить ему деятельность в Чехии;
+- Палата отклонила поправки, которые должны были повысить безопасность полученных данных и защитить владельцев криптоактивов.
+
+Чтобы закон начал действовать, нужны ещё Сенат и подпись президента, и мы не нашли подтверждения, что это уже произошло. К тому же сообщения расходятся в сроке первой отчётности (подробности ниже). Поэтому проверьте итоговый текст, когда он будет подписан.
+
+**ESMA и предупреждение клиентам.** **15 декабря** ESMA выпустила заявление для потребителей о рисках неавторизованных криптопровайдеров: проверьте точное юридическое лицо, которое оказывает вам услуги, в реестре ESMA. Мошенники, по тексту, особенно активны, когда клиент переводит активы или закрывает счёт. Мы пересказали это в статье [ESMA: проверьте криптопровайдера](https://cryptoczechia.com/ru/stati/esma-prizyv-proverit-kriptoprovajdera-mica-2026/).
+
+**Громкое дело.** 3 декабря федеральные прокуроры Нью-Йорка обнародовали обвинение против жителя Бронкса: по версии следствия, под видом службы поддержки Coinbase он и сообщники украли более **6 млн долларов** у более чем **50 клиентов**. Вина обвиняемого судом пока не установлена. К Чехии это относится так же, как к любой стране: схеме не нужен взлом биржи, хватает убедительного звонка. Мы описали, как это выглядит: [Фейковая поддержка криптобирж](https://cryptoczechia.com/ru/stati/feikovaya-podderzhka-kriptobirzhi-moshennichestvo-6-mln/).
+
+Теперь о том, чего многие ждут больше всего.
+
+## 👀 Сейчас станет интереснее: что в 2027 году касается лично вас
+
+Дальше будут даты. Мы собрали только те, у которых есть первоисточник, и отдельно отметили то, что ещё не утверждено. Ближайшая из них наступает уже через три недели, и о ней в декабре говорят меньше всего.
+
+## 🗓️ 2027 год: что меняется и когда
+
+### Около 8 января: стейблкоины без MiCA
+
+8 октября 2026 года ESMA опубликовала мнение о том, что поставщики криптоуслуг в ЕС должны прекратить любые услуги со стейблкоинами, не соответствующими MiCA. Надзорные органы должны потребовать убрать оставшиеся позиции «как можно скорее и не позднее, чем через три месяца после публикации». Три месяца от 8 октября это около **8 января 2027 года**. Допустимы только действия, необходимые для ликвидации, обмена, вывода, перевода или хранения этих активов, и только ограниченное время, под надзором.
+
+На практике это значит, что биржи в ЕС перестают предлагать несовместимые стейблкоины клиентам. USDC и EURC выпускает эмитент с европейской лицензией на электронные деньги, у других токенов, например USDT, такого статуса в ЕС нет. Если вы держите такие токены на бирже, лучше не ждать последнего дня. Разбор: [Стейблкоины после MiCA](https://cryptoczechia.com/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/) и [правила MiCA для EMT к 2027](https://cryptoczechia.com/ru/stati/pravila-mica-steyblkoiny-emt-chehiya-2027-usdc-eurc-usdt/).
+
+> **Ловушка №4: вывод в последний день.** Когда у всех сразу «последний срок», комиссии в сети растут, поддержка бирж отвечает медленно, а мошенники рассылают «срочные инструкции по переводу». Выводить нужно на **свой** кошелёк и по адресу, который вы проверили вручную: [3 проверки перед переводом](https://cryptoczechia.com/ru/stati/3-proverki-pered-perevodom-kriptovalyuty-podmena-adresa/).
+
+### Весна: налоговая декларация за 2026 год
+
+Декларацию за 2026 год подают в 2027-м. Сроки: **1 апреля 2027** на бумаге, **3 мая 2027** электронно (1 мая приходится на субботу, поэтому срок сдвигается на понедельник) и **1 июля 2027** через налогового консультанта. Налог платится в тот же день. Подробнее: [сроки декларации за 2026 год](https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-god-sroki/).
+
+Для тех, кто за год не превысил 100 000 крон выручки или продавал только то, что держал дольше трёх лет, ничего подавать по этим сделкам не нужно. Для остальных это главная дата года.
+
+### 30 апреля или конец июня: первый отчёт бирж налоговой
+
+Здесь надо быть аккуратными, потому что источники расходятся. Директива DAC8 требует, чтобы налоговые службы стран ЕС впервые обменялись данными до **30 сентября 2027 года**. До этого чешские провайдеры должны отчитаться перед Специализированным финансовым управлением за 2026 год. В проекте закона и в сообщениях Финансовой службы от декабря 2025 года фигурировало **30 апреля 2027 года**. Банковский портал banky.cz в октябре писал, что в самом тексте статьи срок до 30 апреля, а пояснительная записка считает с 30 июня. А ЧТК 18 декабря, в день голосования в Палате, пишет про срок «не позднее конца июня».
+
+Мы проверили исходный правительственный законопроект ([sněmovní tisk 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)): «Oznámení se podává do 30. dubna kalendářního roku následujícího po oznamovaném období». Значит, по законопроекту первый отчёт за 2026 год — до **30 апреля 2027 года**; «конец июня» есть в общей части пояснительной записки и в сообщении ЧТК о принятом законе. Текст, который Палата депутатов приняла 18 декабря 2026 года, мы не проверяли, поэтому срок уточните после подписи закона; впереди Сенат и подпись президента. Для вас, как для клиента, это не обязанность: DAC8 возлагает обязанности на провайдеров, а не на частных лиц. Но данные за **весь** 2026 год уже собираются, так что ваши выписки и ваша декларация должны совпадать.
+
+### Дальше: не 2027, а дальше
+
+- **ЧНБ и биткоин.** Общая оценка тестового портфеля ожидается примерно через два-три года после старта, то есть не раньше конца 2027 года. Решения о резервах это не меняет.
+- **Постквантовая гонка.** Публично подтверждённого квантового компьютера, способного подделать подписи биткоина или эфира, нет, но сроки обсуждения ускорились. Что известно: [Постквантовая гонка криптоиндустрии](https://cryptoczechia.com/ru/stati/postkvantovaya-gonka-kriptoindustrii-dekabr-2026/).
+- **Лицензирование.** ЧНБ рассматривает новые заявки и две заявки на выпуск EMT, так что цифра 11 может измениться. Следите за реестром, а не за пересказами.
+
+И если вы работаете или оформляете деньги в Чехии, с 1 января 2027 года меняются и обычные суммы: минимальная зарплата, медстраховка, паушальный налог. Сводка: [что меняется в Чехии с 1 января 2027](https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/).
+
+## 🏦 Банки и биржи: что менялось тихо
+
+Для большинства читателей год закончился не регуляторными новостями, а практическим вопросом: «Пропустит ли мой банк перевод с биржи?» По нашему разбору, после конца переходного периода банки стали в первую очередь смотреть на статус провайдера: есть ли у биржи лицензия CASP в реестре ЧНБ или ESMA. Чаще всего блокировки случались из-за P2P-платежей от незнакомых людей и несовпадения имени отправителя. Практический совет там один: выводить на счёт **на своё имя** и держать под рукой документы о происхождении средств. Мы собрали это в статье [Банки Чехии и криптовалюта в 2026 году](https://cryptoczechia.com/ru/stati/banki-chekhii-i-kriptovalyuta-2026-sepa-blokirovki-aml-mica/).
+
+С биржами тоже стало проще и строже одновременно. Проще, потому что провайдеров с паспортом ЕС много. Строже, потому что вы обязаны проверять **юридическое лицо**, а не бренд приложения: у бренда в телефоне оно может быть другим, и защита MiCA, как напоминает ЧНБ, не распространяется на другие компании той же группы или на компании вне ЕС. Сравнение площадок для Чехии: [биржи для пользователей в Чехии](https://cryptoczechia.com/ru/stati/sravnenie-kriptobirzh-dlya-chehii-2026/).
+
+## 🕵️ Мошенники: что менялось за год
+
+Схемы из 2026 года можно разложить на четыре группы, и ни одна не требует «взлома».
+
+| Схема | Как выглядит | Что делать |
+|---|---|---|
+| «Платформа с ИИ» | обещание высокой безрисковой прибыли, меняющиеся названия | искать компанию в реестрах ЧНБ и ESMA; ЧНБ предупредил об этом 12 марта 2026 |
+| Фейковая «поддержка» | звонок или SMS: «ваш аккаунт взломан, срочно переведите» | никогда не переводить крипту по просьбе «поддержки»; дело Coinbase от 3 декабря |
+| Подмена адреса и QR | похожий адрес в истории кошелька, QR «для возврата денег» | сверять адрес целиком; [схемы с QR и подменой адресов](https://cryptoczechia.com/ru/stati/moshennichestvo-qr-podmena-adresa-banki-chehiya-2026/) |
+| Нелицензированный «биржевой сервис» | работает после 1 июля без разрешения | проверить точное юридическое лицо; ESMA, 15 декабря |
+
+Если деньги уже ушли: сначала звоните в банк, затем в полицию по номеру **158**. ЧНБ никогда не звонит про «мошенничество с вашим счётом» и не просит переводить деньги: [предупреждения ЧНБ](https://cryptoczechia.com/ru/stati/preduprezhdeniya-cnb-proverit-licenziyu/).
+
+## ✅ Что сделать до 31 января 2027
+
+Это практический блок. Всё занимает от десяти минут до пары часов, и каждый пункт закрывает конкретный риск.
+
+1. **Выгрузите историю сделок за 2026 год** со всех бирж и кошельков (CSV и PDF) и сохраните копию вне биржи. Сроки владения и цены покупки нужны для налога и для любого вопроса банка.
+2. **Посчитайте выручку за 2026 год** по всем продажам. Если сумма ниже 100 000 крон, освобождённый доход в декларации не указывается. Если выше, сверьте, какие продажи подпадают под тест времени (больше трёх лет). Поможет [калькулятор налога на криптовалюту](https://cryptoczechia.com/ru/kalkulyator-naloga-na-kriptovalyutu/).
+3. **Отдельно найдите сделки со стейблкоинами.** USDC и EURC под освобождение по сумме не подпадают.
+4. **Проверьте, где лежат ваши стейблкоины.** Если там USDT или другой токен без MiCA-статуса, решите заранее, продавать ли его на бирже или выводить на свой кошелёк, пока не наступил «последний день».
+5. **Проверьте каждую биржу по юридическому лицу** в реестре ESMA или ЧНБ. Название приложения и название компании из договора могут отличаться. Инструкция: [как проверить лицензию](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/).
+6. **Подготовьте документы для банка**: договор с биржей, выписку о выводе, подтверждение, что счёт на бирже на ваше имя. Спокойнее, когда папка уже собрана.
+7. **Выпишите даты на 2027 год** в календарь: 8 января (стейблкоины), 1 апреля, 3 мая и 1 июля (декларация), 30 апреля (первый отчёт бирж по DAC8 за 2026 год, срок по § 15zg исходного законопроекта, по данным ЧТК может быть и конец июня; закон ещё должны рассмотреть Сенат и президент).
+8. **Проверьте безопасность**: двухфакторная защита не по SMS, seed-фраза записана и не лежит в фото в облаке, адреса для вывода занесены в белый список биржи. Если вы всё ещё не знаете, где хранить, [наш гид по кошелькам](https://cryptoczechia.com/ru/stati/bitkoin-koshelek/) поможет.
+9. **Запомните три фразы мошенников**: «срочно», «служба безопасности биржи», «безопасный кошелёк». Услышали любую из них, кладите трубку и звоните по номеру с официального сайта.
+10. **Если сомневаетесь, идите к налоговому консультанту** до весны, а не после подачи. Это дешевле, чем исправлять декларацию.
+
+## 🏠 Часть 2. Жильё: сколько стоит снять квартиру в Праге в конце 2026 и где дешевле на 30 %
+
+*Роман Белков, редактор рубрики «Жильё»*
+
+Воскресный вечер, Прага. Представим пару, Анну и Павла: они смотрят объявление: 55 метров, Прага 2, красивый дом, хороший ремонт. Хозяин просит 28 000 крон в месяц плюс залог. Павел говорит: «Ну, центр, понятно». Анна открывает ещё три вкладки и через десять минут находит почти такую же квартиру на Праге 4 за 24 000. А потом, из любопытства, смотрит городок в Среднечешском крае, 25 минут на электричке до центра: 18 000. Разница между первой и последней вкладкой за год набегает на 120 000 крон. Это больше, чем многие тратят на отпуск.
+
+Эта часть о том, откуда берутся такие разрывы, что показывают свежие цифры и как не переплатить. Мы выбрали аренду, потому что у неё есть то, чего нет у большинства жилищных тем: свежие и проверяемые данные. Deloitte Rent Index за третий квартал 2026 вышел 23 ноября, то есть меньше месяца назад.
+
+> **Главное:** по Deloitte Rent Index, средняя аренда в Праге в третьем квартале 2026 года составила **476 крон за м² в месяц**, на 3 % больше, чем во втором квартале (462). Подорожали все районы, за которыми следит индекс. Самое дешёвое из названных, Прага 4 (449), на 12 % дешевле Праги 2 (512). Панельный дом в Праге стоит 431 крона за м², новостройка от застройщика 511. А Среднечешский край с 330 кронами дешевле Праги примерно на 31 %.
+
+### Цифры третьего квартала 2026
+
+Deloitte собирает данные с реальных порталов недвижимости и считает среднюю запрашиваемую аренду за квадратный метр. Это важная оговорка: речь о ценах из объявлений, а не о подписанных договорах. Торг и скидки сюда не входят.
+
+| Где | Крон за м² в месяц | Изменение к Q2 2026 |
+|---|---|---|
+| Прага 2 | 512 | +6,2 % |
+| Прага 3 | 502 | +4,6 % |
+| Прага 1 | 500 | не указано |
+| Прага 8 | 488 | +4,9 % |
+| **Прага в среднем** | **476** | **+3,0 %** |
+| Прага 10 | 460 | +4,1 % |
+| Прага 4 | 449 | не указано |
+| Среднечешский край | 330 | +0,6 % |
+| Вся Чехия | 352 | +2,6 % |
+
+Deloitte называет не все районы: Праги 5, 6, 7 и 9 в сообщении нет, так что мы их не сравниваем. Во втором квартале картина была другой: тогда Прага подешевела на 0,9 % до 462 крон, а самой дорогой из названных была Прага 7 (493). За один квартал город перешёл от небольшого снижения к росту на три процента. Значит, лето было паузой, а не разворотом.
+
+### Где вы переплачиваете, а где нет
+
+Из таблицы видны три разрыва, и каждый можно превратить в деньги. Расчёты ниже наши, на примере квартиры 55 м², цифры округлены.
+
+| Выбор | Месяц | Разница со средним по Праге (26 180 крон) |
+|---|---|---|
+| Прага 2 | 28 160 крон | +1 980 крон |
+| Прага 4 | 24 695 крон | −1 485 крон |
+| Панельный дом в Праге (431 крона за м²) | 23 705 крон | −2 475 крон |
+| Новостройка от застройщика (511 за м²) | 28 105 крон | +1 925 крон |
+| Среднечешский край (330 за м²) | 18 150 крон | −8 030 крон |
+
+**Район.** Между Прагой 2 и Прагой 4 разрыв 63 кроны за м², или 12 %. На 55 метрах это около 3 500 крон в месяц и 42 000 в год.
+
+**Тип дома.** По Deloitte, панельная квартира в Праге стоит 431 крону за м², новостройка 511. Разница 16 %. Панельный дом не значит «плохо»: он просто даёт больше метров на ту же сумму. Кирпичные дома в среднем стоят 476.
+
+**Пригород.** Среднечешский край на 31 % дешевле Праги. Но честно сложите всё: проездной, время в дороге и то, что объявления в Среднечешском крае тоже растут (+0,6 %, то есть медленнее, чем в Праге).
+
+> **Ловушка:** сравнивать «цену за м²» из таблицы с конкретным объявлением нельзя без поправки на коммуналку и сервисные платежи. В Чехии в объявлении часто стоят две суммы: «nájem» и «poplatky» (услуги и энергия). Квартира за 22 000 + 5 000 услуг дороже квартиры за 25 000 с услугами в цене. Всегда складывайте обе суммы и просите прошлогодние счета за энергию.
+
+### Почему это важно именно сейчас
+
+Рост на 3 % за квартал и подорожание во всех районах индекса показывают, что рынок снова пошёл вверх. Прогноза на 2027 год у нас нет, и Deloitte его в этом сообщении не даёт. Практический вывод простой: если договор заканчивается весной, начинайте искать в январе-феврале, а не в апреле. И сравнивайте не центр с центром, а район с районом и тип дома с типом дома.
+
+Ещё одна оговорка. Индекс считается по объявлениям, а не по подписанным договорам, поэтому реальная цена после торга может быть ниже. Просить скидку или более гибкие условия нормально.
+
+### Как пользоваться этими цифрами за пять минут
+
+Возьмите площадь из объявления и умножьте на цифру для района из таблицы. Для 45 метров на Праге 3 получится 502 × 45 = 22 590 крон. Если хозяин просит заметно больше, спросите прямо, за что именно доплата: ремонт, мебель, техника, парковка, вид. Если внятного ответа нет, это ваш аргумент в разговоре. Если просит меньше среднего, проверьте, что входит в цену и нет ли отдельных платежей, о которых речь пойдёт ниже. Средняя цифра не говорит, что «правильно», но она показывает, где начинается вопрос.
+
+### Чек-лист: как снять квартиру и не переплатить
+
+1. **Определите бюджет в кронах за м²**, а не «до 25 000». С метражом сравнивать проще: 476 за м² в Праге в среднем, 449 на Праге 4, 431 в панельке.
+2. **Откройте минимум три района** с одинаковым временем до работы. Отметьте метро и трамвайные маршруты, а не только адрес.
+3. **Проверьте две суммы**: аренда и «poplatky». Просите расшифровку: вода, отопление, фонд ремонта, электричество.
+4. **Залог (kauce)**: по § 2254 Гражданского кодекса он не может превышать трёхкратную месячную аренду (без предоплат за услуги), и при окончании аренды его возвращают. Фиксируйте получение письменно.
+5. **Договор только письменный**, с актом передачи и фотографиями состояния квартиры и показаниями счётчиков в день въезда.
+6. **Проверьте собственника**: попросите выписку из кадастра (výpis z katastru nemovitostí) и сверьте имя с паспортом человека, который подписывает.
+7. **Не платите наперёд** ни за просмотр, ни за «бронь» на незнакомый счёт. Это распространённая схема мошенников.
+8. **Торгуйтесь по условиям**, а не только по цене: срок, индексация, право на домашнего питомца, включённые услуги.
+9. **Запишите дату окончания договора** и поставьте напоминание за 3 месяца: именно тогда стоит смотреть рынок снова.
+
+### Как это связано с первой частью
+
+Две темы кажутся далёкими, но связаны одним вопросом: куда уходят ваши деньги и что вы можете проверить сами. Налоговый отчёт по крипте и договор аренды одинаково требуют документов, дат и сверки с первоисточником. Если вы в январе собираете выписки с бирж, заодно соберите копии договора аренды и платежей: они пригодятся в банке при следующей заявке на кредит или ипотеку.
+
+*Это не инвестиционный и не юридический совет. Цифры Deloitte Rent Index отражают запрашиваемую аренду по объявлениям, а не заключённые сделки. Проверьте актуальные условия в конкретных объявлениях и в договоре.*
+
+## Частые вопросы
+
+### Облагается ли налогом крипта в Чехии в 2026 году?
+
+Налог платится, только если не выполнен ни один из двух тестов: доход от продаж за год превысил 100 000 крон, и при этом срок владения не больше трёх лет. Облагаемая прибыль идёт по ставке 15 % (23 % выше порога повышенной ставки). Освобождение по сумме не касается токенов электронных денег, таких как USDC и EURC.
+
+### Когда подавать декларацию за 2026 год?
+
+1 апреля 2027 на бумаге, 3 мая 2027 электронно и 1 июля 2027 через налогового консультанта. Налог нужно заплатить в тот же день.
+
+### Что такое DAC8 и касается ли он меня?
+
+DAC8 это директива ЕС об автоматическом обмене данными о криптосделках между налоговыми органами. Обязанности у провайдеров, а не у частных лиц. Данные собираются с 1 января 2026 года, и налоговые правила для частных инвесторов он не меняет.
+
+### Сколько лицензий MiCA выдал ЧНБ?
+
+К 1 июля 2026 года одиннадцать. ЧНБ рассмотрел 251 заявку и уведомление, больше, чем любой другой орган ЕС. В октябре банк сообщил о пяти новых заявках после окончания переходного периода.
+
+### Что делать, если моя биржа не получила лицензию?
+
+Компания без разрешения обязана прекратить деятельность в Чехии и перевести активы клиентов к лицензированному провайдеру или в кошельки клиента. Сами проверьте её в реестре, заранее выведите активы на свой кошелёк и следите за письмами компании.
+
+### Покупает ли ЧНБ биткоин для резервов?
+
+Нет. ЧНБ создал тестовый портфель на 1 млн долларов вне валютных резервов и заявил, что не планирует добавлять биткоин в резервы в обозримом будущем.
+
+Ежедневные разборы для Чехии: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Источники
+
+- [ЧНБ: MiCA, три месяца после конца переходного периода для CASP (19.10.2026, на чешском)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
+- [ЧНБ: MiCA, ЧНБ выдал криптолицензии 11 субъектам (1.7.2026, на чешском)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ЧНБ: Конец переходного периода MiCA 1.7.2026 (на чешском)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [ЧНБ: тестовый портфель цифровых активов (13.11.2025, на чешском)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vytvorila-testovaci-portfolio-digitalnich-aktiv/)
+- [ЧНБ: предупреждение о платформах с «ИИ-торговлей» (12.3.2026, на чешском)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [ESMA: ожидания надзора по стейблкоинам без авторизации (8.10.2026)](https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-supervisory-expectations-services-related-unauthorised)
+- [České noviny: Sněmovna schválila novou povinnost poskytovatelů služeb spojených s kryptoaktivy (18.12.2026)](https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-novou-povinnost-poskytovatelu-sluzeb-spojenych-s-kryptoaktivy/2917424)
+- [banky.cz: Hlášení krypto obchodů finanční správě za rok 2026 (5.10.2026)](https://www.banky.cz/clanky/krypto-obchody-za-rok-2026-maji-burzy-hlasit-financnimu-uradu/)
+- [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence (28.10.2026)](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
+- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (5.12.2026)](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
+- [CoinGecko: цена биткоина в CZK за 365 дней (получено 19.12.2026)](https://www.coingecko.com/en/coins/bitcoin)
+- [CASP Tracker, на основе реестра ESMA (данные на 10.12.2026, CC BY 4.0)](https://casptracker.eu)
+- [Deloitte Rent Index Q3 2026: Nájmy opět zdražují (23.11.2026, на чешском)](https://www.deloitte.com/cz-sk/cs/about/press-room/najmy-opet-zdrazuji-nejvice-v-usti-nad-labem-a-brne.html)
+- [Deloitte Rent Index Q2 2026 (17.8.2026, на чешском)](https://www.deloitte.com/cz-sk/cs/about/press-room/najemne-v-praze-i-vetsine-krajskych-mest-mirne-zlevnilo.html)
+- [finance.cz: залог (jistota) по § 2254 Гражданского кодекса (на чешском)](https://www.finance.cz/528662-vratna-jistota-najem/)
 
 ---
 
