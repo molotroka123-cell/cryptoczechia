@@ -257,11 +257,11 @@ URL: https://cryptoczechia.com/articles/issue-5-fuel-caps-end-czech-permit-trap-
 
 Two things end in Czechia on 31 December: the price cap on fuel and the lower tax on diesel. For diesel that means 2.35 CZK more per litre if filling stations pass on the whole tax. The tax on petrol does not change.
 
-The second story matters more than the price at the pump. Interior Ministry offices are only partly working after the cyberattack, and many people have concluded that every deadline is on hold. It is not. If your application can go by post, the clock keeps running, and you can miss it right in the middle of the holidays.
+The second story matters more than the price at the pump. Interior Ministry offices are only partly working after the cyberattack, and many people have concluded that every deadline is on hold. It is not. If your application can go by post, the clock keeps running, and you can miss it right in the middle of the holidays. If your card ends by 3 January, go straight to story 2.
 
 The third one is short. Plenty of people will find a new phone under the tree. Can the old one become a crypto wallet?
 
-> **Key takeaway:** from 1 January 2027 there is no fuel price cap, diesel tax is 2.35 CZK a litre higher including VAT, and petrol tax stays the same. Extensions of long-term residence and employee cards are accepted by post, and the deadline does not stop. If your permit ends between 24 and 28 December, post the letter on 23 December.
+> **Key takeaway:** from 1 January 2027 there is no fuel price cap, diesel tax is 2.35 CZK a litre higher including VAT, and petrol tax stays the same. Extensions of long-term residence and employee cards are accepted by post, and the deadline does not stop. If your permit ends between 24 and 28 December, send a registered letter to your local ministry office on 23 December. It costs 131 CZK.
 
 Key facts: 2.35 CZK - extra tax per litre of diesel including VAT from 1 January; 2.8% - average rise in the regulated part of the electricity price; 17 - ministry offices for foreigners open on the 22 December list; 131 CZK - registered A4 letter up to 500 g with a delivery receipt
 
@@ -284,7 +284,7 @@ The tax part does not touch petrol. Its excise duty was never cut, so there is n
 | Tax from 1 January | no change | 2.35 CZK a litre more, with VAT |
 | Cap from 1 January | none | none |
 
-The average station already sells below the cap, so ending it does not have to push the average up. But the upper limit is gone, and an expensive motorway station can become more expensive still.
+The average station already sells below the cap, so ending it does not have to push the average up. If the whole tax reaches the pump, though, today's 39.21 CZK for diesel becomes about 41.56 CZK. But the upper limit is gone, and an expensive motorway station can become more expensive still.
 
 ### Why January may surprise you
 
@@ -313,18 +313,14 @@ Our calculation from the regulator's tariffs, including VAT:
 | The same flat, ČEZ network | 249 to 322 CZK |
 | House heated with gas, 20 MWh | 186 to 648 CZK |
 
-The spread depends on your main breaker and your network. It hurts far more when the supplier itself raises prices. Czech media report that ČEZ customers without a fixed price will see electricity for an ordinary flat go from 3,860 to 4,190 CZK per MWh. E.ON speaks of about 1,800 CZK a year at 2.2 MWh.
+The spread depends on your main breaker and your network. It hurts far more when the supplier itself raises prices. Czech media report that ČEZ customers without a fixed price will see electricity for an ordinary flat go from 3,860 to 4,190 CZK per MWh including VAT. E.ON speaks of about 1,800 CZK a year at 2.2 MWh.
 
 ### Your supplier raised the price: when you can leave
 
-- **Until the end of 22 December.** If a supplier raises its own price from 1 January, you can end the contract without a penalty up to the tenth day before the rise. Here that is 22 December, and it is enough to send the notice that day ([section 11a of the Energy Act](https://www.zakonyprolidi.cz/cs/2000-458)).
+- **Until the end of 22 December.** If a supplier raises its own price from 1 January, you can end the contract without a penalty up to the tenth day before the rise. Here that is 22 December, and it is enough to send the notice that day ([section 11a of the Energy Act](https://www.zakonyprolidi.cz/cs/2000-458)). Choose a new supplier first, so you are not left without a contract.
 - **After 22 December.** An open-ended contract can be ended in the usual way, with three months' notice counted from the first day of the next month. If your notice is delivered by 31 December, the contract ends on 31 March 2027.
 - **You were not properly told?** Object in writing. A rise that was not announced by the rules does not apply once you object, and the old price stays.
 - **Only the regulated part went up?** That is no reason to leave without a penalty, because it is the same with every supplier.
-
-One more step takes a minute: photograph your meters on 31 December. You can report the reading (electricity within 30 days, gas within 14), and your use before New Year is then billed at the old price instead of being estimated from an average profile. Our [guide to utility bills](https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/) explains the yearly settlement, and [what changes on 1 January](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/) covers the rest.
-
-## Story 2. Law: the permit trap, or the deadline nobody stopped
 
 Full article: https://cryptoczechia.com/articles/issue-5-fuel-caps-end-czech-permit-trap-2026/
 
@@ -344,7 +340,7 @@ Sources:
 - [bitcoin.org, securing your wallet](https://bitcoin.org/en/secure-your-wallet)
 - [18 December](https://www.facebook.com/oampMV.IPC)
 - [110 branches in the whole country](https://www.ceskaposta.cz/-/oteviraci-doba-post-o-vanocnich-svatcich-silvestru-a-novem-roce-2026_2027)
-- [in the settings](https://support.google.com/android/answer/7680439?hl=en)
+- [post of 19 December](https://www.facebook.com/oampMV.IPC/posts/pfbid026dfYNdFpDHCvtmc3dN971V4N8Cfen1o77CQp84fScKjQ3qKLdfDLPHvDtEACcSHUl)
 
 ---
 
