@@ -266,3 +266,7 @@ html.is-read .ways, html.no-gl .ways { display: none; }
 /* a phone on its side: the three ways stand in a column at the right edge, away from the faces */
 @media (max-height: 520px) and (orientation: landscape) { .ways { left: auto; right: calc(var(--pad) + env(safe-area-inset-right, 0px)); top: 50%; bottom: auto; transform: translateY(-50%); flex-direction: column; align-items: flex-end; gap: 0; padding: 0; } }
 .beat.snap { transition: none !important; }
+/* acceptance 23.12.2026: the three topic links took the taps meant for the fuel button although nobody saw them */
+html.has-gl:not(.at-top) .ways:not(:focus-within) a { pointer-events: none; }
+/* a lost boot.js: the text is there at once, no loader above it */
+html:not(.boot-on):not([data-ready]) .boot { animation-delay: 2.6s; }
