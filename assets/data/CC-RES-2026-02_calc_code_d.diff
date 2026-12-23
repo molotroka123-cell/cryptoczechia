@@ -1,0 +1,16 @@
+--- a/CC-RES-2026-02_calc.py
++++ b/CC-RES-2026-02_calc.py
+@@ -93,7 +93,12 @@
+         "advice": "providing advice", "portfolio": "portfolio management", "transfer": "transfer services"}
+ def serv(s):
+     s = re.sub(r"\s+", " ", str(s).lower().replace("crypto assets", "crypto-assets"))
+-    return {k: (v in s) for k, v in SERV.items()}
++    flags = {k: (v in s) for k, v in SERV.items()}
++    # MiCA Art. 3(1)(16)(d). Some entries truncate or vary the description.
++    # Preserve the text fallback for records without a letter.
++    if re.search(r"(?:^|[|])\s*d[.]\s*exchange\b", s):
++        flags["exch_crypto"] = True
++    return flags
+ for k in SERV: reg["s_" + k] = reg.ac_serviceCode.apply(lambda s, k=k: serv(s)[k])
+ reg["s_any_exchange"] = reg.s_exch_funds | reg.s_exch_crypto
+ 

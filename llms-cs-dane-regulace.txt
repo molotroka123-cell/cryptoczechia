@@ -93,6 +93,8 @@ Jak citovat: Belkov, R., & Bunkovskyi, K. (2026). Krypto v pěti zemích středn
 > 5. **Znovu ověřeno 22. prosince a beze změny:** počet objektů bitcoinomatů v OpenStreetMap (76 pro Česko, 95 pro Slovensko, 166 pro Polsko, 60 pro Rumunsko a 22 pro Bulharsko); popisky grafů Chainalysis a grafu ECB SPACE (znovu přečtené z publikovaných obrázků; údaje o 13 procentech jsou jen v obrázku grafu, nikoli v textu stránky ECB); stav všech párů PLN, RON a CZK na Binance; daňové parametry a poplatky v zákonech. Dvě zdrojové stránky, sazebník slovenské daňové správy a oznámení KNF, nebyly 22. prosince dostupné, proto byly čteny z kopie z 21. prosince.
 > 6. **Chybné kritické hodnoty v dřívější pracovní tabulce.** V pracovní tabulce, kterou jsme před touto verzí používali, byly chybně uvedeny kritické hodnoty pořadového testu pro pět pozorování. Správně: oboustranný přesný test dosahuje p = 0,083 při pořadové korelaci 0,9 a p = 0,017 teprve při korelaci 1,0. Testy v oddíle 5.4 používají správné hodnoty.
 >
+> 7. **Tabulka struktury služeb vynechala jeden kód služby (doplněno 23. prosince 2026).** Skript čte každou službu z textu pole registru `ac_serviceCode`. V 18 řádcích (v obou souborech) záznam začíná písmenným kódem d (směna kryptoaktiv za jiná kryptoaktiva), ale popis je zkrácený nebo jinak formulovaný, a textové pravidlo ho proto minulo. Započtení kódu mění jen sloupce k této službě a průměrný počet služeb: u zahraničních poskytovatelů uvádějících Česko 103 ze 194 řádků (53,1 %) podle textu a 113 ze 194 (58,2 %) s kódem; průměr 4,06 a 4,11 (soubor z 22. prosince). Opravená tabulka je samostatný soubor `A_services_mix_by_code.csv`, tabulka v ZIP zůstává tak, jak byla zveřejněna. Na ní nezávisí žádný počet licencí ani subjektů ani daňový údaj a text studie tato procenta neuvádí.
+>
 > Vše ostatní z verze 1.0 je převzato beze změny, kromě počtů hostitelských záznamů v oddílech 2 a 4 a doplnění v oddílech 1 a 8. Oddíly 5 až 8 verze 1.0 jsou nyní oddíly 6 až 9 a oddíl 5 je nový. Klíčová zjištění 2 a 9 až 11, pravidla počítání v oddílu 8 a v dodatku a odkazy R29 až R32 jsou nové nebo přepsané. Název a adresa stránky se nemění.
 
 Full article: https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/
@@ -1426,7 +1428,7 @@ Osvobození mají dvě hlavní cesty (podrobnosti v průvodci [daně z kryptomě
 
 ## 💼 OSVČ (§ 7 ZDP) a past limitu 50 000 Kč u paušální daně
 
-Pokud OSVČ přijímá kryptoměny jako úhradu za fakturované zboží či služby nebo obchoduje soustavně jako podnikatel, jde o příjem podle **§ 7 ZDP** oceňovaný kurzem ČNB ke dni přijetí platby. Kryptoaktiva, která jsou nebo byla součástí **obchodního majetku**, jsou **vyloučena** z limitu 100 000 Kč i tříletého testu. Toto omezení trvá ještě **3 roky po skončení podnikání** dle § 7.
+Pokud OSVČ přijímá kryptoměny jako úhradu za fakturované zboží či služby nebo obchoduje soustavně jako podnikatel, jde o příjem podle **§ 7 ZDP**. Hodnota transakce musí být vyjádřena v Kč v okamžiku jejího provedení. Protože ČNB kurz bitcoinu nevyhlašuje, uvádí [GFŘ na straně 13](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf#page=13) přepočet přes třetí měnu: kurz 1 bitcoinu konkrétní burzy, nejčastěji v USD, se následně převede na Kč. Kryptoaktiva, která jsou nebo byla součástí **obchodního majetku**, jsou **vyloučena** z limitu 100 000 Kč i tříletého testu. Toto omezení trvá ještě **3 roky po skončení podnikání** dle § 7.
 
 Řada živnostníků využívá **paušální daň** (§ 2a a § 7a ZDP, limit obratu 2 mil. Kč/rok):
 - **Měsíční zálohy 2026:** I. pásmo **9 162 Kč**, II. pásmo **16 745 Kč**, III. pásmo **27 139 Kč**.
@@ -1464,15 +1466,12 @@ Další úpravy platné od nového roku shrnuje přehled [změny od 1. ledna 202
 
 ## Zdroje
 
-- e-Sbírka: Zákon č. 586/1992 Sb., o daních z příjmů (§ 2a, § 4(1)(zj)–(zk), § 4(3), § 7, § 7a, § 10, § 16, § 21): https://www.e-sbirka.cz/sb/1992/586
-- Zákon č. 563/1991 Sb., o účetnictví, vyhláška č. 500/2002 Sb. a sdělení MF ČR k účtování digitálních měn
-- Zákon č. 235/2004 Sb., o DPH (§ 51, § 54) a rozsudek SDEU C-264/14 (*Hedqvist*)
-- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 2a, § 4, § 7a (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
-- [ČSSZ: OSVČ v paušálním režimu (výše paušálních záloh 2026)](https://www.cssz.gov.cz/osvc-v-pausalnim-rezimu)
+Full article: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-osvc-sro-cesko-2026-2027-ucetnictvi/
 
 Sources:
 - [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 2a, § 4, § 7a (znění od 01...](https://www.zakonyprolidi.cz/cs/1992-586)
 - [ČSSZ: OSVČ v paušálním režimu (výše paušálních záloh 2026)](https://www.cssz.gov.cz/osvc-v-pausalnim-rezimu)
+- [GFŘ na straně 13](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf#page=13)
 
 ---
 
