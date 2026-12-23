@@ -2,12 +2,12 @@
    Owner rules: no arrows, no middle dots, no capital labels above headings, no square chips, no stock sliders,
    no cream backgrounds, no cards. Text lives straight on the picture, lifted by a soft local darkening. */
 /* owner 22.12.2026: the interface face looked weak; poster type like the CRYPTO creative (Sofia Sans Extra Condensed, OFL), text in the site's Onest */
-@font-face { font-family: "Plakat"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(fonts/plakat-cyrillic.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-@font-face { font-family: "Plakat"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(fonts/plakat-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: "Plakat"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(fonts/plakat-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: "Onest"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(fonts/onest-cyrillic.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-@font-face { font-family: "Onest"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(fonts/onest-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: "Onest"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(fonts/onest-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Plakat"; font-style: normal; font-weight: 900; font-display: swap; src: url(fonts/plakat-black-cyrillic.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Plakat"; font-style: normal; font-weight: 900; font-display: swap; src: url(fonts/plakat-black-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Plakat"; font-style: normal; font-weight: 900; font-display: swap; src: url(fonts/plakat-black-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 500 800; font-display: swap; src: url(fonts/onest-text-cyrillic.woff2) format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 500 800; font-display: swap; src: url(fonts/onest-text-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Onest"; font-style: normal; font-weight: 500 800; font-display: swap; src: url(fonts/onest-text-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Inter Tight"; font-style: normal; font-weight: 100 900; font-display: swap;
   src: url(fonts/inter-tight-normal-cyrillic.woff2) format("woff2");
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
@@ -146,13 +146,13 @@ button.act:focus-visible { outline-offset: 7px; border-radius: 999px; }
 html[data-ready] .boot { opacity: 0; visibility: hidden; }
 
 /* ---- reading fallback: the same story as a calm page (no WebGL, no JavaScript, reduced motion) ---- */
-.read { display: none; }
+.read { display: block; }
 html.is-read .read, html.no-gl .read { display: block; }
 html.is-read #story, html.no-gl #story, html.is-read .prog, html.no-gl .prog, html.is-read .boot, html.no-gl .boot { display: none; }
 html.is-read .close, html.no-gl .close { position: absolute; }
 .read { max-width: 44rem; margin: 0 auto; padding: calc(64px + var(--sat)) var(--pad) calc(64px + var(--sab)); }
 .read header { margin: 0 0 6vh; }
-.read header h1 { margin: 0 0 .4em; font-size: clamp(2.2rem, 9vw, 3.6rem); font-weight: 800; letter-spacing: -.045em; line-height: .96; text-wrap: balance; }
+.read header h2 { margin: 0 0 .4em; font-size: clamp(2.2rem, 9vw, 3.6rem); font-weight: 800; letter-spacing: -.045em; line-height: .96; text-wrap: balance; }
 .read header p { margin: 0; font-size: 1.1875rem; line-height: 1.35; color: var(--ink-2); max-width: 30ch; }
 .read figure { margin: 0 calc(-1 * var(--pad)) 7vh; }
 .read figure img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #0b0b10; }
@@ -225,10 +225,16 @@ html.has-gl { touch-action: manipulation; -webkit-user-select: none; user-select
 
 /* Codex audit 22.12.2026 */
 /* the text is there until the film runs, so a lost script never leaves an endless spinner; the first picture is the cover itself */
-.read { display: block; } html.boot-on .read { display: none; } html.is-read .read, html.no-gl .read { display: block; }
-.boot { background: #07070a url(iss5-cover-tall.webp) center / cover no-repeat; } .boot i { background: rgba(0, 0, 0, .35); }
-@media (min-aspect-ratio: 4/5) { .boot { background-image: url(iss5-cover-full.webp); background-position: 50% 0; } }
-html:not(.boot-on) .boot { animation: bootGone .4s 9s forwards; } @keyframes bootGone { to { opacity: 0; visibility: hidden; } }
+/* slow network: the reading text stays out of the way (no layout, so no fonts and no pictures fetched for it) and shows itself when the script has not started after 7 s;
+   a failed or blocked script, no script, a lost graphics context all end in the text */
+.read { max-height: 0; overflow: hidden; visibility: hidden; content-visibility: hidden; padding-block: 0; }
+html.is-read .read, html.no-gl .read, html:not(.boot-on) .read.now { max-height: none; overflow: visible; visibility: visible; content-visibility: visible; padding-block: calc(64px + var(--sat)) calc(64px + var(--sab)); }
+html:not(.boot-on) .read { animation: readIn .01s 7s forwards; }
+@keyframes readIn { from { max-height: 0; overflow: hidden; visibility: hidden; content-visibility: hidden; padding-block: 0; } to { max-height: none; overflow: visible; visibility: visible; content-visibility: visible; padding-block: 64px; } }
+@media (scripting: none) { .read { max-height: none; overflow: visible; visibility: visible; content-visibility: visible; padding-block: 64px; } }
+.boot { background: #07070a url(iss5-boot-tall.webp) center / cover no-repeat; } .boot i { background: rgba(0, 0, 0, .35); }
+@media (min-aspect-ratio: 4/5) { .boot { background-image: url(iss5-boot-full.webp); background-position: 50% 0; } }
+html:not(.boot-on) .boot { animation: bootGone .4s 7s forwards; } @keyframes bootGone { to { opacity: 0; visibility: hidden; } }
 /* the way to the text from the first moment */
 .totext { position: fixed; z-index: 30; left: calc(var(--pad) + env(safe-area-inset-left, 0px)); top: calc(env(safe-area-inset-top, 0px) + 14px); min-height: 40px; display: inline-flex; align-items: center; font: 600 1rem/1 "Onest", system-ui, sans-serif; color: #fff; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .28em; text-shadow: 0 1px 10px rgba(0, 0, 0, .8); transition: opacity .3s, visibility 0s; }
 html.is-away .totext, html.is-read .totext { opacity: 0; visibility: hidden; transition: opacity .3s, visibility 0s .3s; }
@@ -236,3 +242,27 @@ html.is-away .totext, html.is-read .totext { opacity: 0; visibility: hidden; tra
 @media (min-width: 600px) and (max-width: 899px) { html .beat h1, html .beat h2, html .at-cover h1 { font-size: 5rem; } html .beat h2.sm { font-size: 3.8rem; } .beat { max-width: 34rem; } }
 @media (max-width: 899px) { .beat::before { background: radial-gradient(closest-side, rgba(3, 3, 8, .88) 0%, rgba(3, 3, 8, .74) 55%, rgba(3, 3, 8, 0) 100%); } .beat.at-cover::before { background: radial-gradient(closest-side, rgba(3, 3, 6, .5) 0%, rgba(3, 3, 6, .34) 50%, rgba(3, 3, 6, 0) 100%); } }
 @media (min-width: 900px) { .beat::before { background: radial-gradient(closest-side, rgba(3, 3, 8, .74) 0%, rgba(3, 3, 8, .56) 52%, rgba(3, 3, 8, 0) 100%); } }
+
+/* ENGINE 23.12.2026: slow-network start, quiet ways to the topics, no reload on turning the phone */
+/* the loading screen is the cover with the first words on it: it stands before any script has run; the engine's own first beat replaces it without a flash */
+.boot { z-index: 15; }
+.boot .beat { transition: none; }
+html[data-ready] .boot .beat { opacity: 0; visibility: hidden; }
+html.no-tr .beat { transition: none !important; }
+.boot i { position: absolute; left: 50%; bottom: calc(26px + env(safe-area-inset-bottom, 0px)); margin-left: -19px; }
+/* three quiet ways to the topics: plain words at the foot of the first screen, no boxes. Always reachable by keyboard: out of sight they still take focus and then show themselves */
+.ways { position: fixed; z-index: 22; left: 0; right: 0; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); display: flex; justify-content: center; flex-wrap: wrap; gap: 0 clamp(14px, 5.5vw, 34px); padding: 0 var(--pad); pointer-events: none; opacity: 0; visibility: hidden; transition: opacity .5s var(--ease), visibility 0s linear .5s; }
+html.has-gl .ways { visibility: visible; }
+html.has-gl.at-top .ways, .ways:focus-within { opacity: 1; transition-delay: 0s; }
+html:not(.has-gl) .ways { display: none; }
+.ways a { pointer-events: auto; min-height: 44px; display: inline-flex; align-items: center; font: 600 clamp(1rem, 4.4vw, 1.1875rem)/1 "Onest", system-ui, sans-serif; letter-spacing: -.01em; color: #fff; text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 calc(50% + .72em) / 100% 1.5px no-repeat; text-shadow: 0 1px 12px rgba(0, 0, 0, .9), 0 0 3px rgba(0, 0, 0, .7); touch-action: manipulation; }
+.ways a[aria-current] { background-image: linear-gradient(var(--accent), var(--accent)); background-size: 100% 2.5px; }
+@media (hover: hover) { .ways a:hover { background-size: 100% 2.5px; } }
+.ways a:focus-visible { outline-offset: 2px; border-radius: 3px; }
+html.is-read .ways, html.no-gl .ways { display: none; }
+/* small phones (320x568): the first words end above the eyes of the two men, in Russian and Czech */
+@media (max-height: 620px) and (max-aspect-ratio: 4/5) { .at-cover { top: calc(var(--sat) + 8svh); } .at-cover h1 { font-size: 14.6vw; margin-bottom: .16em; } .at-cover p { font-size: 4.1vw; line-height: 1.22; max-width: 24ch; } }
+/* a phone on its side: the three ways stand in a column at the right edge, away from the faces */
+@media (max-height: 520px) and (orientation: landscape) { .ways { left: auto; right: calc(var(--pad) + env(safe-area-inset-right, 0px)); top: 50%; bottom: auto; transform: translateY(-50%); flex-direction: column; align-items: flex-end; gap: 0; padding: 0; } }
+.beat.snap { transition: none !important; }

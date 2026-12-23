@@ -5209,7 +5209,7 @@ Ano. Od 30. prosince 2025 smějí služby s kryptoaktivy na Slovensku poskytovat
 
 ### Kdy skončilo přechodné období MiCA na Slovensku?
 
-30. prosince 2025. Slovensko zkrátilo nejdelší možnou lhůtu podle MiCA na 12 měsíců; v celé EU skončila 1. července 2026.
+Skončilo 30. prosince 2025. Slovensko zkrátilo nejdelší možnou lhůtu podle MiCA na 12 měsíců; v celé EU skončila 1. července 2026.
 
 ### Kterým zákonem Slovensko provádí MiCA?
 
@@ -8718,7 +8718,7 @@ Digitální koruna z toho neplyne. Bankovní rada podle ČNB dosud **nepřijala 
 
 ### Ministerstvo spravedlnosti: dar za miliardu
 
-7. března 2025 přišlo na peněženku ministerstva spravedlnosti v několika transakcích 468 BTC. Podle notářského zápisu, který popsal Deník N, byla v původní peněžence dárce 1 561,56 bitcoinu a státu připadlo třicet procent. Dárcem byl Tomáš Jiřikovský, odsouzený v roce 2017 za zpronevěru, obchod s drogami a nedovolené ozbrojování. Ministerstvo pak uspořádalo 78 elektronických aukcí na portálu nabidkamajetku.gov.cz a vybralo **956,8 milionu korun**. Úřad pro zastupování státu (ÚZSVM) s prodejem nemá nic společného: ministerstvu jen půjčil hardwarovou peněženku.
+Dne 7. března 2025 přišlo na peněženku ministerstva spravedlnosti v několika transakcích 468 BTC. Podle notářského zápisu, který popsal Deník N, byla v původní peněžence dárce 1 561,56 bitcoinu a státu připadlo třicet procent. Dárcem byl Tomáš Jiřikovský, odsouzený v roce 2017 za zpronevěru, obchod s drogami a nedovolené ozbrojování. Ministerstvo pak uspořádalo 78 elektronických aukcí na portálu nabidkamajetku.gov.cz a vybralo **956,8 milionu korun**. Úřad pro zastupování státu (ÚZSVM) s prodejem nemá nic společného: ministerstvu jen půjčil hardwarovou peněženku.
 
 Policie podle záznamu, který viděl Deník N, spojovala převod s peněženkou darknetového tržiště Nucleus Market. Ministr Pavel Blažek obhajoval dar slovy „někdo vám nabízí bitcoiny, tak si je vezmete“ a koncem května 2025 rezignoval.
 
