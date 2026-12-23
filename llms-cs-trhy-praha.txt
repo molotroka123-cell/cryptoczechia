@@ -2242,7 +2242,7 @@ Sources:
 ## Jak zdarma ověřit majitele bytu v katastru nemovitostí (ČÚZK) za 2 minuty, než pošlete kauci
 URL: https://cryptoczechia.com/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/ | Category: praha | Updated: 2026-12-07
 
-**V Česku si může kdokoli zdarma, online a bez registrace ověřit, komu skutečně patří konkrétní byt nebo dům.** Stačí k tomu oficiální portál Českého úřadu zeměměřického a katastrálního (**nahlizenidokn.cuzk.cz**). Dvouminutová kontrola před zaplacením kauce spolehlivě odhalí falešné „majitele v zahraničí“ i neoprávněný podnájem.
+**V Česku si může kdokoli zdarma, online a bez registrace ověřit, komu skutečně patří konkrétní byt nebo dům.** Stačí k tomu oficiální portál Českého úřadu zeměměřického a katastrálního (**nahlizenidokn.cuzk.cz**). Dvouminutová kontrola před zaplacením kauce ukáže, zda se jméno údajného majitele shoduje se zápisem v katastru. Totožnost člověka na prohlídce ani to, zda je podnájem povolený, tím ale neověříte.
 
 ## 🔍 Jak ověřit majitele bytu v katastru nemovitostí zdarma?
 
@@ -2250,7 +2250,7 @@ Otevřete veřejný portál [Nahlížení do katastru nemovitostí (ČÚZK)](htt
 
 ## Na co si dát v katastru pozor před podpisem nájemní smlouvy?
 
-- **Shoda jména na smlouvě:** jméno pronajímatele na smlouvě (a na jeho občanském průkazu či pasu) musí odpovídat vlastníkovi v katastru. Pokud byt pronajímá jiná osoba, požadujte úředně ověřenou plnou moc nebo písemný souhlas vlastníka s podnájmem.
+- **Shoda jména na smlouvě:** jméno pronajímatele na smlouvě (a na jeho občanském průkazu či pasu) musí odpovídat vlastníkovi v katastru. Pokud byt pronajímá jiná osoba, požadujte úředně ověřenou plnou moc nebo písemný souhlas vlastníka s podnájmem. Souhlas zpravidla není potřeba, když nájemce v bytě sám trvale bydlí a podnajímá jen jeho část (§ 2274 občanského zákoníku).
 - **Družstevní byt:** pokud je v katastru jako vlastník uvedeno bytové družstvo, jde o podnájem družstevního bytu. V takovém případě vyžadujte písemný souhlas družstva.
 - **Omezení vlastnického práva (plomba / exekuce):** všimněte si sekce *Omezení vlastnického práva*. Aktivní exekuce nebo dražba bytu znamená riziko pro stabilitu vašeho nájmu.
 

@@ -1899,7 +1899,7 @@ Sources:
 ## How to check a landlord and apartment ownership for free in the Czech Land Registry (ČÚZK) in 2 minutes
 URL: https://cryptoczechia.com/articles/how-to-check-landlord-czech-land-registry-cuzk-free/ | Category: praha | Updated: 2026-12-07
 
-**In the Czech Republic, anyone can check online, for free and without registration, who legally owns a specific apartment or building.** The official Czech Land Registry portal (**nahlizenidokn.cuzk.cz**) takes two minutes to use and immediately exposes fake "overseas landlords" and unauthorised subleases before you send a single crown.
+**In the Czech Republic, anyone can check online, for free and without registration, who legally owns a specific apartment or building.** The official Czech Land Registry portal (**nahlizenidokn.cuzk.cz**) takes two minutes to use and shows who is recorded as the owner before you send a single crown. It does not verify the identity of the person you are dealing with, and it cannot tell you whether a sublease is allowed.
 
 ## 🔍 How do I check apartment ownership in the Czech Land Registry for free?
 
@@ -1907,7 +1907,7 @@ Go to the official [ČÚZK Land Registry Lookup (nahlizenidokn.cuzk.cz)](https:/
 
 ## What red flags should you check before paying a deposit?
 
-- **Name match:** the landlord's name on the lease (and on their photo ID) must match the owner listed in ČÚZK. If someone else is signing, ask for a notarised power of attorney or written consent from the owner for subletting.
+- **Name match:** the landlord's name on the lease (and on their photo ID) must match the owner listed in ČÚZK. If someone else is signing, ask for a notarised power of attorney or written consent from the owner for subletting. Consent is usually not needed when the tenant lives in the flat permanently and sublets only a part of it (Section 2274 of the Civil Code).
 - **Cooperative flat (*družstevní byt*):** if the listed owner is a housing cooperative (*bytové družstvo*), ask for the cooperative's written approval of the sublease.
 - **Restrictions (*Omezení vlastnického práva*):** check for active enforcement proceedings (*exekuce*) or foreclosure notices, which can put your tenancy at risk.
 

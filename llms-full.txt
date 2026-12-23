@@ -3716,97 +3716,87 @@ No. Authorisation concerns the provider, not the price of the coin. The ČNB rep
 ### A Škoda robot moves 900 kg per shift. What is left for the people on the line
 URL: https://cryptoczechia.com/articles/skoda-robot-900-kg-per-shift-what-is-left-for-people/ | Published: 2026-12-23 | Updated: 2026-12-23
 
-Robots get applause in a boxing ring. At the Škoda plant in Vrchlabí, at the foot of the Giant Mountains, in 2021 one robot had a far duller job: it put blanks on a conveyor and took finished parts off it. It did that shift after shift.
+Robots get applause in a boxing ring. At the Škoda plant in Vrchlabí, in 2021, one robot had a duller job: it **put blanks on a conveyor** and took finished parts off it. Shift after shift.
 
-The headline says "900 kg", and that figure is easy to misread. So the answer first: it is not a weight the robot lifts at once. It is the total mass of parts per shift, added up over two operations. And the people? Škoda says the employees were moved to other tasks, including tool changes and measuring. The source says nothing about layoffs, wages or savings.
+The headline says "900 kg", and that is easy to misread. It is **not the weight of one lift**. It is the total mass of parts per shift, added up over two operations.
 
-> **The minute version.** The Škoda case is from 2021, and the machine is a manipulator, not a humanoid. 900 kg per shift is the sum of two operations. Robot density per 10,000 workers is not a count of job cuts. Who controls the robots in three popular videos cannot be told from the videos themselves.
+And the people? Škoda says the employees were **moved to other tasks**, including tool changes and measuring. The source says nothing about layoffs.
 
-## What the robot in Vrchlabí actually does
+## What the robot in Vrchlabí does
 
-For Škoda there is one primary source: the Škoda Auto press release of 20 May 2021. The year matters. This is not news from this month but a factory story that is five years old, which is exactly why it is useful for asking what came next.
+There is one primary source: the **Škoda Auto press release of 20 May 2021**. The year matters: this is not news from this month but a story five years old.
 
-In May 2021, Škoda reported that its Vrchlabí plant was making more than 2,300 DQ200 gearboxes a day. In summer 2026, the plant produced its seven millionth DQ200. The release describes a handling robot that Škoda developed in house. It does two things:
+The plant made more than 2,300 DQ200 gearboxes a day then, and built its seven millionth in summer 2026. Škoda developed the robot in house. It does two things:
 
 1. It takes forged blanks and puts them on the conveyor of a CNC machine.
 2. It takes finished gearbox parts out and places them in a transport bin.
 
-The total weight across both operations is 900 kg per shift, according to the company. Now the number makes sense: not a record lift, just many ordinary moves in a row.
+Together that is the 900 kg per shift.
 
-The more interesting part is how the robot finds a part. A 3D camera scans the bin and an algorithm picks the part that is best to grip. That is different from an arm repeating one fixed motion: here the machine looks first and then decides.
+> Not a record lift, just many ordinary moves in a row.
 
-One warning so the numbers do not get mixed up: the same release mentions a separate robot that moves about 50,000 blanks a day. That is another machine and another story.
+How does it find a part? **A 3D camera scans the bin**, and an algorithm picks the best part and plans the motion. The machine looks first and then decides.
+
+Not to be mixed up: the same release mentions another robot that moves about 50,000 blanks a day.
 
 ## What is left for people
 
-This physically demanding manual handling used to be done by employees. The release does not say how many, so we do not name a number either. Škoda says they were assigned to tasks such as tool changes and measuring.
+Employees used to do this heavy handling. Now, Škoda says, they **change tools and measure parts**. That takes understanding the machine, not carrying metal: lighter for the body, not necessarily easier.
 
-This is where the main question hides. Changing a tool and measuring a part require understanding the machine, not carrying metal. The load on the body is lower, but the work is not necessarily easier. What happened to wages, headcount and output we do not know, because the company did not publish it. Figures like "so many people were cut" or "it paid back in a year" cannot be found in the source for this case.
+What the source lacks: how many people there were, wages, headcount, output, savings, payback. Nobody published these figures, so **they are not here**. We found no newer data on the robot either, only 2021 re-publications.
 
-We found no newer data on this robot. There are only 2021 re-publications.
+But what if the part is not where it was expected?
 
 ## Five centimetres to the left
 
-Now a question for you. What happens if the part on the conveyor lies five centimetres further left than expected?
+The part lies five centimetres further left on the conveyor. What happens depends on **how the robot is controlled**, and a video cannot show that.
 
-The answer depends on how the machine works. There are several ways, and a video cannot tell them apart.
+**Camera.** The machine sees the part and decides how to grip it. That is how the Škoda robot works. A shift does not bother it.
 
-**Perception.** The machine sees the part and decides how to grip it. That is how the Škoda robot works: a camera and an algorithm. That is exactly what the camera is for.
+**Recorded motion.** The robot repeats a recorded path. It is exact as long as the part lies where it lay during the recording. A five centimetre shift means a **miss or a collision**.
 
-**Body control.** A person drives the robot with a controller or a suit. Then the operator absorbs the shift.
+**Human operator.** A person drives the robot with a controller or a suit and absorbs the shift.
 
-**Programmed motion.** The robot repeats a recorded path. It is very exact as long as the part lies where it lay during the recording. A five centimetre shift means a miss or a collision.
+A mistake costs differently. In the ring, a miss is a fallen robot and an awkward second. At a CNC machine or a body weld, it is a **scrapped part, a stopped line, sometimes an injury**.
 
-**Cost of error.** In a ring dance, a miss is a fallen robot and an awkward second. At a CNC machine or a body weld, it is a scrapped part, a stopped line and sometimes an injury.
-
-That leads to an uncomfortable conclusion about spectacular clips.
+Hence an uncomfortable thought about spectacular clips.
 
 ## Three videos and what they do not prove
 
-We picked three short clips: a synchronised robot dance in Shenzhen (Shanghai Daily), a robot in a cage after a fight (New China TV) and a victory dance in the ring (YouthVision). You can watch them here.
+Three short clips: a synchronised robot dance in Shenzhen (Shanghai Daily), a robot in a cage after a fight (New China TV), a victory dance in the ring (YouthVision).
 
-Impressive, no doubt. But the clips alone cannot say whether the robot dances on its own, is driven by an operator or plays a recorded program. We claim none of the three, because we have no confirmation. If two recordings show the same event, they are not independent proof either.
+Impressive. But the clips cannot say whether the robot dances on its own, is driven by an operator or plays a recorded program. **We claim none of the three.** Two recordings of one event are not independent proof either.
 
-To tell a trick from autonomy, ask three questions. What does the robot do if conditions change a little? Who or what makes the decision at that moment? What does a mistake cost? The Škoda robot has answers, and they are in the release. The dances do not, yet.
+To tell a trick from autonomy, ask three questions. What happens if conditions change a little? Who or what decides at that moment? What does a mistake cost? The Škoda robot has answers, in the release. The dances do not.
 
 ## BMW and Figure 02: closer to a human, but not instead of one
 
-A humanoid did work in a factory, though not in Czechia. At the BMW plant in Spartanburg, USA, the Figure 02 robot from Figure AI was at work. Its task, as BMW describes it: precisely removing sheet metal parts and positioning them for welding. BMW calls the job demanding in speed and accuracy and physically exhausting.
+A humanoid did work in a factory, though not in Czechia. At BMW in Spartanburg, USA, **the Figure 02 robot** from Figure AI removed sheet metal parts and positioned them for welding, a job BMW calls demanding in speed and accuracy and physically exhausting.
 
-BMW figures for a period of about ten months:
+BMW figures for about ten months:
 
-- the robot supported production of more than 30,000 BMW X3;
-- it worked ten-hour shifts, Monday to Friday;
-- it handled more than 90,000 components;
-- it took about 1.2 million steps and ran about 1,250 hours.
+- **30,000+** BMW X3: the robot supported their production;
+- **10 hours**: the length of its shifts, Monday to Friday;
+- **90,000+** components passed through its hands;
+- **1.2 million** steps and about **1,250** running hours.
 
-What is missing. The robot did not build cars; it supported production with one operation. BMW writes of "millimetre precision" but gives no number and no cycle time. Whether anybody controlled it remotely, the source does not say. Figure's own review gives 11 months rather than ten, so we write "about ten months, per BMW".
+It did not build cars; it supported production with one operation. BMW's "millimetre precision" has no number or cycle time, and remote control is not mentioned. Figure itself says 11 months, so we write "about ten months, per BMW".
 
-Also: according to secondary reports, Figure 03 followed Figure 02, but there is no data on it yet, and we did not check this with BMW. In February 2026 BMW also announced a pilot with the Hexagon AEON humanoid in Leipzig: battery assembly and component manufacturing, with the pilot phase starting in summer 2026.
+Secondary reports say Figure 03 followed Figure 02; there is no data and we did not check it with BMW. In February 2026 BMW also announced a Hexagon AEON humanoid pilot in Leipzig: battery assembly and components, from summer 2026.
 
 ## What the statistics say
 
-On 12 November 2026 the International Federation of Robotics (IFR) published robot density for 2025: operational industrial robots per 10,000 manufacturing employees.
+On 12 November 2026 the International Federation of Robotics (IFR) published robot density for 2025: **operational industrial robots per 10,000 manufacturing employees**.
 
-| Country or region | Robots per 10,000 employees | Rank |
-|---|---|---|
-| South Korea | 1,066 | 1 |
-| Singapore | 873 | 2 |
-| Germany | 469 | 3 |
-| Japan | 452 | 4 |
-| USA | 323 | 8 |
-| China | 193 | 19 |
-| EU-27 | 240 | rank not given |
+The world average is 152. In the EU, density rose by about 35% from 2020 to 2025. Czechia is not in this release, and we assign it no rank. The figure 216 for 2024 comes from another report with a different world average (132), so it is not mixed into the chart.
 
-The world average is 152 robots per 10,000 employees. In the EU, density rose by about 35% from 2020 to 2025. Czechia is not in this release, and we assign it no rank. The figure 216 for 2024 turns up in secondary sources, but it comes from another report where the world average was different (132), so it must not be mixed into the table.
-
-The main caveat: robot density is not a count of job cuts. It is a ratio of machines to workers, and the IFR release says nothing about lost jobs. South Korea's first place shows one thing only: it has a lot of robots.
+The main caveat: **density is not a count of job cuts**. It is a ratio of machines to workers, and the release says nothing about lost jobs.
 
 ## What to take from this
 
-About one plant and one robot we know for sure: a camera and an algorithm took over the heavy handling, and people were moved to tool changes and measuring. About money, headcount and wages there is nothing to say, and that is an honest answer.
+About one plant and one robot it is clear: **a camera and an algorithm took over the heavy handling**, and people moved to tool changes and measuring. About money, headcount and wages there is nothing to say, and that is an honest answer.
 
-The next question to ask about any robot in any video: what will it do when the part lies five centimetres to the left? If the clip has no answer, for now it is a dance.
+> About any robot in any video, ask: what will it do when the part lies five centimetres to the left? If the clip has no answer, for now it is a dance.
 
 Primary sources: [Škoda Auto press release, 20 May 2021](https://www.skoda-storyboard.com/en/press-releases/skoda-auto-creates-smart-handling-robot-at-its-vrchlabi-plant/), [BMW Group press release, 27 Feb 2026](https://www.press.bmwgroup.com/global/article/attachment/T0455864EN/644966), [IFR press release, 12 Nov 2026](https://ifr.org/downloads/press_docs/DE-2026-NOV-12-IFR_Pressemeldung_Roboterdichte.pdf).
 
@@ -8689,97 +8679,87 @@ Ne. Povolení se týká poskytovatele, ne ceny kryptoměny. ČNB opakuje, že ne
 ### Robot Škody přesune za směnu 900 kg. Co zbylo lidem v továrně
 URL: https://cryptoczechia.com/cs/clanky/robot-skoda-900-kg-za-smenu-co-zustalo-lidem/ | Published: 2026-12-23 | Updated: 2026-12-23
 
-Robotům na ringu tleskají. V závodě ve Vrchlabí, na úpatí Krkonoš, měl v roce 2021 jeden robot práci mnohem nudnější: dával polotovary na dopravník a vyndával hotové díly. Dělal to směnu po směně.
+Robotům na ringu tleskají. Ve škodováckém závodě ve Vrchlabí, na úpatí Krkonoš, měl v roce 2021 jeden robot práci mnohem nudnější: **dával polotovary na dopravník** a vyndával hotové díly. Směnu po směně.
 
-V nadpisu stojí číslo „900 kg“ a snadno se pochopí špatně. Proto odpověď hned: není to váha, kterou robot zvedne najednou. Je to celková hmotnost dílů za jednu směnu, složená ze dvou operací. A co lidé? Škoda píše, že zaměstnance přesunula k jiným úkolům, mezi nimi výměna nástrojů a měření. O propouštění ve zdroji nic není, stejně jako o mzdách nebo úsporách.
+V nadpisu stojí „900 kg“ a snadno se to pochopí špatně. Není to **váha jednoho zdvihu**. Je to celková hmotnost dílů za směnu, složená ze dvou operací.
 
-> **Za minutu.** Případ Škody je z roku 2021 a jde o manipulátor, ne o humanoida. 900 kg za směnu je součet dvou operací. Hustota robotů na 10 000 pracovníků neznamená počet zrušených míst. Kdo ovládá roboty ve třech oblíbených videích, z videí samotných poznat nelze.
+A co lidé? Škoda píše, že zaměstnance **přesunula k jiným úkolům**, mezi nimi výměna nástrojů a měření. O propouštění ve zdroji nic není.
 
-## Co přesně dělá robot ve Vrchlabí
+## Co dělá robot ve Vrchlabí
 
-O Škodě je zdroj jeden a primární: tisková zpráva Škoda Auto z 20. května 2021. Rok je důležitý. Není to novinka tohoto měsíce, ale pět let stará tovární historie, a právě proto se na ní dobře ptá, co přišlo potom.
+Zdroj je jeden a primární: **tisková zpráva Škoda Auto z 20. května 2021**. Rok je důležitý: není to novinka tohoto měsíce, ale pět let stará historie.
 
-V květnu 2021 Škoda uváděla, že ve Vrchlabí vyrábí přes 2 300 převodovek DQ200 denně. V létě 2026 tam od zahájení výroby vznikla už sedmimiliontá DQ200. Zpráva popisuje manipulátor, který Škoda vyvinula ve vlastní režii. Dělá dvě věci:
+Tehdy ve Vrchlabí vyráběli přes 2 300 převodovek DQ200 denně a v létě 2026 tam vznikla sedmimiliontá. Manipulátor Škoda vyvinula sama. Dělá dvě věci:
 
 1. Bere kované polotovary a dává je na dopravník CNC stroje.
 2. Vyndává hotové díly převodovky a ukládá je do přepravního boxu.
 
-Celková hmotnost za obě operace je podle firmy 900 kg za směnu. Teď je jasné, odkud se číslo bere: žádný rekordní zdvih, jen mnoho obyčejných přesunů za sebou.
+Dohromady je to těch 900 kg za směnu.
 
-Zajímavější je, jak robot díl najde. 3D kamera nasnímá box a algoritmus vybere díl, který je nejlepší uchopit. Je to jiné než ruka, která opakuje jeden pohyb: tady se stroj nejdřív podívá a potom rozhodne.
+> Žádný rekordní zdvih, jen mnoho obyčejných přesunů za sebou.
 
-Aby se čísla nepomíchala: stejná zpráva zmiňuje i samostatného robota, který přesouvá asi 50 000 polotovarů denně. To je jiný stroj a jiný příběh.
+Jak robot díl najde? **3D kamera nasnímá box**, algoritmus vybere díl, který je nejlepší uchopit, a naplánuje pohyb. Ruka opakuje jeden pohyb. Tady se stroj nejdřív podívá a potom rozhodne.
+
+Nepleťte si to: stejná zpráva zmiňuje jiného robota, který přesouvá asi 50 000 polotovarů denně.
 
 ## Co zbylo lidem
 
-Tuto fyzicky namáhavou ruční manipulaci dřív dělali zaměstnanci. Kolik jich bylo, zpráva neříká, takže číslo neuvádíme ani my. Podle Škody je zařadila k úkolům, jako je výměna nástrojů a měření.
+Tuto těžkou práci dřív dělali zaměstnanci. Dnes podle Škody **vyměňují nástroje a měří**. K tomu je třeba rozumět stroji, ne nosit železo. Zátěž pro tělo je menší, ale práce nemusí být jednodušší.
 
-Tady se skrývá hlavní otázka článku. Výměna nástroje a měření vyžadují rozumět stroji, ne nosit železo. Zátěž pro tělo je menší, ale práce nemusí být jednodušší. Co se stalo s platy, počtem lidí a výkonem, nevíme, firma to nezveřejnila. Čísla typu „zrušili tolik lidí“ nebo „vrátilo se to za rok“ ve zdroji k tomuto případu nenajdete.
+Co ve zdroji chybí: počet lidí, platy, výkon, úspora, návratnost. Tato čísla nikdo nezveřejnil, proto **tady nejsou**. Novější data o robotovi nejsou, jen přetisky z roku 2021.
 
-Novější data o tomto robotovi jsme nenašli. Jsou jen přetisky z roku 2021.
+A co když díl neleží tam, kde se čekalo?
 
 ## Pět centimetrů vlevo
 
-Teď otázka pro vás. Co se stane, když díl na dopravníku leží o pět centimetrů víc vlevo, než se čekalo?
+Díl leží na dopravníku o pět centimetrů víc vlevo. Co se stane, záleží na tom, **jak se robot řídí**. Ve videu se ty způsoby nedají rozeznat.
 
-Odpověď závisí na tom, jak stroj pracuje. Způsobů je několik a ve videu se nedají rozeznat.
+**Kamera.** Stroj díl sám vidí a rozhodne, jak ho uchopit. Tak funguje robot Škody. Posun mu nevadí.
 
-**Vnímání.** Stroj díl sám vidí a rozhoduje, jak ho uchopit. Tak funguje robot Škody: kamera a algoritmus. Právě pro takové případy tam kamera je.
+**Nahraný pohyb.** Robot opakuje předem nahranou dráhu. Je přesný, dokud díl leží tam, kde ležel při nahrávání. Posun o pět centimetrů znamená **minutí nebo náraz**.
 
-**Řízení těla.** Člověk robota ovládá ovladačem nebo oblekem. Posun pak vyrovná operátor.
+**Operátor.** Robota ovládá ovladačem nebo oblekem a posun vyrovná sám.
 
-**Naprogramované pohyby.** Robot opakuje předem nahranou dráhu. Je velmi přesný, dokud díl leží tam, kde ležel při nahrávání. Posun o pět centimetrů znamená minutí nebo náraz.
-
-**Cena chyby.** Při tanci na ringu je minutí padající robot a trapná vteřina. U CNC stroje nebo svařování karoserie je to zmetek, stojící linka a někdy úraz.
+Cena chyby je jiná. Na ringu je minutí padající robot a trapná vteřina. U CNC stroje nebo při svařování karoserie je to **zmetek, stojící linka a někdy úraz**.
 
 Z toho plyne nepříjemný závěr o efektních videích.
 
 ## Tři videa a co nedokazují
 
-Vybrali jsme tři krátká videa: synchronizovaný tanec robotů v Šen-čenu (Shanghai Daily), robota v kleci po zápase (New China TV) a vítězný tanec na ringu (YouthVision). Podívat se můžete tady.
+Tři krátká videa: synchronizovaný tanec robotů v Šen-čenu (Shanghai Daily), robota v kleci po zápase (New China TV) a vítězný tanec na ringu (YouthVision).
 
-Efektní to je, o tom žádná. Ze samotných záběrů ale nelze říct, jestli robot tančí sám, jestli ho vede operátor, nebo jestli běží nahraný program. Netvrdíme ani jedno, protože potvrzení nemáme. Pokud dvě natáčení zachycují tutéž událost, nejsou ani ona nezávislým důkazem.
+Efektní to je. Ze samotných záběrů ale nepoznáte, jestli robot tančí sám, vede ho operátor, nebo běží nahraný program. **Netvrdíme ani jedno.** Dvě natáčení téže události také nejsou nezávislý důkaz.
 
-Abyste odlišili trik od autonomie, položte si tři otázky. Co robot udělá, když se podmínky trochu změní? Kdo nebo co v tu chvíli rozhoduje? Kolik stojí chyba? U robota Škody odpovědi jsou, stojí ve zprávě. U tanců zatím ne.
+Abyste odlišili trik od autonomie, ptejte se na tři věci. Co robot udělá, když se podmínky trochu změní? Kdo nebo co v tu chvíli rozhoduje? Kolik stojí chyba? U robota Škody odpovědi jsou, stojí ve zprávě. U tanců zatím ne.
 
 ## BMW a Figure 02: blíž člověku, ale ne místo něj
 
-Humanoid v továrně pracoval, i když ne v Česku. V závodě BMW ve Spartanburgu v USA pracoval robot Figure 02 firmy Figure AI. Jeho úkol podle BMW: přesně vyjímat plechové díly a polohovat je pro svařování. BMW tu práci označuje za náročnou na rychlost a přesnost a fyzicky vyčerpávající.
+Humanoid v továrně pracoval, jen ne v Česku. V závodě BMW ve Spartanburgu v USA **robot Figure 02** firmy Figure AI vyjímal plechové díly a polohoval je pro svařování. BMW tu práci označuje za náročnou na rychlost a přesnost a fyzicky vyčerpávající.
 
 Čísla BMW za zhruba deset měsíců:
 
-- robot podpořil výrobu více než 30 000 vozů BMW X3;
-- pracoval desetihodinové směny od pondělí do pátku;
-- zpracoval více než 90 000 komponent;
-- udělal asi 1,2 milionu kroků a odpracoval asi 1 250 hodin.
+- **30 000+** vozů BMW X3: robot podporoval jejich výrobu;
+- **10 hodin**: tak dlouhé směny pracoval od pondělí do pátku;
+- **90 000+** komponent prošlo jeho rukama;
+- **1,2 mil.** kroků a asi **1 250** odpracovaných hodin.
 
-Co tu chybí. Robot nestavěl auta, podporoval výrobu jednou operací. BMW píše o přesnosti „na milimetry“, ale číslo ani čas cyklu neuvádí. Zda ho někdo ovládal na dálku, zdroj mlčí. Samotná Figure ve svém přehledu uvádí 11 měsíců místo deseti, proto píšeme „asi deset měsíců podle BMW“.
+Auta nestavěl, podporoval výrobu jednou operací. Přesnost „na milimetry“ zůstala u BMW bez čísla a času cyklu a zda ho někdo ovládal na dálku, zdroj mlčí. Samotná Figure uvádí 11 měsíců, proto píšeme „asi deset měsíců podle BMW“.
 
-A ještě: podle sekundárních zpráv nahradil Figure 02 model Figure 03, ale data o něm zatím nejsou a u BMW jsme to neověřovali. V únoru 2026 BMW oznámila i pilot s humanoidem Hexagon AEON v Lipsku: montáž baterií a výroba komponent, pilotní fáze od léta 2026.
+Podle sekundárních zpráv nahradil Figure 02 model Figure 03, ale data o něm nejsou a u BMW jsme to neověřovali. V únoru 2026 BMW oznámila i pilot s humanoidem Hexagon AEON v Lipsku: montáž baterií a výroba komponent, pilotní fáze od léta 2026.
 
 ## Co říká statistika
 
-Mezinárodní federace robotiky (IFR) zveřejnila 12. listopadu 2026 hustotu robotů za rok 2025: počet provozních průmyslových robotů na 10 000 zaměstnanců ve zpracovatelském průmyslu.
+Mezinárodní federace robotiky (IFR) zveřejnila 12. listopadu 2026 hustotu robotů za rok 2025: **počet provozních průmyslových robotů na 10 000 zaměstnanců** ve zpracovatelském průmyslu.
 
-| Země nebo region | Robotů na 10 000 zaměstnanců | Pořadí |
-|---|---|---|
-| Jižní Korea | 1 066 | 1 |
-| Singapur | 873 | 2 |
-| Německo | 469 | 3 |
-| Japonsko | 452 | 4 |
-| USA | 323 | 8 |
-| Čína | 193 | 19 |
-| EU-27 | 240 | pořadí neuvedeno |
+Světový průměr je 152 robotů na 10 000 zaměstnanců. V EU hustota od roku 2020 do roku 2025 vzrostla zhruba o 35 %. Česko v této zprávě není a pořadí mu nepřiřazujeme. Číslo 216 za rok 2024 pochází z jiné zprávy, kde byl světový průměr jiný (132), takže ho s tabulkou míchat nelze.
 
-Světový průměr je 152 robotů na 10 000 zaměstnanců. V EU hustota od roku 2020 do roku 2025 vzrostla zhruba o 35 %. Česko v této zprávě není a pořadí mu nepřiřazujeme. Číslo 216 za rok 2024 se objevuje v sekundárních zdrojích, ale pochází z jiné zprávy, kde byl světový průměr jiný (132), takže ho do tabulky míchat nelze.
-
-Hlavní výhrada: hustota robotů neznamená počet zrušených míst. Je to poměr strojů a pracovníků a o ztracených místech zpráva IFR nic neříká. První místo Jižní Koreje ukazuje jediné: že tam je hodně robotů.
+Hlavní výhrada: **hustota neznamená počet zrušených míst**. Je to poměr strojů a pracovníků a o ztracených místech zpráva IFR nic neříká.
 
 ## Co si z toho odnést
 
-O jednom závodě a jednom robotovi víme jistě: těžkou manipulaci převzala kamera s algoritmem a lidé přešli k výměně nástrojů a měření. O penězích, počtech lidí a platech není co říct, a to je poctivá odpověď.
+O jednom závodě a jednom robotovi je jasno: **těžkou manipulaci převzala kamera s algoritmem** a lidé přešli k výměně nástrojů a měření. O penězích, počtech lidí a platech není co říct, a to je poctivá odpověď.
 
-Další otázka, kterou stojí za to položit u jakéhokoli robota v jakémkoli videu: co udělá, až díl bude o pět centimetrů víc vlevo? Pokud ve videu odpověď není, zatím je to tanec.
+> U jakéhokoli robota v jakémkoli videu se ptejte: co udělá, až díl bude o pět centimetrů víc vlevo? Pokud ve videu odpověď není, zatím je to tanec.
 
 Primární zdroje: [tisková zpráva Škoda Auto, 20. 5. 2021](https://www.skoda-storyboard.com/en/press-releases/skoda-auto-creates-smart-handling-robot-at-its-vrchlabi-plant/), [tisková zpráva BMW Group, 27. 2. 2026](https://www.press.bmwgroup.com/global/article/attachment/T0455864EN/644966), [tisková zpráva IFR, 12. 11. 2026](https://ifr.org/downloads/press_docs/DE-2026-NOV-12-IFR_Pressemeldung_Roboterdichte.pdf).
 
@@ -13539,97 +13519,87 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 ### Робот Škoda за смену перекладывает 900 кг. Что осталось людям на заводе
 URL: https://cryptoczechia.com/ru/stati/robot-skoda-900-kg-smena-chto-ostalos-lyudyam/ | Published: 2026-12-23 | Updated: 2026-12-23
 
-Роботам на ринге аплодируют. На заводе в Врхлаби, у подножия Крконош, в 2021 году у одного робота была работа куда скучнее: он клал заготовки на конвейер и доставал готовые детали. Зато делал это смену за сменой.
+Роботам на ринге аплодируют. А на заводе Škoda во Врхлаби, у подножия Крконош, в 2021 году один робот делал работу куда скучнее: **клал заготовки на конвейер** и доставал готовые детали. Смену за сменой.
 
-В заголовке стоит цифра «900 кг», и её легко понять неправильно. Поэтому ответ сразу: это не вес, который робот поднимает за один раз. Это общая масса деталей за одну смену, и она складывается из двух операций. А что с людьми? Škoda пишет, что сотрудников перевели на другие задачи, среди них смена инструмента и измерения. Про сокращения в источнике ни слова, как и про зарплаты или экономию.
+В заголовке стоит «900 кг», и это легко понять неправильно. Это **не вес одного подъёма**. Это общая масса деталей за смену, и складывается она из двух операций.
 
-> **Главное за минуту.** Кейс Škoda относится к 2021 году, это манипулятор, а не гуманоид. 900 кг за смену это сумма двух операций. Плотность роботов на 10 000 работников не равна числу сокращений. Кто управляет роботами на трёх популярных видео, по самим видео сказать нельзя.
+А люди? Škoda пишет, что сотрудников **перевели на другие задачи**, среди них смена инструмента и измерения. Про сокращения в источнике ни слова.
 
-## Что именно делает робот во Врхлаби
+## Что делает робот во Врхлаби
 
-По Škoda источник один и первичный: пресс-релиз Škoda Auto от 20 мая 2021 года. Год важен. Это не новость этого месяца, а заводская история пятилетней давности, и как раз на ней удобно смотреть, что случилось дальше.
+Источник один и первичный: **пресс-релиз Škoda Auto от 20 мая 2021 года**. Год важен: это не новость этого месяца, а история пятилетней давности.
 
-В мае 2021 года Škoda сообщала, что завод во Врхлаби выпускает больше 2 300 коробок передач DQ200 в день. Летом 2026 года здесь собрали семимиллионную DQ200 с начала производства. В релизе описан манипулятор, который Škoda разработала у себя. Он выполняет две операции:
+Тогда во Врхлаби выпускали больше 2 300 коробок DQ200 в день, а летом 2026 года там собрали семимиллионную. Манипулятор Škoda разработала сама. Он делает две вещи:
 
 1. Берёт кованые заготовки и кладёт их на конвейер станка с ЧПУ.
 2. Достаёт готовые детали коробки и укладывает в транспортный контейнер.
 
-Суммарная масса по обеим операциям, по словам компании, 900 кг за смену. Теперь ясно, откуда цифра: не рекордный подъём, а много обычных перекладываний подряд.
+Вместе это и есть 900 кг за смену.
 
-Интереснее другое: как робот находит деталь. 3D-камера сканирует контейнер, а алгоритм выбирает ту деталь, которую лучше всего взять. Это важное отличие от руки, которая повторяет одно и то же движение: здесь машина сначала смотрит, потом решает.
+> Не рекордный подъём, а много обычных перекладываний подряд.
 
-Чтобы не перепутать цифры: в том же релизе есть отдельный робот, который двигает около 50 000 заготовок в день. Это другая машина и другая история.
+Как робот находит деталь? **3D-камера сканирует контейнер**, алгоритм выбирает деталь, которую лучше взять, и планирует движение. Рука повторяет одно движение. Здесь машина сначала смотрит и только потом решает.
+
+Не путайте: в том же релизе есть другой робот, он возит около 50 000 заготовок в день.
 
 ## Что осталось людям
 
-Раньше эту физически тяжёлую работу делали сотрудники. Сколько их было, релиз не говорит, поэтому и мы число не называем. По словам Škoda, их назначили на задачи вроде смены инструмента и измерений.
+Эту тяжёлую работу раньше делали сотрудники. Теперь, по словам Škoda, они **меняют инструмент и проводят измерения**. Для этого нужно понимать станок, а не таскать железо. Нагрузка на тело меньше, но работа не обязательно проще.
 
-Здесь и спрятан главный вопрос статьи. Смена инструмента и измерение требуют понимать станок, а не таскать железо. Нагрузка на тело меньше, но работа не обязательно проще. Что стало с зарплатами, штатом и выработкой, мы не знаем: компания этого не публиковала. Любые цифры вроде «сократили столько-то человек» или «окупилось за год» по этому кейсу в источнике не найти.
+Чего в источнике нет: числа людей, зарплат, штата, выработки, экономии, срока окупаемости. Эти цифры не публиковали, поэтому **здесь их нет**. Новых данных по роботу тоже нет, только перепечатки 2021 года.
 
-Новых данных по этому роботу мы не нашли. Есть только перепечатки 2021 года.
+А что, если деталь окажется не там, где ждали?
 
 ## Пять сантиметров левее
 
-Теперь вопрос к вам. Что будет, если деталь на конвейере окажется на пять сантиметров левее, чем ожидалось?
+Деталь легла на конвейер на пять сантиметров левее. Что будет дальше, зависит от того, **как робот управляется**. На видео эти способы не различить.
 
-Ответ зависит от того, как именно работает машина. Способов несколько, и на видео их не различить.
+**Камера.** Машина сама видит деталь и решает, как её взять. Так устроен робот Škoda. Сдвиг ей не страшен.
 
-**Восприятие.** Машина сама видит деталь и решает, как её брать. Так устроен робот Škoda: камера и алгоритм. Именно для таких случаев камера и нужна.
+**Запись движения.** Робот повторяет заранее записанную траекторию. Он точен, пока деталь лежит там, где лежала при записи. Сдвиг на пять сантиметров означает **промах или удар**.
 
-**Управление телом.** Человек управляет роботом через пульт или специальный костюм. Тогда сдвиг компенсирует оператор.
+**Человек-оператор.** Он управляет роботом пультом или костюмом и сам компенсирует сдвиг.
 
-**Запрограммированные движения.** Робот повторяет заранее записанную траекторию. Он очень точен, пока деталь лежит там же, где лежала при записи. Сдвиг на пять сантиметров означает промах или удар.
+Цена ошибки разная. На ринге промах это упавший робот и неловкая секунда. У станка с ЧПУ или при сварке кузова это **брак, простой линии, а иногда травма**.
 
-**Цена ошибки.** Для танца на ринге промах это упавший робот и неловкая секунда. Для станка с ЧПУ или сварки кузова это испорченная деталь, простой линии, а иногда и травма.
-
-Отсюда неудобный вывод про зрелищные ролики.
+Отсюда неудобный вывод про эффектные ролики.
 
 ## Три видео и чего они не доказывают
 
-Мы выбрали три коротких ролика: синхронный танец роботов в Шэньчжэне (Shanghai Daily), робот в клетке после боя (New China TV) и победный танец на ринге (YouthVision). Смотреть их можно здесь.
+Три коротких ролика: синхронный танец роботов в Шэньчжэне (Shanghai Daily), робот в клетке после боя (New China TV) и победный танец на ринге (YouthVision).
 
-Эффектно, спору нет. Но по самим роликам нельзя сказать, танцует робот сам, его ведёт оператор или это записанная программа. Мы не утверждаем ни одного из трёх вариантов: подтверждений нет. Если две съёмки показывают одно и то же событие, это тоже не независимое доказательство.
+Эффектно. Но по роликам не понять, танцует робот сам, ведёт его оператор или идёт записанная программа. **Мы не утверждаем ни одного варианта.** Две съёмки одного события тоже не считаются независимым доказательством.
 
-Чтобы отличить трюк от автономности, задайте три вопроса. Что робот сделает, если условия чуть изменились? Кто или что принимает решение в этот момент? Сколько стоит ошибка? У робота Škoda ответы есть, они в релизе. У танцев их пока нет.
+Чтобы отличить трюк от автономности, задайте три вопроса. Что робот сделает, если условия чуть изменились? Кто или что решает в этот момент? Сколько стоит ошибка? У робота Škoda ответы есть, они в релизе. У танцев пока нет.
 
-## BMW и Figure 02: ближе к человеку, но не вместо человека
+## BMW и Figure 02: ближе к человеку, но не вместо
 
-Гуманоид на заводе всё же работал, хотя и не в Чехии. На заводе BMW в Спартанбурге (США) трудился робот Figure 02 компании Figure AI. Его задача по описанию BMW: точно доставать листовые детали и класть их в нужное положение для сварки. BMW называет эту работу требовательной к скорости и точности и физически утомительной.
+Гуманоид на заводе всё же работал, только не в Чехии. На заводе BMW в Спартанбурге (США) **робот Figure 02** компании Figure AI доставал листовые детали и клал их в нужное положение для сварки. BMW называет эту работу требовательной к скорости и точности и физически утомительной.
 
-Цифры BMW за период в примерно десять месяцев:
+Цифры BMW за примерно десять месяцев:
 
-- робот поддерживал производство более 30 000 автомобилей BMW X3;
-- работал десятичасовыми сменами с понедельника по пятницу;
-- обработал более 90 000 деталей;
-- сделал около 1,2 миллиона шагов и отработал около 1 250 часов.
+- **30 000+** автомобилей BMW X3: робот поддерживал их производство;
+- **10 часов**: такими сменами он работал с понедельника по пятницу;
+- **90 000+** деталей прошло через его руки;
+- **1,2 млн** шагов и около **1 250** часов работы.
 
-Чего здесь нет. Робот не собирал машины, он поддерживал производство одной операцией. BMW пишет про точность «до миллиметра», но ни числа, ни времени цикла не даёт. О том, управлял ли им кто-то удалённо, источник молчит. Сама Figure в обзоре называет 11 месяцев, а не десять, поэтому мы пишем «около десяти месяцев, по данным BMW».
+Машины он не собирал, а поддерживал производство одной операцией. «Миллиметровая» точность у BMW осталась без числа и времени цикла, а удалённо ли им управляли, источник не говорит. Сама Figure называет 11 месяцев, поэтому мы пишем «около десяти месяцев, по данным BMW».
 
-И ещё: по вторичным сообщениям, на смену Figure 02 пришёл Figure 03, но данных по нему пока нет, и у BMW мы это не проверяли. В феврале 2026 года BMW объявила и о пилоте с гуманоидом Hexagon AEON в Лейпциге: сборка батарей и производство компонентов, пилотная фаза с лета 2026 года.
+По вторичным сообщениям, на смену Figure 02 пришёл Figure 03, но данных по нему нет, и у BMW мы это не проверяли. В феврале 2026 года BMW объявила и пилот с гуманоидом Hexagon AEON в Лейпциге: сборка батарей и производство компонентов, пилотная фаза с лета 2026 года.
 
 ## Что говорит статистика
 
-Международная федерация робототехники (IFR) 12 ноября 2026 года опубликовала плотность роботов за 2025 год: число действующих промышленных роботов на 10 000 работников обрабатывающей промышленности.
+Международная федерация робототехники (IFR) 12 ноября 2026 года опубликовала плотность роботов за 2025 год: **число промышленных роботов на 10 000 работников** обрабатывающей промышленности.
 
-| Страна или регион | Роботов на 10 000 работников | Место |
-|---|---|---|
-| Южная Корея | 1 066 | 1 |
-| Сингапур | 873 | 2 |
-| Германия | 469 | 3 |
-| Япония | 452 | 4 |
-| США | 323 | 8 |
-| Китай | 193 | 19 |
-| ЕС (27 стран) | 240 | место не указано |
+В среднем по миру 152 робота на 10 000 работников. В ЕС плотность выросла примерно на 35 % с 2020 по 2025 год. Чехии в этом релизе нет, и места мы ей не назначаем. Число 216 за 2024 год из другого отчёта, где мировое среднее было иным (132), так что смешивать его с таблицей нельзя.
 
-В среднем по миру 152 робота на 10 000 работников. В ЕС плотность выросла примерно на 35 % с 2020 по 2025 год. Чехии в этом релизе нет, и места мы ей не назначаем. Число 216 за 2024 год встречается во вторичных источниках, но оно из другого отчёта, где мировое среднее было иным (132), так что смешивать его с таблицей нельзя.
-
-Главная оговорка: плотность роботов не равна числу сокращений. Это отношение машин к работникам, и о потерянных местах релиз IFR ничего не говорит. Первое место Южной Кореи показывает лишь одно: там много роботов.
+Главная оговорка: **плотность не равна числу сокращений**. Это отношение машин к работникам, и о потерянных местах релиз IFR ничего не говорит.
 
 ## Что из этого вынести
 
-Про один завод и один робот мы знаем точно: тяжёлую перекладку взяли камера и алгоритм, а людей перевели на смену инструмента и измерения. Про деньги, штат и зарплаты сказать нечего, и это честный ответ.
+Про один завод и одного робота ясно: **тяжёлую перекладку взяли камера и алгоритм**, а людей перевели на смену инструмента и измерения. Про деньги, штат и зарплаты сказать нечего, и это честный ответ.
 
-Следующий вопрос, который стоит задать про любого робота на любом видео: что он сделает, когда деталь окажется на пять сантиметров левее. Если в ролике ответа нет, пока это танец.
+> О любом роботе на любом видео спросите: что он сделает, когда деталь окажется на пять сантиметров левее? Нет ответа в ролике, значит, пока это танец.
 
 Первоисточники: [пресс-релиз Škoda Auto, 20.05.2021](https://www.skoda-storyboard.com/en/press-releases/skoda-auto-creates-smart-handling-robot-at-its-vrchlabi-plant/), [пресс-релиз BMW Group от 27.02.2026](https://www.press.bmwgroup.com/global/article/attachment/T0455864EN/644966), [пресс-релиз IFR от 12.11.2026](https://ifr.org/downloads/press_docs/DE-2026-NOV-12-IFR_Pressemeldung_Roboterdichte.pdf).
 
