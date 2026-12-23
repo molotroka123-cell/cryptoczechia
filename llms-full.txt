@@ -3720,6 +3720,8 @@ Robots get applause in a boxing ring. At the Škoda plant in Vrchlabí, in 2021,
 
 The headline says "900 kg", and that is easy to misread. It is **not the weight of one lift**. It is the total mass of parts per shift, added up over two operations.
 
+900 kg per shift: the sum of two operations (a diagram of 900 discs, one disc is 1 kg).
+
 And the people? Škoda says the employees were **moved to other tasks**, including tool changes and measuring. The source says nothing about layoffs.
 
 ## What the robot in Vrchlabí does
@@ -3751,6 +3753,8 @@ But what if the part is not where it was expected?
 
 The part lies five centimetres further left on the conveyor. What happens depends on **how the robot is controlled**, and a video cannot show that.
 
+Interactive illustration: the part on the conveyor lies five centimetres to the left, three ways of control: camera, recorded motion, operator.
+
 **Camera.** The machine sees the part and decides how to grip it. That is how the Škoda robot works. A shift does not bother it.
 
 **Recorded motion.** The robot repeats a recorded path. It is exact as long as the part lies where it lay during the recording. A five centimetre shift means a **miss or a collision**.
@@ -3775,10 +3779,10 @@ A humanoid did work in a factory, though not in Czechia. At BMW in Spartanburg, 
 
 BMW figures for about ten months:
 
-- **30,000+** BMW X3: the robot supported their production;
-- **10 hours**: the length of its shifts, Monday to Friday;
-- **90,000+** components passed through its hands;
-- **1.2 million** steps and about **1,250** running hours.
+- **30,000+** BMW X3 cars whose production the robot supported
+- **10 hours** was the length of its shift, Monday to Friday
+- **90,000+** components passed through its hands
+- **1.2 million** steps and about 1,250 running hours
 
 It did not build cars; it supported production with one operation. BMW's "millimetre precision" has no number or cycle time, and remote control is not mentioned. Figure itself says 11 months, so we write "about ten months, per BMW".
 
@@ -3787,6 +3791,16 @@ Secondary reports say Figure 03 followed Figure 02; there is no data and we did 
 ## What the statistics say
 
 On 12 November 2026 the International Federation of Robotics (IFR) published robot density for 2025: **operational industrial robots per 10,000 manufacturing employees**.
+
+Industrial robots per 10,000 manufacturing employees, 2025. Source: IFR.
+- South Korea: 1,066 (rank 1)
+- Singapore: 873 (rank 2)
+- Germany: 469 (rank 3)
+- Japan: 452 (rank 4)
+- USA: 323 (rank 8)
+- EU-27: 240 (rank not given)
+- China: 193 (rank 19)
+- World average: 152
 
 The world average is 152. In the EU, density rose by about 35% from 2020 to 2025. Czechia is not in this release, and we assign it no rank. The figure 216 for 2024 comes from another report with a different world average (132), so it is not mixed into the chart.
 
@@ -8683,6 +8697,8 @@ Robotům na ringu tleskají. Ve škodováckém závodě ve Vrchlabí, na úpatí
 
 V nadpisu stojí „900 kg“ a snadno se to pochopí špatně. Není to **váha jednoho zdvihu**. Je to celková hmotnost dílů za směnu, složená ze dvou operací.
 
+900 kg za směnu: součet dvou operací (schéma z 900 koleček, jedno kolečko je 1 kg).
+
 A co lidé? Škoda píše, že zaměstnance **přesunula k jiným úkolům**, mezi nimi výměna nástrojů a měření. O propouštění ve zdroji nic není.
 
 ## Co dělá robot ve Vrchlabí
@@ -8714,6 +8730,8 @@ A co když díl neleží tam, kde se čekalo?
 
 Díl leží na dopravníku o pět centimetrů víc vlevo. Co se stane, záleží na tom, **jak se robot řídí**. Ve videu se ty způsoby nedají rozeznat.
 
+Interaktivní ilustrace: díl na dopravníku o pět centimetrů vlevo, tři způsoby řízení: kamera, nahraný pohyb, operátor.
+
 **Kamera.** Stroj díl sám vidí a rozhodne, jak ho uchopit. Tak funguje robot Škody. Posun mu nevadí.
 
 **Nahraný pohyb.** Robot opakuje předem nahranou dráhu. Je přesný, dokud díl leží tam, kde ležel při nahrávání. Posun o pět centimetrů znamená **minutí nebo náraz**.
@@ -8738,10 +8756,10 @@ Humanoid v továrně pracoval, jen ne v Česku. V závodě BMW ve Spartanburgu v
 
 Čísla BMW za zhruba deset měsíců:
 
-- **30 000+** vozů BMW X3: robot podporoval jejich výrobu;
-- **10 hodin**: tak dlouhé směny pracoval od pondělí do pátku;
-- **90 000+** komponent prošlo jeho rukama;
-- **1,2 mil.** kroků a asi **1 250** odpracovaných hodin.
+- **30 000+** vozů BMW X3, jejichž výrobu robot podporoval
+- **10 hodin** trvala jeho směna, od pondělí do pátku
+- **90 000+** komponent prošlo jeho rukama
+- **1,2 mil.** kroků a asi 1 250 odpracovaných hodin
 
 Auta nestavěl, podporoval výrobu jednou operací. Přesnost „na milimetry“ zůstala u BMW bez čísla a času cyklu a zda ho někdo ovládal na dálku, zdroj mlčí. Samotná Figure uvádí 11 měsíců, proto píšeme „asi deset měsíců podle BMW“.
 
@@ -8750,6 +8768,16 @@ Podle sekundárních zpráv nahradil Figure 02 model Figure 03, ale data o něm 
 ## Co říká statistika
 
 Mezinárodní federace robotiky (IFR) zveřejnila 12. listopadu 2026 hustotu robotů za rok 2025: **počet provozních průmyslových robotů na 10 000 zaměstnanců** ve zpracovatelském průmyslu.
+
+Průmyslových robotů na 10 000 zaměstnanců ve zpracovatelském průmyslu, rok 2025. Zdroj: IFR.
+- Jižní Korea: 1 066 (pořadí 1)
+- Singapur: 873 (pořadí 2)
+- Německo: 469 (pořadí 3)
+- Japonsko: 452 (pořadí 4)
+- USA: 323 (pořadí 8)
+- EU-27: 240 (pořadí neuvedeno)
+- Čína: 193 (pořadí 19)
+- Světový průměr: 152
 
 Světový průměr je 152 robotů na 10 000 zaměstnanců. V EU hustota od roku 2020 do roku 2025 vzrostla zhruba o 35 %. Česko v této zprávě není a pořadí mu nepřiřazujeme. Číslo 216 za rok 2024 pochází z jiné zprávy, kde byl světový průměr jiný (132), takže ho s tabulkou míchat nelze.
 
@@ -13523,6 +13551,8 @@ URL: https://cryptoczechia.com/ru/stati/robot-skoda-900-kg-smena-chto-ostalos-ly
 
 В заголовке стоит «900 кг», и это легко понять неправильно. Это **не вес одного подъёма**. Это общая масса деталей за смену, и складывается она из двух операций.
 
+900 кг за смену: сумма двух операций (схема из 900 кружков, один кружок это 1 кг).
+
 А люди? Škoda пишет, что сотрудников **перевели на другие задачи**, среди них смена инструмента и измерения. Про сокращения в источнике ни слова.
 
 ## Что делает робот во Врхлаби
@@ -13554,6 +13584,8 @@ URL: https://cryptoczechia.com/ru/stati/robot-skoda-900-kg-smena-chto-ostalos-ly
 
 Деталь легла на конвейер на пять сантиметров левее. Что будет дальше, зависит от того, **как робот управляется**. На видео эти способы не различить.
 
+Интерактивная иллюстрация: деталь на конвейере на пять сантиметров левее, три способа управления: камера, запись движения, оператор.
+
 **Камера.** Машина сама видит деталь и решает, как её взять. Так устроен робот Škoda. Сдвиг ей не страшен.
 
 **Запись движения.** Робот повторяет заранее записанную траекторию. Он точен, пока деталь лежит там, где лежала при записи. Сдвиг на пять сантиметров означает **промах или удар**.
@@ -13578,10 +13610,10 @@ URL: https://cryptoczechia.com/ru/stati/robot-skoda-900-kg-smena-chto-ostalos-ly
 
 Цифры BMW за примерно десять месяцев:
 
-- **30 000+** автомобилей BMW X3: робот поддерживал их производство;
-- **10 часов**: такими сменами он работал с понедельника по пятницу;
-- **90 000+** деталей прошло через его руки;
-- **1,2 млн** шагов и около **1 250** часов работы.
+- **30 000+** автомобилей BMW X3, производство которых поддерживал робот
+- **10 часов** длилась его смена, с понедельника по пятницу
+- **90 000+** деталей прошло через его руки
+- **1,2 млн** шагов и около 1 250 часов работы
 
 Машины он не собирал, а поддерживал производство одной операцией. «Миллиметровая» точность у BMW осталась без числа и времени цикла, а удалённо ли им управляли, источник не говорит. Сама Figure называет 11 месяцев, поэтому мы пишем «около десяти месяцев, по данным BMW».
 
@@ -13590,6 +13622,16 @@ URL: https://cryptoczechia.com/ru/stati/robot-skoda-900-kg-smena-chto-ostalos-ly
 ## Что говорит статистика
 
 Международная федерация робототехники (IFR) 12 ноября 2026 года опубликовала плотность роботов за 2025 год: **число промышленных роботов на 10 000 работников** обрабатывающей промышленности.
+
+Промышленных роботов на 10 000 работников обрабатывающей промышленности, 2025 год. Источник: IFR.
+- Южная Корея: 1 066 (место 1)
+- Сингапур: 873 (место 2)
+- Германия: 469 (место 3)
+- Япония: 452 (место 4)
+- США: 323 (место 8)
+- ЕС (27 стран): 240 (место не указано)
+- Китай: 193 (место 19)
+- Среднее по миру: 152
 
 В среднем по миру 152 робота на 10 000 работников. В ЕС плотность выросла примерно на 35 % с 2020 по 2025 год. Чехии в этом релизе нет, и места мы ей не назначаем. Число 216 за 2024 год из другого отчёта, где мировое среднее было иным (132), так что смешивать его с таблицей нельзя.
 
