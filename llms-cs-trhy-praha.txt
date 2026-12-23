@@ -258,6 +258,77 @@ Sources:
 
 ---
 
+## Převody peněz o Vánocích 2026: co dorazí od 24.12. do 1.1. a co se zasekne do 4. ledna
+URL: https://cryptoczechia.com/cs/clanky/platby-o-svatcich-2026-prevody-okamzite-platby/ | Category: banky | Updated: 2026-12-23
+
+Večer 23. prosince zavíráte notebook a vzpomenete si: nájem na leden „do prvního“, faktura od řemeslníka splatná „do 24.12.“ a v aplikaci banky u obou platby svítí „odesláno“. Ráno se ukáže, že pronajímatel nic nedostal. Banka se nespletla: od čtvrtka 24. prosince do neděle 27. se v Česku běžné mezibankovní převody prostě nezpracovávají.
+
+Tento text je jen o převodech a termínech připsání. Obchody, směnárny a hotovost jsme rozebrali v [průvodci penězi v Praze o Vánocích](https://cryptoczechia.com/cs/clanky/penize-v-praze-o-vanocich-2026-smenarny-karty-bankomaty/) a v článku o [otevírací době obchodů](https://cryptoczechia.com/cs/clanky/oteviraci-doba-obchodu-vanoce-2026/), Silvestr ve městě je v textu [Silvestr v Praze 2026](https://cryptoczechia.com/cs/clanky/silvestr-praha-2026-ohnostroj-mhd-co-je-otevreno/).
+
+> **Stručně:** od 24. do 27. 12. a 1. 1. běžné převody mezi bankami stojí, okamžité platby v korunách jedou 24/7 a na Silvestra banky běžné platby přijímají jen do poledne nebo časného odpoledne (KB+ do 12:00, Air Bank do 13:30, ČSOB online do 14:00). Co musí být na účtu příjemce včas, pošlete do 23. 12. nebo použijte okamžitou platbu. Zákon považuje dluh za splněný, když jsou peníze připsány na účet banky věřitele, ne když kliknete na „odeslat“.
+
+Key facts: 4 dny - v řadě (24.–27. 12.) bez běžných mezibankovních plateb; 24/7 - okamžité platby i o svátcích (ČNB); 30. 12. - Raiffeisenbank: poslední den běžné platby v roce 2026; 12:00–14:30 - 31. 12.: online uzávěrky v KB, Air Bank, ČSOB a RB (expres)
+
+## 🎄 Proč převody stojí: jak funguje CERTIS
+
+Peníze mezi českými bankami tečou přes systém CERTIS, který provozuje Česká národní banka. Podle [přílohy č. 3 Pravidel CERTIS](https://www.cnb.cz/export/sites/cnb/cs/platebni-styk/.galleries/certis/download/pravidla_CERTIS_priloha_03.pdf) je provozním dnem každý kalendářní den, který není dnem pracovního klidu nebo pracovního volna. Účetní den začíná v 17:00 předchozího pracovního dne a končí v 16:00 pracovního dne, zúčtování běžných plateb probíhá od 0:00 do 16:00. [Popis systému na webu ČNB](https://www.cnb.cz/cs/platebni-styk/certis/popis-systemu-certis/) to potvrzuje a dodává, že okamžité platby se zúčtovávají 24 hodin denně.
+
+Které dny jsou v prosinci a lednu dny klidu, říká [zákon 245/2000 Sb.](https://www.zakonyprolidi.cz/cs/2000-245): Štědrý den (24.12.), 1. a 2. svátek vánoční (25. a 26.12.) a Nový rok (1.1.) jsou ostatní svátky (§ 2) a ty jsou dny pracovního klidu (§ 3). Silvestr, 31. prosince, svátek není, takže pro CERTIS je to běžný pracovní den, i když banky zavírají pobočky a přijímání příkazů dřív.
+
+Hotovou tabulku ČNB s termíny zavření CERTIS na rok 2026 jsem na webu nenašel. Data výše jsou proto odvozená z pravidel a zákona, ne přečtená z hotového kalendáře. V roce 2026 vychází: 24.12. čtvrtek, 25.12. pátek, 26.12. sobota, 1.1.2027 pátek.
+
+Teď lhůty. Podle [zákona o platebním styku 370/2017 Sb., § 169](https://www.zakonyprolidi.cz/cs/2017-370) musí banka plátce zajistit připsání částky na účet banky příjemce nejpozději do konce následujícího pracovního dne po přijetí platebního příkazu. Přijde-li příkaz mimo provozní dobu banky, považuje se podle § 158 odst. 3 za přijatý na začátku její další provozní doby. [ČNB ve schématu převodu](https://www.cnb.cz/cs/platebni-styk/certis/prubeh-mezibankovniho-prevodu-peneznich-prostredku-uhrady-v-ceskych-korunach-czk/) dodává, že okamžik přijetí určuje banka ve smluvních podmínkách a banka příjemce musí peníze klientovi připsat neprodleně po připsání v CERTIS. V praxi většinou dorazí týž den. „Většinou“ ale není záruka a zákon slibuje jen tento strop.
+
+## ⏰ Tabulka po dnech: co se kdy zúčtuje
+
+Tabulka vychází ze zákona 245/2000, pravidel CERTIS a prosincových zpráv bank za rok 2026. Lhůty „podle zákona“ jsou strop, ne předpověď: častěji platba projde týž den.
+
+| Datum | Den | Stav | Co se děje s platbami |
+|---|---|---|---|
+| 22.12. | úterý | pracovní | Vše podle běžného režimu banky. Pobočky RB a ČSOB fungují (21.–23. 12. jako obvykle) |
+| 23.12. | středa | pracovní | Poslední běžný pracovní den do 28.12. Platba přijatá do interní uzávěrky banky odejde přes CERTIS hned. Přijatá později se bere jako přijatá 28.12. |
+| 24.12. | čtvrtek | Štědrý den, klid | CERTIS běžné platby nezpracovává. Okamžité platby jedou. Pobočky KB, RB, ČSOB zavřené |
+| 25.12. | pátek | 1. svátek vánoční | Stejné |
+| 26.12. | sobota | 2. svátek vánoční, připadl na sobotu | Stejné |
+| 27.12. | neděle | víkend | Stejné. Pobočky ČSOB zavřené 24.–27. 12. |
+| 28.12. | pondělí | pracovní | Nahromaděné platby se berou do zpracování. Podle zákona připsání na účet banky příjemce nejpozději do konce úterý 29.12. |
+| 29.12. | úterý | pracovní | RB: poslední den pro příkazy k inkasu (do 24:00 na víceměnových účtech, do 18:00 na jednoměnových). ČSOB: poslední den na poště |
+| 30.12. | středa | pracovní | Raiffeisenbank: poslední den běžné platby do roku 2026 (do 24:00) |
+| 31.12. | čtvrtek | pracovní, ne svátek | Krátký den: KB+ do 12:00, Air Bank do 13:30, ČSOB online do 14:00, expres RB do 14:00 a KB do 14:30. Okamžité platby u RB do 23:59 |
+| 1.1. | pátek | Nový rok, klid | CERTIS stojí. Okamžité platby jedou. Pobočky zavřené |
+| 2.–3.1. | sobota, neděle | víkend | Stejné |
+| 4.1. | pondělí | pracovní | První pracovní den 2027. Zpracují se platby podané po uzávěrkách 31.12. Strop podle zákona: konec úterý 5.1. |
+
+Z tabulky plyne jednoduché pravidlo: mezi středečním večerem 23. 12. a pondělním ránem 28. 12. se běžné převody mezi bankami nehnou vůbec. Má-li platba splatnost „do 24.12.“, musí být na účtu příjemce do 23.12.
+
+## ⚡ Okamžité platby: co umí a co ne
+
+[ČNB uvádí](https://www.cnb.cz/cs/platebni-styk/certis/okamzite-platby/), že okamžité platby jedou „po celý rok, 24 hodin denně, ve všední dny, o víkendech i o svátcích“ a peníze dorazí během několika sekund. Jde o jednorázové převody v českých korunách mezi klienty českých bank. Maximální limit jedné platby v systému je 2,5 mil. Kč, banka ale může klientovi nastavit nižší. Dnes se netýkají hromadných plateb ani trvalých příkazů, takže nájem nastavený trvalým příkazem jimi nenahradíte: potřebujete samostatný jednorázový převod.
+
+Co banky potvrdily pro prosinec 2026:
+
+Full article: https://cryptoczechia.com/cs/clanky/platby-o-svatcich-2026-prevody-okamzite-platby/
+
+Sources:
+- [přílohy č. 3 Pravidel CERTIS](https://www.cnb.cz/export/sites/cnb/cs/platebni-styk/.galleries/certis/download/pravidla_CERTIS_priloha_03.pdf)
+- [Popis systému na webu ČNB](https://www.cnb.cz/cs/platebni-styk/certis/popis-systemu-certis/)
+- [zákon 245/2000 Sb.](https://www.zakonyprolidi.cz/cs/2000-245)
+- [zákona o platebním styku 370/2017 Sb., § 169](https://www.zakonyprolidi.cz/cs/2017-370)
+- [ČNB ve schématu převodu](https://www.cnb.cz/cs/platebni-styk/certis/prubeh-mezibankovniho-prevodu-peneznich-prostredku-uhrady-v-ceskych-korunach-czk/)
+- [ČNB uvádí](https://www.cnb.cz/cs/platebni-styk/certis/okamzite-platby/)
+- [Nařízení (EU) 2024/886](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202400886)
+- [Občanský zákoník, § 1957](https://www.zakonyprolidi.cz/cs/2012-89)
+- [Zákoník práce, § 141](https://www.zakonyprolidi.cz/cs/2006-262)
+- [Stránka banky](https://www.airbank.cz/co-vas-nejvic-zajima/okamzite-platby/)
+- [zprávy KB ze 7.12.](https://www.fxstreet.cz/zpravodajstvi-211697.html)
+- [zprávy banky z 14.12.](https://www.fxstreet.cz/zpravodajstvi-211988.html)
+- [Tisková zpráva z 16.12.](https://zpravy.kurzy.cz/886103-skupina-csob-provozni-doba-pobocek-a-platby-do-konce-roku-2026/)
+- [Air Bank výslovně píše](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/)
+- [podle Aktuálně.cz](https://zpravy.aktualne.cz/ekonomika/nespolehejte-se-na-okamzite-platby-jak-prevedou-banky-penize-na-konci-roku/r~aaa2993fcfde9c03c502c326484bb723/?lp=1)
+- [zpráva z prosince 2025](https://www.fio.cz/spolecnost-fio/media/aktuality/318460-platby-a-oteviraci-doba-pobocek-na-konci-roku-2025)
+
+---
+
 ## Speciál 5: benzin bez stropu, past vnitra a starý telefon místo peněženky
 URL: https://cryptoczechia.com/cs/clanky/vydani-5-benzin-bez-stropu-past-vnitra-2026/ | Category: praha | Updated: 2026-12-23
 
@@ -2344,40 +2415,5 @@ Sources:
 - [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud...](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
 - [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
 - [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
-
----
-
-## Ethereum Foundation varuje před křivkou BN254: ohrožuje SNARK systémy, ale běžný ETH a síť L1 jsou v bezpečí
-URL: https://cryptoczechia.com/cs/clanky/ethereum-foundation-varovani-krivka-bn254-bezpecnost-2026/ | Category: bezpecnost | Updated: 2026-12-06
-
-**Výzkumníci Ethereum Foundation Justin Drake a Antonio Sanso 6. prosince 2026 zveřejnili bezpečnostní varování: eliptická křivka BN254 musí být nově považována za nezabezpečenou, a to i proti klasickým (nekvantovým) útočníkům.** Varování se týká systémů založených na SNARK důkazech nad BN254 — nikoli základní vrstvy [Etherea](https://cryptoczechia.com/cs/kurz-ethereum/).
-
-## Je ohrožena hlavní síť Ethereum (L1) nebo běžný ETH v peněžence?
-
-Ne. Ethereum Foundation výslovně uvádí, že **Ethereum L1 není v ohrožení** a ETH ani tokeny uložené v běžných peněženkách nejsou zasaženy a nevyžadují žádnou akci. Problém se týká výhradně protokolů, rollupů, mostů a soukromých nástrojů, které pro své SNARK důkazy spoléhají na křivku BN254.
-
-## Co by měli udělat uživatelé protokolů využívajících BN254?
-
-Ethereum Foundation doporučuje uživatelům Tornado Cash v příštích týdnech **v klidu a bez paniky vybrat prostředky** (jeden výběr na každý vklad). Pro bezpečný postup uvádí čtyři pravidla:
-
-- **Vybírejte na vlastní peněženku**, nad kterou máte plnou kontrolu.
-- **Pro zachování soukromí použijte pro každý výběr novou adresu.**
-- **Nikdy s nikým nesdílejte svou poznámku (note)** — je to klíč k vašemu vkladu a žádná legitimní služba si ji nevyžádá.
-- **Pozor na falešné weby a „záchranné služby“:** poznámku zadávejte pouze do ověřeného rozhraní, kterému důvěřujete.
-
-Na křivce BN254 jsou závislá i další řešení pro soukromí, například **RAILGUN** a **Privacy Pools**. Jejich uživatelé by měli sledovat oficiální pokyny příslušných týmů. Vývojáři rollupů, mostů a aplikací využívajících BN254 důkazy na libovolném blockchainu mají přezkoumat svou vícevrstvou ochranu (*defence in depth*); většina aplikací na Ethereu však zůstává nedotčena.
-
-Pokud si chcete ověřit základy bezpečné úschovy kryptoměn, podívejte se na náš průvodce [hardwarová vs. úschovní peněženka](https://cryptoczechia.com/cs/clanky/krypto-penezenka/) a přehled [nejčastějších kryptopodvodů v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/). Triky s podvrženými adresami a QR kódy popisujeme v článku [Podvody s QR kódem a address poisoning](https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/), všechna varování najdete v rubrice [Bezpečnost](https://cryptoczechia.com/cs/kategorie/bezpecnost/).
-
-*Tento článek má pouze informativní charakter a nepředstavuje investiční ani právní poradenství.*
-
-## Zdroje
-
-- [Ethereum Foundation Blog: A security warning about the BN254 curve (6. 12. 2026, Justin Drake & Antonio Sanso)](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
-- [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Withdraw, 06.12.2026](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
-
-Sources:
-- [Ethereum Foundation Blog: A security warning about the BN254 curve (6. 12. 2026, Justin...](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
-- [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Wi...](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
 
 ---

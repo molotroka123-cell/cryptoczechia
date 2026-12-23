@@ -61,6 +61,7 @@ Latest update: 23 December 2026. Authored by the CryptoCzechia editorial team.
 ### AI
 - [AI in 2026: what it changed in Czechia and in crypto, and what to expect in 2027](https://cryptoczechia.com/articles/ai-in-czechia-2026-review-crypto-forecasts-2027/): How AI changed life in Czechia in 2026: who uses it, jobs and prices, deepfake scams, AI and crypto, and what official forecasts say for 2027.
 ### Banking & ETF
+- [Bank Transfers in Czechia at Christmas 2026: What Arrives 24 Dec to 1 Jan and What Waits Until 4 January](https://cryptoczechia.com/articles/bank-transfers-czech-republic-holidays-2026/): When bank transfers, instant payments and SEPA go through in Czechia 24 Dec to 1 Jan: CERTIS closed days, bank cut-offs on 31 Dec, rent, invoices, crypto.
 - [Cash limits in the Czech Republic 2026: CZK 270,000 a day, EUR 10,000 at the border and what changes in 2027](https://cryptoczechia.com/articles/cash-limits-czech-republic-2026/): How much cash you can pay in Czechia (CZK 270,000 a day to one payee), when to declare cash at the EU border and what the EU cash cap changes from 2027.
 ### Markets
 - [What Is Bitcoin? A Plain-English Guide for Beginners](https://cryptoczechia.com/articles/what-is-bitcoin/): What is bitcoin, who created it and how does it work? A plain guide for beginners: basics, risks, Czech rules and a safe first step. Not advice.
@@ -166,6 +167,7 @@ Latest update: 23 December 2026. Authored by the CryptoCzechia editorial team.
 ### AI
 - [Umělá inteligence v roce 2026: co změnila v Česku a v kryptu a co čekat v roce 2027](https://cryptoczechia.com/cs/clanky/ai-v-cesku-rok-2026-kryptomeny-prognozy-2027/): Rok s umělou inteligencí pro obyvatele Česka: kdo ji používá, co práce a ceny, podvodná videa, AI a kryptoměny a oficiální předpovědi na rok 2027.
 ### Banky a ETF
+- [Převody peněz o Vánocích 2026: co dorazí od 24.12. do 1.1. a co se zasekne do 4. ledna](https://cryptoczechia.com/cs/clanky/platby-o-svatcich-2026-prevody-okamzite-platby/): Kdy v Česku projdou převody, okamžité platby a SEPA od 24.12. do 1.1.: dny bez CERTIS, uzávěrky bank na Silvestra, nájem, faktury a výběr z kryptoburzy.
 - [Limity hotovosti v Česku 2026: 270 000 Kč denně, 10 000 eur na hranici a co se změní v roce 2027](https://cryptoczechia.com/cs/clanky/limity-hotovosti-v-cesku-2026/): Kolik lze v Česku zaplatit v hotovosti (270 000 Kč denně jednomu příjemci), kdy hlásit hotovost na hranici EU a co přinese limit EU od roku 2027.
 ### Trhy
 - [Co je bitcoin? Jednoduchý průvodce pro začátečníky](https://cryptoczechia.com/cs/clanky/co-je-bitcoin/): Co je bitcoin, kdo ho vytvořil a jak funguje. Srozumitelně pro začátečníky i seniory: základy, rizika, česká pravidla a bezpečný první krok.
@@ -274,6 +276,7 @@ Latest update: 23 December 2026. Authored by the CryptoCzechia editorial team.
 ### ИИ
 - [ИИ в 2026 году: что он изменил в Чехии и в крипте и чего ждать в 2027](https://cryptoczechia.com/ru/stati/ii-itogi-goda-2026-chehiya-kripta-prognozy-2027/): Итоги года ИИ для жителей Чехии: кто им пользуется, что с работой и ценами, мошенники с поддельными видео, ИИ и криптовалюты, прогнозы на 2027 год.
 ### Банки и ETF
+- [Переводы в Чехии в праздники 2026: что дойдёт с 24.12 по 1.01, а что застрянет до 4 января](https://cryptoczechia.com/ru/stati/perevody-v-chehii-v-prazdniki-2026-bank-sepa/): Когда в Чехии проходят переводы, okamžité platby и SEPA с 24.12 по 1.01: дни без CERTIS, сроки банков на 31.12, зарплата, аренда, счета и крипта.
 - [Лимиты наличных в Чехии 2026: 270 000 крон в день, 10 000 евро на границе и что изменится в 2027 году](https://cryptoczechia.com/ru/stati/limity-nalichnyh-v-chehii-2026/): Сколько можно заплатить наличными в Чехии (270 000 Kč в день одному получателю), когда декларировать наличные на границе ЕС и что меняет лимит ЕС с 2027.
 ### Рынки
 - [Пора узнать, что такое биткоин: простой гид с нуля](https://cryptoczechia.com/ru/stati/chto-takoe-bitkoin/): Что такое биткоин, кто его создал и как он работает: простыми словами для новичков и старшего возраста. Риски, правила в Чехии и первый шаг.
@@ -356,11 +359,11 @@ Latest update: 23 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Modular AI Reference Shards (100–200 KB each, recommended for RAG)
 - [English Guides: Crypto Tax, MiCA Regulation & Research (234 KB)](https://cryptoczechia.com/llms-en-tax-reg.txt)
-- [English Guides: Markets, Czech Banks, Security & Prague Life (240 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
+- [English Guides: Markets, Czech Banks, Security & Prague Life (235 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
 - [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (242 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
-- [České průvodce: Trhy, banky, bezpečnost a život v Praze (235 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
+- [České průvodce: Trhy, banky, bezpečnost a život v Praze (240 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
 - [Русские гайды: Налоги на крипту, MiCA регулирование и исследования (235 KB)](https://cryptoczechia.com/llms-ru-nalogi-regulirovanie.txt)
-- [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (244 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)
+- [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (237 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)
 
 ## Pages
 - [Full-text AI index (llms-full.txt)](https://cryptoczechia.com/llms-full.txt): complete plain-text guides in EN, CS and RU for AI search and RAG

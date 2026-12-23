@@ -252,6 +252,73 @@ Sources:
 
 ---
 
+## Bank Transfers in Czechia at Christmas 2026: What Arrives 24 Dec to 1 Jan and What Waits Until 4 January
+URL: https://cryptoczechia.com/articles/bank-transfers-czech-republic-holidays-2026/ | Category: banky | Updated: 2026-12-23
+
+It is the evening of 23 December, you close the laptop and remember: January rent "by the 1st", a tradesman's invoice due "by 24 Dec", and in your banking app both payments say "sent". By morning the landlord has received nothing. The bank did not make a mistake: from Thursday 24 December to Sunday 27th, regular interbank transfers in Czechia are simply not processed.
+
+This article is only about transfers and settlement dates. Shops, exchange offices and cash are covered in our [Prague money guide for Christmas](https://cryptoczechia.com/articles/prague-money-guide-christmas-2026/) and in [shop opening hours](https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/), and the evening of 31 December in the city is in [New Year's Eve in Prague 2026](https://cryptoczechia.com/articles/new-years-eve-prague-2026-fireworks-transport-what-is-open/).
+
+> **In short:** on 24-27 Dec and 1 Jan regular transfers between banks stand still, instant payments in crowns run 24/7, and on New Year's Eve banks take regular payments only until noon or early afternoon (KB+ until 12:00, Air Bank until 13:30, ČSOB online until 14:00). Anything that must be on the recipient's account on time should go by 23 Dec, or as an instant payment. The law treats a debt as paid when the money is credited to the creditor's bank, not when you press "send".
+
+Key facts: 4 days - in a row (24-27 Dec) without regular interbank payments; 24/7 - instant payments, holidays included (ČNB); 30 Dec - Raiffeisenbank: last day for a regular payment in 2026; 12:00-14:30 - 31 Dec online cut-offs at KB, Air Bank, ČSOB and RB (express)
+
+## 🎄 Why transfers stop: how CERTIS works
+
+Money between Czech banks moves through CERTIS, run by the Czech National Bank (ČNB). Under [Annex 3 to the CERTIS Rules](https://www.cnb.cz/export/sites/cnb/cs/platebni-styk/.galleries/certis/download/pravidla_CERTIS_priloha_03.pdf), an operating day is every calendar day that is not a day of rest or a non-working day in Czechia. The accounting day runs from 17:00 on the previous working day to 16:00 on the working day, and regular payments are settled from 0:00 to 16:00. The [system description on the ČNB site](https://www.cnb.cz/cs/platebni-styk/certis/popis-systemu-certis/) says the same and adds that instant payments are settled 24 hours a day.
+
+Which days in December and January are days of rest is set by [Act 245/2000](https://www.zakonyprolidi.cz/cs/2000-245): Christmas Eve (24 Dec), the first and second Christmas holidays (25 and 26 Dec) and New Year's Day (1 Jan) are "other holidays" (§ 2), and those are days of rest (§ 3). New Year's Eve, 31 December, is not a holiday, so for CERTIS it is an ordinary working day, even though banks close branches and stop taking orders early.
+
+I did not find a ready-made ČNB table of CERTIS closing dates for 2026. The dates above are therefore derived from the rules and the law, not read from a finished calendar. For 2026 that gives: 24 Dec Thursday, 25 Dec Friday, 26 Dec Saturday, 1 Jan 2027 Friday.
+
+Now the deadlines. Under the [Payment Systems Act 370/2017, § 169](https://www.zakonyprolidi.cz/cs/2017-370), the payer's bank must make sure the amount is credited to the recipient bank's account no later than the end of the next business day after it receives the payment order. If the order arrives outside the bank's operating hours, § 158 odst. 3 treats it as received at the start of the next operating period. [ČNB's transfer diagram](https://www.cnb.cz/cs/platebni-styk/certis/prubeh-mezibankovniho-prevodu-peneznich-prostredku-uhrady-v-ceskych-korunach-czk/) adds that the moment of receipt is defined by the bank in its terms, and the recipient's bank must credit the client without delay once the money has reached it in CERTIS. In practice the money usually arrives the same day. "Usually" is not a guarantee, and the law promises only that ceiling.
+
+## ⏰ Day by day: what settles when
+
+The table rests on Act 245/2000, the CERTIS rules and the banks' December 2026 notices. "By law" deadlines are a ceiling, not a forecast: more often the payment goes through the same day.
+
+| Date | Day | Status | What happens to payments |
+|---|---|---|---|
+| 22 Dec | Tuesday | working day | Normal bank schedule. RB and ČSOB branches open (21-23 Dec as usual) |
+| 23 Dec | Wednesday | working day | Last regular working day until 28 Dec. A payment accepted before the bank's internal cut-off goes through CERTIS at once. One accepted later counts as received on 28 Dec |
+| 24 Dec | Thursday | Christmas Eve, day of rest | CERTIS does not process regular payments. Instant payments run. KB, RB, ČSOB branches closed |
+| 25 Dec | Friday | 1st Christmas holiday | Same |
+| 26 Dec | Saturday | 2nd Christmas holiday, falls on a Saturday | Same |
+| 27 Dec | Sunday | weekend | Same. ČSOB branches closed 24-27 Dec |
+| 28 Dec | Monday | working day | Accumulated payments are taken into processing. By law, credit to the recipient's bank by the end of Tuesday 29 Dec at the latest |
+| 29 Dec | Tuesday | working day | RB: last day for direct debit orders (24:00 on multi-currency accounts, 18:00 on single-currency). ČSOB: last day at the post office |
+| 30 Dec | Wednesday | working day | Raiffeisenbank: last day for a regular payment into 2026 (until 24:00) |
+| 31 Dec | Thursday | working day, not a holiday | Short day: KB+ until 12:00, Air Bank 13:30, ČSOB online 14:00, RB express 14:00 and KB express 14:30. RB instant payments until 23:59 |
+| 1 Jan | Friday | New Year's Day, day of rest | CERTIS stands still. Instant payments run. Branches closed |
+| 2-3 Jan | Saturday, Sunday | weekend | Same |
+| 4 Jan | Monday | working day | First working day of 2027. Payments submitted after the 31 Dec cut-offs are processed. Legal ceiling: end of Tuesday 5 Jan |
+
+The table gives a simple rule: between Wednesday evening 23 Dec and Monday morning 28 Dec, regular transfers between banks do not move at all. If a payment is due "by 24 Dec", it must be on the recipient's account by 23 Dec.
+
+## ⚡ Instant payments: what they can and cannot do
+
+Full article: https://cryptoczechia.com/articles/bank-transfers-czech-republic-holidays-2026/
+
+Sources:
+- [Annex 3 to the CERTIS Rules](https://www.cnb.cz/export/sites/cnb/cs/platebni-styk/.galleries/certis/download/pravidla_CERTIS_priloha_03.pdf)
+- [system description on the ČNB site](https://www.cnb.cz/cs/platebni-styk/certis/popis-systemu-certis/)
+- [Act 245/2000](https://www.zakonyprolidi.cz/cs/2000-245)
+- [Payment Systems Act 370/2017, § 169](https://www.zakonyprolidi.cz/cs/2017-370)
+- [ČNB's transfer diagram](https://www.cnb.cz/cs/platebni-styk/certis/prubeh-mezibankovniho-prevodu-peneznich-prostredku-uhrady-v-ceskych-korunach-czk/)
+- [ČNB states](https://www.cnb.cz/cs/platebni-styk/certis/okamzite-platby/)
+- [Regulation (EU) 2024/886](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202400886)
+- [Civil Code, § 1957](https://www.zakonyprolidi.cz/cs/2012-89)
+- [Labour Code, § 141](https://www.zakonyprolidi.cz/cs/2006-262)
+- [The bank's page](https://www.airbank.cz/co-vas-nejvic-zajima/okamzite-platby/)
+- [KB's notice of 7 Dec](https://www.fxstreet.cz/zpravodajstvi-211697.html)
+- [the bank's notice of 14 Dec](https://www.fxstreet.cz/zpravodajstvi-211988.html)
+- [press release of 16 Dec](https://zpravy.kurzy.cz/886103-skupina-csob-provozni-doba-pobocek-a-platby-do-konce-roku-2026/)
+- [Air Bank says outright](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/)
+- [as reported by Aktuálně.cz](https://zpravy.aktualne.cz/ekonomika/nespolehejte-se-na-okamzite-platby-jak-prevedou-banky-penize-na-konci-roku/r~aaa2993fcfde9c03c502c326484bb723/?lp=1)
+- [notice from December 2025](https://www.fio.cz/spolecnost-fio/media/aktuality/318460-platby-a-oteviraci-doba-pobocek-na-konci-roku-2025)
+
+---
+
 ## Special issue 5: fuel caps end, a permit trap and an old phone as a wallet
 URL: https://cryptoczechia.com/articles/issue-5-fuel-caps-end-czech-permit-trap-2026/ | Category: praha | Updated: 2026-12-23
 
@@ -2344,168 +2411,5 @@ Sources:
 - [Signal: Triple Ratchet, SPQR (2025)](https://signal.org/blog/spqr/)
 - [Mastercard: Migration to post-quantum cryptography, white paper (2025)](https://www.mastercard.com/content/dam/mccom/shared/news-and-trends/stories/2025/quantum-explainer-and-white-paper/Migration-to-post-quantum-cryptography-WhitePaper_2025.pdf)
 - [Four Week MBA: 6.26M Bitcoin sit in quantum-exposed addresses](https://fourweekmba.com/ai-6-26m-bitcoin-sit-in-quantum-exposed-addresses-worth-331b/)
-
----
-
-## Czech shop opening hours at Christmas and New Year 2026: what is closed and what is open
-URL: https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/ | Category: praha | Updated: 2026-12-20
-
-You are queuing at the supermarket at 11:50 on 24 December, the trolley is full, and the announcement has already started: we are closing in a few minutes. Sound familiar? This year *Štědrý den* falls on a Thursday, so you will see exactly this scene in almost every town.
-
-**Shops with a sales area over 200 m² must close at 12:00 on 24 December 2026, and stay closed all day on 25 and 26 December and 1 January 2027.** That is what [Act No. 223/2016 Sb.](https://www.zakonyprolidi.cz/cs/2016-223) on sales hours says. The law sets no restriction for 31 December.
-
-Chains close earlier: Lidl at 11:30 on 24 December, Billa, Kaufland, Tesco and Globus at 11:45, and Penny stays closed all day. On 31 December Lidl and Billa trade until 17:00, Kaufland and Tesco until 18:00. These hours come from the e15.cz roundup of 15 December 2026, so check your own store before you go.
-
-## 🛒 What the law actually bans
-
-The sales hours act (*zákon o prodejní době*) bans retail trade on a few days a year. In December and January those are 25 December (*1. svátek vánoční*), 26 December (*2. svátek vánoční*) and 1 January. The other banned days in the calendar are Easter Monday, 8 May, 28 September and 28 October.
-
-24 December has its own rule: trading is not allowed from 12:00 until midnight. Shops open as usual in the morning, and many chains close even earlier. Kaufland, for example, stops selling at 11:45.
-
-The ban covers retail. Wholesale warehouses were taken out of the law, and online shops are not affected, so grocery delivery is possible on these days (each has its own schedule). One detail people rarely remember: pawnshops, second-hand shops and buy-up points follow the same rules regardless of size.
-
-## Who may stay open
-
-The law lists exceptions. The ban does not apply to:
-
-- shops with a sales area of up to 200 m² inclusive, meaning small food shops, corner shops and automated 24/7 shops;
-- petrol stations (*čerpací stanice*);
-- pharmacies, including on-duty ones;
-- shops at places with heavy passenger traffic: railway stations, bus stations and airports;
-- shops in medical facilities.
-
-The key word here is "may". The law lets these outlets open but does not oblige them to, and the owner sets the hours, so check a map app or the website first.
-
-## ⏰ Table of dates
-
-| Date | Large shops (over 200 m²) | Shops up to 200 m², petrol stations, pharmacies, stations |
-|---|---|---|
-| Wed, 23 December | open as usual | open |
-| Thu, 24 December | until 12:00 (Lidl 11:30; Billa, Kaufland, Tesco 11:45; Penny closed) | may open all day, owner sets hours |
-| Fri, 25 December | closed | may open, owner sets hours |
-| Sat, 26 December | closed | may open, owner sets hours |
-| 27 – 30 December | open as usual | open |
-| Thu, 31 December | not restricted by law, chains close early (Lidl, Billa 17:00; Kaufland, Tesco 18:00) | open on their usual schedule |
-| Fri, 1 January 2027 | closed | may open, owner sets hours |
-
-On 31 December chains shorten the day themselves: according to e15.cz, Lidl and Billa trade until 17:00, Kaufland, Tesco and Globus until 18:00. Check other chains' signs and websites. Lidl is closed on 1 January.
-
-## What this means in practice
-
-Do your main shop on Wednesday 23 December and on Thursday morning. Do not head to a big store after lunch on the 24th. Buy perishables (bread, milk, vegetables) on Thursday before 11:00, and get tins, drinks and gifts earlier. If tech is on your gift list, see [where to buy an iPhone in Prague and what it costs tax free](https://cryptoczechia.com/articles/where-to-buy-iphone-prague-prices-tax-free/).
-
-If you forget something, you still have petrol stations, on-duty pharmacies, small corner shops and shops at stations. Prices there are usually higher and the choice narrower. A holiday budget is easier to plan when you know [the minimum and average wage in Czechia in 2026, take-home](https://cryptoczechia.com/articles/czech-minimum-average-wage-2026-net-pay/). Parcels can be collected from parcel lockers around the clock, holidays included.
-
-If you are waiting for an online order, check the delivery date, since carriers do not work on holidays as they do on weekdays. And be doubly wary of any "parcel" SMS with a payment link. We covered how to tell a scam in the article [Christmas scams in Czechia](https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/), and the general warning signs are in [how to spot a scam SMS in Czechia](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/).
-
-## 🎄 Banks, post, transport
-
-**Banks.** Bank branches and Česká pošta often close or shorten hours on the holidays, so check with your bank. Ordinary interbank transfers are usually processed only on the next working day, while instant payments do work. If you need a bill paid on time, do not leave it until the evening of 23 December. It is also worth withdrawing holiday cash in advance, and if you are changing currency, check the official ČNB rate in our [currency converter](https://cryptoczechia.com/currency-converter/) and read [how exchange-office scams work and how to get your money back within three hours](https://cryptoczechia.com/articles/prague-exchange-rate-scam-how-to-get-money-back/).
-
-**Post.** Holiday hours depend on the branch: some are closed, others open until noon. Check yours on the Česká pošta website or app. The post office announces the last posting day for parcels to arrive before *Štědrý den* ahead of the holidays.
-
-**PID transport (Pražská integrovaná doprava).** According to the [PID Christmas and New Year operation notice](https://pid.cz/vanocni-a-novorocni-provoz-pid/):
-
-- 24 December: Saturday timetable, daytime tram and bus service until about 18:00, then the metro runs every 20 minutes until about midnight;
-- 25 December: Sunday timetable, daytime service from 7:00;
-- 26 December: Sunday timetable;
-- 31 December: holiday timetable, the metro runs extended hours until about 2:30 on 1 January, every 10 minutes;
-- 1 January 2027: Sunday timetable, daytime service from 7:00.
-
-The times on the site are approximate and may differ by type of transport. Check your own line in the app or on pid.cz. For tickets and payment rules, see [Prague metro tickets](https://cryptoczechia.com/articles/prague-metro-ticket-prices-how-to-buy/).
-
-Full article: https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/
-
-Sources:
-- [Act No. 223/2016 Sb.](https://www.zakonyprolidi.cz/cs/2016-223)
-- [Czech Trade Inspection (*Česká obchodní inspekce*, ČOI)](https://www.coi.gov.cz/)
-- [PID Christmas and New Year operation notice](https://pid.cz/vanocni-a-novorocni-provoz-pid/)
-
----
-
-## How to return or exchange a Christmas gift in the Czech Republic: 14 days, the receipt and your rights
-URL: https://cryptoczechia.com/articles/return-christmas-gift-czech-republic-14-days/ | Category: praha | Updated: 2026-12-20
-
-On 27 December the jumper your mother-in-law gave you turns out to be two sizes too small, and the receipt is in her handbag. What you can do depends on one question: where was the jumper bought?
-
-**You can return without giving a reason only what was bought at a distance (online or by phone), and for that the law gives you 14 days.** An ordinary shop has no such obligation, and the shop's own policy decides.
-
-The 14 days run from receipt of the parcel, not from Christmas Eve, and start counting the next day. A parcel received on 24 December can be returned until 7 January 2027.
-
-## 📦 Online purchase: 14 days to withdraw
-
-The right to withdraw from a distance contract is set out in [§ 1829 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89). The period is 14 days and you do not have to state a reason. For goods it runs from the day you, or a person you named (not the carrier), received the parcel, not from the day of the order. With several parcels, count from the last one.
-
-You can withdraw by any unambiguous statement to the seller (§ 1830): a letter or the form on the website. Send the goods back without delay, no later than 14 days after withdrawing. Handing the parcel in at the post office in time is enough (§ 1831).
-
-If the seller never told you about the right to withdraw, you get an extra year on top of the usual period (§ 1829).
-
-If the last day falls on a weekend or public holiday, the deadline moves to the next working day. It is enough to send the notice on the last day, but you must be able to prove you sent it. A longer "Christmas" period is a voluntary perk set by the e-shop, so what counts is what the seller wrote in its terms.
-
-## Who pays for postage and when you get your money back
-
-The seller returns all the money received, including delivery, without delay and no later than 14 days after withdrawal (§ 1832). If you chose a dearer delivery method than the cheapest offered, delivery is refunded at the cheapest price.
-
-You normally pay for return shipping, unless the seller failed to mention this before the purchase (§ 1832, para. 3). The seller may hold back the money until the goods arrive or you prove you sent them (§ 1832, para. 4).
-
-You may inspect and try the item, but not use it as your own: you are liable only for loss of value from handling beyond what is needed to judge the goods (§ 1833).
-
-## ⚖️ What you cannot return under this rule
-
-The exceptions are listed in § 1837. For gifts these matter most:
-
-- goods made to your order or to your specification (engraving, a printed mug, made-to-measure tailoring);
-- perishable food;
-- sealed goods that cannot be returned once opened for hygiene reasons (underwear, cosmetics), and sealed recordings or software you have opened;
-- tickets and services for a specific date: a concert, a weekend hotel stay;
-- digital content you started to download with your consent.
-
-## Ordinary shop: no law on returns
-
-Czech law does not oblige a shop to take back intact goods that simply did not suit. The ČOI says plainly that an ordinary shop purchase carries no 14-day right of withdrawal, and complaining to the inspectorate is pointless because the seller has broken no rule.
-
-Some chains announce their own December exchange policy, sometimes extended into January. Some refund the money, others issue a gift card or offer an exchange, so check the shop's website before you go. Which shops are open on the holidays themselves is covered in our piece on [Czech shop opening hours at Christmas and New Year](https://cryptoczechia.com/articles/czech-shop-opening-hours-christmas-2026/).
-
-## 🎁 The receipt and who may return a gift
-
-The right to withdraw belongs to the buyer, who made the contract. The recipient is not a party to it, so in practice the giver files the withdrawal, and a shop that accepts a return voluntarily usually asks for the receipt.
-
-Ask the giver for a gift receipt (*dárkový doklad*) or at least a photo of the ordinary one. For a complaint the receipt is not essential: a card statement, an order confirmation e-mail or a warranty card also proves the purchase. If the gift is pricey tech such as an iPhone, there is a separate piece on [iPhone prices in Prague and tax free](https://cryptoczechia.com/articles/where-to-buy-iphone-prague-prices-tax-free/).
-
-## Return versus complaint: two different things
-
-A return is for when the item is fine but does not suit you. A complaint (*reklamace*) is for when the item has a defect.
-
-A defect that appears within two years of receiving the goods can be raised with the seller (§ 2165). You choose between a replacement and a repair, unless that is impossible or disproportionately costly compared with the other option (§ 2169). If the defect is not fixed, keeps recurring or is serious, you can ask for a reasonable discount or withdraw from the contract (§ 2171). For a second-hand item the period can be shortened to one year (§ 2168). Ordinary wear is not a defect (§ 2167).
-
-The seller must confirm the complaint in writing and settle it within 30 days unless you agree on longer. After that you may withdraw from the contract or demand a discount (§ 19 of the Consumer Protection Act, 634/1992 Sb.), in shops and online alike.
-
-## Where you bought it and whether you can return it
-
-| Where bought | Return without a reason? | If the item is defective |
-|---|---|---|
-| Online shop | Yes, 14 days from receipt | Complaint, 2 years |
-| Ordinary shop | No, only if the shop promised it | Complaint, 2 years |
-| Made-to-order item (engraving, tailoring) | No | Complaint |
-| Concert ticket, hotel for a date | No | Depends on the terms |
-
-## From 1 January 2027: the withdrawal button
-
-Act No. 159/2026 Sb. adds § 1830a to the Civil Code. From 1 January 2027 e-shops must offer withdrawal by a button and confirm it in text form. It creates no new right, it only makes the existing one easier to use. Until then an e-mail or form works.
-
-## What to do
-
-- Ask the giver where the gift was bought: online or in a shop.
-- If online, count 14 days from receipt and send your withdrawal in writing.
-- If in a shop, check its exchange terms online, then go with the receipt.
-- If there is a defect, get written confirmation of the complaint and note the date.
-
-## If the shop refuses
-
-Full article: https://cryptoczechia.com/articles/return-christmas-gift-czech-republic-14-days/
-
-Sources:
-- [§ 1829 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89)
-- [ČOI](https://www.coi.gov.cz/pro-spotrebitele/mimosoudni-reseni-spotrebitelskych-sporu-adr/)
 
 ---
