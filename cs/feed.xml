@@ -6,7 +6,13 @@
   <description>Nezávislé zprávy o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, kurzy v korunách a bitcoin v Praze. Průvodce pro začátečníky.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Wed, 23 Dec 2026 08:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0100</lastBuildDate>
+  <item><title>Robot Škody přesune za směnu 900 kg. Co zbylo lidem v továrně</title><link>https://cryptoczechia.com/cs/clanky/robot-skoda-900-kg-za-smenu-co-zustalo-lidem/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/robot-skoda-900-kg-za-smenu-co-zustalo-lidem/</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate><category>AI</category>
+    <dc:creator>Kostiantyn Bunkovskyi</dc:creator><dc:creator>Roman Belkov (Procházka)</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-robotization-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Jeden tovární robot Škody z roku 2021, humanoid v BMW a hustota robotů podle IFR: které úkoly převzaly stroje a čím se zabývají lidé.</description></item>
   <item><title>Převody peněz o Vánocích 2026: co dorazí od 24.12. do 1.1. a co se zasekne do 4. ledna</title><link>https://cryptoczechia.com/cs/clanky/platby-o-svatcich-2026-prevody-okamzite-platby/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/platby-o-svatcich-2026-prevody-okamzite-platby/</guid>
     <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate><category>Banky a ETF</category>
@@ -552,7 +558,7 @@
     <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Regulace</category>
     <dc:creator>Kostiantyn Bunkovskyi</dc:creator>
     <media:content url="https://cryptoczechia.com/og/cs-licence.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>MiCA licence v Česku: jak ověřit licenci kryptoslužby v seznamech CASP ČNB (JERRS) a v registru ESMA. Povinná od 1. července 2026.</description></item>
+    <description>MiCA licence v Česku: jak ověřit licenci kryptoslužby v seznamech CASP ČNB (JERRS) a v registru ESMA.</description></item>
   <item><title>Stablecoiny v EU po MiCA: proč mizí USDT a co znamenají USDC a EURC</title><link>https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/</guid>
     <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Trhy</category>

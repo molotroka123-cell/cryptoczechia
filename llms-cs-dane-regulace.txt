@@ -1821,7 +1821,7 @@ Pro běžného uživatele to znamená jednoduchou otázku, kterou by si měl pol
 | Otázka | Odpověď |
 |---|---|
 | Nařízení | MiCA, nařízení (EU) 2023/1114 |
-| Licence povinná od | 1. července 2026 (konec přechodného období) |
+| Konec přechodného období v Česku | 1. července 2026 |
 | Český dohled | Česká národní banka (ČNB) podle zákona č. 31/2025 Sb. |
 | Posouzené žádosti k 1. 7. 2026 | 251 |
 | Povolení udělená k 1. 7. 2026 | 11 subjektům |
@@ -1861,7 +1861,7 @@ Značka aplikace a právnická osoba nejsou totéž. Mezinárodní skupiny mají
 
 ČNB vede **Seznamy regulovaných a registrovaných subjektů finančního trhu**, zkráceně JERRS (dostupné z adresy cnb.cz/cnb/jerrs). Pro kryptoaktiva jsou relevantní zejména:
 
-- seznam poskytovatelů služeb s kryptoaktivy s povolením podle čl. 62 MiCA (domácí CASP),
+- seznam poskytovatelů služeb s kryptoaktivy s povolením podle čl. 63 MiCA (domácí CASP),
 - seznam finančních institucí, které poskytování služeb oznámily podle čl. 60 MiCA,
 - seznam zahraničních poskytovatelů, kteří mohou v Česku působit.
 
@@ -1869,7 +1869,7 @@ Hledejte podle názvu nebo IČO. ČNB upozorňuje, že nově licencovaný subjek
 
 ### 3. Ověřte zahraniční firmu v registru ESMA
 
-Evropský orgán pro cenné papíry a trhy (**ESMA**) vede **prozatímní registr MiCA** (Interim MiCA Register). Ten má podobu souborů CSV ke stažení na stránce ESMA věnované MiCA a obsahuje mimo jiné seznam poskytovatelů služeb (CASP), vydavatelů stablecoinů, bílé knihy a také seznam **subjektů, které služby poskytují bez povolení**. U každého poskytovatele najdete domovský stát, dohledový orgán, identifikátor LEI, web a seznam států, kam služby „pasportuje“. Pokud tam chybí Česko, firma vám pravděpodobně nesmí služby nabízet.
+Evropský orgán pro cenné papíry a trhy (**ESMA**) vede **prozatímní registr MiCA** (Interim MiCA Register). Ten má podobu souborů CSV ke stažení na stránce ESMA věnované MiCA a obsahuje mimo jiné seznam poskytovatelů služeb (CASP), vydavatelů stablecoinů, bílé knihy a také seznam **subjektů, které služby poskytují bez povolení**. U každého poskytovatele najdete domovský stát, dohledový orgán, identifikátor LEI, web a seznam států, kam služby „pasportuje“. U zahraniční firmy ověřte, zda mezi hostitelskými státy figuruje Česko. U české firmy hledejte Česko jako domovský stát. V obou případech zkontrolujte rozsah služeb. Oprávnění ke směně za peníze samo o sobě nezahrnuje úschovu.
 
 ## ⚠️ Licence neznamená bezpečnou investici
 
@@ -1878,8 +1878,6 @@ Evropský orgán pro cenné papíry a trhy (**ESMA**) vede **prozatímní regist
 Stejná logika platí na trhu se stablecoiny: viz [co MiCA změnila u USDT, USDC a EURC](https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/). Jak se licencované platformy liší v praxi, ukazuje naše [srovnání burz pro české uživatele](https://cryptoczechia.com/cs/clanky/srovnani-kryptoburz-pro-cesko-2026/).
 
 ## Co dělat, když vaše služba licenci nemá
-
-Podle upozornění ČNB z 15. června 2026 musí poskytovatelé bez povolení ukončit činnost, informovat klienty a převést jejich kryptoaktiva a peníze k licencovanému poskytovateli nebo do peněženky pod kontrolou klienta. Pokud jste klientem takové služby:
 
 Full article: https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/
 

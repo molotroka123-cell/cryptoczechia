@@ -6,7 +6,13 @@
   <description>Крипто Чехия (CryptoCzechia): независимые новости и гиды о криптовалютах, налогах, лицензиях MiCA и ČNB, банках, рынках и финансах в Праге и Чехии.</description><language>ru</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Криптоновости Чехии</title><link>https://cryptoczechia.com/ru/</link></image>
-  <lastBuildDate>Wed, 23 Dec 2026 08:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0100</lastBuildDate>
+  <item><title>Робот Škoda за смену перекладывает 900 кг. Что осталось людям на заводе</title><link>https://cryptoczechia.com/ru/stati/robot-skoda-900-kg-smena-chto-ostalos-lyudyam/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/robot-skoda-900-kg-smena-chto-ostalos-lyudyam/</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate><category>ИИ</category>
+    <dc:creator>Константин Буньковский</dc:creator><dc:creator>Роман Белков (Прохазка)</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/ru-robotization-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Разбор одного заводского робота Škoda 2021 года, гуманоида BMW и плотности роботов в мире по данным IFR: какие задачи перешли машинам и чем занялись люди.</description></item>
   <item><title>Переводы в Чехии в праздники 2026: что дойдёт с 24.12 по 1.01, а что застрянет до 4 января</title><link>https://cryptoczechia.com/ru/stati/perevody-v-chehii-v-prazdniki-2026-bank-sepa/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/perevody-v-chehii-v-prazdniki-2026-bank-sepa/</guid>
     <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate><category>Банки и ETF</category>
@@ -576,7 +582,7 @@
     <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Регулирование</category>
     <dc:creator>Константин Буньковский</dc:creator>
     <media:content url="https://cryptoczechia.com/og/ru-licence.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
-    <description>Лицензия MiCA в Чехии: как проверить лицензию криптосервиса в списках CASP банка ČNB (JERRS) и в реестре ESMA. Она обязательна с 1 июля 2026 года.</description></item>
+    <description>Лицензия MiCA в Чехии: как проверить лицензию криптосервиса в списках ČNB (JERRS) и в реестре ESMA.</description></item>
   <item><title>Стейблкоины в ЕС после MiCA: почему исчезает USDT и что означают USDC и EURC</title><link>https://cryptoczechia.com/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/</guid>
     <pubDate>Mon, 30 Nov 2026 15:57:42 +0100</pubDate><category>Рынки</category>

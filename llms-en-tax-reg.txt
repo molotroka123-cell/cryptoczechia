@@ -1654,7 +1654,7 @@ For ordinary users, this boils down to one simple question to ask before every s
 | Question | Answer |
 |---|---|
 | Regulation | MiCA, Regulation (EU) 2023/1114 |
-| Licence compulsory since | 1 July 2026 (end of the transitional period) |
+| End of the Czech transitional period | 1 July 2026 |
 | Czech supervisor | Czech National Bank (ČNB), under Act No. 31/2025 Coll. |
 | Applications assessed by 1 July 2026 | 251 |
 | Entities authorised by 1 July 2026 | 11 |
@@ -1694,17 +1694,13 @@ An app's brand and the legal entity behind it are not the same thing. Internatio
 
 The ČNB maintains the **Lists of regulated and registered financial market entities**, known as JERRS (available at cnb.cz/cnb/jerrs). The most relevant for crypto-assets are:
 
-- the list of crypto-asset service providers authorised under Article 62 of MiCA (domestic CASPs),
+- the list of crypto-asset service providers authorised under Article 63 of MiCA (domestic CASPs),
 - the list of financial institutions that have notified the provision of services under Article 60 of MiCA,
 - the list of foreign providers that may operate in the Czech Republic.
 
 Search by name or company identification number (IČO). The ČNB points out that a newly licensed entity is entered in the list only after the decision becomes final. For a quicker start, our [list of licensed crypto providers in Czechia](https://cryptoczechia.com/licensed-crypto-providers/) gathers the authorised names in one place.
 
 ### 3. Check a foreign firm in the ESMA register
-
-The European Securities and Markets Authority (**ESMA**) maintains the **Interim MiCA Register**. It takes the form of downloadable CSV files on ESMA's MiCA page and contains, among other things, a list of service providers (CASPs), stablecoin issuers, white papers and also a list of **entities providing services without authorisation**. For each provider you will find its home country, supervisory authority, LEI identifier, website and the list of countries into which it "passports" its services. If the Czech Republic is missing, the firm is probably not allowed to offer you its services.
-
-## ⚠️ A licence does not mean a safe investment
 
 Full article: https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/
 
@@ -2316,5 +2312,70 @@ Sources:
 - [ESMA: ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
 - [ESMA: Statement warning consumers of risks of using unauthorised crypto providers (PDF)](https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf)
 - [ESMA: Markets in Crypto-Assets Regulation (MiCA), interim register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica#InterimMiCARegister)
+
+---
+
+## Czechia vs Slovakia vs Poland: Crypto Taxes & MiCA Licensing Compared (2026–2027)
+URL: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/ | Category: dane | Updated: 2026-12-20
+
+**Direct answer:** Among Central Europe's three core EU markets in 2026–2027, **Czechia** is the most favorable jurisdiction for long-term individual crypto holders (**0% tax after 3 years** up to 40M CZK/year, plus **0% up to 100,000 CZK** annual proceeds under Act No. 32/2025 Sb.), **Poland** offers simplicity with a **flat 19% PIT-38** and no health insurance surcharge (zero holding exemption), while **Slovakia** taxes crypto gains on its general **19% / 25% / 30% / 35%** scale plus **16% health contributions** in 2026–2027, with no time-test exemption. Under **EU MiCA**, all three states rely on national CASP licensing (ČNB, NBS, KNF) plus cross-border EU passporting.
+
+> **New in CryptoCzechia Magazine:** Read [Week in Czechia — Issue 02 (Should Czechia Cut Crypto Taxes? & AI Jobs)](https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/) and verify any licensed provider in our [Live Czech MiCA CASP Register & Open CSV](https://cryptoczechia.com/licensed-crypto-providers/).
+
+## 1. Side-by-side comparison: Czechia vs Slovakia vs Poland (2026–2027)
+
+| Parameter | Czechia (CZ) | Slovakia (SK) | Poland (PL) |
+|---|---|---|---|
+| **Long-term holding exemption** | **0% after >3 years** (capped at 40M CZK/yr gross proceeds) | **None** | **None** |
+| **Small-sales exemption** | **0% up to 100,000 CZK/yr** gross proceeds (excludes EMT stablecoins) | **None** (standard tax applies) | **None** (crypto-to-crypto swaps exempt until fiat/goods) |
+| **Standard personal rate** | **15% / 23%** (§ 10 ZDP) | **19% / 25% / 30% / 35%** + **16% health levy** (2026–2027) | **19% flat** (PIT-38, no health levy) |
+| **Crypto-to-crypto swaps** | Taxable disposal | Taxable disposal | **Tax-neutral** (taxed only on fiat/goods/services exit) |
+| **MiCA regulator** | **ČNB** (Czech National Bank) | **NBS** (National Bank of Slovakia) | **KNF** (Polish Financial Supervision Authority) |
+| **MiCA CASP status (Dec 2026)** | **11 ČNB authorisations** under Article 63 of MiCA and one Article 60 notification by Partners Banka | NBS authorization + EU passporting | KNF regime + EU passported CASPs |
+| **EU DAC8 exchange reporting** | **Active (2026)** | **Active (2026)** | **Active (2026)** |
+
+Correction, 20 December 2026. We previously counted the Partners Banka notification as a twelfth licence. The [ESMA data for 10 December](https://cryptoczechia.com/contact/#press-data) distinguish the two procedures.
+
+**Which providers listed Poland?** In the ESMA file dated 10 December 2026, five of the eleven Czech firms and all six Slovak firms authorised under Article 63 of MiCA listed Poland (PL). This shows where firms intended to provide services. It does not show whether they accepted Polish customers or how many they had. [Check all 17 entries and their source row numbers (CSV)](https://cryptoczechia.com/assets/data/mica-cz-sk-poland-2026-12-10.csv)
+
+## 2. Czechia: Europe's clearest holding incentive, plus 11 ČNB-licensed CASPs
+
+Czechia's Act No. 32/2025 Sb. put crypto on a clear statutory footing alongside securities, though one gap remains: Parliament lifted the 40 million CZK annual cap for equities from 2026 while keeping it for cryptoassets. For everyday investors selling under 100,000 CZK per year — or holding Bitcoin for more than three years — Czechia beats both Slovakia and Poland by a wide margin.
+
+- Calculate your exact holding dates with our [Czech 3-Year Crypto Time-Test Calculator](https://cryptoczechia.com/crypto-time-test-calculator/).
+- B2B founders comparing licensing hubs can inspect our [MiCA / CASP License Czech Republic Guide (2026)](https://cryptoczechia.com/articles/mica-casp-licence-czech-republic-how-to-get/).
+
+## 3. Slovakia: High retail tax burden vs NBS MiCA clarity
+
+Slovakia repealed its earlier proposed 7% reduced [crypto tax](https://cryptoczechia.com/crypto-tax-calculator/) before it took effect. In 2026, individual crypto gains remain subject to the general income tax scale (**19% / 25% / 30% / 35%** from 2026) plus health insurance contributions of **16%** of that income for 2026 and 2027 (Act 580/2004, § 38ezk). On the regulatory side, the National Bank of Slovakia (**NBS**) processes CASP applications alongside EU passported firms — see our [Slovak MiCA CASP License & NBS Guide](https://cryptoczechia.com/articles/crypto-licence-slovakia-mica-casp-nbs-register/).
+
+## 4. Poland: Tax-neutral crypto-to-crypto swaps and 19% PIT-38
+
+Poland offers no holding-period exemption, meaning even a 5-year Bitcoin position pays **19% flat PIT-38** when sold for PLN, EUR, goods, or services. However, Poland has one major structural advantage for active traders: **crypto-to-crypto swaps (including BTC ↔ USDC/ETH) are tax-neutral**, and documented purchase costs can be carried forward indefinitely on PIT-38 until an exit to fiat occurs.
+
+## 5. What EU DAC8 changes across CZ, SK, and PL from 2026
+
+All three Visegrád jurisdictions are bound by **EU Directive DAC8**, requiring MiCA-licensed exchanges serving Czech, Slovak, and Polish residents to automatically collect and exchange annual transaction reports with local tax authorities (`Finanční správa`, `Finančná správa SR`, `KAS`). Unreported off-ramp gaps are closing rapidly across all three countries.
+
+<!-- cc-res-02-link -->
+## Data from our five-country study
+
+The full version of this comparison adds Romania and Bulgaria, the Polish vetoes with their dates, register counts per million residents and the data behind every figure.
+
+[Read the study CC-RES-2026-02 with open data](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/)
+
+## Frequently asked questions
+
+### Which country has the lowest crypto tax in 2026: Czechia, Slovakia, or Poland?
+For long-term holders (>3 years) or small investors (≤100,000 CZK annual proceeds), **Czechia** has the lowest tax at **0%**. For active traders rebalancing frequently between tokens without cashing out to fiat, **Poland's** tax-neutral crypto-to-crypto rule and flat 19% PIT-38 can be more practical than Czechia's 15%/23% per-swap rule.
+
+### Can a MiCA CASP licensed in Czechia serve clients in Slovakia and Poland?
+Yes. Under **EU Regulation 2023/1114 (MiCA)**, a CASP authorized by the Czech National Bank (ČNB) can notify its home regulator and passport services across all EU/EEA member states, including Slovakia and Poland, without obtaining a separate local license.
+
+Full article: https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/
+
+Sources:
+- [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
+- [ČNB: MiCA: ČNB udělila kryptolicenci 11 subjektům, 01.07.2026](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
 
 ---
