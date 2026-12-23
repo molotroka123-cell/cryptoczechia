@@ -491,8 +491,8 @@ The table gives a simple rule: between Wednesday evening 23 Dec and Monday morni
 What the banks confirmed for December 2026:
 
 - **Air Bank.** [The bank's page](https://www.airbank.cz/co-vas-nejvic-zajima/okamzite-platby/): the payment leaves at once, the recipient has it within 10 seconds, the limit is CZK 50,000, up to CZK 1,000,000 to accounts you regularly pay and to some business accounts. Not suitable for direct debits, standing orders and payments abroad.
-- **Komerční banka.** According to [KB's notice of 7 Dec](https://www.fxstreet.cz/zpravodajstvi-211697.html), suitable payments in the KB+, MojeBanka and Mobilní banka apps are processed automatically as instant. Incoming and outgoing instant payments booked on a KB account by 16:00 on 31 Dec are reflected in the balance on the year-end statement.
-- **Raiffeisenbank.** According to [the bank's notice of 14 Dec](https://www.fxstreet.cz/zpravodajstvi-211988.html), instant payments from multi-currency accounts can be entered until 23:59 on 31 Dec and will still be credited to the recipient bank's account this year.
+- **Komerční banka.** According to [KB's notice of 7 Dec](https://www.kb.cz/cs/o-bance/tiskove-zpravy/platby-na-konci-roku-2026-terminy-a-oteviraci-doba-pobocek-komercni-banky), suitable payments in the KB+, MojeBanka and Mobilní banka apps are processed automatically as instant. Incoming and outgoing instant payments booked on a KB account by 16:00 on 31 Dec are reflected in the balance on the year-end statement.
+- **Raiffeisenbank.** According to [the bank's notice of 10 Dec](https://www.rb.cz/informacni-servis/pro-media/tiskove-zpravy/tiskove-zpravy-2026/tiskove-zpravy-202612/11122026-oteviraci-doba-2026), instant payments from multi-currency accounts can be entered until 23:59 on 31 Dec and will still be credited to the recipient bank's account this year.
 - **ČSOB.** The [press release of 16 Dec](https://zpravy.kurzy.cz/886103-skupina-csob-provozni-doba-pobocek-a-platby-do-konce-roku-2026/) says nothing about them and covers only regular payments. I could not confirm a special holiday regime for instant payments at ČSOB.
 
 Two limits that people forget. First: a payment goes instantly only if the recipient's bank is in the scheme, and [ČNB keeps the list of participants](https://www.cnb.cz/cs/platebni-styk/certis/okamzite-platby/). [Air Bank says outright](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/) that on New Year's Eve it depends on the recipient's bank how long it processes instant payments. Second: the Czech Banking Association, in December 2025 and [as reported by Aktuálně.cz](https://zpravy.aktualne.cz/ekonomika/nespolehejte-se-na-okamzite-platby-jak-prevedou-banky-penize-na-konci-roku/r~aaa2993fcfde9c03c502c326484bb723/?lp=1), warned that instant payments cannot be relied on in all cases: banks have a one-day deadline to move the money, and although in the vast majority of cases it happens the same day, a delay is possible. That is last year's statement, and I found nothing from ČBA for 2026. The logic still holds: for a payment with a hard deadline, build in a cushion.
@@ -508,14 +508,14 @@ Below is what the banks published for 2026. The KB, RB and ČSOB figures come fr
 | ČSOB | online until 14:00 on 31 Dec, branch until 13:00, post office until 29 Dec | not given in the release | online until 22:00 on 31 Dec |
 | Komerční banka | in KB+ until 12:00 on 31 Dec (batch until 11:30) | in MojeBanka and Mobilní banka until 14:30 | in KB+ until 20:20, in the old internet banking until 20:30 |
 | Raiffeisenbank | until 24:00 on 30 Dec | until 14:00 on 31 Dec | not stated |
-| Air Bank | until 13:30 on 31 Dec | instant at any time | instantly until midnight on 31 Dec |
-| Česká spořitelna | **not confirmed for 2026** | not confirmed | not confirmed |
+| Air Bank | until 13:30 on 31 Dec | express not specified, instant payments available 24/7 | instantly until midnight on 31 Dec |
+| [Česká spořitelna](https://www.csas.cz/cs/zpravy-z-banky/2026/12/16/lhuty-platebniho-styku-na-konci-roku-2026) | bank recommends 30 Dec by 23:00 | 31 Dec by 14:30 for CZK 125 | online 31 Dec by 23:00 |
 | Fio banka | **not confirmed for 2026** | not confirmed | not confirmed |
 | Revolut | **not confirmed** | not confirmed | not confirmed |
 
-For Fio the site has only a [notice from December 2025](https://www.fio.cz/spolecnost-fio/media/aktuality/318460-platby-a-oteviraci-doba-pobocek-na-konci-roku-2025) (branches until 15:00 on 31 Dec 2025); I found nothing for 2026. For Česká spořitelna the "Zprávy z banky" page has nothing like it for 2026. If your account is there, open the app and check the deadlines yourself. For Revolut the help page would not open for me, so I give no specific holiday deadlines.
+If the receiving bank is unavailable for instant payments, Česká spořitelna sends a standard transfer instead.
 
-The banks themselves note that cut-offs do not guarantee when the money appears at the recipient: [KB writes](https://www.fxstreet.cz/zpravodajstvi-211697.html) that it cannot guarantee the credit date of payments or the processing of direct debits at another bank. For payments tied to a law or a contract, keep a cushion.
+The banks themselves note that cut-offs do not guarantee when the money appears at the recipient: [KB writes](https://www.kb.cz/cs/o-bance/tiskove-zpravy/platby-na-konci-roku-2026-terminy-a-oteviraci-doba-pobocek-komercni-banky) that it cannot guarantee the credit date of payments or the processing of direct debits at another bank. For payments tied to a law or a contract, keep a cushion.
 
 ## 💶 Euro and SEPA
 
@@ -523,7 +523,7 @@ SEPA follows the same holiday logic as crowns, with two particulars.
 
 First: instant euro payments in the EU. [Regulation (EU) 2024/886](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202400886) requires banks in non-euro countries, Czechia included, to start receiving instant euro payments by 9 January 2027 and sending them by 9 July 2027. According to [ČNB](https://www.cnb.cz/cs/platebni-styk/certis/okamzite-platby/), the instant euro system is not run by ČNB and has nothing to do with CERTIS. So in the 22 Dec to 2 Jan window an instant euro payment to a Czech account is not mandatory, even though some banks already offer it. Plan for a regular SEPA transfer on the bank's deadlines.
 
-Second: the banks' deadlines. [Air Bank](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/) wants a SEPA payment by 14:00 on 31 Dec and foreign or other-currency payments by 15:00, and the crediting time depends on the recipient bank's calendar. [Raiffeisenbank](https://www.fxstreet.cz/zpravodajstvi-211988.html) gives 30 Dec 16:00 online for outgoing foreign payments with standard processing, and 12:00 on 31 Dec for urgent ones. KB advises using separate tables for SEPA and foreign payments and warns that the final date depends on the recipient bank's business days. ČSOB gives 30 Dec 15:30 for euros, dollars and pounds (per [a media report of 9 Dec](https://volny.centrum.cz/clanek/banky-zverejnily-terminy-plateb-na-konci-roku-u-nekterych-prevodu-rozhoduji-hodiny-361526); I did not open the bank's original).
+Second: the banks' deadlines. [Air Bank](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/) wants a SEPA payment by 14:00 on 31 Dec and foreign or other-currency payments by 15:00, and the crediting time depends on the recipient bank's calendar. [Raiffeisenbank](https://www.rb.cz/informacni-servis/pro-media/tiskove-zpravy/tiskove-zpravy-2026/tiskove-zpravy-202612/11122026-oteviraci-doba-2026) gives 30 Dec 16:00 online for outgoing foreign payments with standard processing, and 12:00 on 31 Dec for urgent ones. KB advises using separate tables for SEPA and foreign payments and warns that the final date depends on the recipient bank's business days. ČSOB gives 30 Dec 15:30 for euros, dollars and pounds (per [a media report of 9 Dec](https://volny.centrum.cz/clanek/banky-zverejnily-terminy-plateb-na-konci-roku-u-nekterych-prevodu-rozhoduji-hodiny-361526); I did not open the bank's original).
 
 Practical conclusion: a euro payment that must reach the recipient before New Year should go no later than 29-30 Dec, and do not count on 31 Dec. I could not confirm the TARGET business-day calendar for euro payments on the ECB site, so I do not cite it.
 
@@ -573,8 +573,8 @@ From that, not from anyone's promises:
 ## What I could not confirm
 
 - A ready-made ČNB CERTIS calendar with closing dates: I did not find one on the site; the dates are derived from the law and the rules.
-- Holiday deadlines for Česká spořitelna, Fio banka and Revolut for 2026.
-- The originals of the KB, RB and ČSOB press releases: I read them in media reprints, not on the banks' sites.
+- Holiday deadlines for Fio banka and Revolut for 2026.
+- The original of the ČSOB press release: I read it in a media reprint, not on the bank's site.
 - ČBA's position for the end of 2026: the quotation above is from December 2025.
 - The holiday regime for withdrawals at exchanges.
 - How banks handle standing orders scheduled for a holiday.
@@ -5383,8 +5383,8 @@ Z tabulky plyne jednoduché pravidlo: mezi středečním večerem 23. 12. a pond
 Co banky potvrdily pro prosinec 2026:
 
 - **Air Bank.** [Stránka banky](https://www.airbank.cz/co-vas-nejvic-zajima/okamzite-platby/): platba odchází hned, příjemce ji má do 10 sekund, limit 50 000 Kč, až 1 000 000 Kč na účty, na které běžně platíte, a na některé firemní účty. Nehodí se pro inkasa, trvalé příkazy a platby do zahraničí.
-- **Komerční banka.** Podle [zprávy KB ze 7.12.](https://www.fxstreet.cz/zpravodajstvi-211697.html) se vhodné platby v aplikacích KB+, MojeBanka a Mobilní banka zpracují automaticky jako okamžité. Příchozí i odchozí okamžité platby zaúčtované na účtu v KB do 16:00 dne 31.12. se promítnou do zůstatku na výpisu k poslednímu dni roku.
-- **Raiffeisenbank.** Podle [zprávy banky z 14.12.](https://www.fxstreet.cz/zpravodajstvi-211988.html) lze okamžité platby z víceměnových účtů zadat do 23:59 dne 31.12. a ještě letos se připíšou na účet banky příjemce.
+- **Komerční banka.** Podle [zprávy KB ze 7.12.](https://www.kb.cz/cs/o-bance/tiskove-zpravy/platby-na-konci-roku-2026-terminy-a-oteviraci-doba-pobocek-komercni-banky) se vhodné platby v aplikacích KB+, MojeBanka a Mobilní banka zpracují automaticky jako okamžité. Příchozí i odchozí okamžité platby zaúčtované na účtu v KB do 16:00 dne 31.12. se promítnou do zůstatku na výpisu k poslednímu dni roku.
+- **Raiffeisenbank.** Podle [zprávy banky z 10.12.](https://www.rb.cz/informacni-servis/pro-media/tiskove-zpravy/tiskove-zpravy-2026/tiskove-zpravy-202612/11122026-oteviraci-doba-2026) lze okamžité platby z víceměnových účtů zadat do 23:59 dne 31.12. a ještě letos se připíšou na účet banky příjemce.
 - **ČSOB.** [Tisková zpráva z 16.12.](https://zpravy.kurzy.cz/886103-skupina-csob-provozni-doba-pobocek-a-platby-do-konce-roku-2026/) o nich nic neříká, řeší jen běžné platby. Zvláštní režim okamžitých plateb o svátcích u ČSOB jsem nepotvrdil.
 
 Dvě omezení, na která se zapomíná. Za prvé: platba jde okamžitě, jen když je banka příjemce zapojená do schématu, [seznam účastníků vede ČNB](https://www.cnb.cz/cs/platebni-styk/certis/okamzite-platby/). [Air Bank výslovně píše](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/), že na Silvestra záleží na bance příjemce, jak dlouho okamžité platby zpracovává. Za druhé: Česká bankovní asociace v prosinci 2025, [podle Aktuálně.cz](https://zpravy.aktualne.cz/ekonomika/nespolehejte-se-na-okamzite-platby-jak-prevedou-banky-penize-na-konci-roku/r~aaa2993fcfde9c03c502c326484bb723/?lp=1), upozornila, že na okamžité platby se nelze spoléhat ve všech případech: banky mají jednodenní lhůtu na převod peněz a ačkoli se to ve většině případů stane týž den, zpoždění je možné. Je to loňské prohlášení, na rok 2026 jsem u ČBA nic nenašel. Logika ale platí: u platby s tvrdým termínem chtějte rezervu.
@@ -5400,14 +5400,14 @@ Níže je to, co banky zveřejnily pro rok 2026. Údaje KB, RB a ČSOB pocházej
 | ČSOB | online do 14:00 dne 31.12., pobočka do 13:00, pošta do 29.12. | v tiskovce neuveden | online do 22:00 dne 31.12. |
 | Komerční banka | v KB+ do 12:00 dne 31.12. (dávkově do 11:30) | v MojeBanka a Mobilní bance do 14:30 | v KB+ do 20:20, ve starém internetovém bankovnictví do 20:30 |
 | Raiffeisenbank | do 24:00 dne 30.12. | do 14:00 dne 31.12. | neuvedeno |
-| Air Bank | do 13:30 dne 31.12. | okamžité kdykoli | okamžitě do půlnoci 31.12. |
-| Česká spořitelna | **na 2026 nepotvrzeno** | nepotvrzeno | nepotvrzeno |
+| Air Bank | do 13:30 dne 31.12. | expresní neuvedena, okamžité platby kdykoli | okamžitě do půlnoci 31.12. |
+| [Česká spořitelna](https://www.csas.cz/cs/zpravy-z-banky/2026/12/16/lhuty-platebniho-styku-na-konci-roku-2026) | banka doporučuje 30. 12. do 23:00 | 31. 12. do 14:30 za 125 Kč | online 31. 12. do 23:00 |
 | Fio banka | **na 2026 nepotvrzeno** | nepotvrzeno | nepotvrzeno |
 | Revolut | **nepotvrzeno** | nepotvrzeno | nepotvrzeno |
 
-U Fio je na webu jen [zpráva z prosince 2025](https://www.fio.cz/spolecnost-fio/media/aktuality/318460-platby-a-oteviraci-doba-pobocek-na-konci-roku-2025) (pobočky 31.12.2025 do 15:00), na rok 2026 jsem nic nenašel. U České spořitelny stránka „Zprávy z banky“ pro rok 2026 nic takového nemá. Máte-li účet tam, otevřete aplikaci a termíny si ověřte. U Revolutu se mi stránka nápovědy neotevřela, proto konkrétní sváteční termíny neuvádím.
+Pokud banka příjemce není pro okamžitou platbu dostupná, Česká spořitelna ji odešle jako standardní platbu.
 
-Banky samy upozorňují, že uzávěrky nezaručují okamžik připsání u příjemce: [KB píše](https://www.fxstreet.cz/zpravodajstvi-211697.html), že nemůže garantovat termín připsání plateb ani zpracování inkas v jiné bance. U plateb vázaných zákonem nebo smlouvou si nechte rezervu.
+Banky samy upozorňují, že uzávěrky nezaručují okamžik připsání u příjemce: [KB píše](https://www.kb.cz/cs/o-bance/tiskove-zpravy/platby-na-konci-roku-2026-terminy-a-oteviraci-doba-pobocek-komercni-banky), že nemůže garantovat termín připsání plateb ani zpracování inkas v jiné bance. U plateb vázaných zákonem nebo smlouvou si nechte rezervu.
 
 ## 💶 Euro a SEPA
 
@@ -5415,7 +5415,7 @@ U SEPA platí o svátcích stejná logika jako u korun, plus dvě zvláštnosti.
 
 První: okamžité platby v eurech v EU. [Nařízení (EU) 2024/886](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202400886) vyžaduje, aby banky v zemích mimo eurozónu včetně Česka začaly okamžité platby v eurech přijímat do 9. ledna 2027 a odesílat do 9. července 2027. Podle [ČNB](https://www.cnb.cz/cs/platebni-styk/certis/okamzite-platby/) systém okamžitých plateb v eurech neprovozuje ČNB a nesouvisí s CERTIS. V období 22.12.–2.1. tedy okamžitá platba v eurech na český účet není povinná, i když ji část bank už nabízí. Počítejte s běžnou SEPA platbou podle lhůt banky.
 
-Druhá: lhůty bank. [Air Bank](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/) chce SEPA platbu do 14:00 dne 31.12., zahraniční a cizoměnové do 15:00, a čas připsání závisí na kalendáři banky příjemce. [Raiffeisenbank](https://www.fxstreet.cz/zpravodajstvi-211988.html) uvádí pro odchozí zahraniční platby se standardním zpracováním 30.12. do 16:00 online, u urgentních do 12:00 dne 31.12. KB radí u SEPA a zahraničních plateb řídit se samostatnými tabulkami a upozorňuje, že konečný termín závisí na pracovních dnech banky příjemce. ČSOB uvádí pro eura, dolary a libry 30.12. v 15:30 (podle [zprávy z 9.12.](https://volny.centrum.cz/clanek/banky-zverejnily-terminy-plateb-na-konci-roku-u-nekterych-prevodu-rozhoduji-hodiny-361526), originál banky jsem neotevřel).
+Druhá: lhůty bank. [Air Bank](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/) chce SEPA platbu do 14:00 dne 31.12., zahraniční a cizoměnové do 15:00, a čas připsání závisí na kalendáři banky příjemce. [Raiffeisenbank](https://www.rb.cz/informacni-servis/pro-media/tiskove-zpravy/tiskove-zpravy-2026/tiskove-zpravy-202612/11122026-oteviraci-doba-2026) uvádí pro odchozí zahraniční platby se standardním zpracováním 30.12. do 16:00 online, u urgentních do 12:00 dne 31.12. KB radí u SEPA a zahraničních plateb řídit se samostatnými tabulkami a upozorňuje, že konečný termín závisí na pracovních dnech banky příjemce. ČSOB uvádí pro eura, dolary a libry 30.12. v 15:30 (podle [zprávy z 9.12.](https://volny.centrum.cz/clanek/banky-zverejnily-terminy-plateb-na-konci-roku-u-nekterych-prevodu-rozhoduji-hodiny-361526), originál banky jsem neotevřel).
 
 Praktický závěr: platbu v eurech, která má být u příjemce před Novým rokem, pošlete nejpozději 29.–30.12. a nespoléhejte na 31.12. Kalendář pracovních dnů TARGET pro eurové platby se mi na webu ECB potvrdit nepodařilo, proto ho necituji.
 
@@ -5465,8 +5465,8 @@ Z toho, ne ze slibů někoho jiného, plyne:
 ## Co jsem nemohl potvrdit
 
 - Hotový kalendář CERTIS od ČNB s termíny zavření: na webu jsem nenašel, data jsou odvozena ze zákona a pravidel.
-- Sváteční lhůty České spořitelny, Fio banky a Revolutu na rok 2026.
-- Originály tiskových zpráv KB, RB a ČSOB: četl jsem je v přetiscích médií, ne na webech bank.
+- Sváteční lhůty Fio banky a Revolutu na rok 2026.
+- Originál tiskové zprávy ČSOB: četl jsem ji v přetisku média, ne na webu banky.
 - Stanovisko ČBA na konec roku 2026: citát výše je z prosince 2025.
 - Sváteční režim výběrů u burz.
 - Jak banky zpracují trvalé příkazy naplánované na svátek.
@@ -10238,8 +10238,8 @@ Key facts: 4 дня - подряд (24-27.12) без обычных межбан
 Что подтверждено у банков на декабрь 2026:
 
 - **Air Bank.** [Страница банка](https://www.airbank.cz/co-vas-nejvic-zajima/okamzite-platby/): платёж уходит сразу, получатель видит деньги в течение 10 секунд, лимит 50 000 Kč, до 1 000 000 Kč на счета, на которые вы обычно платите, и на некоторые бизнес-счета. Не подходят для inkasa, постоянных поручений и платежей за рубеж.
-- **Komerční banka.** По [сообщению KB от 7.12](https://www.fxstreet.cz/zpravodajstvi-211697.html) подходящие платежи в приложениях KB+, MojeBanka и Mobilní banka автоматически идут как okamžité. Входящие и исходящие okamžité platby, проведённые на счёте KB до 16:00 31.12, попадают в остаток на выписке на конец года.
-- **Raiffeisenbank.** По [сообщению банка от 14.12](https://www.fxstreet.cz/zpravodajstvi-211988.html) okamžité platby с мультивалютных счетов можно подать до 23:59 31.12, и они ещё в 2026 году будут на счёте банка получателя.
+- **Komerční banka.** По [сообщению KB от 7.12](https://www.kb.cz/cs/o-bance/tiskove-zpravy/platby-na-konci-roku-2026-terminy-a-oteviraci-doba-pobocek-komercni-banky) подходящие платежи в приложениях KB+, MojeBanka и Mobilní banka автоматически идут как okamžité. Входящие и исходящие okamžité platby, проведённые на счёте KB до 16:00 31.12, попадают в остаток на выписке на конец года.
+- **Raiffeisenbank.** По [сообщению банка от 10.12](https://www.rb.cz/informacni-servis/pro-media/tiskove-zpravy/tiskove-zpravy-2026/tiskove-zpravy-202612/11122026-oteviraci-doba-2026) okamžité platby с мультивалютных счетов можно подать до 23:59 31.12, и они ещё в 2026 году будут на счёте банка получателя.
 - **ČSOB.** В [пресс-релизе от 16.12](https://zpravy.kurzy.cz/886103-skupina-csob-provozni-doba-pobocek-a-platby-do-konce-roku-2026/) о них ничего не сказано, только об обычных платежах. Подтверждения особого режима для okamžitých plateb в праздники у ČSOB я не нашёл.
 
 Два ограничения, о которых обычно забывают. Первое: платёж пойдёт мгновенно, только если банк получателя подключён к схеме, [список участников ведёт ЧНБ](https://www.cnb.cz/cs/platebni-styk/certis/okamzite-platby/). [Air Bank прямо пишет](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/), что на Silvestr от банка получателя зависит, как долго он будет обрабатывать okamžité platby. Второе: Česká bankovní asociace в декабре 2025 года, [по материалу Aktuálně.cz](https://zpravy.aktualne.cz/ekonomika/nespolehejte-se-na-okamzite-platby-jak-prevedou-banky-penize-na-konci-roku/r~aaa2993fcfde9c03c502c326484bb723/?lp=1), предупреждала, что на okamžité platby нельзя полагаться во всех случаях: банки имеют однодневный срок на передачу денег, и хотя в подавляющем большинстве случаев всё приходит в тот же день, задержка возможна. Это прошлогоднее заявление, и 2026 года я у ČBA не нашёл. Но логика та же: для платежа с жёстким сроком нужен запас.
@@ -10255,14 +10255,14 @@ Key facts: 4 дня - подряд (24-27.12) без обычных межбан
 | ČSOB | онлайн до 14:00 31.12, отделение до 13:00, почта до 29.12 | не указан в релизе | онлайн до 22:00 31.12 |
 | Komerční banka | в KB+ до 12:00 31.12 (пакетно до 11:30) | в MojeBanka и Mobilní banka до 14:30 | в KB+ до 20:20, в старом интернет-банке до 20:30 |
 | Raiffeisenbank | до 24:00 30.12 | до 14:00 31.12 | не указан |
-| Air Bank | до 13:30 31.12 | okamžité в любое время | мгновенно до полуночи 31.12 |
-| Česká spořitelna | **не подтверждено на 2026** | не подтверждено | не подтверждено |
+| Air Bank | до 13:30 31.12 | срочный не указан, мгновенные платежи — круглосуточно | мгновенно до полуночи 31.12 |
+| [Česká spořitelna](https://www.csas.cz/cs/zpravy-z-banky/2026/12/16/lhuty-platebniho-styku-na-konci-roku-2026) | рекомендация банка — 30.12 до 23:00 | 31.12 до 14:30 за 125 Kč | онлайн 31.12 до 23:00 |
 | Fio banka | **не подтверждено на 2026** | не подтверждено | не подтверждено |
 | Revolut | **не подтверждено** | не подтверждено | не подтверждено |
 
-По Fio на сайте есть только [сообщение за декабрь 2025](https://www.fio.cz/spolecnost-fio/media/aktuality/318460-platby-a-oteviraci-doba-pobocek-na-konci-roku-2025) (отделения 31.12.2025 до 15:00), на 2026 такого я не нашёл. Для Spořitelny на странице «Zprávy z banky» 2026 года тоже ничего нет. Если у вас счёт там, откройте приложение и посмотрите сроки сами. Revolut: страница помощи не открылась с моей стороны, поэтому конкретных праздничных сроков не привожу.
+Если банк получателя недоступен для мгновенного платежа, Česká spořitelna отправит перевод как обычный.
 
-Банки сами оговариваются, что эти сроки не гарантируют момент зачисления у получателя: [KB пишет](https://www.fxstreet.cz/zpravodajstvi-211697.html), что не может гарантировать срок зачисления и обработки inkasa в другом банке. Для платежей, привязанных к закону или договору, оставьте запас.
+Банки сами оговариваются, что эти сроки не гарантируют момент зачисления у получателя: [KB пишет](https://www.kb.cz/cs/o-bance/tiskove-zpravy/platby-na-konci-roku-2026-terminy-a-oteviraci-doba-pobocek-komercni-banky), что не может гарантировать срок зачисления и обработки inkasa в другом банке. Для платежей, привязанных к закону или договору, оставьте запас.
 
 ## 💶 Евро и SEPA
 
@@ -10270,7 +10270,7 @@ Key facts: 4 дня - подряд (24-27.12) без обычных межбан
 
 Первая: мгновенные платежи в евро по ЕС. [Регламент (ЕС) 2024/886](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202400886) требует, чтобы банки в странах вне еврозоны, включая Чехию, начали принимать мгновенные платежи в евро до 9 января 2027 года, а отправлять их до 9 июля 2027 года. По словам [ЧНБ](https://www.cnb.cz/cs/platebni-styk/certis/okamzite-platby/), система мгновенных платежей в евро с ЧНБ и CERTIS не связана. То есть в период 22.12-2.01 мгновенный платёж в евро на чешский счёт не обязателен, хотя часть банков уже его предлагает. Рассчитывайте на обычный SEPA-перевод со сроками банка.
 
-Вторая: сроки по банкам. [Air Bank](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/) просит отправить SEPA-платёж до 14:00 31.12, а за рубеж и в другой валюте до 15:00, при этом время зачисления зависит от календаря банка получателя. [Raiffeisenbank](https://www.fxstreet.cz/zpravodajstvi-211988.html) указывает для исходящих зарубежных платежей с обычной обработкой срок 30.12 до 16:00 онлайн, срочных до 12:00 31.12. KB советует по SEPA и зарубежным платежам смотреть отдельные таблицы и предупреждает, что итоговый срок зависит от рабочих дней банка получателя. ČSOB для евро, долларов и фунтов называет 30.12 в 15:30 (по [публикации СМИ от 9.12](https://volny.centrum.cz/clanek/banky-zverejnily-terminy-plateb-na-konci-roku-u-nekterych-prevodu-rozhoduji-hodiny-361526), оригинал банка я не открыл).
+Вторая: сроки по банкам. [Air Bank](https://www.airbank.cz/novinky/jak-budou-pres-vanoce-a-na-konci-roku-fungovat-platby/) просит отправить SEPA-платёж до 14:00 31.12, а за рубеж и в другой валюте до 15:00, при этом время зачисления зависит от календаря банка получателя. [Raiffeisenbank](https://www.rb.cz/informacni-servis/pro-media/tiskove-zpravy/tiskove-zpravy-2026/tiskove-zpravy-202612/11122026-oteviraci-doba-2026) указывает для исходящих зарубежных платежей с обычной обработкой срок 30.12 до 16:00 онлайн, срочных до 12:00 31.12. KB советует по SEPA и зарубежным платежам смотреть отдельные таблицы и предупреждает, что итоговый срок зависит от рабочих дней банка получателя. ČSOB для евро, долларов и фунтов называет 30.12 в 15:30 (по [публикации СМИ от 9.12](https://volny.centrum.cz/clanek/banky-zverejnily-terminy-plateb-na-konci-roku-u-nekterych-prevodu-rozhoduji-hodiny-361526), оригинал банка я не открыл).
 
 Практический вывод: платёж в евро, который должен быть у получателя до Нового года, отправляйте не позже 29-30.12 и не надейтесь на 31.12. Календарь рабочих дней TARGET для евро-платежей на сайте ЕЦБ мне подтвердить не удалось, поэтому я его не цитирую.
 
@@ -10320,8 +10320,8 @@ Key facts: 4 дня - подряд (24-27.12) без обычных межбан
 ## Что я не смог подтвердить
 
 - Готовый календарь CERTIS ЧНБ с датами закрытия: на сайте не нашёл, даты выведены из закона и правил.
-- Праздничные сроки Česká spořitelna, Fio banka и Revolut на 2026 год.
-- Оригиналы пресс-релизов KB, RB и ČSOB: читал их в перепечатках СМИ, а не на сайтах банков.
+- Праздничные сроки Fio banka и Revolut на 2026 год.
+- Оригинал пресс-релиза ČSOB: читал его в перепечатке СМИ, а не на сайте банка.
 - Позицию ČBA на конец 2026 года: цитата выше из декабря 2025.
 - Праздничный режим вывода у бирж.
 - Как банки обрабатывают постоянные поручения, назначенные на праздник.
