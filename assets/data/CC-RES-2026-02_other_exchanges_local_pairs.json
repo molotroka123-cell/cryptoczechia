@@ -1,0 +1,85 @@
+{
+ "fetched_utc": "2026-12-15T12:32Z",
+ "kraken": {
+  "CZK": {
+   "pairs": 0,
+   "online": 0,
+   "sample": []
+  },
+  "PLN": {
+   "pairs": 0,
+   "online": 0,
+   "sample": []
+  },
+  "RON": {
+   "pairs": 0,
+   "online": 0,
+   "sample": []
+  }
+ },
+ "okx": {
+  "CZK": {
+   "pairs": 0,
+   "live": 0
+  },
+  "PLN": {
+   "pairs": 3,
+   "live": 3
+  },
+  "RON": {
+   "pairs": 0,
+   "live": 0
+  }
+ },
+ "bybit": {
+  "CZK": {
+   "pairs": 0,
+   "trading": 0,
+   "sample": []
+  },
+  "PLN": {
+   "pairs": 3,
+   "trading": 3,
+   "sample": [
+    "USDTPLN",
+    "ETHPLN",
+    "BTCPLN"
+   ]
+  },
+  "RON": {
+   "pairs": 0,
+   "trading": 0,
+   "sample": []
+  }
+ },
+ "coinbase": {
+  "CZK": {
+   "pairs": 0,
+   "online": 0
+  },
+  "PLN": {
+   "pairs": 0,
+   "online": 0
+  },
+  "RON": {
+   "pairs": 0,
+   "online": 0
+  }
+ },
+ "coinmate": {
+  "czk_pairs": 7,
+  "sample": [
+   "BTC_CZK",
+   "USDC_CZK",
+   "ETH_CZK",
+   "ADA_CZK",
+   "SOL_CZK",
+   "LTC_CZK"
+  ],
+  "btc_czk_last": 1037468,
+  "btc_czk_24h_volume_btc": 65.59345363
+ },
+ "binance": {
+  "eur_pairs_trading": 29
+ }
+}

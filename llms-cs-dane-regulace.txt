@@ -72,39 +72,28 @@ Sources:
 ---
 
 ## Krypto v pěti zemích střední a východní Evropy v režimu MiCA: licence, daně a držba (CC-RES-2026-02)
-URL: https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/ | Category: vyzkum | Updated: 2026-12-16
+URL: https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/ | Category: vyzkum | Updated: 2026-12-23
 
-Key figures: 0 - domácích záznamů CASP u Polska a Rumunska, jediných států EU bez nich. Prozatímní [registr ESMA](https://cryptoczechia.com/cs/licencovane-kryptosluzby/), soubor CSV z 10. prosince 2026; 12 - Česko; 7 - Slovensko; 6 - Bulharsko; 0 - Polsko; 0 - Rumunsko
+Key figures: 0 - domácích záznamů CASP (poskytovatelů služeb s kryptoaktivy) u Polska a Rumunska, jediných států EU bez nich. Prozatímní [registr ESMA](https://cryptoczechia.com/cs/licencovane-kryptosluzby/), soubor CSV z 10. prosince 2026; 12 - Česko; 7 - Slovensko; 6 - Bulharsko; 0 - Polsko; 0 - Rumunsko
 
-- Publikace: CC-RES-2026-02, verze 1.0. Stav dat k 10.-15. prosinci 2026
+- Publikace: CC-RES-2026-02, verze 2.0 (22. prosince 2026; nahrazuje verzi 1.0 ze dne 16. prosince 2026). Data registru k 22. prosinci 2026, zákony a ceny čteny 22. prosince 2026
 - Autoři a vydavatel: Roman Belkov a Kostiantyn Bunkovskyi, CryptoCzechia Research; TRENDEDGE s.r.o., Praha
-- Stav: Redakční pracovní dokument, neprošel externím recenzním řízením. Zdroje byly otevřeny a citovány 15. prosince 2026. Text vznikl s pomocí AI podle tabulky faktů sestavené kódem; ověřil jej panel modelů a tři vnější audity. Otevřené body jsou v oddíle 8
-- Otevřená data, CC BY 4.0: [tabulka ukazatelů, CSV](https://cryptoczechia.com/assets/data/CC-RES-2026-02_indicators.csv); [použitý soubor registru ESMA](https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv); [odpovědi API burz, JSON](https://cryptoczechia.com/assets/data/CC-RES-2026-02_exchange_pairs_2026-12-15.json); [skript výpočtu, Python](https://cryptoczechia.com/assets/data/CC-RES-2026-02_count_casps.py)
+- Stav: Redakční pracovní dokument, neprošel externím recenzním řízením. Zdroje byly otevřeny a citovány 15. a 22. prosince 2026. Text vznikl s pomocí AI; každý údaj pochází z běhu skriptu nad uloženými surovými soubory. Otevřené body jsou v oddíle 9
+- Otevřená data, CC BY 4.0: [tabulka ukazatelů z 15. prosince 2026 (počty verze 1.0), CSV](https://cryptoczechia.com/assets/data/CC-RES-2026-02_indicators.csv); [soubor registru ESMA z 22. prosince 2026](https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-22.csv); [soubor registru ESMA z 10. prosince 2026](https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv); [výsledné tabulky, ZIP](https://cryptoczechia.com/assets/data/CC-RES-2026-02_v2_tables.zip); [skript výpočtu, Python](https://cryptoczechia.com/assets/data/CC-RES-2026-02_calc.py)
 - Není poradenství: Dokument není právním, daňovým ani investičním poradenstvím
 
-Jak citovat: Belkov, R., & Bunkovskyi, K. (2026). Krypto v pěti zemích střední a východní Evropy podle MiCA: licence, daně a vlastnictví. CryptoCzechia Research, CC-RES-2026-02, verze 1.0, 15. prosince 2026. https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/
+Jak citovat: Belkov, R., & Bunkovskyi, K. (2026). Krypto v pěti zemích střední a východní Evropy v režimu MiCA: licence, daně a držba. CryptoCzechia Research, CC-RES-2026-02, verze 2.0, 22. prosince 2026. https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/
 
-## Klíčová zjištění
-1. V průběžném registru MiCA vedeném úřadem ESMA (soubor CSV ze dne 10. prosince 2026) má Česko 12 domácích záznamů CASP, Slovensko 7 a Bulharsko 6. Polsko a Rumunsko nemají žádný a jsou jedinými členskými státy EU bez domácího záznamu CASP. [R1]
-2. Ve stejném souboru činí počet záznamů poskytovatelů z jiných států, kteří uvádějí danou zemi mezi svými hostitelskými státy, 192 pro Česko, 186 pro Slovensko, 197 pro Polsko, 191 pro Rumunsko a 184 pro Bulharsko. Jde o záznamy bez data ukončení a seznamy hostitelských států jsou oznámeními samotných poskytovatelů. [R1]
-3. Mezi prosincem 2025 a zářím 2026 se polskému Sejmu třikrát nepodařilo přehlasovat prezidentské veto zákona o trhu s kryptoaktivy (přijat Sejmem 26. září 2025, 18. prosince 2025 a 15. května 2026; vetován 1. prosince 2025, 12. února 2026 a 11. června 2026; hlasování o přehlasování neúspěšná 5. prosince 2025, 17. dubna 2026 a 4. září 2026). Podle KNF (23. června 2026) nebyl v Polsku určen žádný vnitrostátní orgán, včetně samotné KNF, jako příslušný pro činnosti spadající pod MiCA, s výjimkou emitentů tokenů elektronických peněz. [R4][R5]
-4. Zákonné zdanění výnosů z kryptoměn v roce 2026 je následující. Česko uplatňuje 15 % / 23 % (obecná stupnice). Slovensko uplatňuje 19 %, 25 %, 30 % a 35 % (obecná stupnice) a pro roky 2026 a 2027 také zdravotní pojištění ve výši 16 % ze základu daně z tohoto příjmu. Polsko uplatňuje rovnou daň 19 %. Rumunsko uplatňuje 16 % pro výnosy získané od 1. ledna 2026 (předtím 10 %) a zdravotní odvod CASS ve výši 10 %, účtovaný z pevného základu 6, 12 nebo 24 minimálních mezd, jakmile kombinovaný příjem mimo zaměstnání dosáhne v roce šesti hrubých minimálních mezd. Bulharsko uplatňuje rovnou daň 10 % po odečtení 10% výdajového paušálu. [R9][R10][R11][R12][R14][R15]
-5. Směna kryptoměny za kryptoměnu je na Slovensku ze zákona zdanitelná a v Bulharsku je považována za prodej nebo směnu. V Česku ji informace finanční správy ze dne 30. března 2022, která předchází novele z roku 2025, považuje za zdanitelnou a zákon neobsahuje pro směny žádné osvobození. V Polsku se podle zákona o dani z příjmu fyzických osob (PIT) nejedná o zcizení. Pro Rumunsko nebylo zacházení ověřeno. [R9][R12][R13][R14][R15]
-6. Společnost Chainalysis odhaduje celkový objem kryptoekonomiky za období od července 2025 do června 2026 na 95,6 miliardy USD v Polsku (−7,3 % meziročně), 35,3 miliardy USD v Česku (−0,7 %), 24,7 miliardy USD v Rumunsku (−4,0 %), 15,5 miliardy USD v Bulharsku (+0,6 %) a 12,5 miliardy USD na Slovensku (−11,7 %). Jde o proprietární odhady založené na webovém provozu a on-chain datech. [R16]
-7. V průzkumu ECB SPACE 2026, zveřejněném 25. listopadu 2026, uvedlo 13 % respondentů na Slovensku a 13 % v Bulharsku, že vlastní kryptoaktiva. Údaj pro Slovensko v průzkumu SPACE 2024 činil 11 %. V průzkumu OECD/INFE 2023 drželo kryptoaktiva 3,5 % dospělých v Polsku a 2,6 % v Rumunsku. Pro Česko nebyl v prohledávaných zdrojích nalezen žádný primární průzkum vlastnictví kryptoměn. Údaje ECB a OECD se liší rokem, otázkou i metodikou a nejsou vzájemně srovnávány. [R18][R19]
-8. K 15. prosinci 2026 neuvádělo veřejné API burzy Binance žádný aktivně obchodovaný spotový pár kótovaný v polských zlotých, rumunských lei nebo českých korunách. Všech 12 takových párů (5 v PLN, 5 v RON, 2 v CZK) mělo status „BREAK“. Posledním dnem obchodování byl 1. červenec 2026 pro čtyři páry se zlotým (BTC, ETH, USDT a USDC vůči PLN), 2. leden 2026 pro BTC/RON, 9. leden 2026 pro USDC/RON a 5. únor 2026 pro USDC/CZK. Páry USDT v lei a korunách se naposledy obchodovaly 31. března 2025. API neuvádí důvod pozastavení a tato práce je nepřipisuje žádnému regulatornímu rozhodnutí. Zbývající páry a jejich data jsou uvedeny v Příloze A. [R23]
-
-## 1. Co tento dokument pokrývá
-
-Tento dokument popisuje záznamy CASP podle nařízení MiCA, zdanění a vykázané vlastnictví kryptoaktiv v pěti zemích: Česku, Slovensku, Polsku, Rumunsku a Bulharsku. Uvádí, co veřejné záznamy pro každou zemi ukazují ohledně orgánů dohledu podle MiCA a záznamů CASP, daňových pravidel pro fyzické osoby a naměřené aktivity a vlastnictví. Rozhodným datem je 15. prosince 2026.
-
-Dokument vychází ze čtyř kategorií zdrojů. Registry a právní předpisy pocházejí od ESMA, národních orgánů dohledu, zákonodárných sborů a národních právních databází. [R1][R2][R3][R7][R9][R12] Odhady aktivity pocházejí od společnosti Chainalysis, která zveřejňuje vlastní údaje založené na webovém provozu a on-chain datech. [R16][R17] Údaje o vlastnictví pocházejí z průzkumu ECB SPACE 2026 a průzkumu OECD/INFE 2023. [R18][R19] Počty bitcoinových bankomatů pocházejí z OpenStreetMap, kde je mapují dobrovolníci. OpenStreetMap není registrem provozovaných zařízení. [R20] Údaje o populaci pocházejí z Eurostatu. [R22]
-
-Dokument nehodnotí daňovou zátěž ani neoznačuje daňový režim žádné země za vyšší, nižší nebo výhodnější než jiný. Nevytváří vlastní odhady velikosti trhu. Každý údaj o aktivitě je připsán subjektu, který jej zveřejnil. Údaje z průzkumů ECB a OECD se liší v roce, otázce i metodice a nejsou vzájemně porovnávány. [R18][R19]
-
-Dokument popisuje vykázané údaje, aniž by vyvozoval kauzální vztahy nebo korelace.
-
-**Proč tyto pět zemí.** Region východní Evropy podle Chainalysis zahrnuje deset zemí, z nichž šest jsou členské státy EU: Bulharsko, Česko, Maďarsko, Polsko, Rumunsko a Slovensko [R16]. Toto vydání pokrývá pět z těchto šesti zemí. Maďarsko je ponecháno pro příští vydání, protože jeho národní texty nebyly do rozhodného data ověřeny podle primárních zdrojů.
+> **Verze 2.0, 22. prosince 2026. Opravy verze 1.0 (16. prosince 2026).** Verze 1.0 je tímto textem nahrazena. Co v ní bylo chybné nebo nejasné:
+>
+> 1. **Počty hostitelských záznamů byly popsány chybně.** Verze 1.0 uváděla 192, 186, 197, 191 a 184 (Česko, Slovensko, Polsko, Rumunsko, Bulharsko) jako „záznamy bez data ukončení“. U jednoho z těchto řádků, Payhound Limited (Malta), je v poli data ukončení místo data název společnosti, takže nejde jednoznačně o aktivní záznam, a verze 1.0 jej přesto počítala jako aktivní. Čtyři firmy jsou navíc v registru dvakrát pod jedním identifikátorem právnické osoby (EUWAX AG, Commerzbank, Deutsche WertpapierService Bank, DekaBank); některou z pěti zemí uvádí jen EUWAX AG. Verze 2.0 proto počítá subjekty, ne řádky: jeden subjekt na identifikátor, s prázdným polem data ukončení (jediný subjekt bez identifikátoru, Bifinance EOOD v Bulharsku, je veden podle názvu). Na nezměněném souboru z 10. prosince 2026 to dává 190, 185, 195, 189 a 182.
+> 2. **Registr se mezitím změnil.** ESMA 22. prosince 2026 nahradila soubor novým: má 441 řádků oproti 430, z toho 11 nových, žádný řádek nebyl odstraněn. Počty hostitelských záznamů v této verzi vycházejí ze souboru z 22. prosince: 193 pro Česko, 188 pro Slovensko, 199 pro Polsko, 193 pro Rumunsko a 185 pro Bulharsko. Počty domácích záznamů se nezměnily (12, 7, 0, 0, 6) a Polsko s Rumunskem zůstávají jedinými členskými státy EU bez domácího záznamu. Tři nové německé řádky mají data oznámení v budoucnosti (30. prosince 2026, 26. ledna 2027, 8. prosince 2027). Pravděpodobně jde o překlepy v registru; týkají se firem, které žádnou z pěti zemí neuvádějí.
+> 3. **Záznamy v registru nejsou licence.** Z 12 českých domácích záznamů je 11 povolení podle čl. 63 MiCA a 1 je oznámení banky podle čl. 60 (Partners Banka). Slovensko: 6 a 1. Bulharsko: 5 a 1. Některé naše další texty (srovnávací článek a oslovovací materiály, opravené samostatně) označovaly všechny české záznamy za „licence“ nebo sčítaly domácí a hostitelské záznamy do jediného čísla „licencí“. Obojí je chybné a toto znění stahujeme. Kopie verze 1.0 na jiných platformách (uvedené na konci této stránky) mají původní znění a nebyly změněny. Hostitelský záznam je vlastní oznámení poskytovatele o úmyslu obsluhovat danou zemi; neukazuje zákazníky ani obrat.
+> 4. **Žádná otázka, žádná analýza.** Verze 1.0 uváděla, že „neřadí daňové zátěže“ a popisuje údaje „aniž by vyvozovala kauzální vztahy nebo korelace“; neformulovala žádnou výzkumnou otázku ani jednotku pozorování. Redakce odborného časopisu a server preprintů, které verzi 1.0 viděly (jejich dopisy zde nereprodukujeme), ji shledaly jen popisnou a požádaly o výzkumnou otázku a reprodukovatelné počítání. Oba požadavky jsou oprávněné. Verze 2.0 formuluje otázku a design (oddíl 1) a doplňuje efektivní daňovou zátěž pro stanovené případy (oddíl 5.3), časování povolení (oddíl 5.2) a přesné testy (oddíl 5.4). Uvádí také, že testy při pěti pozorováních nic neprokazují.
+> 5. **Znovu ověřeno 22. prosince a beze změny:** počet objektů bitcoinomatů v OpenStreetMap (76 pro Česko, 95 pro Slovensko, 166 pro Polsko, 60 pro Rumunsko a 22 pro Bulharsko); popisky grafů Chainalysis a grafu ECB SPACE (znovu přečtené z publikovaných obrázků; údaje o 13 procentech jsou jen v obrázku grafu, nikoli v textu stránky ECB); stav všech párů PLN, RON a CZK na Binance; daňové parametry a poplatky v zákonech. Dvě zdrojové stránky, sazebník slovenské daňové správy a oznámení KNF, nebyly 22. prosince dostupné, proto byly čteny z kopie z 21. prosince.
+> 6. **Chybné kritické hodnoty v dřívější pracovní tabulce.** V pracovní tabulce, kterou jsme před touto verzí používali, byly chybně uvedeny kritické hodnoty pořadového testu pro pět pozorování. Správně: oboustranný přesný test dosahuje p = 0,083 při pořadové korelaci 0,9 a p = 0,017 teprve při korelaci 1,0. Testy v oddíle 5.4 používají správné hodnoty.
+>
+> Vše ostatní z verze 1.0 je převzato beze změny, kromě počtů hostitelských záznamů v oddílech 2 a 4 a doplnění v oddílech 1 a 8. Oddíly 5 až 8 verze 1.0 jsou nyní oddíly 6 až 9 a oddíl 5 je nový. Klíčová zjištění 2 a 9 až 11, pravidla počítání v oddílu 8 a v dodatku a odkazy R29 až R32 jsou nové nebo přepsané. Název a adresa stránky se nemění.
 
 Full article: https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-02-krypto-v-peti-zemich-sve-mica-licence-dane-2026/
 
@@ -529,68 +518,48 @@ Sources:
 ---
 
 ## Efektivita kryptoměnového trhu České republiky po zavedení MiCA: struktura nabídky, transakční náklady a daňová transparentnost (CC-RES-2026-01 v2.0)
-URL: https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/ | Category: vyzkum | Updated: 2026-12-11
+URL: https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/ | Category: vyzkum | Updated: 2026-12-23
 
-**Identifikátor a verze:** `CC-RES-2026-01 · Verze 2.0` (Datový řez sazebníků: **10. prosince 2026**; registr CASP: **3. prosince 2026**; původní `v1.0` vydána 11. 12. 2026)  
-**Autor a vydavatel:** K. Bunkovskyi, CryptoCzechia Research Lab · TRENDEDGE s.r.o., Praha  
-**Status recenzování:** Nezávislá redakční empirická studie / working paper (**neprošla externím akademickým peer review**; všechna data a vzorce jsou otevřena nezávislé replikaci).  
-**DOI:** [10.5281/zenodo.25097217](https://doi.org/10.5281/zenodo.25097217) (Zenodo, uloženo 11. prosince 2026).  
-**Otevřený výzkumný balíček (CC BY 4.0):** [PDF (CS)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_CS.pdf) · [PDF (EN)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_EN.pdf) · [PDF (RU)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_RU.pdf) · [DOCX (EN)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_EN.docx) · [Excel model (XLSX)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_Calculations.xlsx) · [CSV dataset](https://cryptoczechia.com/assets/data/cc-res-2026-01-tco-dataset.csv) · [Registr MiCA](https://cryptoczechia.com/cs/licencovane-kryptosluzby/)
+- Publikace: CC-RES-2026-01, verze 2.0, revidováno 23. prosince 2026 (poprvé vydáno 11. prosince 2026). Vstupy sazebníků z 10. prosince 2026; registr ze 3. prosince 2026 a pro tuto chvíli z 23. prosince 2026
+- Autor a vydavatel: Kostiantyn Bunkovskyi, CryptoCzechia Research Lab; TRENDEDGE s.r.o., Praha
+- Stav recenze: Redakční pracovní dokument, neprošel externím recenzním řízením a nikdo mimo tým jej neauditoval. Dne 23. prosince 2026 autoři všechna čísla znovu přepočítali skriptem z uložených souborů a porovnali text se zdroji. Otevřené body jsou uvedeny v oddíle 6
+- DOI: [10.5281/zenodo.25097217](https://doi.org/10.5281/zenodo.25097217) (uloženo 11. prosince 2026; 23. prosince znovu neověřeno)
+- Nejde o poradenství: Tento text není právní, daňovou ani investiční radou
 
-## 1. Abstrakt
+Jak citovat: Bunkovskyi, K. (2026). Náklady držby bitcoinu pro české drobné investory po MiCA: srovnání poplatků, počet záznamů v registru a daňová poznámka. CryptoCzechia Research Lab, CC-RES-2026-01, verze 2.0, revidováno 23. prosince 2026. Pracovní dokument, neprošel externím recenzním řízením. https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/
 
-Po skončení přechodného období nařízení **MiCA** v České republice dne 1. července 2026 přešel domácí kryptoměnový trh z režimu volné živnosti pod prudenciální dohled České národní banky (**ČNB**) a přeshraniční pasportování v registrech **ESMA**. Tato studie (`CC-RES-2026-01`, Verze 2.0) přináší plně reprodukovatelný empirický benchmark 5letých celkových nákladů držby (**TCO**) před zdaněním u retailové expozice na Bitcoin napříč **4 tržními kanály** a **9 konkrétními poskytovateli (13 tarifních konfigurací)** k **10. prosinci 2026** pro portfolia **100 000 Kč** a **500 000 Kč**, vyjádřený aditivní aproximací i přesnou multiplikativní rovnicí zachování kapitálu.
+> **Oprava ze 23. prosince 2026.** Text z 11. prosince je nahrazen tímto. Aritmetika byla správná: všech 52 nákladových údajů z tabulky 1 a čtyři údaje TER se reprodukují s přesností 0,01 procentního bodu a velikosti bodu zlomu se reprodukují přesně. Chyba byla ve vstupech, definicích a formulacích:
+>
+> 1. **Závěr uváděl bod zlomu „kolem 285 až 415 tis. Kč“.** Žádný výpočet ve studii takové rozpětí nedává. Vlastní výsledky studie jsou 261 až 369 tis. Kč pro příkazy Maker a 600 až 844 tis. Kč pro příkazy Taker. Údaj je stažen.
+> 2. **„202 aktivních CASP legálně obsluhujících Česko“ bylo chybné druhem údaje.** Šlo o počet záznamů v registru, které uvádějí Česko jako hostitelský stát. Záznam je oznámení, nikoli důkaz, že firma obsluhuje české klienty, a část záznamů tvoří banky a investiční podniky podle čl. 60 MiCA, nikoli povolení CASP. Rozdělení uvádí oddíl 4.1.
+> 3. **„12 přímých českých CASP povolených ČNB“ bylo chybné.** Povolení podle čl. 63 má 11 subjektů. Dvanáctý, Partners Banka, je banka zapsaná v registru podle čl. 60 (oznámení).
+> 4. **Údaj o bitcoinmatech (7,00 % na jednu transakci) nemá ve studii žádný zdroj.** Chybí velikost vzorku, provozovatel, datum i odkaz. Stránku, která byla pravděpodobně zdrojem, dnes nelze přečíst (HTTP 403). Všechny hlavní poměry (8,01×, 9,01×, 7,09×) dělí tento jediný vstup nejlevnějším řádkem. Zůstávají jako aritmetika a už se nepopisují jako rozptyl trhu.
+> 5. **Vstupy poplatků neměly zaznamenaný zdroj, datum ani úroveň tarifu.** Několik jich dnes nelze reprodukovat (oddíl 6). Stránka poplatků Coinbase, kterou bylo možné přečíst, uvádí pod 10 000 USD poplatek taker 0,60 % a maker 0,40 %, nikoli 0,25 % a 0,50 %, jak bylo použito. Zda se tato stránka vztahuje na použitý produkt, nebylo ověřeno.
+> 6. **Řádkům Maker byl účtován spread**, ačkoli čekající limitní příkaz spread nepřekračuje. Nyní jsou uvedeny obě varianty.
+> 7. **„Auditováno“ a „empirické“ práci nadsazovalo.** Nikdo mimo tým ji neauditoval a jde o srovnání poplatků na 13 tarifních řádcích, nikoli o měření efektivity trhu. Název zůstává kvůli kontinuitě citací.
+> 8. **Daně a právo.** Věta, že ETP těží z neomezeného osvobození při 100 000 Kč, je smazána: při této velikosti strop nemůže působit. Daňový bod zlomu 43,4 mil. Kč je nyní odvozen (4.5). Tvrzení, že zákon č. 164/2013 Sb. transponuje DAC8, se nepodařilo reprodukovat. Pravidlo o identifikaci nad 1 000 EUR je v zákoně č. 253/2008 Sb.; jeho přičtení nařízení 2023/1113 bylo chybné (4.6).
+> 9. **Formulace.** „Čeští online brokeři“ byli v české a ruské verzi přeloženi jako „směnárny“, což je jiná právní kategorie. Reklama na Telegram uvnitř ruského textu je odstraněna. Všechny tři jazykové verze nyní nesou stejná omezení a stejné prohlášení o použitých nástrojích.
+>
+> Text z 11. prosince byl zveřejněn pod označením „verze 2.0“ (název stránky, PDF, DOCX, XLSX, Zenodo); tato revize toto označení ponechává a přidává datum 23. prosince. Seznam rozdílů řádek po řádku nebyl pořízen; devět bodů výše jsou změny, na kterých záleží. Soubory PDF, DOCX, XLSX a CSV otevřeného balíčku jsou datovány 11. prosincem a do výměny stále obsahují starší text a vstupy.
 
-Model doplňujeme auditem nabídky CASP po MiCA (**251** žádostí a oznámení u ČNB; **11** přímých českých licencí k 1. červenci 2026; **12** přímých českých CASP a **190** pasportovaných subjektů z EU = **202** aktivních poskytovatelů k 3. prosinci 2026 dle CASP Tracker / ESMA) a právní analýzou zdanění kryptoměn v ČR 2026 včetně **DAC8**.
+## Hlavní zjištění
 
-Při **100 000 Kč** způsobují fixní náklady hardwarové peněženky (1 990 Kč), že regulovaná evropská spotová Bitcoin ETP (**1,97 %** multiplikativní TCO u CoinShares) jsou levnější než burzovní self-custody (**3,38 %** Coinbase Maker; **3,64 %** Kraken Maker; **3,66 %** Coinmate Maker), s poměrem **8,01×** vůči pražským bitcoinmatům (**15,78 %**). Při **500 000 Kč** vítězí Maker self-custody na Coinbase Advanced EU (**1,55 %**; poměr **9,01×** proti **13,96 %** u bitcoinmatů), zatímco při Taker exekuci (**2,05 %–2,60 %**) zůstávají nejlevnějším kanálem nízkonákladová ETP (**1,97 %**; poměr **7,09×**).
+1. **Registr.** Ke 3. prosinci uvádělo Česko jako domovský nebo hostitelský stát 202 záznamů v registru (12 domovských, 190 hostitelských). K 23. prosinci jich soubor ESMA obsahuje 205 (12 a 193). Ze 193 zahraničních záznamů je 35 oznámení podle čl. 60 a 22 neuvádí žádný právní základ. Počet říká, kdo oznámil záměr, nikoli kdo obsluhuje české klienty.
+2. **Náklady.** S vstupy studie jsou pětileté náklady držby (TCO) při 100 000 Kč nejnižší u ETP CoinShares (1,97 %) a při 500 000 Kč u Coinbase s příkazy Maker (1,55 %). Burzovní řádky stojí 3,4 až 4,4 % při 100 tis. a 1,6 až 2,6 % při 500 tis. Bez řádku bitcoinmatu je nejdražší řádek 3,4krát dražší než nejlevnější při 100 tis. a 3,1krát při 500 tis.
+3. **Bod zlomu.** Cesta přes burzu a hardwarovou peněženku je levnější než ETP nad zhruba 260 000 až 370 000 Kč s příkazy Maker a 600 000 až 840 000 Kč s příkazy Taker. Kraken s příkazy Taker nikdy. S dnešní cenou peněženky a síťovými poplatky klesá rozpětí pro Maker na 140 000 až 160 000 Kč. Mění se s každým vstupem (oddíl 4.4), jde tedy o řády, nikoli o prahy.
+4. **Burza, nebo typ příkazu.** Mezi třemi nejlevnějšími řádky Maker při 500 tis. činí rozptyl 0,26 p. b., což je méně než posun od Maker k Taker o 0,40 až 0,79 p. b. Přes všech osm řádků burz a brokerů činí rozptyl 3,26 p. b.
+5. **Daně.** Za uvedených předpokladů mění strop 40 mil. Kč srovnání až u příjmů z prodeje nad zhruba 43 mil. Kč. Pod touto hranicí strop v tomto srovnání nepůsobí.
 
-## 2. Výzkumné otázky
+## 1. Otázka a návrh
 
-1. **RQ1 (Struktura nabídky):** Jak je po 1. červenci 2026 rozdělena legální retailová nabídka kryptoaktiv v ČR mezi tuzemské CASP licencované ČNB a pasportované subjekty z EU?
-2. **RQ2 (Rozptyl 5letého TCO):** Jaké jsou přesné reprodukovatelné 5leté náklady TCO před zdaněním u evropských Bitcoin ETP, licencovaných burz se self-custody, českých směnáren a hotovostních bitcoinmatů při 100 000 Kč a 500 000 Kč?
-3. **RQ3 (Práh fixních nákladů a typ příkazu):** Při jaké velikosti portfolia přestávají fixní náklady self-custody převažovat nad průběžným TER u MiFID II ETP a jak pořadí mění exekuce Maker vs. Taker?
-4. **RQ4 (Daňová a reportovací asymetrie):** Jak pravidla zákona o daních z příjmů pro rok 2026 (limit 100 000 Kč, zrušení stropu 40 mil. Kč pro cenné papíry při zachování u krypta, DAC8) ovlivňují efektivitu kanálů?
-
-## 3. Přehled literatury
-
-Empirická literatura o mikrostruktuře kryptotrhů (Makarov & Schoar, 2020; BIS, 2023) ukazuje výrazně vyšší rozptyl poplatků a spreadů než na tradičních akciových trzích. Retailoví investoři často podceňují celkové náklady držby, protože spready, obousměrné měnové konverze, síťové poplatky a cena hardwarové peněženky bývají prezentovány odděleně. Verze 2.0 studie `CC-RES-2026-01` spojuje auditovaná data registrů ČNB/ESMA s otevřeným, vzorcově ověřitelným modelem TCO v českých korunách.
-
-## 4. Regulatorní rámec (MiCA, ČNB, ESMA a AML)
-
-Podle nařízení (EU) 2023/1114 (MiCA) skončilo české přechodné období **1. července 2026**. Podle oficiálních údajů ČNB vyřídil regulátor **251 žádostí a oznámení**, přičemž k 1. červenci 2026 získalo přímé české povolení **11 tuzemských subjektů**.
-
-Počet přímých licencí ČNB však nepředstavuje celkovou legální nabídku v ČR. Jak konkrétního poskytovatele ověřit, popisuje náš návod [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/). Díky evropskému pasportování mohou v Česku působit i CASP licencovaní v jiném státě EU a notifikovaní přes ESMA. Podle datového řezu dočasného registru ESMA od projektu [CASP Tracker](https://casptracker.eu) (**CC BY 4.0**, `lastDataUpdate: 2026-12-03`):
-
-- **12 přímých českých CASP** (11 subjektů licencovaných do 30. června 2026 — mj. *COINMATE a.s.*, *MP Developers s.r.o.* [Anycoin], *Simple Coin s.r.o.*, *Invity Finance s.r.o.*, *wBTCb.cz, s.r.o.* — plus *Partners Banka, a.s.* s povolením z 29. července 2026).
-- **190 aktivních pasportovaných CASP z EU** notifikovaných pro ČR (např. Kraken, Coinbase).
-- **Celkem 202 aktivních CASP** obsluhujících ČR k 3. prosinci 2026 (vyjma 2 záznamů s datem ukončení). Viz náš [registr MiCA](https://cryptoczechia.com/cs/licencovane-kryptosluzby/) a [sledování registru MiCA](https://cryptoczechia.com/cs/vyzkum/registr-mica/).
-
-U hotovostních bitcoinmatů ukládá AML zákon č. 253/2008 Sb. (FAÚ) a nařízení (EU) 2023/1113 (TFR) povinnou identifikaci klienta (KYC) nad **1 000 EUR** (~25 000 Kč).
-
-## 5. Metodika sběru dat
-
-Veškeré sazebníky a spready byly zaznamenány k jednotnému datu řezu **10. prosince 2026** z oficiálních retailových ceníků Tier 1 a dokumentů KID:
+**Otázka.** Kolik stojí českého drobného investora pětiletá držba bitcoinu čtyřmi cestami (burzovně obchodované produkty, burza s vlastní hardwarovou peněženkou, český online broker, hotovostní bitcoinmat) při 100 000 Kč a 500 000 Kč? Od jaké velikosti portfolia je cesta s hardwarovou peněženkou levnější než nejlevnější ETP? Vedlejší otázky: kolik záznamů v registru MiCA se týká Česka a která česká daňová pravidla pro srovnání záleží.
 
 Full article: https://cryptoczechia.com/cs/clanky/studie-cryptoczechia-01-efektivita-ceskeho-kryptotrhu-po-mica-2026/
 
 Sources:
-- [Česká národní banka (ČNB) — registr JERRS a statistiky přechodného období MiCA](https://www.cnb.cz/cnb/jerrs)
-- [European Securities and Markets Authority (ESMA) — dočasný registr MiCA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
-- [EUR-Lex — Nařízení (EU) 2023/1114 o trzích kryptoaktiv (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
-- [EUR-Lex — Směrnice (EU) 2023/2226 o správní spolupráci v oblasti daní (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
-- [EUR-Lex — Nařízení (EU) 2023/1113 o informacích doprovázejících převody peněžních prost...](https://eur-lex.europa.eu/eli/reg/2023/1113/oj)
-- [e-Sbírka — Zákon č. 586/1992 Sb., o daních z příjmů (znění 2026)](https://www.e-sbirka.cz/sb/1992/586)
-- [e-Sbírka — Zákon č. 164/2013 Sb., o mezinárodní spolupráci při správě daní (DAC8)](https://www.e-sbirka.cz/sb/2013/164)
-- [Finanční správa ČR — metodika zdanění kryptoaktiv 2026](https://financnisprava.gov.cz/)
-- [Ministerstvo financí ČR](https://www.mfcr.cz/)
-- [Finanční analytický úřad (FAÚ) — AML zákon č. 253/2008 Sb.](https://fau.gov.cz/)
-- [Bank for International Settlements (BIS) — výzkum mikrostruktury kryptotrhů](https://www.bis.org/)
-- [Eurostat — statistiky EU](https://ec.europa.eu/eurostat)
 - [10.5281/zenodo.25097217](https://doi.org/10.5281/zenodo.25097217)
-- [OECD — Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/en/topics/sub-issues/crypto-asset-reporting-framework.html)
-- [molotroka123-cell/cryptoczechia-research-mica-2026](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026)
-- [cryptoczechia-research-mica-2026](https://molotroka123-cell.github.io/cryptoczechia-research-mica-2026/)
+- [repozitář GitHub](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026)
+- [snímek Wayback z 11. prosince](https://web.archive.org/web/20261211073410/https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/)
 
 ---
 
@@ -2266,5 +2235,102 @@ Sources:
 - [karta tisku 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
 - [stenoprotokol](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm)
 - [závěrečné hlasování](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)
+
+---
+
+## Paušální daň 2027 a zálohy OSVČ: kolik zaplatíte, jak se přihlásit do 11. ledna a kdy se vyplatí
+URL: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/ | Category: dane | Updated: 2026-12-21
+
+Úterý 5. ledna 2027, Praha, Žižkov. Tomáš dopíjí kávu a otevírá tabulku, kterou si vedl celý loňský rok: faktury za programování dávaly dohromady 1,2 milionu korun. Kolega mu minulý týden řekl, že „přece platí paušál a má klid“. Jenže Tomáš v hlavě nosí tři čísla, která si neumí srovnat: 9 661, 16 745 a 27 139. A termín, o kterém si myslí, že je 10. ledna. Je ale neděle. Pokud by se spletl o jediný den, zaplatí celý rok jinak, než chtěl.
+
+Tahle příručka je pro všechny, kdo jsou v Tomášově kůži: živnostníky, lidi na volné noze, studenty s přivýdělkem, zaměstnance, kteří přemýšlejí o živnosti, a cizince, kteří jsou v Česku nově.
+
+**Co se dozvíte:**
+
+- kolik přesně stojí tři pásma paušální daně v roce 2027 a co se v té měsíční platbě skrývá,
+- proč je správný termín **pondělí 11. ledna 2027**, a ne 10.,
+- kdo do režimu nesmí, i když by chtěl,
+- kolik byste zaplatili bez paušálu (minimální zálohy 2027) a v jakém bodě se paušál začne vyplácet,
+- tři příklady s čísly: programátor, zaměstnaná žena s vedlejší živností a student,
+- co se stane, když limit příjmů překročíte, jaká jsou pravidla pro cizince a jak vypadá krypto v paušálu,
+- co se za víkend dělo s cenou bitcoinu a co udělat před uzavřením výběrů na CoinEx 22. prosince.
+
+*Jde o obecné informace, ne o daňové poradenství. Příklady jsou zjednodušené modely; u složitějších případů se poraďte s účetním nebo daňovým poradcem.*
+
+## 🧾 Co je paušální daň, popsáno bez zákonných formulí
+
+Normálně živnostník platí tři věci zvlášť: daň z příjmů, zálohy na sociální pojištění (ČSSZ) a zálohy na zdravotní pojištění (zdravotní pojišťovna). Po skončení roku podává přiznání a přehledy a dopočítává rozdíly. Paušální daň (zákon jí říká paušální režim, § 2a a § 7a zákona o daních z příjmů) tohle spojí do **jedné měsíční platby finančnímu úřadu**. Úřad si ji sám rozdělí mezi daň, důchodové a zdravotní pojištění. Žádné roční dopočty, žádné přehledy pro ČSSZ a pojišťovnu, dokud splňujete podmínky.
+
+Kde je háček? Platíte stejně, ať vám loni přišlo 300 tisíc, nebo 900 tisíc. Dobrý rok vám nic nepřidá a špatný nic neubere. Je to jako paušál za telefon: výhodný pro toho, kdo hodně volá, drahý pro toho, kdo volá málo.
+
+Podle § 7a se daň rovná paušální dani, tedy součinu počtu měsíců v režimu a měsíční zálohy zvoleného pásma. Skutečné výdaje do toho nevstupují vůbec.
+
+## 💶 Tři pásma pro rok 2027: přesná čísla
+
+Finanční správa zveřejnila částky 3. prosince 2026. Pásmo se vybírá podle příjmů ze samostatné činnosti **za předchozí rok** (pro rok 2027 tedy za rok 2026).
+
+| Pásmo | Měsíčně celkem | Daň z příjmů | Důchodové pojištění | Zdravotní pojištění | Za rok |
+|---|---|---|---|---|---|
+| I. | **9 661 Kč** | 100 Kč | 6 073 Kč | 3 488 Kč | 115 932 Kč |
+| I. s „EET OFF“ | **11 061 Kč** | 1 500 Kč | 6 073 Kč | 3 488 Kč | 132 732 Kč |
+| II. | **16 745 Kč** | 4 963 Kč | 8 191 Kč | 3 591 Kč | 200 940 Kč |
+| III. | **27 139 Kč** | 9 320 Kč | 12 527 Kč | 5 292 Kč | 325 668 Kč |
+
+Druhé a třetí pásmo se proti letošku nemění. První pásmo stoupá z 9 162 Kč (tolik se platí v roce 2026 po červencovém zpětném snížení, předtím to bylo 9 984 Kč) na 9 661 Kč. Rozdíl 499 Kč měsíčně jde skoro celý do důchodového pojištění a do zdravotního minima.
+
+### Do kterého pásma patříte
+
+Rozhoduje to, kolik jste v roce 2026 vydělali ze samostatné činnosti (příjmy, ne zisk). Podle Finanční správy a § 2a odst. 5 platí:
+
+- **I. pásmo:** příjmy do 1 000 000 Kč bez ohledu na obor. Až do 1 500 000 Kč, pokud alespoň 75 % příjmů tvoří činnosti s paušálními výdaji 80 % nebo 60 %. Až do 2 000 000 Kč, pokud alespoň 75 % příjmů tvoří činnosti s výdaji 80 %.
+- **II. pásmo:** do 1 500 000 Kč bez ohledu na obor, nebo do 2 000 000 Kč při alespoň 75 % příjmů z činností s výdaji 80 % nebo 60 %.
+- **III. pásmo:** do 2 000 000 Kč bez ohledu na obor.
+
+Procenta výdajů najdete v § 7 odst. 7: 80 % mají zemědělské, lesnické, vodohospodářské a řemeslné živnosti, 60 % ostatní živnosti, 40 % ostatní samostatná činnost (třeba svobodná povolání a autorská práva) a 30 % pronájem majetku z podnikání. Limity jsou jen horní. Kdo splní nižší pásmo, může si vybrat i vyšší, ale to by byla zbytečná štědrost k státu.
+
+Jedna důležitá věc: **pásmo se během roku nemění.** Vybíráte si ho jednou za rok.
+
+## 📅 Termín: proč 11. ledna, a ne 10.
+
+Často uslyšíte „do 10. ledna“. Termín pro oznámení opravdu vychází z desátého dne zdaňovacího období. Jenže 10. ledna 2027 je **neděle**. Podle daňového řádu připadne-li poslední den lhůty na víkend nebo svátek, posouvá se na nejbližší pracovní den. Finanční správa to v tiskové zprávě z 3. prosince 2026 potvrzuje: **pondělí 11. ledna 2027**.
+
+Platí to pro čtyři věci:
+
+1. vstup do režimu,
+2. dobrovolné vystoupení,
+3. změnu pásma,
+4. oznámení o jiné výši paušální daně (viz níže, kapitola o překročení limitu).
+
+A pro přihlášení k variantě EET OFF.
+
+**Pozor: lhůta se nedá obnovit.** Finanční správa u oznámení o změně pásma výslovně uvádí, že opožděné oznámení je neúčinné. Kdo 12. ledna zjistí, že měl být v jiném pásmu, platí letos to staré. Žádné „omlouváme se, byl jsem na horách“.
+
+**Kdo už v režimu je a nic nemění,** nepodává nic. Pásmo zůstává, první platba za leden 2027 musí být na účtu finančního úřadu do **20. ledna 2027**. A každá další do 20. dne měsíce.
+
+**Kdo začíná podnikat v průběhu roku,** podává oznámení nejpozději v den zahájení činnosti a režim mu začíná prvním dnem měsíce, ve kterém činnost zahájil (§ 2a odst. 2).
+
+## 🚫 Kdo do paušálu nesmí, i když chce
+
+Tady se rozhoduje nejvíc lidí. Podmínky § 2a v kostce:
+
+Full article: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/
+
+Sources:
+- [Finanční správa: Paušální daň 2027, nové zálohy a možnost EET OFF (tisková zpráva z 3....](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+- [Finanční správa: Informace k paušální dani pro rok 2025, 2026 a 2027](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+- [ČSSZ: Přehled nejdůležitějších údajů pro sociální zabezpečení v roce 2027](https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
+- [Zákon č. 586/1992 Sb., o daních z příjmů, § 2a a § 7a](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení, § 5b](https://www.zakonyprolidi.cz/cs/1992-589)
+- [EET: informace o EET 2.0 a EET OFF](https://eet.gov.cz/)
+- [Daňový portál MOJE daně (elektronická podání)](https://adisspr.mfcr.cz/dpr/)
+- [ČNB: Tisková zpráva o vytvoření testovacího portfolia digitálních aktiv (13. 11. 2025)](https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/)
+- [ČNB Lab: Digital Assets Pilot (stav k 20. 12. 2026)](https://www.cnb.cz/cs/ekonomicky-vyzkum/cnb-lab/digital-assets-pilot/)
+- [ČNB: První testovací portfolio digitálních aktiv v ČNB (čnBlog)](https://www.cnb.cz/cs/o_cnb/cnblog/Prvni-testovaci-portfolio-digitalnich-aktiv-v-CNB/)
+- [ČNB: Aleš Michl, Engaging with bitcoin does not mean endorsing it (Central Banking, 29....](https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Ales-Michl-Engaging-with-bitcoin-does-not-mean-endorsing-it/)
+- [ČNB: Digitální peníze centrálních bank (CBDC)](https://www.cnb.cz/cs/platebni-styk/digitalni-penize-centralnich-bank-cbdc/)
+- [ČNB: MiCA, ČNB udělila kryptolicenci 11 subjektům (1. 7. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026 (15. 6. 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
+- [Zákon č. 31/2025 Sb., o digitalizaci finančního trhu](https://www.zakonyprolidi.cz/cs/2025-31)
+- [ÚZSVM: Bitcoin v aukci](https://uzsvm.gov.cz/bitcoin)
 
 ---

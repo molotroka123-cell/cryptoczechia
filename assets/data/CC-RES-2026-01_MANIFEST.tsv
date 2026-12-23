@@ -1,0 +1,50 @@
+2026-12-23T01:04:23.157032+00:00	200	215751	07dd4581f1c72c24578ab3ea134fe708e1e52bc5c5d6ce79117737222b2f64ad	esma_CASPS.csv	https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv	
+2026-12-23T01:04:23.284187+00:00	200	868467	e71959e283b8a99bbac260f3dcb1d3699d7533f888540baedc2084154f81b19e	casptracker_home.html	https://casptracker.eu	
+2026-12-23T01:04:23.340136+00:00	404	23285	2dc71f6d206c17d66a537a152428a2e6e3eca39ad0a2b8851b8ab0f213a49eff	casptracker_data.json	https://casptracker.eu/data.json	HTTP Error 404: Not Found
+2026-12-23T01:04:23.412747+00:00	404	62083	bfd70daad72e7ad63a387e2ea8b8394e51c405ac1b20fab48e2f0cc59b240701	cnb_kryptoaktiva.html	https://www.cnb.cz/cs/dohled-financni-trh/vykon-dohledu/kryptoaktiva/	HTTP Error 404: 404
+2026-12-23T01:04:23.548373+00:00	200	4069	8b9d0083b227ec8b9593abedbe8f578523402f49a854f9ab54660246ecbe26ac	cnb_jerrs.html	https://www.cnb.cz/cnb/jerrs	
+2026-12-23T01:04:24.036430+00:00	200	1546	ebdec87e0a36c1792982e26afa33e0cae40f7896ede5cf809e28a81c3343e18c	ecb_eurofxref.xml	https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml	
+2026-12-23T01:04:24.120544+00:00	200	214	d282e91479617fe20b4a2b7f01897ae263ad4bb4a7be7d010d4368a39dd6a258	coinmate_ticker_BTC_CZK.json	https://coinmate.io/api/ticker?currencyPair=BTC_CZK	
+2026-12-23T01:04:24.263897+00:00	200	128039	8138de971b84cd747b874c6d70c6d76cf62aa6f6f8b6ffe91eb39dc81e09be4e	coinmate_fees.html	https://coinmate.io/fees	
+2026-12-23T01:04:24.397501+00:00	200	128265	4b4629df1a702db00da93adadd75287b58daeb60f78d044a11fecf313f8d2487	coinmate_fees_help.html	https://coinmate.io/en/fees	
+2026-12-23T01:04:24.577223+00:00	200	106214	f1d3da2321efe516244125bc84aaafe8fda65f4f37b6b563277cf7c85df06bd1	coinbase_fees.html	https://help.coinbase.com/en/exchange/trading-and-funding/exchange-fees	
+2026-12-23T01:04:24.771903+00:00	200	7146	1edc8f305e4f4f655e69661989c49a7f92fba94b83e93164c2b713b61eda0ddc	coinbase_fees2.html	https://www.coinbase.com/advanced-fees	
+2026-12-23T01:04:24.927415+00:00	200	608357	f36c906199c044a0cd73b657e1dff984620ccef31d74a1fe1e45b7ba9e1f2622	kraken_fee_schedule.html	https://www.kraken.com/features/fee-schedule	
+2026-12-23T01:04:24.988940+00:00	200	305	cb5f5dcb9b1f5d85ba69d73612ecffa6b8fe4ebd7ca2c5f24b18ae9e8ac528f2	kraken_ticker_XBTEUR.json	https://api.kraken.com/0/public/Ticker?pair=XBTEUR	
+2026-12-23T01:04:25.174865+00:00	200	27015	f6e2b03f8ed5a1a58a7313e98624ad09f5a59ef1919edf3c84a9ce71129fd053	anycoin_fees.html	https://www.anycoin.cz/poplatky	
+2026-12-23T01:04:25.276470+00:00	200	27480	02c16d0a55bffb8c6ba27444efc32051c1270e265e6c5dfc7c6d3e54d6fffcf7	simplecoin_fees.html	https://www.simplecoin.eu/cs/poplatky	
+2026-12-23T01:04:25.597833+00:00	200	581478	64b8f96c5dc21e5ca604d7751c7a7c7f73c78eaddc234c4ac801f0e66db7f31e	coinshares_btcp.html	https://coinshares.com/etps/physical-bitcoin/	
+2026-12-23T01:04:25.920024+00:00	404	316793	b3637d6169fde061fd6856e47b0fd3b7020ac175392f16b1d26c4e89128f21c9	coinshares_btcp_eu.html	https://coinshares.com/eu/etps/physical-bitcoin/	HTTP Error 404: Not Found
+2026-12-23T01:04:26.151151+00:00	200	520066	9fbefb58e0a9b22daf1f44440780c7cb77c1a2ecaeb227f1e2ba6ff65970193a	21shares_abtc.html	https://www.21shares.com/en-eu/product/abtc	
+2026-12-23T01:04:26.244825+00:00	403	417	f5d8ad94754414dcaadeccf23cc3c788a23008351d993bb31043830ab186c6ab	fidelity_fbtc.html	https://www.fidelity.ch/en/etp/fidelity-physical-bitcoin	HTTP Error 403: Forbidden
+2026-12-23T01:04:28.814542+00:00	404	105522	cd5e0ddc004dc83a128d752366fa58d997ff3ad6a71fabadb1ff7721249f0763	fidelity_fbtc2.html	https://www.institutional.fidelity.com/app/literature/item/9899803.html	HTTP Error 404: Not Found
+2026-12-23T01:04:29.329423+00:00	200	1224784	78c57195472886aaa192869693fefe97b0055fad558c397c6280b8bca2b4db32	trezor_safe3_cz.html	https://trezor.io/cs/trezor-safe-3	
+2026-12-23T01:04:29.768210+00:00	200	749015	b54411af8ff72b09b88bdffdd75ab46be91ee303861a5e560c3de34b13c7e8b5	trezor_safe3_shop.html	https://trezor.io/trezor-safe-3	
+2026-12-23T01:04:29.830255+00:00	200	74	e94aef800d5d0a15a4f78a96d8fc4bc48d8c6c9f3a1b58ca1428d2fddf6f4774	mempool_fees.json	https://mempool.space/api/v1/fees/recommended	
+2026-12-23T01:04:29.888818+00:00	200	105	44150eaf3f677f05f0b777814f9273224ccbc8e4f4c1a13f228774da65e883de	mempool_price.json	https://mempool.space/api/v1/prices	
+2026-12-23T01:04:30.866287+00:00	200	1947445	81f4ba16b7785f2b618292dd7bd2294124eeb47a11f2cf3140efbd757c0c498c	eurlex_mica.html	https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114	
+2026-12-23T01:04:31.763944+00:00	200	587032	b6dbf0ee7fd713a68dd679eb90a0a16906f54e457e65b8fe3021138fb453ca97	eurlex_tfr.html	https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1113	
+2026-12-23T01:04:33.167111+00:00	200	748815	348cccb5bcf1ee6f8e1e6232cfdd3e3c7f45d5c4c07718c3b162fea99b6c4da1	eurlex_dac8.html	https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2226	
+2026-12-23T01:04:33.414913+00:00	200	1320245	d851e8651e32c5e3915fd6c0148354a9b386139973b22e6bf906268a0e5befc8	zpl_586_1992.html	https://www.zakonyprolidi.cz/cs/1992-586	
+2026-12-23T01:04:33.559584+00:00	200	424259	f8dad6c9512645f4e4aca40673422511bee9273a297aa13db852e1f4260e128a	zpl_164_2013.html	https://www.zakonyprolidi.cz/cs/2013-164	
+2026-12-23T01:04:33.721395+00:00	200	78373	11c370c2331f52ba2dc4c35ea9cf39fc6c89cff94ba813120a077db3ac044357	fs_ostatni.html	https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni	
+2026-12-23T01:04:33.780383+00:00	403	5394	0aec22401642d7fc9f66e90f77920f1b0cb6109ca8e3217ad8dd21da85875e53	coinatmradar_prague.html	https://coinatmradar.com/city/1130/bitcoin-atm-prague/	HTTP Error 403: Forbidden
+2026-12-23T01:04:33.811426+00:00	403	5421	9170e41d7bb64d323e183ee46b6fd5db8787bc791b60b484750577eec42322eb	coinatmradar_czech.html	https://coinatmradar.com/country/57/bitcoin-atm-czech-republic/	HTTP Error 403: Forbidden
+2026-12-23T01:08:01.881227+00:00	200	72085	9119074b02026c943d91632694be0085bff03cf148fd5c9bcb153c729cc5e380	cnb_press_20260701_11_licences.html	https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/	
+2026-12-23T01:08:03.920489+00:00	200	87849	1ddfc5bfd4ad4a7d93c2c580695747b01fbf517a0f43cd9bf5d91bf5b2fa7f69	cnb_trhy_s_kryptoaktivy.html	https://www.cnb.cz/cs/dohled-financni-trh/vykon-dohledu/povolovaci-a-schvalovaci-rizeni/trhy-s-kryptoaktivy/	
+2026-12-23T01:09:20+00:00	403 (Cloudflare challenge, not solved)	5208	1167a14e4c77b9d179b1aefc3996ac7b4067439aecced6390b36c357e59cafc7	help_coinbase_com_en_coinbase_trading-and-funding_advanced-trade_advanced-trade-fees.html	https://help.coinbase.com/en/coinbase/trading-and-funding/advanced-trade/advanced-trade-fees	
+2026-12-23T01:09:32+00:00	403 (Cloudflare challenge, not solved)	5092	8e2cfb4d5771dfaf01ce00bea02d2e3af1c9c9d0d9809511517a77ffc4223692	www_coinbase_com_en-gb_advanced-fees.html	https://www.coinbase.com/en-gb/advanced-fees	
+2026-12-23T01:09:46+00:00	403 (Cloudflare challenge, not solved)	5088	bba93e4167b9cb45fc8fb48b40c4faca64f84c2f92018d6910732b9e9c11a039	www_coinbase_com_en-de_advanced-fees.html	https://www.coinbase.com/en-de/advanced-fees	
+2026-12-23T01:10:09+00:00	403 (Cloudflare challenge, not solved)	5225	13727f0b18697626c0eb96e84332086a9d906f015bd088fa7afc54a17f92ca35	help_coinbase_com_en-gb_coinbase_trading-and-funding_advanced-trade_advanced-trade-fees.html	https://help.coinbase.com/en-gb/coinbase/trading-and-funding/advanced-trade/advanced-trade-fees	
+2026-12-23T01:11:15+00:00	200	5258913	6e8948c95860eb7b6531760909af098cf4cd7a78ee00cb9252a004144cef4f4b	kraken_pro_fee_article.html	https://support.kraken.com/articles/360000767986-fee-schedule	
+2026-12-23T01:11:46+00:00	200	862215	55aab8eb5a07acfc1d47c2b3855382d188f85d0049082b053fac760149dbe8b3	kraken_support_360000526126.html	https://support.kraken.com/articles/360000526126-fee-schedule	
+
+2026-12-23T01:11:59+00:00	200	91	56b5033b411245e2fb4e0b82b4f2272de4974d59d2df341da52cdf52b2c3c87a	kraken_assetpairs_fees_XBTEUR.json	https://api.kraken.com/0/public/AssetPairs?pair=XBTEUR&info=fees	
+2026-12-23T01:12:57+00:00	200	537253	afe0df084d6edea0ea128c6f10a31b75a54456b82a1e56e652344a82134920e1	21shares_cbtc.html	https://www.21shares.com/en-eu/product/cbtc	
+2026-12-23T01:13:02+00:00	403	457	a733bb38ec883d1e8564c54da54fb8eeaa9d070a9267229c142a50b39993d93e	fidelity_fbtc_ch.html	https://www.fidelity.ch/en/products/exchange-traded-products/fidelity-physical-bitcoin	
+2026-12-23T01:13:11+00:00	404	97211	b5400305783f8e72ccd75a1d61134a6c6cc1af72ad18bc75532db3cfcb25e708	fidelity_fbtc_de.html	https://www.fidelity.de/de/produkte/fidelity-physical-bitcoin	
+2026-12-23T01:13:16+00:00	403	374	2a6f1c20e81b1df0380a106268f617d99ec88f39298dafae72d034cb1fe65bad	fidelity_etp_eu.html	https://fidelitydigitalassets.com/etp	
+2026-12-23T01:13:21+00:00	200	581115	265b036108e82b234946c499b6d7163cb0ac173d749240eb85707e3b1940766f	coinshares_btcp_kid.html	https://coinshares.com/etps/physical-bitcoin/	
+2026-12-23T01:14:18+00:00	200	160	958c7ed3db8a7da675eb6b415d20245f2e23504776f571f7dde0b580cca970c9	mempool_price_20261210.json	https://mempool.space/api/v1/historical-price?currency=EUR&timestamp=1796904000	
+2026-12-23T01:14:34+00:00	200	69494	b9725cedbe96f9ba2a684e6b7a68cb1f4c5940cbd61518d2eaf9f4d795cbe29a	ecb_hist_90d.xml	https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml	
+2026-12-23T01:18:13+00:00	200	395670	95b11e3030aa7c62c1991eaf584410209cf75f1da65230fee6387dfc033b812f	zpl_253_2008.html	https://www.zakonyprolidi.cz/cs/2008-253	

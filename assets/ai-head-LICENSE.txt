@@ -1,0 +1,6 @@
+ai-head.bin: about 14,500 surface points (positions, normals, an eye flag) sampled from the MakeHuman base mesh "base.obj" (basemesh hm08),
+head, neck, shoulders and the two eyeballs only, re-scaled and quantised by tools/bake script (99_service/tmp/mind-test/bake.py).
+Source: https://github.com/makehumancommunity/makehuman (makehuman/data/3dobjs/base.obj), fetched 22.12.2026.
+Licence of the mesh: CC0 1.0 (the file header says "This asset was explicitly released as CC0 in september 2020";
+copyright holders at the release: Data Collection AB, Joel Palmius, Jonas Hauquier). CC0 needs no attribution; named here out of courtesy.
+The mesh is a generic mannequin, it is not a scan or a likeness of any real person.

@@ -70,39 +70,28 @@ Sources:
 ---
 
 ## Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership (CC-RES-2026-02)
-URL: https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/ | Category: vyzkum | Updated: 2026-12-16
+URL: https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/ | Category: vyzkum | Updated: 2026-12-23
 
 Key figures: 0 - home CASP records in Poland and Romania, the only EU member states with none. ESMA interim register, CSV file of 10 December 2026; 12 - Czechia; 7 - Slovakia; 6 - Bulgaria; 0 - Poland; 0 - Romania
 
-- Publication: CC-RES-2026-02, version 1.0. Data cut-off 10-15 December 2026
+- Publication: CC-RES-2026-02, version 2.0 (22 December 2026; replaces version 1.0 of 16 December 2026). Register data of 22 December 2026, laws and prices read 22 December 2026
 - Authors and publisher: Roman Belkov and Kostiantyn Bunkovskyi, CryptoCzechia Research; TRENDEDGE s.r.o., Prague
-- Review status: Editorial working paper, not externally peer-reviewed. Sources were opened and quoted on 15 December 2026. The text was drafted with AI assistance from a facts sheet built by code; a panel of models and three outside audits checked it. Open points are listed in section 8
-- Open data, CC BY 4.0: [indicator table, CSV](https://cryptoczechia.com/assets/data/CC-RES-2026-02_indicators.csv); [ESMA register file used](https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv); [exchange API answers, JSON](https://cryptoczechia.com/assets/data/CC-RES-2026-02_exchange_pairs_2026-12-15.json); [counting script, Python](https://cryptoczechia.com/assets/data/CC-RES-2026-02_count_casps.py)
+- Review status: Editorial working paper, not externally peer-reviewed. Sources were opened and quoted on 15 and 22 December 2026. The text was drafted with AI assistance; every calculated figure comes from a script run on the saved raw files; figures taken from published charts were read by hand. Open points are listed in section 9
+- Open data, CC BY 4.0: [indicator table of 15 December 2026 (counts of version 1.0), CSV](https://cryptoczechia.com/assets/data/CC-RES-2026-02_indicators.csv); [ESMA register file, 22 December 2026](https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-22.csv); [ESMA register file, 10 December 2026](https://cryptoczechia.com/assets/data/CC-RES-2026-02_esma_CASPS_2026-12-10.csv); [result tables, ZIP](https://cryptoczechia.com/assets/data/CC-RES-2026-02_v2_tables.zip); [calculation script, Python](https://cryptoczechia.com/assets/data/CC-RES-2026-02_calc.py)
 - Not advice: This paper is not legal, tax or investment advice
 
-How to cite: Belkov, R., & Bunkovskyi, K. (2026). Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership. CryptoCzechia Research, CC-RES-2026-02, version 1.0, 15 December 2026. https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/
+How to cite: Belkov, R., & Bunkovskyi, K. (2026). Crypto in Five Central and Eastern European Countries Under MiCA: Licences, Taxes and Ownership. CryptoCzechia Research, CC-RES-2026-02, version 2.0, 22 December 2026. https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/
 
-## Key findings
-1. In ESMA's interim [MiCA register](https://cryptoczechia.com/licensed-crypto-providers/) (CSV file of 10 December 2026), Czechia has 12 home CASP records, Slovakia 7 and Bulgaria 6. Poland and Romania have none and are the only EU member states with no home CASP record. [R1]
-2. In the same file, records of providers from other states that list the country among their host states number 192 for Czechia, 186 for Slovakia, 197 for Poland, 191 for Romania and 184 for Bulgaria. These are records without an end date, and host lists are the providers' own notifications. [R1]
-3. Between December 2025 and September 2026 the Polish Sejm failed three times to override presidential vetoes of an Act on the crypto-assets market (passed by the Sejm on 26 September 2025, 18 December 2025 and 15 May 2026; vetoed on 1 December 2025, 12 February 2026 and 11 June 2026; override votes failed on 5 December 2025, 17 April 2026 and 4 September 2026). According to the KNF (23 June 2026), no national authority in Poland, including the KNF itself, has been designated as competent for activities covered by MiCA, except for issuers of e-money tokens. [R4][R5]
-4. The statutory tax treatment of crypto gains in 2026 is as follows. Czechia applies 15 % / 23 % (general scale). Slovakia applies 19 %, 25 %, 30 % and 35 % (general scale), and health insurance contributions of 16 % of the tax base from that income for 2026 and 2027. Poland applies a 19 % flat rate. Romania applies 16 % for gains obtained from 1 January 2026 (10 % before), and a 10 % CASS health contribution, charged on a fixed base of 6, 12 or 24 minimum wages, once combined non-salary income reaches six gross minimum wages in the year. Bulgaria applies a 10 % flat rate after a 10 % expense deduction. [R9][R10][R11][R12][R14][R15]
-5. A crypto-to-crypto exchange is taxable in Slovakia by statute and in Bulgaria as a sale or exchange. In Czechia the tax administration's information of 30 March 2022, which predates the 2025 amendment, treats it as taxable, and the statute contains no exemption for exchanges. In Poland it is not a disposal under the PIT Act. For Romania the treatment was not verified. [R9][R12][R13][R14][R15]
-6. Chainalysis estimates the all-in crypto economy for July 2025 to June 2026 at USD 95.6 billion in Poland (−7.3 % year on year), USD 35.3 billion in Czechia (−0.7 %), USD 24.7 billion in Romania (−4.0 %), USD 15.5 billion in Bulgaria (+0.6 %) and USD 12.5 billion in Slovakia (−11.7 %). These are proprietary estimates based on web traffic and on-chain data. [R16]
-7. In the ECB's SPACE 2026 survey, published 25 November 2026, 13 % of respondents in Slovakia and 13 % in Bulgaria said they had crypto-assets. Slovakia's figure in SPACE 2024 was 11 %. In the OECD/INFE 2023 survey, 3.5 % of adults in Poland and 2.6 % in Romania held crypto-assets. For Czechia no primary survey of crypto ownership was found in the sources searched. The ECB and OECD figures differ in year, question and mode and are not ranked against each other. [R18][R19]
-8. On 15 December 2026 Binance's public API listed no actively trading spot pair quoted in Polish zloty, Romanian leu or Czech koruna. All 12 such pairs (5 in PLN, 5 in RON, 2 in CZK) carried the status "BREAK". The last day with trades was 1 July 2026 for the four zloty pairs (BTC, ETH, USDT and USDC against PLN), 2 January 2026 for BTC/RON, 9 January 2026 for USDC/RON and 5 February 2026 for USDC/CZK. The USDT pairs in leu and koruna last traded on 31 March 2025. The API gives no reason for the halts, and this paper does not attribute them to any regulatory decision. The remaining pairs and their dates are in Appendix A. [R23]
-
-## 1. What this paper covers
-
-This paper describes MiCA CASP records, taxation and reported crypto-asset ownership in five countries: Czechia, Slovakia, Poland, Romania and Bulgaria. It sets out what the public record shows for each country on MiCA authorities and CASP records, tax rules for individuals, and measured activity and ownership. The cut-off date is 15 December 2026.
-
-The paper draws on four source categories. Registers and statutes come from ESMA, national supervisors, legislatures and national legal databases. [R1][R2][R3][R7][R9][R12] Activity estimates come from Chainalysis, which publishes proprietary figures based on web traffic and on-chain data. [R16][R17] Ownership figures come from the ECB SPACE 2026 survey and the OECD/INFE 2023 survey. [R18][R19] Counts of bitcoin ATMs come from OpenStreetMap, where they are mapped by volunteers. OpenStreetMap is not a register of operating machines. [R20] Population figures come from Eurostat. [R22]
-
-The paper does not rank tax burdens or call any country's tax regime higher, lower or more favourable than another. It does not produce market-size estimates of its own. Every activity figure is attributed to the body that published it. The ECB and OECD survey figures differ in year, question and mode and are not compared with each other. [R18][R19]
-
-The paper describes the reported figures without inferring causal relationships or correlations.
-
-**Why these five countries.** Chainalysis's Eastern Europe region has ten countries, six of them EU member states: Bulgaria, Czechia, Hungary, Poland, Romania and Slovakia [R16]. This edition covers five of the six. Hungary is left for the next edition because its national texts were not checked against primary sources by the cut-off date.
+> **Version 2.0, 22 December 2026. Corrections to version 1.0 (16 December 2026).** Version 1.0 is superseded by this text. What was wrong or unclear in it:
+>
+> 1. **The host counts were described wrongly.** Version 1.0 gave 192, 186, 197, 191 and 184 (Czechia, Slovakia, Poland, Romania, Bulgaria) as "records without an end date". That description did not fit the data. One row, Payhound Limited (Malta), has a company name instead of a date in the end-date field, so it is not clearly an active record, yet version 1.0 counted it as active. Also, four firms (EUWAX AG, Commerzbank, Deutsche WertpapierService Bank and DekaBank) appear in two rows each under one legal-entity identifier; only EUWAX AG lists any of the five countries. Version 2.0 counts entities, not rows: one entity per identifier (one Bulgarian entity, Bifinance EOOD, has no identifier and is identified by its name), counted only if its end-date field is blank. On the unchanged file of 10 December 2026 this gives 190, 185, 195, 189 and 182.
+> 2. **The register has changed since.** ESMA replaced the file on 22 December 2026. It now has 441 rows instead of 430: 11 rows were added and none removed. Host counts in this version use the 22 December file: 193 for Czechia, 188 for Slovakia, 199 for Poland, 193 for Romania and 185 for Bulgaria. Home counts did not change (12, 7, 0, 0, 6), and Poland and Romania are still the only EU member states without a home entry. Three new German rows carry notification dates in the future (30 December 2026, 26 January 2027, 8 December 2027), probably typing errors in the register; they do not concern the five countries.
+> 3. **Register entries are not licences.** Of the 12 Czech home entries 11 are authorisations under Article 63 MiCA and 1 is a notification by a bank under Article 60 (Partners Banka). Slovakia: 6 and 1. Bulgaria: 5 and 1. Some other texts of ours (a comparison article and outreach material, corrected separately) called all Czech entries "licences" or added home and host entries into one number of "licences"; both are wrong and that wording is withdrawn. Copies of version 1.0 on other platforms (listed at the end of this page) keep the old wording and have not been changed. A host entry is the provider's own notification of its intention to serve a country; it does not show customers or turnover.
+> 4. **No question, no analysis.** Version 1.0 stated that it did "not rank tax burdens" and described the figures "without inferring causal relationships or correlations"; it set out no research question and no unit of observation. Two outside readers, a journal editor and the moderators of a preprint server, judged the paper descriptive and asked for a research question and a reproducible count (their letters are not reproduced here). Both points are right. Version 2.0 states the question and the design (section 1). It adds effective tax burdens for stated cases (section 5.3), the timing of authorisations (section 5.2) and exact tests (section 5.4). The tests find nothing: with five countries, none reaches p = 0.10.
+> 5. **Checked again on 22 December and found unchanged:** the number of bitcoin ATM objects in OpenStreetMap (76 for Czechia, 95 for Slovakia, 166 for Poland, 60 for Romania and 22 for Bulgaria); the Chainalysis chart labels (read again from the published images); the ECB SPACE chart (the 13 % figures are in the chart image only, not in the text of the ECB page); the status of all PLN, RON and CZK pairs at Binance; and the tax and fee parameters in the statutes. Two source pages, the Slovak tax authority's rate page and the KNF notice, could not be reached on 22 December and were read from a copy saved on 21 December.
+> 6. **An error of our own, found and fixed before this version was published.** A working table for the rank tests had wrong critical values for five observations. A two-sided exact test reaches p = 0.083 at a rank correlation of 0.9 and p = 0.017 only at 1.0. Section 5.4 uses the correct values; no result changed.
+>
+> What else is new: section 1 now states the question and the design, and section 5 is new, so sections 5 to 8 of version 1.0 are now sections 6 to 9. Key findings 2 and 9 to 11, the counting rules in section 8 and in the appendix, and references R29 to R32 are new or rewritten. The host counts in sections 2 and 4 were replaced. The title and the address of this page do not change.
 
 Full article: https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/
 
@@ -454,62 +443,50 @@ Sources:
 ---
 
 ## Efficiency of the Czech Cryptocurrency Market After MiCA: Supply Structure, Transaction Costs, and Tax Transparency (CC-RES-2026-01 v2.0)
-URL: https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/ | Category: vyzkum | Updated: 2026-12-11
+URL: https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/ | Category: vyzkum | Updated: 2026-12-23
 
-**Publication ID & Version:** `CC-RES-2026-01 · Version 2.0` (Tariff snapshot: **10 December 2026**; CASP register snapshot: **3 December 2026**; initial `v1.0` published 11 Dec 2026)  
-**Author & Publisher:** K. Bunkovskyi, CryptoCzechia Research Lab · TRENDEDGE s.r.o., Prague  
-**Review Status:** Independent editorial empirical working paper (**not externally peer-reviewed**; full data and formulas published for independent replication).  
-**DOI:** [10.5281/zenodo.25097217](https://doi.org/10.5281/zenodo.25097217) (Zenodo, deposited 11 December 2026).  
-**Open Research Package (CC BY 4.0):** [PDF (EN)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_EN.pdf) · [PDF (CS)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_CS.pdf) · [PDF (RU)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_RU.pdf) · [Editable DOCX](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_EN.docx) · [Excel Model (XLSX)](https://cryptoczechia.com/assets/data/CC-RES-2026-01_v2.0_Calculations.xlsx) · [CSV Dataset](https://cryptoczechia.com/assets/data/cc-res-2026-01-tco-dataset.csv) · [MiCA Register](https://cryptoczechia.com/licensed-crypto-providers/)
+- Publication: CC-RES-2026-01, version 2.0, revised 23 December 2026 (first issued 11 December 2026). Tariff inputs of 10 December 2026; register of 3 December 2026 and, for the present, of 23 December 2026
+- Author and publisher: Kostiantyn Bunkovskyi, CryptoCzechia Research Lab; TRENDEDGE s.r.o., Prague
+- Review status: Editorial working paper, not externally peer-reviewed and not audited by anyone outside the team. On 23 December 2026 the authors recomputed every figure by script from saved files and compared the text with the sources. Open points are listed in section 6
+- DOI: [10.5281/zenodo.25097217](https://doi.org/10.5281/zenodo.25097217) (deposited 11 December 2026; not re-checked on 23 December)
+- Not advice: This paper is not legal, tax or investment advice
 
-## 1. Abstract
+How to cite: Bunkovskyi, K. (2026). Bitcoin holding costs for Czech retail investors after MiCA: a fee comparison, a register count and a tax note. CryptoCzechia Research Lab, CC-RES-2026-01, version 2.0, revised 23 December 2026. Working paper, not externally peer-reviewed. https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/
 
-Following the expiration of the Czech Republic's Markets in Crypto-Assets (**MiCA**) transitional period on 1 July 2026, domestic crypto-asset intermediation shifted from trade-licence registration to prudential supervision by the Czech National Bank (**ČNB**) and cross-border EU passporting under **ESMA** registers. This working paper (`CC-RES-2026-01`, Version 2.0) presents a fully reproducible empirical benchmark of five-year pre-tax Total Cost of Ownership (**TCO**) for retail Bitcoin exposure across **4 market channels** and **9 named venues (13 fee-tier configurations)** as of **10 December 2026**, evaluated at portfolio sizes of **CZK 100,000** and **CZK 500,000** using both additive linear approximations and exact multiplicative wealth-retention equations.
+> **Correction note, 23 December 2026.** The text of 11 December is replaced by this one. The arithmetic was right: all 52 cost figures of Table 1 and the four TER figures reproduce to 0.01 percentage points, and the break-even sizes reproduce exactly. What was wrong lay in inputs, definitions and wording:
+>
+> 1. **The conclusion gave a break-even "near CZK 285k-415k".** No calculation in the paper gives this range. The paper's own results are CZK 261k-369k for Maker orders and CZK 600k-844k for Taker orders. Withdrawn.
+> 2. **"202 active CASPs legally serving Czechia" was wrong in kind.** It was a count of register entries that list Czechia as a host state. A listing is a notification, not proof that a firm serves Czech clients, and some entries are banks and investment firms under Article 60 MiCA, not CASP authorisations. Section 4.1 gives the split.
+> 3. **"12 direct Czech CASPs authorised by ČNB" was wrong.** 11 hold an Article 63 authorisation. The twelfth, Partners Banka, is a bank in the register under Article 60 (notification).
+> 4. **The ATM figure (7.00% per leg) has no source in the paper.** There is no sample size, operator, date or link. The page that was probably the source cannot be read today (HTTP 403). All headline ratios (8.01x, 9.01x, 7.09x) divide this one input by the cheapest row. They are kept as arithmetic and no longer described as market dispersion.
+> 5. **Fee inputs had no recorded source, date or tier.** Several cannot be reproduced today (section 6). The Coinbase fee page that could be read shows a taker fee of 0.60% and a maker fee of 0.40% below USD 10,000, not 0.25% and 0.50% as used. Whether that page applies to the product used was not checked.
+> 6. **Maker rows were charged a spread**, although a resting limit order does not cross the spread. Both versions are now shown.
+> 7. **"Audited" and "empirical" overstated the work.** Nobody outside the team audited it, and it is a fee comparison on 13 tariff rows, not a measure of market efficiency. The title is kept for citation continuity.
+> 8. **Tax and law.** The sentence that ETPs gain from an uncapped exemption at CZK 100,000 is deleted: the cap cannot bind at that size. The tax break-even of CZK 43.4 million is now derived (4.5). The claim that Act 164/2013 transposes DAC8 could not be reproduced. The EUR 1,000 identification rule is in Act 253/2008; its attribution to Regulation 2023/1113 was wrong (4.6).
+> 9. **Wording.** "Czech online brokers" was rendered in Czech and Russian as "currency exchange offices", a different legal category. A Telegram advertisement inside the Russian text is removed. The three languages now carry the same limits and tooling statement.
+>
+> The text of 11 December was published under the label "version 2.0" (page title, PDF, DOCX, XLSX, Zenodo); this revision keeps that label and adds the date 23 December. A line-by-line list of differences was not made; the nine points above are the changes that matter. The PDF, DOCX, XLSX and CSV files of the open package are dated 11 December and still show the older text and inputs until replaced.
 
-We pair the cost model with an audit of post-MiCA CASP supply (**251** ČNB applications/notifications; **11** direct Czech licences by 1 July 2026; **12** direct Czech CASPs plus **190** EU-passported entities = **202** active providers as of 3 December 2026 via CASP Tracker / ESMA) and a statutory review of 2026 Czech crypto taxation and **DAC8**.
+## Key findings
 
-At **CZK 100,000**, fixed self-custody hardware outlays (CZK 1,990) make regulated European spot Bitcoin ETPs (**1.97%** multiplicative TCO for CoinShares) cheaper than exchange self-custody (**3.38%** Coinbase Maker; **3.64%** Kraken Maker; **3.66%** Coinmate Maker), an **8.01×** spread against Prague Bitcoin ATMs (**15.78%**). At **CZK 500,000**, Maker-order self-custody on Coinbase Advanced EU (**1.55%**) leads all venues (**9.01×** ratio vs. ATMs at **13.96%**), whereas under Taker execution (**2.05%–2.60%**), low-TER ETPs (**1.97%**) remain the lowest-cost channel (**7.09×** ratio).
+1. **Register.** On 3 December, 202 register entries listed Czechia as a home or host state (12 home, 190 host). On 23 December the ESMA file gives 205 (12 and 193). Of the 193 foreign entries, 35 are Article 60 notifications and 22 name no legal basis. The count says who has notified an intention, not who serves Czech clients.
+2. **Cost.** With the paper's inputs, five-year holding cost (TCO) at CZK 100,000 is lowest for the CoinShares ETP (1.97%) and at CZK 500,000 for Coinbase with Maker orders (1.55%). Exchange rows cost 3.4-4.4% at 100k and 1.6-2.6% at 500k. Without the ATM row the highest row is 3.4 times the lowest at 100k and 3.1 times at 500k.
+3. **Break-even size.** A hardware-wallet route on an exchange beats the ETP above about CZK 260,000-370,000 with Maker orders and CZK 600,000-840,000 with Taker orders. Kraken with Taker orders never does. With today's wallet price and network fees the Maker range falls to CZK 140,000-160,000. It moves with every input (section 4.4), so these are orders of magnitude, not thresholds.
+4. **Venue or order type.** Among the three cheapest Maker rows at 500k the spread is 0.26 pp, smaller than the Maker-to-Taker shift of 0.40-0.79 pp. Across all eight exchange and broker rows the spread is 3.26 pp.
+5. **Tax.** Under stated assumptions the CZK 40 million cap changes the comparison only above about CZK 43 million of proceeds. Below that, the cap does not bind in this comparison.
 
-## 2. Research Questions
+## 1. Question and design
 
-1. **RQ1 (Supply Structure):** How is legal retail access to crypto-asset services in the Czech Republic distributed between domestically authorised ČNB CASPs and EU-passported CASPs following the 1 July 2026 MiCA transitional deadline?
-2. **RQ2 (5-Year TCO Dispersion):** What is the exact, reproducible 5-year pre-tax TCO across European Bitcoin Spot ETPs, licensed exchanges with self-custody, Czech online brokers, and cash Bitcoin ATMs at CZK 100,000 and CZK 500,000?
-3. **RQ3 (Fixed-Cost & Execution-Mode Thresholds):** At what portfolio size do fixed self-custody outlays cease to outweigh the recurring TER of MiFID II Bitcoin ETPs, and how sensitive is channel ranking to Maker versus Taker execution?
-4. **RQ4 (Tax & Reporting Asymmetry):** How do 2026 Czech Income Tax Act rules—the CZK 100,000 gross income exemption, the divergence in the CZK 40 million cap between securities and direct crypto-assets, and Directive (EU) 2023/2226 (DAC8)—alter net channel efficiency?
+**Question.** What does it cost a Czech retail investor to hold Bitcoin for five years through each of four routes (exchange-traded products, exchange with own hardware wallet, Czech online broker, cash ATM), at CZK 100,000 and CZK 500,000? From what portfolio size does the hardware-wallet route become cheaper than the cheapest ETP? Secondary questions: how many MiCA register entries concern Czechia, and which Czech tax rules matter for the comparison.
 
-## 3. Literature Review
-
-Empirical studies of cryptocurrency market microstructure document substantially wider cross-venue fee and spread dispersion than in traditional equity markets (Makarov & Schoar, 2020; BIS, 2023). Retail participants frequently underestimate all-in holding costs because brokerage spreads, round-trip currency conversion markups, on-chain network fees, and fixed self-custody hardware costs are rarely aggregated into a unified TCO metric. In Europe, physically backed Bitcoin Exchange-Traded Products (ETPs) on Xetra and SIX created a regulated MiFID II alternative to direct spot ownership. Version 2.0 of `CC-RES-2026-01` bridges the gap in Central European empirical literature by combining audited ČNB/ESMA register records with an open, formula-driven CZK TCO benchmark.
-
-## 4. Regulatory Framework (MiCA, ČNB, ESMA & AML)
-
-Under Regulation (EU) 2023/1114 (MiCA), the Czech transitional regime closed on **1 July 2026**, replacing legacy trade-licence registration (*živnostenský list*) with prudential ČNB authorisation. According to official ČNB disclosures, the regulator processed **251 applications and notifications**, with **11 domestic entities** holding direct Czech CASP licences by 1 July 2026.
-
-Direct ČNB licences do not equal total legal supply. Readers can check any provider themselves with our guide on [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/). Under MiCA passporting, CASPs authorised in another EU/EEA state and notified via ESMA may legally serve Czech clients. According to our structured snapshot of the ESMA MiCA interim register compiled by [CASP Tracker](https://casptracker.eu) (**CC BY 4.0 attribution**, `lastDataUpdate: 2026-12-03`):
-
-- **12 direct Czech CASPs** authorised by ČNB (the 11 entities licensed through 30 June 2026—including *COINMATE a.s.*, *MP Developers s.r.o.* [Anycoin], *Simple Coin s.r.o.*, *Invity Finance s.r.o.*, and *wBTCb.cz, s.r.o.*—plus *Partners Banka, a.s.*, authorised on 29 July 2026).
-- **190 active EU-passported CASPs** authorised in other Member States and notified for Czechia (e.g., Kraken, Coinbase).
-- **202 total active CASPs** legally serving Czechia as of 3 December 2026 (excluding 2 register entries carrying an end date). See our live [Czech MiCA register](https://cryptoczechia.com/licensed-crypto-providers/) and [MiCA register tracker](https://cryptoczechia.com/research/mica-register-tracker/).
+**Design.** Fee arithmetic on 13 tariff rows, a count of register entries, and a reading of statutes. There is no sample of investors, no trades and no price data. The paper does not measure price discovery, arbitrage or market efficiency.
 
 Full article: https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/
 
 Sources:
-- [Czech National Bank (ČNB) — JERRS Register & MiCA Transition Disclosures](https://www.cnb.cz/cnb/jerrs)
-- [European Securities and Markets Authority (ESMA) — MiCA Interim Register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
-- [EUR-Lex — Regulation (EU) 2023/1114 on Markets in Crypto-Assets (MiCA)](https://eur-lex.europa.eu/eli/reg/2023/1114/oj)
-- [EUR-Lex — Directive (EU) 2023/2226 on Administrative Cooperation in Taxation (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
-- [EUR-Lex — Regulation (EU) 2023/1113 Transfer of Funds Regulation (TFR)](https://eur-lex.europa.eu/eli/reg/2023/1113/oj)
-- [e-Sbírka — Czech Income Tax Act No. 586/1992 Coll. (2026 consolidated text)](https://www.e-sbirka.cz/sb/1992/586)
-- [e-Sbírka — Act No. 164/2013 Coll. on International Cooperation in Tax Administration (D...](https://www.e-sbirka.cz/sb/2013/164)
-- [Financial Administration of the Czech Republic (Finanční správa ČR)](https://financnisprava.gov.cz/)
-- [Ministry of Finance of the Czech Republic (MF ČR)](https://www.mfcr.cz/)
-- [Financial Analytical Office (FAÚ) — AML Act No. 253/2008 Coll.](https://fau.gov.cz/)
-- [Bank for International Settlements (BIS) — Crypto Market Microstructure Research](https://www.bis.org/)
-- [Eurostat — EU Digital & Financial Statistics](https://ec.europa.eu/eurostat)
 - [10.5281/zenodo.25097217](https://doi.org/10.5281/zenodo.25097217)
-- [OECD — Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/en/topics/sub-issues/crypto-asset-reporting-framework.html)
-- [molotroka123-cell/cryptoczechia-research-mica-2026](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026)
-- [cryptoczechia-research-mica-2026](https://molotroka123-cell.github.io/cryptoczechia-research-mica-2026/)
+- [GitHub repository](https://github.com/molotroka123-cell/cryptoczechia-research-mica-2026)
+- [Wayback capture of 11 December](https://web.archive.org/web/20261211073410/https://cryptoczechia.com/articles/cryptoczechia-research-01-empirical-analysis-czech-crypto-market-mica-2026/)
 
 ---
 

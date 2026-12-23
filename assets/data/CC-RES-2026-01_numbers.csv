@@ -1,0 +1,110 @@
+id,section,claim,paper,reproduced_old_inputs,today,verdict,reason
+A1,4,"Direct Czech CASPs (home CZ, active)",12,12,12 (Tracker 22 Dec); raw ESMA 12,holds,Tracker commit 7451e5a = lastDataUpdate 2026-12-03
+A2,4,"EU-passported CASPs with CZ, active",190,190,194 (Tracker 22 Dec); raw ESMA 193,holds on 3 Dec,+4 since 3 Dec; raw ESMA vs Tracker differ by Tracker clean-up
+A3,"1,4,12",Total active CASPs serving Czechia,202,202,206 (Tracker); 205 (raw ESMA),"holds on 3 Dec, stale today",register grows; paper names its date. Note: Tracker file of 10 Dec gives 203
+A4,4,Register entries with end date excluded,2,2,2,holds,"Decubate B.V., Tradu"
+A5,4,Czech direct licences by 1 July 2026,11,11,11,holds,"12th = Partners Banka, 29 Jul"
+A6,4,ČNB assessed 251 applications to 1 Jul 2026,251,251,same page,holds,ČNB press release 1 Jul 2026
+A7,4,ČNB licensed 11 entities by 1 Jul,11,11,same page,holds,same release
+A8,4,MiCA transitional period ends 1 Jul 2026,1 Jul 2026,1 Jul 2026,-,holds,ČNB text
+B CoinShares 0.15% add100,9,TCO CoinShares 0.15% add100,1.99,1.99,1.99,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B CoinShares 0.15% mult100,9,TCO CoinShares 0.15% mult100,1.97,1.97,1.97,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B CoinShares 0.15% add500,9,TCO CoinShares 0.15% add500,1.99,1.99,1.99,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B CoinShares 0.15% mult500,9,TCO CoinShares 0.15% mult500,1.97,1.97,1.97,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B 21Shares blended add100,9,TCO 21Shares blended add100,2.22,2.22,1.74,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B 21Shares blended mult100,9,TCO 21Shares blended mult100,2.21,2.21,1.73,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B 21Shares blended add500,9,TCO 21Shares blended add500,2.22,2.22,1.74,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B 21Shares blended mult500,9,TCO 21Shares blended mult500,2.21,2.21,1.73,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B 21Shares 0.21% add100,9,TCO 21Shares 0.21% add100,2.29,2.29,1.74,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B 21Shares 0.21% mult100,9,TCO 21Shares 0.21% mult100,2.27,2.27,1.73,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B 21Shares 0.21% add500,9,TCO 21Shares 0.21% add500,2.29,2.29,1.74,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B 21Shares 0.21% mult500,9,TCO 21Shares 0.21% mult500,2.27,2.27,1.73,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Fidelity 0.25% add100,9,TCO Fidelity 0.25% add100,2.48,2.48,2.48,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Fidelity 0.25% mult100,9,TCO Fidelity 0.25% mult100,2.46,2.46,2.46,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Fidelity 0.25% add500,9,TCO Fidelity 0.25% add500,2.48,2.48,2.48,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Fidelity 0.25% mult500,9,TCO Fidelity 0.25% mult500,2.46,2.46,2.46,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinbase Maker add100,9,TCO Coinbase Maker add100,3.39,3.39,2.36,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinbase Maker mult100,9,TCO Coinbase Maker mult100,3.38,3.38,2.36,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinbase Maker add500,9,TCO Coinbase Maker add500,1.56,1.56,1.35,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinbase Maker mult500,9,TCO Coinbase Maker mult500,1.55,1.55,1.35,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinbase Taker add100,9,TCO Coinbase Taker add100,3.89,3.89,2.86,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinbase Taker mult100,9,TCO Coinbase Taker mult100,3.88,3.88,2.85,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinbase Taker add500,9,TCO Coinbase Taker add500,2.06,2.06,1.85,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinbase Taker mult500,9,TCO Coinbase Taker mult500,2.05,2.05,1.84,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinmate Maker add100,9,TCO Coinmate Maker add100,3.67,3.67,2.35,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinmate Maker mult100,9,TCO Coinmate Maker mult100,3.66,3.66,2.35,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinmate Maker add500,9,TCO Coinmate Maker add500,1.77,1.77,1.51,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinmate Maker mult500,9,TCO Coinmate Maker mult500,1.77,1.77,1.51,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinmate Taker add100,9,TCO Coinmate Taker add100,4.07,4.07,2.75,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinmate Taker mult100,9,TCO Coinmate Taker mult100,4.06,4.06,2.75,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinmate Taker add500,9,TCO Coinmate Taker add500,2.17,2.17,1.91,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Coinmate Taker mult500,9,TCO Coinmate Taker mult500,2.17,2.17,1.9,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Kraken Maker add100,9,TCO Kraken Maker add100,3.65,3.65,2.34,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Kraken Maker mult100,9,TCO Kraken Maker mult100,3.64,3.64,2.34,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Kraken Maker add500,9,TCO Kraken Maker add500,1.82,1.82,1.56,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Kraken Maker mult500,9,TCO Kraken Maker mult500,1.81,1.81,1.55,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Kraken Taker add100,9,TCO Kraken Taker add100,4.45,4.45,3.14,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Kraken Taker mult100,9,TCO Kraken Taker mult100,4.43,4.43,3.13,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Kraken Taker add500,9,TCO Kraken Taker add500,2.62,2.62,2.36,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Kraken Taker mult500,9,TCO Kraken Taker mult500,2.6,2.6,2.34,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Anycoin 1.50% add100,9,TCO Anycoin 1.50% add100,5.29,5.29,4.26,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Anycoin 1.50% mult100,9,TCO Anycoin 1.50% mult100,5.26,5.26,4.24,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Anycoin 1.50% add500,9,TCO Anycoin 1.50% add500,3.46,3.46,3.25,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Anycoin 1.50% mult500,9,TCO Anycoin 1.50% mult500,3.43,3.43,3.23,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Simplecoin 2.20% add100,9,TCO Simplecoin 2.20% add100,6.69,6.69,5.66,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Simplecoin 2.20% mult100,9,TCO Simplecoin 2.20% mult100,6.64,6.64,5.61,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Simplecoin 2.20% add500,9,TCO Simplecoin 2.20% add500,4.86,4.86,4.65,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Simplecoin 2.20% mult500,9,TCO Simplecoin 2.20% mult500,4.81,4.81,4.6,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Prague ATM 7.00% add100,9,TCO Prague ATM 7.00% add100,16.29,16.29,15.26,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Prague ATM 7.00% mult100,9,TCO Prague ATM 7.00% mult100,15.78,15.78,14.75,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Prague ATM 7.00% add500,9,TCO Prague ATM 7.00% add500,14.46,14.46,14.25,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+B Prague ATM 7.00% mult500,9,TCO Prague ATM 7.00% mult500,13.96,13.96,13.76,holds,formula and 10 Dec dataset inputs; fee inputs have no saved source (see G rows)
+C1,"1,9",ATM/ETP ratio at 100k,8.01,8.01,7.49,holds,15.78/1.97
+C2,"1,9",ATM/Coinbase Maker ratio at 500k,9.01,9.01,10.19,holds,13.96/1.55
+C3,"9,12",ATM/ETP ratio at 500k,7.09,7.09,6.98,holds,13.96/1.97
+C4,9,Fixed self-custody share at 100k,2.29,2.29,1.26,holds,today with Trezor 964 and 300 network
+C5,9,Fixed overhead at 500k,0.46,0.46,0.25,holds,
+C6,16 #3,Spread of top-3 Maker exchanges at 500k (pp),0.26,0.26,0.2,holds,
+C7,16 #3,Maker to Taker cost at 500k (pp),0.40-0.79,0.4-0.79,0.39-0.79,holds,
+C8,9,Taker range at 500k,2.05-2.60,2.05-2.6,1.84-2.34,holds,
+D P* Coinbase Maker,16 #1,"Break-even P* vs CoinShares ETP, Coinbase Maker",260873,260873,143909,holds,root of TCO_mult(P)=ETP 5y (1.97%)
+D P* Coinmate Maker,16 #1,"Break-even P* vs CoinShares ETP, Coinmate Maker",349049,349049,155444,holds,root of TCO_mult(P)=ETP 5y (1.97%)
+D P* Kraken Maker,16 #1,"Break-even P* vs CoinShares ETP, Kraken Maker",369442,369442,158509,holds,root of TCO_mult(P)=ETP 5y (1.97%)
+D P* Coinbase Taker,16 #1,"Break-even P* vs CoinShares ETP, Coinbase Taker",599551,599551,330650,holds,root of TCO_mult(P)=ETP 5y (1.97%)
+D P* Coinmate Taker,16 #1,"Break-even P* vs CoinShares ETP, Coinmate Taker",843741,843741,375834,holds,root of TCO_mult(P)=ETP 5y (1.97%)
+D P* Kraken Taker,16 #1,"Break-even P* vs CoinShares ETP, Kraken Taker",never,,,holds,root of TCO_mult(P)=ETP 5y (1.97%)
+D T* Coinbase Maker 100k,16 #2,"Break-even horizon T* years, Coinbase Maker, 100k",14.7,14.7,7.6,holds,years until ETP running cost equals the exchange route cost
+D T* Kraken Taker 100k,16 #2,"Break-even horizon T* years, Kraken Taker, 100k",21.9,21.9,12.9,holds,years until ETP running cost equals the exchange route cost
+D T* Coinbase Maker 500k,16 #2,"Break-even horizon T* years, Coinbase Maker, 500k",2.2,2.2,0.8,holds,years until ETP running cost equals the exchange route cost
+D T* Coinmate Maker 500k,16 #2,"Break-even horizon T* years, Coinmate Maker, 500k",3.6,3.6,1.8,holds,years until ETP running cost equals the exchange route cost
+D T* Kraken Maker 500k,16 #2,"Break-even horizon T* years, Kraken Maker, 500k",3.9,3.9,2.1,holds,years until ETP running cost equals the exchange route cost
+D T* 100k range,16 #2,T* at 100k '14.7-21.9 years' for Maker,14.7-21.9,Maker 14.7-16.6; all six venue/modes 14.7-21.9,"Maker [7.5, 7.6, 7.6]",wrong (label),"21.9 is Kraken Taker, not a Maker figure; text says Maker"
+D concl,12,Break-even 'near CZK 285k-415k' (conclusion),285k-415k,260873-369442 (Maker P*),143909-158509,wrong,"conclusion range matches neither section 16 (260,873-369,442) nor recomputation"
+E1,16 #4,"Illustrative tax break-even, 4x gain, 15% tax",43.4 million,43.36 million (ETP 1.97% vs Coinbase Maker 1.10%; s.4(3) proportional rule),-,"holds, method undocumented",paper gives no formula; this reading (Coinbase Maker as comparator) reproduces it
+F1,8,"CZK 100,000 value test, crypto, excluding EMT and business assets","100,000",s.4(1)(zj) text found,same text,holds,"Act 586/1992, zakonyprolidi, 22 Dec"
+F2,8,CZK 40 million cap for direct crypto,40 million,"s.4(3): above 40,000,000 exemption lost proportionally",same,holds,"cap acts on the excess share, not as a cliff (paper does not say)"
+F3,8,Cap abolished for securities from 1 Jan 2026,1 Jan 2026,s.4(1)(u) 3-year test has no cap in text,-,holds for 'no cap'; date not checked,effective date of the amendment not read
+F4,8,"DAC8 = Directive 2023/2226, from 1 Jan 2026",1 Jan 2026,taxable periods starting on or after 1 Jan 2026,-,holds,EUR-Lex
+F5,"8,Sources",Act 164/2013 is the Czech DAC8 transposition,164/2013,0 hits for kryptoaktiv / 2023/2226 in fetched text,-,cannot be reproduced,fetched consolidated text has no crypto-asset reporting; version shown may lag
+F6,8,DAC8 does not mandate FIFO,no FIFO,word FIFO absent in Act 586/1992,-,holds (absence only),guidance not read
+F7,4,"KYC above EUR 1,000, Act 253/2008","EUR 1,000",s.7(1) identification above 1000 EUR,-,holds,attribution to TFR 2023/1113 not checked
+G1,6,"Coinmate Maker 0.40% / Taker 0.60% (tier <10,000 EUR)",0.40/0.60,0.40/0.60,same,holds,tier depends on 30-day volume
+G2,5,Coinmate CZK withdrawal 75 CZK,75,75,same,holds,
+G3,5,Round-trip BTC network fee 2 x CZK 150,300,no saved source,"Coinmate withdrawal 11.9 CZK, Kraken 16.3, mempool 1 sat/vB = 1.5 CZK per tx",cannot be reproduced; today far lower,assumption; 10 Dec fee level not archived
+G4,5,"Trezor Safe 3 CZK 1,990",1990,no saved 10 Dec source,964 CZK (trezor.io/cs JSON-LD),cannot be reproduced; today differs,today 48% of paper value
+G5,6,Coinbase Advanced EU Maker 0.25 / Taker 0.50,0.25/0.50,coinbase.com blocked by Cloudflare challenge (not solved),Coinbase Exchange page (USD tiers): 0-10K 0.40 maker/0.60 taker; 10-50K 0.25/0.40,cannot be reproduced,different product table; Advanced EU not read
+G6,6,Kraken Pro Maker 0.40 / Taker 0.80,0.40/0.80,no figure in fetched pages; API fees[] empty,-,cannot be reproduced,not checked
+G7,6,Anycoin 1.50% / Simplecoin 2.20% spread,1.50/2.20,"pages are JavaScript only, no figures in HTML",-,cannot be reproduced,needs live quote capture
+G8,6,ATM average spread 7.00%,7.00,coinatmradar 403; no other source,-,cannot be reproduced,not checked
+G9,6,Spreads Coinmate 0.25 / Kraken 0.08 / Coinbase 0.10,0.25/0.08/0.10,no saved 10 Dec order book,"top-of-book spread today: Coinmate 0.035%, Kraken 0.0144% (one instant, one size)",cannot be reproduced,depth for 500k CZK not measured
+G10,5,FX per leg 0.20% / 0.30%,0.20/0.30,no source,ECB 22 Dec EUR/CZK 24.435 (rate only),cannot be reproduced,assumption
+G11,6,CoinShares Physical BTC TER 0.15%,0.15,0.15% only in the BITP (UK cETN) metatag on same page,-,partly,BITC (Xetra) fee not extracted
+G12,6,"21Shares Core 0.10% until 30 Jun 2027, then 0.21%",0.10 then 0.21,"CBTC page: 0.10% fee, no end date, no 0.21%",0.10,partly,promo end and 0.21% not found
+G13,6,Fidelity Physical BTC 0.25%,0.25,HTTP 403 / 404,-,cannot be reproduced,not checked
+B TER5y CoinShares 0.15%,9,5y TER column CoinShares 0.15%,0.75,0.75,-,holds,
+B TER5y 21Shares blended,9,5y TER column 21Shares blended,0.98,0.98,-,holds,
+B TER5y 21Shares 0.21%,9,5y TER column 21Shares 0.21%,1.05,1.05,-,holds,
+B TER5y Fidelity 0.25%,9,5y TER column Fidelity 0.25%,1.24,1.24,-,holds,
+C9,5,"HW wallet share 1.99% at 100k, 0.40% at 500k",1.99/0.40,1.99/0.40,0.96/0.19,holds,
+A9,4,Kraken and Coinbase are passported for CZ (3 Dec),yes,Kraken ['Kraken Digital Asset Exchange (“Kraken”)']; Coinbase ['Coinbase'],-,holds,
+A10,4,Partners Banka authorised 29 Jul 2026 (12th direct CZ),29 Jul 2026,2026-07-29,-,holds,

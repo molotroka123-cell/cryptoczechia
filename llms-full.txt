@@ -3556,6 +3556,184 @@ No. Authorisation concerns the provider, not the price of the coin. The ČNB rep
 
 ---
 
+### AI in 2026: what it changed in Czechia and in crypto, and what to expect in 2027
+URL: https://cryptoczechia.com/articles/ai-in-czechia-2026-review-crypto-forecasts-2027/ | Published: 2026-12-23 | Updated: 2026-12-23
+
+Evening, kitchen, a letter from the building management in Czech. You photograph it, and ten seconds later your phone explains what the extra charge is for and by when you must pay. A year ago one programmer neighbour did this. Now his mum does it too.
+
+The numbers show it. In the first half of 2026, **56%** of people in Czechia over 16 used AI tools. A year earlier it was 32%. Among people over 65 the share rose from 4% to 17%. That is the count of the Czech Statistical Office (CZSO).
+
+> **The minute version.** The number of Czech firms using AI doubled in a year. There is no data yet that AI is taking jobs here. The nearest danger for your wallet is fake videos promising "profitable investments". Economists expect AI to add a little growth in 2027, and warn of the risk of a share price crash.
+
+## 🌍 What changed in the world
+
+### AI began to act on its own
+
+It used to answer questions. In 2026 it learned to work at a computer: look at the screen, click buttons, type. That is how Skydive works, which OpenAI showed on 14 December. You may not be able to switch it on in Czechia yet. At launch Pro users in the European Economic Area were left out, as were those in the UK and Switzerland. Programs like this are called agents. You will meet the word again below, in the hacking story.
+
+### It got cheaper
+
+Developers pay for AI by the amount of text, and prices fell this year. Anthropic's mid-range model cost 3 dollars per million "pieces" of text going in back in February; its December version costs 2. On 30 July OpenAI cut the price of its smallest GPT-5.6 model by 80% and the mid-range one by 20%. The free versions changed too: since 21 December a new model answers by default in Claude, and ChatGPT shows adverts on its free plan. The company has not listed every country.
+
+### Phones and memory got dearer
+
+Data centres and phones need the same memory chips, so there is a fight for them. The analysts at TrendForce write that contract prices for memory kept rising in the third quarter, and that almost 20% fewer smartphones were made worldwide in those three months than a year earlier.
+
+The scale of the spending: Amazon alone expects to invest about **220 billion dollars** in 2026.
+
+## 🇨🇿 AI in Czechia
+
+### Firms: from 18% to 35%
+
+In a year the share of Czech companies using AI almost doubled. Among large ones, three in four use it. Among smaller ones (10 people or more), about a third. The industry matters most:
+
+- **IT services:** 85%
+- **Publishing, video, content:** 74%
+- **Retail:** 51%
+- **Industry:** 34%
+- **Construction:** 18%
+
+A year ago Czechia was below the EU average. Now Eurostat puts it among the three countries with the fastest rise, together with the Netherlands and Austria. The EU average is now 32.5%.
+
+### Will it take your job?
+
+The honest answer: Czech data does not show it. The average wage reached **CZK 50,463** in the third quarter. In information and communication it grew more slowly than almost anywhere, by 3.7%. But the statisticians do not link this to AI, and neither will we.
+
+What is clearly visible is a gap between people. Among employees with a university degree, 63% use AI at work. With basic education, 14%. Among entrepreneurs, 46%. Among employees, 31%. The International Monetary Fund (IMF) says AI will touch nearly 40% of jobs worldwide. Touch does not mean destroy: it changes some jobs rather than removing them.
+
+### The Czech central bank ran a contest
+
+Economists at the Czech National Bank (CNB) and a machine got one task: estimate GDP growth from the same data. The average error of the people was 0.21 percentage points, the machine's 0.22. Almost a draw. Governor Aleš Michl described it in Kyoto in November and added that, in his view, the machine will soon win. His advice is worth keeping: make AI your helper, but keep thinking for yourself.
+
+### The CTU hack: it probably was not a person
+
+In October the Czech Technical University in Prague was attacked. The university's head of security, Michal Batrla, thinks the attacker was most likely an AI agent: too fast, too methodical, too many attempts. That is his conclusion, not a proven fact. But on 21 December the national cyber security agency (NÚKIB) also warned that the strongest models can already find unknown holes in software by themselves.
+
+### Money and hardware
+
+Czech AI companies sold for large sums this year. The service Macaly went for about CZK 425 million, according to e15. DeltaGen was bought by an American company, and the price, Lupa.cz writes, runs to hundreds of millions. And near Hodonín, a data centre already runs 40 servers with the most sought-after Nvidia chips, eight in each.
+
+### The law: what already applies
+
+The European AI Act has applied since **2 August 2026**, but not all of it. The rules for "high-risk" systems, for example ones that select people for jobs, were pushed to 2 December 2027. An ordinary user has nothing to file. If you run a company and AI helps decide people's fate, your year of preparation has already started.
+
+## 💱 AI and crypto
+
+### First, how not to lose money
+
+A familiar face in a video promises income with no risk. The voice sounds right, the lips move. The CNB writes that exactly this kind of fraud is spreading fast, and it made a fake clip itself to test it. It turned out to be frighteningly easy.
+
+Back in March the bank warned about platforms where "artificial intelligence trades". They change names and addresses, and they have no licence.
+
+Three everyday rules:
+
+1. **Check the firm** in the register. We showed how to do it in two minutes in our [licence guide](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
+2. **Do not click the link** in an advert, email or message, and do not leave your phone number there.
+3. **Hang up** if a "CNB employee" asks for details or for you to install a program. The bank does not call people like that.
+
+Already sent money? Call your bank at once, then the police. There is a step-by-step plan in our article on [crypto scams](https://cryptoczechia.com/articles/crypto-scams-czech-republic/).
+
+### Miners are moving into AI
+
+Bitcoin and neural networks need the same things: electricity, big halls and cooling. And the halls are changing hands. The American company Core Scientific started in mining. In the third quarter of 2026 it earned 215.4 million dollars from housing other people's servers and only 12.3 million from its own mining. By our calculation, hosting is already more than 90% of its revenue. This is one company, not the whole industry, but it shows well where the money is flowing.
+
+### Programs are learning to pay
+
+If an agent chooses and orders by itself, it needs a wallet. For this x402 was created, an open way to pay straight from a program, usually in stablecoins. Its authors speak of millions of payments, and we found no independent check of that figure. The Bank for International Settlements (BIS) cools the mood: in its view, stablecoins for now look more like shares in an exchange-traded fund than like money.
+
+### And the bots that "earn on AI"?
+
+We looked for reliable data on the returns of such bots and found none. So read any "bot makes 5% a week" as advertising. If someone really can earn like that, they do not need your money.
+
+## 🔮 What to expect in 2027
+
+Below are only forecasts from organisations that answer for them. These are expectations, not promises.
+
+| Who forecasts | What they expect | What they warn about |
+|---|---|---|
+| Eurosystem (ECB and national central banks), 17 Dec 2026 | The euro area grows by 1.4%. AI will be adopted rather slowly, and its gains and losses for jobs roughly cancel out | Europe will get less from the boom than others |
+| Czech National Bank, 5 Nov 2026 | Czechia grows by 2.5%, prices by 3.2% | Not a word about AI in the text of the forecast |
+| IMF, 13 Oct 2026 | The world economy grows by 3.4% | Growth will suffer if investors lose faith in AI |
+| NÚKIB, 21 Dec 2026 | More AI-assisted cyberattacks in the next 3 to 6 months | Do not put off updates |
+| Bank for International Settlements, 28 Jun 2026 | Gives no date | If the AI boom bursts, the whole financial system could suffer |
+
+In November the US Federal Reserve asked 23 market participants. The risk they named most often was AI itself: expensive shares, attacks carried out with its help and complicated loans for building data centres. If you hold such shares or crypto, this is a reason to check whether you could sit out a bad year calmly. It is not a signal to sell.
+
+And one date known in advance: on **2 December 2027** the postponed EU rules for high-risk systems begin to apply.
+
+## ✅ Five things to do before New Year
+
+1. **Update your phone and computer.** The agency says holes are now found faster.
+2. **Agree a code word with your parents.** If a "grandson" calls and asks for money, he must say it. This is our advice, and it costs nothing.
+3. **Do not give AI your passwords or your wallet phrase.** Not for checking, not for storing.
+4. **Give AI one boring task** from your work and compare the result. In a month you will know whether it helps you.
+5. **Check anything important.** Taxes, visas and contracts: confirm them on the official website. AI makes mistakes in a confident tone.
+
+## Frequently asked questions
+
+### How many people in Czechia use AI?
+
+According to the CZSO, 56% of residents over 16 in the first half of 2026. Among people aged 16 to 24 it is over 90%, among those over 65 it is 17%.
+
+### Does the EU AI Act apply in Czechia?
+
+Yes, since 2 August 2026, with exceptions. Rules for some high-risk systems begin on 2 December 2027, and for the rest on 2 August 2028. In Czechia the Ministry of Industry and Trade coordinates the law.
+
+### How can I tell a video is fake?
+
+By eye, almost no longer. Look not at the face but at the request: if you are asked to invest, follow a link or give your details, check the firm in the register.
+
+### Is AI a bubble?
+
+Nobody knows. The Fed, the IMF and the BIS all call the risk real, but give no timing or probability.
+
+### Should I buy AI tokens?
+
+We do not give investment advice. The word "AI" in a token's name does not tell you whether there is a working product behind it. Start by asking who issued it and whether the platform has a licence.
+
+For how crypto itself did this year, read our [crypto 2026 review](https://cryptoczechia.com/articles/crypto-in-czechia-2026-review-what-changes-2027/).
+
+This is not investment or legal advice. We opened all the sources on 23 December 2026.
+
+Daily briefings for Czechia: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Sources
+
+- [CZSO: AI tools used by 56% of residents (24 Nov 2026, in Czech)](https://statistikaamy.csu.gov.cz/nastroje-ai-v-cesku-vyuziva-jiz-temer-60-lidi)
+- [CZSO: AI in Czech firms (5 Nov 2026, in Czech)](https://statistikaamy.csu.gov.cz/ai-pouzivaji-v-cesku-tri-ctvrtiny-velkych-firem)
+- [CZSO: technology in enterprises, table (in Czech)](https://csu.gov.cz/ict-v-podnicich)
+- [CZSO: comparison with the EU for 2025 (21 Jan 2026, in Czech)](https://statistikaamy.csu.gov.cz/v-pouzivani-ai-dohani-podniky-v-cesku-prumer-eu)
+- [Eurostat: use of AI in EU enterprises (December 2026)](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises)
+- [CZSO: wages in the third quarter of 2026 (4 Dec 2026, in Czech)](https://csu.gov.cz/rychle-informace/prumerne-mzdy-3-ctvrtleti-2026)
+- [IMF: new skills and AI are reshaping the future of work (14 Jan 2026)](https://www.imf.org/en/Blogs/Articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work)
+- [CNB: the Governor's lecture at Kyoto University (13 Nov 2026)](https://www.cnb.cz/en/public/media-service/speeches-conferences-seminars/presentations-and-speeches/AI-forecasts-GDP-as-well-as-economists-Governors-lecture-at-Kyoto-University-Japan-00002/)
+- [CNB: online fraud, protect your money (undated, in Czech)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/online-podvody-chrante-sve-penize/)
+- [CNB: warning about "AI trading" platforms (12 Mar 2026, in Czech)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [NÚKIB: threats linked to the use of AI (21 Dec 2026, in Czech)](https://nukib.gov.cz/cs/infoservis/aktuality/2501-nukib-upozornuje-na-dalsi-vyvoj-hrozeb-spojenych-s-vyuzivanim-umele-inteligence-pri-kybernetickych-utocich)
+- [Lupa.cz: the attack on CTU (14 Dec 2026, in Czech)](https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/)
+- [Lupa.cz: the DeltaGen deal (17 Dec 2026, in Czech)](https://www.lupa.cz/clanky/jejich-ai-sbira-informace-ve-firmach-a-ty-ji-za-to-radostne-plati-technologie-z-ceska-ted-ma-sanci-rozvinout-se-ve-svete/)
+- [Lupa.cz: servers near Hodonín (in Czech)](https://www.lupa.cz/aktuality/u-hodonina-ted-bezi-graficke-karty-nvidia-za-stovky-milionu-jeden-server-vazi-160-kilo-vyrabi-se-v-polsku/)
+- [e15: the Macaly sale (16 Dec 2026, in Czech)](https://www.e15.cz/byznys/stamilionovy-exit-a-vlastni-servery-nvidia-cesky-ai-startup-vymenil-anthropic-za-cinske-modely-a-usetril-1438102)
+- [European Commission: the AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+- [Ministry of Industry and Trade: artificial intelligence (in Czech)](https://www.mpo.gov.cz/cz/podnikani/digitalni-ekonomika/umela-inteligence/)
+- [OpenAI: Skydive (14 Dec 2026)](https://openai.com/index/meet-skydive)
+- [OpenAI: adverts in ChatGPT (21 Oct 2026)](https://openai.com/index/chatgpt-ads-expands-26-new-countries)
+- [OpenAI: GPT-5.6 and prices](https://openai.com/index/gpt-5-6)
+- [Anthropic: Sonnet 4.6 (17 Feb 2026)](https://www.anthropic.com/news/claude-sonnet-4-6)
+- [Anthropic: Opus 5.6 and Sonnet 5.6 (21 Dec 2026)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- [TrendForce: smartphone output and memory prices (17 Dec 2026)](https://www.trendforce.com/presscenter/news/20261217-13359.html)
+- [Amazon: third quarter report (29 Oct 2026)](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm)
+- [Core Scientific: third quarter 2026 results (5 Nov 2026)](https://investors.corescientific.com/news-events/press-releases/detail/146/core-scientific-announces-third-quarter-2026-results)
+- [x402: description and the authors' figures](https://www.x402.org/)
+- [Bank for International Settlements: stablecoins (23 Jun 2026)](https://www.bis.org/publ/arpdf/ar2026e3.htm)
+- [Bank for International Settlements: AI risks (28 Jun 2026)](https://www.bis.org/publ/arpdf/ar2026e1.htm)
+- [ECB: Eurosystem staff projections (17 Dec 2026)](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html)
+- [CNB: forecast (5 Nov 2026)](https://www.cnb.cz/en/monetary-policy/forecast/)
+- [IMF: World Economic Outlook (13 Oct 2026)](https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026)
+- [Federal Reserve: Financial Stability Report (13 Nov 2026)](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf)
+
+---
+
 ### Crypto in Czechia: 2026 in review and what changes in 2027 (taxes, MiCA, banks, exchanges, scams)
 URL: https://cryptoczechia.com/articles/crypto-in-czechia-2026-review-what-changes-2027/ | Published: 2026-12-22 | Updated: 2026-12-22
 
@@ -8089,6 +8267,184 @@ Ne. Povolení se týká poskytovatele, ne ceny kryptoměny. ČNB opakuje, že ne
 
 ---
 
+### Umělá inteligence v roce 2026: co změnila v Česku a v kryptu a co čekat v roce 2027
+URL: https://cryptoczechia.com/cs/clanky/ai-v-cesku-rok-2026-kryptomeny-prognozy-2027/ | Published: 2026-12-23 | Updated: 2026-12-23
+
+Večer v kuchyni, na stole dopis od správce domu. Vyfotíte ho a za deset vteřin vám telefon vysvětlí, proč máte doplatek a do kdy ho zaplatit. Před rokem to dělal sousedův syn programátor. Dnes to dělá i jeho maminka.
+
+Je to vidět i na číslech. V první polovině roku 2026 používalo nástroje s umělou inteligencí **56 %** obyvatel Česka starších 16 let. Před rokem to bylo 32 %. U lidí nad 65 let vyskočil podíl ze 4 na 17 %. Spočítal to Český statistický úřad (ČSÚ).
+
+> **Hlavní věci za minutu.** Firem s umělou inteligencí je v Česku za rok dvakrát tolik. Údaje o tom, že by tu AI brala lidem práci, zatím nejsou. Nejbližší hrozba pro peněženku jsou falešná videa s „výhodnou investicí“. Ekonomové čekají od AI v roce 2027 mírný růst a varují před rizikem propadu akcií.
+
+## 🌍 Co se změnilo ve světě
+
+### AI začala jednat sama
+
+Dřív program jen odpovídal na otázky. V roce 2026 ho naučili pracovat na počítači: dívá se na obrazovku, klikne a píše. Tak funguje Skydive, který OpenAI představila 14. prosince. Běžní předplatitelé v Česku ho zatím možná nespustí: tarif Pro byl na začátku v zemích Evropského hospodářského prostoru vyloučen. Takovým programům se říká agenti. To slovo se vám ještě vrátí v příběhu o útoku na ČVUT.
+
+### Zlevnilo se
+
+Vývojáři platí za AI podle objemu textu a letos ceny klesaly. U firmy Anthropic stál model střední třídy v únoru 3 dolary za milion „kousků“ textu na vstupu, jeho prosincová verze stojí 2. OpenAI 30. července snížila cenu nejmenšího modelu GPT-5.6 o 80 % a středního o 20 %. Změnily se i bezplatné verze: od 21. prosince u Claude ve výchozím nastavení odpovídá nový model a ChatGPT v bezplatném tarifu zobrazuje reklamu. Ve kterých všech zemích, firma úplně nevypsala.
+
+### A telefony a paměti zdražily
+
+Paměti potřebují datacentra i telefony, a tak se o ně svádí boj. Analytici TrendForce píšou, že smluvní ceny pamětí rostly i ve třetím čtvrtletí a chytrých telefonů se na světě za ty tři měsíce vyrobilo téměř o 20 % méně než před rokem.
+
+Jak velké jsou to peníze? Jen Amazon počítá, že letos investuje zhruba **220 miliard dolarů**.
+
+## 🇨🇿 AI v Česku
+
+### Firmy: bylo 18 %, je 35 %
+
+Podíl českých firem s AI se za rok téměř zdvojnásobil. Mezi velkými ji používají tři ze čtyř, mezi menšími (od 10 zaměstnanců) zhruba třetina. Nejvíc záleží na oboru:
+
+- **IT služby:** 85 %
+- **Vydavatelství, video, obsah:** 74 %
+- **Maloobchod:** 51 %
+- **Průmysl:** 34 %
+- **Stavebnictví:** 18 %
+
+Před rokem Česko za průměrem Evropské unie zaostávalo. Teď ho Eurostat řadí mezi tři země s nejrychlejším růstem, spolu s Nizozemskem a Rakouskem. Průměr EU je nyní 32,5 %.
+
+### Vezme nám práci?
+
+Upřímná odpověď: česká data to neukazují. Průměrná mzda ve třetím čtvrtletí dosáhla **50 463 korun**. V informacích a komunikaci rostla pomaleji než skoro všude jinde, o 3,7 %. Statistici to ale s AI nespojují a my také ne.
+
+Co vidět je, jsou rozdíly mezi lidmi. Mezi zaměstnanými s vysokoškolským vzděláním používá AI v práci 63 %, se základním 14 %. Mezi podnikateli 46 %, mezi zaměstnanci 31 %. Mezinárodní měnový fond (MMF) soudí, že AI se dotkne zhruba 40 % pracovních míst na světě. Dotkne se neznamená zruší: část povolání změní, ne odstraní.
+
+### Česká národní banka uspořádala soutěž
+
+Ekonomové ČNB a stroj dostali stejný úkol: odhadnout růst HDP ze stejných dat. Průměrná chyba lidí byla 0,21 procentního bodu, chyba stroje 0,22. Skoro remíza. Guvernér Aleš Michl o tom v listopadu mluvil v Kjótu a dodal, že stroj podle něj brzy vyhraje. Jeho radu si zapamatujte: udělejte z AI svého pomocníka, ale myslete sami.
+
+### Útok na ČVUT: nejspíš nepracoval člověk
+
+V říjnu napadli České vysoké učení technické v Praze. Ředitel bezpečnosti školy Michal Bátrla soudí, že za útokem nejspíš stál AI agent: příliš rychle, příliš systematicky, příliš mnoho pokusů. Je to jeho závěr, ne prokázaný fakt. Ale Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) 21. prosince také varoval: nejschopnější modely už samy vyhledávají dosud neznámé chyby v programech.
+
+### Peníze a železo
+
+České firmy s AI se letos prodávaly za velké částky. Službu Macaly koupila podle e15 zhruba za 425 milionů korun. DeltaGen kupuje americká firma a cena se podle Lupy.cz počítá na stovky milionů. A u Hodonína už v datacentru běží 40 serverů s nejžádanějšími čipy Nvidia, v každém osm.
+
+### Zákon: co už platí
+
+Evropský zákon o umělé inteligenci se používá od **2. srpna 2026**, ale ne celý. Pravidla pro systémy „vysokého rizika“, které třeba vybírají lidi do práce, se posunula na 2. prosince 2027. Obyčejný uživatel nemusí nic vyřizovat. Máte-li firmu a AI pomáhá rozhodovat o lidech, rok na přípravu už běží.
+
+## 💱 AI a kryptoměny
+
+### Nejdřív, jak o peníze nepřijít
+
+Známý obličej na videu slibuje výdělek bez rizika. Hlas sedí, ústa se hýbou. ČNB píše, že právě tenhle podvod se teď rychle šíří, a pro výstrahu si sama vyrobila falešné video. Bylo to děsivě snadné.
+
+Už v březnu banka varovala před platformami, kde prý „obchoduje umělá inteligence“. Mění názvy a adresy a povolení nemají.
+
+Tři pravidla na každý den:
+
+1. **Ověřte firmu** v seznamu ČNB. Jak na to za dvě minuty, jsme ukázali v [návodu k licencím](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+2. **Neklikejte na odkaz** z reklamy, e-mailu nebo zprávy a nezanechávejte tam telefon.
+3. **Zavěste,** když „pracovník ČNB“ chce údaje nebo instalaci programu. Banka lidem takhle nevolá.
+
+Už jste peníze poslali? Hned volejte svou banku, potom policii. Postup krok za krokem najdete v článku o [kryptopodvodech](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/).
+
+### Těžaři odcházejí k AI
+
+Bitcoin i neuronové sítě potřebují totéž: elektřinu, haly a chlazení. A haly mění majitele. Americká Core Scientific začínala těžbou. Ve třetím čtvrtletí 2026 dostala 215,4 milionu dolarů za umístění cizích serverů a jen 12,3 milionu z vlastní těžby. Podle našeho výpočtu tak pronájem tvoří už přes 90 % tržeb. Je to příklad jedné firmy, ne celého oboru, ale dobře ukazuje, kam peníze proudí.
+
+### Programy se učí platit
+
+Když agent sám vybírá a objednává, potřebuje peněženku. Proto vznikl x402, otevřený způsob placení přímo z programu, obvykle stablecoiny. Autoři mluví o milionech plateb, nezávislé ověření toho čísla jsme nenašli. A Banka pro mezinárodní platby (BIS) zchlazuje nadšení: stablecoiny jsou podle ní zatím spíš podobné podílům burzovního fondu než penězům.
+
+### A boti, kteří „vydělávají na AI“?
+
+Hledali jsme spolehlivá data o výnosech takových botů a nenašli je. Každé „bot vydělá 5 % týdně“ proto čtěte jako reklamu. Kdo umí takhle vydělávat, vaše peníze nepotřebuje.
+
+## 🔮 Co čekat v roce 2027
+
+Níže jsou jen předpovědi institucí, které za ně odpovídají. Jsou to očekávání, ne sliby.
+
+| Kdo předpovídá | Co čeká | Před čím varuje |
+|---|---|---|
+| Eurosystém (ECB a národní banky), 17. 12. 2026 | Eurozóna poroste o 1,4 %. AI se bude zavádět spíš pomalu a její přínosy a ztráty pro pracovní místa se zhruba vyrovnají | Evropa z boomu vytěží méně než jiné ekonomiky |
+| Česká národní banka, 5. 11. 2026 | Česko poroste o 2,5 %, ceny o 3,2 % | O AI v textu předpovědi nepadlo ani slovo |
+| MMF, 13. 10. 2026 | Světová ekonomika poroste o 3,4 % | Růst utrpí, pokud se investoři v AI zklamou |
+| NÚKIB, 21. 12. 2026 | V příštích třech až šesti měsících přibude kybernetických útoků s AI | Aktualizace neodkládejte |
+| Banka pro mezinárodní platby, 28. 6. 2026 | Lhůtu neuvádí | Pokud bublina kolem AI splaskne, může utrpět celý finanční systém |
+
+Americký Fed se v listopadu zeptal 23 účastníků trhu. Nejčastěji jako riziko jmenovali právě AI: drahé akcie, útoky s její pomocí a složité půjčky na stavbu datacenter. Máte-li takové akcie nebo krypto, je to důvod ověřit, že byste přežili i špatný rok v klidu. Není to ale signál k prodeji.
+
+A jedno datum známe předem: **2. prosince 2027** začnou platit odložená pravidla EU pro systémy vysokého rizika.
+
+## ✅ Pět věcí do konce roku
+
+1. **Aktualizujte telefon i počítač.** Úřad říká, že chyby se teď hledají rychleji.
+2. **Domluvte si s rodiči kódové slovo.** Když „vnuk“ zavolá a chce peníze, ať ho řekne. Je to naše rada a nestojí nic.
+3. **Nedávejte AI hesla ani frázi k peněžence.** Ani na kontrolu, ani na uložení.
+4. **Svěřte AI jednu nudnou věc z práce** a porovnejte výsledek. Za měsíc poznáte, jestli vám pomáhá.
+5. **Důležité si ověřujte.** Daně, víza a smlouvy porovnejte s oficiálním webem: AI se mýlí sebejistým tónem.
+
+## Časté otázky
+
+### Kolik lidí v Česku používá AI?
+
+Podle ČSÚ 56 % obyvatel starších 16 let v prvním pololetí 2026. U lidí od 16 do 24 let přes 90 %, u lidí nad 65 let 17 %.
+
+### Platí v Česku evropský zákon o AI?
+
+Ano, od 2. srpna 2026, s výjimkami. Pravidla pro část systémů vysokého rizika začnou platit 2. prosince 2027, pro ostatní 2. srpna 2028. V Česku zákon zastřešuje Ministerstvo průmyslu a obchodu.
+
+### Jak poznám falešné video?
+
+Okem už skoro nijak. Nedívejte se na obličej, ale na žádost: když vás zvou, ať investujete, kliknete na odkaz nebo nadiktujete údaje, ověřte firmu v seznamu ČNB.
+
+### Je AI bublina?
+
+To neví nikdo. Fed, MMF i Banka pro mezinárodní platby označují riziko za reálné, ale lhůtu ani pravděpodobnost neuvádějí.
+
+### Vyplatí se kupovat AI tokeny?
+
+Investiční rady nedáváme. Slovo „AI“ v názvu tokenu neříká, jestli za ním stojí fungující produkt. Začněte otázkou, kdo ho vydal a jestli má platforma licenci.
+
+Jak dopadl rok samotným kryptoměnám, čtěte v [ohlédnutí za krypto rokem 2026](https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/).
+
+Toto není investiční ani právní rada. Všechny zdroje jsme otevřeli 23. prosince 2026.
+
+Denní rozbory pro Česko: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Zdroje
+
+- [ČSÚ: AI nástroje používá 56 % obyvatel (24. 11. 2026)](https://statistikaamy.csu.gov.cz/nastroje-ai-v-cesku-vyuziva-jiz-temer-60-lidi)
+- [ČSÚ: AI v českých firmách (5. 11. 2026)](https://statistikaamy.csu.gov.cz/ai-pouzivaji-v-cesku-tri-ctvrtiny-velkych-firem)
+- [ČSÚ: ICT v podnicích, tabulka](https://csu.gov.cz/ict-v-podnicich)
+- [ČSÚ: srovnání s EU za rok 2025 (21. 1. 2026)](https://statistikaamy.csu.gov.cz/v-pouzivani-ai-dohani-podniky-v-cesku-prumer-eu)
+- [Eurostat: AI v podnicích EU (prosinec 2026, anglicky)](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises)
+- [ČSÚ: mzdy ve třetím čtvrtletí 2026 (4. 12. 2026)](https://csu.gov.cz/rychle-informace/prumerne-mzdy-3-ctvrtleti-2026)
+- [MMF: AI a budoucnost práce (14. 1. 2026, anglicky)](https://www.imf.org/en/Blogs/Articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work)
+- [ČNB: přednáška guvernéra v Kjótu (13. 11. 2026, anglicky)](https://www.cnb.cz/en/public/media-service/speeches-conferences-seminars/presentations-and-speeches/AI-forecasts-GDP-as-well-as-economists-Governors-lecture-at-Kyoto-University-Japan-00002/)
+- [ČNB: online podvody, chraňte své peníze (bez data)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/online-podvody-chrante-sve-penize/)
+- [ČNB: upozornění na platformy s „obchodováním pomocí AI“ (12. 3. 2026)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [NÚKIB: hrozby spojené s využíváním AI (21. 12. 2026)](https://nukib.gov.cz/cs/infoservis/aktuality/2501-nukib-upozornuje-na-dalsi-vyvoj-hrozeb-spojenych-s-vyuzivanim-umele-inteligence-pri-kybernetickych-utocich)
+- [Lupa.cz: útok na ČVUT (14. 12. 2026)](https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/)
+- [Lupa.cz: obchod kolem DeltaGen (17. 12. 2026)](https://www.lupa.cz/clanky/jejich-ai-sbira-informace-ve-firmach-a-ty-ji-za-to-radostne-plati-technologie-z-ceska-ted-ma-sanci-rozvinout-se-ve-svete/)
+- [Lupa.cz: servery u Hodonína](https://www.lupa.cz/aktuality/u-hodonina-ted-bezi-graficke-karty-nvidia-za-stovky-milionu-jeden-server-vazi-160-kilo-vyrabi-se-v-polsku/)
+- [e15: prodej Macaly (16. 12. 2026)](https://www.e15.cz/byznys/stamilionovy-exit-a-vlastni-servery-nvidia-cesky-ai-startup-vymenil-anthropic-za-cinske-modely-a-usetril-1438102)
+- [Evropská komise: zákon o AI (anglicky)](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+- [Ministerstvo průmyslu a obchodu: umělá inteligence](https://www.mpo.gov.cz/cz/podnikani/digitalni-ekonomika/umela-inteligence/)
+- [OpenAI: Skydive (14. 12. 2026, anglicky)](https://openai.com/index/meet-skydive)
+- [OpenAI: reklama v ChatGPT (21. 10. 2026, anglicky)](https://openai.com/index/chatgpt-ads-expands-26-new-countries)
+- [OpenAI: GPT-5.6 a ceny (anglicky)](https://openai.com/index/gpt-5-6)
+- [Anthropic: Sonnet 4.6 (17. 2. 2026, anglicky)](https://www.anthropic.com/news/claude-sonnet-4-6)
+- [Anthropic: Opus 5.6 a Sonnet 5.6 (21. 12. 2026, anglicky)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- [TrendForce: výroba telefonů a ceny pamětí (17. 12. 2026, anglicky)](https://www.trendforce.com/presscenter/news/20261217-13359.html)
+- [Amazon: zpráva za třetí čtvrtletí (29. 10. 2026, anglicky)](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm)
+- [Core Scientific: třetí čtvrtletí 2026 (5. 11. 2026, anglicky)](https://investors.corescientific.com/news-events/press-releases/detail/146/core-scientific-announces-third-quarter-2026-results)
+- [x402: popis a čísla autorů (anglicky)](https://www.x402.org/)
+- [BIS: stablecoiny (23. 6. 2026, anglicky)](https://www.bis.org/publ/arpdf/ar2026e3.htm)
+- [BIS: rizika AI (28. 6. 2026, anglicky)](https://www.bis.org/publ/arpdf/ar2026e1.htm)
+- [ECB: projekce Eurosystému (17. 12. 2026, anglicky)](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html)
+- [ČNB: prognóza (5. 11. 2026, anglicky)](https://www.cnb.cz/en/monetary-policy/forecast/)
+- [MMF: výhled světové ekonomiky (13. 10. 2026, anglicky)](https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026)
+- [Fed: zpráva o finanční stabilitě (13. 11. 2026, anglicky)](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf)
+
+---
+
 ### Krypto v Česku: rok 2026 a co přinese 2027 – daně, MiCA, banky, burzy, podvodníci
 URL: https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/ | Published: 2026-12-22 | Updated: 2026-12-22
 
@@ -12496,6 +12852,184 @@ URL: https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichk
 - [ESMA: Регламент MiCA и временный реестр](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
 - [Ethereum.org: What is Ethereum?](https://ethereum.org/en/what-is-ethereum/)
 - [ČNB: Списки регулируемых и зарегистрированных субъектов (JERRS)](https://www.cnb.cz/cnb/jerrs)
+
+---
+
+### ИИ в 2026 году: что он изменил в Чехии и в крипте и чего ждать в 2027
+URL: https://cryptoczechia.com/ru/stati/ii-itogi-goda-2026-chehiya-kripta-prognozy-2027/ | Published: 2026-12-23 | Updated: 2026-12-23
+
+Вечер, кухня, письмо от управляющей компании на чешском. Вы фотографируете его, и через десять секунд телефон объясняет, за что доплата и до какого числа. Год назад так делал один сосед-программист. Теперь так делает и его мама.
+
+Это видно по цифрам. В первой половине 2026 года ИИ-инструментами пользовались **56 %** жителей Чехии старше 16 лет, годом раньше 32 %. Среди тех, кому больше 65, доля выросла с 4 до 17 %. Так посчитало Чешское статистическое управление (ЧСУ).
+
+> **Главное за минуту.** Фирм с ИИ в Чехии за год стало вдвое больше. Данных о том, что ИИ отнимает здесь работу, пока нет. Самая близкая опасность для кошелька: поддельные видео с «выгодными инвестициями». Экономисты ждут от ИИ в 2027 году небольшого роста и предупреждают о риске обвала акций.
+
+## 🌍 Что изменилось в мире
+
+### ИИ начал действовать сам
+
+Раньше программа отвечала на вопросы. В 2026 году её научили работать за компьютером: смотреть на экран, нажимать кнопки, печатать. Так устроен Skydive, который OpenAI показала 14 декабря. Обычным подписчикам в Чехии он пока может быть недоступен: на старте тариф Pro в странах Европейской экономической зоны исключили. Такие программы называют агентами, и это слово вам ещё встретится ниже, в истории про взлом.
+
+### Стало дешевле
+
+Разработчики платят за ИИ по объёму текста, и в этом году цены падали. У Anthropic модель среднего уровня в феврале стоила 3 доллара за миллион «кусочков» текста на входе, а её декабрьская версия стоит 2. OpenAI 30 июля снизила цену младшей модели GPT-5.6 на 80 %, средней на 20 %. Поменялось и бесплатное: с 21 декабря у Claude по умолчанию отвечает новая модель, а ChatGPT в бесплатном тарифе показывает рекламу. В каких именно странах, компания перечислила не до конца.
+
+### А телефоны и память подорожали
+
+Память нужна и дата-центрам, и телефонам, поэтому за неё идёт борьба. Аналитики TrendForce пишут, что контрактные цены на память росли и в третьем квартале, а смартфонов в мире за эти три месяца выпустили почти на 20 % меньше, чем год назад.
+
+Масштаб трат такой: одна только Amazon ждёт, что вложит за 2026 год около **220 миллиардов долларов**.
+
+## 🇨🇿 ИИ в Чехии
+
+### Фирмы: было 18 %, стало 35 %
+
+За год доля чешских компаний с ИИ почти удвоилась. Среди крупных им пользуются три из четырёх, среди небольших (от 10 человек) около трети. Больше всего зависит от отрасли:
+
+- **IT-услуги:** 85 %
+- **Издательства, видео, контент:** 74 %
+- **Розничная торговля:** 51 %
+- **Промышленность:** 34 %
+- **Стройка:** 18 %
+
+Год назад Чехия отставала от среднего по Евросоюзу. Теперь Евростат ставит её в тройку стран с самым быстрым ростом, вместе с Нидерландами и Австрией. Среднее по ЕС сейчас 32,5 %.
+
+### Заберёт ли он работу
+
+Честный ответ: чешские данные этого не показывают. Средняя зарплата в третьем квартале дошла до **50 463 крон**. В сфере информации и связи она росла медленнее, чем почти везде, на 3,7 %. Но статистики не связывают это с ИИ, и мы не будем.
+
+Что видно точно: разрыв между людьми. С высшим образованием ИИ на работе применяют 63 % сотрудников, с базовым 14 %. Среди предпринимателей 46 %, среди наёмных работников 31 %. Международный валютный фонд считает, что ИИ затронет почти 40 % рабочих мест в мире. Затронет не значит уничтожит: часть профессий он меняет, а не отменяет.
+
+### Чешский центробанк устроил соревнование
+
+Экономисты ЧНБ и машина получили одно задание: оценить рост ВВП по одним и тем же данным. Средняя ошибка людей составила 0,21 процентного пункта, машины 0,22. Почти ничья. Глава банка Алеш Михл рассказал об этом в ноябре в Киото и добавил, что скоро машина, по его мнению, победит. Его совет стоит запомнить: сделайте ИИ своим помощником, но думайте сами.
+
+### Взлом ЧВУТ: похоже, работал не человек
+
+В октябре атаковали Чешский технический университет в Праге. Руководитель безопасности вуза Михал Батрла считает, что нападал, скорее всего, ИИ-агент: слишком быстро, слишком методично, слишком много попыток. Это его вывод, а не доказанный факт. Но 21 декабря и национальное агентство кибербезопасности (NÚKIB) предупредило: самые сильные модели уже сами находят неизвестные дыры в программах.
+
+### Деньги и железо
+
+Чешские ИИ-компании в этом году продавали за большие суммы. Сервис Macaly, по данным e15, ушёл примерно за 425 миллионов крон. DeltaGen купила американская компания, цена, как пишет Lupa.cz, исчисляется сотнями миллионов. А под Годонином в дата-центре уже работают 40 серверов с самыми ходовыми чипами Nvidia, по восемь в каждом.
+
+### Закон: что уже действует
+
+Европейский закон об ИИ применяется со **2 августа 2026 года**, но не весь. Правила для систем «высокого риска», которые, например, отбирают людей на работу, сдвинули на 2 декабря 2027 года. Обычному пользователю ничего оформлять не нужно. Если у вас фирма и ИИ помогает решать судьбу людей, год на подготовку уже пошёл.
+
+## 💱 ИИ и криптовалюты
+
+### Сначала о том, как не потерять деньги
+
+Знакомое лицо на видео обещает доход без риска. Голос похож, губы двигаются. ЧНБ пишет, что именно такой обман сейчас быстро распространяется, и ради проверки сам сделал поддельный ролик. Оказалось пугающе легко.
+
+Ещё в марте банк предупреждал о платформах, где «торгует искусственный интеллект». Они меняют названия и адреса, а разрешения у них нет.
+
+Три правила на каждый день:
+
+1. **Проверьте фирму** в реестре. Как это сделать за две минуты, мы показали в [инструкции по лицензиям](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/).
+2. **Не переходите по ссылке** из рекламы, письма или сообщения и не оставляйте там телефон.
+3. **Кладите трубку,** если «сотрудник ЧНБ» просит данные или установку программы. Банк так людям не звонит.
+
+Уже отправили деньги? Сразу звоните в свой банк, потом в полицию. Пошаговый план есть в статье о [криптомошенничестве](https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/).
+
+### Майнеры уходят в ИИ
+
+Биткоину и нейросетям нужно одно и то же: электричество, залы и охлаждение. И залы меняют хозяев. Американская Core Scientific начинала с майнинга. В третьем квартале 2026 года она получила 215,4 миллиона долларов за размещение чужих серверов и только 12,3 миллиона от собственной добычи. По нашему расчёту, аренда даёт уже больше 90 % выручки. Это пример одной компании, а не всей отрасли, но он хорошо показывает, куда текут деньги.
+
+### Программы учатся платить
+
+Если агент сам выбирает и заказывает, ему нужен кошелёк. Для этого придумали x402, открытый способ платить прямо из программы, обычно стейблкоинами. Авторы говорят о миллионах платежей, независимой проверки этой цифры мы не нашли. А Банк международных расчётов охлаждает пыл: стейблкоины, по его мнению, пока больше похожи на паи биржевого фонда, чем на деньги.
+
+### А боты, которые «зарабатывают на ИИ»?
+
+Мы искали надёжные данные о доходности таких ботов и не нашли. Поэтому любое «бот приносит 5 % в неделю» читайте как рекламу. Если кто-то умеет так зарабатывать, ему не нужны ваши деньги.
+
+## 🔮 Чего ждать в 2027 году
+
+Ниже только прогнозы организаций, которые за них отвечают. Это ожидания, а не обещания.
+
+| Кто прогнозирует | Чего ждёт | О чём предупреждает |
+|---|---|---|
+| Евросистема (ЕЦБ и центробанки), 17.12.2026 | Еврозона вырастет на 1,4 %. ИИ будут внедрять довольно медленно, его плюсы и минусы для рабочих мест примерно уравняют друг друга | Европа получит от бума меньше, чем другие |
+| Чешский центробанк, 5.11.2026 | Чехия вырастет на 2,5 %, цены на 3,2 % | Об ИИ в тексте прогноза ни слова |
+| МВФ, 13.10.2026 | Мировая экономика вырастет на 3,4 % | Рост пострадает, если инвесторы разочаруются в ИИ |
+| NÚKIB, 21.12.2026 | В ближайшие 3–6 месяцев кибератак с ИИ станет больше | Обновления лучше не откладывать |
+| Банк международных расчётов, 28.06.2026 | Срока не называет | Если бум ИИ лопнет, пострадать может вся финансовая система |
+
+Американская ФРС в ноябре опросила 23 участников рынка. Чаще всего риском они называли именно ИИ: дорогие акции, взломы с его помощью и запутанные займы под стройку дата-центров. Если у вас есть такие акции или крипта, это повод проверить, спокойно ли вы переживёте плохой год. Но это не сигнал продавать.
+
+И одна дата, известная заранее: **2 декабря 2027 года** начнут действовать отложенные правила ЕС для систем высокого риска.
+
+## ✅ Пять дел до Нового года
+
+1. **Обновите телефон и компьютер.** Агентство говорит, что дыры теперь находят быстрее.
+2. **Договоритесь с родителями о кодовом слове.** Если «внук» звонит и просит деньги, пусть назовёт его. Это наш совет, он ничего не стоит.
+3. **Не отдавайте ИИ пароли и фразу от кошелька.** Ни для проверки, ни для хранения.
+4. **Дайте ИИ одно скучное дело** из своей работы и сравните результат. Через месяц поймёте, помощник он вам или нет.
+5. **Проверяйте важное.** Налоги, визы и договоры сверяйте с официальным сайтом: ИИ ошибается уверенным тоном.
+
+## Частые вопросы
+
+### Сколько людей в Чехии пользуются ИИ?
+
+По данным ЧСУ, 56 % жителей старше 16 лет в первом полугодии 2026 года. Среди людей от 16 до 24 лет больше 90 %, среди тех, кому за 65, 17 %.
+
+### Действует ли в Чехии закон ЕС об ИИ?
+
+Да, со 2 августа 2026 года, с исключениями. Правила для части систем высокого риска начнут действовать 2 декабря 2027 года, для остальных 2 августа 2028 года. В Чехии закон координирует министерство промышленности и торговли.
+
+### Как понять, что видео поддельное?
+
+На глаз уже почти никак. Смотрите не на лицо, а на просьбу: если вас зовут вложить деньги, перейти по ссылке или назвать данные, проверьте фирму в реестре.
+
+### ИИ это пузырь?
+
+Этого не знает никто. ФРС, МВФ и Банк международных расчётов называют риск реальным, но срока и вероятности не дают.
+
+### Стоит ли покупать ИИ-токены?
+
+Мы не даём инвестиционных советов. Слово «ИИ» в названии токена не говорит, есть ли за ним работающий продукт. Начните с вопроса, кто его выпустил и есть ли у площадки лицензия.
+
+Как прошёл год у самих криптовалют, читайте в [итогах крипто-2026](https://cryptoczechia.com/ru/stati/kripta-v-chehii-itogi-2026-chto-izmenitsya-v-2027/).
+
+Это не инвестиционный и не юридический совет. Все источники мы открывали 23 декабря 2026 года.
+
+Ежедневные разборы для Чехии: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Источники
+
+- [ЧСУ: ИИ-инструменты используют 56 % жителей (24.11.2026, на чешском)](https://statistikaamy.csu.gov.cz/nastroje-ai-v-cesku-vyuziva-jiz-temer-60-lidi)
+- [ЧСУ: ИИ в чешских фирмах (5.11.2026, на чешском)](https://statistikaamy.csu.gov.cz/ai-pouzivaji-v-cesku-tri-ctvrtiny-velkych-firem)
+- [ЧСУ: технологии в компаниях, таблица (на чешском)](https://csu.gov.cz/ict-v-podnicich)
+- [ЧСУ: сравнение с ЕС за 2025 год (21.1.2026, на чешском)](https://statistikaamy.csu.gov.cz/v-pouzivani-ai-dohani-podniky-v-cesku-prumer-eu)
+- [Евростат: ИИ на предприятиях ЕС (декабрь 2026, на английском)](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises)
+- [ЧСУ: зарплаты в третьем квартале 2026 (4.12.2026, на чешском)](https://csu.gov.cz/rychle-informace/prumerne-mzdy-3-ctvrtleti-2026)
+- [МВФ: ИИ и будущее работы (14.1.2026, на английском)](https://www.imf.org/en/Blogs/Articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work)
+- [ЧНБ: лекция главы банка в Киото (13.11.2026, на английском)](https://www.cnb.cz/en/public/media-service/speeches-conferences-seminars/presentations-and-speeches/AI-forecasts-GDP-as-well-as-economists-Governors-lecture-at-Kyoto-University-Japan-00002/)
+- [ЧНБ: онлайн-мошенничество, защитите свои деньги (без даты, на чешском)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/online-podvody-chrante-sve-penize/)
+- [ЧНБ: предупреждение о платформах с «ИИ-торговлей» (12.3.2026, на чешском)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [NÚKIB: угрозы с использованием ИИ (21.12.2026, на чешском)](https://nukib.gov.cz/cs/infoservis/aktuality/2501-nukib-upozornuje-na-dalsi-vyvoj-hrozeb-spojenych-s-vyuzivanim-umele-inteligence-pri-kybernetickych-utocich)
+- [Lupa.cz: атака на ЧВУТ (14.12.2026, на чешском)](https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/)
+- [Lupa.cz: сделка DeltaGen (17.12.2026, на чешском)](https://www.lupa.cz/clanky/jejich-ai-sbira-informace-ve-firmach-a-ty-ji-za-to-radostne-plati-technologie-z-ceska-ted-ma-sanci-rozvinout-se-ve-svete/)
+- [Lupa.cz: серверы под Годонином (на чешском)](https://www.lupa.cz/aktuality/u-hodonina-ted-bezi-graficke-karty-nvidia-za-stovky-milionu-jeden-server-vazi-160-kilo-vyrabi-se-v-polsku/)
+- [e15: продажа Macaly (16.12.2026, на чешском)](https://www.e15.cz/byznys/stamilionovy-exit-a-vlastni-servery-nvidia-cesky-ai-startup-vymenil-anthropic-za-cinske-modely-a-usetril-1438102)
+- [Еврокомиссия: закон об ИИ (на английском)](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+- [Министерство промышленности и торговли: ИИ (на чешском)](https://www.mpo.gov.cz/cz/podnikani/digitalni-ekonomika/umela-inteligence/)
+- [OpenAI: Skydive (14.12.2026, на английском)](https://openai.com/index/meet-skydive)
+- [OpenAI: реклама в ChatGPT (21.10.2026, на английском)](https://openai.com/index/chatgpt-ads-expands-26-new-countries)
+- [OpenAI: GPT-5.6 и цены (на английском)](https://openai.com/index/gpt-5-6)
+- [Anthropic: Sonnet 4.6 (17.2.2026, на английском)](https://www.anthropic.com/news/claude-sonnet-4-6)
+- [Anthropic: Opus 5.6 и Sonnet 5.6 (21.12.2026, на английском)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- [TrendForce: выпуск смартфонов и цены на память (17.12.2026, на английском)](https://www.trendforce.com/presscenter/news/20261217-13359.html)
+- [Amazon: отчёт за третий квартал (29.10.2026, на английском)](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm)
+- [Core Scientific: третий квартал 2026 (5.11.2026, на английском)](https://investors.corescientific.com/news-events/press-releases/detail/146/core-scientific-announces-third-quarter-2026-results)
+- [x402: описание и цифры авторов (на английском)](https://www.x402.org/)
+- [Банк международных расчётов: стейблкоины (23.6.2026, на английском)](https://www.bis.org/publ/arpdf/ar2026e3.htm)
+- [Банк международных расчётов: риски ИИ (28.6.2026, на английском)](https://www.bis.org/publ/arpdf/ar2026e1.htm)
+- [ЕЦБ: прогноз Евросистемы (17.12.2026, на английском)](https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html)
+- [ЧНБ: прогноз (5.11.2026, на английском)](https://www.cnb.cz/en/monetary-policy/forecast/)
+- [МВФ: прогноз мировой экономики (13.10.2026, на английском)](https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026)
+- [ФРС: отчёт о финансовой стабильности (13.11.2026, на английском)](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf)
 
 ---
 
