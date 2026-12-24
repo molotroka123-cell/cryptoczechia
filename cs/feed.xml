@@ -5,7 +5,25 @@
   <description>Nezávislé zprávy o kryptoměnách v Česku: regulace MiCA a ČNB, daně z kryptoměn, bezpečnost, kurzy v korunách a bitcoin v Praze. Průvodce pro začátečníky.</description><language>cs</language>
   <copyright>© CryptoCzechia</copyright><managingEditor>info@cryptoczechia.com (CryptoCzechia)</managingEditor>
   <image><url>https://cryptoczechia.com/assets/logo-512.png</url><title>CryptoCzechia — Český kryptoměnový deník</title><link>https://cryptoczechia.com/cs/</link></image>
-  <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 04:46:54 +0100</lastBuildDate>
+  <item><title>GhostBroker a DarkSwordBroker: malware z falešné platformy AuroraEx a co dělat</title><link>https://cryptoczechia.com/cs/clanky/ghostbroker-darkswordbroker-auroraex-krypto-malware-2026/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/ghostbroker-darkswordbroker-auroraex-krypto-malware-2026/</guid>
+    <pubDate>Thu, 24 Dec 2026 04:46:54 +0100</pubDate><category>Bezpečnost</category>
+    <dc:creator>Daniil Samsonov</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-ghostbroker-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>ESET popsal GhostBroker pro Android a DarkSwordBroker pro iPhone, které šířila falešná krypto platforma AuroraEx. Co je prokázáno, co ne a jak se chránit.</description></item>
+  <item><title>Ozvali se vám z registru BRKI nebo NRKI přes WhatsApp? Je to podvod</title><link>https://cryptoczechia.com/cs/clanky/volali-z-registru-brki-nrki-whatsapp-podvod/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/volali-z-registru-brki-nrki-whatsapp-podvod/</guid>
+    <pubDate>Thu, 24 Dec 2026 04:46:54 +0100</pubDate><category>Bezpečnost</category>
+    <dc:creator>Daniil Samsonov</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-brki-whatsapp-2026.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Registry BRKI a NRKI 23. prosince 2026 varovaly před podvodníky, kteří se jim vydávají za zástupce, nově i přes WhatsApp. Co registry nikdy nechtějí a co dělat.</description></item>
+  <item><title>Zlevní se nealko v restauraci od ledna 2027? Všechny nealkoholické nápoje na DPH 12 %</title><link>https://cryptoczechia.com/cs/clanky/zlevni-napoje-v-restauraci-od-ledna-2027-dph-12/</link>
+    <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/zlevni-napoje-v-restauraci-od-ledna-2027-dph-12/</guid>
+    <pubDate>Thu, 24 Dec 2026 04:46:54 +0100</pubDate><category>Daně</category>
+    <dc:creator>Roman Belkov (Procházka)</dc:creator>
+    <media:content url="https://cryptoczechia.com/og/cs-dph-nealko-12-2027.jpg" medium="image" type="image/jpeg" width="1200" height="630"/>
+    <description>Od 1. ledna 2027 se snížená sazba DPH 12 % rozšíří na všechny nealkoholické nápoje ve stravovacích službách. Co to znamená pro cenu kávy a pro provozovny.</description></item>
   <item><title>Robot Škody přesune za směnu 900 kg. Co zbylo lidem v továrně</title><link>https://cryptoczechia.com/cs/clanky/robot-skoda-900-kg-za-smenu-co-zustalo-lidem/</link>
     <guid isPermaLink="true">https://cryptoczechia.com/cs/clanky/robot-skoda-900-kg-za-smenu-co-zustalo-lidem/</guid>
     <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate><category>AI</category>

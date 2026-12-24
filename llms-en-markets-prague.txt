@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Markets, Czech Banks, Security & Prague Life
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-23. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-24. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not
 URL: https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/ | Category: trhy | Updated: 2026-12-05
@@ -249,6 +249,160 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesk](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## A message from the Czech credit register BRKI or NRKI on WhatsApp? It is a scam
+URL: https://cryptoczechia.com/articles/brki-nrki-whatsapp-scam-czech-credit-register/ | Category: bezpecnost | Updated: 2026-12-24
+
+Has someone written to you on WhatsApp saying they are from the BRKI or NRKI register? **It is a scam: on 23 December 2026 both registers announced that fraudsters are posing as their representatives and now contact people through WhatsApp as well.** Stop the conversation at once, share nothing and send no money.
+
+BRKI and NRKI are the Czech registers where banks and other lenders look up how you repay your loans. Many foreigners in Czechia meet them for the first time when they apply for a mortgage or a credit card, so a message "from the register" can sound believable.
+
+## What the registers said
+
+The warning was published by the operators of the two registers: CBCB, which runs the Banking Register of Client Information (BRKI), and CNCB, which runs the Non-Banking Register of Client Information (NRKI). They describe fraud in which the offenders pose as their representatives and try to get money out of people.
+
+What is new, according to the warning, is that people are now also contacted through WhatsApp. It does not mention other channels, so we do not know whether the fraudsters also call or send text messages. A name or a logo of the register proves nothing: both are easy to copy.
+
+## What the registers never ask for
+
+According to their statement, BRKI and NRKI never ask people:
+
+- to transfer or hand over money,
+- to take out new loans,
+- to withdraw cash in order to protect their money or identity.
+
+Anyone who wants one of these things and says they are from the register is a fraudster.
+
+## How such a scam ends
+
+One case was described by the Czech news site Novinky.cz, based on information from the Czech police (we checked it only through the news report): the fraudsters misused the name of NRKI and persuaded the victim to hand over almost 700,000 CZK as protection against identity theft. "Protecting your money or identity" is exactly the reason the registers list as something they never use.
+
+## What to do
+
+The steps the registers recommend:
+
+1. End the conversation at once.
+2. Do not share any personal data or login details.
+3. Do not transfer or hand over any money.
+4. Contact the Czech police and, if your money is at risk, your bank as well.
+
+Contact the registers only through the official details on the [kolikmam.cz](https://www.kolikmam.cz/) portal. Do not use phone numbers the other person sends you in the chat. If you have already sent money, call your bank straight away, because time decides.
+
+We describe similar tricks in our pieces on [scam SMS](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/) and on [fake bankers and QR codes](https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/). If someone offers you an investment, first look the company up in the [ČNB register and warnings](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/).
+
+## Sources
+
+- [CBCB: Warning about new scams misusing the names of the banking and non-banking registers, 23 December 2026 (in Czech)](https://cbcb.cz/varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)
+- [Novinky.cz: the case of almost 700,000 CZK, information from the Czech police (in Czech)](https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-honda-rekl-muz-a-prisel-o-temer-700-tisic-kuryra-podvodniku-zadrzela-policie-40612616)
+
+This is information, not legal advice.
+
+Sources:
+- [CBCB: Warning about new scams misusing the names of the banking and non-banking registe...](https://cbcb.cz/varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)
+- [Novinky.cz: the case of almost 700,000 CZK, information from the Czech police (in Czech)](https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-honda-rekl-muz-a-prisel-o-temer-700-tisic-kuryra-podvodniku-zadrzela-policie-40612616)
+- [kolikmam.cz](https://www.kolikmam.cz/)
+
+---
+
+## GhostBroker and DarkSwordBroker: malware from the fake AuroraEx platform and what to do
+URL: https://cryptoczechia.com/articles/ghostbroker-darkswordbroker-auroraex-crypto-malware-2026/ | Category: bezpecnost | Updated: 2026-12-24
+
+Can an app that a "trading platform" sends you empty the crypto wallet on your phone? According to the security firm ESET, yes: **GhostBroker for Android and DarkSwordBroker for iPhone were downloaded straight from the website of a fake platform called AuroraEx, not from app stores, and the iPhone version targets the data of more than 150 crypto wallet apps.** ESET says the Android app GhostBroker has never been available on Google Play.
+
+> **Key points:** On 17 December 2026 ESET published research on two new mobile malware families. It calls AuroraEx "a fraudulent cryptocurrency investment platform" that it believes is part of a pig-butchering scam, where victims are groomed over weeks and then robbed.
+
+## What happened
+
+According to ESET, victims were approached individually and registration required a promotion code, which suggests it was by invitation only. In late October the platform spoke of a hacker attack and told users to download the app from its "official website". ESET judges this most likely a pretext for installing the app. The link led to auroraex[.]info, not to an app store.
+
+GhostBroker uses 133 exploit profiles for different phone models, firmware builds and kernel versions. DarkSwordBroker pretends to be a free VPN called AuraTunnel. Per ESET it targets the system keychain, Apple Notes and the data containers of more than 150 crypto wallet apps, including Trust Wallet, MetaMask, Coinbase, Phantom, Rabby, Cake Wallet and imToken.
+
+## What is proven, and what is not
+
+Proven by ESET's analysis: the two malware families exist, how they are disguised, and the website they were distributed from. ESET assesses the campaign as financially motivated.
+
+Not established: ESET writes that it was "unable to establish the geographical distribution or number of victims". The report does not mention Czechia or Slovakia. ESET says Chinese-speaking users may be among the primary targets, with the operators later expanding to Western victims. Nobody is named as the author.
+
+The name DarkSwordBroker echoes DarkSword, an exploit chain that ESET says Google Threat Intelligence Group documented in March 2026. We did not check how the two are related, so we do not equate them.
+
+## What it means in Czechia
+
+The scheme is not new: a stranger writes to you, a "platform" shows nice profits, then withdrawals stall and an app is needed to "fix" it. The same pattern shows up in our piece on [scam SMS](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/). The new part is that such an app can reach wallet data right on the phone. Why nobody should ever get your 12 words is explained in our piece on the [seed phrase](https://cryptoczechia.com/articles/seed-phrase-12-words-how-it-works/); more scenarios are in the guide to [crypto scams in the Czech Republic](https://cryptoczechia.com/articles/crypto-scams-czech-republic/).
+
+What to do, following ESET's advice:
+
+- Do not install apps from links, chats or "official websites" that a trading platform sends you.
+- Keep your phone updated. ESET says both vulnerabilities exploited by GhostBroker are fixed by the 5 November 2026 Android security patch level, and recommends the latest available updates. On iPhone, install the latest iOS too.
+- iPhone: if you installed AuraTunnel, delete it and the related profile under Settings, General, VPN and Device Management.
+- Android: first remove the app's device administrator rights and switch off the accessibility service "vitRemote", then uninstall and restart.
+- Afterwards change passwords from a clean device, turn on two-factor login and move your crypto to a new wallet with a new seed phrase.
+
+If money is already gone, report it to the Czech police and tell your bank at once.
+
+## Source
+
+- [ESET Research: Trading trouble, GhostBroker roots Android devices, DarkSwordBroker targets iOS, 17 Dec 2026](https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/)
+
+This is informational, not legal or investment advice.
+
+Sources:
+- [ESET Research: Trading trouble, GhostBroker roots Android devices, DarkSwordBroker targ...](https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/)
+
+---
+
+## How we remade the GTA 6 video in Prague: a closed exchange, a cash basement and a car on fire
+URL: https://cryptoczechia.com/articles/how-we-remade-gta-6-video-in-prague/ | Category: praha | Updated: 2026-12-24
+
+The first shot is a green computer screen in a dark office. A chart climbs, then drops through the floor, and the line stays flat. Paper is scattered over the desk and dust hangs in a shaft of light from the window. Nobody is there.
+
+That is how our film starts. When Travis Scott released his Grand Theft Auto VI video, we asked a simple question: what would this story look like in Prague, with our own subject, crypto and money? The answer is a 4 minute 28 second fan film. It is unofficial, made with AI tools by the CryptoCzechia team, and not connected to Travis Scott, Rockstar Games or Take-Two. You can [watch it on YouTube](https://youtu.be/Chu9P71mjnU).
+
+## The story in scenes
+
+A woman loses her money when an exchange closes its doors. In the next scenes she and a man in sunglasses stand in front of a wall of photos, maps and red strings, a kind of evidence board. At dawn we see a row of shops with the shutters down, wet cobblestones and warm street lamps.
+
+Inside a small exchange office, people queue at a counter with a glass screen, an orange board of rates on the wall and a camera in the corner. A man behind the glass talks to her, and a framed night picture of an old bridge and towers hangs on the green wall. Through the window a tram passes in the dark.
+
+Later the two stand on Charles Bridge at night. The lamps are lit, and on the far bank you can see the lit domes of the castle district. She looks at a colourful magazine while he, in braids and dark glasses, looks at her. Then comes a night drive in the rain, a red-lit vaulted bar, a table covered in bundles of banknotes and a chase through lit streets. The film ends in an empty field, where the two stand with sports bags in front of a burning car.
+
+## Prague places you can recognise
+
+Charles Bridge is the clearest one. The tram in the window and the cobblestones also say Prague. The brick vaults of the red bar are typical of cellar clubs in the Old Town, but we did not film in a real bar. All scenes are generated, so none of these places exists as a set, and we do not claim an address for any of them.
+
+## The part that is not fiction
+
+The film is made up. The traps are real, and the main one is simple: you send money to a platform, and one day the platform is gone, or it will not let you withdraw.
+
+How it usually goes in real life, according to the warnings of the Czech National Bank and the police that we use in our own guides:
+
+- The offer comes through an advert with a famous face or a call from an "adviser". It promises profit from "artificial intelligence".
+- You pay a small amount, the site shows a nice profit, and you are asked for a fee or tax to withdraw.
+- Then the site stops answering, changes its name or disappears. Some victims are also talked into installing remote-control apps, and then the scam moves into their internet banking.
+- Another version is a call from a "banker", "police officer" or even a ČNB employee who tells you to move money to a "safe account". The ČNB says it never does this.
+
+Our full guide is here: [Crypto scams in the Czech Republic](https://cryptoczechia.com/articles/crypto-scams-czech-republic/). Two more stories that fit the film: [fake exchange support that took 6 million dollars from 50 customers](https://cryptoczechia.com/articles/fake-crypto-exchange-support-scam-6-million/) and [QR codes, swapped addresses and fake bank calls](https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/).
+
+## Three checks before you send money
+
+1. Look the company up on the [ČNB warning list and register](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/) before the first payment.
+2. Test a small withdrawal first. If it is hard to take a small amount out, do not add more.
+3. If you have already paid, call your bank first and then the police on 158.
+
+None of this is investment advice.
+
+## Sources
+
+- [ČNB: Fraudsters are trying new tricks (10 September 2025, in Czech)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
+- [ČNB: Warning about fake crypto trading platforms with "artificial intelligence" (12 March 2026, in Czech)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [Police of the Czech Republic: Scams linked to AI investments (8 December 2025, in Czech)](https://archiv.policie.gov.cz/clanek/varovani-pred-podvody-spojenymi-s-ai-investicemi.aspx)
+
+Sources:
+- [ČNB: Fraudsters are trying new tricks (10 September 2025, in Czech)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
+- [ČNB: Warning about fake crypto trading platforms with "artificial intelligence" (12 Mar...](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [Police of the Czech Republic: Scams linked to AI investments (8 December 2025, in Czech)](https://archiv.policie.gov.cz/clanek/varovani-pred-podvody-spojenymi-s-ai-investicemi.aspx)
+- [watch it on YouTube](https://youtu.be/Chu9P71mjnU)
 
 ---
 
@@ -2344,72 +2498,5 @@ Sources:
 - [Cloudflare: Project Quantum Leap (3 December 2026)](https://blog.cloudflare.com/project-quantum-leap/)
 - [Signal: Triple Ratchet (SPQR) (2 October 2025)](https://signal.org/blog/spqr/)
 - [Cointribune: Quantum risk, 8 to 35% of bitcoin exposed (2026)](https://www.cointribune.com/en/quantum-risk-8-to-35-of-bitcoin-exposed/)
-
----
-
-## Quantum computer and bitcoin: where the "encryption is broken" noise came from (Part 1)
-URL: https://cryptoczechia.com/articles/quantum-computer-bitcoin-why-the-noise-part-1/ | Category: bezpecnost | Updated: 2026-12-06
-
-**All week the same message has been bouncing around group chats: "bitcoin is dropping, AI broke encryption, it is over". Nothing has been publicly broken: on 2 December US agencies wrote in plain words that the recent discoveries do not present an "immediate and widespread threat" to cryptography, while asking everyone to move faster to the new protection.**
-
-> **Key points:** nothing has been publicly broken, and US agencies see no "immediate and widespread threat", yet they want a faster move to post-quantum ciphers. About a third of all bitcoin sits in addresses with an exposed public key, while the largest number Shor's algorithm has factored in a lab is 21.
-
-That sounds contradictory, and that is where the noise comes from. The NSA says "immediately accelerate", the same agencies say "no panic". Here is what actually happened, who is really affected and what is still rumour.
-
-## 🚨 What happened on 1-3 December
-
-The NSA warning came first. At the start of the week (1-2 December) the agency released an advisory titled "Immediate Actions to Push Toward Post-Quantum". It tells owners and operators of US national security systems to "immediately accelerate" the move to post-quantum cryptography, meaning ciphers that even a future quantum computer should not break.
-
-On 2 December the Office of the National Cyber Director, the NSA and CISA issued a joint statement. The key line: recent advances "do not present an immediate and widespread threat" to the cryptography in use. The same day nine companies (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle) published a shared statement backing the US government guidance and urging migration "as soon as possible".
-
-Shortly before, on 30 November, Anthropic released four lattice-cryptography papers with a Lean 4 formal verification: 132 main statements. The result is theoretical, a quantum algorithm for some Module-LWE problems, the math under the ML-KEM and ML-DSA standards. It is asymptotic and does not work at real key sizes. The papers are not about RSA. We covered the details in [Anthropic and lattices: what was proved](https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/).
-
-On 3 December NIST weighed in: it reviewed Anthropic's work, "remains confident" in its post-quantum standards and urges faster migration, starting with the highest-risk systems. It also plans a tougher retirement timeline for vulnerable encryption, no date yet.
-
-## 🧠 Why everyone is so loud about it
-
-There are three reasons, and they stack.
-
-First, AI got good at math. The joint agency statement notes that frontier models have solved problems that were previously open. Anthropic's papers were checked by a program, not only by people.
-
-Second, some findings are not public. The NSA says leading AI companies "responsibly disclosed" recent discoveries to the government, discoveries that affect "some cryptographic systems currently in use". The agencies did not say which ones. The "no immediate threat" assessment rests on consultation with the companies, and no technical details came out. When there is a closed "something" and no details, people fill in the worst case.
-
-Third, "harvest now, decrypt later". The NSA release says adversaries are already collecting encrypted information to decrypt once the capabilities become available. That kind of collection needs no quantum computer today. For state secrets, health data and long-lived commercial contracts it is a real problem, which is why the push is on.
-
-Rob Joyce, a former NSA director of cybersecurity, put it roughly like this: people are reading too much into the government advisories and listening to conjecture, and this is "a strategic call to arms, not a tactical emergency". Heed it, but keep your evening plans.
-
-## Who is exposed besides bitcoin
-
-Two threats need to be kept apart. One is a large quantum computer running Shor's algorithm, which breaks RSA, Diffie-Hellman key exchange and elliptic curves. No machine that big exists today. The other is a hypothetical new mathematical attack, classical or found by AI. So far that is rumour. Symmetric encryption such as AES and hash functions are not Shor's target, so "AES is dead" is wrong.
-
-**Ethereum and other coins.** Vitalik Buterin's roadmap (February 2026) lists four quantum-vulnerable parts: BLS signatures in consensus, KZG commitments, ECDSA user accounts and zero-knowledge proof systems. The plan is hash-based signatures in "Lean consensus" and account abstraction through EIP-8141. "Lean [Ethereum](https://cryptoczechia.com/ethereum-price/)" targets about 2029, and the Ethereum Foundation team says a quantum computer able to attack is not imminent. Other coins on ECDSA or Ed25519 are exposed in principle in the same way.
-
-**HTTPS.** Key exchange in browsers already uses the hybrid X25519MLKEM768 scheme: Chrome and Edge from version 131, Firefox from 132, Safari 26. According to Cloudflare on 3 December, 73% of human connections already use post-quantum key agreement, and the company moved its full-migration deadline from 2029 to 2027. The weak spot is certificates: they are still classical, with post-quantum ones planned for the first quarter of 2027.
-
-**Banks and cards.** The risk is limited. According to a 2025 Mastercard white paper, fraud protection on EMV chip cards relies on symmetric cryptography. RSA is used in some terminal data authentication but not to establish symmetric keys, so "harvest now, decrypt later" does not apply to EMV. Migration of EMV to other algorithms is expected around 2030.
-
-**Messengers.** Signal uses PQXDH (ML-KEM plus X25519) and, since 2 October 2025, the SPQR "Triple Ratchet". iMessage has had the post-quantum PQ3 protocol since February 2024 (iOS 17.4). Authentication in both is still classical.
-
-## ⚛️ What about bitcoin
-
-Bitcoin signatures rest on elliptic curves, exactly what Shor's algorithm threatens in theory. The key question is which coins have a visible public key. A key is revealed when you spend from an address, and in old formats (P2PK) it is visible from the start.
-
-Full article: https://cryptoczechia.com/articles/quantum-computer-bitcoin-why-the-noise-part-1/
-
-Sources:
-- [NÚKIB: Doporučení kryptografická bezpečnost v4.1 (March 2026)](https://portal.nukib.gov.cz/storage/uploads/2026/03/04/doporuceni-kryptograficka-bezpecnost-v4-1_uid_69a8216e3deb1.pdf)
-- [NÚKIB: HNDL (16 April 2025)](https://nukib.gov.cz/download/publikace/analyzy/HNDL-FINAL.pdf)
-- [Government of the Czech Republic: National Strategy for Quantum Technologies 2026-2030](https://vlada.gov.cz/assets/vlada/clenove-vlady/pri-uradu-vlady/marek_zenisek/aktualne/Narodni-strategie-CR-pro-kvantove-technologie-2026-2030.pdf)
-- [Breaking Defense: NSA urges immediate shift to post-quantum encryption for national sec...](https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/)
-- [Federal News Network: NSA's cryptography warning, a strategic call to arms (December 2026)](https://federalnewsnetwork.com/cybersecurity/2026/12/nsas-cryptography-warning-a-strategic-call-to-arms/)
-- [CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilitie...](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
-- [Anthropic: Joint statement on post-quantum cryptography (2 December 2026)](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
-- [The Block: A complete nothingburger, Anthropic releases lattice cryptography research (...](https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218)
-- [NIST: Statement on implications of recent research for cryptographic security (3 Decemb...](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)
-- [Cloudflare: Project Quantum Leap (3 December 2026)](https://blog.cloudflare.com/project-quantum-leap/)
-- [ethereum.org: Quantum resistance roadmap](https://ethereum.org/content/roadmap/security/quantum-resistance/index.md)
-- [Signal: Triple Ratchet, SPQR (2025)](https://signal.org/blog/spqr/)
-- [Mastercard: Migration to post-quantum cryptography, white paper (2025)](https://www.mastercard.com/content/dam/mccom/shared/news-and-trends/stories/2025/quantum-explainer-and-white-paper/Migration-to-post-quantum-cryptography-WhitePaper_2025.pdf)
-- [Four Week MBA: 6.26M Bitcoin sit in quantum-exposed addresses](https://fourweekmba.com/ai-6-26m-bitcoin-sit-in-quantum-exposed-addresses-worth-331b/)
 
 ---

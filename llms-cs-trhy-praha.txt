@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-23. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-24. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
 URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
@@ -255,6 +255,158 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesku](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## GhostBroker a DarkSwordBroker: malware z falešné platformy AuroraEx a co dělat
+URL: https://cryptoczechia.com/cs/clanky/ghostbroker-darkswordbroker-auroraex-krypto-malware-2026/ | Category: bezpecnost | Updated: 2026-12-24
+
+Může aplikace, kterou vám pošle „obchodní platforma“, vyčistit krypto peněženku v telefonu? Podle bezpečnostní firmy ESET ano: **GhostBroker pro Android a DarkSwordBroker pro iPhone se stahovaly přímo z webu falešné platformy AuroraEx, ne z obchodů s aplikacemi, a iPhonová verze míří na data více než 150 krypto peněženek.** Android aplikace GhostBroker podle ESETu nikdy nebyla na Google Play.
+
+> **Hlavní body:** ESET zveřejnil 17. prosince 2026 výzkum dvou nových mobilních škodlivých programů. AuroraEx označuje za „fraudulent cryptocurrency investment platform“, tedy podvodnou platformu pro investice do kryptoměn, která je podle ESETu součástí takzvaného pig-butchering podvodu: oběť se týdny vodí za nos a pak se okrade.
+
+## Co se stalo
+
+Podle ESETu byly oběti oslovovány jednotlivě a k registraci byl potřeba promo kód, takže šlo zřejmě o přístup jen na pozvání. Koncem října platforma psala o hackerském útoku a vyzývala uživatele, ať si stáhnou aplikaci z „oficiálního webu“. ESET to hodnotí jako nejspíš záminku k instalaci. Odkaz vedl na auroraex[.]info, ne do obchodu s aplikacemi.
+
+GhostBroker využívá 133 profilů exploitů pro různé modely telefonů, verze firmwaru a jádra. DarkSwordBroker se tváří jako bezplatná VPN AuraTunnel. Podle ESETu cílí na systémovou klíčenku, na Apple Notes a na datové kontejnery více než 150 aplikací s krypto peněženkami, mezi nimi Trust Wallet, MetaMask, Coinbase, Phantom, Rabby, Cake Wallet a imToken.
+
+## Co je prokázáno a co ne
+
+Prokázáno analýzou ESETu: oba škodlivé programy existují, jak se maskují a z jakého webu se šířily. ESET kampaň hodnotí jako finančně motivovanou.
+
+Nezjištěno: ESET píše, že nemohl určit geografické rozložení ani počet obětí („unable to establish the geographical distribution or number of victims“). Česko ani Slovensko zpráva nezmiňuje. Podle ESETu mohli být mezi hlavními cíli čínsky mluvící uživatelé a provozovatelé se později zaměřili i na západní oběti. Autor kampaně není jmenován.
+
+Jméno DarkSwordBroker připomíná DarkSword, řetězec exploitů, který podle ESETu zveřejnil v březnu 2026 Google Threat Intelligence Group. Jak spolu souvisejí, jsme neověřovali, a proto je nespojujeme.
+
+## Co to znamená v Česku
+
+Schéma není nové: ozve se vám cizí člověk, „platforma“ ukazuje krásné zisky, pak se výběry zadrhnou a k „nápravě“ je potřeba aplikace. Stejný vzorec najdete v našem textu o [podvodných SMS](https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/). Nové je, že taková aplikace může sahat na data peněženek přímo v telefonu. Proč nikdy nikomu nedávat 12 slov, vysvětlujeme v článku o [seed frázi](https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/), další scénáře najdete v průvodci [kryptopodvody v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/).
+
+Co dělat podle rad ESETu:
+
+- Neinstalujte aplikace z odkazů, chatů ani „oficiálních webů“, které vám pošle obchodní platforma.
+- Aktualizujte telefon. ESET uvádí, že obě zranitelnosti, které GhostBroker zneužívá, opravuje bezpečnostní záplata Androidu z 5. listopadu 2026, a doporučuje nejnovější dostupné aktualizace. Na iPhonu také nainstalujte nejnovější verzi iOS.
+- iPhone: pokud jste nainstalovali AuraTunnel, smažte ho i související profil v Nastavení, Obecné, VPN a správa zařízení.
+- Android: nejdřív aplikaci odeberte práva správce zařízení a vypněte službu přístupnosti „vitRemote“, pak aplikaci odinstalujte a telefon restartujte.
+- Poté změňte hesla z čistého zařízení, zapněte dvoufázové přihlášení a převeďte krypto do nové peněženky s novou seed frází.
+
+Pokud už peníze zmizely, oznamte to Policii ČR a hned kontaktujte svou banku.
+
+## Zdroj
+
+- [ESET Research: Trading trouble, GhostBroker roots Android devices, DarkSwordBroker targets iOS, 17. 12. 2026](https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/)
+
+Jde o informační text, ne o právní poradenství ani investiční doporučení.
+
+Sources:
+- [ESET Research: Trading trouble, GhostBroker roots Android devices, DarkSwordBroker targ...](https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/)
+
+---
+
+## Jak jsme v Praze předělali video ke GTA 6: zavřená burza, sklep plný hotovosti a hořící auto
+URL: https://cryptoczechia.com/cs/clanky/jak-jsme-predelali-gta-6-video-v-praze/ | Category: praha | Updated: 2026-12-24
+
+První záběr je zelená obrazovka počítače v temné kanceláři. Graf stoupá, pak propadne až na dno a čára zůstane rovná. Na stole se válí papíry a v paprsku světla z okna se vznáší prach. Nikdo tam není.
+
+Tak začíná náš film. Když Travis Scott vydal klip ke hře Grand Theft Auto VI, zeptali jsme se jednoduše: jak by tenhle příběh vypadal v Praze, s naším tématem, tedy kryptem a penězi? Odpovědí je fanouškovský film dlouhý 4 minuty 28 sekund. Je neoficiální, vznikl s pomocí AI nástrojů v týmu CryptoCzechia a nemá nic společného s Travisem Scottem, Rockstar Games ani Take-Two. [Najdete ho na YouTube](https://youtu.be/Chu9P71mjnU).
+
+## Příběh po scénách
+
+Žena přijde o peníze, když burza zavře dveře. V dalších scénách stojí s mužem v brýlích před stěnou plnou fotek, map a červených nití, takovou tabulí s důkazy. Za svítání vidíme řadu obchodů se spuštěnými roletami, mokrou dlažbu a teplá světla lamp.
+
+V malé směnárně stojí lidé ve frontě u přepážky za sklem, na zdi svítí oranžová tabule s kurzy a v rohu je kamera. Za sklem s ní mluví muž a na zelené zdi visí zarámovaný noční obraz starého mostu a věží. Oknem v temnotě projíždí tramvaj.
+
+Později stojí oba v noci na Karlově mostě. Lampy svítí a na druhém břehu je vidět osvětlená kopule hradní čtvrti. Ona se dívá do pestrého časopisu, on s copánky a tmavými brýlemi se dívá na ni. Pak přijde noční jízda v dešti, klenutý bar zalitý červeným světlem, stůl plný svazků bankovek a honička osvětlenými ulicemi. Film končí na prázdném poli, kde stojí oba se sportovními taškami před hořícím autem.
+
+## Pražská místa, která poznáte
+
+Nejjasnější je Karlův most. Tramvaj v okně a dlažba také říkají Praha. Cihlové klenby červeného baru připomínají sklepní kluby ve Starém Městě, ale v žádném skutečném baru jsme netočili. Všechny scény jsou generované, žádné z těch míst neexistuje jako kulisa a u žádného neuvádíme adresu.
+
+## Co fikce není
+
+Film je vymyšlený, pasti jsou skutečné a ta hlavní je prostá: pošlete peníze na platformu a jednoho dne platforma zmizí, nebo vás nenechá vybrat.
+
+Jak to většinou probíhá v praxi podle varování České národní banky a policie, ze kterých vycházíme v našich průvodcích:
+
+- Nabídka přijde přes reklamu se slavnou tváří nebo telefonát od „poradce". Slibuje zisk z „umělé inteligence".
+- Pošlete malou částku, web ukáže pěkný zisk a po vás chtějí poplatek nebo daň za výběr.
+- Pak web přestane odpovídat, změní název nebo zmizí. Některé oběti také přemluví k instalaci aplikace pro vzdálené ovládání a podvod se přesune do internetového bankovnictví.
+- Další varianta je telefonát od „bankéře", „policisty" nebo dokonce zaměstnance ČNB, který vám nařídí převést peníze na „bezpečný účet". ČNB uvádí, že nic takového nedělá.
+
+Celý průvodce je tady: [Kryptopodvody v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/). K filmu se hodí ještě dva příběhy: [falešná podpora burzy, která připravila 50 lidí o 6 milionů dolarů](https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/) a [QR kódy, podvržené adresy a falešné bankovní telefonáty](https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/).
+
+## Tři kontroly před odesláním peněz
+
+1. Před první platbou si firmu vyhledejte v [seznamu varování a v registru ČNB](https://cryptoczechia.com/cs/clanky/cnb-registr-varovani/).
+2. Nejdřív zkuste vybrat malou částku. Když je těžké dostat ven málo, nepřidávejte další.
+3. Pokud jste už zaplatili, volejte nejdřív bance a pak policii na 158.
+
+Nic z toho není investiční doporučení.
+
+## Zdroje
+
+- [ČNB: Podvodníci zkouší nové triky, ochraňte své peníze! (10. 9. 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
+- [ČNB: Upozornění na podvodné platformy nabízející obchodování s kryptoměnami za pomocí „umělé inteligence“ (12. 3. 2026)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [Policie ČR: Varování před podvody spojenými s AI investicemi (8. 12. 2025)](https://archiv.policie.gov.cz/clanek/varovani-pred-podvody-spojenymi-s-ai-investicemi.aspx)
+
+Sources:
+- [ČNB: Podvodníci zkouší nové triky, ochraňte své peníze! (10. 9. 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
+- [ČNB: Upozornění na podvodné platformy nabízející obchodování s kryptoměnami za pomocí „...](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [Policie ČR: Varování před podvody spojenými s AI investicemi (8. 12. 2025)](https://archiv.policie.gov.cz/clanek/varovani-pred-podvody-spojenymi-s-ai-investicemi.aspx)
+- [Najdete ho na YouTube](https://youtu.be/Chu9P71mjnU)
+
+---
+
+## Ozvali se vám z registru BRKI nebo NRKI přes WhatsApp? Je to podvod
+URL: https://cryptoczechia.com/cs/clanky/volali-z-registru-brki-nrki-whatsapp-podvod/ | Category: bezpecnost | Updated: 2026-12-24
+
+Napsal vám někdo přes WhatsApp, že je z registru BRKI nebo NRKI? **Je to podvod: oba registry 23. prosince 2026 oznámily, že se jim pachatelé vydávají za zástupce a nově lidi oslovují i přes aplikaci WhatsApp.** Okamžitě přestaňte komunikovat, nic nesdělujte a nikam neposílejte peníze.
+
+## Co registry řekly
+
+Varování zveřejnil provozovatel Bankovního registru klientských informací (BRKI), společnost CBCB, a Nebankovního registru klientských informací (NRKI), společnost CNCB. Podle nich jde o „podvodné jednání, při kterém se pachatelé vydávají za jejich zástupce“ a snaží se z lidí vylákat peníze.
+
+Nové je podle varování to, že jsou lidé podvodníky „nově“ kontaktováni i přes aplikaci WhatsApp. O jiných kanálech varování nehovoří, a proto nevíme, jestli podvodníci také volají nebo posílají SMS. Za důkaz, že je zpráva pravá, nepovažujte ani název nebo logo registru: ty podvodníci snadno zneužijí.
+
+## Co registry po vás nikdy nechtějí
+
+Podle jejich vyjádření BRKI ani NRKI nikdy nevyzývají občany:
+
+- k převádění či předávání finančních prostředků,
+- k sjednávání nových úvěrů,
+- k výběru hotovosti za účelem ochrany peněz či identity.
+
+Kdo po vás něco z toho chce a tvrdí, že je z registru, je podvodník.
+
+## Jak takový podvod končí
+
+Jeden případ popsal server Novinky.cz podle informací Policie ČR (my jsme ho ověřovali jen přes zpravodajský přepis): podvodníci zneužili název NRKI a přesvědčili poškozeného, aby jim kvůli ochraně před zneužitím identity předal téměř 700 tisíc korun. „Ochrana peněz či identity“ je přesně ten důvod, který registry ve svém varování uvádějí jako něco, co po lidech nikdy nechtějí.
+
+## Co dělat
+
+Postup, který registry doporučují:
+
+1. Okamžitě ukončit komunikaci.
+2. Nesdělovat žádné osobní ani přístupové údaje.
+3. Nepřevádět ani nepředávat žádné peníze.
+4. Obrátit se na Policii ČR a, pokud jsou ohroženy vaše peníze, také na svou banku.
+
+S registry komunikujte výhradně přes oficiální kontakty uvedené na portálu [kolikmam.cz](https://www.kolikmam.cz/). Telefonní čísla z konverzace, kterou vám podvodník pošle, nepoužívejte. Pokud už jste peníze poslali, volejte banku hned, čas rozhoduje.
+
+Podobné triky popisujeme i v textu o [podvodných SMS](https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/) a v přehledu [falešných bankéřů a QR kódů](https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/). Když vám někdo nabízí investici, ověřte si firmu nejdřív v [registru a varováních ČNB](https://cryptoczechia.com/cs/clanky/cnb-registr-varovani/).
+
+## Zdroje
+
+- [CBCB: Varování, Nové podvody zneužívající jména Bankovního a Nebankovního registru, 23. 12. 2026](https://cbcb.cz/varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)
+- [Novinky.cz: případ s téměř 700 tisíci korun, informace Policie ČR](https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-honda-rekl-muz-a-prisel-o-temer-700-tisic-kuryra-podvodniku-zadrzela-policie-40612616)
+
+Jde o informační text, ne o právní poradenství.
+
+Sources:
+- [CBCB: Varování, Nové podvody zneužívající jména Bankovního a Nebankovního registru, 23....](https://cbcb.cz/varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)
+- [Novinky.cz: případ s téměř 700 tisíci korun, informace Policie ČR](https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-honda-rekl-muz-a-prisel-o-temer-700-tisic-kuryra-podvodniku-zadrzela-policie-40612616)
+- [kolikmam.cz](https://www.kolikmam.cz/)
 
 ---
 
@@ -2236,184 +2388,5 @@ Sources:
 - [§ 2266](https://www.zakonyprolidi.cz/cs/2012-89#p2266)
 - [§ 2288](https://www.zakonyprolidi.cz/cs/2012-89#p2288)
 - [§ 2254](https://www.zakonyprolidi.cz/cs/2012-89#p2254)
-
----
-
-## Jak zdarma ověřit majitele bytu v katastru nemovitostí (ČÚZK) za 2 minuty, než pošlete kauci
-URL: https://cryptoczechia.com/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/ | Category: praha | Updated: 2026-12-07
-
-**V Česku si může kdokoli zdarma, online a bez registrace ověřit, komu skutečně patří konkrétní byt nebo dům.** Stačí k tomu oficiální portál Českého úřadu zeměměřického a katastrálního (**nahlizenidokn.cuzk.cz**). Dvouminutová kontrola před zaplacením kauce ukáže, zda se jméno údajného majitele shoduje se zápisem v katastru. Totožnost člověka na prohlídce ani to, zda je podnájem povolený, tím ale neověříte.
-
-## 🔍 Jak ověřit majitele bytu v katastru nemovitostí zdarma?
-
-Otevřete veřejný portál [Nahlížení do katastru nemovitostí (ČÚZK)](https://nahlizenidokn.cuzk.cz/), zvolte **Vyhledat budovu** nebo **Vyhledat jednotku**, zadejte obec, ulici a číslo popisné (případně číslo bytu). Po opsání ověřovacího kódu se ihned zobrazí list vlastnictví (LV) se jménem skutečného vlastníka nebo bytového družstva.
-
-## Na co si dát v katastru pozor před podpisem nájemní smlouvy?
-
-- **Shoda jména na smlouvě:** jméno pronajímatele na smlouvě (a na jeho občanském průkazu či pasu) musí odpovídat vlastníkovi v katastru. Pokud byt pronajímá jiná osoba, požadujte úředně ověřenou plnou moc nebo písemný souhlas vlastníka s podnájmem. Souhlas zpravidla není potřeba, když nájemce v bytě sám trvale bydlí a podnajímá jen jeho část (§ 2274 občanského zákoníku).
-- **Družstevní byt:** pokud je v katastru jako vlastník uvedeno bytové družstvo, jde o podnájem družstevního bytu. V takovém případě vyžadujte písemný souhlas družstva.
-- **Omezení vlastnického práva (plomba / exekuce):** všimněte si sekce *Omezení vlastnického práva*. Aktivní exekuce nebo dražba bytu znamená riziko pro stabilitu vašeho nájmu.
-
-Na další triky při posílání peněz, třeba podvržený QR kód k platbě nebo falešný hovor „z banky“, upozorňuje náš návod [podvody s QR kódem, address poisoning a falešný bankéř](https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/). Další varování najdete v rubrice [bezpečnost](https://cryptoczechia.com/cs/kategorie/bezpecnost/).
-
-## 💰 Kolik může činit kauce na byt v Česku podle zákona?
-
-Podle § 2254 občanského zákoníku nesmí jistota (kauce) u nájmu bytu přesáhnout **trojnásobek měsíčního nájemného** (bez záloh na energie) a při skončení nájmu máte právo na její vrácení včetně zákonných úroků. Více o právech nájemníků a ověřených portálech najdete v našich průvodcích [kde hledat bydlení v Česku](https://cryptoczechia.com/cs/clanky/kde-hledat-bydleni-realitni-weby/) a [5 peněžních pastí v Česku 2026](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/). Pokud si teprve zakládáte účet, ze kterého budete platit nájem, pomůže článek [český bankovní účet pro cizince](https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/).
-
-*Tento článek má pouze informativní charakter a nepředstavuje právní poradenství.*
-
-**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](https://cryptoczechia.com/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
-
-## Zdroje
-
-- [ČÚZK: Nahlížení do katastru nemovitostí (oficiální veřejný portál)](https://nahlizenidokn.cuzk.cz/)
-- [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
-
-Sources:
-- [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
-- [Nahlížení do katastru nemovitostí (ČÚZK)](https://nahlizenidokn.cuzk.cz/)
-
----
-
-## Pokuta v MHD Praha (PID) v roce 2026: kolik zaplatíte na místě, sleva do 15 dnů a jak funguje Lítačka
-URL: https://cryptoczechia.com/cs/clanky/pokuta-v-mhd-praha-pid-2026-vyse-sleva-15-dni-litacka/ | Category: praha | Updated: 2026-12-07
-
-**V pražské MHD (PID: metro, tramvaje, autobusy a přívozy) kontrolují revizoři Dopravního podniku hl. m. Prahy (DPP) jízdní doklady po celý den včetně nočních linek.** Znalost pravidel přirážky k jízdnému a aplikace PID Lítačka ušetří zbytečné náklady jak rezidentům, tak návštěvníkům Prahy.
-
-Key facts: 2 000 Kč - pokuta v Praze; 1 200 Kč - při platbě na místě; 1 500 Kč - při platbě do 15 dnů
-
-## Kolik činí pokuta za jízdu načerno v Praze?
-
-Podle přehledu PID platného k 1. 1. 2026 činí přirážka za jízdu bez platného jízdního dokladu na území Prahy (pásma P, 0, B) **2 000 Kč**. Při zaplacení na místě revizorovi je to **1 200 Kč**, při zaplacení do 15 kalendářních dnů od udělení postihu **1 500 Kč** ([PID: Pokuty](https://pid.cz/jizdne-a-tarif/pokuty/)). Ve vnějších pásmech a na úsecích do Prahy a z Prahy, kde kontroluje IDSK, jsou sazby 2 500 Kč, 1 500 Kč na místě a 2 000 Kč do 15 dnů. Závazný je text Tarifu PID a Smluvních přepravních podmínek.
-
-## Co dělat, když mám platnou Lítačku, ale neukázal jsem ji revizorovi?
-
-Pokud máte platný dlouhodobý kupón v systému **PID Lítačka** (na kartě nebo v mobilní aplikaci), ale v okamžiku kontroly jste ho nemohli předložit (např. vybitý telefon), nepanikařte. Revizor vystaví zápis o provedené přepravní kontrole a vy můžete do **15 kalendářních dnů** doložit platnost kupónu v doplatkové pokladně DPP. V takovém případě platíte pouze sníženou administrativní přirážku (řádově desítky korun podle aktuálního ceníku DPP). Cena ročního kupónu se ale může změnit: plán na rok 2027 shrnuje náš [checklist českých čísel na rok 2027](https://cryptoczechia.com/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/).
-
-## Jak se vyhnout zbytečné pokutě v pražském metru a tramvajích?
-
-- **Jízdenku v aplikaci PID Lítačka aktivujte včas:** po nákupu v aplikaci běží krátká ochranná lhůta (obvykle 1–2 minuty), než začne jízdenka platit. Nevstupujte do přepravního prostoru metra dřív, než je jízdenka aktivní.
-- **Papírovou jízdenku vždy označte** ve žlutém označovači při vstupu do metra nebo ihned po nástupu do tramvaje/autobusu.
-- **Při kontrole chtějte vidět služební odznak revizora** a vždy si vyžádejte doklad o zaplacení pokuty (revizor je povinen se prokázat odznakem a služebním průkazem).
-
-Přehled aktuálních cen jízdenek a pásem najdete v našem průvodci [jízdenka na metro v Praze: ceny a jak koupit](https://cryptoczechia.com/cs/clanky/jizdenka-na-metro-v-praze-ceny-jak-koupit/), a pokud řešíte další každodenní výdaje v Česku, podívejte se na [5 peněžních pastí v Česku 2026](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
-
-*Tento článek má pouze informativní charakter. Aktuální výši přirážek a tarifů vždy ověřujte přímo v oficiálním ceníku DPP a PID.*
-
-Další praktické návody pro život ve městě najdete v rubrice [Praha](https://cryptoczechia.com/cs/kategorie/praha/).
-
-## Časté otázky
-
-### Kolik stojí pokuta za jízdu načerno v pražské MHD (PID) v roce 2026?
-
-Základní přirážka k jízdnému činí 2 000 Kč, ale při zaplacení na místě klesá na 1 200 Kč a při zaplacení do 15 kalendářních dnů na 1 500 Kč (případně 50 Kč při dodatečném prokázání platného kuponu Lítačka).
-
-### Co dělat, když jsem měl platnou Lítačku, ale neukázal ji revizorovi?
-
-Do 15 dnů se dostavte do doplatkové pokladny DPP (Na Bojišti) s platným kuponem a dokladem — pokuta se sníží na administrativní poplatek 50 Kč.
-
-### Musí revizor v Praze prokázat svou totožnost?
-
-Ano, kontrolor DPP se musí při kontrole prokázat služebním odznakem a na vyžádání i služebním průkazem.
-
-## Zdroje
-
-- [Dopravní podnik hl. m. Prahy (DPP): Přepravní kontrola a pokuty](https://www.dpp.cz/jizdne/prepravni-kontrola)
-- [Pražská integrovaná doprava (PID): Tarif a smluvní přepravní podmínky](https://pid.cz/tarif/)
-- [PID Lítačka: oficiální portál a mobilní aplikace](https://www.pidlitacka.cz/)
-
-Sources:
-- [Dopravní podnik hl. m. Prahy (DPP): Přepravní kontrola a pokuty](https://www.dpp.cz/jizdne/prepravni-kontrola)
-- [Pražská integrovaná doprava (PID): Tarif a smluvní přepravní podmínky](https://pid.cz/tarif/)
-- [PID Lítačka: oficiální portál a mobilní aplikace](https://www.pidlitacka.cz/)
-- [PID: Pokuty](https://pid.cz/jizdne-a-tarif/pokuty/)
-
----
-
-## Falešná podpora kryptoburzy: jak připravili 50 klientů o 6 milionů dolarů
-URL: https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/ | Category: bezpecnost | Updated: 2026-12-06
-
-**Federální prokuratoři v New Yorku 3. prosince 2026 zveřejnili obžalobu 21letého muže z Bronxu: podle vyšetřovatelů se on a komplicové vydávali za podporu burzy Coinbase a připravili více než 50 klientů o víc než 6 milionů dolarů.** Informoval o tom 5. prosince Cointelegraph. Obviněný není odsouzen a platí presumpce neviny.
-
-> **Hlavní:** „Podpora“ nepotřebuje hacknout burzu, stačí přesvědčivá zpráva a časový tlak. Skutečná podpora nikdy nechce převod krypta ani seed frázi. Pokud už peníze odešly, volejte banku a policii na 158.
-
-Proč se to týká Česka: schéma nevyžaduje hacknutí burzy a nezáleží na zemi. Stačí přesvědčivý telefonát, SMS nebo e-mail. Podobné triky popisují i česká policie a ČNB a klientem mezinárodní burzy může být kdokoli v Česku.
-
-## Co o případu víme
-
-Podle prokuratury, jak ji převyprávěly Cointelegraph a další média, oběti dostávaly e-mail, SMS i automatický hovor, že jejich účtu něco hrozí nebo že je už napaden. „Podpora“ pak požadovala okamžitou „ochranu“ prostředků.
-
-Fungovaly dva scénáře:
-
-- část klientů přesvědčili, aby převedli krypto na „bezpečnou“ peněženku, kterou ve skutečnosti ovládali podvodníci;
-- jiným poslali odkaz na falešný web burzy a vyžádali [seed frázi](https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/), po které peněženku vyprázdnili.
-
-Uloupené peníze se podle obžaloby proháněly řetězcem převodů a dělily mezi účastníky. Případ vyšetřují FBI a americký daňový úřad (IRS-CI). Hlavní obvinění z podvodu elektronickými prostředky i z praní špinavých peněz hrozí až 20 lety vězení.
-
-Obviněného zadrželi v Allentownu v Pensylvánii. Případ projednává federální soud jižního okresu New York. Prokurátor tohoto okresu podle crypto.news uvedl, že schéma zasáhlo klienty „z celé země“. Vedoucí newyorské pobočky FBI řekl, že obviněný „ukradl identity, důvěru a miliony dolarů nic netušícím lidem“.
-
-Samotná burza podle crypto.news uvádí, že skuteční pracovníci podpory nikdy nežádají klienty o převod kryptoměny na novou peněženku.
-
-## 📞 Jak „falešná podpora“ funguje
-
-Scénář je téměř vždy stejný:
-
-1. **Poplach.** Přijde zpráva: „podezřelé přihlášení“, „účet je ohrožen“, „odešla velká částka“.
-2. **Spěch.** Chtějí, abyste jednali hned, „dokud není pozdě“.
-3. **Důvěra.** Volající zná vaše jméno, e-mail nebo poslední operace a číslo na displeji vypadá věrohodně.
-4. **Akce.** Máte převést prostředky na „zabezpečenou“ peněženku, zadat seed frázi, nadiktovat kód z SMS nebo nainstalovat program pro vzdálený přístup.
-5. **Zmizení.** Převod v blockchainu nejde vrátit a volající zmizí.
-
-Česká policie popsala podobný případ s „bankéři“: ženě postupně volali „pracovníci banky“ a „policista“, přesvědčili ji k výběru hotovosti a přes QR kódy vložila přes 100 000 Kč do [bitcoinmatu](https://cryptoczechia.com/cs/clanky/bitcoinmat-praha/) údajně kvůli ochraně úspor. Postup krok za krokem: [jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
-
-## Proč to funguje
-
-Podvodníci nehackují techniku, tlačí na člověka. Strach o peníze během minut vypne obvyklou opatrnost a profesionální tón a „bezpečnostní“ slovník vyvolají pocit, že vás skutečně chrání. ČNB ve svém varování zdůrazňuje stejnou logiku: pachatelé vytvářejí časový tlak a chtějí, abyste peníze „zabezpečili“.
-
-U kryptoměn je to obzvlášť nebezpečné. Bankovní platbu se někdy podaří zablokovat, než dorazí příjemci, ale převod v blockchainu je nevratný. Obrana proto stojí na jednom pravidle: rozhodujete vy sami, a ne v okamžiku hovoru.
-
-## 🚨 Jak poznat falešnou podporu
-
-- Volají nebo píšou vám první a nic jste neobjednali.
-- Mluví o „napadení“ a tlačí na okamžitou akci.
-- Chtějí, abyste **převedli** kryptoměnu na „bezpečnou“ adresu.
-- Žádají seed frázi, heslo, kód z SMS nebo jednorázový kód.
-- Chtějí instalaci programu pro vzdálený přístup do telefonu či počítače.
-- Odkaz vede na web, jehož adresa se jen podobá té pravé.
-- Číslo na displeji vypadá věrohodně, jenže policie upozorňuje, že čísla, odesílatele SMS i e-maily lze podvrhnout.
-
-Pokud sedí byť jediný bod, hovor ukončete. Seed frázi nesmí znát nikdo, ani skutečná podpora: víc v článku o tom, [jak funguje peněženka](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
-
-## ✅ Jak se chránit předem
-
-- Do účtu vstupujte jen přes uloženou záložku nebo aplikaci, ne přes odkazy ze zpráv.
-- Při každém zadávání údajů kontrolujte doménu přihlašovací stránky, což doporučuje i policie.
-- Seed frázi uchovávejte offline a nikomu ji neukazujte. U větších částek se hodí [hardwarová peněženka](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
-- Nikomu, komu nevěříte, nedávejte vzdálený přístup do počítače ani telefonu.
-- Sledujte internetové bankovnictví a pozorně čtěte zprávy banky.
-- Než pošlete peníze jakékoli kryptoslužbě, ověřte ji v [registru licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/).
-
-## Co dělat, když jste už volali nebo poslali peníze
-
-**Pokud jste jen volali.** Zavěste, nic nezadávejte ani neinstalujte. Číslo banky či burzy hledejte jen na jejich oficiálních webech a v aplikaci, ne ve zprávě, kterou vám poslali. Pak sami otevřete aplikaci burzy přes záložku a zkontrolujte účet. Pokud zazněla seed fráze nebo heslo, ihned vytvořte novou peněženku a zbytek prostředků tam přesuňte: stará se považuje za kompromitovanou.
-
-**Pokud peníze odešly z banky nebo do bitcoinmatu.** Podle doporučení ČNB okamžitě kontaktujte banku a požádejte o zablokování platebních prostředků, poté případ nahlaste policii.
-
-**Oznámení policii.** Volejte linku **158** a uschovejte důkazy: telefonní čísla, snímky obrazovky, adresy peněženek, hashe transakcí.
-
-**Pokud jste poslali krypto.** Vrátit ho je technicky obtížné, ale údaje o transakci policie potřebuje.
-
-Obecný přehled scénářů v Česku a varovných signálů najdete v článku [o kryptopodvodech v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/). Nová varování sbíráme v rubrice [Bezpečnost](https://cryptoczechia.com/cs/kategorie/bezpecnost/).
-
-## Zdroje
-
-Full article: https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/
-
-Sources:
-- [ČNB: Podvodníci zkoušejí nové triky, ochraňte své peníze! (10. září 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
-- [Policie ČR: Podvodníci vymýšlejí stále nové způsoby, jak si přijít k penězům](https://archiv.policie.gov.cz/clanek/podvodnici-vymysli-stale-nove-zpusoby-jak-si-prijit-k-penezum.aspx)
-- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud...](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
-- [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
-- [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
 
 ---

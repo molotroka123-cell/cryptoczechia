@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Crypto Tax, MiCA Regulation & Research
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-23. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-24. Index: https://cryptoczechia.com/llms.txt
 
 ## Week in Czechia: should Czechia cut crypto profit taxes and how AI is reshaping Czech jobs in 2026
 URL: https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/ | Category: dane | Updated: 2026-12-13
@@ -66,6 +66,53 @@ Sources:
 - [Czech Ministry of Finance: 2027 state budget (386 bn CZK deficit)](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085)
 - [ČSÚ (Czech Statistical Office): AI use in Czech companies and among the population](https://csu.gov.cz/)
 - [ČNB (Czech National Bank): labour market and productivity analysis](https://www.cnb.cz/cs/)
+
+---
+
+## Will soft drinks get cheaper in Czech restaurants from January 2027? 12% VAT on all non-alcoholic drinks
+URL: https://cryptoczechia.com/articles/czech-restaurant-soft-drinks-vat-12-percent-january-2027/ | Category: dane | Updated: 2026-12-24
+
+You order a coffee in January and the price is the same as in December. Do not blame the waiter yet: **from 1 January 2027 the reduced 12% VAT rate extends to all non-alcoholic drinks served in catering services in Czechia, but a venue is not obliged to lower its price.** The Czech Financial Administration wrote about it on 22 December 2026 in the item "Změny v oblasti DPH od 1. ledna 2027".
+
+Its wording is "rozšíření uplatňování snížené sazby DPH ve výši 12 % na podávání všech nealkoholických nápojů", meaning an extension of the reduced 12% rate to serving all non-alcoholic drinks. The legal basis is Act No. 180/2026 Coll.
+
+## What exactly changes
+
+It is an extension. The item does not say which drinks already have 12% today, so we do not know for which drinks the rate really changes. Non-alcoholic drinks in a restaurant or cafe that are now at 21% will be at 12% from January.
+
+The rates change through the annexes of the VAT act, which section 32 of Act 180/2026 handles. The same section defines a "selected drink" as any drink that is not alcoholic.
+
+On alcohol the Financial Administration says nothing. It speaks only about non-alcoholic drinks, so beer, wine and cocktails do not get cheaper on the basis of this announcement. We found no detail on alcohol or takeaway drinks in the source.
+
+## Will it really get cheaper?
+
+Probably not everywhere and not at once. Tax is inside the price, but the owner sets the price. An example with my own numbers, not from the law: a drink that costs 121 CZK today at 21% VAT would cost about 112 CZK at 12% if the pre-tax price stayed the same. If the venue keeps 121 CZK, the difference stays with the venue.
+
+Czech advisory firms write that most venues will probably not cut prices. That is commentators' estimate, not a fact; you can only check it in January on the menus.
+
+The lower rate helps only VAT payers. Venues that are not VAT-registered gain nothing.
+
+## What to check in January
+
+- Compare your regular coffee or lemonade price with December.
+- Takeaway drinks and shop drinks: do not assume 12%. The Financial Administration speaks of serving drinks in catering services. The text of the item does not say how it applies to takeaway coffee. Ask the venue.
+
+## Next to it: EET 2.0
+
+EET 2.0 also starts on 1 January 2027. Since 18 December 2026 entrepreneurs can try it in a trial run, and the Financial Administration says it will impose no sanctions in January 2027. More in [What changes in Czechia from 1 January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/). The minimum wage and health insurance have [their own article](https://cryptoczechia.com/articles/czechia-2027-minimum-wage-health-insurance-foreigners/), and you can work out a monthly budget in the [Prague cost of living calculator](https://cryptoczechia.com/articles/cost-of-living-in-prague-2027-live-budget-calculator/).
+
+## Sources
+
+- [Financial Administration: Změny v oblasti DPH od 1. ledna 2027, 22 Dec 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/zmeny-v-oblasti-dph-od-1-ledna-2027)
+- [Financial Administration: EET 2.0 trial operation, 18 Dec 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/eet-2-0-je-ve-zkusebnim-provozu)
+- [Act No. 180/2026 Coll., section 32](https://www.zakonyprolidi.cz/cs/2026-180)
+
+This is informational, not tax or legal advice.
+
+Sources:
+- [Financial Administration: Změny v oblasti DPH od 1. ledna 2027, 22 Dec 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/zmeny-v-oblasti-dph-od-1-ledna-2027)
+- [Financial Administration: EET 2.0 trial operation, 18 Dec 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/eet-2-0-je-ve-zkusebnim-provozu)
+- [Act No. 180/2026 Coll., section 32](https://www.zakonyprolidi.cz/cs/2026-180)
 
 ---
 

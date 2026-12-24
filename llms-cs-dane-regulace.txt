@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Daně z kryptoměn, MiCA regulace a výzkum
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-23. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-24. Index: https://cryptoczechia.com/llms.txt
 
 ## Týden v Česku: mělo by Česko snížit daně z kryptoměnových zisků a jak umělá inteligence mění práci v roce 2026
 URL: https://cryptoczechia.com/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/ | Category: dane | Updated: 2026-12-13
@@ -68,6 +68,53 @@ Sources:
 - [Ministerstvo financí ČR: státní rozpočet na rok 2027 (schodek 386 mld. Kč)](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085)
 - [ČSÚ (Český statistický úřad): využívání AI v českých firmách a mezi obyvatelstvem](https://csu.gov.cz/)
 - [ČNB (Česká národní banka): analýzy trhu práce a produktivity](https://www.cnb.cz/cs/)
+
+---
+
+## Zlevní se nealko v restauraci od ledna 2027? Všechny nealkoholické nápoje na DPH 12 %
+URL: https://cryptoczechia.com/cs/clanky/zlevni-napoje-v-restauraci-od-ledna-2027-dph-12/ | Category: dane | Updated: 2026-12-24
+
+V lednu si objednáte kafe a cena je stejná jako v prosinci. Zlobit se na obsluhu nemá smysl: **od 1. ledna 2027 se snížená sazba DPH 12 % rozšiřuje na všechny nealkoholické nápoje podávané ve stravovacích službách, ale provozovna nemusí cenu snížit.** Finanční správa to napsala 22. prosince 2026 v aktualitě „Změny v oblasti DPH od 1. ledna 2027“.
+
+Přesně uvádí „rozšíření uplatňování snížené sazby DPH ve výši 12 % na podávání všech nealkoholických nápojů“. Právním základem je zákon č. 180/2026 Sb.
+
+## Co se přesně mění
+
+Jde o rozšíření. Které nápoje už dnes 12 % mají, Finanční správa v aktualitě neuvádí, takže nevíme, u kterých se sazba skutečně změní. U ostatních nealkoholických nápojů v restauraci nebo kavárně, které dnes jdou na 21 %, bude od ledna 12 %.
+
+Sazby se mění přes přílohy zákona o DPH, což řeší § 32 zákona č. 180/2026 Sb. Ten zároveň zavádí pojem „vybraný nápoj“: jde o jiný než alkoholický nápoj.
+
+O alkoholu Finanční správa nepíše nic. Mluví výhradně o nealkoholických nápojích, takže pivo, víno a koktejly se z tohoto oznámení nezlevní. Detail k alkoholu ani k nápojům s sebou jsme ve zdroji nenašli.
+
+## Zlevní se to doopravdy?
+
+Spíš ne všude a ne hned. Daň je v ceně obsažená, ale cenu určuje provozovatel. Příklad s mými čísly, ne ze zákona: nápoj, který dnes stojí 121 Kč a je na 21% DPH, by při stejném základu ceny a sazbě 12 % stál zhruba 112 Kč. Pokud ale provozovna nechá 121 Kč, rozdíl zůstane jí.
+
+Poradenské firmy v Česku píšou, že většina podniků ceny pravděpodobně nesníží. To je odhad komentátorů, ne fakt. Ověřit ho půjde až v lednu podle jídelních lístků.
+
+Nižší sazba pomůže jen plátcům DPH. Neplátce se změna nijak netýká.
+
+## Co si v lednu zkontrolovat
+
+- Porovnejte cenu kávy nebo limonády s prosincem na místech, kam chodíte pravidelně. Pokud se vám cena změní, napište nám, rádi ji do srovnání přidáme.
+- Nápoje s sebou a z obchodu: nepočítejte předem s 12 %. Finanční správa mluví o podávání nápojů ve stravovacích službách. Jak přesně se to týká kávy s sebou, v textu aktuality uvedeno není. Zeptejte se v provozovně.
+
+## Vedle toho: EET 2.0
+
+K 1. lednu 2027 začíná i EET 2.0. Od 18. prosince 2026 si ji mohou podnikatelé vyzkoušet ve zkušebním provozu a Finanční správa uvádí, že v lednu 2027 nebude za porušení povinností ukládat sankce. Víc najdete v článku [Co se mění od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/), minimální mzdu a zdravotní pojištění rozebíráme [zvlášť](https://cryptoczechia.com/cs/clanky/cesko-2027-minimalni-mzda-zdravotni-pojisteni-cizinci/) a celý měsíční rozpočet si spočítáte v [kalkulačce života v Praze](https://cryptoczechia.com/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/).
+
+## Zdroje
+
+- [Finanční správa: Změny v oblasti DPH od 1. ledna 2027, 22. 12. 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/zmeny-v-oblasti-dph-od-1-ledna-2027)
+- [Finanční správa: EET 2.0 je ve zkušebním provozu, 18. 12. 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/eet-2-0-je-ve-zkusebnim-provozu)
+- [Zákon č. 180/2026 Sb., § 32](https://www.zakonyprolidi.cz/cs/2026-180)
+
+Jde o informační text, ne o daňové nebo právní poradenství.
+
+Sources:
+- [Finanční správa: Změny v oblasti DPH od 1. ledna 2027, 22. 12. 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/zmeny-v-oblasti-dph-od-1-ledna-2027)
+- [Finanční správa: EET 2.0 je ve zkušebním provozu, 18. 12. 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/eet-2-0-je-ve-zkusebnim-provozu)
+- [Zákon č. 180/2026 Sb., § 32](https://www.zakonyprolidi.cz/cs/2026-180)
 
 ---
 
@@ -2232,102 +2279,5 @@ Sources:
 - [karta tisku 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
 - [stenoprotokol](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm)
 - [závěrečné hlasování](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)
-
----
-
-## Paušální daň 2027 a zálohy OSVČ: kolik zaplatíte, jak se přihlásit do 11. ledna a kdy se vyplatí
-URL: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/ | Category: dane | Updated: 2026-12-21
-
-Úterý 5. ledna 2027, Praha, Žižkov. Tomáš dopíjí kávu a otevírá tabulku, kterou si vedl celý loňský rok: faktury za programování dávaly dohromady 1,2 milionu korun. Kolega mu minulý týden řekl, že „přece platí paušál a má klid“. Jenže Tomáš v hlavě nosí tři čísla, která si neumí srovnat: 9 661, 16 745 a 27 139. A termín, o kterém si myslí, že je 10. ledna. Je ale neděle. Pokud by se spletl o jediný den, zaplatí celý rok jinak, než chtěl.
-
-Tahle příručka je pro všechny, kdo jsou v Tomášově kůži: živnostníky, lidi na volné noze, studenty s přivýdělkem, zaměstnance, kteří přemýšlejí o živnosti, a cizince, kteří jsou v Česku nově.
-
-**Co se dozvíte:**
-
-- kolik přesně stojí tři pásma paušální daně v roce 2027 a co se v té měsíční platbě skrývá,
-- proč je správný termín **pondělí 11. ledna 2027**, a ne 10.,
-- kdo do režimu nesmí, i když by chtěl,
-- kolik byste zaplatili bez paušálu (minimální zálohy 2027) a v jakém bodě se paušál začne vyplácet,
-- tři příklady s čísly: programátor, zaměstnaná žena s vedlejší živností a student,
-- co se stane, když limit příjmů překročíte, jaká jsou pravidla pro cizince a jak vypadá krypto v paušálu,
-- co se za víkend dělo s cenou bitcoinu a co udělat před uzavřením výběrů na CoinEx 22. prosince.
-
-*Jde o obecné informace, ne o daňové poradenství. Příklady jsou zjednodušené modely; u složitějších případů se poraďte s účetním nebo daňovým poradcem.*
-
-## 🧾 Co je paušální daň, popsáno bez zákonných formulí
-
-Normálně živnostník platí tři věci zvlášť: daň z příjmů, zálohy na sociální pojištění (ČSSZ) a zálohy na zdravotní pojištění (zdravotní pojišťovna). Po skončení roku podává přiznání a přehledy a dopočítává rozdíly. Paušální daň (zákon jí říká paušální režim, § 2a a § 7a zákona o daních z příjmů) tohle spojí do **jedné měsíční platby finančnímu úřadu**. Úřad si ji sám rozdělí mezi daň, důchodové a zdravotní pojištění. Žádné roční dopočty, žádné přehledy pro ČSSZ a pojišťovnu, dokud splňujete podmínky.
-
-Kde je háček? Platíte stejně, ať vám loni přišlo 300 tisíc, nebo 900 tisíc. Dobrý rok vám nic nepřidá a špatný nic neubere. Je to jako paušál za telefon: výhodný pro toho, kdo hodně volá, drahý pro toho, kdo volá málo.
-
-Podle § 7a se daň rovná paušální dani, tedy součinu počtu měsíců v režimu a měsíční zálohy zvoleného pásma. Skutečné výdaje do toho nevstupují vůbec.
-
-## 💶 Tři pásma pro rok 2027: přesná čísla
-
-Finanční správa zveřejnila částky 3. prosince 2026. Pásmo se vybírá podle příjmů ze samostatné činnosti **za předchozí rok** (pro rok 2027 tedy za rok 2026).
-
-| Pásmo | Měsíčně celkem | Daň z příjmů | Důchodové pojištění | Zdravotní pojištění | Za rok |
-|---|---|---|---|---|---|
-| I. | **9 661 Kč** | 100 Kč | 6 073 Kč | 3 488 Kč | 115 932 Kč |
-| I. s „EET OFF“ | **11 061 Kč** | 1 500 Kč | 6 073 Kč | 3 488 Kč | 132 732 Kč |
-| II. | **16 745 Kč** | 4 963 Kč | 8 191 Kč | 3 591 Kč | 200 940 Kč |
-| III. | **27 139 Kč** | 9 320 Kč | 12 527 Kč | 5 292 Kč | 325 668 Kč |
-
-Druhé a třetí pásmo se proti letošku nemění. První pásmo stoupá z 9 162 Kč (tolik se platí v roce 2026 po červencovém zpětném snížení, předtím to bylo 9 984 Kč) na 9 661 Kč. Rozdíl 499 Kč měsíčně jde skoro celý do důchodového pojištění a do zdravotního minima.
-
-### Do kterého pásma patříte
-
-Rozhoduje to, kolik jste v roce 2026 vydělali ze samostatné činnosti (příjmy, ne zisk). Podle Finanční správy a § 2a odst. 5 platí:
-
-- **I. pásmo:** příjmy do 1 000 000 Kč bez ohledu na obor. Až do 1 500 000 Kč, pokud alespoň 75 % příjmů tvoří činnosti s paušálními výdaji 80 % nebo 60 %. Až do 2 000 000 Kč, pokud alespoň 75 % příjmů tvoří činnosti s výdaji 80 %.
-- **II. pásmo:** do 1 500 000 Kč bez ohledu na obor, nebo do 2 000 000 Kč při alespoň 75 % příjmů z činností s výdaji 80 % nebo 60 %.
-- **III. pásmo:** do 2 000 000 Kč bez ohledu na obor.
-
-Procenta výdajů najdete v § 7 odst. 7: 80 % mají zemědělské, lesnické, vodohospodářské a řemeslné živnosti, 60 % ostatní živnosti, 40 % ostatní samostatná činnost (třeba svobodná povolání a autorská práva) a 30 % pronájem majetku z podnikání. Limity jsou jen horní. Kdo splní nižší pásmo, může si vybrat i vyšší, ale to by byla zbytečná štědrost k státu.
-
-Jedna důležitá věc: **pásmo se během roku nemění.** Vybíráte si ho jednou za rok.
-
-## 📅 Termín: proč 11. ledna, a ne 10.
-
-Často uslyšíte „do 10. ledna“. Termín pro oznámení opravdu vychází z desátého dne zdaňovacího období. Jenže 10. ledna 2027 je **neděle**. Podle daňového řádu připadne-li poslední den lhůty na víkend nebo svátek, posouvá se na nejbližší pracovní den. Finanční správa to v tiskové zprávě z 3. prosince 2026 potvrzuje: **pondělí 11. ledna 2027**.
-
-Platí to pro čtyři věci:
-
-1. vstup do režimu,
-2. dobrovolné vystoupení,
-3. změnu pásma,
-4. oznámení o jiné výši paušální daně (viz níže, kapitola o překročení limitu).
-
-A pro přihlášení k variantě EET OFF.
-
-**Pozor: lhůta se nedá obnovit.** Finanční správa u oznámení o změně pásma výslovně uvádí, že opožděné oznámení je neúčinné. Kdo 12. ledna zjistí, že měl být v jiném pásmu, platí letos to staré. Žádné „omlouváme se, byl jsem na horách“.
-
-**Kdo už v režimu je a nic nemění,** nepodává nic. Pásmo zůstává, první platba za leden 2027 musí být na účtu finančního úřadu do **20. ledna 2027**. A každá další do 20. dne měsíce.
-
-**Kdo začíná podnikat v průběhu roku,** podává oznámení nejpozději v den zahájení činnosti a režim mu začíná prvním dnem měsíce, ve kterém činnost zahájil (§ 2a odst. 2).
-
-## 🚫 Kdo do paušálu nesmí, i když chce
-
-Tady se rozhoduje nejvíc lidí. Podmínky § 2a v kostce:
-
-Full article: https://cryptoczechia.com/cs/clanky/pausalni-dan-2027-zalohy-osvc-kolik-zaplatite/
-
-Sources:
-- [Finanční správa: Paušální daň 2027, nové zálohy a možnost EET OFF (tisková zpráva z 3....](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
-- [Finanční správa: Informace k paušální dani pro rok 2025, 2026 a 2027](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
-- [ČSSZ: Přehled nejdůležitějších údajů pro sociální zabezpečení v roce 2027](https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
-- [Zákon č. 586/1992 Sb., o daních z příjmů, § 2a a § 7a](https://www.zakonyprolidi.cz/cs/1992-586)
-- [Zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení, § 5b](https://www.zakonyprolidi.cz/cs/1992-589)
-- [EET: informace o EET 2.0 a EET OFF](https://eet.gov.cz/)
-- [Daňový portál MOJE daně (elektronická podání)](https://adisspr.mfcr.cz/dpr/)
-- [ČNB: Tisková zpráva o vytvoření testovacího portfolia digitálních aktiv (13. 11. 2025)](https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/)
-- [ČNB Lab: Digital Assets Pilot (stav k 20. 12. 2026)](https://www.cnb.cz/cs/ekonomicky-vyzkum/cnb-lab/digital-assets-pilot/)
-- [ČNB: První testovací portfolio digitálních aktiv v ČNB (čnBlog)](https://www.cnb.cz/cs/o_cnb/cnblog/Prvni-testovaci-portfolio-digitalnich-aktiv-v-CNB/)
-- [ČNB: Aleš Michl, Engaging with bitcoin does not mean endorsing it (Central Banking, 29....](https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Ales-Michl-Engaging-with-bitcoin-does-not-mean-endorsing-it/)
-- [ČNB: Digitální peníze centrálních bank (CBDC)](https://www.cnb.cz/cs/platebni-styk/digitalni-penize-centralnich-bank-cbdc/)
-- [ČNB: MiCA, ČNB udělila kryptolicenci 11 subjektům (1. 7. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
-- [ČNB: Konec přechodného období podle nařízení MiCA k 1. 7. 2026 (15. 6. 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [Zákon č. 31/2025 Sb., o digitalizaci finančního trhu](https://www.zakonyprolidi.cz/cs/2025-31)
-- [ÚZSVM: Bitcoin v aukci](https://uzsvm.gov.cz/bitcoin)
 
 ---
