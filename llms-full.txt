@@ -1898,6 +1898,8 @@ On 12 February 2026 the ČNB warned about a fake report imitating a news program
 
 Beware of ads where a famous person promises quick profit, and of counters such as "7 places left". Check any firm offering financial services in the ČNB database of regulated entities. See [ČNB register and warnings](https://cryptoczechia.com/articles/cnb-warning-list-check-if-regulated/) and [How to check a crypto service licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
 
+The advert, the early "profit" and the platform that goes quiet are also the plot of our fan film, made with AI tools: [watch it and read the three checks](https://cryptoczechia.com/articles/how-we-remade-gta-6-video-in-prague/).
+
 ## 7. A message from "Delivery Service" in a chat app
 
 Police in Štětí handled the case of a woman who got a message from "Delivery Service" in a messaging app demanding a fee for document processing and a "tracking chip" for a parcel from abroad. She paid and the fraudster demanded further "transport" fees. Her bank stopped the second transfer.
@@ -3037,6 +3039,8 @@ On **12 March 2026**, the ČNB warned against fraudulent online platforms promis
 The Police of the Czech Republic in the Ústí nad Labem Region described in December 2025 how such a scam plays out in practice. The victim received a call from a supposed investment adviser offering an AI-managed investment, who asked for a small entry fee to be paid to a foreign account and, after a few days, reported a large profit.
 
 When the person wanted to withdraw the money, the fraudster persuaded them to install a remote-control app on their phone and guided them through logging in to their internet banking. In the process, without the victim's knowledge, a loan application was submitted and an account was opened in their name at another bank, through which transactions worth at least CZK 590,000 were made.
+
+We showed the same pattern, a platform that takes your money and then closes its doors, in a short fan film made with AI tools: [the film and a scene by scene explanation are here](https://cryptoczechia.com/articles/how-we-remade-gta-6-video-in-prague/).
 
 ## Scenario 2: the fake banker, police officer or ČNB employee
 
@@ -6892,6 +6896,8 @@ Policie na Plzeňsku 2. prosince 2026 uvedla, že největší škody, téměř 2
 
 Pozor na reklamu, kde slavná osoba slibuje rychlý zisk, a na odpočítávání typu „zbývá 7 míst“. Firmu s finančními službami ověřte v databázi regulovaných subjektů ČNB. Postup najdete v článcích [ČNB registr a varování](https://cryptoczechia.com/cs/clanky/cnb-registr-varovani/) a [Jak ověřit licenci kryptoslužby](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
 
+Reklama, brzký „zisk“ a platforma, která ztichne, jsou také zápletkou našeho fanouškovského filmu vytvořeného pomocí AI nástrojů: [podívejte se a přečtěte si tři kontroly](https://cryptoczechia.com/cs/clanky/jak-jsme-predelali-gta-6-video-v-praze/).
+
 ## 7. Zpráva od „Delivery Service“ v chatu
 
 Policie ve Štětí řešila případ ženy, které v komunikační aplikaci napsala „Delivery Service“ a požadovala poplatek za zpracování dokladů a „sledovací čip“ k zahraničnímu balíku. Žena zaplatila, podvodník chtěl další „přepravní“ poplatky. Druhou platbu zastavila banka.
@@ -8014,6 +8020,8 @@ Tento článek vychází z oficiálních upozornění ČNB a policie. Jména kon
 Jak takový podvod probíhá v praxi, popsala v prosinci 2025 Policie ČR v Ústeckém kraji. Oběti volal údajný investiční poradce s nabídkou investice spravované AI, chtěl malý vstupní poplatek na zahraniční účet a po pár dnech hlásil velký zisk.
 
 Když chtěl člověk peníze vybrat, podvodník ho přiměl nainstalovat aplikaci pro vzdálené ovládání telefonu a provedl ho přihlášením do internetového bankovnictví. Během toho byla bez vědomí oběti podána žádost o úvěr a v jiné bance založen účet na její jméno, přes který proběhly transakce za nejméně 590 000 Kč.
+
+Stejný průběh, tedy platformu, která vezme peníze a pak zavře dveře, jsme ukázali v krátkém fanouškovském filmu vytvořeném pomocí AI nástrojů: [film i rozbor jednotlivých scén najdete tady](https://cryptoczechia.com/cs/clanky/jak-jsme-predelali-gta-6-video-v-praze/).
 
 ## Scénář 2: Falešný bankéř, policista nebo zaměstnanec ČNB
 
@@ -11716,6 +11724,8 @@ Policie ČR в декабре 2025 года отмечала: перед Рож�
 
 Остерегайтесь рекламы, где знаменитость обещает быстрый доход, и счётчиков вроде «осталось 7 мест». Компанию с финансовыми услугами проверяйте в базе регулируемых субъектов ČNB. Как это сделать, рассказываем в статьях [Реестр и предупреждения ČNB](https://cryptoczechia.com/ru/stati/preduprezhdeniya-cnb-proverit-licenziyu/) и [Как проверить лицензию криптосервиса](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/).
 
+Реклама, быстрая «прибыль» и платформа, которая замолкает, это и сюжет нашего фанатского фильма, сделанного с помощью ИИ: [посмотрите и прочтите три проверки](https://cryptoczechia.com/ru/stati/kak-my-sdelali-remeik-klipa-gta-6-v-prage/).
+
 ## 7. Сообщение от «Delivery Service» в мессенджере
 
 Полиция в Štětí разбирала случай: женщине в мессенджере написал «Delivery Service» и потребовал плату за оформление документов и «чип слежения» для посылки из-за границы. Она заплатила, мошенник стал требовать новые «транспортные» платежи. Второй перевод остановил банк.
@@ -12854,6 +12864,8 @@ URL: https://cryptoczechia.com/ru/stati/kriptomoshennichestvo-v-chehii/ | Publis
 Как такое мошенничество выглядит на практике, в декабре 2025 г. описала Полиция ЧР в Устецком крае. Пострадавшему позвонил якобы инвестиционный консультант с предложением инвестиции под управлением ИИ, попросил небольшой вступительный взнос на зарубежный счёт и через несколько дней сообщил о большой прибыли.
 
 Когда человек захотел вывести деньги, мошенник убедил его установить приложение для удалённого управления телефоном и провёл его через вход в интернет-банк. Тем временем без ведома пострадавшего была подана заявка на кредит, а в другом банке на его имя открыт счёт, через который прошли транзакции минимум на 590 000 крон.
+
+Ту же схему, когда платформа забирает деньги и закрывает двери, мы показали в коротком фанатском фильме, сделанном с помощью ИИ: [фильм и разбор сцен здесь](https://cryptoczechia.com/ru/stati/kak-my-sdelali-remeik-klipa-gta-6-v-prage/).
 
 ## Сценарий 2: Фальшивый банковский служащий, полицейский или сотрудник ČNB
 
