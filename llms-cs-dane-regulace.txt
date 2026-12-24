@@ -71,6 +71,69 @@ Sources:
 
 ---
 
+## Dar v penězích nebo kryptoměnách v Česku: kdy je daň nulová, kdy 15 % a jak mince předat bezpečně
+URL: https://cryptoczechia.com/cs/clanky/darovani-penez-a-kryptomen-dan-2026/ | Category: dane | Updated: 2026-12-24
+
+Štědrý večer, 24. prosince. Babička v Brně vkládá do přání 20 000 Kč a rodinný přítel, kterému všichni říkají strýček Petr, věnuje studentce Anně 60 000 Kč „na první splátku bytu“. Annini rodiče mezitím řeší, jestli synovi darovat peníze, nebo kousek bitcoinu. **Samostatná darovací daň v Česku od roku 2014 neexistuje, dar je ale pořád příjem: od blízkých příbuzných je osvobozen bez limitu, od všech ostatních jen do 50 000 Kč za rok od jednoho dárce.**
+
+> **Hlavní věc:** dar v penězích nebo kryptoměnách zdaňuje jen obdarovaný, a to jen tehdy, když dárce není na seznamu blízkých osob nebo když částka od jednoho člověka za rok překročila 50 000 Kč. Pak se zdaní celý dar, ne jen přesah. Kryptoměna získaná darem má nabývací cenu k datu daru a tříletý časový test pro prodej bez daně začíná běžet znovu. Přímý výklad finanční správy k darované kryptoměně jsem nenašel: je to závěr z textu zákona.
+
+Toto není daňové poradenství, ale rozbor zákona ve znění k 20. prosinci 2026: před větším darem ověřte detaily s daňovým poradcem.
+
+Key facts: 0 Kč - daň u daru od blízkých příbuzných; 50 000 Kč - limit příležitostných darů od jednoho cizího dárce za rok; 5 000 000 Kč - hranice pro oznámení osvobozeného daru; 3 roky - doba pro prodej kryptoměny bez daně po daru
+
+## 🎁 Co je dar a kdo platí
+
+Od 1. ledna 2014 je zrušena daň dědická i darovací a bezúplatné nabytí majetku je součástí daně z příjmů: u fyzických osob jde o „bezúplatný příjem“ podle § 10 odst. 1 písm. n) zákona č. 586/1992 Sb. ([Finanční správa o změně od roku 2014](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/informace-stanoviska-a-sdeleni/2014/novinky-na-danich-z-prijmu-od-roku-2014), [znění zákona](https://www.zakonyprolidi.cz/cs/1992-586)). Daň platí obdarovaný. Dárce neplatí nic a nemůže si dar odečíst od svého základu daně, pokud nejde o dar na veřejně prospěšné účely (to je jiné téma).
+
+Část „darů“ není darem ani daňově. Dar od zaměstnavatele nebo spojený s vaší prací či podnikáním se zdaňuje jako příjem ze závislé nebo samostatné činnosti (§ 10 odst. 1 zákona 586/1992 Sb. se týká jen příjmů, které nejsou příjmy podle § 6 až 9) a limity pro příležitostné dary se tu neuplatní. Tento článek je o běžném rodinném a přátelském daru.
+
+## Kdo daruje: tabulka „daň / bez daně“
+
+Osvobození stanoví § 10 odst. 3 písm. c) zákona 586/1992 Sb.
+
+| Kdo daruje | Daň u obdarovaného | Podmínka |
+|---|---|---|
+| Rodiče, děti, prarodiče, vnuci (přímá linie) | ne | jakákoli částka |
+| Sourozenec, strýc, teta, synovec, neteř | ne | jakákoli částka |
+| Manžel, manžel dítěte, dítě manžela, rodiče manžela, manžel rodiče | ne | jakákoli částka |
+| Osoba, s níž jste nejméně rok bezprostředně před darem žili ve společně hospodařící domácnosti a pečovali o domácnost nebo jste na ní byli odkázáni výživou | ne | je nutné to prokázat (viz níže) |
+| Kdokoli jiný: kamarád, bratranec či sestřenice, partner bez společné domácnosti, kolega | ne, pokud je dar příležitostný a **úhrn od téže osoby za kalendářní rok nepřesáhne 50 000 Kč** | při překročení se zdaní celý dar, ne jen přesah |
+| Zaměstnavatel, zákazník spojený s prací | ano | je to příjem z práce, ne dar |
+
+Upřesnění ze zákona a výkladu GFŘ:
+
+- Bratranci a sestřenice na seznamu nejsou: nejsou v přímé linii ani v boční linii v rozsahu sourozenec, strýc, teta, synovec, neteř. Platí pro ně limit 50 000 Kč.
+- Existují úzké výjimky v § 4a odst. 1 zákona: například dar, který prokazatelně použijete nejpozději do konce roku následujícího po roce přijetí na vzdělávání, léčení nebo úhradu sociálních služeb (písm. j), a dar na humanitární nebo charitativní účel (písm. k). Na běžný peněžní dar se nevztahují, pokud peníze takto nepoužijete.
+- Limit 50 000 Kč se počítá podle dárce: zákon říká „úhrn od téhož poplatníka“, tedy součet od téže osoby za rok. 40 000 Kč od jedné kamarádky a 40 000 Kč od druhé limit neporuší, 40 000 Kč plus dalších 20 000 Kč od téže kamarádky ve stejném roce ano. Je to můj výklad textu zákona, samostatné stanovisko finanční správy k takovému příkladu jsem nenašel.
+- Slovo „příležitostně“ zákon nevysvětluje. Pravidelné měsíční platby od cizí osoby může finanční správa za příležitostné nepovažovat.
+- Společnou domácnost GFŘ připouští prokazovat například svědectvím sousedů, potvrzením obecního nebo obvodního úřadu, potvrzením ošetřujícího lékaře nebo výpisy o úhradě společných nákladů domácnosti.
+- Zdaňovacím obdobím je kalendářní rok. [Pokyn D-59](https://financnisprava.gov.cz/assets/cs/prilohy/d-sprava-dani-a-poplatku/Pokyn_GFR-D-59.pdf) v části o časovém testu uvádí, že u darovaných movitých věcí je dnem nabytí den, kdy byl dar přijat. Že podle téhož dne se určuje i rok zdanění peněžního daru, pokyn výslovně neříká, je to můj závěr; zákon u oznámení osvobozených příjmů (§ 38v) také mluví o období, „ve kterém příjem obdržel“. Platba ze 30. prosince a platba připsaná 2. ledna tak velmi pravděpodobně spadají do různých let.
+
+## Dar ze zahraničí
+
+Český daňový rezident zdaňuje příjmy z celého světa (§ 2 zákona 586/1992 Sb.). Zákon nevyžaduje, aby příbuzný byl český: babička z Charkova nebo bratr z Berlína spadají do téhož seznamu a jejich dar je osvobozen. Dar od zahraničního kamaráda podléhá obecnému pravidlu 50 000 Kč.
+
+Pokud dar zdaní i druhý stát, vylučuje se dvojí zdanění podle smlouvy o zamezení dvojímu zdanění v oboru daně dědické a darovací, je-li taková smlouva mezi státy uplatňována (§ 38f odst. 13 zákona 586/1992 Sb.). Zda taková smlouva existuje s vaší zemí a kdo tam daň platí, dárce, nebo obdarovaný, jsem neověřoval: záleží na zemi. Pokud smlouva neexistuje, daň z daru zaplacená v zahraničí českou daň nesnižuje, je jen výdajem (§ 24 odst. 2 písm. ch), podle Pokynu D-59 k § 38f odst. 13). Daňový nerezident zdaňuje jen příjmy ze zdrojů v ČR (§ 2 odst. 3) a bezúplatným příjmem ze zdrojů v ČR zákon rozumí dar od českého daňového rezidenta (§ 22 odst. 1 písm. g) bod 14). Dar od osoby, která český rezident není, tedy u nerezidenta českou daň nezakládá.
+
+## Kdy podat přiznání a oznámení
+
+Full article: https://cryptoczechia.com/cs/clanky/darovani-penez-a-kryptomen-dan-2026/
+
+Sources:
+- [Zákony pro lidi: zákon č. 180/2026 Sb. (mění § 38g od 1. 1. 2027; § 31 odst. 1, přechod...](https://www.zakonyprolidi.cz/cs/2026-180)
+- [Zákony pro lidi: zákon č. 151/1997 Sb., o oceňování majetku](https://www.zakonyprolidi.cz/cs/1997-151)
+- [Finanční správa o změně od roku 2014](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/informace-stanoviska-a-sdeleni/2014/novinky-na-danich-z-prijmu-od-roku-2014)
+- [znění zákona](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Pokyn D-59](https://financnisprava.gov.cz/assets/cs/prilohy/d-sprava-dani-a-poplatku/Pokyn_GFR-D-59.pdf)
+- [stránka Finanční správy](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/oznameni-o-osvobozenych-prijmech)
+- [zápis KV 04/26](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [zákon 32/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-32)
+- [zákon 89/2012 Sb.](https://www.zakonyprolidi.cz/cs/2012-89)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
+---
+
 ## Zlevní se nealko v restauraci od ledna 2027? Všechny nealkoholické nápoje na DPH 12 %
 URL: https://cryptoczechia.com/cs/clanky/zlevni-napoje-v-restauraci-od-ledna-2027-dph-12/ | Category: dane | Updated: 2026-12-24
 
@@ -2191,93 +2254,5 @@ Sources:
 - [Deloitte Rent Index Q2 2026 (17. 8. 2026)](https://www.deloitte.com/cz-sk/cs/about/press-room/najemne-v-praze-i-vetsine-krajskych-mest-mirne-zlevnilo.html)
 - [finance.cz: jistota u nájmu, § 2254 občanského zákoníku](https://www.finance.cz/528662-vratna-jistota-najem/)
 - [sněmovní tisk 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
-
----
-
-## Sněmovna schválila DAC8: kryptoburzy budou jednou ročně hlásit finanční správě obchody klientů
-URL: https://cryptoczechia.com/cs/clanky/snemovna-schvalila-dac8-kryptoburzy-hlaseni-financni-sprava/ | Category: dane | Updated: 2026-12-22
-
-V pátek 18. prosince 2026 v 9:55 dala místopředsedkyně Barbora Urbanová hlasovat o zákonu jako celku, který Sněmovna projednávala od února. V sále bylo 126 poslanců. **Pro hlasovalo 104, proti nikdo, 22 se zdrželo.** Novela k DAC8 tak prošla třetím čtením.
-
-**Poslanecká sněmovna schválila novelu zákona č. 164/2013 Sb., o mezinárodní spolupráci při správě daní (sněmovní tisk 98). Přebírá do českého práva směrnici EU DAC8: poskytovatelé služeb s kryptoaktivy budou jednou ročně hlásit správci daně údaje o obchodech klientů.** Níže podle primárních zdrojů: co se přesně hlasovalo, koho a co se to týká, kdy je první hlášení, jaké hrozí pokuty a co zbývá do účinnosti.
-
-Key facts: 104 - hlasů pro, proti 0, zdrželo se 22; 98 - číslo sněmovního tisku; 30. 4. 2027 - první termín hlášení za rok 2026; 1,5 mil. Kč - nejvyšší pokuta pro poskytovatele
-
-> **Stručně.** Sněmovna 18. 12. 2026 schválila zákon k DAC8 (hlasování č. 646, 104 pro, 0 proti). Burzy a další poskytovatelé budou podávat správci daně roční oznámení o obchodech klientů. První oznamované období je rok 2026, lhůta podle § 15zg do 30. 4. 2027. Zákon ještě neprošel Senátem a není podepsaný prezidentem.
-
-*Obecná informace, nikoli právní nebo daňové poradenství.*
-
-## Co se přesně schválilo
-
-Vláda předložila návrh 5. února 2026 jako sněmovní tisk 98. První čtení proběhlo 14. července, druhé 3. prosince a třetí 18. prosince na 37. schůzi. Celý průběh je vidět na psp.cz ([karta tisku 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)).
-
-Hlasování č. 646 bylo závěrečné: Sněmovna vyslovila souhlas s návrhem „ve znění schváleném Poslaneckou sněmovnou“. Předcházelo šest hlasování o pozměňovacích návrzích a všechny kromě dvou technických oprav rozpočtového výboru propadly ([stenoprotokol](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm), [závěrečné hlasování](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)):
-
-- zkrácení lhůty pro uchovávání dokladů z 10 na 5 let: 53 pro, 66 proti;
-- zákaz předávat do zahraničí údaje o klientovi, u něhož byla zjištěna jen česká daňová rezidence: 42 pro, 61 proti;
-- žádná pokuta za pochybení způsobená tím, že zákon začne platit až během roku 2026: 53 pro, 63 proti;
-- balíček ochrany dat poslance Michala Zuny (oddělené databáze, záznamy o přístupu, nezávislé ověření systému): 62 pro, 61 proti. Při 125 přítomných chyběl jediný hlas.
-
-To je důležité: ani úlevy pro poskytovatele, ani další pojistky pro ochranu dat se do zákona nedostaly. Zůstává blízko vládnímu textu.
-
-## Kdo bude hlásit
-
-Zákon dělí poskytovatele do skupin (§ 15c). Hlásit musí:
-
-- poskytovatelé služeb s kryptoaktivy s povolením České národní banky;
-- poskytovatelé, kteří oznámili ČNB informace podle čl. 60 nařízení MiCA;
-- pobočky zahraničních poskytovatelů v České republice;
-- provozovatelé kryptoaktiv (entity bez povolení CASP, které pro klienty provádějí směnné transakce) s registrační povinností v ČR a jejich pobočky.
-
-Jedna věc se snadno pochopí špatně. Český zákon přímo upravuje ty, kdo působí z Česka nebo tu mají povolení, pobočku či registraci. Zahraniční platforma z jiného státu EU hlásí ve **svém** státě a ten údaje o českých rezidentech předá české finanční správě v rámci automatické výměny. Směrnice DAC8 počítá i s registrací provozovatelů ze zemí mimo EU, ale jak to bude fungovat u konkrétních burz, z českého textu nevyplývá. Tento bod zůstává neověřený.
-
-## Jaká data půjdou finanční správě
-
-Podle § 15zf bude oznámení obsahovat:
-
-- o klientovi: jméno, adresu, stát daňové rezidence, daňové identifikační číslo (TIN) za každý stát, datum a místo narození z čestného prohlášení;
-- za každý druh kryptoaktiva za rok: kolik se koupilo a prodalo za běžné peníze (částky, počet jednotek, počet transakcí);
-- výměny krypta za jiné krypto v tržní hodnotě;
-- maloobchodní platby kryptem;
-- převody ve prospěch klienta a od klienta s rozdělením podle druhu, je-li poskytovateli znám;
-- převody na externí adresy, o nichž poskytovatel neví, že patří jinému regulovanému poskytovateli.
-
-Hlásí se roční souhrny, ne každý obchod zvlášť. Daňový základ poskytovatel nepočítá, to zůstává na vás.
-
-## Kdy je první hlášení
-
-Tady jsme znovu ověřili, co jsme psali dříve. V textu návrhu je lhůta jediná: oznámení se podává **do 30. dubna kalendářního roku následujícího po oznamovaném období** (§ 15zg). Prvním oznamovaným obdobím je podle přechodného ustanovení (čl. II bod 5) **rok 2026**. První hlášení za rok 2026 tedy má jít do 30. dubna 2027. Stejný termín uvádí i Finanční správa na stránce o implementaci DAC8 s odkazem na návrh zákona ([financnisprava.gov.cz](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)).
-
-Zákon má nabýt účinnosti dnem po vyhlášení, několik bodů (čl. I body 20 až 22) až 1. ledna 2028. Zákon tedy přijde až po skončení oznamovaného roku a povinnost sbírat data za rok 2026 je pro poskytovatele zpětná. Finanční správa už v prosinci 2025 psala, že poskytovatelé mají sbírat data od 1. ledna 2026 navzdory zpoždění zákona.
-
-## Pokuty a důsledky pro poskytovatele
-
-Správce daně může poskytovateli za porušení povinností při prověřování klientů, zjišťování údajů, uchovávání dokladů (podle návrhu 10 let) a informování klientů uložit pokutu do **1 500 000 Kč** (§ 15zp). Stejný strop má pořádková pokuta za porušení povinnosti podat oznámení.
-
-Pro provozovatele, který se nezaregistruje, je tu přestupek s pokutou do 1,5 milionu Kč a zákazem činnosti až na 2 roky (§ 15zq). Správce daně vede také seznam nespolupracujících provozovatelů a u vytrvalých porušitelů lze všem klientům zakázat jejich služby využívat. Fyzická osoba, která takový zákaz poruší, riskuje pokutu do 5 000 Kč. Tyto nástroje míří na poskytovatele, ne na běžného držitele.
-
-## Co bude dál
-
-Podle karty tisku na psp.cz k 21. prosinci 2026:
-
-- text zákona ve znění Sněmovny se připravuje ke zveřejnění a předání dál, lhůta není stanovena;
-- Senát ani prezident zatím zmíněni nejsou;
-- na kartě je poznámka, že tisk je navržen na pořad 41. schůze od 12. ledna 2027. Co přesně to znamená pro další krok, se nám z karty zjistit nepodařilo.
-
-Podle Ústavy projedná Senát schválený zákon do 30 dnů (čl. 46) a prezident ho může do 15 dnů vrátit (čl. 50). Poté následuje vyhlášení ve Sbírce zákonů. Přesné datum účinnosti dnes nelze uvést.
-
-## 📋 Co to znamená pro vás: kontrolní seznam před rokem 2027
-
-Full article: https://cryptoczechia.com/cs/clanky/snemovna-schvalila-dac8-kryptoburzy-hlaseni-financni-sprava/
-
-Sources:
-- [Směrnice Rady (EU) 2023/2226 (DAC8), EUR-Lex](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
-- [financnisprava.gov.cz](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
-- [Text návrhu zákona a důvodová zpráva, tisk 98/0 (PDF)](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
-- [Pozměňovací návrhy, tisk 98/3 (PDF)](https://www.psp.cz/sqw/text/orig2.sqw?idd=283842)
-- [Ústava ČR, čl. 46 a 50](https://www.psp.cz/docs/laws/constitution.html)
-- [karta tisku 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
-- [stenoprotokol](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm)
-- [závěrečné hlasování](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)
 
 ---

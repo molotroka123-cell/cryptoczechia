@@ -69,6 +69,69 @@ Sources:
 
 ---
 
+## Gifting money or crypto in Czechia: when tax is zero, when it is 15%, and how to hand coins over safely
+URL: https://cryptoczechia.com/articles/gifting-money-or-crypto-czech-tax-2026/ | Category: dane | Updated: 2026-12-24
+
+Christmas Eve, 24 December. A grandmother in Brno slips 20,000 CZK into a card, and a family friend everyone calls Uncle Petr gives student Anna 60,000 CZK "for the first flat payment". Anna's parents, meanwhile, are wondering whether to give their son money or a little bitcoin. **Czechia has had no separate gift tax since 2014, but a gift is still income: from close relatives it is tax-exempt with no limit, from everyone else only up to 50,000 CZK a year from one donor.**
+
+> **Key point:** only the recipient is taxed on a gift of money or crypto, and only if the donor is not on the list of close persons or the total from one person in a year exceeded 50,000 CZK. In that case the whole gift is taxed, not just the excess. Crypto received as a gift gets an acquisition price equal to its value on the day of the gift, and the three-year clock for a tax-free sale starts again. I found no direct tax office statement on gifted crypto; this is a conclusion from the text of the law.
+
+This is not tax advice but a reading of the law as it stood on 20 December 2026: for a large gift, check the details with a tax adviser.
+
+Key facts: 0 CZK - tax on a gift from close relatives; 50,000 CZK - yearly limit for occasional gifts from one non-relative donor; 5,000,000 CZK - threshold for notifying an exempt gift; 3 years - holding period for a tax-free sale of gifted crypto
+
+## 🎁 What counts as a gift and who pays
+
+Since 1 January 2014 the inheritance and gift taxes have been abolished and receiving property for free is part of income tax: for individuals it is "gratuitous income" (bezúplatný příjem) under § 10(1)(n) of Act No. 586/1992 Sb. ([Finanční správa on the change from 2014](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/informace-stanoviska-a-sdeleni/2014/novinky-na-danich-z-prijmu-od-roku-2014), [text of the Act](https://www.zakonyprolidi.cz/cs/1992-586)). The recipient pays. The donor pays nothing and cannot deduct the gift from their own tax base unless it is a donation to a charitable cause (a separate topic).
+
+Some "gifts" are not gifts for tax purposes. A gift from an employer, or one tied to your job or business, is taxed as employment or self-employment income (§ 10(1) of Act 586/1992 Sb. covers only income that is not income under §§ 6-9), and the limits for occasional gifts do not apply. This article is about an ordinary family or friendly gift.
+
+## Who is giving: the "tax / no tax" table
+
+The exemptions are in § 10(3)(c) of Act 586/1992 Sb.
+
+| Who gives | Tax for the recipient | Condition |
+|---|---|---|
+| Parents, children, grandparents, grandchildren (direct line) | no | any amount |
+| Brother, sister, uncle, aunt, nephew, niece | no | any amount |
+| Spouse, your child's spouse, your spouse's child, your spouse's parents, your parent's spouse | no | any amount |
+| A person you lived with in a shared household for at least a year immediately before the gift, looking after the household or depending on them for support | no | you must be able to prove it (see below) |
+| Anyone else: a friend, a cousin, a partner without a shared household, a colleague | no, if the gift is occasional and **the total from that person in the calendar year does not exceed 50,000 CZK** | above that, the whole gift is taxed, not just the excess |
+| Employer, a client linked to your work | yes | it is work income, not a gift |
+
+Clarifications from the law and from the GFŘ guidance:
+
+- Cousins are not on the list: they are neither in the direct line nor in the side line within "brother, sister, uncle, aunt, nephew, niece". The 50,000 CZK limit applies to them.
+- There are narrow exceptions in § 4a(1) of the Act: for example, a gift that you demonstrably use by the end of the year after receipt for education, treatment or social services (letter j), and a gift for a humanitarian or charitable purpose (letter k). An ordinary cash gift is not covered unless the money is spent that way.
+- The 50,000 CZK limit is counted per donor: the law says "total from the same taxpayer", meaning the sum from one and the same person in one year. 40,000 CZK from one friend and 40,000 CZK from another does not breach it; 40,000 plus another 20,000 from the same friend in the same year does. This is my reading of the statute; I did not find a separate tax office statement on exactly this example.
+- The word "occasionally" (příležitostně) is not defined in the law. Regular monthly payments from a stranger may not be treated as occasional.
+- GFŘ lists as ways to prove a shared household, for example, neighbours' testimony, a confirmation from the municipal office, a confirmation from the treating doctor, and statements showing payment of shared household costs.
+- The tax period is the calendar year. [Pokyn D-59](https://financnisprava.gov.cz/assets/cs/prilohy/d-sprava-dani-a-poplatku/Pokyn_GFR-D-59.pdf), in its section on the holding-period test, says that for gifted movable things the day of acquisition is the day the gift was received. It does not say outright that the same day decides the tax year of a cash gift; that is my reading, and the law uses the same idea for reporting exempt income (§ 38v speaks of the period "in which the income was received"). So a transfer on 30 December and one that lands on 2 January very likely fall in different years.
+
+## A gift from abroad
+
+A Czech tax resident pays tax on worldwide income (§ 2 of Act 586/1992 Sb.). The law does not require the relative to be Czech: a grandmother in Kharkiv or a brother in Berlin fall under the same list and their gift is exempt. A gift from a foreign friend follows the general 50,000 CZK rule.
+
+If another country also taxes the gift, double taxation is eliminated under a treaty on double taxation in the field of inheritance and gift taxes, where such a treaty is in operation between the two states (§ 38f(13) of Act 586/1992 Sb.). Whether such a treaty exists with your country, and who pays tax there, donor or recipient, I did not check: it depends on the country. If there is no treaty, gift tax paid abroad does not reduce Czech tax; it counts only as an expense (§ 24(2)(ch), as Pokyn D-59 says on § 38f(13)). A non-resident of Czechia is taxed only on Czech-source income (§ 2(3)), and the law treats a gift as Czech-source income when it comes from a Czech tax resident (§ 22(1)(g) point 14). A gift from someone who is not a Czech resident therefore creates no Czech tax for a non-resident recipient.
+
+## When to file a return and a notification
+
+Full article: https://cryptoczechia.com/articles/gifting-money-or-crypto-czech-tax-2026/
+
+Sources:
+- [Zákony pro lidi: Act No. 180/2026 Sb. (changes § 38g from 1 Jan 2027; § 31(1), transiti...](https://www.zakonyprolidi.cz/cs/2026-180)
+- [Zákony pro lidi: Act No. 151/1997 Sb., on property valuation](https://www.zakonyprolidi.cz/cs/1997-151)
+- [Finanční správa on the change from 2014](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/informace-stanoviska-a-sdeleni/2014/novinky-na-danich-z-prijmu-od-roku-2014)
+- [text of the Act](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Pokyn D-59](https://financnisprava.gov.cz/assets/cs/prilohy/d-sprava-dani-a-poplatku/Pokyn_GFR-D-59.pdf)
+- [Finanční správa page](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/oznameni-o-osvobozenych-prijmech)
+- [KV 04/26 minutes](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [Act 32/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-32)
+- [Act 89/2012 Sb.](https://www.zakonyprolidi.cz/cs/2012-89)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
+---
+
 ## Will soft drinks get cheaper in Czech restaurants from January 2027? 12% VAT on all non-alcoholic drinks
 URL: https://cryptoczechia.com/articles/czech-restaurant-soft-drinks-vat-12-percent-january-2027/ | Category: dane | Updated: 2026-12-24
 
@@ -2257,110 +2320,5 @@ Sources:
 - [Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)
 - [KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)
 - [Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)
-
----
-
-## The Netherlands adopts its new box 3 tax: directly held crypto taxed on yearly value growth from 2029
-URL: https://cryptoczechia.com/articles/dutch-senate-box-3-crypto-unrealised-gains-tax-2029/ | Category: dane | Updated: 2026-12-17
-
-The upper house of the Dutch parliament, the Eerste Kamer, adopted two bills on taxation in "box 3" on 15 December 2026: the Wet werkelijk rendement box 3 (36.748) and a novelle extending the capital gains tax (37.053). That is an official fact, published on the chamber's website. The crypto details below come from Dutch and international press, because the chamber's official report does not spell them out.
-
-> **Key point:** the new system is due to start on 1 January 2029. Shares and bonds will be taxed when sold, while according to press reports directly held crypto stays, for now, under a yearly tax on value growth even if you sell nothing. The law concerns taxpayers in the Netherlands, not residents of Czechia.
-
-## What was adopted
-
-Box 3 is the category covering private savings and investments. The chamber adopted both bills by a show of hands, standing. In favour were, among others, CDA, D66, VVD, JA21 and BBB; against were PVV, SP, Volt and other groups. A motion to postpone the vote "until more information was available" failed, 23 for and 52 against. This comes from the chamber's own report.
-
-## Rates and calculation
-
-According to Bitcoin Magazine and Dutch outlets (their figures agree, but they are not the official text):
-
-- a rate of 35.5% on taxable return up to 60,000 euro and 38.5% on the part above;
-- the first 1,800 euro of result per year is untaxed;
-- directly held crypto, like some insurance products, stays until a separate law under the yearly value-growth system, shares and funds are taxed on sale, and a fund holding crypto falls under the capital gains tax;
-- a separate bill to move the remainder under the capital gains tax from 2030 is meant to reach the lower house in 2027.
-
-An example from Bitcoin Magazine, if this is the only box 3 result: a 10,000 euro rise minus the untaxed 1,800 gives 8,200 euro, tax at 35.5% is 2,911 euro, payable even if no coins were sold. If the price later falls, the tax has been paid on a gain that no longer exists. According to the chamber, State Secretary Eerenberg promised unlimited carry-forward of losses and use of the higher value when switching between systems.
-
-## Criticism
-
-A PVV senator called a tax on paper gains on directly held crypto and insurance products unfair. The question of how to pay without income also came up: according to press accounts the government pointed to "various options for deferral of payment".
-
-## What it means for Czechia
-
-For a resident of Czechia without Dutch tax status nothing changes before 2029; for everyone else it is an example of how a neighbour handles unrealised gains. In Czechia, according to our study [CC-RES-2026-02](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/), a crypto gain in 2026 falls under the general 15% and 23% scale and tax arises on sale. This compares facts; it is not a ranking of countries and not tax advice. How crypto is taxed in Czechia today is in our [crypto tax guide](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/), and what to do before the year ends in the [tax checklist for 31 December](https://cryptoczechia.com/articles/czech-crypto-tax-year-end-checklist-before-december-31-2026/).
-
-## Sources
-
-- [Eerste Kamer: Senaat kiest voor vermogenswinstbelasting](https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor), 15 Dec 2026.
-- [Eerste Kamer: Wet werkelijk rendement box 3 (36.748)](https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box).
-- [Bitcoin Magazine: Dutch Senate passes tax on unrealized crypto gains from 2029](https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029), 15 Dec 2026.
-- [Mr FOB: Box 3 2028, wat verandert er](https://www.financieelonafhankelijkblog.nl/box-3-2028-vermogensbelasting/).
-- [Taxence: Eerste Kamer stemt in met nieuw box 3-stelsel](https://www.taxence.nl/nieuws/eerste-kamer-stemt-in-met-nieuw-box-3-stelsel/).
-- [CryptoCzechia: CC-RES-2026-02](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/).
-
-Sources:
-- [Eerste Kamer: Senaat kiest voor vermogenswinstbelasting](https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor)
-- [Eerste Kamer: Wet werkelijk rendement box 3 (36.748)](https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box)
-- [Bitcoin Magazine: Dutch Senate passes tax on unrealized crypto gains from 2029](https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029)
-- [Mr FOB: Box 3 2028, wat verandert er](https://www.financieelonafhankelijkblog.nl/box-3-2028-vermogensbelasting/)
-- [Taxence: Eerste Kamer stemt in met nieuw box 3-stelsel](https://www.taxence.nl/nieuws/eerste-kamer-stemt-in-met-nieuw-box-3-stelsel/)
-
----
-
-## ESMA asks clients to check whether their crypto provider holds a MiCA licence
-URL: https://cryptoczechia.com/articles/esma-calls-investors-check-crypto-provider-mica-2026/ | Category: regulace | Updated: 2026-12-17
-
-On 15 December 2026 the European Securities and Markets Authority (ESMA) published a statement for consumers: make sure your crypto provider is authorised in the EU, and if it is not, consider how to act. The statement is titled "Statement warning consumers of risks of using unauthorised crypto providers" (reference ESMA74-1505669079-10896).
-
-> **Key point:** under MiCA only authorised providers may offer crypto-asset services in the EU. Clients of unauthorised providers may have limited protection if the provider fails, freezes withdrawals or mishandles assets. Check the exact legal entity, not the name of the app.
-
-## What ESMA actually says
-
-From the text on the ESMA page:
-
-- **Check.** Find the exact legal entity providing your services in the [ESMA register](https://cryptoczechia.com/licensed-crypto-providers/).
-- **Act.** If the provider is unauthorised, consider your options and any applicable deadlines. The news page names no specific deadlines.
-- **Stay vigilant.** Watch for scams, especially when transferring crypto-assets or closing accounts.
-- **Risk remains.** ESMA reminds consumers that crypto-assets remain risky even with an authorised provider.
-
-According to its sections, the statement itself contains a guide on how to check whether a provider is authorised, a part on what to do if it is not, a warning about being contacted by unauthorised firms and a note on the action taken by ESMA and national authorities. The full text is linked below.
-
-## How to check a firm, with a Czech angle
-
-1. Open the interim MiCA register on the ESMA website (link below) and download the provider table, the CSV file.
-2. Search by name or LEI. Look for the **legal entity** named in your contract or terms of service: the brand in the app may belong to another company.
-3. Look at the end-date column. A row with an end date means the record is no longer valid.
-4. Tell two kinds of records apart: a firm authorised in Czechia itself (here by the ČNB) and a firm from another EU state that lists Czechia as a host state. They are not the same thing.
-
-In our study [CC-RES-2026-02](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/) the ESMA file of 10 December 2026 shows 12 home records for Czechia. A record is not a company: one firm can have several records. The counting method and the data are open.
-
-## What it means for a client
-
-The ESMA statement names no firms and introduces no new rules: it reminds readers of the MiCA rule in force and asks clients to check their services. If you cannot find your provider in the register, read its terms carefully, ask the service on what basis it operates and consider in good time moving funds to your own wallet. The decision depends on your situation, not on one statement, and this is not legal advice.
-
-## If your provider is not in the register: step by step
-
-*This section was prepared by Daniil Samsonov.* These are editorial recommendations, not ESMA requirements.
-
-1. **Read the withdrawal terms.** Fee, minimum amount, processing time, daily limits. Withdrawal to your own wallet is usually always allowed; the questions are the fee and the time.
-2. **Make a test withdrawal.** A small amount to your own wallet; wait until it arrives. You check the address and the network: a transfer to the wrong network is often irreversible.
-3. **Check the address character by character.** Copy it from your own wallet, not from an e-mail or a message. Compare the start, the end and the network (for example ERC-20 or Tron).
-4. **Do not answer those who write first.** Real support never asks for a seed phrase, a password or remote access and does not rush you with "within an hour or we block you". Answer only through the official app or a website you opened yourself.
-5. **Save your transaction history.** Export trades and withdrawals to CSV: you will need it for your tax return.
-
-Absence from the register does not by itself mean the service is fraudulent: it may be listed under another legal entity. So first the check, then a test withdrawal, then the rest. A step-by-step check of the ČNB and ESMA registers is in our guide [how to check a MiCA licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
-
-## Sources
-
-- [ESMA: ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers), 15 Dec 2026.
-- [ESMA: Statement warning consumers of risks of using unauthorised crypto providers (PDF)](https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf).
-- [ESMA: Markets in Crypto-Assets Regulation (MiCA), interim register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica#InterimMiCARegister).
-- [CryptoCzechia: CC-RES-2026-02](https://cryptoczechia.com/articles/cryptoczechia-research-02-crypto-five-cee-countries-mica-licences-taxes-ownership-2026/), ESMA data of 10 Dec 2026.
-
-Sources:
-- [ESMA: ESMA calls on investors to check the status of their crypto providers](https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers)
-- [ESMA: Statement warning consumers of risks of using unauthorised crypto providers (PDF)](https://www.esma.europa.eu/sites/default/files/2026-12/ESMA74-1505669079-10896_Statement_warning_consumers_of_risks_of_using_unauthorised_crypto_providers.pdf)
-- [ESMA: Markets in Crypto-Assets Regulation (MiCA), interim register](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica#InterimMiCARegister)
 
 ---
