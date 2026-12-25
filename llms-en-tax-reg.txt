@@ -133,7 +133,7 @@ Sources:
 ---
 
 ## Will soft drinks get cheaper in Czech restaurants from January 2027? 12% VAT on all non-alcoholic drinks
-URL: https://cryptoczechia.com/articles/czech-restaurant-soft-drinks-vat-12-percent-january-2027/ | Category: dane | Updated: 2026-12-24
+URL: https://cryptoczechia.com/articles/czech-restaurant-soft-drinks-vat-12-percent-january-2027/ | Category: dane | Updated: 2026-12-25
 
 You order a coffee in January and the price is the same as in December. Do not blame the waiter yet: **from 1 January 2027 the reduced 12% VAT rate extends to all non-alcoholic drinks served in catering services in Czechia, but a venue is not obliged to lower its price.** The Czech Financial Administration wrote about it on 22 December 2026 in the item "Změny v oblasti DPH od 1. ledna 2027".
 
@@ -141,24 +141,24 @@ Its wording is "rozšíření uplatňování snížené sazby DPH ve výši 12 %
 
 ## What exactly changes
 
-It is an extension. The item does not say which drinks already have 12% today, so we do not know for which drinks the rate really changes. Non-alcoholic drinks in a restaurant or cafe that are now at 21% will be at 12% from January.
+It is an extension. Until the end of 2026 the 12% rate for drinks served in catering covers only drinking water and certain "selected" drinks. From 1 January 2027 it covers all non-alcoholic drinks served to you as part of a catering service ([explanation by the General Financial Directorate, pages 1 and 2](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Informace_zmeny_oblast_DPH_01012027.pdf)).
 
-The rates change through the annexes of the VAT act, which section 32 of Act 180/2026 handles. The same section defines a "selected drink" as any drink that is not alcoholic.
+For drinks served as part of catering services, section 32, point 13 of Act No. 180/2026 Sb. amends item 56 of Annex 2 to the VAT Act.
 
-On alcohol the Financial Administration says nothing. It speaks only about non-alcoholic drinks, so beer, wine and cocktails do not get cheaper on the basis of this announcement. We found no detail on alcohol or takeaway drinks in the source.
+The new item 56 expressly leaves out alcoholic drinks, so beer, wine and cocktails do not get cheaper because of this change. The rates for goods sold over the counter do not change either: there 12% still covers only drinking water and the "selected" drinks.
 
 ## Will it really get cheaper?
 
 Probably not everywhere and not at once. Tax is inside the price, but the owner sets the price. An example with my own numbers, not from the law: a drink that costs 121 CZK today at 21% VAT would cost about 112 CZK at 12% if the pre-tax price stayed the same. If the venue keeps 121 CZK, the difference stays with the venue.
 
-Czech advisory firms write that most venues will probably not cut prices. That is commentators' estimate, not a fact; you can only check it in January on the menus.
+Whether venues cut their prices, only the January menus will show.
 
 The lower rate helps only VAT payers. Venues that are not VAT-registered gain nothing.
 
 ## What to check in January
 
 - Compare your regular coffee or lemonade price with December.
-- Takeaway drinks and shop drinks: do not assume 12%. The Financial Administration speaks of serving drinks in catering services. The text of the item does not say how it applies to takeaway coffee. Ask the venue.
+- Takeaway drinks and shop drinks: do not assume 12%. What counts is whether it is a catering service or a sale of goods, and the new act does not move that line. For takeaway coffee, ask the venue.
 
 ## Next to it: EET 2.0
 
@@ -168,6 +168,7 @@ EET 2.0 also starts on 1 January 2027. Since 18 December 2026 entrepreneurs can 
 
 - [Financial Administration: Změny v oblasti DPH od 1. ledna 2027, 22 Dec 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/zmeny-v-oblasti-dph-od-1-ledna-2027)
 - [Financial Administration: EET 2.0 trial operation, 18 Dec 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/eet-2-0-je-ve-zkusebnim-provozu)
+- [General Financial Directorate: VAT changes from 1 January 2027, ref. 93948/26](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Informace_zmeny_oblast_DPH_01012027.pdf)
 - [Act No. 180/2026 Coll., section 32](https://www.zakonyprolidi.cz/cs/2026-180)
 
 This is informational, not tax or legal advice.
@@ -176,6 +177,7 @@ Sources:
 - [Financial Administration: Změny v oblasti DPH od 1. ledna 2027, 22 Dec 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/zmeny-v-oblasti-dph-od-1-ledna-2027)
 - [Financial Administration: EET 2.0 trial operation, 18 Dec 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/eet-2-0-je-ve-zkusebnim-provozu)
 - [Act No. 180/2026 Coll., section 32](https://www.zakonyprolidi.cz/cs/2026-180)
+- [explanation by the General Financial Directorate, pages 1 and 2](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Informace_zmeny_oblast_DPH_01012027.pdf)
 
 ---
 

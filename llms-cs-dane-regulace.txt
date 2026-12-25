@@ -135,7 +135,7 @@ Sources:
 ---
 
 ## Zlevní se nealko v restauraci od ledna 2027? Všechny nealkoholické nápoje na DPH 12 %
-URL: https://cryptoczechia.com/cs/clanky/zlevni-napoje-v-restauraci-od-ledna-2027-dph-12/ | Category: dane | Updated: 2026-12-24
+URL: https://cryptoczechia.com/cs/clanky/zlevni-napoje-v-restauraci-od-ledna-2027-dph-12/ | Category: dane | Updated: 2026-12-25
 
 V lednu si objednáte kafe a cena je stejná jako v prosinci. Zlobit se na obsluhu nemá smysl: **od 1. ledna 2027 se snížená sazba DPH 12 % rozšiřuje na všechny nealkoholické nápoje podávané ve stravovacích službách, ale provozovna nemusí cenu snížit.** Finanční správa to napsala 22. prosince 2026 v aktualitě „Změny v oblasti DPH od 1. ledna 2027“.
 
@@ -143,24 +143,24 @@ Přesně uvádí „rozšíření uplatňování snížené sazby DPH ve výši 
 
 ## Co se přesně mění
 
-Jde o rozšíření. Které nápoje už dnes 12 % mají, Finanční správa v aktualitě neuvádí, takže nevíme, u kterých se sazba skutečně změní. U ostatních nealkoholických nápojů v restauraci nebo kavárně, které dnes jdou na 21 %, bude od ledna 12 %.
+Jde o rozšíření. Do konce roku 2026 platí 12 % při podávání nápojů ve stravovacích službách jen pro pitnou vodu a vybrané nápoje. Od 1. ledna 2027 se snížená sazba týká všech nealkoholických nápojů, které vám v rámci stravovací služby podají ([informace Generálního finančního ředitelství, strany 1 a 2](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Informace_zmeny_oblast_DPH_01012027.pdf)).
 
-Sazby se mění přes přílohy zákona o DPH, což řeší § 32 zákona č. 180/2026 Sb. Ten zároveň zavádí pojem „vybraný nápoj“: jde o jiný než alkoholický nápoj.
+Pro podávání nápojů v rámci stravovacích služeb je podstatný § 32 bod 13 zákona č. 180/2026 Sb., který mění položku 56 přílohy č. 2 zákona o DPH.
 
-O alkoholu Finanční správa nepíše nic. Mluví výhradně o nealkoholických nápojích, takže pivo, víno a koktejly se z tohoto oznámení nezlevní. Detail k alkoholu ani k nápojům s sebou jsme ve zdroji nenašli.
+Nové znění položky 56 alkoholické nápoje výslovně vyjímá, takže pivo, víno a koktejly se kvůli této změně nezlevní. Nemění se ani sazby při dodání zboží: tam 12 % platí dál jen pro pitnou vodu a vybrané nápoje.
 
 ## Zlevní se to doopravdy?
 
 Spíš ne všude a ne hned. Daň je v ceně obsažená, ale cenu určuje provozovatel. Příklad s mými čísly, ne ze zákona: nápoj, který dnes stojí 121 Kč a je na 21% DPH, by při stejném základu ceny a sazbě 12 % stál zhruba 112 Kč. Pokud ale provozovna nechá 121 Kč, rozdíl zůstane jí.
 
-Poradenské firmy v Česku píšou, že většina podniků ceny pravděpodobně nesníží. To je odhad komentátorů, ne fakt. Ověřit ho půjde až v lednu podle jídelních lístků.
+Jestli podniky ceny sníží, ukážou až lednové jídelní lístky.
 
 Nižší sazba pomůže jen plátcům DPH. Neplátce se změna nijak netýká.
 
 ## Co si v lednu zkontrolovat
 
 - Porovnejte cenu kávy nebo limonády s prosincem na místech, kam chodíte pravidelně. Pokud se vám cena změní, napište nám, rádi ji do srovnání přidáme.
-- Nápoje s sebou a z obchodu: nepočítejte předem s 12 %. Finanční správa mluví o podávání nápojů ve stravovacích službách. Jak přesně se to týká kávy s sebou, v textu aktuality uvedeno není. Zeptejte se v provozovně.
+- Nápoje s sebou a z obchodu: nepočítejte předem s 12 %. Rozhoduje, zda jde o stravovací službu, nebo o dodání zboží, a hranici mezi nimi nový zákon nemění. U kávy s sebou se zeptejte v provozovně.
 
 ## Vedle toho: EET 2.0
 
@@ -170,6 +170,7 @@ K 1. lednu 2027 začíná i EET 2.0. Od 18. prosince 2026 si ji mohou podnikatel
 
 - [Finanční správa: Změny v oblasti DPH od 1. ledna 2027, 22. 12. 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/zmeny-v-oblasti-dph-od-1-ledna-2027)
 - [Finanční správa: EET 2.0 je ve zkušebním provozu, 18. 12. 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/eet-2-0-je-ve-zkusebnim-provozu)
+- [Generální finanční ředitelství: Informace ke změnám v oblasti DPH od 1. 1. 2027, č. j. 93948/26](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Informace_zmeny_oblast_DPH_01012027.pdf)
 - [Zákon č. 180/2026 Sb., § 32](https://www.zakonyprolidi.cz/cs/2026-180)
 
 Jde o informační text, ne o daňové nebo právní poradenství.
@@ -178,6 +179,7 @@ Sources:
 - [Finanční správa: Změny v oblasti DPH od 1. ledna 2027, 22. 12. 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/zmeny-v-oblasti-dph-od-1-ledna-2027)
 - [Finanční správa: EET 2.0 je ve zkušebním provozu, 18. 12. 2026](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/eet-2-0-je-ve-zkusebnim-provozu)
 - [Zákon č. 180/2026 Sb., § 32](https://www.zakonyprolidi.cz/cs/2026-180)
+- [informace Generálního finančního ředitelství, strany 1 a 2](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Informace_zmeny_oblast_DPH_01012027.pdf)
 
 ---
 
