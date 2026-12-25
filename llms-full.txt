@@ -1769,7 +1769,7 @@ The other January changes, including the CZK 12,500 DPP threshold, are collected
 ---
 
 ### What Changes in Czechia on 1 January 2027: 11 Money Changes
-URL: https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/ | Published: 2026-12-07 | Updated: 2026-12-08
+URL: https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/ | Published: 2026-12-07 | Updated: 2026-12-25
 
 Picture an ordinary January morning in 2027. A payslip on the table, a reminder that a freelancer's first advance is due by the 20th, and a moment at the petrol station when you wonder how long your motorway vignette (dálniční známka) still runs. One date ties them together: 1 January 2027.
 
@@ -1811,7 +1811,7 @@ In band 1 of the flat tax (one monthly payment instead of separate advances) the
 
 Bands 2 and 3 do not change: CZK 16,745 and CZK 27,139. The first January payment has to reach the tax office's account by **20 January 2027**.
 
-> **Deadline:** Anyone who wants to change band, enter or leave the regime has until Monday **11 January 2027**. The forms are due to be published on 10 December 2026 ([press release](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)).
+> **Deadline:** Anyone who wants to change band, enter or leave the regime has until Monday **11 January 2027**. According to the press release the forms are published from 10 December 2026 ([press release](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)).
 
 ## Self-employed outside the flat regime: health advance CZK 3,488
 
@@ -1884,7 +1884,7 @@ The one-minute version of this list: [4 Czech money rules changing in 2027](http
 
 ## Not decided yet
 
-- **TV and radio fees.** The TV fee of CZK 150 and radio fee of CZK 55 a month, CZK 205 together, are still payable, according to e15. The government bill to abolish them (Chamber print 231) passed its first reading on 24 October 2026 and the committee paused it on 30 October ([psp.cz](https://www.psp.cz/sqw/historie.sqw?o=10&t=231)).
+- **TV and radio fees.** The TV fee of CZK 150 and radio fee of CZK 55 a month, CZK 205 together, are still payable, according to e15. The government bill to abolish them (Chamber print 231) passed its first reading on 24 October 2026 and the committee paused it on 30 October and again on 11 December, and it is proposed for the agenda of the session starting 12 January 2027 ([psp.cz](https://www.psp.cz/sqw/historie.sqw?o=10&t=231)).
 - **One-off CZK 2,000 for pensioners.** The Chamber of Deputies approved a pension amendment, but the law still has to pass the Senate and be signed by the president ([MPSV](https://mpsv.gov.cz/snemovna-schvalila-duchodovou-novelu-prinese-vyssi-podporu-seniorum-i-lepsi-oceneni-pece-o-deti)).
 - **DAC8 and crypto-asset reporting.** The Czech rules are so far only a draft amendment to Act no. 164/2013 Coll. Background in [DAC8: Brussels gave Czechia two months](https://cryptoczechia.com/articles/dac8-czechia-two-months/) and in our [crypto tax guide](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/). You can estimate tax on a crypto sale under the current rules with our [crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/).
 
@@ -7038,7 +7038,7 @@ Ostatní lednové změny, včetně limitu pro DPP 12 500 Kč, shrnuje přehled [
 ---
 
 ### Co se mění od 1. ledna 2027: 11 změn pro vaši peněženku
-URL: https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/ | Published: 2026-12-07 | Updated: 2026-12-12
+URL: https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/ | Published: 2026-12-07 | Updated: 2026-12-25
 
 Představte si obyčejné lednové ráno 2027. Na stole leží výplatní páska, v e-mailu připomínka, že první záloha živnostníka je splatná do dvacátého, a na benzince si vzpomenete, dokdy vám platí dálniční známka. Všechno to spojuje jediný den: 1. ledna 2027.
 
@@ -7080,7 +7080,7 @@ V prvním pásmu paušální daně (jedna měsíční platba živnostníka míst
 
 Druhé a třetí pásmo se nemění: 16 745 a 27 139 Kč. První lednová platba musí být na účtu finančního úřadu nejpozději **20. ledna 2027**.
 
-> **Termín:** Kdo chce změnit pásmo, vstoupit do režimu nebo z něj vystoupit, má čas do pondělí **11. ledna 2027**. Formuláře úřad zveřejní 10. prosince 2026 ([tisková zpráva](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)).
+> **Termín:** Kdo chce změnit pásmo, vstoupit do režimu nebo z něj vystoupit, má čas do pondělí **11. ledna 2027**. Podle tiskové zprávy úřad formuláře zveřejňuje od 10. prosince 2026 ([tisková zpráva](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)).
 
 ## OSVČ mimo paušál: zdravotní záloha 3 488 Kč
 
@@ -7153,7 +7153,7 @@ Krátká verze na minutu čtení: [4 česká finanční pravidla pro rok 2027](h
 
 ## Zatím nerozhodnuto
 
-- **Poplatky za ČT a ČRo.** Televizní poplatek 150 Kč a rozhlasový 55 Kč měsíčně, dohromady 205 Kč, se podle e15 zatím platí dál. Vládní návrh na zrušení (sněmovní tisk 231) prošel prvním čtením 24. října 2026, výbor jeho projednávání 30. října přerušil ([psp.cz](https://www.psp.cz/sqw/historie.sqw?o=10&t=231)).
+- **Poplatky za ČT a ČRo.** Televizní poplatek 150 Kč a rozhlasový 55 Kč měsíčně, dohromady 205 Kč, se podle e15 zatím platí dál. Vládní návrh na zrušení (sněmovní tisk 231) prošel prvním čtením 24. října 2026, výbor jeho projednávání přerušil 30. října a znovu 11. prosince a bod je v návrhu programu schůze, která začíná 12. ledna 2027 ([psp.cz](https://www.psp.cz/sqw/historie.sqw?o=10&t=231)).
 - **Jednorázový příspěvek 2 000 Kč pro důchodce.** Sněmovna schválila důchodovou novelu, zákon ale ještě musí projít Senátem a podpisem prezidenta ([MPSV](https://mpsv.gov.cz/snemovna-schvalila-duchodovou-novelu-prinese-vyssi-podporu-seniorum-i-lepsi-oceneni-pece-o-deti)).
 - **DAC8 a hlášení kryptoaktiv.** Česká úprava je zatím jen návrh novely zákona č. 164/2013 Sb. Souvislosti najdete v textu [DAC8: Brusel dal Česku dva měsíce](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/) a v přehledu [daní z kryptoměn](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/). Daň z prodeje kryptoměn podle současných pravidel si spočítáte v [kalkulačce daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/).
 

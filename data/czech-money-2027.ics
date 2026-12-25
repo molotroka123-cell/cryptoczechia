@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CryptoCzechia//Czech money 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Czech money 2027 (CryptoCzechia, CC BY 4.0)
+BEGIN:VEVENT
+UID:cz2027-eet-start@cryptoczechia.com
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:EET 2.0 regular operation starts (January is a trial month)
+DESCRIPTION:Source: Financial Administration. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:cz2027-band-change@cryptoczechia.com
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Last day: change flat tax band or register EET OFF
+DESCRIPTION:Source: Financial Administration 3 Dec 2026. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:cz2027-flat-monthly@cryptoczechia.com
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+RRULE:FREQ=MONTHLY;BYMONTHDAY=20;COUNT=12
+SUMMARY:Flat tax payment due by the 20th
+DESCRIPTION:Band 1 is CZK 9,661. Source: Financial Administration. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:cz2027-health-advance@cryptoczechia.com
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+RRULE:FREQ=MONTHLY;BYMONTHDAY=8;COUNT=11
+SUMMARY:Health insurance advance for the previous month (outside flat tax)
+DESCRIPTION:Source: VZP. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:cz2027-settlement-request@cryptoczechia.com
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Employee: ask for the annual tax settlement
+DESCRIPTION:Income Tax Act section 38ch. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:cz2027-settlement-employer@cryptoczechia.com
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Employer: annual tax settlement done
+DESCRIPTION:Income Tax Act section 38ch. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:cz2027-return-basic@cryptoczechia.com
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Tax return for 2026: basic deadline
+DESCRIPTION:Tax Code section 136, three months. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:cz2027-dac8-draft@cryptoczechia.com
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:DAC8 first report by crypto providers (only if the draft law passes)
+DESCRIPTION:Draft, Financial Administration. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:cz2027-return-electronic@cryptoczechia.com
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Tax return for 2026: electronic filing after 1 April
+DESCRIPTION:Tax Code section 136; 1 May is a Saturday. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:cz2027-return-adviser@cryptoczechia.com
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Tax return for 2026: filed by a tax adviser
+DESCRIPTION:Tax Code section 136. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+END:VEVENT
+END:VCALENDAR

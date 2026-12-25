@@ -1359,7 +1359,7 @@ Sources:
 ---
 
 ## Co se mění od 1. ledna 2027: 11 změn pro vaši peněženku
-URL: https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/ | Category: dane | Updated: 2026-12-12
+URL: https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/ | Category: dane | Updated: 2026-12-25
 
 Představte si obyčejné lednové ráno 2027. Na stole leží výplatní páska, v e-mailu připomínka, že první záloha živnostníka je splatná do dvacátého, a na benzince si vzpomenete, dokdy vám platí dálniční známka. Všechno to spojuje jediný den: 1. ledna 2027.
 
@@ -1401,7 +1401,7 @@ V prvním pásmu paušální daně (jedna měsíční platba živnostníka míst
 
 Druhé a třetí pásmo se nemění: 16 745 a 27 139 Kč. První lednová platba musí být na účtu finančního úřadu nejpozději **20. ledna 2027**.
 
-> **Termín:** Kdo chce změnit pásmo, vstoupit do režimu nebo z něj vystoupit, má čas do pondělí **11. ledna 2027**. Formuláře úřad zveřejní 10. prosince 2026 ([tisková zpráva](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)).
+> **Termín:** Kdo chce změnit pásmo, vstoupit do režimu nebo z něj vystoupit, má čas do pondělí **11. ledna 2027**. Podle tiskové zprávy úřad formuláře zveřejňuje od 10. prosince 2026 ([tisková zpráva](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)).
 
 ## OSVČ mimo paušál: zdravotní záloha 3 488 Kč
 

@@ -1214,7 +1214,7 @@ Sources:
 ---
 
 ## What Changes in Czechia on 1 January 2027: 11 Money Changes
-URL: https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/ | Category: dane | Updated: 2026-12-08
+URL: https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/ | Category: dane | Updated: 2026-12-25
 
 Picture an ordinary January morning in 2027. A payslip on the table, a reminder that a freelancer's first advance is due by the 20th, and a moment at the petrol station when you wonder how long your motorway vignette (dálniční známka) still runs. One date ties them together: 1 January 2027.
 
@@ -1256,7 +1256,7 @@ In band 1 of the flat tax (one monthly payment instead of separate advances) the
 
 Bands 2 and 3 do not change: CZK 16,745 and CZK 27,139. The first January payment has to reach the tax office's account by **20 January 2027**.
 
-> **Deadline:** Anyone who wants to change band, enter or leave the regime has until Monday **11 January 2027**. The forms are due to be published on 10 December 2026 ([press release](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)).
+> **Deadline:** Anyone who wants to change band, enter or leave the regime has until Monday **11 January 2027**. According to the press release the forms are published from 10 December 2026 ([press release](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)).
 
 ## Self-employed outside the flat regime: health advance CZK 3,488
 
