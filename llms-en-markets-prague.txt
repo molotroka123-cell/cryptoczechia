@@ -1727,7 +1727,7 @@ What net pay those gross wages mean is worked out in our guide to the [Czech min
 Two everyday bills are shifting simultaneously heading into 2027:
 
 1. **Annual Lítačka pass jump:** After years at 3,650 CZK per year (10 CZK/day), Prague's municipal coalition has proposed raising the annual public transport pass to **4,750 CZK** starting spring 2027. Buying or renewing an annual coupon before the tariff change locks in the lower rate.
-2. **Hidden rental utility overcharges:** Tenants often focus on headline rent and ignore monthly *zálohy* (advances). Under Czech Act No. 67/2013 Coll., landlords must deliver an itemized utility settlement (*vyúčtování*) by April 30 and refund overpayments by July 31. See our full [Czech rent utilities settlement (vyúčtování) 2026 guide](https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/).
+2. **Hidden rental utility overcharges:** Tenants often focus on headline rent and ignore monthly *zálohy* (advances). Under Czech Act No. 67/2013 Coll., landlords must deliver an itemized utility settlement (*vyúčtování*) by April 30. Any overpayment is refunded within the agreed period, at the latest 4 months after the settlement is delivered ([section 7(3)](https://www.zakonyprolidi.cz/cs/2013-67)). If it arrives on April 30, 2027, that means August 30, 2027. See our full [Czech rent utilities settlement (vyúčtování) 2026 guide](https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/).
 
 ## 💡 How can you save up to 8,500 CZK per month legally in Prague?
 
@@ -1749,6 +1749,7 @@ Tick the five switches inside the interactive calculator above to see the immedi
 Sources:
 - [Czech Statistical Office (ČSÚ): Average Wages Q3 2026](https://csu.gov.cz/)
 - [Czech National Bank (ČNB): Consumer Protection](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+- [section 7(3)](https://www.zakonyprolidi.cz/cs/2013-67)
 - [Ministry of Labour and Social Affairs (MPSV): Minimum Wage 2027](https://www.mpsv.cz/)
 - [Prague Integrated Transport (PID): Lítačka Fares](https://pid.cz/)
 
@@ -2458,40 +2459,5 @@ For general wallet hygiene and spotting phishing sites, see our [hardware wallet
 Sources:
 - [Ethereum Foundation Blog: A security warning about the BN254 curve (6 December 2026, Ju...](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
 - [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Wi...](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
-
----
-
-## Bitcoin rebounds above $47,000 (+13.9% in 24 hours): how long can this bounce last?
-URL: https://cryptoczechia.com/articles/bitcoin-rebounds-above-47000-dollars-6-december-2026/ | Category: trhy | Updated: 2026-12-06
-
-**Bitcoin climbed back above $47,000 ($47,001) on Sunday afternoon, 6 December 2026, gaining 13.92% (+$5,743) over the previous 24 hours.** The intraday range stretched from a low of $41,093 to a high of $47,008, the sharpest single-day rebound since the recent sell-off began.
-
-## Will Bitcoin's rebound above $47,000 last?
-
-A nearly 14% single-day bounce does not by itself confirm a lasting trend reversal. Much of the move was driven by forced short-covering (a short squeeze) after heavy selling, while macro traders still face a major central-bank rate decision in mid-December.
-
-## What supports the bounce — and what could cap it
-
-- **In favour of recovery:** Two weeks of forced selling cleared out excess [leverage](https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/), and spot buyers stepped in around the $41,000–$43,000 zone.
-- **Reasons for caution:** When price spikes mainly on closing short positions rather than fresh spot inflows, sharp rallies frequently pull back to retest lower support levels.
-- **Mid-December macro risk:** According to Kyodo News, the Bank of Japan has notified the government of plans to raise its policy rate from 1.25% to 1.5% at its 17–18 December meeting. Tighter yen liquidity has historically weighed on risk assets.
-
-Track live rates in Czech crowns and euros on our [Bitcoin price page](https://cryptoczechia.com/bitcoin-price/) or check the top-20 overview on [crypto prices](https://cryptoczechia.com/crypto-prices/). If you operate from Czechia, always verify service providers in the [MiCA licence register](https://cryptoczechia.com/licensed-crypto-providers/) and check your obligations with our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/). Step by step: [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
-
-## Open question from the newsroom
-
-**How do you read this move?** Is $47,000 the start of a push back above $50,000, or a temporary relief bounce ahead of the Bank of Japan meeting? Share your view in our Telegram channel [@crypto_czechi](https://t.me/crypto_czechi).
-
-*This article is for information only and is not investment advice.*
-
-## Sources
-
-- [CoinGecko: live Bitcoin price and market data](https://www.coingecko.com/en/coins/bitcoin)
-- [Kyodo News: Bank of Japan policy rate reporting](https://english.kyodonews.net/)
-
-Sources:
-- [CoinGecko: live Bitcoin price and market data](https://www.coingecko.com/en/coins/bitcoin)
-- [Kyodo News: Bank of Japan policy rate reporting](https://english.kyodonews.net/)
-- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---

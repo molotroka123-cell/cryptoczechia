@@ -1836,7 +1836,7 @@ Act no. 221/2026 Coll. writes the prices into the law itself and repeals automat
 
 The Ministry of Transport says prices stay at this year's level ([md.gov.cz](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Poslanecka-snemovna-schvalila-zmrazeni-cen-dalnicn)).
 
-The one-day vignette becomes a 24-hour one, valid for 24 hours from the date of purchase. With the price list now in the law, any increase would require amending it.
+The one-day vignette becomes a 24-hour one. You choose when it starts: no earlier than the payment and no later than 30 days after it ([section 21(2) of Act No. 13/1997 Coll.](https://www.zakonyprolidi.cz/cs/1997-13/zneni-20270101)). With the price list now in the law, any increase would require amending it.
 
 ## Electricity and gas: only the regulated part rises
 
@@ -2371,7 +2371,7 @@ Signal and WhatsApp encrypt private and group chats end to end by default, while
 ---
 
 ### Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap
-URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Published: 2026-11-30 | Updated: 2026-12-20
+URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Published: 2026-11-30 | Updated: 2026-12-25
 
 At the start of 2025, crypto taxation in the Czech Republic was still unfavourable for small investors: for individuals, the sale of bitcoin or any other crypto-asset was treated more strictly for tax purposes than the sale of shares, and there was no exemption for longer holding periods.
 
@@ -2432,9 +2432,11 @@ If a sale meets neither test, the income is taxed as **other income under Sectio
 
 **Income that does not come from a sale** is a separate matter: staking rewards, interest from crypto lending or mining. These are not governed by the tests in Section 4(1)(zj) and (zk), because they are not transfers for consideration. How to classify them correctly depends on the specific situation, and this is where a tax adviser's input is most valuable.
 
-## An open question: crypto-to-crypto swaps
+## Crypto-to-crypto swaps: taxable, says the tax authority
 
-The law does not expressly say whether exchanging one crypto-asset for another (for example BTC for ETH) is a "transfer for consideration", nor how the income would then be calculated. The text of the law only makes clear that an exchange carried out by the **issuer** does not interrupt the three-year period, which suggests that an ordinary swap on an exchange may do so. No official interpretation of these questions has yet been published, so we recommend keeping detailed records and proceeding with caution.
+The law does not expressly mention exchanging one crypto-asset for another (for example BTC for ETH). The General Financial Directorate, however, treats it much like a sale in its [guidance of March 2022](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf) (in Czech, ref. 18809/22/7100-40050-205680): income from swapping one cryptocurrency for another is taxed. Assume that a swap is taxable even if you never received a single crown.
+
+The guidance is older than the exemptions of February 2025. We have not found an explicit statement from the Financial Administration on how the CZK 100,000 limit and the three-year period apply to swaps. The law only says that an exchange carried out by the **issuer** does not interrupt the three-year period, so an ordinary swap on an exchange may do so. Save the date and the value in crowns for every swap, and ask a tax adviser about larger amounts.
 
 ## 🗂️ Record-keeping is essential
 
@@ -2485,12 +2487,13 @@ The value test of up to CZK 100,000 expressly excludes electronic money tokens (
 
 ### Is swapping BTC for ETH taxable?
 
-The law does not expressly address this, and no official interpretation of the question has yet been published. We recommend keeping records of all swaps and consulting a tax adviser in unclear cases.
+Yes, according to the March 2022 guidance of the General Financial Directorate: income from swapping one cryptocurrency for another is taxed much like income from a sale. The law itself does not expressly mention swaps. Keep records of all swaps with their value in crowns and consult a tax adviser in unclear cases.
 
 ## Sources
 
 - [e-Sbírka (the official Collection of Laws): Act No. 32/2025 Coll.](https://e-sbirka.gov.cz/sb/2025/32)
 - [Financial Administration: Coordination Committee 04/26 — Exemption of income from the transfer of crypto-assets for consideration (PDF, in Czech)](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [General Financial Directorate: Guidance on the tax treatment of cryptocurrency transactions, March 2022 (PDF, in Czech)](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf)
 - [Financial Administration: Tax changes for 2026 (5 January 2026, in Czech)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-novinky-pro-rok-2026)
 - [Financial Administration: Exemption of income from the transfer of crypto-assets for consideration (in Czech)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
 - [EUR-Lex: Council Directive (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
@@ -7105,7 +7108,7 @@ Zákon č. 221/2026 Sb. zapisuje ceny přímo do textu a ruší automatickou val
 
 Ministerstvo dopravy uvádí, že ceny zůstávají na úrovni letošního roku ([md.gov.cz](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Poslanecka-snemovna-schvalila-zmrazeni-cen-dalnicn)).
 
-Jednodenní známka se mění na 24hodinovou a platí 24 hodin od data nákupu. Protože je ceník teď přímo v zákoně, k jakémukoli zdražení by bylo potřeba zákon změnit.
+Jednodenní známka se mění na 24hodinovou. Začátek platnosti si volíte sami: nejdřív okamžik úhrady, nejpozději 30 dnů po ní ([§ 21 odst. 2 zákona č. 13/1997 Sb.](https://www.zakonyprolidi.cz/cs/1997-13/zneni-20270101)). Protože je ceník teď přímo v zákoně, k jakémukoli zdražení by bylo potřeba zákon změnit.
 
 ## Elektřina a plyn: roste jen regulovaná část
 
@@ -7130,7 +7133,7 @@ Pro dohodu o provedení práce vyhlašuje MPSV každý rok částku, od které s
 
 ## EET 2.0: pokladna znovu hlásí tržby
 
-Od 1. ledna 2027 začíná běžný provoz elektronické evidence tržeb. Podle zákona č. 180/2026 Sb. je leden zkušebním obdobím ([Finanční správa](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/vlada-schvalila-eet-2-0)).
+Od 1. ledna 2027 začíná běžný provoz elektronické evidence tržeb. Leden je podle Finanční správy zkušebním obdobím ([Finanční správa](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/vlada-schvalila-eet-2-0)).
 
 Eviduje se jen základní informace o tržbě; zboží, zákazník ani způsob platby se nezaznamenávají.
 
@@ -7642,7 +7645,7 @@ Signal a WhatsApp šifrují osobní i skupinové chaty koncovým šifrováním v
 ---
 
 ### Daně z kryptoměn v Česku: časový test, hodnotový test a limit 40 milionů
-URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Published: 2026-11-30 | Updated: 2026-12-20
+URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Published: 2026-11-30 | Updated: 2026-12-25
 
 Ještě na začátku roku 2025 bylo zdanění kryptoměn v Česku pro drobné investory nepříjemné: prodej bitcoinu nebo jiného kryptoaktiva se u fyzických osob daňově posuzoval přísněji než prodej akcií a žádné osvobození po delší době držení neexistovalo. To se změnilo novelou zákona o daních z příjmů, která je součástí zákona č. 32/2025 Sb. Novela byla vyhlášena ve Sbírce zákonů 14. února 2025 a daňová část nabyla účinnosti hned následující den, tedy **15. února 2025**.
 
@@ -7701,9 +7704,11 @@ Pokud prodej nesplní ani jeden test, příjem se zdaňuje jako **ostatní pří
 
 Samostatnou kapitolou jsou **příjmy, které nejsou prodejem**: odměny ze stakingu, úroky z půjčování kryptoměn nebo těžba. Ty se testy z § 4 odst. 1 písm. zj) a zk) neřídí, protože nejde o úplatný převod. Jak je správně zatřídit, závisí na konkrétní situaci, a právě tady je rada daňového poradce nejcennější.
 
-## Otevřená otázka: směna krypto za krypto
+## Směna krypto za krypto: podle Finanční správy se daní
 
-Zákon výslovně neříká, zda je směna jednoho kryptoaktiva za jiné (například BTC za ETH) „úplatným převodem", ani jak pak počítat příjem. Z textu zákona plyne jen to, že výměna provedená **vydavatelem** tříletou lhůtu nepřerušuje, což naznačuje, že běžná směna na burze ji přerušit může. Oficiální výklad k těmto otázkám zatím nevyšel, proto doporučujeme vést si podrobnou evidenci a postupovat obezřetně.
+Zákon směnu jednoho kryptoaktiva za jiné (například BTC za ETH) výslovně nezmiňuje. Generální finanční ředitelství ji ale v [informaci z března 2022](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf) (č. j. 18809/22/7100-40050-205680) posuzuje obdobně jako prodej: příjem ze směny kryptoměny za jinou kryptoměnu se zdaňuje. Počítejte proto s tím, že směna je zdanitelná, i když jste nedostali žádné koruny.
+
+Informace je starší než osvobození z února 2025. Výslovné potvrzení, jak se na směnu použije limit 100 000 Kč a tříletá lhůta, jsme u Finanční správy nenašli. Zákon říká jen to, že tříletou lhůtu nepřerušuje výměna provedená **vydavatelem**; běžná směna na burze ji tedy přerušit může. Ke každé směně si uložte datum a hodnotu v korunách a u vyšších částek se poraďte s daňovým poradcem.
 
 ## 🗂️ Evidence je základ
 
@@ -7754,7 +7759,7 @@ Hodnotový test do 100 000 Kč výslovně vylučuje elektronické peněžní tok
 
 ### Je směna BTC za ETH zdanitelná?
 
-Zákon to výslovně neřeší a oficiální výklad k této otázce zatím nebyl zveřejněn. Doporučujeme vést evidenci všech směn a v nejasných případech se obrátit na daňového poradce.
+Podle informace Generálního finančního ředitelství z března 2022 ano: příjem ze směny kryptoměny za jinou kryptoměnu se zdaňuje obdobně jako příjem z prodeje. Zákon sám směnu výslovně nezmiňuje. Veďte si evidenci všech směn s hodnotou v korunách a v nejasných případech se obraťte na daňového poradce.
 
 **K tématu:** [dědictví kryptoměn v Česku: notář, klíče a daň](https://cryptoczechia.com/cs/clanky/dedictvi-kryptomen-v-cesku-2026/).
 
@@ -7762,6 +7767,7 @@ Zákon to výslovně neřeší a oficiální výklad k této otázce zatím neby
 
 - [e-Sbírka: zákon č. 32/2025 Sb.](https://e-sbirka.gov.cz/sb/2025/32)
 - [Finanční správa: Koordinační výbor 04/26 — Osvobození příjmů z úplatného převodu kryptoaktiv (PDF)](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [GFŘ: Informace k daňovému posouzení transakcí s kryptoměnami, březen 2022 (PDF)](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf)
 - [Finanční správa: Daňové novinky pro rok 2026 (5. 1. 2026)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-novinky-pro-rok-2026)
 - [Finanční správa: Osvobození příjmů z úplatného převodu kryptoaktiv](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
 - [EUR-Lex: směrnice Rady (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
@@ -12207,7 +12213,7 @@ URL: https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-20
 
 Министерство транспорта подтверждает, что цены остаются на уровне нынешнего года ([md.gov.cz](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Poslanecka-snemovna-schvalila-zmrazeni-cen-dalnicn)).
 
-Суточная марка теперь действует ровно 24 часа с момента покупки. Раз прейскурант записан в самом законе, для любого подорожания закон придётся менять.
+Однодневную виньетку сменит 24-часовая. Начало действия вы выбираете сами: не раньше оплаты и не позже 30 дней после неё ([§ 21 odst. 2 закона № 13/1997 Sb.](https://www.zakonyprolidi.cz/cs/1997-13/zneni-20270101)). Раз прейскурант записан в самом законе, для любого подорожания закон придётся менять.
 
 ## Электричество и газ: растёт только регулируемая часть
 
@@ -12232,7 +12238,7 @@ URL: https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-20
 
 ## EET 2.0: касса снова на связи с налоговой
 
-С 1 января 2027 года начинается обычный режим электронной регистрации выручки. По закону № 180/2026 Sb. январь — пробный период ([Finanční správa](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/vlada-schvalila-eet-2-0)).
+С 1 января 2027 года начинается обычный режим электронной регистрации выручки. По данным налогового ведомства, январь будет пробным периодом ([Finanční správa](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/vlada-schvalila-eet-2-0)).
 
 Передаются только базовые данные о продаже: товары, клиент и способ оплаты не фиксируются.
 
@@ -12756,7 +12762,7 @@ Signal и WhatsApp шифруют личные и групповые чаты с
 ---
 
 ### Налоги на криптовалюту в Чехии: тест времени, тест суммы и лимит 40 миллионов
-URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/ | Published: 2026-11-30 | Updated: 2026-12-20
+URL: https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/ | Published: 2026-11-30 | Updated: 2026-12-25
 
 Ещё в начале 2025 года налогообложение криптовалют в Чехии было для мелких инвесторов неприятной темой: продажа биткоина или другого криптоактива физическим лицом облагалась строже, чем продажа акций, и никакого освобождения после длительного владения не существовало. Ситуацию изменила поправка к закону о подоходном налоге (zákon o daních z příjmů), вошедшая в закон № 32/2025 Sb. Поправка была опубликована в Сборнике законов (Sbírka zákonů) 14 февраля 2025 г., а её налоговая часть вступила в силу уже на следующий день, **15 февраля 2025 г.**
 
@@ -12815,9 +12821,11 @@ GFŘ также сообщила, что комплексный материал
 
 Отдельная тема — **доходы, не являющиеся продажей**: вознаграждения за стейкинг, проценты от кредитования криптовалют или майнинг. На них тесты из § 4 абз. 1 букв zj) и zk) не распространяются, поскольку речь не идёт о возмездной передаче. Как их правильно классифицировать, зависит от конкретной ситуации, и именно здесь совет налогового консультанта особенно ценен.
 
-## Открытый вопрос: обмен крипто на крипто
+## Обмен крипты на крипту: налоговая считает его облагаемым
 
-Закон прямо не говорит, является ли обмен одного криптоактива на другой (например, BTC на ETH) «возмездной передачей» и как в таком случае рассчитывать доход. Из текста закона следует лишь то, что обмен, проведённый **эмитентом**, трёхлетний срок не прерывает. Это намекает на то, что обычный обмен на бирже прервать его может. Официального толкования по этим вопросам пока не вышло, поэтому рекомендуем вести подробный учёт и действовать осмотрительно.
+Закон прямо не упоминает обмен одного криптоактива на другой (например, BTC на ETH). Но Генеральная финансовая дирекция (GFŘ) в [разъяснении от марта 2022 года](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf) (на чешском, № 18809/22/7100-40050-205680) подходит к нему так же, как к продаже: доход от обмена одной криптовалюты на другую облагается налогом. Исходите из этого, даже если крон вы не получили.
+
+Разъяснение старше льгот, введённых в феврале 2025 года. Прямого ответа Налогового управления, как к обмену применяются лимит 100 000 крон и трёхлетний срок, мы не нашли. Закон говорит лишь, что трёхлетний срок не прерывает обмен, проведённый **эмитентом**, значит, обычный обмен на бирже прервать его может. По каждому обмену сохраняйте дату и стоимость в кронах, а при крупных суммах посоветуйтесь с налоговым консультантом.
 
 ## 🗂️ Учёт — основа всего
 
@@ -12861,7 +12869,7 @@ GFŘ также сообщила, что комплексный материал
 
 ### Облагается ли налогом обмен BTC на ETH?
 
-Закон прямо этот вопрос не регулирует, а официальное толкование пока не опубликовано. Рекомендуем вести учёт всех обменов и в неясных случаях обращаться к налоговому консультанту.
+Да, если следовать разъяснению Генеральной финансовой дирекции от марта 2022 года: доход от обмена одной криптовалюты на другую облагается так же, как доход от продажи. Сам закон обмен прямо не упоминает. Ведите учёт всех обменов со стоимостью в кронах, а в неясных случаях обращайтесь к налоговому консультанту.
 
 **По теме:** [как передать криптовалюту по наследству в Чехии: нотариус, ключи и налог](https://cryptoczechia.com/ru/stati/kriptovalyuta-po-nasledstvu-v-chehii-2026/).
 
@@ -12878,6 +12886,7 @@ GFŘ также сообщила, что комплексный материал
 
 - [e-Sbírka (официальный сборник законов): закон № 32/2025 Sb.](https://e-sbirka.gov.cz/sb/2025/32)
 - [Finanční správa: Координационный комитет 04/26 — освобождение доходов от возмездной передачи криптоактивов (PDF)](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
+- [GFŘ: Разъяснение о налогах с операций с криптовалютами, март 2022 (PDF, на чешском)](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf)
 - [Finanční správa: Налоговые новшества 2026 года (5 января 2026 г.)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-novinky-pro-rok-2026)
 - [Finanční správa: Освобождение доходов от возмездной передачи криптоактивов](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
 - [EUR-Lex: директива Совета (ЕС) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)

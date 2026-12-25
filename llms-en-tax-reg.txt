@@ -1283,17 +1283,13 @@ Act no. 221/2026 Coll. writes the prices into the law itself and repeals automat
 
 The Ministry of Transport says prices stay at this year's level ([md.gov.cz](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Poslanecka-snemovna-schvalila-zmrazeni-cen-dalnicn)).
 
-The one-day vignette becomes a 24-hour one, valid for 24 hours from the date of purchase. With the price list now in the law, any increase would require amending it.
+The one-day vignette becomes a 24-hour one. You choose when it starts: no earlier than the payment and no later than 30 days after it ([section 21(2) of Act No. 13/1997 Coll.](https://www.zakonyprolidi.cz/cs/1997-13/zneni-20270101)). With the price list now in the law, any increase would require amending it.
 
 ## Electricity and gas: only the regulated part rises
 
 The Energy Regulatory Office (ERÚ) published the 2027 prices on 30 November 2026. The regulated part for households on low voltage **rises by 2.8% on average**, for gas for households and small customers **by 3.6%**.
 
 The renewables levy (POZE) stays at zero for customers because the state pays the whole support ([ERÚ](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)).
-
-The effect on your bill depends on region, tariff and consumption. A model example: if the regulated part of your monthly electricity payment is CZK 1,000, the average rise is roughly CZK 28. The price of the energy itself is set by your supplier.
-
-## 🎓 Student credit and childcare credit
 
 Full article: https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/
 
@@ -1308,12 +1304,12 @@ Sources:
 - [MPSV](https://mpsv.gov.cz/vlada-schvalila-valorizaci-duchodu-prumerny-duchod-vzroste-na-22-196-korun-k-tomu-duchodci-obdrzi-jednorazove-2-000-korun-navic)
 - [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-221)
 - [md.gov.cz](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Poslanecka-snemovna-schvalila-zmrazeni-cen-dalnicn)
+- [section 21(2) of Act No. 13/1997 Coll.](https://www.zakonyprolidi.cz/cs/1997-13/zneni-20270101)
 - [ERÚ](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
 - [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-180)
 - [no. 396/2025 Coll.](https://www.zakonyprolidi.cz/cs/2025-396)
 - [no. 184/2026 Coll.](https://www.zakonyprolidi.cz/cs/2026-184)
 - [Financial Administration](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/vlada-schvalila-eet-2-0)
-- [MF ČR](https://mf.gov.cz/cs/dane-a-ucetnictvi/dane/danova-a-celni-legislativa/2026/inflacni-koeficient-pro-dan-z-nemovitych-veci-zust-64563)
 
 ---
 
@@ -1618,7 +1614,7 @@ Sources:
 ---
 
 ## Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap
-URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Category: dane | Updated: 2026-12-20
+URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Category: dane | Updated: 2026-12-25
 
 At the start of 2025, crypto taxation in the Czech Republic was still unfavourable for small investors: for individuals, the sale of bitcoin or any other crypto-asset was treated more strictly for tax purposes than the sale of shares, and there was no exemption for longer holding periods.
 
@@ -1673,6 +1669,7 @@ Sources:
 - [Financial Administration: Tax changes for 2026 (5 January 2026, in Czech)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-novinky-pro-rok-2026)
 - [Financial Administration: Exemption of income from the transfer of crypto-assets for co...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
 - [EUR-Lex: Council Directive (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
+- [guidance of March 2022](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf)
 - [Grant Thornton: DAC 8 — new obligation for crypto platforms and their users in 2026](https://www.grantthornton.cz/en/news/dac-8-new-obligation-for-crypto-platforms-and-their-users-in-2026/)
 - [Financial Administration](https://www.financnisprava.cz/)
 

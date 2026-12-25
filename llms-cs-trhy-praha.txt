@@ -2062,7 +2062,7 @@ Kolik z hrubé mzdy zbude čistého, počítáme v článku [minimální a prům
 ## 🚋 Co nejvíce mění pražský rozpočet na přelomu let 2026 a 2027?
 
 1. **Plánované zdražení roční Lítačky:** Po letech na ceně 3 650 Kč ročně představilo vedení města plán zvýšit roční kupón na **4 750 Kč** od jara 2027. Kdo si prodlouží roční kupón včas před změnou tarifu, ušetří 1 100 Kč.
-2. **Skryté přeplatky na energiích a službách:** Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování nejpozději do 30. dubna a vrátit přeplatek do 31. července. Podrobný postup a lhůty najdete v našem průvodci [vyúčtování služeb v nájmu 2026](https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/).
+2. **Skryté přeplatky na energiích a službách:** Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování nejpozději do 30. dubna. Přeplatek vrací ve sjednané lhůtě, nejpozději do 4 měsíců od doručení vyúčtování ([§ 7 odst. 3](https://www.zakonyprolidi.cz/cs/2013-67)). Při doručení 30. dubna 2027 je to 30. srpna 2027. Podrobný postup a lhůty najdete v našem průvodci [vyúčtování služeb v nájmu 2026](https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/).
 
 ## 💡 Jak v Praze legálně ušetřit až 8 500 Kč měsíčně?
 
@@ -2086,6 +2086,7 @@ Zaškrtněte jednotlivé body přímo v kalkulačce nahoře:
 Sources:
 - [Český statistický úřad (ČSÚ): Průměrné mzdy 3. čtvrtletí 2026](https://csu.gov.cz/)
 - [Česká národní banka (ČNB): Ochrana spotřebitele](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
+- [§ 7 odst. 3](https://www.zakonyprolidi.cz/cs/2013-67)
 - [Ministerstvo práce a sociálních věcí (MPSV): Minimální mzda 2027](https://www.mpsv.cz/)
 - [Pražská integrovaná doprava (PID): Ceník Lítačka](https://pid.cz/)
 
