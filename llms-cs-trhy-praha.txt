@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-24. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-25. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
 URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
@@ -255,6 +255,77 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesku](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Peníze domů z Česka 2026: skutečná cena převodu 10 000 a 50 000 Kč, sankce a otázky banky
+URL: https://cryptoczechia.com/cs/clanky/jak-poslat-penize-domu-z-ceska-2026/ | Category: banky | Updated: 2026-12-25
+
+Pětadvacátého prosince, v Charkově dochází maminčin důchod dřív než svátky. Otevřete aplikaci banky, zadáte 10 000 korun a banka ukáže „poplatek 250 Kč“. Kolik hřiven dorazí mamince, nepíše: kurz prý bude znám „v okamžiku zpracování“. Povědomé? Právě v řádku „kurz banky“ se skrývá polovina skutečné ceny převodu.
+
+**Převod 10 000 Kč do hřiven stojí u českých bank jen podle sazebníku 100 až 250 Kč plus nezveřejněnou přirážku v kurzu; Wise podle našeho měření z 20. prosince vzal 0,8 % při kurzu bez přirážky.** Dál najdete tabulku s cenami a poznámkou, jak jsme každé číslo ověřili, rychlost a limity, sankce EU pro převody do Ruska a Běloruska, otázky banky od 1 000 eur a daně z peněz pro rodinu. Kde se cena bez přihlášení přečíst nedá, píšeme to otevřeně.
+
+Key facts: 0,8 % - poplatek Wise za 10 000 Kč do hřiven (měření 20. 12. 2026); 250 Kč - minimum za SWIFT platbu do hřiven v ČSOB; 100 Kč - za platbu mimo SEPA v Air Bank; 1 000 EUR - hranice přísnější kontroly podle zákona 253/2008
+
+> **Stručně.** (1) Cena převodu = poplatek + rozdíl mezi kurzem banky a středním kurzem + případné poplatky zprostředkujících bank a banky příjemce. (2) Pro hřivny, tenge a moldavské leje SEPA nefunguje, jde o SWIFT nebo zprostředkovatele. (3) Do Ruska a Běloruska nejsou zakázány všechny převody, ale převody konkrétním bankám, platebním systémům a kryptoslužbám; zákazy nelze obcházet. (4) Od 1 000 EUR (asi 24 500 Kč) vás banka musí identifikovat a zeptat se na účel. (5) Daň z odeslání peněz rodině se v Česku neplatí, ale daň u příjemce určuje jeho země.
+
+*Obecná informace, nikoli právní ani daňová porada. Není to reklama služeb: srovnání bez partnerských odkazů.*
+
+## Z čeho se skládá skutečná cena
+
+V tabulkách služeb bývá vidět jen poplatek. Úplná cena převodu z Česka má čtyři části.
+
+- **Poplatek odesílatele.** To, co stojí v sazebníku nebo co ukáže aplikace.
+- **Přirážka v kurzu.** Banka nebo služba mění koruny na hřivny ne podle středního tržního kurzu, ale podle svého. Rozdíl do sazebníku nepíše, musíte ho spočítat sami.
+- **Poplatky zprostředkujících bank.** U SWIFT platby s kódem SHA platí každý své bance, ale prostřední banky si mohou část z částky strhnout. U OUR platí vše odesílatel, u BEN vše příjemce ([definice v sazebníku ČSOB](https://www.csob.cz/documents/10710/423623/sazebnik-fo-cz.pdf)).
+- **Poplatek banky příjemce.** Ten nevidíme, zeptejte se příbuzných.
+
+Na měření přirážky potřebujete výchozí bod. Použili jsme střední kurz podle dat Wise: 20. prosince 2026 platilo 1 Kč = 1,96228 UAH, tedy za 10 000 Kč vychází „férově“ 19 622,8 UAH. Každý bankovní kurz porovnejte s tímto číslem v den platby. Pro orientaci: kurz ČNB z 18. prosince 2026, 1 EUR = 24,500 Kč ([ČNB, denní kurz](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=18.12.2026)).
+
+## Srovnání: 10 000 a 50 000 Kč, 20. prosince 2026
+
+Čísla níže jsou jen to, co se nám ten den podařilo přečíst veřejně. Pomlčka „nečitelné“ znamená, že bez přihlášení do účtu nebo aplikace cena vidět není, a nic jsme si nevymýšleli.
+
+| Způsob | 10 000 Kč | 50 000 Kč | Rychlost a limity | Jak ověřeno |
+|---|---|---|---|---|
+| **ČSOB**, internetové bankovnictví, SEPA v eurech | 6 Kč (0 u Plus konta, Poštovního účtu, Premium konta) | totéž | SEPA, lhůty a svátky viz [náš rozbor](https://cryptoczechia.com/cs/clanky/platby-o-svatcich-2026-prevody-okamzite-platby/) | PDF sazebníku ČSOB pro fyzické osoby, účinný od 1. 11. 2026, přečteno 20. 12. |
+| **ČSOB**, platba mimo SEPA (hřivny aj.) | 1 %, minimálně 250 Kč: **250 Kč** (2,5 %) | 1 %: **500 Kč** (1,0 %) | lhůtu banka nezaručuje; na pobočce navíc 144 Kč | stejné PDF; přirážku v kurzu sazebník neuvádí |
+| **Fio**, platba v jiné měně než EUR | **200 Kč** (SHA/BEN) nebo 500 Kč (OUR): 2,0 % a 5,0 % | 200 nebo 500 Kč: 0,4 % a 1,0 % | lhůtu ceník neuvádí | ceník Fio, účinný od 27. 11. 2026, přečteno 20. 12. |
+| **Fio**, Europlatba v eurech | 0 | 0 | SEPA | stejný ceník |
+| **Air Bank**, platba mimo SEPA | **100 Kč** (1,0 %) | **100 Kč** (0,2 %) | příchozí i odchozí SEPA platby v eurech zdarma | ceník Air Bank, v souboru stojí „účinný od 5. 9. 2025“; dokument, který ležel pod odkazem „Ceník“ 20. 12. |
+| **Wise**, CZK na UAH | **79,56 Kč** (0,8 %); příjemce dostane 19 466,68 UAH | kalkulačka odpověď nedala | odhad Wise: asi 9,5 hodiny | veřejná srovnávací kalkulačka Wise (API), dotaz 20. 12.; pro částku od 20 000 Kč nabídka do hřiven chybí |
+| **Wise**, CZK na EUR | 41 Kč (0,41 %), příjemce 406,54 EUR | 169 Kč (0,34 %), 2 034,22 EUR | odhad Wise: asi 8,5 hodiny | stejná kalkulačka |
+| **Revolut**, SEPA v eurech | 0 | 0 | SEPA | stránka poplatků Revolut CZ, přečteno 20. 12. |
+| **Revolut**, vše mimo SEPA (i hřivny) | nečitelné, poplatek se ukáže jen v aplikaci | nečitelné | v tarifu Standard směna do 25 000 Kč měsíčně bez příplatku, nad limit 1 % | stejná stránka; o víkendu směna s přirážkou 1 % |
+| **Western Union** | nečitelné, na stránce cena není | nečitelné | hotovost v pobočce „během minut“, na kartu déle, podle samotné firmy | stránka WU CZ přečtena, cena na ní chybí |
+| **MoneyGram** | nečitelné | nečitelné | na webu stojí, že firma vydělává na směnném kurzu | stránka MoneyGram CZ přečtena, cena na ní chybí |
+| **USDT/USDC přes burzu** | neměřili jsme | neměřili jsme | závisí na síti a burze | viz oddíl o krypto níže |
+
+Co z tabulky plyne. Při 10 000 Kč sní pevné minimum banky 1 až 2,5 %, při 50 000 Kč stejný sazebník činí zhruba 0,2 až 1 %. Pro malé částky je tedy důležitější minimální poplatek, pro velké hlavně kurz. A dále: sazebník banky nezahrnuje ani přirážku kurzu, ani poplatky prostředníků.
+
+## Banka: SEPA, nebo SWIFT
+
+SEPA funguje pro eura mezi bankami Jednotného platebního prostoru. Pokud rodina žije například na Slovensku nebo v Německu, je to nejlevnější varianta: ve třech přečtených sazebnících stojí taková platba 0 až 6 Kč. Pokud potřebujete hřivny, tenge nebo moldavské leje, jde o mezinárodní platbu SWIFT: platí ji odesílatel podle sazebníku plus případné srážky prostředníků.
+
+Full article: https://cryptoczechia.com/cs/clanky/jak-poslat-penize-domu-z-ceska-2026/
+
+Sources:
+- [Nařízení Rady (EU) č. 833/2014, konsolidované znění z 27. 11. 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20261127)
+- [Nařízení Rady (ES) č. 765/2006 (Bělorusko), konsolidované znění z 15. 10. 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R0765-20261015)
+- [Nařízení Rady (EU) č. 269/2014, čl. 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0269)
+- [Zákon č. 586/1992 Sb. o daních z příjmů, § 10](https://www.zakonyprolidi.cz/cs/1992-586)
+- [ČNB, denní kurz](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=18.12.2026)
+- [Finančního analytického úřadu](https://fau.gov.cz/)
+- [§ 7 a § 9 zákona](https://www.zakonyprolidi.cz/cs/2008-253)
+- [Fio banka: Ceník finančních operací a služeb, účinný od 27. 11. 2026](https://www.fio.cz/docs/cz/cenik_bankovni_sluzby.pdf)
+- [Air Bank: Ceník](https://www.airbank.cz/file-download/cenik)
+- [Wise: veřejná srovnávací kalkulačka (API), CZK na UAH a EUR](https://api.wise.com/v4/comparisons/?sourceCurrency=CZK&targetCurrency=UAH&sendAmount=10000&sourceCountry=CZ&targetCountry=UA)
+- [Wise: ceny za odeslání peněz (Česko)](https://wise.com/cz/pricing/send-money)
+- [Revolut Czechia: Personal Fees (Standard)](https://www.revolut.com/en-CZ/legal/standard-fees/)
+- [Western Union Czech Republic](https://www.westernunion.com/cz/en/home.html)
+- [MoneyGram Czech Republic](https://www.moneygram.com/mgo/cz/en/)
+- [Korona Pay: převody](https://koronapay.com/transfers/)
+- [definice v sazebníku ČSOB](https://www.csob.cz/documents/10710/423623/sazebnik-fo-cz.pdf)
 
 ---
 
@@ -2306,89 +2377,5 @@ Sources:
 - [Policie ČR – zpráva „dítěte“ o peníze](https://archiv.policie.gov.cz/clanek/jak-se-zachovat-kdyz-vam-pise-dite-o-penize.aspx)
 - [ČTÚ – opatření proti spoofingu a číslo 7726](https://ctu.gov.cz/opatreni-uradu-proti-spoofingu-funguji-blokovany-jsou-miliony-hovoru-mesicne-pocet-podvodu-klesa)
 - [Exekutorská komora ČR](https://ekcr.cz/aktuality/2024/05/24/podvodne-sms-upozorneni)
-
----
-
-## Výpověď z nájmu: vzor, lhůty a pravidla 2026
-URL: https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/ | Category: praha | Updated: 2026-12-08
-
-Našli jste jiný byt, stěhování je za dveřmi a nájemní smlouva vám pořád visí na krku. Stačí zavolat majiteli, že končíte? Ne, telefonát nestačí. A jeden den rozdílu v doručení může znamenat celý měsíc nájmu navíc.
-
-![Ukončení nájmu](img:vypoved-creo-cs "Ukončení nájmu: lhůty a vzor výpovědi.")
-
-**Nájemce může nájem bytu na dobu neurčitou vypovědět kdykoli a bez udání důvodu, výpovědní doba je tři měsíce** ([§ 2231 občanského zákoníku](https://www.zakonyprolidi.cz/cs/2012-89#p2231)). Výpověď musí být písemná a musí majiteli dojít. Když výpověď dává pronajímatel a nepoučí nájemce o právu na přezkoumání soudem, je neplatná.
-
-Níže jsou lhůty, výjimky, postup od doručení po předání klíčů, kauce, chyby, odpovědi na časté dotazy a hotový vzor v češtině.
-
-## 📄 Kdo může vypovědět nájem a kdy
-
-U nájmu na dobu neurčitou skončí nájem výpovědí jedné ze stran. U nemovité věci je výpovědní doba tříměsíční a výpověď nemusí být odůvodněná (§ 2231). To platí pro nájemce. Pronajímatel bytu je vázaný zákonnými důvody, o nich dál.
-
-Nájem na dobu určitou je přísnější. Nájemce ho může vypovědět, jen když se změnily okolnosti, z nichž strany při podpisu zjevně vycházely, a to natolik, že po něm nelze rozumně chtít, aby v nájmu pokračoval (§ 2287). Jinak je rozumné dohodnout se s pronajímatelem na ukončení písemně.
-
-| Kdo | Typ nájmu | Důvod | Výpovědní doba |
-|---|---|---|---|
-| Nájemce | neurčitá doba | není potřeba (§ 2231) | 3 měsíce |
-| Nájemce | určitá doba | změna okolností (§ 2287) | v § 2287 neuvedena |
-| Pronajímatel | určitá i neurčitá | důvody z § 2288 odst. 1 | 3 měsíce |
-| Pronajímatel | jen neurčitá | důvody z § 2288 odst. 2 | 3 měsíce |
-| Pronajímatel | obě | zvlášť závažné porušení (§ 2291) | žádná |
-
-Když nájem na dobu určitou doběhne a nájemce v bytě zůstane aspoň tři měsíce, aniž by ho pronajímatel písemně vyzval k odchodu, platí, že se nájem obnovil na stejnou dobu, nejvýše na dva roky (§ 2285).
-
-## ⏳ Jak se počítá tříměsíční výpovědní doba
-
-Výpovědní doba neběží ode dne, kdy výpověď napíšete nebo odešlete. Běží od prvního dne kalendářního měsíce, který následuje po doručení výpovědi druhé straně ([§ 2286 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p2286)).
-
-Příklad: výpověď dojde pronajímateli 15. ledna. Doba začne 1. února a nájem skončí 30. dubna. Kdyby dorazila 2. února, skončil by nájem až 31. května. Proto se vyplatí poslat ji před koncem měsíce a mít důkaz o doručení.
-
-Výpověď vyžaduje písemnou formu a musí dojít druhé straně. Prakticky jde o doporučený dopis s dodejkou, osobní předání proti podpisu nebo datovou schránku. U obyčejného e-mailu je riziko, že pronajímatel popře, že jej dostal.
-
-## Krok za krokem: od dne 0 po předání klíčů
-
-Nejběžnější případ: nájemce vypovídá nájem na dobu neurčitou a výpověď dojde pronajímateli 15. ledna. Den doručení je „den 0“, podle něj se všechno počítá.
-
-| Datum | Co se děje | Opora |
-|---|---|---|
-| před 15. 1. | Zkontrolujete smlouvu, napíšete výpověď, podepíšete ji a pošlete doporučeně s dodejkou nebo předáte proti podpisu | § 2286 odst. 1 |
-| 15. 1. (den 0) | Výpověď dojde pronajímateli, dodejka nebo podpis to dokládají | § 2286 odst. 1 |
-| 16. 1. až 31. 1. | Výpovědní doba ještě neběží, nájem platí beze změny | § 2286 odst. 1 |
-| 1. 2. | Začíná tříměsíční výpovědní doba | § 2286 odst. 1 |
-| únor až duben | Nájem trvá dál, domlouváte předání, odečty měřidel a vrácení kauce | smlouva |
-| 30. 4. | Poslední den nájmu: odevzdáte byt a předáte klíče | § 2292 |
-
-Nájem trvá do konce výpovědní doby, takže nájemné se podle smlouvy platí dál, i když v bytě už nebydlíte. Jak moc záleží na dni doručení, ukazuje srovnání: výpověď doručená 31. ledna skončí nájem 30. dubna, výpověď doručená o jediný den později, 1. února, ho prodlouží až do 31. května. Jeden den zpoždění tedy znamená celý měsíc nájemného navíc.
-
-Zákon říká jen, že výpověď musí „dojít“. Když si pronajímatel doručení vědomě maří, například dopis nepřebírá, platí podle [§ 570 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p570) i tak, že řádně došla. Přesto si nechte doručení doložit dodejkou, podpisem na kopii nebo potvrzením z datové schránky.
-
-Když výpověď dává pronajímatel, osa je podobná. Nájemce má navíc dva měsíce ode dne doručení na návrh k soudu (§ 2290).
-
-![Klíče od bytu s přívěskem ve tvaru domku v ruce u zámku dveří](img:najem-klice "Nájem končí posledním dnem výpovědní doby. V ten den musí pronajímatel dostat klíče. Ilustrační foto.")
-
-## Nejčastější chyby při výpovědi
-
-Většina sporů vzniká kvůli formalitám, ne kvůli zákonu.
-
-- **Výpověď jen po telefonu.** Zákon vyžaduje písemnou formu a podpis jednajícího ([§ 561 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p561)). Telefonát jako výpověď nestačí a zpráva v komunikátoru je v lepším případě slabý důkaz. Jistotu dává podepsaný papír.
-- **Jen e-mail.** Písemná forma je podle [§ 562 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p562) zachována i při jednání elektronickými prostředky, pokud lze zachytit obsah a určit, kdo jednal. Zákon e-mail tedy nevylučuje, ale v praxi je to nejslabší důkaz, protože pronajímatel může tvrdit, že nic nepřišlo. Bezpečnější je doporučený dopis nebo datová schránka.
-- **Špatný odhad začátku lhůty.** Počítat tři měsíce od dne odeslání je nejběžnější omyl. Rozhoduje doručení a začíná se prvním dnem následujícího měsíce (§ 2286 odst. 1).
-- **Výpověď od pronajímatele bez poučení o soudu.** Pronajímatel musí nájemce poučit o právu vznést námitky a navrhnout přezkoumání soudem. Bez poučení je výpověď neplatná (§ 2286 odst. 2). Zkontrolujte také, zda je ve výpovědi uveden důvod (§ 2288 odst. 3).
-- **Okamžitá výpověď bez výzvy k nápravě.** Pronajímatel, který vypovídá bez výpovědní doby, musí ve výpovědi popsat porušení a před doručením vyzvat nájemce k nápravě v přiměřené lhůtě. Jinak se k výpovědi nepřihlíží (§ 2291 odst. 3).
-- **Přestanete platit a čekáte, že to pokryje kauce.** Kauce se vrací až při skončení nájmu a pronajímatel si z ní započte dluhy (§ 2254 odst. 2). Neplacení za tři měsíce a více je navíc důvodem pro okamžitou výpověď od pronajímatele (§ 2291 odst. 2).
-
-## Kdy jde vypovědět bez výpovědní doby
-
-Full article: https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/
-
-Sources:
-- [§ 2231 občanského zákoníku](https://www.zakonyprolidi.cz/cs/2012-89#p2231)
-- [§ 2286 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p2286)
-- [§ 570 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p570)
-- [§ 561 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p561)
-- [§ 562 odst. 1](https://www.zakonyprolidi.cz/cs/2012-89#p562)
-- [§ 2232](https://www.zakonyprolidi.cz/cs/2012-89#p2232)
-- [§ 2266](https://www.zakonyprolidi.cz/cs/2012-89#p2266)
-- [§ 2288](https://www.zakonyprolidi.cz/cs/2012-89#p2288)
-- [§ 2254](https://www.zakonyprolidi.cz/cs/2012-89#p2254)
 
 ---

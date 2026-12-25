@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Markets, Czech Banks, Security & Prague Life
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-24. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-25. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not
 URL: https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/ | Category: trhy | Updated: 2026-12-05
@@ -249,6 +249,77 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesk](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Sending money home from Czechia in 2026: the real cost of 10,000 and 50,000 CZK, sanctions and bank questions
+URL: https://cryptoczechia.com/articles/send-money-home-from-czech-republic-2026/ | Category: banky | Updated: 2026-12-25
+
+It is 25 December, and in Kharkiv your mother's pension has run out before the holidays have. You open your bank app, type in 10,000 crowns, and the bank shows "fee CZK 250". How many hryvnia she will actually get it does not say: the rate will be "known at the time of processing". Sound familiar? That "bank rate" line is where half of the real price of a transfer hides.
+
+**Sending CZK 10,000 as hryvnia costs CZK 100 to 250 at Czech banks by tariff alone, plus an unpublished markup in the exchange rate; Wise took 0.8% in our 20 December check, at a rate with no markup.** Below: a table of prices with a note on how we checked each number, speed and limits, EU sanctions for transfers to Russia and Belarus, the questions a bank asks from EUR 1,000, and tax on money for family. Where a price cannot be read without logging in, we say so.
+
+Key facts: 0.8 % - Wise fee for CZK 10,000 to hryvnia (check of 20.12.2026); CZK 250 - ČSOB minimum for a SWIFT payment in hryvnia; CZK 100 - Air Bank fee for a non-SEPA payment; EUR 1,000 - threshold for stricter checks under Act 253/2008
+
+> **In one minute.** (1) The price of a transfer = fee + the gap between the bank's rate and the mid-market rate + possible fees of intermediary banks and the recipient's bank. (2) For hryvnia, tenge and Moldovan lei SEPA does not work: it is SWIFT or an intermediary service. (3) Not every transfer to Russia and Belarus is banned, but transfers to certain banks, payment systems and crypto services are; the bans must not be circumvented. (4) From EUR 1,000 (about CZK 24,500) a bank must identify you and ask about the purpose. (5) Sending money to family is not taxed in Czechia, but tax at the recipient's end is set by the recipient's country.
+
+*General information, not legal or tax advice. This is not an advertisement for any provider: a comparison with no affiliate links.*
+
+## What the real price is made of
+
+Service tables usually show only the fee. The full price of a transfer from Czechia has four parts.
+
+- **The sender's fee.** What the tariff says or the app shows.
+- **A markup in the rate.** A bank or service converts crowns to hryvnia not at the mid-market rate but at its own. The gap is not written into the tariff, so you have to calculate it yourself.
+- **Intermediary bank fees.** In a SWIFT payment with code SHA each side pays its own bank, but banks in the middle may deduct their share from the amount. With OUR the sender pays everything, with BEN the recipient does ([definitions in the ČSOB tariff](https://www.csob.cz/documents/10710/423623/sazebnik-fo-cz.pdf)).
+- **The recipient bank's fee.** We cannot see it, so ask your relatives.
+
+To measure the markup you need a baseline. We used the mid-market rate from Wise data: on 20 December 2026, CZK 1 = UAH 1.96228, so CZK 10,000 is "fairly" UAH 19,622.8. Compare any bank rate with this number on the day of payment. For reference, the ČNB rate of 18 December 2026: EUR 1 = CZK 24.500 ([ČNB daily rate](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=18.12.2026)).
+
+## Comparison: CZK 10,000 and 50,000, 20 December 2026
+
+The figures below are only what we could read publicly that day. "Not readable" means the price is not visible without logging in to an account or app, and we did not invent it.
+
+| Method | CZK 10,000 | CZK 50,000 | Speed and limits | How checked |
+|---|---|---|---|---|
+| **ČSOB**, internet banking, SEPA in euro | CZK 6 (0 on Plus konto, Poštovní účet, Premium konto) | same | SEPA, timing and holidays: see [our guide](https://cryptoczechia.com/articles/bank-transfers-czech-republic-holidays-2026/) | ČSOB tariff PDF for individuals, effective 1.11.2026, read 20.12 |
+| **ČSOB**, non-SEPA payment (hryvnia etc.) | 1%, minimum CZK 250: **CZK 250** (2.5%) | 1%: **CZK 500** (1.0%) | the bank does not guarantee a time; at a branch plus CZK 144 | same PDF; the tariff does not publish the rate markup |
+| **Fio**, payment in a currency other than EUR | **CZK 200** (SHA/BEN) or CZK 500 (OUR): 2.0% and 5.0% | CZK 200 or 500: 0.4% and 1.0% | the tariff gives no timing | Fio price list, effective 27.11.2026, read 20.12 |
+| **Fio**, Europlatba in euro | 0 | 0 | SEPA | same price list |
+| **Air Bank**, non-SEPA payment | **CZK 100** (1.0%) | **CZK 100** (0.2%) | incoming and outgoing SEPA payments in euro are free | Air Bank price list; the file says "účinný od 5. 9. 2025"; this is the document behind the "Ceník" link on 20.12 |
+| **Wise**, CZK to UAH | **CZK 79.56** (0.8%); recipient gets UAH 19,466.68 | the calculator gave no answer | Wise estimate: about 9.5 hours | Wise public comparison calculator (API), query of 20.12; from CZK 20,000 there is no hryvnia quote |
+| **Wise**, CZK to EUR | CZK 41 (0.41%), recipient gets EUR 406.54 | CZK 169 (0.34%), EUR 2,034.22 | Wise estimate: about 8.5 hours | same calculator |
+| **Revolut**, SEPA in euro | 0 | 0 | SEPA | Revolut CZ fees page, read 20.12 |
+| **Revolut**, everything outside SEPA (including hryvnia) | not readable, the fee shows only in the app | not readable | on the Standard plan, exchange up to CZK 25,000 a month with no extra charge, 1% above the limit | same page; exchange at weekends carries a 1% markup |
+| **Western Union** | not readable, no price on the page | not readable | cash at an agent "in minutes", to a card longer, according to the company itself | WU CZ page read, no price on it |
+| **MoneyGram** | not readable | not readable | the site says the company earns money on the exchange rate | MoneyGram CZ page read, no price on it |
+| **USDT/USDC via an exchange** | not measured | not measured | depends on the network and exchange | see the crypto section below |
+
+What the table shows. At CZK 10,000 a fixed bank minimum eats 1 to 2.5%; at CZK 50,000 the same tariff is roughly 0.2 to 1%. So for small sums the minimum fee matters more, for large ones the rate matters most. And one more thing: a bank tariff includes neither the rate markup nor intermediary fees.
+
+## Bank: SEPA or SWIFT
+
+SEPA works for euro between banks in the Single Euro Payments Area. If the family lives in, say, Slovakia or Germany, it is the cheapest option: in the three tariffs we read, such a payment costs CZK 0 to 6. If you need hryvnia, tenge or Moldovan lei, it is an international SWIFT payment: the sender pays it by tariff, plus possible deductions by intermediaries.
+
+Full article: https://cryptoczechia.com/articles/send-money-home-from-czech-republic-2026/
+
+Sources:
+- [Council Regulation (EU) No 833/2014, consolidated version of 27 November 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20261127)
+- [Council Regulation (EC) No 765/2006 (Belarus), consolidated version of 15 October 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R0765-20261015)
+- [Council Regulation (EU) No 269/2014, Art. 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0269)
+- [Act No. 586/1992 Sb. on income taxes, section 10](https://www.zakonyprolidi.cz/cs/1992-586)
+- [ČNB daily rate](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=18.12.2026)
+- [Financial Analytical Office](https://fau.gov.cz/)
+- [sections 7 and 9 of the Act](https://www.zakonyprolidi.cz/cs/2008-253)
+- [Fio banka: Price list of financial operations and services, effective 27 November 2026](https://www.fio.cz/docs/cz/cenik_bankovni_sluzby.pdf)
+- [Air Bank: Price list](https://www.airbank.cz/file-download/cenik)
+- [Wise: public comparison calculator (API), CZK to UAH and EUR](https://api.wise.com/v4/comparisons/?sourceCurrency=CZK&targetCurrency=UAH&sendAmount=10000&sourceCountry=CZ&targetCountry=UA)
+- [Wise: prices for sending money (Czechia)](https://wise.com/cz/pricing/send-money)
+- [Revolut Czechia: Personal Fees (Standard)](https://www.revolut.com/en-CZ/legal/standard-fees/)
+- [Western Union Czech Republic](https://www.westernunion.com/cz/en/home.html)
+- [MoneyGram Czech Republic](https://www.moneygram.com/mgo/cz/en/)
+- [Korona Pay: transfers](https://koronapay.com/transfers/)
+- [definitions in the ČSOB tariff](https://www.csob.cz/documents/10710/423623/sazebnik-fo-cz.pdf)
 
 ---
 
@@ -2420,85 +2491,5 @@ Sources:
 - [Decrypt: Cathie Wood's ARK buys $37 million of crypto stocks and a bitcoin ETF (4 Decem...](https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf)
 - [CoinDesk: ARK buys the market slump with biggest Coinbase and Circle purchases in month...](https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months)
 - [The Block: ARK sells $21.7 million in Cloudflare shares, buys $13 million each in Coinb...](https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140)
-
----
-
-## Post-quantum cryptography explained: what is happening to the locks of the internet (Part 2)
-URL: https://cryptoczechia.com/articles/post-quantum-cryptography-explained-part-2/ | Category: bezpecnost | Updated: 2026-12-06
-
-**Every time you open your bank or a messenger, your browser quietly locks the connection with a lock made of maths, and at the start of December US agencies began saying those locks need replacing.** It sounds alarming, but the internet has not broken.
-
-> **Key points:** No encryption algorithm has been publicly broken, and US agencies say recent advances are not an immediate, widespread threat. Browsers, Signal and iMessage already use post-quantum protection. Bitcoin signatures are still classical; developers promise proposals by the end of January 2027.
-
-This explainer is based on a video by Bl4ckSheepzStudio (Instagram @bl4cksheepzstudio). We retold it in our own words and added details for readers in Czechia.
-
-Part 1: [why everyone is so loud and who is at risk](https://cryptoczechia.com/articles/quantum-computer-bitcoin-why-the-noise-part-1/)
-
-## 🔐 What happened at the start of the week
-
-On 1–2 December the US National Security Agency told owners of the most sensitive government systems to "immediately accelerate" the move to next-generation encryption. On 2 December nine tech companies issued a joint statement: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle. They backed the government guidance and urged migration "as soon as possible".
-
-The obvious thought is that someone broke encryption. No broken algorithm and no compromised system has been shown in public. Start with what protects your chats and payments in the first place.
-
-![IBM Q System One quantum computer](img:ibm-quantum "IBM Q System One quantum computer. Photo: IBM Research, CC BY 2.0")
-
-## 🧮 A lock made of maths
-
-Encryption rests on a problem with an easy way forward and a miserable way back. Multiplying 61 by 53 can be done in your head: 3233. Now the other direction: which two numbers multiply to 3233? Here you have to start trying.
-
-Try it on paper: split 3233 into two factors. Then a bigger one: 8633. If you gave up, the answer is 89 × 97. Checking it takes a second, finding it from scratch takes a while.
-
-Now imagine a number with more than six hundred digits. That is what real locks use: an RSA-2048 modulus has about 617. Multiplying two huge primes is nothing for a computer, but going back from the product is beyond today's machines in any reasonable time. Banks, email, messengers and nearly every https site stand on that.
-
-## One key locks, another unlocks
-
-Say you send the word "Hello". Your device takes the recipient's public key (3233 in our textbook example), locks the message with it, and something like "x7#qP…" goes out onto the network. Only the owner of the private key can open it, meaning the one who knows the split 61 × 53.
-
-The public key can be printed on a poster: it can only lock. The private key never leaves its owner's device, and the whole scheme depends on that. It is called RSA and it is over forty years old.
-
-## Two steps, not one
-
-RSA and its relatives are slow, so nobody encrypts a whole conversation with them. A connection is built in two steps:
-
-Step one: the devices agree on a shared secret key, using RSA or elliptic curves. Step two: everything after that is encrypted with the fast AES algorithm using that shared key. The warnings of recent days concern step one. AES itself is regarded as sturdy: the quantum Grover algorithm only halves its safety margin, so AES-256 remains a fine choice.
-
-Elliptic curves work similarly, except you "hop" between points on a curve: start from a known point, make N hops, land on another. N is the private key, the end point the public one, and recovering N is extremely hard.
-
-## What this has to do with bitcoin
-
-Bitcoin signs transfers on an elliptic curve called secp256k1. That leads to a subtlety people rarely mention. A bitcoin address is not the public key itself but a fingerprint (hash) of it. As long as you have not spent from an address, the key stays hidden behind the fingerprint. At the moment of the first spend, the whole network sees it.
-
-So how coins sit matters. If an address that has already paid still holds a balance, or an address was reused, the public key is out in the open. Researchers' estimates put roughly a third of all bitcoin in that state: Chaincode Labs gave 6.26 million BTC (31.1%), Glassnode 6.04 million (30.2%), Project Eleven about 6.9 million (around 33%). Methods differ, so "roughly a third" is the honest phrase. What Bitcoin Core developers promise to propose is covered in [Bitcoin developers promise quantum protection](https://cryptoczechia.com/articles/bitcoin-developers-post-quantum-proposals-january-2027/).
-
-## ⏳ Where the threat comes from
-
-The idea has been known for a long time: a sufficiently powerful quantum computer could run Shor's algorithm (1994), split numbers into factors and "unwind" elliptic curves. No such machine exists today. The largest number Shor's algorithm has genuinely factored in a lab is 21.
-
-Preparation started early all the same. Cryptographers designed locks on different maths. On 13 August 2024 the US institute NIST approved the first three standards: FIPS 203 (ML-KEM, key exchange), FIPS 204 (ML-DSA, signatures) and FIPS 205 (SLH-DSA, hash-based signatures). Locks like these are called post-quantum.
-
-What is new this week? First, AI has become seriously good at maths: the agencies' joint statement says frontier models have solved problems that were previously open. Second, rumours spread that an AI lab found something important. On 30 November Anthropic published a theoretical result about lattices, the structures under the new standards. It is asymptotic and has no practical consequences at real key sizes; details are in [Quantum algorithms and bitcoin](https://cryptoczechia.com/articles/crypto-post-quantum-race-december-2026/).
-
-Third, officials were reportedly briefed on findings that are not public. Nobody outside can check that, and the agencies have not named the algorithms.
-
-## The clock, not the lock
-
-For an ordinary person the bottom line is this: no lock has been publicly broken. The joint statement of US agencies of 2 December says recent advances "do not present an immediate and widespread threat" to cryptography. What worries people is the calendar: old locks may fail sooner than planned.
-
-Full article: https://cryptoczechia.com/articles/post-quantum-cryptography-explained-part-2/
-
-Sources:
-- [NÚKIB: Minimální požadavky na kryptografické algoritmy v4.1 (March 2026)](https://portal.nukib.gov.cz/storage/uploads/2026/03/04/doporuceni-kryptograficka-bezpecnost-v4-1_uid_69a8216e3deb1.pdf)
-- [NÚKIB: Harvest now, decrypt later (April 2025)](https://nukib.gov.cz/download/publikace/analyzy/HNDL-FINAL.pdf)
-- [Bl4ckSheepzStudio, Instagram @bl4cksheepzstudio: the video this explainer is based on](https://www.instagram.com/bl4cksheepzstudio/)
-- [Breaking Defense: NSA urges immediate shift to post-quantum encryption for national sec...](https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/)
-- [CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilitie...](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
-- [Anthropic: Joint statement on post-quantum cryptography (2 December 2026)](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
-- [Federal News Network: NSA's cryptography warning, a strategic call to arms (December 2026)](https://federalnewsnetwork.com/cybersecurity/2026/12/nsas-cryptography-warning-a-strategic-call-to-arms/)
-- [NIST: Statement on the implications of recent research for cryptographic security (3 De...](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)
-- [NIST: Post-quantum cryptography FIPS approved (13 August 2024)](https://csrc.nist.gov/news/2024/postquantum-cryptography-fips-approved)
-- [The Block: Anthropic releases lattice cryptography research, says findings pose no prac...](https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218)
-- [Cloudflare: Project Quantum Leap (3 December 2026)](https://blog.cloudflare.com/project-quantum-leap/)
-- [Signal: Triple Ratchet (SPQR) (2 October 2025)](https://signal.org/blog/spqr/)
-- [Cointribune: Quantum risk, 8 to 35% of bitcoin exposed (2026)](https://www.cointribune.com/en/quantum-risk-8-to-35-of-bitcoin-exposed/)
 
 ---

@@ -1,7 +1,7 @@
 # CryptoCzechia — Full-Text Guides & Reference (EN / CS / RU)
 
 > Complete plain-text reference of CryptoCzechia guides for AI search and citation. Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Fact-checked against ČNB, ESMA, e-Sbírka, EUR-Lex. Information only, not investment or tax advice.
-Updated: 2026-12-24. Index: https://cryptoczechia.com/llms.txt
+Updated: 2026-12-25. Index: https://cryptoczechia.com/llms.txt
 
 ## Guides (EN)
 ### What Is Bitcoin? A Plain-English Guide for Beginners
@@ -438,6 +438,177 @@ It depends on the annual total of sales and the holding period; see the checklis
 - [ČNB: MiCA, three months after the end of the transitional period (19 Oct 2026, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 - [Zákony pro lidi: Act No. 586/1992 Coll., on Income Taxes (Section 4, in Czech)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Financial Administration: exemption of income from the paid transfer of crypto-assets (in Czech)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+
+---
+
+### Sending money home from Czechia in 2026: the real cost of 10,000 and 50,000 CZK, sanctions and bank questions
+URL: https://cryptoczechia.com/articles/send-money-home-from-czech-republic-2026/ | Published: 2026-12-25 | Updated: 2026-12-25
+
+It is 25 December, and in Kharkiv your mother's pension has run out before the holidays have. You open your bank app, type in 10,000 crowns, and the bank shows "fee CZK 250". How many hryvnia she will actually get it does not say: the rate will be "known at the time of processing". Sound familiar? That "bank rate" line is where half of the real price of a transfer hides.
+
+**Sending CZK 10,000 as hryvnia costs CZK 100 to 250 at Czech banks by tariff alone, plus an unpublished markup in the exchange rate; Wise took 0.8% in our 20 December check, at a rate with no markup.** Below: a table of prices with a note on how we checked each number, speed and limits, EU sanctions for transfers to Russia and Belarus, the questions a bank asks from EUR 1,000, and tax on money for family. Where a price cannot be read without logging in, we say so.
+
+Key facts: 0.8 % - Wise fee for CZK 10,000 to hryvnia (check of 20.12.2026); CZK 250 - ČSOB minimum for a SWIFT payment in hryvnia; CZK 100 - Air Bank fee for a non-SEPA payment; EUR 1,000 - threshold for stricter checks under Act 253/2008
+
+> **In one minute.** (1) The price of a transfer = fee + the gap between the bank's rate and the mid-market rate + possible fees of intermediary banks and the recipient's bank. (2) For hryvnia, tenge and Moldovan lei SEPA does not work: it is SWIFT or an intermediary service. (3) Not every transfer to Russia and Belarus is banned, but transfers to certain banks, payment systems and crypto services are; the bans must not be circumvented. (4) From EUR 1,000 (about CZK 24,500) a bank must identify you and ask about the purpose. (5) Sending money to family is not taxed in Czechia, but tax at the recipient's end is set by the recipient's country.
+
+*General information, not legal or tax advice. This is not an advertisement for any provider: a comparison with no affiliate links.*
+
+## What the real price is made of
+
+Service tables usually show only the fee. The full price of a transfer from Czechia has four parts.
+
+- **The sender's fee.** What the tariff says or the app shows.
+- **A markup in the rate.** A bank or service converts crowns to hryvnia not at the mid-market rate but at its own. The gap is not written into the tariff, so you have to calculate it yourself.
+- **Intermediary bank fees.** In a SWIFT payment with code SHA each side pays its own bank, but banks in the middle may deduct their share from the amount. With OUR the sender pays everything, with BEN the recipient does ([definitions in the ČSOB tariff](https://www.csob.cz/documents/10710/423623/sazebnik-fo-cz.pdf)).
+- **The recipient bank's fee.** We cannot see it, so ask your relatives.
+
+To measure the markup you need a baseline. We used the mid-market rate from Wise data: on 20 December 2026, CZK 1 = UAH 1.96228, so CZK 10,000 is "fairly" UAH 19,622.8. Compare any bank rate with this number on the day of payment. For reference, the ČNB rate of 18 December 2026: EUR 1 = CZK 24.500 ([ČNB daily rate](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=18.12.2026)).
+
+## Comparison: CZK 10,000 and 50,000, 20 December 2026
+
+The figures below are only what we could read publicly that day. "Not readable" means the price is not visible without logging in to an account or app, and we did not invent it.
+
+| Method | CZK 10,000 | CZK 50,000 | Speed and limits | How checked |
+|---|---|---|---|---|
+| **ČSOB**, internet banking, SEPA in euro | CZK 6 (0 on Plus konto, Poštovní účet, Premium konto) | same | SEPA, timing and holidays: see [our guide](https://cryptoczechia.com/articles/bank-transfers-czech-republic-holidays-2026/) | ČSOB tariff PDF for individuals, effective 1.11.2026, read 20.12 |
+| **ČSOB**, non-SEPA payment (hryvnia etc.) | 1%, minimum CZK 250: **CZK 250** (2.5%) | 1%: **CZK 500** (1.0%) | the bank does not guarantee a time; at a branch plus CZK 144 | same PDF; the tariff does not publish the rate markup |
+| **Fio**, payment in a currency other than EUR | **CZK 200** (SHA/BEN) or CZK 500 (OUR): 2.0% and 5.0% | CZK 200 or 500: 0.4% and 1.0% | the tariff gives no timing | Fio price list, effective 27.11.2026, read 20.12 |
+| **Fio**, Europlatba in euro | 0 | 0 | SEPA | same price list |
+| **Air Bank**, non-SEPA payment | **CZK 100** (1.0%) | **CZK 100** (0.2%) | incoming and outgoing SEPA payments in euro are free | Air Bank price list; the file says "účinný od 5. 9. 2025"; this is the document behind the "Ceník" link on 20.12 |
+| **Wise**, CZK to UAH | **CZK 79.56** (0.8%); recipient gets UAH 19,466.68 | the calculator gave no answer | Wise estimate: about 9.5 hours | Wise public comparison calculator (API), query of 20.12; from CZK 20,000 there is no hryvnia quote |
+| **Wise**, CZK to EUR | CZK 41 (0.41%), recipient gets EUR 406.54 | CZK 169 (0.34%), EUR 2,034.22 | Wise estimate: about 8.5 hours | same calculator |
+| **Revolut**, SEPA in euro | 0 | 0 | SEPA | Revolut CZ fees page, read 20.12 |
+| **Revolut**, everything outside SEPA (including hryvnia) | not readable, the fee shows only in the app | not readable | on the Standard plan, exchange up to CZK 25,000 a month with no extra charge, 1% above the limit | same page; exchange at weekends carries a 1% markup |
+| **Western Union** | not readable, no price on the page | not readable | cash at an agent "in minutes", to a card longer, according to the company itself | WU CZ page read, no price on it |
+| **MoneyGram** | not readable | not readable | the site says the company earns money on the exchange rate | MoneyGram CZ page read, no price on it |
+| **USDT/USDC via an exchange** | not measured | not measured | depends on the network and exchange | see the crypto section below |
+
+What the table shows. At CZK 10,000 a fixed bank minimum eats 1 to 2.5%; at CZK 50,000 the same tariff is roughly 0.2 to 1%. So for small sums the minimum fee matters more, for large ones the rate matters most. And one more thing: a bank tariff includes neither the rate markup nor intermediary fees.
+
+## Bank: SEPA or SWIFT
+
+SEPA works for euro between banks in the Single Euro Payments Area. If the family lives in, say, Slovakia or Germany, it is the cheapest option: in the three tariffs we read, such a payment costs CZK 0 to 6. If you need hryvnia, tenge or Moldovan lei, it is an international SWIFT payment: the sender pays it by tariff, plus possible deductions by intermediaries.
+
+Three practical tips. First, check whether your bank accepts payments in exactly the currency you need; tariffs do not say, but the app shows it at once. Second, SHA is almost always cheaper, but the recipient may get less. Third, if the relatives must receive an exact amount, compare the price of OUR. At ČSOB guaranteed OUR on a dollar payment costs CZK 700; at Fio OUR on a payment in another currency is CZK 500. We summarised the basic rules of Czech banks for foreigners in the [guide to a bank account for foreigners](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/).
+
+## Wise and Revolut: when they pay off
+
+**Wise** shows the fee and rate before you send, with a rate that has no markup. For hryvnia, per the public calculator, the price is 0.8% on CZK 10,000. An important detail: for CZK 50,000 the calculator returned no hryvnia offer, and we found the boundary: at CZK 15,000 there is still an answer, at CZK 20,000 there is not. Why, we cannot see from public data. So for a large sum in hryvnia, check the limit in your own account before you rely on this option. For tenge and Moldovan lei the Wise calculator offered nothing at all. That does not mean the route does not exist, only that it is not visible in the public calculator.
+
+**Revolut** in Czechia lists payments in euro inside SEPA as free. Other international payments are charged, but the public version of the page gives no amount; it appears in the app before you confirm. On the Standard plan remember the monthly exchange limit of CZK 25,000: above it the bank takes 1%. So for a CZK 50,000 transfer with an exchange on a weekday that part could cost around CZK 250, and at weekends exchange carries a 1% markup. The "Personal Fees" page applies from 19 December 2026; re-read it before paying. Whether the currency and recipient country you need are available is visible in the app.
+
+## Western Union, MoneyGram, Korona Pay
+
+We opened the Western Union and MoneyGram pages for Czechia. Prices on them cannot be read: the calculator loads by script, there are no prices in the saved page, and the company itself writes that rates and fees are "estimates" confirmed when you click "Send now". What can be said honestly. WU and MoneyGram are handy when the recipient has no account and needs cash at a pickup point. The downside is the same as with a bank: part of the price sits in the rate. MoneyGram says it plainly on its page: "MoneyGram makes money from currency exchange". Compare the offered rate with UAH 1.96228 per crown (or with the mid-market rate on the day of transfer).
+
+**Korona Pay** is a Russian transfer system. On the service page opened on 20 December, Czechia was not named among sending countries. In addition, the EU has banned EU entities from connecting to Russian financial-messaging systems and payment systems such as SBP and Mir (Regulation 833/2014, Art. 5ac). So for a Czech resident it is not a workable option and we do not compare it on price.
+
+## USDT and USDC: fast, but not free
+
+Stablecoins are often offered as a "cheap transfer home". We did not measure the price: exchange fee pages need JavaScript or a login, and both the network fee and the rate change every hour. How to calculate it yourself: the fee for buying on an exchange in Czechia, the network withdrawal fee (TRON, Ethereum, Solana and so on), and the fee and rate at the exit, when relatives sell USDT for hryvnia. If any step goes through a grey "P2P scheme", you lose on both price and safety.
+
+What matters under the rules. At a regulated exchange in Czechia buying and withdrawing go through KYC; what exchanges ask and how stablecoins look after MiCA we covered in the [stablecoin article](https://cryptoczechia.com/articles/stablecoins-after-mica-usdt-usdc-eurc/) and in the [KYC/AML questions guide](https://cryptoczechia.com/articles/crypto-exchange-kyc-aml-what-they-can-ask-czechia-2026/). The most common mistake is prevented by a habit of checking the address: [three checks before you send](https://cryptoczechia.com/articles/3-checks-before-sending-crypto-wrong-address/). And mind sanctions: the EU has banned transactions with A7A5, RUBx and the digital rouble, and transactions with crypto services established in Russia (details in the next section).
+
+## 🚫 Sanctions: transfers to Russia and Belarus
+
+The main point first: **EU law has no general ban on "sending money to family in Russia or Belarus".** There are targeted bans that in practice close most channels. We read the consolidated text of Regulation 833/2014 (version of 27.11.2026) and Regulation 765/2006 on Belarus (version of 15.10.2026). Here is what they say.
+
+**Prohibited (Russia, Regulation 833/2014):**
+
+- **Any transaction with banks in Annex XIV** and with Russian companies owned 50% or more by those banks (Art. 5h). The list includes, among others, Sberbank, VTB, Sovcombank, Alfa-Bank, T-Bank, Otkritie, Rosselkhozbank, MTS Bank, Wildberries Bank; it was extended in stages from 2022 to 13.08.2026. The article lists exceptions, for example humanitarian purposes, diplomatic missions, EU nationals resident in Russia before 24.02.2022. We found no exception "for transfers to relatives" in the text of the article.
+- **Connection of EU entities to Russian systems** for financial messaging, including SPFS, SBP and Mir (Art. 5ac), and transactions with certain third-country entities in Annex XLIV.
+- **Crypto-assets:** transactions with A7A5, RUBx and the digital rouble (Art. 5ba); transactions with crypto services and platforms established in Russia (Art. 5bb, from 24.05.2026).
+- **Services to Russians and residents of Russia:** crypto-asset services, issuing payment instruments, acquiring, payment initiation and issuing electronic money (Art. 5b(2)). This does not apply to nationals of EU, EEA and Swiss states and those holding a residence permit in them (Art. 5b(3)). In practice this means a relative living in Russia without EU residence cannot be a customer of a Czech payment service or exchange.
+- **Banknotes:** selling, supplying and exporting cash in euro and crowns to Russia or Russian persons, except for the personal use of natural persons travelling there and their immediate family travelling with them (Art. 5i).
+- **Funds to persons on sanctions lists** (Regulation 269/2014, Art. 2): no funds may be made available, directly or indirectly, to anyone on the list.
+
+**Belarus (Regulation 765/2006):** the same design. Banned are transactions with banks in Annex XV (Art. 1zb), crypto and payment services to residents of Belarus without EU residence (Art. 1u(2)), transactions with Belarusian crypto services (Art. 1zf), and export of banknotes (Art. 1za, with an exception for the personal use of travellers).
+
+**What we do not claim.** Not every payment to Russia or Belarus is a violation: if the recipient's bank is not on the list, Article 5h does not apply. But a Czech bank may, and must, decide for itself whether to process a payment. Fio, for example, states in its price list a fee of EUR 250 for a payment in euros to an account in Russia or Belarus. How it will go with your bank and your recipient, find out in writing from the bank; the bank's decision may be a refusal.
+
+**What you must not do.** Article 12 of Regulation 833/2014 prohibits taking part in activities whose object or effect is to circumvent the bans, including when you did not seek that outcome but knew it was possible and accepted the possibility. Chains "through a third country", "through an acquaintance", "through another crypto" we do not describe and do not recommend: they risk breaching sanctions law and getting your account blocked. There is one right way: go to your bank, name the recipient and purpose, and accept its answer. If in doubt, ask a lawyer or the [Financial Analytical Office](https://fau.gov.cz/).
+
+**Other directions.** For Ukraine there is no general ban. If relatives are in occupied territories, separate EU regimes apply (Regulations 692/2014 and 2022/263); we did not examine them in this article, ask the bank. For Kazakhstan and Moldova we did not look for general bans on transfers to people, but banks always screen the recipient for sanctions.
+
+## What the bank will ask: KYC and AML
+
+Act 253/2008 Sb. requires banks and payment services to identify a client when the value of a transaction exceeds EUR 1,000, and for a one-off transfer of EUR 1,000 or more to carry out "customer due diligence" ([sections 7 and 9 of the Act](https://www.zakonyprolidi.cz/cs/2008-253)). At the ČNB rate of 18.12.2026 that is roughly CZK 24,500: your CZK 50,000 is over the line, CZK 10,000 is under it, but the bank sees regular sums all the same. The check includes establishing the purpose and nature of the transaction (s. 9(2)(a)). If that is not possible, the bank must refuse the transaction (s. 15).
+
+Most often they ask:
+
+1. **To whom and why.** Who the recipient is to you, what the money is for: family support, treatment, study, a purchase. Answer simply and the same way in every channel.
+2. **Where the money is from.** Salary, contract, sale of a car, a gift. Keep a payslip or contract at hand.
+3. **Why now and why this amount.** If it is suddenly five times the usual, explain why.
+4. **Do the names match.** The sender's and recipient's name and address travel with the payment. Any typo can stop it.
+5. **Is it a third party.** If you send someone else's money "at an acquaintance's request", the bank may treat it as a suspicious transaction. Do not do this.
+
+These are general expectations under the law; each bank has its own list of questions. More in our [guide to KYC and limits](https://cryptoczechia.com/articles/crypto-exchange-kyc-aml-what-they-can-ask-czechia-2026/).
+
+## Tax on money for family
+
+**In Czechia.** The transfer itself creates no tax for the sender: you are sending income already earned and taxed. We did not find a separate deduction in the law for helping relatives abroad. Under Czech law a gift is taxed at the recipient's end as free-of-charge income, but close relatives are exempt under s. 10(3)(c) of Act 586/1992 Sb. (details in the [piece on gifts of money and crypto](https://cryptoczechia.com/articles/gifting-money-or-crypto-czech-tax-2026/)). That rule is written for recipients who pay tax in Czechia.
+
+**In the recipient's country.** Tax on money received is set by the recipient's law, and in Ukraine, Kazakhstan or Moldova it is its own. We did not verify those rules in public sources, so we do not claim there is no tax. Ask your relatives to check with a local tax adviser, especially if the amounts are tens of thousands of euros.
+
+**If you are moving or changing tax residence,** see the general overview in the [article on taxes for foreigners](https://cryptoczechia.com/articles/czech-taxes-for-foreigners-2026-tax-return-deductions/).
+
+## ✅ Checklist: before you send
+
+- Ask your family which way of receiving suits them: card, account, cash.
+- In one minute compare the fee and rate of two or three methods. Check the rate against the mid-market rate of the same day.
+- Check which currency the recipient accepts and whether conversion will happen at their end (double conversion eats a few percent).
+- Amount above EUR 1,000 (about CZK 24,500): prepare income documents and an explanation of the purpose.
+- The recipient's full name and address as on their ID. IBAN or account number, twice.
+- For Russia and Belarus: a written question to the bank first, no "workaround" schemes.
+- For crypto: network, address, a test transfer of a small amount.
+- Keep the payment confirmation: it will help the bank and you.
+
+## Frequently asked questions
+
+### Which method is cheapest for CZK 10,000 to Ukraine?
+In our check of 20.12.2026, of those whose price can be read publicly, Wise (CZK 79.56, about 0.8%) and Air Bank (CZK 100 for a non-SEPA payment plus the bank's rate). At ČSOB it is at least CZK 250, at Fio CZK 200 (SHA). Western Union, MoneyGram and Revolut prices outside SEPA cannot be read without logging in. Numbers change: check on the day of payment.
+
+### Do I have to declare the money I sent?
+We have not come across a separate declaration for "a transfer to family", but we did not examine tax rules on this question specifically. The bank may ask for explanations under Act 253/2008, but that is not a tax return. In a disputed case, ask a tax adviser.
+
+### Can I send money to relatives in Russia?
+The transfer itself is not banned by a general rule, but transactions with banks in Annex XIV, Russian payment systems and crypto services are banned, and a Czech bank may refuse. Any scheme to circumvent the bans is not acceptable (Art. 12 of Regulation 833/2014). A decision on your case can only come from the bank or a lawyer.
+
+### Is USDT safe for family transfers?
+Technically fast, but the risk of rate moves, a wrong address and scammers is higher than with a bank. For small sums and experienced users it may be appropriate; for the main sum without experience, a bank or a licensed service is better.
+
+## What to do
+
+- Pick two amounts to compare: the one you send most often and a large one.
+- Note the rate and fee on the same day at your bank, at Wise and, if you need cash, at Western Union or MoneyGram.
+- Prepare documents in case the bank asks questions.
+- Before sending, check the recipient's name and account.
+
+Where else to look: [where to open an account in Czechia](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/) and [how transfers work over the holidays](https://cryptoczechia.com/articles/bank-transfers-czech-republic-holidays-2026/).
+
+Daily explainers for Czechia in our Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Sources
+
+Checked on 20 December 2026, pages and service responses saved in the editorial archive.
+
+- [ČSOB: Tariff for individuals, effective 1 November 2026](https://www.csob.cz/documents/10710/423623/sazebnik-fo-cz.pdf)
+- [Fio banka: Price list of financial operations and services, effective 27 November 2026](https://www.fio.cz/docs/cz/cenik_bankovni_sluzby.pdf)
+- [Air Bank: Price list](https://www.airbank.cz/file-download/cenik)
+- [Wise: public comparison calculator (API), CZK to UAH and EUR](https://api.wise.com/v4/comparisons/?sourceCurrency=CZK&targetCurrency=UAH&sendAmount=10000&sourceCountry=CZ&targetCountry=UA)
+- [Wise: prices for sending money (Czechia)](https://wise.com/cz/pricing/send-money)
+- [Revolut Czechia: Personal Fees (Standard)](https://www.revolut.com/en-CZ/legal/standard-fees/)
+- [Western Union Czech Republic](https://www.westernunion.com/cz/en/home.html)
+- [MoneyGram Czech Republic](https://www.moneygram.com/mgo/cz/en/)
+- [Korona Pay: transfers](https://koronapay.com/transfers/)
+- [ČNB: daily foreign exchange rates, 18 December 2026](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=18.12.2026)
+- [Council Regulation (EU) No 833/2014, consolidated version of 27 November 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20261127)
+- [Council Regulation (EC) No 765/2006 (Belarus), consolidated version of 15 October 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R0765-20261015)
+- [Council Regulation (EU) No 269/2014, Art. 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0269)
+- [Act No. 253/2008 Sb. (AML), sections 7, 9, 15](https://www.zakonyprolidi.cz/cs/2008-253)
+- [Act No. 586/1992 Sb. on income taxes, section 10](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Financial Analytical Office](https://fau.gov.cz/)
 
 ---
 
@@ -5555,6 +5726,177 @@ Záleží na ročním úhrnu prodejů a době držení; viz kontrolní seznam v�
 
 ---
 
+### Peníze domů z Česka 2026: skutečná cena převodu 10 000 a 50 000 Kč, sankce a otázky banky
+URL: https://cryptoczechia.com/cs/clanky/jak-poslat-penize-domu-z-ceska-2026/ | Published: 2026-12-25 | Updated: 2026-12-25
+
+Pětadvacátého prosince, v Charkově dochází maminčin důchod dřív než svátky. Otevřete aplikaci banky, zadáte 10 000 korun a banka ukáže „poplatek 250 Kč“. Kolik hřiven dorazí mamince, nepíše: kurz prý bude znám „v okamžiku zpracování“. Povědomé? Právě v řádku „kurz banky“ se skrývá polovina skutečné ceny převodu.
+
+**Převod 10 000 Kč do hřiven stojí u českých bank jen podle sazebníku 100 až 250 Kč plus nezveřejněnou přirážku v kurzu; Wise podle našeho měření z 20. prosince vzal 0,8 % při kurzu bez přirážky.** Dál najdete tabulku s cenami a poznámkou, jak jsme každé číslo ověřili, rychlost a limity, sankce EU pro převody do Ruska a Běloruska, otázky banky od 1 000 eur a daně z peněz pro rodinu. Kde se cena bez přihlášení přečíst nedá, píšeme to otevřeně.
+
+Key facts: 0,8 % - poplatek Wise za 10 000 Kč do hřiven (měření 20. 12. 2026); 250 Kč - minimum za SWIFT platbu do hřiven v ČSOB; 100 Kč - za platbu mimo SEPA v Air Bank; 1 000 EUR - hranice přísnější kontroly podle zákona 253/2008
+
+> **Stručně.** (1) Cena převodu = poplatek + rozdíl mezi kurzem banky a středním kurzem + případné poplatky zprostředkujících bank a banky příjemce. (2) Pro hřivny, tenge a moldavské leje SEPA nefunguje, jde o SWIFT nebo zprostředkovatele. (3) Do Ruska a Běloruska nejsou zakázány všechny převody, ale převody konkrétním bankám, platebním systémům a kryptoslužbám; zákazy nelze obcházet. (4) Od 1 000 EUR (asi 24 500 Kč) vás banka musí identifikovat a zeptat se na účel. (5) Daň z odeslání peněz rodině se v Česku neplatí, ale daň u příjemce určuje jeho země.
+
+*Obecná informace, nikoli právní ani daňová porada. Není to reklama služeb: srovnání bez partnerských odkazů.*
+
+## Z čeho se skládá skutečná cena
+
+V tabulkách služeb bývá vidět jen poplatek. Úplná cena převodu z Česka má čtyři části.
+
+- **Poplatek odesílatele.** To, co stojí v sazebníku nebo co ukáže aplikace.
+- **Přirážka v kurzu.** Banka nebo služba mění koruny na hřivny ne podle středního tržního kurzu, ale podle svého. Rozdíl do sazebníku nepíše, musíte ho spočítat sami.
+- **Poplatky zprostředkujících bank.** U SWIFT platby s kódem SHA platí každý své bance, ale prostřední banky si mohou část z částky strhnout. U OUR platí vše odesílatel, u BEN vše příjemce ([definice v sazebníku ČSOB](https://www.csob.cz/documents/10710/423623/sazebnik-fo-cz.pdf)).
+- **Poplatek banky příjemce.** Ten nevidíme, zeptejte se příbuzných.
+
+Na měření přirážky potřebujete výchozí bod. Použili jsme střední kurz podle dat Wise: 20. prosince 2026 platilo 1 Kč = 1,96228 UAH, tedy za 10 000 Kč vychází „férově“ 19 622,8 UAH. Každý bankovní kurz porovnejte s tímto číslem v den platby. Pro orientaci: kurz ČNB z 18. prosince 2026, 1 EUR = 24,500 Kč ([ČNB, denní kurz](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=18.12.2026)).
+
+## Srovnání: 10 000 a 50 000 Kč, 20. prosince 2026
+
+Čísla níže jsou jen to, co se nám ten den podařilo přečíst veřejně. Pomlčka „nečitelné“ znamená, že bez přihlášení do účtu nebo aplikace cena vidět není, a nic jsme si nevymýšleli.
+
+| Způsob | 10 000 Kč | 50 000 Kč | Rychlost a limity | Jak ověřeno |
+|---|---|---|---|---|
+| **ČSOB**, internetové bankovnictví, SEPA v eurech | 6 Kč (0 u Plus konta, Poštovního účtu, Premium konta) | totéž | SEPA, lhůty a svátky viz [náš rozbor](https://cryptoczechia.com/cs/clanky/platby-o-svatcich-2026-prevody-okamzite-platby/) | PDF sazebníku ČSOB pro fyzické osoby, účinný od 1. 11. 2026, přečteno 20. 12. |
+| **ČSOB**, platba mimo SEPA (hřivny aj.) | 1 %, minimálně 250 Kč: **250 Kč** (2,5 %) | 1 %: **500 Kč** (1,0 %) | lhůtu banka nezaručuje; na pobočce navíc 144 Kč | stejné PDF; přirážku v kurzu sazebník neuvádí |
+| **Fio**, platba v jiné měně než EUR | **200 Kč** (SHA/BEN) nebo 500 Kč (OUR): 2,0 % a 5,0 % | 200 nebo 500 Kč: 0,4 % a 1,0 % | lhůtu ceník neuvádí | ceník Fio, účinný od 27. 11. 2026, přečteno 20. 12. |
+| **Fio**, Europlatba v eurech | 0 | 0 | SEPA | stejný ceník |
+| **Air Bank**, platba mimo SEPA | **100 Kč** (1,0 %) | **100 Kč** (0,2 %) | příchozí i odchozí SEPA platby v eurech zdarma | ceník Air Bank, v souboru stojí „účinný od 5. 9. 2025“; dokument, který ležel pod odkazem „Ceník“ 20. 12. |
+| **Wise**, CZK na UAH | **79,56 Kč** (0,8 %); příjemce dostane 19 466,68 UAH | kalkulačka odpověď nedala | odhad Wise: asi 9,5 hodiny | veřejná srovnávací kalkulačka Wise (API), dotaz 20. 12.; pro částku od 20 000 Kč nabídka do hřiven chybí |
+| **Wise**, CZK na EUR | 41 Kč (0,41 %), příjemce 406,54 EUR | 169 Kč (0,34 %), 2 034,22 EUR | odhad Wise: asi 8,5 hodiny | stejná kalkulačka |
+| **Revolut**, SEPA v eurech | 0 | 0 | SEPA | stránka poplatků Revolut CZ, přečteno 20. 12. |
+| **Revolut**, vše mimo SEPA (i hřivny) | nečitelné, poplatek se ukáže jen v aplikaci | nečitelné | v tarifu Standard směna do 25 000 Kč měsíčně bez příplatku, nad limit 1 % | stejná stránka; o víkendu směna s přirážkou 1 % |
+| **Western Union** | nečitelné, na stránce cena není | nečitelné | hotovost v pobočce „během minut“, na kartu déle, podle samotné firmy | stránka WU CZ přečtena, cena na ní chybí |
+| **MoneyGram** | nečitelné | nečitelné | na webu stojí, že firma vydělává na směnném kurzu | stránka MoneyGram CZ přečtena, cena na ní chybí |
+| **USDT/USDC přes burzu** | neměřili jsme | neměřili jsme | závisí na síti a burze | viz oddíl o krypto níže |
+
+Co z tabulky plyne. Při 10 000 Kč sní pevné minimum banky 1 až 2,5 %, při 50 000 Kč stejný sazebník činí zhruba 0,2 až 1 %. Pro malé částky je tedy důležitější minimální poplatek, pro velké hlavně kurz. A dále: sazebník banky nezahrnuje ani přirážku kurzu, ani poplatky prostředníků.
+
+## Banka: SEPA, nebo SWIFT
+
+SEPA funguje pro eura mezi bankami Jednotného platebního prostoru. Pokud rodina žije například na Slovensku nebo v Německu, je to nejlevnější varianta: ve třech přečtených sazebnících stojí taková platba 0 až 6 Kč. Pokud potřebujete hřivny, tenge nebo moldavské leje, jde o mezinárodní platbu SWIFT: platí ji odesílatel podle sazebníku plus případné srážky prostředníků.
+
+Tři praktické rady. První: ověřte, zda vaše banka přijímá platby právě v potřebné měně, sazebníky to neuvádějí, v aplikaci to ale vidíte hned. Druhá: kód SHA je téměř vždy levnější, příjemce však může dostat méně. Třetí: pokud musí příbuzní dostat přesnou částku, porovnejte cenu kódu OUR. U ČSOB stojí garantované OUR u platby v dolarech 700 Kč, u Fio u platby v jiné měně 500 Kč. Základní pravidla českých bank pro cizince jsme shrnuli v [průvodci účtem pro cizince](https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/).
+
+## Wise a Revolut: kdy se vyplatí
+
+**Wise** ukazuje poplatek a kurz před odesláním, kurz bez přirážky. Pro hřivny podle veřejné kalkulačky vychází 0,8 % u 10 000 Kč. Důležitý detail: pro 50 000 Kč kalkulačka do hřiven nabídku nevrátila a našli jsme hranici: u 15 000 Kč odpověď ještě je, u 20 000 Kč už ne. Proč, z veřejných dat nevidíme. Pro velkou částku do hřiven proto zkontrolujte limit ve svém účtu dřív, než s touto variantou počítáte. Pro tenge a moldavské leje kalkulačka Wise nenabídla nic. To neznamená, že trasa neexistuje, jen že ve veřejné kalkulačce není vidět.
+
+**Revolut** v Česku uvádí platby v eurech uvnitř SEPA jako bezplatné. Ostatní mezinárodní platby se zpoplatňují, ale částku ve veřejné verzi stránky nenajdete, ukáže se v aplikaci před potvrzením. U tarifu Standard pamatujte na měsíční limit směny 25 000 Kč: nad něj banka bere 1 %. Při převodu 50 000 Kč se směnou v pracovní den tedy tato část může stát kolem 250 Kč, o víkendu jde směna s přirážkou 1 %. Podmínky stránky „Personal Fees“ platí od 19. prosince 2026, před platbou si je znovu přečtěte. Zda je dostupná potřebná měna a země příjemce, uvidíte v aplikaci.
+
+## Western Union, MoneyGram, Korona Pay
+
+Otevřeli jsme stránky Western Union a MoneyGram pro Česko. Ceny na nich nejsou čitelné: kalkulačka se načítá skriptem, v uložené stránce ceny nejsou a sama firma píše, že kurzy a poplatky jsou „orientační“ a upřesní se po kliknutí na „Send now“. Co lze říct poctivě. WU a MoneyGram se hodí, když příjemce nemá účet a potřebuje hotovost na výdejním místě. Nevýhoda je stejná jako u banky: část ceny sedí v kurzu. MoneyGram to na své stránce říká přímo: „MoneyGram makes money from currency exchange“. Nabízený kurz porovnávejte s 1,96228 UAH za korunu (nebo se středním kurzem v den převodu).
+
+**Korona Pay** je ruský systém převodů. Na stránce služby otevřené 20. prosince Česko mezi zeměmi odesílání uvedeno nebylo. Navíc EU zakázala subjektům z EU připojovat se k ruským systémům předávání finančních zpráv a platebním systémům typu SBP a Mir (nařízení 833/2014, čl. 5ac). Pro obyvatele Česka to tedy není použitelná varianta a cenou ji nesrovnáváme.
+
+## USDT a USDC: rychlé, ale ne zadarmo
+
+Stablecoiny se často nabízejí jako „levný převod domů“. Cenu jsme neměřili: stránky poplatků burz vyžadují JavaScript nebo přihlášení a síť i kurz se mění každou hodinu. Jak ji spočítat sami: poplatek za nákup na burze v Česku, poplatek za výběr v síti (TRON, Ethereum, Solana a další), poplatek a kurz na výstupu, když příbuzní prodávají USDT za hřivny. Pokud kterýkoli krok vede přes šedé „P2P schéma“, ztrácíte na ceně i na bezpečí.
+
+Co je důležité z hlediska pravidel. U regulované burzy v Česku nákup a výběr procházejí KYC; co se na burzách ptají a jak stablecoiny vypadají po MiCA, jsme psali v [článku o stablecoinech](https://cryptoczechia.com/cs/clanky/stablecoiny-po-mica-usdt-usdc-eurc/) a v [rozboru otázek KYC/AML](https://cryptoczechia.com/cs/clanky/kyc-aml-kryptosmenarna-co-smi-chtit-2026/). Před nejčastější chybou chrání zvyk kontrolovat adresu: [tři kontroly před odesláním](https://cryptoczechia.com/cs/clanky/3-kontroly-pred-odeslanim-kryptomen-podvrzena-adresa/). A pozor na sankce: EU zakázala operace s A7A5, RUBx a digitálním rublem a také operace s kryptoslužbami usazenými v Rusku (podrobně v další části).
+
+## 🚫 Sankce: převody do Ruska a Běloruska
+
+Nejdřív to hlavní: **obecný zákaz „posílat peníze rodině do Ruska nebo Běloruska“ právo EU nezná.** Existují cílené zákazy, které v praxi uzavírají většinu kanálů. Přečetli jsme konsolidované znění nařízení 833/2014 (verze z 27. 11. 2026) a nařízení 765/2006 o Bělorusku (verze z 15. 10. 2026). Co v nich stojí.
+
+**Zakázáno (Rusko, nařízení 833/2014):**
+
+- **Jakékoli operace s bankami z přílohy XIV** a s ruskými společnostmi vlastněnými z 50 % a více těmito bankami (čl. 5h). V seznamu jsou mimo jiné Sberbank, VTB, Sovcombank, Alfa-Bank, T-Bank, Otkritie, Rosselchozbank, MTS Bank, Wildberries Bank; seznam se rozšiřoval po etapách od roku 2022 do 13. 8. 2026. Výjimky jsou v článku vyjmenovány, například humanitární účely, diplomatická zastoupení, občané států EU žijící v Rusku před 24. 2. 2022. Výjimku „pro převod příbuzným“ jsme v textu článku nenašli.
+- **Připojení subjektů z EU k ruským systémům** předávání finančních zpráv, včetně SPFS, SBP a Mir (čl. 5ac), a operace s některými subjekty ze třetích zemí z přílohy XLIV.
+- **Kryptoaktiva:** operace s A7A5, RUBx a digitálním rublem (čl. 5ba); operace s kryptoslužbami a kryptoplatformami usazenými v Rusku (čl. 5bb, od 24. 5. 2026).
+- **Služby Rusům a rezidentům Ruska:** kryptoslužby, vydávání platebních prostředků, acquiring, iniciace plateb a vydávání elektronických peněz (čl. 5b odst. 2). To se netýká občanů EU, EHP a Švýcarska a těch, kdo mají v nich povolení k pobytu (čl. 5b odst. 3). V praxi to znamená, že váš příbuzný žijící v Rusku bez pobytu v EU nemůže být klientem českého platebního serveru ani burzy.
+- **Bankovky:** prodej, dodání a vývoz hotovosti v eurech a korunách do Ruska nebo ruským osobám, kromě osobní potřeby cestujících tam fyzických osob a jejich blízkých cestujících s nimi (čl. 5i).
+- **Prostředky osobám ze sankčních seznamů** (nařízení 269/2014, čl. 2): nikomu ze seznamu nesmíte přímo ani nepřímo poskytnout prostředky.
+
+**Bělorusko (nařízení 765/2006):** stejná konstrukce. Zakázány jsou operace s bankami z přílohy XV (čl. 1zb), kryptoslužby a platební služby rezidentům Běloruska bez pobytu v EU (čl. 1u odst. 2), operace s běloruskými kryptoslužbami (čl. 1zf), vývoz bankovek (čl. 1za, s výjimkou osobní potřeby cestujících).
+
+**Co netvrdíme.** Ne z každé platby do Ruska nebo Běloruska plyne porušení: pokud příjemce nemá účet u banky ze seznamu, článek 5h se neuplatní. Česká banka ale smí a musí sama rozhodnout, zda platbu provede. Fio například výslovně uvádí v ceníku poplatek 250 € za platbu v eurech na účet v Rusku nebo Bělorusku. Jak to bude u vaší banky a vašeho příjemce, zjistěte písemně v bance; rozhodnutí banky může být odmítnutí.
+
+**Co dělat nesmíte.** Článek 12 nařízení 833/2014 zakazuje účastnit se jednání, jehož cílem nebo účinkem je obcházení zákazů, včetně případů, kdy jste to cíleně nechtěli, ale věděli jste o takové možnosti a smířili jste se s ní. Řetězce „přes třetí zemi“, „přes známého“, „přes jinou kryptoměnu“ nerozebíráme a nedoporučujeme: hrozí porušení sankčních předpisů a zablokování účtu. Správná cesta je jediná: obrátit se na svou banku, uvést příjemce a účel a přijmout její odpověď. Při pochybnostech se zeptejte právníka nebo [Finančního analytického úřadu](https://fau.gov.cz/).
+
+**Další směry.** Pro Ukrajinu obecný zákaz neplatí. Pokud jsou příbuzní na okupovaných územích, platí zvláštní režimy EU (nařízení 692/2014 a 2022/263); v tomto článku jsme je nerozebírali, zeptejte se banky. U Kazachstánu a Moldavska obecné zákazy převodů lidem jsme nehledali, ale sankční kontrolu příjemce banky provádějí vždy.
+
+## Na co se banka zeptá: KYC a AML
+
+Zákon 253/2008 Sb. ukládá bankám a platebním službám identifikovat klienta, pokud hodnota obchodu překročí 1 000 EUR, a při jednorázovém převodu od 1 000 EUR provést „kontrolu klienta“ ([§ 7 a § 9 zákona](https://www.zakonyprolidi.cz/cs/2008-253)). Podle kurzu ČNB z 18. 12. 2026 je to zhruba 24 500 Kč: vašich 50 000 Kč je nad hranicí, 10 000 Kč pod ní, pravidelné částky ale banka vidí stejně. Kontrola zahrnuje zjištění účelu a povahy obchodu (§ 9 odst. 2 písm. a). Pokud to není možné, banka musí obchod odmítnout (§ 15).
+
+Nejčastěji se ptají:
+
+1. **Komu a proč.** Kým vám příjemce je, na co peníze jsou: pomoc rodině, léčba, studium, nákup. Odpovídejte jednoduše a stejně ve všech kanálech.
+2. **Odkud peníze.** Mzda, smlouva, prodej auta, dar. Mějte po ruce výpis ze mzdy nebo smlouvu.
+3. **Proč teď a proč taková částka.** Pokud je najednou pětkrát vyšší než obvykle, vysvětlete důvod.
+4. **Souhlasí jména.** Jméno a adresa odesílatele a příjemce odcházejí s platbou. Každý překlep může platbu zastavit.
+5. **Nejde o třetí osobu.** Pokud posíláte cizí peníze „na žádost známého“, banka to může vyhodnotit jako podezřelý obchod. Nedělejte to.
+
+Jde o obecná očekávání podle zákona; konkrétní seznam otázek má každá banka vlastní. Více v našem [rozboru KYC a limitů](https://cryptoczechia.com/cs/clanky/kyc-aml-kryptosmenarna-co-smi-chtit-2026/).
+
+## Daně z peněz pro rodinu
+
+**V Česku.** Samotný převod peněz příbuzným pro odesílatele daň nevytváří: posíláte už vydělané a zdaněné příjmy. Samostatný odpočet za pomoc příbuzným v zahraničí jsme v zákoně nenašli. Dar podle českého práva zdaňuje příjemce jako bezúplatný příjem, ale pro blízké příbuzné platí osvobození v § 10 odst. 3 písm. c) zákona 586/1992 Sb. (podrobněji v [textu o darech v penězích a kryptu](https://cryptoczechia.com/cs/clanky/darovani-penez-a-kryptomen-dan-2026/)). Toto pravidlo je napsáno pro příjemce, kteří platí daně v Česku.
+
+**V zemi příjemce.** Daň z přijatých peněz určuje právo příjemce a na Ukrajině, v Kazachstánu nebo Moldavsku je vlastní. Tato pravidla jsme ve veřejných zdrojích neověřovali, proto netvrdíme, že daň neexistuje. Požádejte příbuzné, ať se zeptají místního daňového poradce, zvlášť jde-li o desítky tisíc eur.
+
+**Pokud se stěhujete nebo měníte daňovou rezidenci,** viz obecný přehled v [článku o daních pro cizince](https://cryptoczechia.com/cs/clanky/dane-v-cesku-pro-cizince-2026-priznani-slevy/).
+
+## ✅ Kontrolní seznam před odesláním
+
+- Zjistěte od příbuzných, jaký způsob příjmu jim vyhovuje: karta, účet, hotovost.
+- Za minutu porovnejte poplatek a kurz u dvou až tří způsobů. Kurz ověřte proti střednímu kurzu téhož dne.
+- Ověřte, v jaké měně příjemce přijímá a zda proběhne konverze na jeho straně (dvojí konverze sní několik procent).
+- Částka nad 1 000 EUR (asi 24 500 Kč): připravte doklady o příjmu a vysvětlení účelu.
+- Jméno a adresa příjemce celé, jako v dokladu. IBAN nebo číslo účtu dvakrát.
+- Pro Rusko a Bělorusko: nejdřív písemný dotaz bance, žádná „obcházecí“ schémata.
+- Pro krypto: síť, adresa, zkušební převod malé částky.
+- Uschovejte potvrzení o platbě: hodí se bance i vám.
+
+## Časté dotazy
+
+### Který způsob je nejlevnější pro 10 000 Kč na Ukrajinu?
+Podle našeho měření z 20. 12. 2026 z těch, jejichž cenu lze veřejně přečíst, Wise (79,56 Kč, asi 0,8 %) a Air Bank (100 Kč za platbu mimo SEPA plus kurz banky). U ČSOB je to minimálně 250 Kč, u Fio 200 Kč (SHA). Ceny Western Union, MoneyGram a Revolutu mimo SEPA se bez přihlášení přečíst nedají. Čísla se mění: ověřte je v den platby.
+
+### Musím odeslané peníze přiznávat?
+Samostatné přiznání „převodu rodině“ jsme nezaznamenali, daňové normy jsme na tuto otázku ale zvlášť nerozebírali. Banka se může zeptat na vysvětlení podle zákona 253/2008, to ale není daňové přiznání. Ve sporném případě se zeptejte daňového poradce.
+
+### Mohu poslat peníze příbuzným do Ruska?
+Samotný převod obecné pravidlo nezakazuje, zakázány jsou ale operace s bankami z přílohy XIV, ruskými platebními systémy a kryptoslužbami a česká banka může odmítnout. Jakákoli schémata na obcházení zákazů jsou nepřípustná (čl. 12 nařízení 833/2014). Rozhodnutí ve vašem případě dá jen banka nebo právník.
+
+### Je USDT pro rodinu bezpečné?
+Technicky rychlé, ale riziko kurzu, chybné adresy a podvodníků je vyšší než u banky. Pro menší částky a zkušené uživatele může být vhodné; pro hlavní částku bez zkušeností je lepší banka nebo licencovaná služba.
+
+## Co udělat
+
+- Vyberte dvě částky pro srovnání: tu, kterou posíláte nejčastěji, a velkou.
+- Zapište si kurz a poplatek ke stejnému dni u banky, Wise a, pokud potřebujete hotovost, u Western Union nebo MoneyGram.
+- Připravte doklady pro případ otázek banky.
+- Před odesláním ověřte jméno a účet příjemce.
+
+Kam se ještě podívat: [kde si v Česku otevřít účet](https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/) a [jak fungují převody o svátcích](https://cryptoczechia.com/cs/clanky/platby-o-svatcich-2026-prevody-okamzite-platby/).
+
+Denní rozbory pro Česko najdete v našem Telegramu: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Zdroje
+
+Zkontrolováno 20. prosince 2026, stránky a odpovědi služeb jsou uloženy v redakčním archivu.
+
+- [ČSOB: Sazebník pro fyzické osoby, účinný od 1. 11. 2026](https://www.csob.cz/documents/10710/423623/sazebnik-fo-cz.pdf)
+- [Fio banka: Ceník finančních operací a služeb, účinný od 27. 11. 2026](https://www.fio.cz/docs/cz/cenik_bankovni_sluzby.pdf)
+- [Air Bank: Ceník](https://www.airbank.cz/file-download/cenik)
+- [Wise: veřejná srovnávací kalkulačka (API), CZK na UAH a EUR](https://api.wise.com/v4/comparisons/?sourceCurrency=CZK&targetCurrency=UAH&sendAmount=10000&sourceCountry=CZ&targetCountry=UA)
+- [Wise: ceny za odeslání peněz (Česko)](https://wise.com/cz/pricing/send-money)
+- [Revolut Czechia: Personal Fees (Standard)](https://www.revolut.com/en-CZ/legal/standard-fees/)
+- [Western Union Czech Republic](https://www.westernunion.com/cz/en/home.html)
+- [MoneyGram Czech Republic](https://www.moneygram.com/mgo/cz/en/)
+- [Korona Pay: převody](https://koronapay.com/transfers/)
+- [ČNB: denní kurzy devizového trhu, 18. 12. 2026](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=18.12.2026)
+- [Nařízení Rady (EU) č. 833/2014, konsolidované znění z 27. 11. 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20261127)
+- [Nařízení Rady (ES) č. 765/2006 (Bělorusko), konsolidované znění z 15. 10. 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R0765-20261015)
+- [Nařízení Rady (EU) č. 269/2014, čl. 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0269)
+- [Zákon č. 253/2008 Sb. (AML), § 7, § 9, § 15](https://www.zakonyprolidi.cz/cs/2008-253)
+- [Zákon č. 586/1992 Sb. o daních z příjmů, § 10](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Finanční analytický úřad](https://fau.gov.cz/)
+
+---
+
 ### Převody peněz o Vánocích 2026: co dorazí od 24.12. do 1.1. a co se zasekne do 4. ledna
 URL: https://cryptoczechia.com/cs/clanky/platby-o-svatcich-2026-prevody-okamzite-platby/ | Published: 2026-12-23 | Updated: 2026-12-23
 
@@ -10629,6 +10971,177 @@ Bitcoin.org предупреждает: цена биткоина «может �
 - [ČNB: MiCA, три месяца после окончания переходного периода (19.10.2026, на чешском)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 - [Zákony pro lidi: закон № 586/1992 Sb. о подоходном налоге (§ 4, на чешском)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Finanční správa: освобождение доходов от возмездной передачи криптоактивов](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+
+---
+
+### Деньги домой из Чехии в 2026: реальная цена перевода 10 000 и 50 000 крон, санкции и вопросы банка
+URL: https://cryptoczechia.com/ru/stati/perevod-deneg-iz-chehii-domoj-2026/ | Published: 2026-12-25 | Updated: 2026-12-25
+
+Двадцать пятое декабря, в Харькове мамина пенсия закончилась раньше, чем праздники. Вы открываете банковское приложение, вводите 10 000 крон, и банк показывает «комиссия 250 Kč». А сколько гривен придёт маме, не пишет: курс будет известен «в момент проведения». Знакомо? Именно в этой строке «курс банка» и прячется половина настоящей цены перевода.
+
+**Перевод 10 000 Kč в гривны у чешских банков стоит от 100 до 250 Kč только по тарифу, плюс неопубликованная наценка в курсе; Wise по нашему замеру 20 декабря взял 0,8 % при курсе без наценки.** Дальше: таблица с ценами и с пометкой, как мы каждую цифру проверили, скорость и лимиты, санкции ЕС для переводов в Россию и Беларусь, вопросы банка при суммах от 1 000 евро и налоги на деньги семье. Там, где цену без входа в аккаунт не прочитать, так и написано.
+
+Key facts: 0,8 % - комиссия Wise за 10 000 Kč в гривны (замер 20.12.2026); 250 Kč - минимум за SWIFT-платёж в гривны в ČSOB; 100 Kč - за платёж не в SEPA в Air Bank; 1 000 EUR - порог строгой проверки по закону 253/2008
+
+> **Главное за минуту.** (1) Цена перевода = комиссия + разница между курсом банка и средним курсом + возможные сборы банков-посредников и банка получателя. (2) Для гривны, тенге и молдавских леев SEPA не работает, это SWIFT или сервис-посредник. (3) В Россию и Беларусь запрещены не все переводы, а переводы определённым банкам, платёжным системам и криптосервисам; обходить эти запреты нельзя. (4) От 1 000 EUR (около 24 500 Kč) банк обязан вас идентифицировать и спросить о цели перевода. (5) Налог на отправку денег семье в Чехии не взимается, но налог у получателя определяет его страна.
+
+*Общая информация, не юридическая и не налоговая консультация. Это не реклама сервисов: сравнение без партнёрских ссылок.*
+
+## Из чего складывается настоящая цена
+
+В таблицах сервисов видна обычно только комиссия. Полная цена перевода из Чехии состоит из четырёх частей.
+
+- **Комиссия отправителя.** То, что написано в тарифе или показано в приложении.
+- **Наценка в курсе.** Банк или сервис меняет кроны на гривны не по среднерыночному курсу, а по своему. Разницу в тариф не пишут, поэтому её нужно считать самим.
+- **Сборы банков-посредников.** При платеже SWIFT с кодом SHA каждый платит своему банку, но промежуточные банки могут удержать свою долю из суммы. С кодом OUR всё платит отправитель, с BEN всё платит получатель ([определения в сазебнике ČSOB](https://www.csob.cz/documents/10710/423623/sazebnik-fo-cz.pdf)).
+- **Комиссия банка получателя.** Её мы не видим, спросите у родственников.
+
+Чтобы измерять наценку, нужна точка отсчёта. Мы взяли средний курс по данным Wise: 20 декабря 2026 года 1 Kč = 1,96228 UAH, то есть за 10 000 Kč по «честному» курсу набегает 19 622,8 грн. Любой банковский курс сравнивайте с этим числом на день платежа. Для справки: курс ČNB на 18 декабря 2026 года, 1 EUR = 24,500 Kč ([ČNB, denní kurz](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=18.12.2026)).
+
+## Сравнение: 10 000 и 50 000 Kč, 20 декабря 2026
+
+Цифры ниже только то, что мы смогли прочитать в открытом доступе в этот день. Прочерк «не читается» означает, что без входа в аккаунт или в приложение цена не видна, и мы её не придумывали.
+
+| Способ | 10 000 Kč | 50 000 Kč | Скорость и лимиты | Как проверено |
+|---|---|---|---|---|
+| **ČSOB**, интернет-банкинг, SEPA в евро | 6 Kč (0 на Plus konto, Poštovní účet, Premium konto) | то же | SEPA, сроки и праздничные дни см. в [нашем разборе](https://cryptoczechia.com/ru/stati/perevody-v-chehii-v-prazdniki-2026-bank-sepa/) | PDF сазебника ČSOB для физлиц, действует с 1.11.2026, прочитан 20.12 |
+| **ČSOB**, платёж не в SEPA (гривна и др.) | 1 %, но минимум 250 Kč: **250 Kč** (2,5 %) | 1 %: **500 Kč** (1,0 %) | срок банк не гарантирует; на отделении плюс 144 Kč | тот же PDF; наценку курса в тарифе не публикуют |
+| **Fio**, платёж в другой валюте, не EUR | **200 Kč** (SHA/BEN) или 500 Kč (OUR): 2,0 % и 5,0 % | 200 или 500 Kč: 0,4 % и 1,0 % | срок банк не называет в тарифе | ceník Fio, действует с 27.11.2026, прочитан 20.12 |
+| **Fio**, Europlatba в евро | 0 | 0 | SEPA | тот же ceník |
+| **Air Bank**, платёж не в SEPA | **100 Kč** (1,0 %) | **100 Kč** (0,2 %) | входящие и исходящие SEPA-платежи в евро бесплатно | ceník Air Bank, в файле указано «účinný od 5. 9. 2025»; это документ, который лежал по ссылке «Ceník» 20.12 |
+| **Wise**, CZK в UAH | **79,56 Kč** (0,8 %); получатель получает 19 466,68 UAH | калькулятор ответа не дал | оценка Wise: около 9,5 часа | публичный калькулятор сравнения Wise (API), запрос 20.12; для суммы от 20 000 Kč котировки в гривны нет |
+| **Wise**, CZK в EUR | 41 Kč (0,41 %), получатель 406,54 EUR | 169 Kč (0,34 %), 2 034,22 EUR | оценка Wise: около 8,5 часа | тот же калькулятор |
+| **Revolut**, SEPA в евро | 0 | 0 | SEPA | страница комиссий Revolut CZ, прочитана 20.12 |
+| **Revolut**, всё вне SEPA (в том числе гривна) | не читается, комиссия показана только в приложении | не читается | на тарифе Standard обмен до 25 000 Kč в месяц без доплаты, сверх лимита 1 % | та же страница; в выходные обмен с наценкой 1 % |
+| **Western Union** | не читается, в странице цен нет | не читается | наличными в пункте обычно «в течение минут», на карту дольше, по словам самой компании | страница WU CZ прочитана, цены на ней нет |
+| **MoneyGram** | не читается | не читается | на сайте сказано, что компания зарабатывает на курсе обмена | страница MoneyGram CZ прочитана, цены на ней нет |
+| **USDT/USDC через биржу** | не измеряли | не измеряли | зависит от сети и биржи | см. раздел про крипту ниже |
+
+Что видно из таблицы. На 10 000 Kč фиксированный минимум банка съедает 1-2,5 %, а на 50 000 Kč тот же тариф уже около 0,2-1 %. Поэтому для небольших сумм важнее минимальная плата, для крупных больше всего значит курс. И ещё: тариф банка не включает ни наценку курса, ни сборы посредников.
+
+## Банк: SEPA или SWIFT
+
+SEPA работает для евро между банками Единого платёжного пространства. Если семья живёт, например, в Словакии, Польше (в евро) или Германии, это самый дешёвый вариант: в трёх прочитанных тарифах такой платёж стоит от 0 до 6 Kč. Если нужны гривны, тенге или молдавские леи, это уже международный платёж SWIFT: платит за него отправитель по тарифу, плюс возможные удержания посредников.
+
+Три практических совета. Первый: уточните, принимает ли ваш банк платежи именно в нужной валюте, в тарифах это не указано, а в приложении видно сразу. Второй: код SHA почти всегда дешевле, но получатель может получить меньше. Третий: если родственникам важно получить ровно сумму, сравните цену кода OUR. У ČSOB гарантированный OUR для платежа в долларах стоит 700 Kč, у Fio для небольшой суммы это 500 Kč. Базовые правила чешских банков для иностранцев мы собрали в [гиде по счёту для иностранца](https://cryptoczechia.com/ru/stati/cheshskij-bank-dlya-inostranca-sepa-swift-aml-gid-2026/).
+
+## Wise и Revolut: когда это выгоднее
+
+**Wise** показывает комиссию и курс до отправки, курс без наценки. Для гривны, по публичному калькулятору, цена 0,8 % на 10 000 Kč. Важная деталь: для 50 000 Kč калькулятор в гривны не выдал предложения, и мы нашли границу: 15 000 Kč ответ ещё есть, 20 000 Kč уже нет. Почему так, из открытых данных не видно. Поэтому для большой суммы в гривнах проверьте лимит в своём аккаунте перед тем, как рассчитывать на этот вариант. Для тенге и молдавских леев калькулятор Wise предложений вообще не дал. Это не значит, что маршрута нет совсем, это значит, что в открытом калькуляторе его не видно.
+
+**Revolut** в Чехии указывает платежи в евро внутри SEPA бесплатными. Остальные международные платежи тарифицируются, но суммы в открытой версии страницы нет, они показаны в приложении перед подтверждением. Для тарифа Standard стоит помнить про месячный лимит обмена 25 000 Kč: сверх него банк берёт 1 %. Значит, при переводе 50 000 Kč с обменом в будний день эта часть может стоить около 250 Kč, а в выходные обмен идёт с наценкой 1 %. Условия страницы «Personal Fees» вступают в силу с 19 декабря 2026 года, перечитайте их перед платежом. Доступна ли нужная вам валюта и страна получателя, видно в приложении.
+
+## Western Union, MoneyGram, Korona Pay
+
+Мы открыли страницы Western Union и MoneyGram для Чехии. Цены на них не читаются: калькулятор подгружается скриптом, в сохранённой странице цен нет, а сама компания пишет, что курсы и комиссии «ориентировочные» и уточняются при нажатии «Send now». Что можно сказать честно. WU и MoneyGram удобны, когда у получателя нет счёта и деньги нужны наличными в пункте выдачи. Минус тот же, что у банка: часть цены сидит в курсе. MoneyGram прямо пишет на своей странице: «MoneyGram makes money from currency exchange». Сравнивайте предложенный курс с 1,96228 UAH за крону (или с тем средним курсом, который будет на день перевода).
+
+**Korona Pay** это российская система переводов. На странице сервиса, открытой 20 декабря, Чехия в списке стран отправки не названа. Кроме того, ЕС запретил организациям ЕС подключаться к российским системам передачи финансовых сообщений и платёжным системам вроде СБП и «Мир» (Регламент 833/2014, ст. 5ac). Так что для жителя Чехии это не рабочий вариант, и мы его не сравниваем по цене.
+
+## USDT и USDC: быстро, но не бесплатно
+
+Стейблкоины часто предлагают как «дешёвый перевод домой». Цену мы не измеряли: страницы комиссий бирж требуют JavaScript или вход, а сеть и курс меняются каждый час. Как её считать самому: плата за покупку на бирже в Чехии, плата за вывод в сети (TRON, Ethereum, Solana и т. д.), плата и курс на выходе, когда родственники продают USDT за гривны. Если хотя бы один этап проходит через серую «P2P-схему», вы теряете и в цене, и в безопасности.
+
+Что важно по правилам. У регулируемой биржи в Чехии покупка и вывод идут через KYC; про то, что у бирж спрашивают и как стейблкоины выглядят после MiCA, мы писали в [статье про стейблкоины](https://cryptoczechia.com/ru/stati/steyblkoiny-posle-mica-usdt-usdc-eurc/) и в [разборе вопросов KYC/AML](https://cryptoczechia.com/ru/stati/kyc-aml-kriptoobmennik-chto-imeyut-pravo-sprashivat-2026/). От самой частой ошибки защищает привычка проверять адрес: [три проверки перед переводом](https://cryptoczechia.com/ru/stati/3-proverki-pered-perevodom-kriptovalyuty-podmena-adresa/). И учтите санкции: ЕС запретил операции с A7A5, RUBx и цифровым рублём, а также операции с криптосервисами, зарегистрированными в России (подробнее в следующем разделе).
+
+## 🚫 Санкции: переводы в Россию и Беларусь
+
+Начнём с главного: **общего запрета «переводить деньги семье в Россию или Беларусь» в праве ЕС нет.** Есть точечные запреты, которые на практике закрывают большинство каналов. Мы прочитали консолидированный текст Регламента 833/2014 (версия от 27.11.2026) и Регламента 765/2006 о Беларуси (версия от 15.10.2026). Вот что в них записано.
+
+**Запрещено (Россия, Регламент 833/2014):**
+
+- **Любые операции с банками из Приложения XIV** и с российскими компаниями, на 50 % и более принадлежащими этим банкам (ст. 5h). В списке, среди прочих, Sberbank, VTB, Sovcombank, Alfa-Bank, T-Bank, Otkritie, Rosselkhozbank, МТС Банк, Wildberries Bank; список расширялся ступенями с 2022 года до 13.08.2026. Исключения в статье перечислены, например гуманитарные цели, дипломатические представительства, граждане стран ЕС, жившие в России до 24.02.2022. Исключения «для перевода родственникам» мы в тексте статьи не нашли.
+- **Подключение организаций ЕС к российским системам** передачи финансовых сообщений, в том числе SPFS, СБП и «Мир» (ст. 5ac) и операции с некоторыми организациями третьих стран из Приложения XLIV.
+- **Криптоактивы:** операции с A7A5, RUBx и цифровым рублём (ст. 5ba); операции с криптосервисами и криптоплощадками, учреждёнными в России (ст. 5bb, с 24.05.2026).
+- **Услуги россиянам и резидентам России:** криптоуслуги, выпуск платёжных инструментов, эквайринг, платёжные инициации и выпуск электронных денег (ст. 5b(2)). Это не относится к гражданам ЕС, ЕЭЗ и Швейцарии и к тем, у кого есть вид на жительство в них (ст. 5b(3)). Практически это значит, что ваш родственник, живущий в России и не имеющий ВНЖ в ЕС, не может быть клиентом чешского платёжного сервиса или биржи.
+- **Банкноты:** продажа, поставка и вывоз наличных в евро и кронах в Россию или российским лицам, кроме личного использования едущих туда физических лиц и их близких, едущих вместе с ними (ст. 5i).
+- **Фонды лицам из санкционных списков** (Регламент 269/2014, ст. 2): никому из списка нельзя ни прямо, ни косвенно предоставлять средства.
+
+**Беларусь (Регламент 765/2006):** то же по устройству. Запрещены операции с банками из Приложения XV (ст. 1zb), криптоуслуги и платёжные услуги резидентам Беларуси без ВНЖ в ЕС (ст. 1u(2)), операции с белорусскими криптосервисами (ст. 1zf), вывоз банкнот (ст. 1za, с исключением для личного использования путешественников).
+
+**Чего мы не утверждаем.** Не из каждого платежа в Россию или Беларусь следует нарушение: если получатель в банке не из списка, статья 5h не применяется. Но банк в Чехии вправе и обязан сам решать, проводить ли платёж. Fio, например, прямо указывает в тарифе плату 250 € за платёж в евро на счёт в России или Беларуси. Как это будет с вашим банком и вашим получателем, узнавайте в банке письменно; решение банка может быть отказом.
+
+**Что делать нельзя.** Статья 12 Регламента 833/2014 запрещает участвовать в действиях, цель или результат которых в обходе запретов, включая случаи, когда вы не добивались этого целенаправленно, но понимали такую возможность и допускали её. Цепочки «через третью страну», «через знакомого», «через другую крипту» мы не разбираем и не рекомендуем: это риск нарушить санкционное законодательство и получить блокировку счёта. Правильный путь один: обратиться в свой банк, назвать получателя и цель, и принять его ответ. При сомнении оформите вопрос юристу или в [Finanční analytický úřad](https://fau.gov.cz/).
+
+**Другие направления.** Для Украины общего запрета нет. Если родные находятся на оккупированных территориях, действуют отдельные режимы ЕС (Регламенты 692/2014 и 2022/263); мы их в этой статье не разбирали, спросите банк. Для Казахстана и Молдовы общих запретов на переводы людям мы не искали, но санкционные проверки получателя банки проводят всегда.
+
+## Что спросит банк: KYC и AML
+
+Закон 253/2008 Sb. обязывает банки и платёжные сервисы идентифицировать клиента, если сумма операции превысит 1 000 EUR, и при разовом переводе от 1 000 EUR провести «контроль клиента» ([§ 7 и § 9 закона](https://www.zakonyprolidi.cz/cs/2008-253)). По курсу ČNB от 18.12.2026 это примерно 24 500 Kč: ваши 50 000 Kč уже за порогом, а 10 000 Kč под порогом, но регулярные суммы банк всё равно видит. Контроль включает выяснение цели и характера операции (§ 9 odst. 2 písm. a). Если сделать этого невозможно, банк обязан отказать в операции (§ 15).
+
+Чаще всего спрашивают:
+
+1. **Кому и зачем.** Кем вам приходится получатель, на что деньги: помощь семье, лечение, учёба, покупка. Отвечайте просто и одинаково во всех каналах.
+2. **Откуда деньги.** Зарплата, договор, продажа авто, подарок. Держите под рукой выписку по зарплате или договор.
+3. **Почему сейчас и почему такая сумма.** Если она вдруг в пять раз больше обычной, объясните причину.
+4. **Совпадают ли имена.** Имя и адрес отправителя и получателя уходят вместе с платежом. Любая опечатка может остановить платёж.
+5. **Не третье ли лицо.** Если вы переводите чужие деньги «по просьбе знакомого», банк может расценить это как подозрительную операцию. Не делайте так.
+
+Это общие ожидания по закону; конкретный список вопросов у каждого банка свой. Больше про это в нашем [разборе KYC и лимитов](https://cryptoczechia.com/ru/stati/kyc-aml-kriptoobmennik-chto-imeyut-pravo-sprashivat-2026/).
+
+## Налоги на деньги семье
+
+**В Чехии.** Сам перевод денег родным налог для отправителя не создаёт: вы отправляете уже заработанные и налогообложённые доходы. Отдельного вычета за помощь родственникам за границей мы в законе не нашли. Подарок по чешскому праву облагается налогом у получателя как безвозмездный доход, но для близких родственников есть освобождение в § 10 odst. 3 písm. c) закона 586/1992 Sb. (подробнее в [материале о подарках деньгами и криптой](https://cryptoczechia.com/ru/stati/podarok-dengami-ili-kriptoj-nalog-chehiya-2026/)). Это правило написано для получателей, которые платят налоги в Чехии.
+
+**В стране получателя.** Налог на полученные деньги определяет законодательство получателя, и в Украине, Казахстане или Молдове оно своё. Мы эти правила в открытых источниках не проверяли и поэтому не утверждаем, что налога нет. Попросите родственников уточнить у местного налогового консультанта, особенно если речь о десятках тысяч евро.
+
+**Если вы уезжаете или меняете налоговое резидентство,** см. общий обзор в [статье о налогах для иностранцев](https://cryptoczechia.com/ru/stati/nalogi-v-chehii-dlya-inostrancev-2026-deklaraciya-vychety/).
+
+## ✅ Чек-лист «перед отправкой»
+
+- Узнайте у родных, какой способ получения им подходит: карта, счёт, наличные.
+- Сравните комиссию и курс у двух-трёх способов в одну минуту. Курс сверяйте со средним курсом на этот день.
+- Проверьте, в какой валюте принимает получатель, и будет ли конвертация на его стороне (двойная конвертация съедает несколько процентов).
+- Сумма выше 1 000 EUR (около 24 500 Kč): подготовьте документы о доходе и объяснение цели.
+- Имя и адрес получателя полностью, как в документе. IBAN или номер счёта дважды.
+- Для России и Беларуси: сначала письменный вопрос в банк, никаких «обходных» схем.
+- Для крипты: сеть, адрес, пробный перевод на небольшую сумму.
+- Сохраните подтверждение платежа: пригодится банку и вам.
+
+## Частые вопросы
+
+### Какой способ самый дешёвый для 10 000 Kč в Украину?
+По нашему замеру 20.12.2026 из тех, чью цену можно прочитать открыто, Wise (79,56 Kč, около 0,8 %) и Air Bank (100 Kč за платёж не в SEPA, плюс курс банка). У ČSOB это минимум 250 Kč, у Fio 200 Kč (SHA). Цены Western Union, MoneyGram и Revolut вне SEPA без входа не читаются. Цифры меняются: проверяйте в день платежа.
+
+### Нужно ли декларировать отправленные деньги?
+Отдельной декларации «о переводе семье» мы не встречали, но налоговые нормы на этот вопрос специально не разбирали. Банк может запросить пояснения по закону 253/2008, но это не налоговая декларация. В спорном случае спросите налогового консультанта.
+
+### Можно ли отправить деньги родственникам в Россию?
+Сам факт перевода не запрещён общим правилом, но запрещены операции с банками из Приложения XIV, российскими платёжными системами и криптосервисами, а чешский банк вправе отказать. Для обхода запретов любые схемы недопустимы (ст. 12 Регламента 833/2014). Решение по вашему случаю даёт только банк или юрист.
+
+### Безопасен ли USDT для семьи?
+Технически быстрый, но риск курса, ошибки адреса и мошенников выше, чем у банка. Для небольших сумм и опытных пользователей может быть уместен; для основной суммы без опыта лучше банк или лицензированный сервис.
+
+## Что сделать
+
+- Выберите две суммы для сравнения: ту, что отправляете чаще всего, и крупную.
+- Запишите курс и комиссию на один день у банка, Wise и, если нужен кеш, у Western Union или MoneyGram.
+- Подготовьте документы на случай вопросов банка.
+- Перед отправкой сверьте имя и счёт получателя.
+
+Куда ещё стоит заглянуть: [где открыть счёт в Чехии](https://cryptoczechia.com/ru/stati/cheshskij-bank-dlya-inostranca-sepa-swift-aml-gid-2026/) и [как работают переводы в праздники](https://cryptoczechia.com/ru/stati/perevody-v-chehii-v-prazdniki-2026-bank-sepa/).
+
+Ежедневные разборы для Чехии — в нашем Telegram: [@crypto_czechi](https://t.me/crypto_czechi)
+
+## Источники
+
+Проверено 20 декабря 2026 года, страницы и ответы сервисов сохранены в архиве редакции.
+
+- [ČSOB: Sazebník pro fyzické osoby, účinný od 1. 11. 2026](https://www.csob.cz/documents/10710/423623/sazebnik-fo-cz.pdf)
+- [Fio banka: Ceník finančních operací a služeb, účinný od 27. 11. 2026](https://www.fio.cz/docs/cz/cenik_bankovni_sluzby.pdf)
+- [Air Bank: Ceník](https://www.airbank.cz/file-download/cenik)
+- [Wise: публичный калькулятор сравнения (API), CZK в UAH и EUR](https://api.wise.com/v4/comparisons/?sourceCurrency=CZK&targetCurrency=UAH&sendAmount=10000&sourceCountry=CZ&targetCountry=UA)
+- [Wise: цены на отправку денег (Чехия)](https://wise.com/cz/pricing/send-money)
+- [Revolut Czechia: Personal Fees (Standard)](https://www.revolut.com/en-CZ/legal/standard-fees/)
+- [Western Union Czech Republic](https://www.westernunion.com/cz/en/home.html)
+- [MoneyGram Czech Republic](https://www.moneygram.com/mgo/cz/en/)
+- [Korona Pay: переводы](https://koronapay.com/transfers/)
+- [ČNB: denní kurzy devizového trhu, 18.12.2026](https://www.cnb.cz/cs/financni-trhy/devizovy-trh/kurzy-devizoveho-trhu/kurzy-devizoveho-trhu/denni_kurz.txt?date=18.12.2026)
+- [Регламент Совета (ЕС) № 833/2014, консолидированная версия от 27.11.2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20261127)
+- [Регламент Совета (ЕС) № 765/2006 (Беларусь), консолидированная версия от 15.10.2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R0765-20261015)
+- [Регламент Совета (ЕС) № 269/2014, ст. 2](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0269)
+- [Закон № 253/2008 Sb. (AML), § 7, § 9, § 15](https://www.zakonyprolidi.cz/cs/2008-253)
+- [Закон № 586/1992 Sb. о подоходных налогах, § 10](https://www.zakonyprolidi.cz/cs/1992-586)
+- [Finanční analytický úřad](https://fau.gov.cz/)
 
 ---
 
