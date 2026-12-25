@@ -252,6 +252,77 @@ Sources:
 
 ---
 
+## Unused leave in Czechia: expires 31 Dec? Carry-over
+URL: https://cryptoczechia.com/articles/unused-holiday-czechia-31-december-carry-over-2027/ | Category: praha | Updated: 2026-12-25
+
+**Unused annual leave in Czechia does not expire by itself on 31 December; the Labour Code has no such rule.** The part above 4 weeks can be carried over to 2027 on your written request, and the employer must schedule the rest this year or, if that fails, by the end of 2027 at the latest.
+
+End of December, and someone in the work chat says: "book your leave before New Year or it is gone." We checked the law.
+
+*General information, not legal advice. We read the Labour Code on zakonyprolidi.cz on 23.12.2026. The official e-Sbírka did not open for us, so check the paragraph there yourself.*
+
+> **In short.** The employer must schedule your leave so that you take it in the year it arose (section 218(1) of the Labour Code). If that fails, it must be scheduled by the end of the following year at the latest (section 218(3)). If the employer has not set it by 30 June of the following year, the employee may set it too (section 218(4)).
+
+## Three cases before 31 December
+
+| Your situation | What the law says | What to do |
+|---|---|---|
+| Exactly 4 weeks of leave for the year, none of it taken | The employer must schedule it in 2026 unless you are prevented (for example by illness) or there are urgent operational reasons. Otherwise it is scheduled so that you take it by the end of 2027 (section 218(1) and (3)) | Ask when it is scheduled and ask for the answer in writing |
+| More than 4 weeks, for example 5, with part unused | The part above 4 weeks can be carried over on your written request (section 218(2)). Carried-over leave must be taken by the end of 2027 | File the request before year end, keep a copy |
+| You could not take it because of sick leave, maternity or parental leave | If it cannot be taken even by the end of 2027 for that reason, the employer schedules it after the obstacle ends (section 218(5)) | Keep documents for those periods |
+
+A "week" means your set weekly working time (section 213(1)). On a five-day week, 4 weeks is 20 working days; on three days a week it is 12. For teachers and university academics leave is 8 weeks, and the part above 6 weeks can be carried over (sections 212(3) and 218(2)).
+
+## Does leave expire on 31 December?
+
+The Labour Code has no rule "leave expires on 31 December". It has the employer's duty to schedule leave so that you take it in the same year (section 218(1)), and a rule for when that fails: by the end of the following year (section 218(3)).
+
+It works the other way too. If the employer wants you to take leave this year, it must tell you in writing **at least 14 days ahead**, unless you agree on shorter notice (section 217(1)). Notice given on 26 December means, without your consent, a start no earlier than 9 January.
+
+## Can unused leave be paid out?
+
+Not while you work. Pay for unused leave is due only when employment ends (section 222(2)), so you will have to take the leave.
+
+## How do you carry leave over to next year?
+
+1. Work out the balance: leave for 2026 in days or hours, minus what you used.
+2. Find the part above 4 weeks, because that is what carries over. Example: 25 days, 17 used, 8 left. Above 4 weeks (20 days) there were 5 days, so those 5 can be carried over on request. The other 3 days the employer must schedule in 2026, and only if that fails, by the end of 2027.
+3. Write the request and send it so that it leaves a trace: e-mail, paper with a receipt mark or the HR system.
+4. Wait for the answer. The law speaks of carry-over "with regard to the employee's legitimate interests" and does not say outright whether the employer may refuse. In a dispute, ask a lawyer or a union; we promise no outcome.
+5. Put 30 June 2027 in your calendar.
+
+Sample request (in Czech for HR): *Žádám podle § 218 odst. 2 zákoníku práce o převedení ___ dnů dovolené za rok 2026 nad rámec 4 týdnů do roku 2027. Žádám o písemné potvrzení.*
+
+## When you may set the dates yourself
+
+If by **30 June 2027** the employer has not set when you take carried-over or unused leave, you may determine it too (section 218(4)). You must notify the employer in writing at least 14 days before the start unless you agree otherwise. Write on 1 July and the leave starts mid-July at the earliest.
+
+Sample notice (in Czech for HR): *Oznamuji podle § 218 odst. 4 zákoníku práce, že budu čerpat dovolenou od __. __. 2027 do __. __. 2027 (celkem ___ dnů). Do 30. 6. 2027 nebyla doba čerpání určena.*
+
+This is a fallback: talk first, keep the letter for when talking fails.
+
+## Common mistakes
+
+- Expecting the leave to vanish. It will not, but it will not take itself either.
+- Agreeing with your manager orally and signing nothing.
+- Counting calendar days. Leave is counted in weeks and working days of your schedule, and a public holiday during leave is not counted as leave (section 219(2)).
+- Asking for cash instead of leave while employed. That works only when employment ends, and additional leave for especially hard work is never paid out (section 222(5)).
+
+## Read next
+
+Other numbers change with 2027, see [what changes in Czechia from January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/). For take-home pay see [wages 2026](https://cryptoczechia.com/articles/czech-minimum-average-wage-2026-net-pay/). For the January tax question start with [annual settlement by your employer](https://cryptoczechia.com/articles/czech-employee-tax-return-or-annual-settlement-2026/).
+
+## Sources
+
+- [Labour Code, Act 262/2006 Coll., sections 211-223, zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2006-262): opened 23.12.2026, "verze 64" by the site's numbering, text valid 1 Nov to 31 Dec 2026
+- [Same act on the official e-Sbírka](https://www.e-sbirka.cz/sb/2006/262): did not open for us, check section 218 there
+
+Sources:
+- [Labour Code, Act 262/2006 Coll., sections 211-223, zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2006-262)
+- [Same act on the official e-Sbírka](https://www.e-sbirka.cz/sb/2006/262)
+
+---
+
 ## Coinbase confirms a Christmas theft. What we know about the $80 million
 URL: https://cryptoczechia.com/articles/coinbase-christmas-theft-80-million-2026/ | Category: bezpecnost | Updated: 2026-12-25
 
@@ -278,7 +349,7 @@ It was counted by people who watch the blockchain. Mlm Onchain [put it at about 
 
 ## What we saw on the blockchain ourselves
 
-We took the 27 addresses listed by Mlm Onchain and read the transfers straight from the Ethereum network:
+We took the 27 addresses listed by Mlm Onchain and read the transfers straight from the [Ethereum](https://cryptoczechia.com/ethereum-price/) network:
 
 - between 8:46 and 10:29 Prague time, 26 of them received 214 transfers from a wallet that Etherscan labels Coinbase 10;
 - in total 72.8 million USDC and 67.67 cbBTC, about 76 million dollars together;
@@ -2419,75 +2490,5 @@ Sources:
 - [CoinGecko: live Bitcoin price and market data](https://www.coingecko.com/en/coins/bitcoin)
 - [Kyodo News: Bank of Japan policy rate reporting](https://english.kyodonews.net/)
 - [@crypto_czechi](https://t.me/crypto_czechi)
-
----
-
-## 5 hidden money traps in Czechia (2026): exchanges, rent deposits, ATMs, card DCC and crypto tax — how the law protects you
-URL: https://cryptoczechia.com/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/ | Category: praha | Updated: 2026-12-06
-
-**In Czechia, most people do not lose money to outright hackers, but to legal yet unfavourable terms that you can refuse or cancel if you know the exact statute.** Below are five everyday money traps, [from Prague currency exchanges](https://cryptoczechia.com/articles/prague-exchange-rate-scam-how-to-get-money-back/) and apartment deposits to ATM conversion and 2026 tax limits, and what Czech law actually says.
-
-> **Key points:** A cash exchange up to €1,000 can be cancelled within 3 hours. A rent deposit may not exceed three months' rent. At ATMs and card terminals, always pay in CZK and decline the conversion.
-
-![Prague currency exchange window with a paper receipt and Czech crown banknotes](img:cz-traps-exchange "Always keep your exchange receipt: Czech law gives you 3 hours to cancel an unfavourable currency exchange. Illustrative photo.")
-
-Key facts: 3 hours - to cancel an exchange; €1,000 - exchange cancellation limit; 3 months' rent - maximum deposit; 14 days - online return period; CZK 100,000 - crypto value test
-
-## 1. Prague currency exchanges: can you cancel a bad rate within 3 hours?
-
-Yes. Under Czech Act No. 277/2013 Coll. on Bureau-de-Change Activity, you have the legal right to withdraw from a cash currency exchange within **3 hours** of the transaction for amounts up to the equivalent of **€1,000**, with no reason required. Return to the same branch with your receipt and the exchanged cash; the office must reverse the trade and return your original money.
-
-Before handing over cash:
-- Always check the **WE BUY** column when selling euros or dollars for Czech crowns.
-- If the clerk refuses to cancel within 3 hours, file a written complaint on the spot and report the branch to the Czech National Bank (ČNB). See our full walkthrough in [Prague currency exchange and ATM guide](https://cryptoczechia.com/articles/prague-currency-exchange-atm-crypto-guide/).
-
-## 💳 2. ATMs and card terminals: why you should always decline currency conversion (DCC)
-
-When withdrawing cash from a Czech ATM with a foreign card, or paying abroad with a Czech card, terminals often offer a "guaranteed rate" in your home currency (**Dynamic Currency Conversion, DCC**). That convenience typically adds a 5% to 12% markup over your own bank's rate. To see what a fair rate looks like, check the official ČNB figure in our [currency converter](https://cryptoczechia.com/currency-converter/).
-
-The rule is simple: **always choose to be charged in the local currency (CZK in Czechia, "Continue without conversion")**. Also check the ATM screen for any independent operator withdrawal surcharge, which must be disclosed before you confirm.
-
-![Czech rental contract, apartment keys and CZK banknotes on a Prague table](img:cz-traps-rent "Under the Czech Civil Code, a residential rent deposit cannot exceed three months' rent. Illustrative photo.")
-
-## 🏠 3. Apartment rent deposits in Czechia: when is a landlord breaking the law?
-
-Under Section 2254 of the Czech Civil Code, a security deposit (*kauce*) for a residential lease may not exceed **three months' base rent** (excluding utility advances). If a landlord demands four months' rent, or combines a deposit with a contractual penalty so the total exceeds three months' rent, that demand violates Czech law.
-
-Two details tenants often miss:
-- At the end of the lease, you are legally entitled to the return of your deposit plus **statutory interest** on it, unless the contract sets another fair rate.
-- Never wire a deposit or "reservation fee" to an overseas landlord before viewing the flat and checking ownership in the Czech Land Registry. Compare trusted local portals in [where to find housing in the Czech Republic](https://cryptoczechia.com/articles/where-to-find-housing-czech-republic-property-websites/).
-
-## 4. Online shopping and returns: your 14-day statutory right
-
-When buying online in Czechia and across the EU, you have **14 days from delivery** to withdraw from the contract without giving a reason (Section 1829 of the Czech Civil Code). The seller must refund your payment within 14 days of withdrawal (once the item is returned or proof of dispatch is provided).
-
-Before paying on an unfamiliar e-shop, check for a Czech company ID (*IČO*) and verify the store is not listed on the Czech Trade Inspection Authority (ČOI) list of risky e-shops. Full rules are in [how to return a gift in Czechia within 14 days](https://cryptoczechia.com/articles/return-christmas-gift-czech-republic-14-days/).
-
-![Czech crown banknotes, pen and Czech tax return form on a desk](img:cz-traps-tax "Since February 2025, Czech individuals benefit from a 3-year holding test and a CZK 100,000 annual exemption limit for crypto. Illustrative photo.")
-
-## 5. Czech crypto tax in 2026: when you are exempt and when you must file
-
-Since 15 February 2025, Czech individual taxpayers have two clear exemptions on crypto sales:
-- **Value test:** total gross proceeds (not profit) from crypto sales in a calendar year do not exceed **CZK 100,000**.
-- **Time test:** you held the crypto-asset for more than **3 years** before selling (exempt crypto income is capped at CZK 40 million a year). Our [3-year time test calculator](https://cryptoczechia.com/crypto-time-test-calculator/) shows the exact date your coins qualify.
-
-Keep in mind that e-money tokens are excluded from these exemptions, and deducting purchase costs requires proper transaction records. Estimate your situation with our [Czech crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/) or read the full [Czech crypto tax guide for 2026](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/).
-
-*This article is for information only and does not constitute legal, tax or investment advice.*
-
-## Sources
-
-- [e-Sbírka: Act No. 277/2013 Coll. on Bureau-de-Change Activity](https://www.e-sbirka.cz/sb/2013/277)
-- [e-Sbírka: Act No. 89/2012 Coll., Civil Code (§ 1829, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
-- [Czech National Bank: Consumer Protection & Currency Exchange](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
-- [Czech Trade Inspection Authority (ČOI): Risky E-Shops](https://www.coi.cz/pro-spotrebitele/rizikove-e-shopy/)
-- [Czech Financial Administration](https://www.financnisprava.cz/)
-
-Sources:
-- [e-Sbírka: Act No. 277/2013 Coll. on Bureau-de-Change Activity](https://www.e-sbirka.cz/sb/2013/277)
-- [e-Sbírka: Act No. 89/2012 Coll., Civil Code (§ 1829, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
-- [Czech National Bank: Consumer Protection & Currency Exchange](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
-- [Czech Trade Inspection Authority (ČOI): Risky E-Shops](https://www.coi.cz/pro-spotrebitele/rizikove-e-shopy/)
-- [Czech Financial Administration](https://www.financnisprava.cz/)
 
 ---

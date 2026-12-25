@@ -258,6 +258,89 @@ Sources:
 
 ---
 
+## Propadne dovolená 31. prosince? Převod do roku 2027
+URL: https://cryptoczechia.com/cs/clanky/nevycerpana-dovolena-propadne-31-prosince-prevod-do-2027/ | Category: praha | Updated: 2026-12-25
+
+**Nevyčerpaná dovolená 31. prosince sama od sebe nepropadá, zákoník práce takové pravidlo nezná.** Část nad 4 týdny lze na vaši písemnou žádost převést do roku 2027 a zbytek má zaměstnavatel určit ještě letos, nejde-li to, tak abyste ho vyčerpali nejpozději do konce roku 2027.
+
+Konec prosince a v pracovním chatu zazní: „vyberte si dovolenou do Silvestra, jinak propadne“. Podívali jsme se do zákona.
+
+*Obecná informace, nikoli právní porada. Zákon jsme četli na zakonyprolidi.cz dne 23. 12. 2026. Úřední e-Sbírka se nám neotevřela, příslušný paragraf si proto ověřte sami.*
+
+> **Stručně.** Zaměstnavatel je povinen určit čerpání dovolené tak, abyste ji vyčerpali v roce, ve kterém na ni vzniklo právo (§ 218 odst. 1 zákoníku práce). Nejde-li to, určí ji nejpozději do konce následujícího roku (§ 218 odst. 3). Nestane-li se to do 30. června následujícího roku, může čerpání určit i zaměstnanec (§ 218 odst. 4).
+
+Key facts: 4 týdny - nejkratší dovolená za rok, § 212 odst. 1; 14 dnů - písemné oznámení čerpání předem, § 217 odst. 1 a § 218 odst. 4; 30. června - po tomto dni může čerpání určit i zaměstnanec, § 218 odst. 4; konec 2027 - nejzazší termín pro převedenou dovolenou, § 218 odst. 3
+
+## Co dělat do 31. prosince: tři situace
+
+| Vaše situace | Co říká zákon | Co udělat |
+|---|---|---|
+| Dovolená za rok jsou přesně 4 týdny a nevyčerpali jste ji | Zaměstnavatel ji musí určit v roce 2026, pokud mu nebrání překážky na vaší straně (např. nemoc) nebo naléhavé provozní důvody. Nejde-li to, určí ji tak, aby byla vyčerpána do konce roku 2027 (§ 218 odst. 1 a 3) | Zeptejte se, kdy je dovolená určena, a požádejte o písemnou odpověď |
+| Máte víc než 4 týdny, třeba 5, a část nevyčerpanou | Část nad 4 týdny lze převést do roku 2027 na vaši písemnou žádost (§ 218 odst. 2). Převedenou dovolenou je třeba vyčerpat do konce roku 2027 | Podejte žádost do konce roku, kopii si nechte |
+| Nestihli jste ji kvůli nemoci, mateřské nebo rodičovské | Nelze-li dovolenou z tohoto důvodu vyčerpat ani do konce roku 2027, určí ji zaměstnavatel po skončení překážek (§ 218 odst. 5) | Uschovejte doklady o těchto obdobích |
+
+„Týden“ znamená vaši stanovenou týdenní pracovní dobu (§ 213 odst. 1). Při pětidenním týdnu je to 20 pracovních dnů, při třech dnech v týdnu 12. U pedagogických a akademických pracovníků je dovolená 8 týdnů a převést lze část nad 6 týdnů (§ 212 odst. 3, § 218 odst. 2).
+
+## Propadne dovolená 31. prosince?
+
+Zákon pravidlo „dovolená propadá 31. prosince“ neobsahuje. Obsahuje povinnost zaměstnavatele určit dovolenou tak, abyste ji vyčerpali ve stejném roce (§ 218 odst. 1), a pravidlo pro případ, že to nevyjde: nejpozději do konce následujícího roku (§ 218 odst. 3). Věta „zapište si to dnes, jinak propadne“ se o § 218 neopírá.
+
+Platí to i obráceně. Chce-li vás zaměstnavatel poslat na dovolenou ještě letos, musí vám to písemně oznámit **alespoň 14 dnů předem**, pokud se nedohodnete na kratší době (§ 217 odst. 1). Oznámení z 26. prosince znamená bez vašeho souhlasu nástup nejdřív 9. ledna. Chcete-li sami odejít od 28. prosince, napište to do žádosti.
+
+## Dá se nevyčerpaná dovolená proplatit?
+
+Ne, dokud pracujete. Náhrada mzdy za nevyčerpanou dovolenou náleží jen při skončení pracovního poměru (§ 222 odst. 2), takže dovolenou budete muset skutečně vybrat.
+
+## Jak převést dovolenou do dalšího roku?
+
+1. Spočítejte zůstatek. Vezměte dovolenou za rok 2026 ve dnech nebo hodinách (z personálního systému nebo výplatní pásky) a odečtěte vyčerpané.
+2. Najděte část nad 4 týdny, protože převádí se právě ta. Příklad: dovolená 25 dnů, vyčerpáno 17, zbývá 8. Nad 4 týdny (20 dnů) bylo 5 dnů, ty lze převést na žádost. Zbylé 3 dny má zaměstnavatel určit ještě v roce 2026, a jen nejde-li to, nejpozději do konce roku 2027.
+3. Napište žádost a odešlete ji tak, aby zůstala stopa: e-mail, papír s potvrzením převzetí nebo personální systém.
+4. Počkejte na odpověď. Zákon mluví o převodu „s přihlédnutím k oprávněným zájmům zaměstnance“ a výslovně neříká, zda může zaměstnavatel odmítnout. Při sporu je to otázka pro právníka nebo odbory, výsledek neslibujeme.
+5. Zapište si do kalendáře 30. června 2027.
+
+### Vzor žádosti
+
+> Zaměstnavatel (název, adresa)
+> Zaměstnanec: jméno, pozice, osobní číslo
+> Datum: 28. 12. 2026
+>
+> Žádost o převod dovolené do roku 2027
+>
+> Podle § 218 odst. 2 zákoníku práce žádám o převedení ___ dnů dovolené za rok 2026 nad rámec 4 týdnů do roku 2027. Žádám o písemné potvrzení.
+>
+> Podpis
+
+## Kdy si dovolenou určíte sami
+
+Pokud zaměstnavatel do **30. června 2027** neurčí, kdy převedenou nebo nevyčerpanou dovolenou vyčerpáte, může čerpání určit i zaměstnanec (§ 218 odst. 4). Podmínkou je písemné oznámení alespoň 14 dnů předem, pokud se nedohodnete jinak. Napíšete-li 1. července, dovolená začne nejdřív v polovině července.
+
+> Oznamuji podle § 218 odst. 4 zákoníku práce, že budu čerpat dovolenou od __. __. 2027 do __. __. 2027 (celkem ___ dnů). Do 30. 6. 2027 nebyla doba čerpání určena.
+
+Je to záložní varianta. Nejdřív se rozumně domluvte, dopis nechte pro případ, že rozhovor nevyjde.
+
+## Časté chyby
+
+- Čekat, že dovolená „propadne“. Nepropadne, ale sama se nevyčerpá.
+- Domluvit se s vedoucím jen ústně a nic nepodepsat. Ve sporu nebudete mít čím dokázat.
+- Počítat v kalendářních dnech. Dovolená se počítá v týdnech a pracovních dnech podle vašeho rozvrhu a svátek v době dovolené se do ní nezapočítává (§ 219 odst. 2).
+- Chtít peníze místo dovolené, dokud pracujete. Jde to jen při skončení pracovního poměru a dodatková dovolená (např. za zvlášť obtížné práce) se penězi nenahrazuje nikdy (§ 222 odst. 5).
+
+## Co číst dál
+
+S rokem 2027 se mění i další čísla, přehled najdete v článku [co se mění od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/). Jak vypadá čistá mzda, vysvětluje článek [o mzdách 2026](https://cryptoczechia.com/cs/clanky/minimalni-prumerna-mzda-2026-cisty-plat/). A budete-li v lednu řešit, zda podat daňové přiznání, začněte u článku [o ročním zúčtování](https://cryptoczechia.com/cs/clanky/danove-priznani-nebo-rocni-zuctovani-zamestnanec-2026/).
+
+## Zdroje
+
+- [Zákoník práce, 262/2006 Sb., § 211–223, zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2006-262): otevřeno 23. 12. 2026, „verze 64“ podle číslování webu, znění platné od 1. 11. do 31. 12. 2026
+- [Tentýž zákon v úřední e-Sbírce](https://www.e-sbirka.cz/sb/2006/262): u nás se neotevřela, § 218 si ověřte tam
+
+Sources:
+- [Zákoník práce, 262/2006 Sb., § 211–223, zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2006-262)
+- [Tentýž zákon v úřední e-Sbírce](https://www.e-sbirka.cz/sb/2006/262)
+
+---
+
 ## Coinbase potvrdila vánoční krádež. Co víme o 80 milionech dolarů
 URL: https://cryptoczechia.com/cs/clanky/coinbase-kradez-80-milionu-vanoce-2026/ | Category: bezpecnost | Updated: 2026-12-25
 
@@ -284,7 +367,7 @@ Spočítali je lidé, kteří sledují blockchain. Mlm Onchain [došel k asi 80 
 
 ## Co jsme v blockchainu viděli sami
 
-Vzali jsme 27 adres ze seznamu Mlm Onchain a přečetli převody přímo ze sítě Ethereum:
+Vzali jsme 27 adres ze seznamu Mlm Onchain a přečetli převody přímo ze sítě [Ethereum](https://cryptoczechia.com/cs/kurz-ethereum/):
 
 - od 8:46 do 10:29 pražského času přišlo na 26 z nich 214 převodů z peněženky, kterou Etherscan označuje jako Coinbase 10;
 - celkem 72,8 milionu USDC a 67,67 cbBTC, dohromady asi 76 milionů dolarů;
@@ -2262,101 +2345,5 @@ Sources:
 - [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 2247, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
 - [Ministerstvo pro místní rozvoj ČR (MMR): Bytová politika a rozúčtování služeb](https://mmr.gov.cz/cs/ministerstvo/bytova-politika)
 - [Česká obchodní inspekce (ČOI): Mimosoudní řešení sporů](https://www.coi.cz/)
-
----
-
-## Studentské slevy v Praze: 22 způsobů, jak ušetřit v roce 2026
-URL: https://cryptoczechia.com/cs/clanky/studentske-slevy-praha-jak-usetrit-2026/ | Category: praha | Updated: 2026-12-12
-
-Konec prosince, fronta u přepážky Dopravního podniku hl. m. Prahy. Student drží kartu ISIC s datem 31. 12. a ptá se, jestli si může koupit kupón na půl roku dopředu, dokud karta platí. Tarif odpovídá přímo a odpověď není úplně ta, kterou by čekal. Z tarifu je ale vidět, kde je sleva skutečná.
-
-Níže je 22 studentských slev a způsobů, jak platit méně, od lítačky pro studenty po slevu na studenta, a všechny dovolují tarify, zákony a ceníky. Uvádíme jen ceny a pravidla z oficiálních stránek k 7. prosinci 2026. Na konci je seznam kroků „30 dní před koncem statusu“.
-
-> **Hlavní:** Student 18–26 let platí za kupón PID 130 Kč na 30 dní místo 550 Kč, tedy o 420 Kč méně. ISIC online stojí 400 Kč (plast +100 Kč; pro kupón PID je potřeba plastová karta nebo potvrzení o studiu) a od zdaňovacího období 2027 je sleva na studenta 4 020 Kč ročně.
-
-| Tip | Kolik ušetříte | Podmínka |
-|---|---|---|
-| 1. Studentský kupón PID | 420 Kč měsíčně, 1 120 Kč za čtvrtletí, 2 370 Kč za rok | 18–26 let, prezenční studium |
-| 2. Čtvrtletní nebo roční kupón | 30 Kč proti třem měsícům, 280 Kč proti dvanácti | roční začíná 15. 8.–1. 11. |
-| 3. Nákup 1 až 60 dní předem | pořadí nákupu, ne sleva | kupón nesmí přesáhnout nárok na slevu |
-| 4. Poslední papírový kupón | až 420 Kč | přepážka, nárok +29 dní |
-| 5. Kupóny pro vnější pásma | 480 Kč za 10 měsíců | 50 %, start 15. 8.–1. 11. |
-| 6. Aplikace a jednotlivé jízdenky | 4 Kč na jízdence 90 minut | kupón vyhrává od třetí jízdenky |
-| 7. Vlaky 50 % | polovina ceny 2. třídy | 18–26 let, ISIC nebo průkaz |
-| 8. ISIC: nákup a prodloužení | 400 Kč za digitální kartu, pro kupón PID plast +100 Kč | platnost do 31. 12. dalšího roku |
-| 9. Karta po studiu | slevy partnerů do konce platnosti | dopravní slevy zanikají |
-| 10. Menzy | studentská cena i v cizí škole | karta a záloha 50–200 Kč |
-| 11. Kolej | asi 4 000 Kč měsíčně proti 9 520 Kč za 20 m² | student UK, termíny |
-| 12. Ubytovací stipendium | od asi 750 Kč měsíčně | trvalý pobyt mimo Prahu |
-| 13. Zdravotní pojištění od státu | celé pojistné | do 26 let, hlášení do 8 dnů |
-| 14. Sleva na studenta | 4 020 Kč ročně | zdaňovací období 2027 |
-| 15. DPP pod 12 000 Kč | bez nemocenského pojištění | do 300 hodin ročně |
-| 16. Práce bez povolení | povolení není třeba | prezenční studium, akreditovaný program |
-| 17. Účet bez poplatků | 0 Kč za vedení | do 26 let |
-| 18. Microsoft 365, GitHub, JetBrains | bezplatné licence | ověřený student |
-| 19. Knihovny | 50 Kč a 60 Kč ročně | registrace |
-| 20. Muzea a galerie | 100–110 Kč na vstupence | do 26 let, ISIC |
-| 21. Národní divadlo | 50 % a vstupenky za 200–350 Kč | do 26 let |
-| 22. Tarif pro mladé | 12 GB za 490–495 Kč | věk do 26 let |
-
-Pokud máte brigádu: od ledna 2027 se vrací sleva na studenta, 335 Kč měsíčně. Co podepsat u zaměstnavatele do 15. února, [rozebíráme tady](https://cryptoczechia.com/cs/clanky/cesko-2027-minimalni-mzda-zdravotni-pojisteni-cizinci/).
-
-## 🚇 Lítačka pro studenty: kupón PID, vlaky, letiště
-
-### 1. Lítačka student: cena studentského kupónu PID
-
-Studenti 18–26 let v prezenčním studiu platí za studentský kupón PID (lítačku) pro pásma P, 0 a B **130 Kč na 30 dní, 360 Kč na 90 dní a 1 280 Kč na 365 dní**. Občanský kupón stojí 550, 1 480 a 3 650 Kč ([Tarif PID 2026](https://pid.cz/wp-content/uploads/system/tarif_spp_historie/Tarif_PID_2026-01-01_komplet_d1_d2_d3.pdf)). Rozdíl je **420 Kč měsíčně, 1 120 Kč za čtvrtletí a 2 370 Kč za rok**.
-
-Nárok začíná v den 18. narozenin a „končí ukončením nebo přerušením studia, nejpozději však dnem předcházejícím dni 26. narozenin“. Prokazujete ho platným ISIC nebo potvrzením o studiu. Háček: sleva platí jen pro časové kupóny. Za jednotlivou jízdenku v Praze student platí plnou cenu, tedy 39 Kč na 30 minut a 50 Kč na 90 minut. Pásma a ceny jízdenek jsou na pid.cz.
-
-### 2. Lítačka student na rok: nejdelší kupón, který váš doklad dovolí
-
-Čtvrtletní kupón za 360 Kč je o 30 Kč levnější než tři měsíční (390 Kč). Roční za 1 280 Kč je o 280 Kč levnější než dvanáct měsíčních (1 560 Kč) a o 160 Kč než čtyři čtvrtletní (1 440 Kč). Studentský roční kupón ale nelze začít kdykoli: začátek platnosti je omezen na období **15. srpna až 1. listopadu**. Nejbližší okno tedy přijde v srpnu 2027.
-
-### 3. Kupón PID pro studenty: nákup předem a co tarif dovoluje
-
-Nápad „koupit si co nejvíc kupónů dopředu, dokud ISIC platí“ narazí na tři pravidla.
-
-- Kupón si koupíte „v období jeden až šedesát dnů před začátkem platnosti“ a zpětně se neprodává.
-- Nárok na slevu musí pokrýt celý kupón: „Nárok na slevu musí trvat a být doložen po celou dobu časové platnosti kupónu požadovaného cestujícím při nákupu. V opačném případě je cestujícímu vydán pouze kupón o takové časové délce, aby jeho platnost končila nejpozději v den, kdy má cestující ještě nárok na slevu.“
-- Karta musí platit dost dlouho: „Platnost tohoto průkazu nebo prolongační známky ISIC nesmí být nižší než platnost jízdního dokladu (kupónu)“.
-
-Výsledek: zásoba na měsíce po konci statusu nejde. Jde koupit navazující kupón nejvýš 60 dní předem a roční kupón na podzim.
-
-> **Praktický krok:** Pokud karta končí 31. prosince, nejdřív ji prodlužte (tip 8).
-
-Co se stane s kupónem, když studium skončí uprostřed jeho platnosti, tarif zvláštní větou neřeší; nevyužitou část kupónu pro Prahu lze vrátit, zbývá-li nejméně 16 dnů, za 60 Kč, jinak rozhoduje dopravce.
-
-### 4. Studentský kupón po konci studia: poslední papírový kupón, 29 dní navíc
-
-Stejný článek tarifu má výjimku ve váš prospěch: „V případě jízdních dokladů vydaných z Jízdenkového programu je povoleno, aby platnost kupónu byla ukončena i po dni konce nároku na slevu, přičemž platnost tohoto konečného kupónu musí končit nejpozději 29 dní od posledního dne platnosti nároku na slevu.“
-
-Týká se papírových kupónů z přepážky, ne elektronických. Úspora proti občanskému kupónu na 30 dní: 550 − 130 = **420 Kč**. V den nákupu musí ISIC nebo potvrzení ještě platit; postup ověřte na přepážce.
-
-### 5. Studentský kupón na vnější pásma: BUS+VLAK
-
-Pro jedno vnější pásmo stojí studentský elektronický kupón (50 % plné ceny) **237 Kč měsíčně, 600 Kč čtvrtletně a 1 890 Kč na 10 měsíců**. Deset měsíčních by vyšlo na 2 370 Kč, desetiměsíční je o 480 Kč levnější. Roční studentům nevydávají a začátek je omezen na 15. srpna až 1. listopadu.
-
-### 6. Studentská jízdenka v Praze: aplikace, jednotlivé jízdenky a letiště
-
-Full article: https://cryptoczechia.com/cs/clanky/studentske-slevy-praha-jak-usetrit-2026/
-
-Sources:
-- [Zákon 586/1992](https://www.zakonyprolidi.cz/cs/1992-586)
-- [Zákoník práce](https://www.zakonyprolidi.cz/cs/2006-262)
-- [MPSV 396/2025](https://www.zakonyprolidi.cz/cs/2025-396)
-- [MPSV 184/2026](https://www.zakonyprolidi.cz/cs/2026-184)
-- [Finanční správa](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi/2026/aktualni-dotazy-a-odpovedi-k-dani-z)
-- [MPSV studenti](https://mpsv.gov.cz/mam-praci-studenti-staziste-pravo)
-- [zákon č. 180/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-180)
-- [PID studenti](https://pid.cz/tarif-web/stud.php?cat=STU&lt=0&range=P-7&noprg=&nolt=&lang=)
-- [DPP novinky](https://www.dpp.cz/spolecnost/aktuality/detail/66_3223-souhrn-tarifnich-a-prepravnich-novinek-pid-od-1-ledna-2026)
-- [Leo Express](https://www.leoexpress.com/cs/nase-sluzby/jizdenky-a-tarify/slevy-pro-studenty)
-- [ISIC karta](https://www.isic.cz/en/cards/isic-card)
-- [ISIC prodloužení](https://www.isic.cz/en/article/how-to-extend-the-validity-of-your-card-and-not-lose-the-benefits)
-- [ISIC doprava](https://www.isic.cz/en/discounts-in-transportation)
-- [ISIC partneři](https://www.isic.cz/en/discounts/discounts-in-the-czech-republic)
-- [UK jiné školy](https://kam.cuni.cz/KAM-352.html)
-- [ČVUT menzy](https://suz.cvut.cz/en/canteens-catering/faq)
 
 ---
