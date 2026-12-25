@@ -358,11 +358,11 @@ Key facts: 13:10 - время ответа Coinbase по Праге; 80–86 м�
 - ошибка исправлена, биржа ищет виновных и пытается вернуть деньги;
 - работа компании и средства клиентов не затронуты.
 
-Какая это была ошибка и сколько стоит «небольшая сумма», биржа не пишет. ([заявление Coinbase Support](https://x.com/CoinbaseSupport/status/2136434487609184487))
+Позже директор биржи по безопасности Джефф Лунглхофер уточнил: это была ошибка в обработке депозитов ([CoinDesk](https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million), [TokenPost](https://www.tokenpost.com/news/technology/82324)). Сколько стоит «небольшая сумма», ни он, ни биржа не говорят. ([заявление Coinbase Support](https://x.com/CoinbaseSupport/status/2136434487609184487))
 
 ## Откуда взялись 80 миллионов
 
-Это подсчёты людей, которые следят за блокчейном. Mlm Onchain [насчитал около 80 млн долларов](https://t.me/mlmonchain/1524), Lookonchain больше: [свыше 86 млн с 40 кошельков](https://t.me/lookonchainchannel/11766), из них 115,5 cbBTC. Coinbase эти суммы не подтвердила и прямо со своей кражей не связала.
+Это подсчёты людей, которые следят за блокчейном. Mlm Onchain [насчитал около 80 млн долларов](https://t.me/mlmonchain/1524), Lookonchain больше: [свыше 86 млн с 40 кошельков](https://t.me/lookonchainchannel/11766), из них 115,5 cbBTC. Coinbase эти суммы не подтвердила и кошельки не назвала. Издания считают, что это одно и то же событие, но сама биржа этого не говорила.
 
 ## Что мы увидели в блокчейне сами
 
@@ -385,7 +385,7 @@ Key facts: 13:10 - время ответа Coinbase по Праге; 80–86 м�
 
 Для сравнения: в октябре у Binance украли [около 6,3 млрд долларов](https://cryptoczechia.com/ru/stati/binance-sudebnyi-prikaz-hakeram-bitkoin/).
 
-*Данные на 14:15 по Праге, 25 декабря 2026. Если Coinbase назовёт сумму, мы обновим текст.*
+*Наш подсчёт в блокчейне сделан к 14:15 по Праге 25 декабря 2026, заявления Coinbase проверены в 18:30. Если биржа назовёт сумму, мы обновим текст.*
 
 ## Источники
 
@@ -393,11 +393,14 @@ Key facts: 13:10 - время ответа Coinbase по Праге; 80–86 м�
 - [Mlm Onchain: список адресов](https://t.me/mlmonchain/1524)
 - [Lookonchain: 40 кошельков](https://t.me/lookonchainchannel/11766)
 - [Etherscan: кошелёк Coinbase 10](https://etherscan.io/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43)
+- [CoinDesk: ошибка в обработке депозитов](https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million)
 - [CoinGape: что подтверждено, а что нет](https://coingape.com/coinbase-confirms-corporate-cash-stolen-amid-reports-of-suspicious-80m-wallet-transfer/)
 
 Sources:
 - [Etherscan: кошелёк Coinbase 10](https://etherscan.io/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43)
 - [CoinGape: что подтверждено, а что нет](https://coingape.com/coinbase-confirms-corporate-cash-stolen-amid-reports-of-suspicious-80m-wallet-transfer/)
+- [CoinDesk](https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million)
+- [TokenPost](https://www.tokenpost.com/news/technology/82324)
 - [заявление Coinbase Support](https://x.com/CoinbaseSupport/status/2136434487609184487)
 - [насчитал около 80 млн долларов](https://t.me/mlmonchain/1524)
 - [свыше 86 млн с 40 кошельков](https://t.me/lookonchainchannel/11766)
