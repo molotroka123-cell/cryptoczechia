@@ -258,6 +258,70 @@ Sources:
 
 ---
 
+## Coinbase potvrdila vánoční krádež. Co víme o 80 milionech dolarů
+URL: https://cryptoczechia.com/cs/clanky/coinbase-kradez-80-milionu-vanoce-2026/ | Category: bezpecnost | Updated: 2026-12-25
+
+**Coinbase 25. prosince 2026 potvrdila krádež: přes chybu platformy jí někdo odčerpal firemní peníze. Prostředků klientů se to podle burzy netýká. Částku neuvedla, 80 milionů dolarů je odhad analytiků.**
+
+Zatímco Česko dojídalo cukroví, z peněženky Coinbase odcházel jeden převod za druhým, skoro všechny v dolarových mincích USDC. Odpoledne burza promluvila.
+
+Key facts: 13:10 - čas vyjádření Coinbase v Praze; 80–86 mil. $ - odhady analytiků, burza je nepotvrdila; 214 - výběrů jsme v blockchainu napočítali za hodinu a 43 minut
+
+## Co řekla Coinbase
+
+Vyjádření zveřejnil účet podpory burzy na síti X. To hlavní:
+
+- k systémům ani účtům Coinbase se nikdo nedostal;
+- přes chybu platformy zmizela „malá částka“ firemních peněz;
+- chyba je opravená, burza hledá viníky a snaží se peníze získat zpět;
+- provozu firmy ani prostředků klientů se to netýká.
+
+O jakou chybu šlo a kolik je „malá částka“, burza nepíše. ([vyjádření Coinbase Support](https://x.com/CoinbaseSupport/status/2136434487609184487))
+
+## Odkud se vzalo 80 milionů
+
+Spočítali je lidé, kteří sledují blockchain. Mlm Onchain [došel k asi 80 milionům dolarů](https://t.me/mlmonchain/1524), Lookonchain k víc než [86 milionům ze 40 peněženek](https://t.me/lookonchainchannel/11766), z toho 115,5 cbBTC. Coinbase tyto částky nepotvrdila a se svou krádeží je přímo nespojila.
+
+## Co jsme v blockchainu viděli sami
+
+Vzali jsme 27 adres ze seznamu Mlm Onchain a přečetli převody přímo ze sítě Ethereum:
+
+- od 8:46 do 10:29 pražského času přišlo na 26 z nich 214 převodů z peněženky, kterou Etherscan označuje jako Coinbase 10;
+- celkem 72,8 milionu USDC a 67,67 cbBTC, dohromady asi 76 milionů dolarů;
+- skoro všechno se hned směnilo přes CoW Protocol, mimo jiné na 18,7 milionu DAI;
+- tyto DAI se mezi 13:09 a 13:36 rozešly na šest dalších adres a ve 14:15 bylo všech 27 peněženek prakticky prázdných.
+
+Komu peněženky patří, blockchain neukáže.
+
+## Co dělat, když máte účet na Coinbase
+
+Jen kvůli téhle zprávě není důvod peníze narychlo vybírat: burza tvrdí, že klientů se to nedotklo. Podvodníci ale takové dny milují.
+
+1. Nereagujte na telefonáty a e-maily „od podpory Coinbase“ o hacku a rychlém převodu do „bezpečné peněženky“. Jak to vypadá, popisujeme v článku o [falešné podpoře kryptoburzy](https://cryptoczechia.com/cs/clanky/falesna-podpora-kryptoburzy-podvod-6-milionu/).
+2. Zůstatek a historii přihlášení si otevřete jen v aplikaci, ne přes odkaz z e-mailu.
+3. Větší částku na roky je lepší nenechávat na burze. Začít můžete naším [průvodcem peněženkami](https://cryptoczechia.com/cs/clanky/krypto-penezenka/).
+
+Pro srovnání: v říjnu přišla Binance o [asi 6,3 miliardy dolarů](https://cryptoczechia.com/cs/clanky/binance-soudni-prikaz-hackerum-bitcoin/).
+
+*Údaje platí k 14:15 pražského času 25. prosince 2026. Pokud Coinbase částku zveřejní, text doplníme.*
+
+## Zdroje
+
+- [Coinbase Support, X, 25. 12. 2026](https://x.com/CoinbaseSupport/status/2136434487609184487)
+- [Mlm Onchain: seznam adres](https://t.me/mlmonchain/1524)
+- [Lookonchain: 40 peněženek](https://t.me/lookonchainchannel/11766)
+- [Etherscan: peněženka Coinbase 10](https://etherscan.io/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43)
+- [CoinGape: co je potvrzeno a co ne](https://coingape.com/coinbase-confirms-corporate-cash-stolen-amid-reports-of-suspicious-80m-wallet-transfer/)
+
+Sources:
+- [Etherscan: peněženka Coinbase 10](https://etherscan.io/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43)
+- [CoinGape: co je potvrzeno a co ne](https://coingape.com/coinbase-confirms-corporate-cash-stolen-amid-reports-of-suspicious-80m-wallet-transfer/)
+- [vyjádření Coinbase Support](https://x.com/CoinbaseSupport/status/2136434487609184487)
+- [došel k asi 80 milionům dolarů](https://t.me/mlmonchain/1524)
+- [86 milionům ze 40 peněženek](https://t.me/lookonchainchannel/11766)
+
+---
+
 ## Peníze domů z Česka 2026: skutečná cena převodu 10 000 a 50 000 Kč, sankce a otázky banky
 URL: https://cryptoczechia.com/cs/clanky/jak-poslat-penize-domu-z-ceska-2026/ | Category: banky | Updated: 2026-12-25
 
@@ -2294,88 +2358,5 @@ Sources:
 - [ISIC partneři](https://www.isic.cz/en/discounts/discounts-in-the-czech-republic)
 - [UK jiné školy](https://kam.cuni.cz/KAM-352.html)
 - [ČVUT menzy](https://suz.cvut.cz/en/canteens-catering/faq)
-
----
-
-## Podvodné SMS: jak je poznat a co dělat, když kliknete
-URL: https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/ | Category: bezpecnost | Updated: 2026-12-07
-
-**Podvodnou SMS poznáte podle dvou věcí: chce, abyste hned kliknuli na odkaz, a něco po vás požaduje — platbu, přihlášení nebo údaje z karty.** Skutečná banka, pošta ani úřad to po SMS nedělají.
-
-Znáte to: v pondělí ráno vám pípne telefon. „Váš balík nelze doručit, doplaťte 28 Kč.“ Zrovna něco čekáte, tak zprávu otevřete. Právě na tohle podvodníci sázejí. Tahle příručka vám pomůže rozhodnout za deset sekund a řekne, co dělat, když už se to stalo.
-
-## 📱 Jak poznat podvodnou SMS za 10 sekund
-
-Projděte čtyři věci. Stačí, když sedí jedna.
-
-1. **Odesílatel.** Číslo nebo jméno odesílatele může napodobit banku, úřad nebo doručovací firmu, píše policie. Proto se dívejte hlavně na to, co zpráva po vás chce.
-2. **Doména odkazu.** Podívejte se, kam odkaz vede. ČSOB upozorňuje, že podvodné zprávy neobsahují správnou adresu odkazu, často se od ní liší jen v maličkostech. Pokud z odkazu nepoznáte, na jaké stránky vás zavede, neklikejte (rada policie).
-3. **Naléhavost.** „Do 24 hodin“, „poslední upozornění“, „váš účet bude zablokován“. Podle ČSOB jsou podvodné zprávy psané tak, aby vzbuzovaly naléhavost, strach nebo zvědavost.
-4. **Žádost o platbu nebo údaje.** Drobný poplatek, „ověření karty“, PIN, kód z SMS. Chce-li po vás někdo PIN, je to podle ČSOB určitě podvod.
-
-Další signál: zvláštní čeština. Policie uvádí, že chyby ve zprávě mohou ukazovat na strojový překlad.
-
-## Podvodná SMS od pošty nebo kurýra
-
-Nejčastější scénář. Zpráva tvrdí, že balík nelze doručit, chybí podpis nebo adresa a je třeba „doplatit“ malou částku. Česká pošta na svém webu uvádí, že **nikdy nepožaduje zadání platebních, přihlašovacích ani osobních údajů** prostřednictvím odkazů v e-mailech, SMS nebo zprávách na sociálních sítích. Stav zásilky radí zkontrolovat samostatně na jejím webu nebo v mobilní aplikaci.
-
-Konkrétní vlny, které pošta popisuje, jsme rozebrali v článku [Vánoční podvody 2026](https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/): SMS z 1. října o „chybějícím podpisu“ nebo SMS z 7. října o balíku na celnici s doplatkem 220,99 EUR. Podezřelé e-maily můžete poslat na spam@cpost.cz, adresu uvádí sama pošta.
-
-Totéž platí pro každý e-shop a každého dopravce: pod jejich jménem může psát kdokoli. Policie shrnuje, že banky, úřady ani poskytovatelé doručovacích služeb po vás nikdy nebudou chtít osobní informace.
-
-## SMS od banky
-
-Typická verze: „Zaznamenali jsme přihlášení z nového zařízení, potvrďte přes odkaz.“ Odkaz vede na napodobeninu internetového bankovnictví.
-
-Co banky samy říkají:
-
-- **Česká spořitelna:** žádná skutečná instituce po vás kvůli vrácení peněz nebude chtít všechna čísla z karty ani přístupové údaje do George. Pokud vám vrací peníze, stačí jí číslo účtu. Podezřelé SMS, e-maily i nahrávky hovorů banka přijímá na podvody@csas.cz.
-- **ČSOB:** instituce s klienty touto cestou zpravidla nejednají. Při autorizaci platby si podle banky přečtěte, co potvrzujete, a při podezření komunikaci ukončete.
-
-Do bankovnictví se přihlaste sami přes aplikaci nebo ručně zadanou adresu, ne přes odkaz ze zprávy. Pokud si nejste jistí, zavolejte na číslo z oficiálního webu banky nebo z platební karty. Jak se podvodníci vydávají za banku po telefonu nebo přes QR kódy, popisujeme v článku [o podvodech s QR kódy a podvržením adresy](https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/).
-
-## 🚨 SMS o exekuci, soudu nebo pokutě
-
-Hrozba funguje, protože nikdo nechce mít dluh. Exekutorská komora ČR varovala před SMS, které upozorňují na neuhrazený dluh (v jejím příkladu 7 300 Kč) a posílají na weby s názvem začínajícím „exekuceinfo“. Komora žádá, aby lidé tyto stránky nenavštěvovali. Jediným oficiálním rejstříkem exekucí je podle ní Centrální evidence exekucí na ceecr.cz.
-
-Podobně policie popsala SMS vydávající se za ČSSZ: „na vašem účtu je k dispozici výplata“, s odkazem na falešný web. Oběť přišla o 150 tisíc korun. Policejní věta, kterou stojí za to si pamatovat: žádná instituce v České republice po vás nikdy nebude chtít osobní informace prostřednictvím SMS zprávy.
-
-Dluh si ověřte jen v oficiální evidenci, ne přes odkaz ze zprávy.
-
-## SMS od operátora (O2, T-Mobile, Vodafone)
-
-Zpráva o „konci platnosti SIM“, „nezaplaceném vyúčtování“ nebo „nové hlasové schránce“. Odkaz vede na napodobeninu platební brány.
-
-O2 na své podpoře radí: žádný odkaz z podezřelé zprávy neotvírejte a nevyužívejte kontakty z ní. Seriózní organizace podle O2 zpravidla o osobní údaje přes SMS nežádají.
-
-Dobré vědět: operátoři přijímají falešné SMS na **čísle 7726**. Postup je níže.
-
-## „Mami, mám nové číslo“
-
-Přijde SMS nebo zpráva na WhatsApp z neznámého čísla: „Ahoj mami, spadl mi telefon, mám nové číslo.“ Za chvíli následuje prosba o zaplacení faktury. Policie Libereckého kraje cituje zprávu: „Mami, spadl mi telefon do dřezu a nefunguje, potřebuju, abys mi co nejdříve zaplatila tři faktury.“ Podvodník se podle policie vyhýbá hovoru, třeba s tím, že nový přístroj nemá funkční mikrofon.
-
-Rada policie: nic neuspěchejte, ověřte odesílatele zavoláním na původní číslo nebo přes jiného příbuzného a než pošlete peníze, zavolejte na 158.
-
-## Kdo údajně píše, co chce a jak to ověřit
-
-| Kdo údajně píše | Co chce | Jak ověřit |
-|---|---|---|
-| Pošta, kurýr | „Doplatek“ přes odkaz | Stav zásilky v oficiální aplikaci nebo na webu dopravce |
-| E-shop | Potvrzení objednávky, platba | Přihlášení v e-shopu přes ručně zadanou adresu |
-| Banka | Potvrzení „nového zařízení“, kód | Aplikace banky, číslo z karty |
-| Operátor | Zaplacení vyúčtování, platnost SIM | Aplikace nebo web operátora |
-| Exekutor, soud, ČSSZ | Úhrada dluhu, pokuty, přihlášení | Centrální evidence exekucí na ceecr.cz, oficiální web úřadu |
-| „Dítě“ z nového čísla | Peníze na fakturu | Zavolat na původní číslo |
-
-## ✅ Co udělat hned
-
-Full article: https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/
-
-Sources:
-- [Policie ČR – smishing](https://archiv.policie.gov.cz/clanek/prevence-rady-a-doporuceni-smishing.aspx)
-- [Policie ČR – podvodné SMS z ČSSZ](https://archiv.policie.gov.cz/clanek/pozor-na-podvodne-sms-58163.aspx)
-- [Policie ČR – zpráva „dítěte“ o peníze](https://archiv.policie.gov.cz/clanek/jak-se-zachovat-kdyz-vam-pise-dite-o-penize.aspx)
-- [ČTÚ – opatření proti spoofingu a číslo 7726](https://ctu.gov.cz/opatreni-uradu-proti-spoofingu-funguji-blokovany-jsou-miliony-hovoru-mesicne-pocet-podvodu-klesa)
-- [Exekutorská komora ČR](https://ekcr.cz/aktuality/2024/05/24/podvodne-sms-upozorneni)
 
 ---

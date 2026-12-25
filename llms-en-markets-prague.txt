@@ -252,6 +252,70 @@ Sources:
 
 ---
 
+## Coinbase confirms a Christmas theft. What we know about the $80 million
+URL: https://cryptoczechia.com/articles/coinbase-christmas-theft-80-million-2026/ | Category: bezpecnost | Updated: 2026-12-25
+
+**Coinbase confirmed a theft on 25 December 2026: company cash was taken through a bug in its platform. The exchange says customer funds are not affected. It gave no amount, and the 80 million dollars is an estimate by analysts.**
+
+While Europe was finishing its Christmas breakfast, transfer after transfer left a Coinbase wallet, almost all of them in the dollar coin USDC. In the early afternoon the exchange replied.
+
+Key facts: 13:10 - Prague time of the Coinbase reply; $80–86M - estimates by analysts, not confirmed by the exchange; 214 - withdrawals we counted on the blockchain in 1 hour 43 minutes
+
+## What Coinbase said
+
+The reply came from the exchange's support account on X. The main points:
+
+- there was no access to Coinbase systems or accounts;
+- "a small amount" of corporate cash was taken through a bug in the platform;
+- the bug has been patched, and the exchange is pursuing those responsible and trying to recover the money;
+- company operations and customer funds are not affected.
+
+It does not say what the bug was or how much "a small amount" is. ([Coinbase Support statement](https://x.com/CoinbaseSupport/status/2136434487609184487))
+
+## Where the 80 million comes from
+
+It was counted by people who watch the blockchain. Mlm Onchain [put it at about 80 million dollars](https://t.me/mlmonchain/1524), Lookonchain at more than [86 million from 40 wallets](https://t.me/lookonchainchannel/11766), including 115.5 cbBTC. Coinbase has not confirmed these sums and has not directly linked them to its own theft.
+
+## What we saw on the blockchain ourselves
+
+We took the 27 addresses listed by Mlm Onchain and read the transfers straight from the Ethereum network:
+
+- between 8:46 and 10:29 Prague time, 26 of them received 214 transfers from a wallet that Etherscan labels Coinbase 10;
+- in total 72.8 million USDC and 67.67 cbBTC, about 76 million dollars together;
+- almost all of it was swapped right away through CoW Protocol, including into 18.7 million DAI;
+- that DAI moved on to six other addresses between 13:09 and 13:36, and by 14:15 all 27 wallets were practically empty.
+
+The blockchain does not show who controls the wallets.
+
+## What to do if you have a Coinbase account
+
+This news alone is no reason to rush your money out: the exchange says customers were not touched. Scammers, however, love days like this.
+
+1. Ignore calls and emails "from Coinbase support" about a hack and an urgent transfer to a "safe wallet". We showed how that works in our piece on [fake exchange support](https://cryptoczechia.com/articles/fake-crypto-exchange-support-scam-6-million/).
+2. Check your balance and login history in the app only, never through a link in an email.
+3. A large sum meant for years is better kept off an exchange. Our [wallet guide](https://cryptoczechia.com/articles/hardware-wallet-guide/) is a good start.
+
+For comparison, about [6.3 billion dollars](https://cryptoczechia.com/articles/binance-court-order-hackers-bitcoin-payments/) was stolen from Binance in October.
+
+*Data as of 14:15 Prague time, 25 December 2026. If Coinbase names the amount, we will update this text.*
+
+## Sources
+
+- [Coinbase Support, X, 25 December 2026](https://x.com/CoinbaseSupport/status/2136434487609184487)
+- [Mlm Onchain: list of addresses](https://t.me/mlmonchain/1524)
+- [Lookonchain: 40 wallets](https://t.me/lookonchainchannel/11766)
+- [Etherscan: the Coinbase 10 wallet](https://etherscan.io/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43)
+- [CoinGape: what is confirmed and what is not](https://coingape.com/coinbase-confirms-corporate-cash-stolen-amid-reports-of-suspicious-80m-wallet-transfer/)
+
+Sources:
+- [Etherscan: the Coinbase 10 wallet](https://etherscan.io/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43)
+- [CoinGape: what is confirmed and what is not](https://coingape.com/coinbase-confirms-corporate-cash-stolen-amid-reports-of-suspicious-80m-wallet-transfer/)
+- [Coinbase Support statement](https://x.com/CoinbaseSupport/status/2136434487609184487)
+- [put it at about 80 million dollars](https://t.me/mlmonchain/1524)
+- [86 million from 40 wallets](https://t.me/lookonchainchannel/11766)
+
+---
+
 ## Sending money home from Czechia in 2026: the real cost of 10,000 and 50,000 CZK, sanctions and bank questions
 URL: https://cryptoczechia.com/articles/send-money-home-from-czech-republic-2026/ | Category: banky | Updated: 2026-12-25
 
@@ -2425,71 +2489,5 @@ Sources:
 - [Czech National Bank: Consumer Protection & Currency Exchange](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
 - [Czech Trade Inspection Authority (ČOI): Risky E-Shops](https://www.coi.cz/pro-spotrebitele/rizikove-e-shopy/)
 - [Czech Financial Administration](https://www.financnisprava.cz/)
-
----
-
-## Cathie Wood's ARK bought crypto stocks and a bitcoin ETF worth almost $37 million on 3 December: what and in which funds
-URL: https://cryptoczechia.com/articles/ark-buys-crypto-stocks-bitcoin-etf-slump-3-december/ | Category: trhy | Updated: 2026-12-06
-
-**ARK Invest's funds, run by Cathie Wood, bought shares of two crypto companies and a bitcoin ETF worth about $36.8 million on 3 December 2026, and sold $21.7 million of Cloudflare shares.** ARK published the trades on 4 December, when bitcoin fell below $50,000. For a reader this is a look at how a large professional investor behaves in a panic, not a tip on what to do with your own money.
-
-> **Key points:** ARK bought Coinbase and Circle shares (about $13 million each) and the ARKB bitcoin ETF ($10.7 million), and sold $21.7 million of Cloudflare. ARK explains such trades as regular rebalancing. The next day bitcoin fell further.
-
-## 🛒 What was bought and sold
-
-The figures come from ARK's daily trade notices, as recalculated by The Block and Decrypt.
-
-- **Coinbase shares**: about 134,400 shares worth roughly $13 million, through the ARKK and ARKF funds. According to CoinDesk this is the largest purchase since 10 July.
-- **Circle shares** (issuer of the USDC stablecoin): about 285,800 shares worth roughly $13 million, through the same two funds. The largest purchase since 7 August.
-- **ARK 21Shares Bitcoin ETF (ARKB)**: about 612,100 shares worth roughly $10.7 million, through ARKW and ARKF. Per CoinDesk, the first ARKB purchase since 3 February and the largest since 2024.
-
-The funds sold $21.7 million of Cloudflare: 46,159 shares through ARKK, 8,070 through ARKW and 3,754 through ARKF. Decrypt adds sales of Palantir ($7.2 million), CrowdStrike ($4.4 million) and Rubrik ($3 million).
-
-![The New York Stock Exchange building on Wall Street](img:nyse-flag "The New York Stock Exchange. Large funds report trades at day end, so the picture appears with a delay.")
-
-## 📉 What the day looked like
-
-The purchases fell on Thursday, 3 December. That day Coinbase closed at $97.38 (down 9.9%) and Circle at $45.61 (down 9.5%). Cloudflare rose 13.2% to $373.65, and that is the stock ARK sold.
-
-Key facts: −9.9% - Coinbase on 3 December; −9.5% - Circle; +13.2% - Cloudflare; $6.2 billion - spot bitcoin ETF outflows in November
-
-The next day, 4 December, bitcoin dropped below $50,000. We covered what followed in [bitcoin below 42,000: liquidations on 4 December](https://cryptoczechia.com/articles/bitcoin-below-42000-liquidations-4-december/), the price a day later is in the [rate update for 5 December](https://cryptoczechia.com/articles/bitcoin-price-update-2026-12-05/), and today's price is on our [bitcoin price page](https://cryptoczechia.com/bitcoin-price/).
-
-Background from Decrypt: US spot bitcoin ETFs saw a record $6.2 billion of net outflows in November and about $716 million more left them on Thursday. In that picture ARKB is an inflow, not an outflow.
-
-## What was happening around it
-
-CoinDesk says bitcoin fell to $51,000, its lowest in more than two years. The trigger was a call from the US National Security Agency for a faster move to post-quantum encryption, which raised fears that the cryptography protecting digital assets faces a nearer threat. How quantum computers relate to bitcoin is explained in [the first part of our quantum noise explainer](https://cryptoczechia.com/articles/quantum-computer-bitcoin-why-the-noise-part-1/).
-
-The Block, citing Glassnode, writes that bitcoin touched its "realized price" near $51,000 for the first time since March 2023. It is a measure analysts compute from on-chain data as the average price at which coins last moved.
-
-The Block ties the Cloudflare story to criticism of its chief executive, who urged an urgent move to post-quantum standards, while Paul Walsh argued that the quantum hardware needed for such an attack "doesn't exist."
-
-## Why ARK buys dips and how to read it
-
-The Block quotes ARK's own explanation: the funds regularly rebalance so that no single stock exceeds 10% of a fund. Selling a risen Cloudflare and buying fallen names looks exactly like that: part of the money moved from what rose to what fell.
-
-Cathie Wood wrote on X: "Cathartic and important moment for Bitcoin!" (per Decrypt). That is her opinion, not a price target.
-
-## ⚠️ What this means for a small investor in Czechia
-
-A few things to keep in mind (the basics are in [what is bitcoin](https://cryptoczechia.com/articles/what-is-bitcoin/)):
-
-- **ARK does not know where the bottom is.** Buying on 3 December does not mean the price turned: the next day bitcoin fell further.
-- **A fund and a private person play by different rules.** A fund must hold its portfolio structure and can wait for years; you may need the money in six months. If you are weighing an ETF against holding coins yourself, see [our cost and tax comparison](https://cryptoczechia.com/articles/bitcoin-self-custody-vs-spot-etf-etp-5-year-cost-tax-czechia-2026/).
-- **Crypto stocks carry double risk.** They depend on both the bitcoin price and the company's own results, which is why they fell about 10% in a single day.
-- **One purchase in a day is not a signal.** It is one data point in a report, not a forecast. If you buy crypto, base it on your horizon, the amount you can afford to lose and the tax consequences in Czechia, which we covered in [crypto tax in Czechia 2026](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/). Our [crypto tax calculator](https://cryptoczechia.com/crypto-tax-calculator/) runs the 3-year and CZK 100,000 tests for you.
-- **Volatility has not gone away.** Ether fell about 11% to $1,488 the same day (The Block). We looked at the longer losing streak in [bitcoin falling eight weeks in a row, per Glassnode](https://cryptoczechia.com/articles/why-is-bitcoin-dropping-eight-week-losing-streak/).
-
-This is not investment advice or a forecast: we retell published trades.
-
-## Sources
-
-Full article: https://cryptoczechia.com/articles/ark-buys-crypto-stocks-bitcoin-etf-slump-3-december/
-
-Sources:
-- [Decrypt: Cathie Wood's ARK buys $37 million of crypto stocks and a bitcoin ETF (4 Decem...](https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf)
-- [CoinDesk: ARK buys the market slump with biggest Coinbase and Circle purchases in month...](https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months)
-- [The Block: ARK sells $21.7 million in Cloudflare shares, buys $13 million each in Coinb...](https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140)
 
 ---
