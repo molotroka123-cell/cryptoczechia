@@ -442,9 +442,9 @@ Sources:
 ---
 
 ## Daňový checklist pro kryptoměny do 31. prosince 2026: limit 100 tis. Kč, 3letý test, EMT a DAC8
-URL: https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/ | Category: dane | Updated: 2026-12-11
+URL: https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/ | Category: dane | Updated: 2026-12-25
 
-Poslední týdny prosince 2026 mají pro držitele kryptoměn v České republice mimořádnou váhu. **Zdaňovací období 2026 je prvním celým kalendářním rokem pokrytým směrnicí EU DAC8 (2023/2226)**, podle níž poskytovatelé kryptoaktiv (CASP) shromažďují údaje o klientech a transakcích již od **1. ledna 2026** pro první automatickou výměnu se správci daně nejpozději do **30. září 2027**.
+Poslední týdny prosince 2026 mají pro držitele kryptoměn v České republice mimořádnou váhu. **Zdaňovací období 2026 je prvním celým kalendářním rokem pokrytým směrnicí EU DAC8 (2023/2226)**, podle níž poskytovatelé kryptoaktiv (CASP) shromažďují údaje o klientech a transakcích již od **1. ledna 2026**. Podle Finanční správy mají první hlášení za rok 2026 podat Specializovanému finančnímu úřadu do **30. dubna 2027** (tak stojí v návrhu novely zákona č. 164/2013 Sb.); první výměna mezi daňovými správami států EU má proběhnout nejpozději do **30. září 2027**.
 
 Přestože Evropská komise zaslala Česku dne 19. listopadu 2026 odůvodněné stanovisko (INFR(2026)0032) za opožděnou transpozici do zákona č. 164/2013 Sb., evropské burzy již data za rok 2026 evidují. Uzavřít evidenci před **31. prosincem 2026** proto šetří nepříjemná překvapení na jaře.
 
@@ -470,9 +470,9 @@ Do ostatních příjmů podle **§ 10 ZDP** spadají neosvobozené zisky z prode
 
 Podle § 10 odst. 4–5 ZDP lze prokázané pořizovací výdaje a poplatky odečíst **pouze v rámci stejného druhu příjmu a téhož zdaňovacího období**. Nevyužitou krypto ztrátu **nelze přenést do roku 2027**, ani ji započíst proti příjmům ze zaměstnání (§ 6) či podnikání (§ 7).
 
-## 5. Exportujte CSV, bankovní výpisy a TXID před lednovým delistingem
+## 5. Exportujte CSV, bankovní výpisy a TXID do konce roku
 
-Vzhledem k postupnému omezování neregulovaných stablecoinových párů před termíny ESMA na začátku roku 2027 si archivujte kompletní podklady včas. Podrobnosti rozebírají články [DAC8 a daň z kryptoměn v Česku 2026](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/) a [daňová kontrola kryptoměn: doklady](https://cryptoczechia.com/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/):
+Platformy mohou omezit přístup ke starší historii dříve, než uplyne lhůta pro stanovení daně, proto si kompletní podklady archivujte včas. Podrobnosti rozebírají články [DAC8 a daň z kryptoměn v Česku 2026](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/) a [daňová kontrola kryptoměn: doklady](https://cryptoczechia.com/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/):
 
 - Kompletní CSV/PDF historii obchodů, vkladů, výběrů a poplatků za rok 2026.
 - Konzistentní evidenci pořizovacích cen metodou **FIFO nebo váženého průměru** v CZK (denní kurz ČNB nebo jednotný kurz GFŘ dle § 38 ZDP).
@@ -489,7 +489,10 @@ Jak se tři lhůty pro přiznání počítají a kdo ho vůbec musí podat, vysv
 | **Hranice 23% sazby za rok 2026** | > 1 762 812 Kč celkového základu | § 16 ZDP |
 | **Povinnost podat přiznání** | > 50 000 Kč zdanit. příjmů (> 20 tis. u zaměstnance) | § 38g ZDP |
 | **Termíny přiznání (papír / elektronicky / poradce)** | **1. 4. 2027** / **3. 5. 2027** / **1. 7. 2027** | Daňový řád (§ 33(4) posun z 1. 5.) |
-| **První automatická výměna DAC8** | Do **30. září 2027** | Směrnice (EU) 2023/2226 |
+| **První hlášení poskytovatelů podle DAC8 (za rok 2026)** | Do **30. dubna 2027** (podle návrhu novely) | Zákon č. 164/2013 Sb. (novela), směrnice (EU) 2023/2226 |
+| **První automatická výměna DAC8 mezi státy** | Do **30. září 2027** | Směrnice (EU) 2023/2226 |
+| **Hranice 23% sazby za rok 2027** | > 1 859 868 Kč celkového základu | § 16 ZDP |
+| **Limity za rok 2027** | 100 000 Kč, 3 roky a strop 40 000 000 Kč beze změny ve znění od 1. 1. 2027 | § 4 odst. 1 písm. zj), zk), § 4 odst. 3 ZDP |
 
 *Tento materiál má pouze informativní charakter a nepředstavuje investiční, daňové ani právní poradenství.*
 
@@ -497,13 +500,12 @@ Jak se tři lhůty pro přiznání počítají a kdo ho vůbec musí podat, vysv
 
 ## Zdroje
 
-- [e-Sbírka: zákon č. 586/1992 Sb., o daních z příjmů (§ 4 odst. 1 písm. zj) a zk), § 4 odst. 3, § 10, § 16, § 38g), ve znění zákonů č. 32/2025 Sb. a č. 360/2025 Sb.](https://www.e-sbirka.cz/sb/1992/586)
-- [Finanční správa ČR a Koordinační výbor GFŘ 04/26 (29. dubna 2026)](https://financnisprava.gov.cz/)
-- EUR-Lex: Směrnice Rady (EU) 2023/2226 (DAC8) a odůvodněné stanovisko EK INFR(2026)0032 (19. 11. 2026)
+Full article: https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/
 
 Sources:
 - [e-Sbírka: zákon č. 586/1992 Sb., o daních z příjmů (§ 4 odst. 1 písm. zj) a zk), § 4 od...](https://www.e-sbirka.cz/sb/1992/586)
 - [Finanční správa ČR a Koordinační výbor GFŘ 04/26 (29. dubna 2026)](https://financnisprava.gov.cz/)
+- [Finanční správa: Aktuální informace k implementaci DAC8 (17. 12. 2025)](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
 
 ---
 

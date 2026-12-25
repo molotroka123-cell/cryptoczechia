@@ -433,9 +433,9 @@ Sources:
 ---
 
 ## Czech Crypto Tax Year-End Checklist Before 31 December 2026: 100k Cap, 3-Year Lots, EMT Trap & DAC8 Export
-URL: https://cryptoczechia.com/articles/czech-crypto-tax-year-end-checklist-before-december-31-2026/ | Category: dane | Updated: 2026-12-11
+URL: https://cryptoczechia.com/articles/czech-crypto-tax-year-end-checklist-before-december-31-2026/ | Category: dane | Updated: 2026-12-25
 
-The final weeks of December 2026 carry unusual weight for cryptocurrency holders in the Czech Republic. **FY 2026 is the first full calendar year covered by EU Directive DAC8 (2023/2226)**, which requires crypto service providers to collect client and transaction records from **1 January 2026** for automatic tax-authority exchange by **30 September 2027**.
+The final weeks of December 2026 carry unusual weight for cryptocurrency holders in the Czech Republic. **FY 2026 is the first full calendar year covered by EU Directive DAC8 (2023/2226)**, which requires crypto service providers to collect client and transaction records from **1 January 2026**. According to the Czech Financial Administration, the first reports for 2026 are to reach the Specialised Financial Office by **30 April 2027** (as stated in the draft amendment to Act No. 164/2013 Coll.); the first exchange between EU tax administrations is due by **30 September 2027**.
 
 Even though the European Commission issued Czechia a reasoned opinion (INFR(2026)0032 on 19 November 2026) over delayed national transposition into Act No. 164/2013 Coll., EU-based CASPs are already logging FY 2026 activity. Reconciling your records before **31 December 2026** prevents unpleasant surprises next spring.
 
@@ -461,9 +461,9 @@ Taxable crypto income under **§ 10 ZDP** includes non-exempt realized sales gai
 
 Under § 10(4)–(5) ZDP, documented purchase costs and fees can reduce taxable income **only within the same income sub-category** during the same calendar year. Unused losses **cannot be carried forward to 2027**, nor can crypto trading losses offset employment salary or business profit.
 
-## 5. Export Full CSV, Bank, and On-Chain Records Before 2027 Delistings
+## 5. Export Full CSV, Bank, and On-Chain Records Before the Year Ends
 
-As EU exchanges wind down non-compliant stablecoins ahead of early-2027 ESMA deadlines, export your full archive before accounts or trading pairs are restricted, as detailed in [DAC8 and Czech crypto tax](https://cryptoczechia.com/articles/dac8-czechia-two-months/) and our [Czech crypto tax audit checklist](https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/):
+Platforms can restrict access to older history long before the Czech tax limitation period ends, so export your full archive now, as detailed in [DAC8 and Czech crypto tax](https://cryptoczechia.com/articles/dac8-czechia-two-months/) and our [Czech crypto tax audit checklist](https://cryptoczechia.com/articles/czech-crypto-tax-audit-proof-checklist-2026/):
 
 - Full CSV/PDF trade, deposit, and withdrawal logs for FY 2026 (including fees).
 - Consistent **FIFO or weighted-average** cost-basis ledger in CZK using ČNB daily rates or the GFŘ unified annual rate (§ 38 ZDP).
@@ -480,7 +480,10 @@ How the three filing deadlines are calculated, and who must file at all, is expl
 | **23% progressive tax threshold (FY 2026)** | > CZK 1,762,812 total base | § 16 ZDP |
 | **Mandatory tax return filing threshold** | > CZK 50,000 taxable (> 20k if employed) | § 38g ZDP |
 | **FY 2026 paper / electronic / tax adviser deadlines** | **1 Apr 2027** / **3 May 2027** / **1 Jul 2027** | Tax Code (§ 33(4) shift for 1 May) |
+| **First exchange reports under DAC8 (for 2026)** | By **30 April 2027** (per the draft amendment) | Act No. 164/2013 Coll. (amendment), Directive (EU) 2023/2226 |
 | **First EU DAC8 automatic exchange** | By **30 September 2027** | Directive (EU) 2023/2226 |
+| **23% rate threshold for FY 2027** | > CZK 1,859,868 total base | § 16 ZDP |
+| **FY 2027 limits** | CZK 100,000, 3 years and the CZK 40,000,000 cap unchanged in the version in force from 1 Jan 2027 | § 4(1)(zj), (zk), § 4(3) ZDP |
 
 *This material is for informational purposes only and does not constitute investment, tax, or legal advice.*
 
@@ -488,11 +491,13 @@ How the three filing deadlines are calculated, and who must file at all, is expl
 
 - [e-Sbírka: Income Tax Act No. 586/1992 Coll. (§ 4(1)(zj), zk), § 4(3), § 10, § 16, § 38g)](https://www.e-sbirka.cz/sb/1992/586)
 - [Finanční správa ČR and GFŘ Coordination Committee 04/26 (29 April 2026)](https://financnisprava.gov.cz/)
+- [Finanční správa: Current information on the implementation of DAC8 (17 December 2025, in Czech)](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
 - EUR-Lex: Council Directive (EU) 2023/2226 (DAC8) & Reasoned Opinion INFR(2026)0032 (19 Nov 2026)
 
 Sources:
 - [e-Sbírka: Income Tax Act No. 586/1992 Coll. (§ 4(1)(zj), zk), § 4(3), § 10, § 16, § 38g)](https://www.e-sbirka.cz/sb/1992/586)
 - [Finanční správa ČR and GFŘ Coordination Committee 04/26 (29 April 2026)](https://financnisprava.gov.cz/)
+- [Finanční správa: Current information on the implementation of DAC8 (17 December 2025, i...](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
 
 ---
 
