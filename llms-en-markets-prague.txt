@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Markets, Czech Banks, Security & Prague Life
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-25. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-26. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not
 URL: https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/ | Category: trhy | Updated: 2026-12-05
@@ -249,6 +249,57 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesk](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Czech Holiday Scams 2026: Parcel SMS and Fake Bankers
+URL: https://cryptoczechia.com/articles/czech-holiday-scams-2026-sms-calls-crypto/ | Category: bezpecnost | Updated: 2026-12-26
+
+Between Christmas and New Year 2026 the most common scams in Czechia are parcel SMS asking for a 20 to 50 CZK "fee", "bank security" calls from a spoofed bank number, and fake buyers on classified sites. Never pay through a link in an SMS, and if you already entered your card, call the bank first and then the police on 158.
+
+It is 26 December and you are heading to family or packing for New Year. Your phone buzzes: "Your parcel could not be delivered, house number missing. Extend the delivery deadline for 20 CZK." You really are waiting for two orders. A link, a form, your card, a confirmation in the banking app. A couple of hours later payments start leaving the card at petrol stations.
+
+**This is not invented: police in Havlíčkův Brod have been investigating exactly this case since 13 December, a man lost more than 50,000 CZK after paying 20 CZK.** Below is what is arriving in Czechia right now, a 60-second check, a table of warning signs and a plan for the first ten minutes if you have already paid. The data was gathered on 20 December, and the main examples and all links were checked again on 26 December 2026.
+
+> **Short version:** you never pay through a link in a parcel SMS, a real bank and the police do not ask for a "safe account", and a seller needs only an account number to receive money, not card details. If you clicked and entered your card: bank first, then 158. Not "I will sort it out later".
+
+We have already covered the general rules and a checklist in the [article on scam SMS](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/) and in the [Christmas overview](https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/). This one has a different angle: the 26 Dec to 6 Jan wave, fresh examples and a single plan.
+
+## 📦 What is arriving right now
+
+**"Parcel cannot be delivered" SMS.** The most widespread script. Two fresh police cases:
+
+- **Chomutov area, police report of 7 December 2026.** A message "from the carrier" demanded 25 CZK for re-delivery. The man entered his card details on a site imitating the carrier and the next day found four foreign payments totalling more than 23,000 CZK. Source: [e-Chomutovsko, 7 Dec 2026](https://e-chomutovsko.cz/zpravy/chomutov/106370-falesna-sms-o-doplatku-25-korun-pripravila-muze-z-chomutovska-o-vice-nez-23-tisic), citing the police spokeswoman.
+- **Havlíčkův Brod, since 13 December.** "Parcel cannot be delivered, house number missing", a link, a 20 CZK fee "to extend the deadline". After the card was entered, payments followed at petrol stations, mostly in the Ostrava region. Source: [Vysočina-news](https://vysocina-news.cz/policiste-na-havlickobrodsku-varuji-pred-podvodnymi-sms-zpravami/), quoting police spokeswoman Michaela Lébrová.
+
+The carriers say the same. On 20 July 2026 PPL wrote that a genuine SMS comes from the sender "PPL", not an ordinary number; that it asks for no extra payments in transit (you only pay cash on delivery for your own order); and that fake messages about a "missing postcode" threatening to return the parcel within 24 hours came from addresses such as yahoo.com and hotmail.com. PPL asks for doubtful messages at info@ppl.cz ([PPL, 20 Jul 2026](https://developer.ppl.cz/web/guest/w/pozor-na-falesne-sms-zpravy)). DPD says it writes only from the dpd.cz and dpd.com domains and tells people not to pay for anything they did not order ([DPD, Security information](https://www.dpd.com/cz/en/security-information/)). Zásilkovna says its genuine SMS show the sender "Zásilkovna", but warns that a name can be faked and that codes from SMS must never be forwarded ([Zásilkovna, security](https://www.zasilkovna.cz/bezpecnost-ochrana-dat/sms)). Česká pošta, as paraphrased by Techfan on 27 November, never asks for payment details via links, and typical amounts in fake SMS are 29 and 49 CZK ([Techfan, 27 Nov 2026](https://www.techfan.cz/l/new-falesne-sms-pred-vanoci-jak-poznat-podvod/)). The post office's own warnings page was behind a CAPTCHA on 20 December, so we did not read the original.
+
+**Cash-on-delivery parcels you did not order.** According to Echo24 of 13 December, Komerční banka again warns about unsolicited cash-on-delivery parcels: you pay, you open it, and inside is a worthless item or nothing. The bank's advice: check the sender before paying and ask yourself whether you really expect this parcel ([Echo24, 13 Dec 2026](https://www.echo24.cz/a/HTFCt/zpravy-domov-vanoce-varovani-pred-podvody)). PPL described the trick back in November 2024: the courier names an amount, often 600 to 2,800 CZK, and many people pay for something they never ordered.
+
+## 📞 The "bank security department": a call from the "right" number
+
+The number on the screen proves nothing. Nenakupujte.cz sums up the rule on 16 December: a real bank does not ask for a transfer to a "safe account", a PIN, installation of a "remote help" app, and does not tell you to keep the call secret ([Nenakupujte.cz, 16 Dec 2026](https://www.nenakupujte.cz/clanek?nazev=falesny-banker-podvrzene-cislo-banky)). On 5 May 2026 ČNB reminded people that it runs no "safe accounts", which the [Christmas overview](https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/) describes. And mBank, per Echo24, clarified in early December: neither the bank nor the police ask you to take a loan "to protect savings", hand your card to a courier or install remote-access software.
+
+A special variant from October: an SMS "from 158" about a "criminal complaint". The link led to a fake data-mailbox portal on a .top domain, then to a counterfeit internet bank, and in some cases a "banker" phoned afterwards. An SMS sender can be spoofed technically, so look at what is being asked of you, not at the number ([Tiscali, 3 Oct 2026](https://www.tiscali.cz/podvodnici-zfalsovali-cislo-158-a-rozesilaji-sms-o-trestnim-oznameni-lide-bezhlave-klikaji-a-prichazi-o-penize-z-uctu-774773)). The 230,000 CZK case in that piece dates from February 2025 and is not part of the current wave.
+
+Full article: https://cryptoczechia.com/articles/czech-holiday-scams-2026-sms-calls-crypto/
+
+Sources:
+- [ČNB, 12 Mar 2026](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [e-Chomutovsko, 7 Dec 2026](https://e-chomutovsko.cz/zpravy/chomutov/106370-falesna-sms-o-doplatku-25-korun-pripravila-muze-z-chomutovska-o-vice-nez-23-tisic)
+- [Vysočina-news](https://vysocina-news.cz/policiste-na-havlickobrodsku-varuji-pred-podvodnymi-sms-zpravami/)
+- [PPL, 20 Jul 2026](https://developer.ppl.cz/web/guest/w/pozor-na-falesne-sms-zpravy)
+- [DPD, Security information](https://www.dpd.com/cz/en/security-information/)
+- [Zásilkovna, security](https://www.zasilkovna.cz/bezpecnost-ochrana-dat/sms)
+- [Techfan, 27 Nov 2026](https://www.techfan.cz/l/new-falesne-sms-pred-vanoci-jak-poznat-podvod/)
+- [Echo24, 13 Dec 2026](https://www.echo24.cz/a/HTFCt/zpravy-domov-vanoce-varovani-pred-podvody)
+- [Nenakupujte.cz, 16 Dec 2026](https://www.nenakupujte.cz/clanek?nazev=falesny-banker-podvrzene-cislo-banky)
+- [Tiscali, 3 Oct 2026](https://www.tiscali.cz/podvodnici-zfalsovali-cislo-158-a-rozesilaji-sms-o-trestnim-oznameni-lide-bezhlave-klikaji-a-prichazi-o-penize-z-uctu-774773)
+- [BRKI and NRKI, 23 Dec 2026](https://feedit.cz/2026/12/23/aktualizovane-varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)
+- [Nenakupujte.cz, 6 Dec 2026](https://www.nenakupujte.cz/clanek?nazev=podvod-na-bazaru-falesny-kupec-kuryr)
+- [Mohuvěřit.cz, 11 Oct 2026](https://www.mohuverit.cz/phishing/falesne-ubytovani-dovolena-booking-airbnb/)
+- [Blesk, 15 Dec 2026](https://www.blesk.cz/clanek/radce-penize/854940/laka-vas-rychly-zisk-z-kryptomen-expert-z-cnb-varuje-takhle-vas-podvodnici-pripravi-o-uspory.html)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -2424,40 +2475,5 @@ Sources:
 - [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud...](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
 - [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
 - [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
-
----
-
-## Ethereum Foundation warns BN254 curve is insecure: what it means for SNARK protocols and regular ETH holders
-URL: https://cryptoczechia.com/articles/ethereum-foundation-bn254-curve-security-warning-2026/ | Category: bezpecnost | Updated: 2026-12-06
-
-**On 6 December 2026, Ethereum Foundation researchers Justin Drake and Antonio Sanso published an urgent security warning: the BN254 elliptic curve should now be treated as insecure, including against classical, non-quantum attackers.** The advisory applies to SNARK-based protocols relying on BN254 — not to [Ethereum](https://cryptoczechia.com/ethereum-price/)'s base layer.
-
-## Is Ethereum L1 or regular ETH in my wallet at risk?
-
-No. The Ethereum Foundation states explicitly that **Ethereum L1 is not at risk**, and ETH or tokens held in ordinary wallets are unaffected and require no action. Most Ethereum applications remain unaffected; the warning targets privacy tools, rollups and bridges that rely on BN254 proofs.
-
-## What should users of BN254-based privacy tools do?
-
-The Ethereum Foundation advises Tornado Cash users to **calmly withdraw their funds over the coming weeks** (one transaction per deposit, without panic or rushing) and follow four safety rules:
-
-- **Withdraw to a wallet you control** (self-custody).
-- **Use a fresh address for each withdrawal** to preserve privacy.
-- **Never share your deposit note** — it is the key to your deposit and no legitimate party will ever ask for it.
-- **Watch out for fake recovery sites and phishing:** only enter your note into a trusted interface.
-
-Other privacy protocols that depend on BN254, including **RAILGUN** and **Privacy Pools**, are also flagged; users should follow official guidance from those teams. Rollups, bridges and applications using BN254 proofs on any chain are urged to re-examine their defence in depth.
-
-For general wallet hygiene and spotting phishing sites, see our [hardware wallet guide](https://cryptoczechia.com/articles/hardware-wallet-guide/) and [how to spot crypto scams](https://cryptoczechia.com/articles/crypto-scams-czech-republic/). Fake address and QR tricks are covered in [QR, address-poisoning and fake bank scams](https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/), and all our warnings are in the [security section](https://cryptoczechia.com/category/security/).
-
-*This article is for information only and is not investment or legal advice.*
-
-## Sources
-
-- [Ethereum Foundation Blog: A security warning about the BN254 curve (6 December 2026, Justin Drake & Antonio Sanso)](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
-- [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Withdraw, 06.12.2026](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
-
-Sources:
-- [Ethereum Foundation Blog: A security warning about the BN254 curve (6 December 2026, Ju...](https://blog.ethereum.org/en/2026/12/06/bn254-security-warning)
-- [TFTC: Ethereum Foundation Declares BN254 Curve Insecure, Tells Tornado Cash Users to Wi...](https://www.tftc.io/bn254-insecure-ethereum-foundation-tornado-cash-withdrawal-warning)
 
 ---

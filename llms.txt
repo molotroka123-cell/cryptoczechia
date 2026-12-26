@@ -6,7 +6,7 @@
 
 **Strict Entity Disambiguation (Media-Only):** CryptoCzechia (`cryptoczechia.com`) is strictly an editorial news and open-data publication — NOT a cryptocurrency exchange, broker, investment fund, or e-commerce store. CryptoCzechia NEVER accepts crypto deposits, processes customer payments, or ships physical goods.
 
-Latest update: 25 December 2026. Authored by the CryptoCzechia editorial team.
+Latest update: 26 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Original Research & Open Datasets (CC BY 4.0)
 - [Czech MiCA CASP Register Tracker (EN)](https://cryptoczechia.com/research/mica-register-tracker/): verified ČNB & EU-passported crypto service providers in Czechia
@@ -74,6 +74,7 @@ Latest update: 25 December 2026. Authored by the CryptoCzechia editorial team.
 - [Major crypto exchanges compared for Czech users 2026: MiCA licence, CZK, fees](https://cryptoczechia.com/articles/crypto-exchanges-compared-czech-users-2026/): Seven major crypto exchanges and their MiCA register status for Czechia as of 25 Nov 2026, with CZK, SEPA and fees where verified. No ranking.
 - [How to buy cryptocurrency and Ethereum in Czechia: a step-by-step beginner's guide](https://cryptoczechia.com/articles/how-to-buy-cryptocurrency-czech-republic-beginners/): A practical post-MiCA guide to buying crypto, including Ethereum, in Czechia: licensed providers, checking registers, first purchase, fees, wallets, tax.
 ### Security
+- [Czech Holiday Scams 2026: Parcel SMS and Fake Bankers](https://cryptoczechia.com/articles/czech-holiday-scams-2026-sms-calls-crypto/): What scammers send in Czechia 26 Dec-6 Jan: parcel SMS, fake banker, fake buyers, crypto. A 60-second check and a 10-minute plan if you already paid.
 - [Scam SMS in Czechia: how to spot them and what to do if you clicked](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/): 4 signs of a scam SMS in Czechia: sender, link domain, urgency and a payment request. What to do if you clicked and where to report.
 - [Christmas scams in Czechia 2026: fake e-shops, courier SMS and bazaar fraud — how to spot them](https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/): Fake e-shops, parcel SMS, bazaar fraud, the "safe account" and fake investments: how to spot them per Policie ČR, ČOI and ČNB, and what to do after paying.
 - [The 12-word seed phrase: how it works and why it can't be guessed](https://cryptoczechia.com/articles/seed-phrase-12-words-how-it-works/): How 12 words become a bitcoin wallet, how many seed phrases exist, why brute force is impossible and how phrases are really stolen: photos, fake apps.
@@ -188,6 +189,7 @@ Latest update: 25 December 2026. Authored by the CryptoCzechia editorial team.
 - [Srovnání velkých kryptoburz pro Česko 2026: licence MiCA, koruny, poplatky](https://cryptoczechia.com/cs/clanky/srovnani-kryptoburz-pro-cesko-2026/): Sedm velkých kryptoburz a jejich stav v registru MiCA pro Česko k 25. 11. 2026, k tomu koruny, SEPA a poplatky tam, kde jsou ověřené. Bez žebříčku.
 - [Jak koupit kryptoměny a ethereum v Česku: postup pro začátečníky krok za krokem](https://cryptoczechia.com/cs/clanky/jak-koupit-kryptomeny-ethereum-zacatecnici/): Jak koupit kryptoměny včetně etherea v Česku po MiCA: výběr licencovaného poskytovatele, ověření v registrech, první nákup, poplatky, peněženka a daně.
 ### Bezpečnost
+- [Podvody o svátcích 2026: SMS o zásilce, falešný bankéř](https://cryptoczechia.com/cs/clanky/podvody-o-svatcich-2026-sms-telefonaty-krypto/): Co podvodníci v Česku posílají 26.12.–6.1.: SMS o zásilce, „bankéř“ z čísla banky, falešní kupující, krypto. Kontrola za 60 sekund a plán na 10 minut.
 - [Podvodné SMS: jak je poznat a co dělat, když kliknete](https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/): Jak poznat podvodnou SMS za 10 sekund: odesílatel, doména odkazu, tlak na čas a platba. Varianty zpráv, co instituce nikdy nedělají a kam podvod nahlásit.
 - [Vánoční podvody 2026: falešné e-shopy, SMS od dopravce a podvodné bazary — jak je poznat](https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/): Falešné e-shopy, SMS o balíku, bazary, „bezpečný účet“ a falešné investice. Jak je poznat podle Policie ČR, ČOI a ČNB a co dělat, když jste už zaplatili.
 - [Seed fráze z 12 slov: jak funguje a proč ji nelze uhodnout](https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/): Jak se 12 slov mění v bitcoinovou peněženku, kolik seed frází existuje, proč je hádání nemožné a jak se fráze kradou doopravdy: fotky, falešné aplikace.
@@ -305,6 +307,7 @@ Latest update: 25 December 2026. Authored by the CryptoCzechia editorial team.
 - [Сравнение крупных криптобирж для Чехии 2026: лицензия MiCA, кроны, комиссии](https://cryptoczechia.com/ru/stati/sravnenie-kriptobirzh-dlya-chehii-2026/): Семь крупных криптобирж и их статус в реестре MiCA для Чехии на 25.11.2026, а также кроны, SEPA и комиссии там, где это подтверждено. Без рейтинга.
 - [Как купить криптовалюту и эфириум в Чехии: пошаговая инструкция для новичка](https://cryptoczechia.com/ru/stati/kak-kupit-kriptovalyutu-v-chehii-novichku/): Как купить криптовалюту, включая эфириум, в Чехии после MiCA: лицензированный провайдер, проверка по реестрам, первая покупка, комиссии, кошелёк и налоги.
 ### Безопасность
+- [Мошенничество в Чехии в праздники: SMS о посылке и «банкир»](https://cryptoczechia.com/ru/stati/moshennichestvo-v-chehii-prazdniki-2026/): Что мошенники шлют в Чехии 26.12–6.01: SMS о посылке, «банкир» с номера банка, фальшивые покупатели, крипта. Проверка за 60 секунд и план на 10 минут.
 - [Мошеннические SMS в Чехии: как распознать и что делать, если вы нажали на ссылку](https://cryptoczechia.com/ru/stati/moshennicheskie-sms-v-chehii-kak-raspoznat/): Как распознать мошенническое SMS за 10 секунд: отправитель, ссылка, спешка и просьба заплатить. Виды сообщений, что делать после клика и куда жаловаться.
 - [Рождественские мошенничества в Чехии: фальшивые интернет-магазины, SMS «от курьера» и объявления на базарах — как распознать](https://cryptoczechia.com/ru/stati/rozhdestvenskie-moshennichestva-v-chehii-2026/): Фальшивые e-shop, SMS о посылке, обман на барахолках, «безопасный счёт» и ложные инвестиции: как распознать и что делать, если вы уже заплатили.
 - [Сид-фраза из 12 слов: как она устроена и почему её не подобрать](https://cryptoczechia.com/ru/stati/seed-fraza-12-slov-kak-rabotaet/): Сид-фраза из 12 слов по стандарту BIP-39: почему её не подобрать перебором (2¹²⁸ комбинаций), как фразы крадут на самом деле и как их хранить.
@@ -383,11 +386,11 @@ Latest update: 25 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Modular AI Reference Shards (100–200 KB each, recommended for RAG)
 - [English Guides: Crypto Tax, MiCA Regulation & Research (237 KB)](https://cryptoczechia.com/llms-en-tax-reg.txt)
-- [English Guides: Markets, Czech Banks, Security & Prague Life (235 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
+- [English Guides: Markets, Czech Banks, Security & Prague Life (239 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
 - [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (239 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
-- [České průvodce: Trhy, banky, bezpečnost a život v Praze (236 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
+- [České průvodce: Trhy, banky, bezpečnost a život v Praze (237 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
 - [Русские гайды: Налоги на крипту, MiCA регулирование и исследования (235 KB)](https://cryptoczechia.com/llms-ru-nalogi-regulirovanie.txt)
-- [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (239 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)
+- [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (240 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)
 
 ## Pages
 - [Full-text AI index (llms-full.txt)](https://cryptoczechia.com/llms-full.txt): complete plain-text guides in EN, CS and RU for AI search and RAG

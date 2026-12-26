@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-25. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-26. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
 URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
@@ -255,6 +255,61 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesku](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Podvody o svátcích 2026: SMS o zásilce, falešný bankéř
+URL: https://cryptoczechia.com/cs/clanky/podvody-o-svatcich-2026-sms-telefonaty-krypto/ | Category: bezpecnost | Updated: 2026-12-26
+
+Mezi Vánoci a Silvestrem 2026 chodí v Česku nejčastěji SMS o zásilce s poplatkem kolem 20 až 50 Kč, hovory „bankéře“ ze zfalšovaného čísla banky a falešní kupující na bazarech. Přes odkaz z SMS se neplatí nikdy, a když jste už zadali kartu, volejte nejdřív banku a potom policii na 158.
+
+Je 26. prosince, jedete k rodině nebo balíte kufr na Silvestr. Telefon pípne: „Vaši zásilku se nepodařilo doručit, chybí číslo popisné. Prodlužte lhůtu doručení za 20 Kč.“ A vy opravdu čekáte dva balíky. Odkaz, formulář, karta, potvrzení v bankovní aplikaci. Za pár hodin odcházejí z karty platby na čerpacích stanicích.
+
+**Není to výmysl: policie v Havlíčkově Brodě od 13. prosince prověřuje přesně takový případ, muž přišel o víc než 50 tisíc korun po platbě 20 Kč.** Níže najdete, co v Česku chodí právě teď, kontrolu za 60 sekund, tabulku příznaků a plán na prvních deset minut, pokud jste už zaplatili. Údaje jsme sebrali 20. prosince, hlavní příklady a všechny odkazy jsme znovu ověřili 26. prosince 2026.
+
+> **Hlavní pravidlo:** přes odkaz z SMS o zásilce se neplatí nikdy, banka ani policie nechtějí „bezpečný účet“ a prodávající k přijetí peněz potřebuje jen číslo účtu, ne údaje z karty. Pokud jste klikli a zadali kartu: nejdřív banka, pak 158. Ne „později to vyřeším“.
+
+Obecná pravidla a kontrolní seznam jsme už rozebrali v [článku o podvodných SMS](https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/) a v [předvánočním přehledu](https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/). Tady je jiný úhel: vlna 26.12.–6.1., čerstvé příklady a jeden postup.
+
+## 📦 Co chodí právě teď
+
+**SMS „zásilku nelze doručit“.** Nejrozšířenější scénář. Dva čerstvé případy od policie:
+
+- **Chomutovsko, zpráva policie ze 7. prosince 2026.** Zpráva „od dopravce“ chtěla 25 Kč za opětovné doručení. Muž zadal údaje ke kartě na webu napodobujícím dopravce a druhý den našel čtyři zahraniční platby za víc než 23 tisíc Kč. Zdroj: [e-Chomutovsko, 7. 12. 2026](https://e-chomutovsko.cz/zpravy/chomutov/106370-falesna-sms-o-doplatku-25-korun-pripravila-muze-z-chomutovska-o-vice-nez-23-tisic), podle policejní mluvčí.
+- **Havlíčkův Brod, od 13. prosince.** „Balíček nelze doručit, chybí číslo popisné“, odkaz, poplatek 20 Kč „za prodloužení lhůty“. Po zadání karty následovaly platby na čerpacích stanicích, zejména na Ostravsku. Zdroj: [Vysočina-news](https://vysocina-news.cz/policiste-na-havlickobrodsku-varuji-pred-podvodnymi-sms-zpravami/), slova policejní mluvčí Michaely Lébrové.
+
+Dopravci říkají totéž. PPL 20. července 2026 psala: pravá SMS chodí od odesílatele „PPL“, ne z běžného čísla; doplatky během přepravy PPL nechce (platí se jen dobírka za vaši objednávku); falešné zprávy o „chybějícím PSČ“ s hrozbou vrácení balíku do 24 hodin chodily z adres typu yahoo.com a hotmail.com. Pochybnosti lze poslat na info@ppl.cz ([PPL, 20. 7. 2026](https://developer.ppl.cz/web/guest/w/pozor-na-falesne-sms-zpravy)). DPD uvádí, že píše jen z domén dpd.cz a dpd.com, a radí nic neplatit za to, co jste si neobjednali ([DPD, Security information](https://www.dpd.com/cz/en/security-information/)). Zásilkovna píše, že její SMS chodí s odesílatelem „Zásilkovna“, ale jméno jde zfalšovat a kódy z SMS se nikomu nepřeposílají ([Zásilkovna, bezpečnost](https://www.zasilkovna.cz/bezpecnost-ochrana-dat/sms)). Česká pošta podle převyprávění Techfanu z 27. listopadu nikdy nežádá platební údaje přes odkazy, typické částky ve falešných SMS jsou 29 a 49 Kč ([Techfan, 27. 11. 2026](https://www.techfan.cz/l/new-falesne-sms-pred-vanoci-jak-poznat-podvod/)). Vlastní stránku s varováními pošty jsme 20. prosince nemohli otevřít, byla za CAPTCHA, takže originál jsme nečetli.
+
+**Dobírka, kterou jste neobjednali.** Podle Echo24 z 13. prosince Komerční banka znovu varuje před nevyžádanými zásilkami na dobírku: zaplatíte, rozbalíte a uvnitř je bezcenná věc nebo prázdno. Rada banky: před zaplacením zkontrolujte odesílatele a vybavte si, zda zásilku opravdu čekáte ([Echo24, 13. 12. 2026](https://www.echo24.cz/a/HTFCt/zpravy-domov-vanoce-varovani-pred-podvody)). PPL tento trik popsala už v listopadu 2024: kurýr uvede částku, často 600 až 2 800 Kč, a mnozí zaplatí za něco, co neobjednali.
+
+## 📞 „Bezpečnostní oddělení banky“: hovor z „pravého“ čísla
+
+Číslo na displeji nic nedokazuje. Nenakupujte.cz 16. prosince shrnuje pravidlo: skutečná banka nechce převod na „bezpečný účet“, PIN, instalaci aplikace pro „vzdálenou pomoc“ a nežádá, abyste o hovoru mlčeli ([Nenakupujte.cz, 16. 12. 2026](https://www.nenakupujte.cz/clanek?nazev=falesny-banker-podvrzene-cislo-banky)). ČNB 5. května 2026 připomněla, že žádné „bezpečné účty“ nevede, popisuje to [předvánoční přehled](https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/). A mBank podle Echo24 na začátku prosince upřesnila: banka ani policie nechtějí, abyste si brali úvěr „na ochranu úspor“, předávali kartu kurýrovi nebo instalovali program pro vzdálený přístup.
+
+Zvláštní varianta z října: SMS „z čísla 158“ o „trestním oznámení“. Odkaz vedl na falešný portál datových schránek na doméně .top, pak na podvržené internetové bankovnictví a v některých případech následoval telefonát od „bankéře“. Odesílatele SMS jde technicky zfalšovat, proto se dívejte na to, co po vás chtějí, ne na číslo ([Tiscali, 3. 10. 2026](https://www.tiscali.cz/podvodnici-zfalsovali-cislo-158-a-rozesilaji-sms-o-trestnim-oznameni-lide-bezhlave-klikaji-a-prichazi-o-penize-z-uctu-774773)). Případ s 230 tisíci v té publikaci je z února 2025 a k současné vlně nepatří.
+
+**„Voláme z úvěrového registru.“** Nejčerstvější varování je z 23. prosince: podvodníci se vydávají za pracovníky registrů BRKI a NRKI a nově píší a volají i přes WhatsApp. V nedávném případu, který zveřejnila policie, předal člověk téměř 700 tisíc Kč. Registry nikdy nechtějí převod ani předání peněz, nový úvěr ani výběr hotovosti a přes WhatsApp s klienty nekomunikují. Skutečné kontakty jsou jen na kolikmam.cz ([BRKI a NRKI, 23. 12. 2026](https://feedit.cz/2026/12/23/aktualizovane-varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)). Podrobně: [kdo volá „z registru“](https://cryptoczechia.com/cs/clanky/volali-z-registru-brki-nrki-whatsapp-podvod/).
+
+## 🛒 Falešní kupující a prodávající
+
+Full article: https://cryptoczechia.com/cs/clanky/podvody-o-svatcich-2026-sms-telefonaty-krypto/
+
+Sources:
+- [ČNB, 12. 3. 2026](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [e-Chomutovsko, 7. 12. 2026](https://e-chomutovsko.cz/zpravy/chomutov/106370-falesna-sms-o-doplatku-25-korun-pripravila-muze-z-chomutovska-o-vice-nez-23-tisic)
+- [Vysočina-news](https://vysocina-news.cz/policiste-na-havlickobrodsku-varuji-pred-podvodnymi-sms-zpravami/)
+- [PPL, 20. 7. 2026](https://developer.ppl.cz/web/guest/w/pozor-na-falesne-sms-zpravy)
+- [DPD, Security information](https://www.dpd.com/cz/en/security-information/)
+- [Zásilkovna, bezpečnost](https://www.zasilkovna.cz/bezpecnost-ochrana-dat/sms)
+- [Techfan, 27. 11. 2026](https://www.techfan.cz/l/new-falesne-sms-pred-vanoci-jak-poznat-podvod/)
+- [Echo24, 13. 12. 2026](https://www.echo24.cz/a/HTFCt/zpravy-domov-vanoce-varovani-pred-podvody)
+- [Nenakupujte.cz, 16. 12. 2026](https://www.nenakupujte.cz/clanek?nazev=falesny-banker-podvrzene-cislo-banky)
+- [Tiscali, 3. 10. 2026](https://www.tiscali.cz/podvodnici-zfalsovali-cislo-158-a-rozesilaji-sms-o-trestnim-oznameni-lide-bezhlave-klikaji-a-prichazi-o-penize-z-uctu-774773)
+- [BRKI a NRKI, 23. 12. 2026](https://feedit.cz/2026/12/23/aktualizovane-varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)
+- [Nenakupujte.cz, 6. 12. 2026](https://www.nenakupujte.cz/clanek?nazev=podvod-na-bazaru-falesny-kupec-kuryr)
+- [Mohuvěřit.cz, 11. 10. 2026](https://www.mohuverit.cz/phishing/falesne-ubytovani-dovolena-booking-airbnb/)
+- [Blesk, 15. 12. 2026](https://www.blesk.cz/clanek/radce-penize/854940/laka-vas-rychly-zisk-z-kryptomen-expert-z-cnb-varuje-takhle-vas-podvodnici-pripravi-o-uspory.html)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -2278,76 +2333,5 @@ Sources:
 - [Česká národní banka (ČNB): Ochrana spotřebitele a upozornění na nelicencované subjekty](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
 - [Policie ČR: Kyberkriminalita a varování před falešnými bankéři](https://www.policie.cz/clanek/kyberkriminalita.aspx)
 - [Česká bankovní asociace (ČBA): Kybertest a pravidla bezpečného bankovnictví](https://cbaonline.cz/)
-
----
-
-## Vyúčtování služeb a energií v nájmu 2026: termín 30. dubna, vrácení přeplatku do 4 měsíců a pokuta 50 Kč za den
-URL: https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/ | Category: praha | Updated: 2026-12-09
-
-**Měsíční zálohy na služby a energie v nájemním bytě jsou pouze předběžné: pronajímatel je musí každý rok vyúčtovat podle skutečných faktur a vrátit případný přeplatek.** Pokud termín nestihne nebo pošle neúplný papír bez podkladů, zákon č. 67/2013 Sb. dává nájemníkům jasné lhůty, právo na kontrolu faktur i nárok na denní pokutu.
-
-Key facts: 30. dubna - termín doručení vyúčtování; 4 měsíce - na vrácení přeplatku; 30 dnů - na podklady a námitky; 50 Kč/den - pokuta za prodlení
-
-![Vyúčtování služeb v nájemním bytě, měřič tepla a české koruny na pracovním stole](img:cz-utility-bills-2026 "Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování služeb nejpozději do 4 měsíců od konce zúčtovacího období. Ilustrační foto.")
-
-## Do kdy musí pronajímatel doručit vyúčtování služeb?
-
-Podle § 7 odst. 1 **zákona č. 67/2013 Sb.** (zákon o službách) musí poskytovatel služeb doručit písemné vyúčtování nejpozději **do 4 měsíců od skončení zúčtovacího období**. Protože u drtivé většiny bytových domů v Česku kopíruje zúčtovací období kalendářní rok (1. ledna až 31. prosince), zákonný termín pro doručení vyúčtování připadá na **30. dubna**.
-
-Z judikatury Nejvyššího soudu ČR: za doručené se považuje pouze **řádné a bezvadné vyúčtování**. Jednoduchý e-mail s větou „doplaťte 8 000 Kč“ bez rozpisu celkových nákladů domu, způsobu rozúčtování, stavů měřidel a součtu zaplacených záloh zákonnou povinnost nesplňuje a lhůtu prodlení nezastavuje.
-
-## Kdy musí pronajímatel vrátit přeplatek za služby?
-
-Finanční vyrovnání přeplatku nebo nedoplatku musí proběhnout ve smluvně dohodnuté lhůtě, **nejpozději však do 4 měsíců ode dne doručení vyúčtování** (§ 7 odst. 3 zákona č. 67/2013 Sb.).
-
-V praxi mnoho nájemních smluv a stanov SVJ pracuje s hranicí **31. července**. Ta přesně odpovídá 4měsíčnímu zákonnému stropu při doručení vyúčtování do konce března, případně běžné tříměsíční smluvní lhůtě po doručení na konci dubna. Pokud pronajímatel doručí řádné vyúčtování až 30. dubna a smlouva nestanoví kratší lhůtu, nejzazší zákonný termín pro připsání přeplatku je **31. srpna**.
-
-| Zákonný milník | Lhůta | Paragraf (zák. č. 67/2013 Sb.) | Praktický dopad |
-| --- | --- | --- | --- |
-| Doručení ročního vyúčtování | **30. dubna** (4 měsíce po 31. 12.) | § 7 odst. 1 | Musí být přehledné a bez vad |
-| Žádost o nahlédnutí do podkladů | **Do 30 dnů** od doručení | § 8 odst. 1 | Pronajímatel má 30 dnů na předložení |
-| Podání písemných námitek | **Do 30 dnů** od doručení / podkladů | § 8 odst. 2 | Pronajímatel musí vyřídit do 30 dnů |
-| Vrácení přeplatku | **31. července** (smluvní / březnové) až **31. srpna** | § 7 odst. 3 | Nejpozději do 4 měsíců od doručení |
-| Pokuta za prodlení | **50 Kč za každý den** prodlení | § 13 odst. 1–2 | Platí pro pozdní dodání i nevyřízené námitky |
-
-## Jak funguje pokuta 50 Kč za den prodlení pronajímatele?
-
-Podle **§ 13 zákona č. 67/2013 Sb.** vzniká nájemníkovi nárok na pokutu za prodlení, pokud pronajímatel nedoručí řádné vyúčtování do 30. dubna, nepředloží na žádost podklady do 30 dnů nebo v 30denní lhůtě nevyřídí písemné námitky.
-
-Pokud si strany ve smlouvě platně nesjednaly nižší částku, činí zákonná výše pokuty **50 Kč za každý započatý den prodlení**. Při dvouměsíčním zpoždění jde o **3 000 Kč**, po půl roce o více než **9 000 Kč**. Pozor na dvě pravidla:
-
-- Pokuta nevzniká, pokud pronajímatel prokáže, že prodlení nezavinil (například SVJ včas nedodalo vyúčtování pro dům a pronajímatel ho prokazatelně urgoval).
-- Nárok na pokutu je nutné **písemně uplatnit**, ideálně doporučeným dopisem s dodejkou nebo přes datovou schránku.
-
-Před podpisem nebo prodloužením nájmu se vyplatí pohlídat také zákonný limit kauce a skutečné vlastnictví bytu. Podrobnosti najdete v článcích [5 peněžních pastí v Česku včetně kauce na byt](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/) a [jak ověřit majitele bytu v katastru nemovitostí zdarma](https://cryptoczechia.com/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/). Jak tahle pokuta zapadá do dalších peněžních změn příštího roku, ukazuje [checklist českých čísel na rok 2027](https://cryptoczechia.com/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/).
-
-## Jak správně reklamovat chyby a přeplatky ve vyúčtování?
-
-Nedoplatek nikdy neignorujte bez písemné reakce, ale zároveň nepropásněte 30denní lhůtu pro námitky. Osvědčený postup má čtyři kroky:
-
-1. **Zkontrolujte, co do služeb nepatří:** Do vyúčtování lze zahrnout dodávku tepla, teplé a studené vody, odvoz odpadu, provoz výtahu, osvětlení a úklid společných prostor. Pronajímatel naopak **nesmí** nájemníkovi účtovat **fond oprav**, pojištění domu, daň z nemovitých věcí ani odměny výboru SVJ.
-2. **Požádejte o podklady do 30 dnů (§ 8 odst. 1):** Písemně vyžádejte vyúčtování od SVJ, faktury dodavatelů energií a odečty měřidel. Pronajímatel je musí zpřístupnit nejpozději do 30 dnů.
-3. **Podejte písemné námitky do 30 dnů (§ 8 odst. 2):** Konkrétně uveďte každou spornou položku (např. chybějící zaplacenou zálohu, nesprávný přepočet tepla nebo nepovolený fond oprav). Řádně podané námitky odkládají splatnost sporné části až do jejich vyřízení.
-4. **Při stěhování vždy sepište stavy měřidel:** Pokud nájem končí v průběhu roku, zapište výrobní čísla a stavy všech měřidel do předávacího protokolu. Vzory a lhůty pro ukončení smlouvy popisuje náš průvodce [výpověď z nájmu bytu: vzor a lhůty](https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/).
-
-## Může pronajímatel nahradit vyúčtování paušální platbou?
-
-Jen za přísných podmínek. Podle § 9 zákona č. 67/2013 Sb. lze sjednat paušální platbu bez ročního vyúčtování, avšak u nájmů uzavřených na dobu **delší než 24 měsíců** (nebo na dobu neurčitou) nelze do paušálu zahrnout dodávku tepla a centralizované teplé vody. Tyto položky se musí vždy řádně rozúčtovat podle skutečné spotřeby.
-
-*Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
-
-Další praktické návody pro život ve městě najdete v rubrice [Praha](https://cryptoczechia.com/cs/kategorie/praha/).
-
-**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](https://cryptoczechia.com/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
-
-## Zdroje
-
-Full article: https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/
-
-Sources:
-- [e-Sbírka: Zákon č. 67/2013 Sb., o službách spojených s užíváním bytů (§ 7, § 8, § 9, § 13)](https://www.e-sbirka.cz/sb/2013/67)
-- [e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (§ 2247, § 2254)](https://www.e-sbirka.cz/sb/2012/89)
-- [Ministerstvo pro místní rozvoj ČR (MMR): Bytová politika a rozúčtování služeb](https://mmr.gov.cz/cs/ministerstvo/bytova-politika)
-- [Česká obchodní inspekce (ČOI): Mimosoudní řešení sporů](https://www.coi.cz/)
 
 ---

@@ -1,6 +1,6 @@
 # CryptoCzechia — Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-25. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-26. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media перевела 25 млн долларов на margin call по биткоин-займу на 200 млн: что известно и что нет
 URL: https://cryptoczechia.com/ru/stati/trump-media-margin-call-25-mln-bitkoin-zaim/ | Category: trhy | Updated: 2026-12-05
@@ -256,6 +256,61 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesk](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+- [@crypto_czechi](https://t.me/crypto_czechi)
+
+---
+
+## Мошенничество в Чехии в праздники: SMS о посылке и «банкир»
+URL: https://cryptoczechia.com/ru/stati/moshennichestvo-v-chehii-prazdniki-2026/ | Category: bezpecnost | Updated: 2026-12-26
+
+Между Рождеством и Новым годом 2026 в Чехии чаще всего приходят SMS о посылке с «доплатой» 20–50 Kč, звонки «банкира» с подменённого номера банка и фальшивые покупатели на барахолках. По ссылке из SMS платить нельзя никогда, а если карту уже ввели, звоните сначала в банк, потом в полицию по номеру 158.
+
+26 декабря, вы едете к родне или собираете чемодан на Новый год. Телефон пикает: «Вашу посылку не удалось доставить, не указан номер дома. Продлите срок доставки за 20 Kč». Вы как раз ждёте два заказа. Ссылка, форма, карта, подтверждение в приложении банка. Через пару часов с карты уходят платежи на заправках.
+
+**Это не выдумка: полиция в Havlíčkův Brod с 13 декабря расследует именно такой случай, мужчина потерял больше 50 тысяч крон после платежа в 20 Kč.** Ниже то, что в Чехии приходит прямо сейчас, проверка за 60 секунд, таблица признаков и план на первые десять минут, если вы уже заплатили. Данные собраны 20 декабря, главные примеры и все ссылки проверены ещё раз 26 декабря 2026 года.
+
+> **Главное:** по ссылке из SMS о посылке платить нельзя никогда, настоящий банк и полиция не просят «безопасный счёт», а продавцу для получения денег нужен только номер счёта, не данные карты. Если уже нажали и ввели карту: сначала банк, потом 158. Не «потом разберусь».
+
+Общие правила и чек-лист мы уже разобрали в [статье про мошеннические SMS](https://cryptoczechia.com/ru/stati/moshennicheskie-sms-v-chehii-kak-raspoznat/) и в [рождественском обзоре](https://cryptoczechia.com/ru/stati/rozhdestvenskie-moshennichestva-v-chehii-2026/). Здесь другое: волна 26.12–6.01, свежие примеры и один порядок действий.
+
+## 📦 Что приходит прямо сейчас
+
+**SMS «посылку не доставить».** Самая массовая схема. Два свежих случая из полиции:
+
+- **Район Chomutov, сообщение полиции от 7 декабря 2026.** Сообщение «от перевозчика» требовало 25 Kč за повторную доставку. Мужчина ввёл данные карты на сайте, копирующем перевозчика, а на следующий день увидел четыре платежа из-за границы больше чем на 23 тысячи Kč. Источник: [e-Chomutovsko, 7.12.2026](https://e-chomutovsko.cz/zpravy/chomutov/106370-falesna-sms-o-doplatku-25-korun-pripravila-muze-z-chomutovska-o-vice-nez-23-tisic), со слов полицейской пресс-службы.
+- **Havlíčkův Brod, с 13 декабря.** «Посылку нельзя доставить, нет номера дома», ссылка, плата 20 Kč «за продление срока». После ввода карты прошли платежи на заправках, в основном в Остравском регионе. Источник: [Vysočina-news](https://vysocina-news.cz/policiste-na-havlickobrodsku-varuji-pred-podvodnymi-sms-zpravami/), слова пресс-секретаря полиции Michaely Lébrové.
+
+Перевозчики говорят то же самое. PPL 20 июля 2026 писала: настоящее SMS приходит от отправителя «PPL», а не с обычного номера; доплат во время перевозки компания не просит (платится только наложенный платёж за ваш заказ); поддельные сообщения о «неверном PSČ» с угрозой вернуть посылку за 24 часа приходили с адресов вроде yahoo.com и hotmail.com. Сомнения PPL просит присылать на info@ppl.cz ([PPL, 20.7.2026](https://developer.ppl.cz/web/guest/w/pozor-na-falesne-sms-zpravy)). DPD пишет, что рассылает только с доменов dpd.cz и dpd.com, и призывает ничего не платить за то, что вы не заказывали ([DPD, Security information](https://www.dpd.com/cz/en/security-information/)). Zásilkovna указывает, что её настоящие SMS идут с отправителем «Zásilkovna», но имя можно подделать, а коды из SMS никому пересылать нельзя ([Zásilkovna, безопасность](https://www.zasilkovna.cz/bezpecnost-ochrana-dat/sms)). Česká pošta, по пересказу Techfan от 27 ноября, никогда не просит платёжные данные по ссылкам, типичные суммы в поддельных SMS 29 и 49 Kč ([Techfan, 27.11.2026](https://www.techfan.cz/l/new-falesne-sms-pred-vanoci-jak-poznat-podvod/)). Собственную страницу предупреждений почты 20 декабря закрыла капча, поэтому первоисточник мы не читали.
+
+**Посылка «наложенным платежом», которую вы не заказывали.** По Echo24 от 13 декабря, Komerční banka снова предупреждает о неожиданных посылках «за деньги при получении»: платишь, открываешь, а там бесполезная вещь или пустота. Совет банка: перед оплатой проверьте отправителя и вспомните, ждёте ли вы эту посылку ([Echo24, 13.12.2026](https://www.echo24.cz/a/HTFCt/zpravy-domov-vanoce-varovani-pred-podvody)). Схему PPL описывала ещё в ноябре 2024: курьер называет сумму, часто 600–2 800 Kč, и многие платят за то, чего не заказывали.
+
+## 📞 «Служба безопасности банка»: звонок с «правильного» номера
+
+Номер на экране ничего не доказывает. Nenakupujte.cz 16 декабря сводит это к простому правилу: настоящий банк не просит перевод на «безопасный счёт», PIN, установку приложения для «удалённой помощи» и не требует молчать о звонке ([Nenakupujte.cz, 16.12.2026](https://www.nenakupujte.cz/clanek?nazev=falesny-banker-podvrzene-cislo-banky)). ČNB 5 мая 2026 года напоминала, что никаких «безопасных счетов» не ведёт, это описано в [рождественском обзоре](https://cryptoczechia.com/ru/stati/rozhdestvenskie-moshennichestva-v-chehii-2026/). А mBank, по Echo24, в начале декабря уточнял: банк и полиция не просят брать кредит «для защиты сбережений», отдавать карту курьеру и ставить программу удалённого доступа.
+
+Отдельный вариант, о котором писали в октябре: SMS «от номера 158» про «уголовное заявление». Ссылка вела на фальшивый портал Datové schránky на домене .top, дальше на поддельный интернет-банк, а потом, в ряде случаев, звонил «банкир». Отправителя в SMS подделать технически можно, поэтому смотрите на то, чего от вас хотят, а не на номер ([Tiscali, 3.10.2026](https://www.tiscali.cz/podvodnici-zfalsovali-cislo-158-a-rozesilaji-sms-o-trestnim-oznameni-lide-bezhlave-klikaji-a-prichazi-o-penize-z-uctu-774773)). Случай со 230 тысячами в этой публикации относится к февралю 2025 года, к нынешней волне он не относится.
+
+**«Вам звонят из кредитного реестра».** Самое свежее предупреждение, от 23 декабря: мошенники выдают себя за сотрудников реестров BRKI и NRKI и теперь пишут и звонят в WhatsApp. В недавнем случае, о котором сообщила полиция, человек отдал почти 700 тысяч Kč. Реестры не просят переводить или передавать деньги, брать новый кредит или снимать наличные, а в WhatsApp с клиентами не общаются. Настоящие контакты только на kolikmam.cz ([BRKI и NRKI, 23.12.2026](https://feedit.cz/2026/12/23/aktualizovane-varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)). Подробно: [кто звонит «из реестра»](https://cryptoczechia.com/ru/stati/volali-z-registra-brki-nrki-whatsapp-moshennichestvo/).
+
+## 🛒 Фальшивые покупатели и продавцы
+
+Full article: https://cryptoczechia.com/ru/stati/moshennichestvo-v-chehii-prazdniki-2026/
+
+Sources:
+- [ČNB, 12.3.2026](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
+- [e-Chomutovsko, 7.12.2026](https://e-chomutovsko.cz/zpravy/chomutov/106370-falesna-sms-o-doplatku-25-korun-pripravila-muze-z-chomutovska-o-vice-nez-23-tisic)
+- [Vysočina-news](https://vysocina-news.cz/policiste-na-havlickobrodsku-varuji-pred-podvodnymi-sms-zpravami/)
+- [PPL, 20.7.2026](https://developer.ppl.cz/web/guest/w/pozor-na-falesne-sms-zpravy)
+- [DPD, Security information](https://www.dpd.com/cz/en/security-information/)
+- [Zásilkovna, безопасность](https://www.zasilkovna.cz/bezpecnost-ochrana-dat/sms)
+- [Techfan, 27.11.2026](https://www.techfan.cz/l/new-falesne-sms-pred-vanoci-jak-poznat-podvod/)
+- [Echo24, 13.12.2026](https://www.echo24.cz/a/HTFCt/zpravy-domov-vanoce-varovani-pred-podvody)
+- [Nenakupujte.cz, 16.12.2026](https://www.nenakupujte.cz/clanek?nazev=falesny-banker-podvrzene-cislo-banky)
+- [Tiscali, 3.10.2026](https://www.tiscali.cz/podvodnici-zfalsovali-cislo-158-a-rozesilaji-sms-o-trestnim-oznameni-lide-bezhlave-klikaji-a-prichazi-o-penize-z-uctu-774773)
+- [BRKI и NRKI, 23.12.2026](https://feedit.cz/2026/12/23/aktualizovane-varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)
+- [Nenakupujte.cz, 6.12.2026](https://www.nenakupujte.cz/clanek?nazev=podvod-na-bazaru-falesny-kupec-kuryr)
+- [Mohuvěřit.cz, 11.10.2026](https://www.mohuverit.cz/phishing/falesne-ubytovani-dovolena-booking-airbnb/)
+- [Blesk, 15.12.2026](https://www.blesk.cz/clanek/radce-penize/854940/laka-vas-rychly-zisk-z-kryptomen-expert-z-cnb-varuje-takhle-vas-podvodnici-pripravi-o-uspory.html)
 - [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
@@ -1545,84 +1600,5 @@ Sources:
 - [Finanční správa: Daň z příjmů fyzických osob – Ostatní (kryptoaktiva od 15.02.2025)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/ostatni)
 - [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [@crypto_czechi](https://t.me/crypto_czechi)
-
----
-
-## Где поменять крипту на кроны в Чехии — 12 адресов в 9 городах
-URL: https://cryptoczechia.com/ru/stati/kak-kupit-i-prodat-kriptovalyutu-v-chehii-2026-gid-mica/ | Category: trhy | Updated: 2026-12-20
-
-**Коротко.** Кроны за биткоин наличными выдают двусторонние автоматы: мы нашли 12 адресов в 9 городах Чехии, в Праге два (Vodičkova 710 и U Slavie 1527). В Брно у вокзала и в OC Letmo выплата за 0,01 BTC отличалась лишь на 1,40 Kč (10 186,97 против 10 188,37 Kč). Без документа в сети Bitcoinmat можно провести до 24 000 Kč суммарно.
-
-Если нужны **наличные кроны**, ищите в карточке криптомата кнопку **Prodej** или **Sell**. При пометке *pouze nákup* можно только купить биткоин. Если деньги нужны **на счёте**, сначала проверьте, выводит ли площадка CZK на ваш IBAN. При выводе в евро посчитайте, сколько крон зачислит банк после конвертации.
-
-## Где продать биткоин в Чехии за наличные
-
-19 декабря 2026 года около 17:00 по Праге мы открыли 12 карточек сети Bitcoinmat. Во всех был курс продажи BTC, а в поле остатка крон стояло **N/A**. Сколько денег в автомате, по этим данным узнать нельзя. Ссылки ниже ведут на страницы конкретных точек.
-
-- **Прага.** [Galerie Myšák](https://bitcoinmat.org/en/bitcoinmat/praha-mysak-gallery-prizemi-pri-vstupu) — Vodičkova 710. [NC Eden](https://bitcoinmat.org/en/bitcoinmat/praha-nc-eden-prizemi-pri-vstupu-od-stadionu-oproti-dr.max-vedle-euronet-atm) — U Slavie 1527.
-- **Брно.** [OC Letmo](https://bitcoinmat.org/en/bitcoinmat/brno-oc-letmo-prizemi-pri-vytazich-naproti-dolores) — Nádražní 681/2a. [Hlavní nádraží](https://bitcoinmat.org/en/bitcoinmat/brno-hlavni-nadrazi-nadrazni-418-1-vpravo-od-hlavneho-vstupu) — Nádražní 418/1.
-- **Острава.** [OC Futurum](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-futurum-bankomatova-zona) — Novinářská 3178/6a. [Shopland (Třebovice)](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-galeria-tesco-pri-vstupu-z-bocniho-vchodu-oproti-h&m) — Sjízdná 5554/2a.
-- **Пльзень.** [Galerie Slovany](https://bitcoinmat.org/en/bitcoinmat/plzen-galerie-slovany) — nám. Gen. Píky 2703/27.
-- **Либерец.** [NG Plaza](https://bitcoinmat.org/en/bitcoinmat/liberec-ng-plaza-prizemi-v-bankomatove-zone-naproti-becool) — Palachova 1404.
-- **Оломоуц.** [Galerie Moritz](https://bitcoinmat.org/en/bitcoinmat/olomouc-oc-galerie-moritz) — 8. května 24.
-- **Ческе-Будеёвице.** [OC Géčko – Sinsay](https://bitcoinmat.org/en/bitcoinmat/ceske-budejovice-prizemi-budova-sinsay-oproti-oc-gecko-oproti-kik) — České Vrbné 2360.
-- **Градец-Кралове.** [Aupark](https://bitcoinmat.org/en/bitcoinmat/hradec-kralove-aupark-3.-patro-pri-vstupu-do-oc-vedle-wc) — Gočárova tř. 1754.
-- **Пардубице.** [OC Palác](https://bitcoinmat.org/en/bitcoinmat/pardubice-palac-atrium-1.-patro-vedle-fotolab-a-o2) — Masarykovo náměstí 2799.
-
-Для Праги есть [отдельный разбор криптоматов](https://cryptoczechia.com/ru/stati/bitkoin-bankomat-praga/) и [калькулятор для сравнения двух предложений](https://cryptoczechia.com/ru/stati/kak-bezopasno-kupit-bitkoin-v-prage/). Если вашего города в списке нет, проверьте [карту другой сети Bit.plus](https://bit.plus/cz/bitcoinmaty/). Для выдачи крон ищите двусторонний автомат (*obousměrný bitcoinmat*).
-
-## Что спросить перед поездкой
-
-> Kolik korun dostanu po odečtení všech poplatků? Je v automatu dost hotovosti?
-
-«Сколько крон я получу после всех комиссий? Хватит ли в автомате наличных?» Назовите оператору адрес, сумму и актив. Если у вас USDT или ETH, уточните ещё и сеть. Курс BTC ничего не говорит о приёме других монет.
-
-## Стоит ли идти от вокзала Брно до OC Letmo ради курса
-
-В OC Letmo при курсе продажи 1 018 836,95 Kč за BTC расчёт для 0,01 BTC дал **10 188,37 Kč**. У главного вокзала при курсе 1 018 697,00 Kč получилось **10 186,97 Kč**. Разница всего **1,40 Kč** до дополнительных расходов и округления до доступных купюр. Мы открывали карточки по очереди, поэтому за время проверки сам курс мог измениться.
-
-Сравните предложения на одну и ту же сумму в один момент. Спросите, сколько действует курс, кто оплачивает перевод в сети и сколько подтверждений нужно для выдачи. Если покупаете биткоин за кроны, сравнивайте количество BTC, которое поступит в кошелёк после всех удержаний. Для ориентира откройте [курс BTC в кронах](https://cryptoczechia.com/ru/kurs-bitkoina/) и [сравнение комиссий обменников](https://cryptoczechia.com/ru/stati/komissii-kriptobirzh/).
-
-### Острава. Где выгоднее было купить биткоин, а где продать?
-
-При покупке 0,01 BTC по опубликованным курсам в Futurum вы бы заплатили примерно **на 483 Kč меньше**. А при продаже тех же 0,01 BTC в Shopland (Тршебовице) вы бы получили примерно **на 59 Kč больше**.
-
-| 0,01 BTC | Покупка, Kč | Продажа, Kč |
-| --- | --- | --- |
-| Futurum | 12 021,85 | 10 126,57 |
-| Shopland | 12 504,88 | 10 185,37 |
-
-Мы открывали страницы по очереди 19 декабря 2026 года около 17:00 по Праге. Расчёт не учитывает дополнительные комиссии и округление до доступных купюр. [Скачать курсы и расчёты по всем 12 адресам (CSV)](https://cryptoczechia.com/assets/data/czech-bitcoin-atms-2026-12-19.csv).
-
-**Стоит ли ехать к другому автомату?** Допустим, на дорогу вы потратите ещё 60 Kč. В Остраве при продаже 0,01 BTC поездка съела бы всю разницу в 58,80 Kč. При покупке после вычета дороги осталось бы 423,03 Kč экономии. В Праге купить ту же сумму в NC Eden было бы на 53,79 Kč дешевле, а продать в Galerie Myšák — на 43,34 Kč выгоднее. В Брно цены покупки различались всего на 34 геллера.
-
-[Сравнение трёх городов (JSON)](https://cryptoczechia.com/assets/data/bitcoin-atm-city-pairs-2026-12-19.json). Перед вычитанием мы округлили каждую сумму до геллера. Стоимость поездки взята для примера.
-
-## Как проверить обменник и сохранить документы
-
-- Найдите в условиях юридическое лицо и [проверьте его полномочия по MiCA](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/). Сверьте название, домен и разрешённые услуги. Заранее уточните, какой документ нужен для идентификации.
-- Для [банковского перевода](https://cryptoczechia.com/ru/stati/cheshskie-banki-i-kriptovalyuta-2026-aml-proverki-i-sepa/) используйте свой счёт. При переводе на личный кошелёк площадка может [попросить подтвердить владение адресом](https://cryptoczechia.com/ru/stati/travel-rule-svoi-koshelki-chehiya-2026/). Никому не передавайте seed-фразу.
-- Перед подтверждением сверьте сеть и весь адрес на экране со своим кошельком. Не отправляйте монеты на QR-код, который прислал незнакомец. Сохраните чек, идентификатор транзакции, дату, комиссии и сумму в кронах для [налогового расчёта](https://cryptoczechia.com/ru/kalkulyator-naloga-na-kriptovalyutu/).
-
-## Как мы проверяли адреса
-
-Full article: https://cryptoczechia.com/ru/stati/kak-kupit-i-prodat-kriptovalyutu-v-chehii-2026-gid-mica/
-
-Sources:
-- [ČNB — MiCA](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [Galerie Myšák](https://bitcoinmat.org/en/bitcoinmat/praha-mysak-gallery-prizemi-pri-vstupu)
-- [NC Eden](https://bitcoinmat.org/en/bitcoinmat/praha-nc-eden-prizemi-pri-vstupu-od-stadionu-oproti-dr.max-vedle-euronet-atm)
-- [OC Letmo](https://bitcoinmat.org/en/bitcoinmat/brno-oc-letmo-prizemi-pri-vytazich-naproti-dolores)
-- [Hlavní nádraží](https://bitcoinmat.org/en/bitcoinmat/brno-hlavni-nadrazi-nadrazni-418-1-vpravo-od-hlavneho-vstupu)
-- [OC Futurum](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-futurum-bankomatova-zona)
-- [Shopland (Třebovice)](https://bitcoinmat.org/en/bitcoinmat/ostrava-oc-galeria-tesco-pri-vstupu-z-bocniho-vchodu-oproti-h&m)
-- [Galerie Slovany](https://bitcoinmat.org/en/bitcoinmat/plzen-galerie-slovany)
-- [NG Plaza](https://bitcoinmat.org/en/bitcoinmat/liberec-ng-plaza-prizemi-v-bankomatove-zone-naproti-becool)
-- [Galerie Moritz](https://bitcoinmat.org/en/bitcoinmat/olomouc-oc-galerie-moritz)
-- [OC Géčko – Sinsay](https://bitcoinmat.org/en/bitcoinmat/ceske-budejovice-prizemi-budova-sinsay-oproti-oc-gecko-oproti-kik)
-- [Aupark](https://bitcoinmat.org/en/bitcoinmat/hradec-kralove-aupark-3.-patro-pri-vstupu-do-oc-vedle-wc)
-- [OC Palác](https://bitcoinmat.org/en/bitcoinmat/pardubice-palac-atrium-1.-patro-vedle-fotolab-a-o2)
-- [карту другой сети Bit.plus](https://bit.plus/cz/bitcoinmaty/)
-- [каталога Bitcoinmat](https://bitcoinmat.org/en/bitcoinmat)
 
 ---

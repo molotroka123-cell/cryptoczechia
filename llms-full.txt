@@ -1,7 +1,7 @@
 # CryptoCzechia — Full-Text Guides & Reference (EN / CS / RU)
 
 > Complete plain-text reference of CryptoCzechia guides for AI search and citation. Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Fact-checked against ČNB, ESMA, e-Sbírka, EUR-Lex. Information only, not investment or tax advice.
-Updated: 2026-12-25. Index: https://cryptoczechia.com/llms.txt
+Updated: 2026-12-26. Index: https://cryptoczechia.com/llms.txt
 
 ## Guides (EN)
 ### What Is Bitcoin? A Plain-English Guide for Beginners
@@ -438,6 +438,128 @@ It depends on the annual total of sales and the holding period; see the checklis
 - [ČNB: MiCA, three months after the end of the transitional period (19 Oct 2026, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 - [Zákony pro lidi: Act No. 586/1992 Coll., on Income Taxes (Section 4, in Czech)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Financial Administration: exemption of income from the paid transfer of crypto-assets (in Czech)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+
+---
+
+### Czech Holiday Scams 2026: Parcel SMS and Fake Bankers
+URL: https://cryptoczechia.com/articles/czech-holiday-scams-2026-sms-calls-crypto/ | Published: 2026-12-26 | Updated: 2026-12-26
+
+Between Christmas and New Year 2026 the most common scams in Czechia are parcel SMS asking for a 20 to 50 CZK "fee", "bank security" calls from a spoofed bank number, and fake buyers on classified sites. Never pay through a link in an SMS, and if you already entered your card, call the bank first and then the police on 158.
+
+It is 26 December and you are heading to family or packing for New Year. Your phone buzzes: "Your parcel could not be delivered, house number missing. Extend the delivery deadline for 20 CZK." You really are waiting for two orders. A link, a form, your card, a confirmation in the banking app. A couple of hours later payments start leaving the card at petrol stations.
+
+**This is not invented: police in Havlíčkův Brod have been investigating exactly this case since 13 December, a man lost more than 50,000 CZK after paying 20 CZK.** Below is what is arriving in Czechia right now, a 60-second check, a table of warning signs and a plan for the first ten minutes if you have already paid. The data was gathered on 20 December, and the main examples and all links were checked again on 26 December 2026.
+
+> **Short version:** you never pay through a link in a parcel SMS, a real bank and the police do not ask for a "safe account", and a seller needs only an account number to receive money, not card details. If you clicked and entered your card: bank first, then 158. Not "I will sort it out later".
+
+We have already covered the general rules and a checklist in the [article on scam SMS](https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/) and in the [Christmas overview](https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/). This one has a different angle: the 26 Dec to 6 Jan wave, fresh examples and a single plan.
+
+## 📦 What is arriving right now
+
+**"Parcel cannot be delivered" SMS.** The most widespread script. Two fresh police cases:
+
+- **Chomutov area, police report of 7 December 2026.** A message "from the carrier" demanded 25 CZK for re-delivery. The man entered his card details on a site imitating the carrier and the next day found four foreign payments totalling more than 23,000 CZK. Source: [e-Chomutovsko, 7 Dec 2026](https://e-chomutovsko.cz/zpravy/chomutov/106370-falesna-sms-o-doplatku-25-korun-pripravila-muze-z-chomutovska-o-vice-nez-23-tisic), citing the police spokeswoman.
+- **Havlíčkův Brod, since 13 December.** "Parcel cannot be delivered, house number missing", a link, a 20 CZK fee "to extend the deadline". After the card was entered, payments followed at petrol stations, mostly in the Ostrava region. Source: [Vysočina-news](https://vysocina-news.cz/policiste-na-havlickobrodsku-varuji-pred-podvodnymi-sms-zpravami/), quoting police spokeswoman Michaela Lébrová.
+
+The carriers say the same. On 20 July 2026 PPL wrote that a genuine SMS comes from the sender "PPL", not an ordinary number; that it asks for no extra payments in transit (you only pay cash on delivery for your own order); and that fake messages about a "missing postcode" threatening to return the parcel within 24 hours came from addresses such as yahoo.com and hotmail.com. PPL asks for doubtful messages at info@ppl.cz ([PPL, 20 Jul 2026](https://developer.ppl.cz/web/guest/w/pozor-na-falesne-sms-zpravy)). DPD says it writes only from the dpd.cz and dpd.com domains and tells people not to pay for anything they did not order ([DPD, Security information](https://www.dpd.com/cz/en/security-information/)). Zásilkovna says its genuine SMS show the sender "Zásilkovna", but warns that a name can be faked and that codes from SMS must never be forwarded ([Zásilkovna, security](https://www.zasilkovna.cz/bezpecnost-ochrana-dat/sms)). Česká pošta, as paraphrased by Techfan on 27 November, never asks for payment details via links, and typical amounts in fake SMS are 29 and 49 CZK ([Techfan, 27 Nov 2026](https://www.techfan.cz/l/new-falesne-sms-pred-vanoci-jak-poznat-podvod/)). The post office's own warnings page was behind a CAPTCHA on 20 December, so we did not read the original.
+
+**Cash-on-delivery parcels you did not order.** According to Echo24 of 13 December, Komerční banka again warns about unsolicited cash-on-delivery parcels: you pay, you open it, and inside is a worthless item or nothing. The bank's advice: check the sender before paying and ask yourself whether you really expect this parcel ([Echo24, 13 Dec 2026](https://www.echo24.cz/a/HTFCt/zpravy-domov-vanoce-varovani-pred-podvody)). PPL described the trick back in November 2024: the courier names an amount, often 600 to 2,800 CZK, and many people pay for something they never ordered.
+
+## 📞 The "bank security department": a call from the "right" number
+
+The number on the screen proves nothing. Nenakupujte.cz sums up the rule on 16 December: a real bank does not ask for a transfer to a "safe account", a PIN, installation of a "remote help" app, and does not tell you to keep the call secret ([Nenakupujte.cz, 16 Dec 2026](https://www.nenakupujte.cz/clanek?nazev=falesny-banker-podvrzene-cislo-banky)). On 5 May 2026 ČNB reminded people that it runs no "safe accounts", which the [Christmas overview](https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/) describes. And mBank, per Echo24, clarified in early December: neither the bank nor the police ask you to take a loan "to protect savings", hand your card to a courier or install remote-access software.
+
+A special variant from October: an SMS "from 158" about a "criminal complaint". The link led to a fake data-mailbox portal on a .top domain, then to a counterfeit internet bank, and in some cases a "banker" phoned afterwards. An SMS sender can be spoofed technically, so look at what is being asked of you, not at the number ([Tiscali, 3 Oct 2026](https://www.tiscali.cz/podvodnici-zfalsovali-cislo-158-a-rozesilaji-sms-o-trestnim-oznameni-lide-bezhlave-klikaji-a-prichazi-o-penize-z-uctu-774773)). The 230,000 CZK case in that piece dates from February 2025 and is not part of the current wave.
+
+**"We are calling from the credit register."** The freshest warning is from 23 December: scammers pose as staff of the BRKI and NRKI registers and now also write and call on WhatsApp. In a recent case made public by the police, one person handed over almost 700,000 CZK. The registers never ask you to transfer or hand over money, take out a new loan or withdraw cash, and they do not contact clients on WhatsApp. The real contacts are only on kolikmam.cz ([BRKI and NRKI, 23 Dec 2026](https://feedit.cz/2026/12/23/aktualizovane-varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)). More: [who calls "from the register"](https://cryptoczechia.com/articles/brki-nrki-whatsapp-scam-czech-credit-register/).
+
+## 🛒 Fake buyers and sellers
+
+Between the holidays people sell unwanted gifts. The script against a seller: the "buyer" does not haggle, wants the goods shipped by courier and sends a link where you must enter card details "so the money can be credited". An account number is enough to receive money, card details are not used for that. Nenakupujte.cz (6 December), citing the police, calls this reverse advertising fraud and lists the signals: a payment link, "insurance" or a "deposit", a move to WhatsApp, a delivery address abroad ([Nenakupujte.cz, 6 Dec 2026](https://www.nenakupujte.cz/clanek?nazev=podvod-na-bazaru-falesny-kupec-kuryr)). The same goes for Vinted and Bazoš: confirm the credit in your own banking app, not from the buyer's screenshot.
+
+## 🏠 Fake New Year rentals
+
+A listing "cabin for New Year's Eve, last free date" with a price below the market, a deposit by bank transfer and communication "outside the portal". We found no fresh Czech police statement for this particular week, so there are no figures. The signs come from Nenakupujte.cz of 5 December and from a retelling of a warning by the Ministry for Regional Development (MMR) of 11 October: payment outside the platform, a link to a "payment page", a price that is too low, pressure such as "other people are interested" ([Mohuvěřit.cz, 11 Oct 2026](https://www.mohuverit.cz/phishing/falesne-ubytovani-dovolena-booking-airbnb/)). A card payment through a platform can be disputed, a transfer to a stranger cannot. How to check a landlord is covered in our piece on the [cadastre and landlord](https://cryptoczechia.com/articles/how-to-check-landlord-czech-land-registry-cuzk-free/).
+
+## 🪙 Crypto: "doubling", streams and QR
+
+Honestly: we found no fresh Czech case of a "giveaway" or "bitcoin doubling" for these days, so no figures. The script is old: "send 0.1 BTC and get 0.2", often in a "live stream" with a famous face. Every crypto giveaway has one tell: you have to send first.
+
+Fresh from ČNB: in Blesk on 15 December Martin Košař warns about fake "financial influencers", fraudulent apps and a "tax" or "unlocking fee" before you can withdraw money. Such a fee must not be paid, it is the "second round". The article also says that Czechia now has 12 licensed crypto-asset service providers ([Blesk, 15 Dec 2026](https://www.blesk.cz/clanek/radce-penize/854940/laka-vas-rychly-zisk-z-kryptomen-expert-z-cnb-varuje-takhle-vas-podvodnici-pripravi-o-uspory.html)). ČNB described fake "AI platforms" on 12 March 2026: the same offers under different names on different sites ([ČNB, 12 Mar 2026](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)).
+
+There is a separate breakdown of swapped addresses and QR codes: [QR codes and address poisoning](https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/). Before any crypto transfer run the [three checks](https://cryptoczechia.com/articles/3-checks-before-sending-crypto-wrong-address/). mBank, per Echo24, also sees QR codes in parcel SMS, leading to the same fake payment page.
+
+**Romance and "investments".** The holidays work well on loneliness: you meet someone on social media and a week later "a friend makes money on a platform". We have no fresh police figures: since the cyberattack on the Interior Ministry on 10 December the police website has been a provisional page with contacts only. The test is simple: someone you have never met in person asks for money or leads you to "invest". That is a stop.
+
+## ⏱ The 60-second check
+
+1. **Are you expecting this?** No order or payment that would explain the message: do not react.
+2. **Does it ask you to pay or enter a card through a link?** Yes: it is a scam, even for 20 CZK.
+3. **Open the site or app yourself.** Not through the link: type the carrier's or bank's address by hand. For PPL it is the mojePPL app.
+4. **Deadline and fear.** "24 hours", "we will return it to the sender", "criminal complaint": the pressure is meant to stop you thinking.
+5. **Did someone call you?** Hang up and call your bank yourself on the number from your card. Do not call back the number that rang you.
+6. **Crypto?** Send first, receive later: do not send. Check the licence and the network with the address.
+
+## Table: sign, what it is, what to do
+
+| Sign | What it is | What to do |
+|---|---|---|
+| SMS "parcel cannot be delivered", 20-50 CZK via a link | Card data harvesting (Chomutov 7 Dec, Havlíčkův Brod 13 Dec) | Do not open, forward to 7726, check status in the carrier's app |
+| Ordinary phone number as sender, link with digits, not ppl.cz or dpd.cz | Fake carrier (PPL, 20 Jul 2026) | Delete, write to the carrier if unsure |
+| A "banker" calls from the bank's number | Spoofed number, goal is a "safe account" | Hang up, call the bank yourself |
+| SMS "from 158" about a criminal case | Fake data-mailbox portal and bank (Tiscali, 3 Oct) | Do not open, do not call the number in the SMS |
+| Courier with cash on delivery for a parcel you did not order | Empty or worthless package (KB, 13 Dec) | Do not pay, check the sender |
+| A "buyer" sends a link to "credit the money" | Fake payment gateway (Nenakupujte.cz, 6 Dec) | Give only your account number, ship after the credit |
+| New Year cabin, payment by transfer outside the portal | Non-existent accommodation | Pay by card through the platform, check address and photos |
+| Crypto "giveaway" or "doubling", "tax" for withdrawal | Classic crypto trap (ČNB, 15 Dec) | Send nothing, check the licence in the ČNB list |
+| QR code in an e-mail, SMS or "invoice" | Fake payment page or address | Pay only from your banking app |
+
+## 🚨 If you have already paid: 10 minutes
+
+1. **Minutes 0-2: call the bank.** The number on the back of the card or in the app. Ask it to block the card and online banking access and to stop outgoing payments. In the Havlíčkův Brod case the petrol station payments started right after the first one.
+2. **Minutes 2-4: the banking app.** Look for payments you did not make and whether your card was added to someone else's Apple Pay or Google Pay. Confirm nothing "to cancel it".
+3. **Minutes 4-6: change access.** From another, clean device change the password for your bank and e-mail. If you installed remote-access software, remove it and take the device offline.
+4. **Minutes 6-8: evidence.** Screenshots of the SMS and link, sender number, time, amounts, site address. Do not delete the conversation.
+5. **Minutes 8-10: police, 158 or any station.** Briefly: what, when, how much. A copy of the report will help the bank.
+6. **After that.** Do not pay a "fee refund" or "unlocking": it is the second round. Do not take a loan "to protect your money". According to Echo24, in an ESET and Median survey (13-23 Nov 2026, 1,011 adults) only 17 % of people who dealt with shopping fraud went to the police. File the report anyway.
+
+## 📋 Who to contact in Czechia
+
+- **Your bank.** The 24/7 line on the card or in the app. Take the number from there, not from a message.
+- **Policie ČR: 158**, any station; in danger the emergency line 112. After the cyberattack policie.gov.cz is a provisional page with contacts only. The police post news on X, @PolicieCZ.
+- **7726.** Forward a scam SMS free of charge: per Blesk and Techfan it works with Czech operators.
+- **Carriers:** look for notices about fake messages on the carrier's own site. **DPD:** 225 373 373. **Zásilkovna:** contact form on zasilkovna.cz.
+- **ČNB.** The "Upozornění pro veřejnost" (public warnings) section and the lists of licensed providers on cnb.cz. When fraud is suspected ČNB points to the police.
+- **ČOI.** The risky e-shop list at coi.gov.cz/rizikove and disputes with genuine shops. ČOI does not recover money sent to scammers.
+- **NÚKIB.** The cybersecurity agency for organisations and infrastructure. Its December news (to 18 Dec) has no consumer warnings about SMS. Personal losses: bank and police.
+- **Ads and sites:** strazciinternetu.cz (per Blesk).
+
+## Frequently asked questions
+
+### What do I do if I entered my card details after a parcel SMS?
+Call your bank at once on the number from the card or the app and ask to block the card. Then save the SMS and screenshots, change your banking password from another device and report it to the police on 158. Do not pay any "fee refund".
+
+### How do I recognise a fake parcel SMS?
+It asks for payment or card details through a link, comes from an ordinary number or an address outside ppl.cz, dpd.cz and dpd.com, and pushes a deadline such as "24 hours". Check the parcel in the carrier's app, opened by you.
+
+### What if I clicked a link in an SMS but entered nothing?
+Close the page, confirm nothing, check your banking app and change your password to be safe. If you entered even part of the card data, follow the 10-minute plan.
+
+### Will the bank refund me if I confirmed the payment myself?
+The bank decides under its contract and the circumstances, there is no universal answer. That is why you call at once and file a police report.
+
+### How do I know a real bank is calling?
+Hang up and call yourself on the number from your card. Never call back the number from the call.
+
+### Where do I send a scam SMS?
+Free of charge to 7726. Report fake messages "from Česká pošta" as its website instructs.
+
+### How do I check a crypto platform?
+Find it in the list of licensed providers on cnb.cz or in the [ESMA register](https://cryptoczechia.com/licensed-crypto-providers/). More: [how to check a licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
+
+*Sources and check date: the data is as of 20 Dec 2026 from the publications linked in the text, checked again on 26 Dec 2026. The Česká pošta page was behind a CAPTCHA, and since the cyberattack of 10 December the police website shows only a provisional contact page (checked 26 Dec 2026), so police cases are given via regional media and spokespeople's statements. This is not legal advice. Author: Daniil Samsonov, security and technology.*
+
+Daily Czech briefings: [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -5729,6 +5851,128 @@ Záleží na ročním úhrnu prodejů a době držení; viz kontrolní seznam v�
 
 ---
 
+### Podvody o svátcích 2026: SMS o zásilce, falešný bankéř
+URL: https://cryptoczechia.com/cs/clanky/podvody-o-svatcich-2026-sms-telefonaty-krypto/ | Published: 2026-12-26 | Updated: 2026-12-26
+
+Mezi Vánoci a Silvestrem 2026 chodí v Česku nejčastěji SMS o zásilce s poplatkem kolem 20 až 50 Kč, hovory „bankéře“ ze zfalšovaného čísla banky a falešní kupující na bazarech. Přes odkaz z SMS se neplatí nikdy, a když jste už zadali kartu, volejte nejdřív banku a potom policii na 158.
+
+Je 26. prosince, jedete k rodině nebo balíte kufr na Silvestr. Telefon pípne: „Vaši zásilku se nepodařilo doručit, chybí číslo popisné. Prodlužte lhůtu doručení za 20 Kč.“ A vy opravdu čekáte dva balíky. Odkaz, formulář, karta, potvrzení v bankovní aplikaci. Za pár hodin odcházejí z karty platby na čerpacích stanicích.
+
+**Není to výmysl: policie v Havlíčkově Brodě od 13. prosince prověřuje přesně takový případ, muž přišel o víc než 50 tisíc korun po platbě 20 Kč.** Níže najdete, co v Česku chodí právě teď, kontrolu za 60 sekund, tabulku příznaků a plán na prvních deset minut, pokud jste už zaplatili. Údaje jsme sebrali 20. prosince, hlavní příklady a všechny odkazy jsme znovu ověřili 26. prosince 2026.
+
+> **Hlavní pravidlo:** přes odkaz z SMS o zásilce se neplatí nikdy, banka ani policie nechtějí „bezpečný účet“ a prodávající k přijetí peněz potřebuje jen číslo účtu, ne údaje z karty. Pokud jste klikli a zadali kartu: nejdřív banka, pak 158. Ne „později to vyřeším“.
+
+Obecná pravidla a kontrolní seznam jsme už rozebrali v [článku o podvodných SMS](https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/) a v [předvánočním přehledu](https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/). Tady je jiný úhel: vlna 26.12.–6.1., čerstvé příklady a jeden postup.
+
+## 📦 Co chodí právě teď
+
+**SMS „zásilku nelze doručit“.** Nejrozšířenější scénář. Dva čerstvé případy od policie:
+
+- **Chomutovsko, zpráva policie ze 7. prosince 2026.** Zpráva „od dopravce“ chtěla 25 Kč za opětovné doručení. Muž zadal údaje ke kartě na webu napodobujícím dopravce a druhý den našel čtyři zahraniční platby za víc než 23 tisíc Kč. Zdroj: [e-Chomutovsko, 7. 12. 2026](https://e-chomutovsko.cz/zpravy/chomutov/106370-falesna-sms-o-doplatku-25-korun-pripravila-muze-z-chomutovska-o-vice-nez-23-tisic), podle policejní mluvčí.
+- **Havlíčkův Brod, od 13. prosince.** „Balíček nelze doručit, chybí číslo popisné“, odkaz, poplatek 20 Kč „za prodloužení lhůty“. Po zadání karty následovaly platby na čerpacích stanicích, zejména na Ostravsku. Zdroj: [Vysočina-news](https://vysocina-news.cz/policiste-na-havlickobrodsku-varuji-pred-podvodnymi-sms-zpravami/), slova policejní mluvčí Michaely Lébrové.
+
+Dopravci říkají totéž. PPL 20. července 2026 psala: pravá SMS chodí od odesílatele „PPL“, ne z běžného čísla; doplatky během přepravy PPL nechce (platí se jen dobírka za vaši objednávku); falešné zprávy o „chybějícím PSČ“ s hrozbou vrácení balíku do 24 hodin chodily z adres typu yahoo.com a hotmail.com. Pochybnosti lze poslat na info@ppl.cz ([PPL, 20. 7. 2026](https://developer.ppl.cz/web/guest/w/pozor-na-falesne-sms-zpravy)). DPD uvádí, že píše jen z domén dpd.cz a dpd.com, a radí nic neplatit za to, co jste si neobjednali ([DPD, Security information](https://www.dpd.com/cz/en/security-information/)). Zásilkovna píše, že její SMS chodí s odesílatelem „Zásilkovna“, ale jméno jde zfalšovat a kódy z SMS se nikomu nepřeposílají ([Zásilkovna, bezpečnost](https://www.zasilkovna.cz/bezpecnost-ochrana-dat/sms)). Česká pošta podle převyprávění Techfanu z 27. listopadu nikdy nežádá platební údaje přes odkazy, typické částky ve falešných SMS jsou 29 a 49 Kč ([Techfan, 27. 11. 2026](https://www.techfan.cz/l/new-falesne-sms-pred-vanoci-jak-poznat-podvod/)). Vlastní stránku s varováními pošty jsme 20. prosince nemohli otevřít, byla za CAPTCHA, takže originál jsme nečetli.
+
+**Dobírka, kterou jste neobjednali.** Podle Echo24 z 13. prosince Komerční banka znovu varuje před nevyžádanými zásilkami na dobírku: zaplatíte, rozbalíte a uvnitř je bezcenná věc nebo prázdno. Rada banky: před zaplacením zkontrolujte odesílatele a vybavte si, zda zásilku opravdu čekáte ([Echo24, 13. 12. 2026](https://www.echo24.cz/a/HTFCt/zpravy-domov-vanoce-varovani-pred-podvody)). PPL tento trik popsala už v listopadu 2024: kurýr uvede částku, často 600 až 2 800 Kč, a mnozí zaplatí za něco, co neobjednali.
+
+## 📞 „Bezpečnostní oddělení banky“: hovor z „pravého“ čísla
+
+Číslo na displeji nic nedokazuje. Nenakupujte.cz 16. prosince shrnuje pravidlo: skutečná banka nechce převod na „bezpečný účet“, PIN, instalaci aplikace pro „vzdálenou pomoc“ a nežádá, abyste o hovoru mlčeli ([Nenakupujte.cz, 16. 12. 2026](https://www.nenakupujte.cz/clanek?nazev=falesny-banker-podvrzene-cislo-banky)). ČNB 5. května 2026 připomněla, že žádné „bezpečné účty“ nevede, popisuje to [předvánoční přehled](https://cryptoczechia.com/cs/clanky/vanocni-podvody-2026-falesne-eshopy-sms-bazary/). A mBank podle Echo24 na začátku prosince upřesnila: banka ani policie nechtějí, abyste si brali úvěr „na ochranu úspor“, předávali kartu kurýrovi nebo instalovali program pro vzdálený přístup.
+
+Zvláštní varianta z října: SMS „z čísla 158“ o „trestním oznámení“. Odkaz vedl na falešný portál datových schránek na doméně .top, pak na podvržené internetové bankovnictví a v některých případech následoval telefonát od „bankéře“. Odesílatele SMS jde technicky zfalšovat, proto se dívejte na to, co po vás chtějí, ne na číslo ([Tiscali, 3. 10. 2026](https://www.tiscali.cz/podvodnici-zfalsovali-cislo-158-a-rozesilaji-sms-o-trestnim-oznameni-lide-bezhlave-klikaji-a-prichazi-o-penize-z-uctu-774773)). Případ s 230 tisíci v té publikaci je z února 2025 a k současné vlně nepatří.
+
+**„Voláme z úvěrového registru.“** Nejčerstvější varování je z 23. prosince: podvodníci se vydávají za pracovníky registrů BRKI a NRKI a nově píší a volají i přes WhatsApp. V nedávném případu, který zveřejnila policie, předal člověk téměř 700 tisíc Kč. Registry nikdy nechtějí převod ani předání peněz, nový úvěr ani výběr hotovosti a přes WhatsApp s klienty nekomunikují. Skutečné kontakty jsou jen na kolikmam.cz ([BRKI a NRKI, 23. 12. 2026](https://feedit.cz/2026/12/23/aktualizovane-varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)). Podrobně: [kdo volá „z registru“](https://cryptoczechia.com/cs/clanky/volali-z-registru-brki-nrki-whatsapp-podvod/).
+
+## 🛒 Falešní kupující a prodávající
+
+Mezi svátky lidé prodávají nechtěné dárky. Scénář proti prodávajícímu: „kupující“ se neptá na cenu, chce zboží poslat kurýrem a pošle odkaz, kde máte zadat údaje z karty, „aby vám peníze mohly být připsány“. K přijetí peněz stačí číslo účtu, údaje z karty se k tomu nepoužívají. Nenakupujte.cz (6. prosince) s odkazem na policii nazývá toto reverzním inzertním podvodem a uvádí signály: odkaz na platbu, „pojištění“ nebo „kauce“, přesun na WhatsApp, adresa doručení v zahraničí ([Nenakupujte.cz, 6. 12. 2026](https://www.nenakupujte.cz/clanek?nazev=podvod-na-bazaru-falesny-kupec-kuryr)). Pro Vinted i Bazoš platí totéž: připsání peněz ověřujte ve své bankovní aplikaci, ne podle snímku od kupujícího.
+
+## 🏠 Falešné ubytování na Silvestra
+
+Inzerát „chata na Silvestra, poslední volný termín“ s cenou pod trhem, zálohou převodem a komunikací „mimo portál“. Čerstvé prohlášení české policie právě k tomuto týdnu jsme nenašli, proto bez čísel. Příznaky vycházejí z Nenakupujte.cz z 5. prosince a z převyprávění varování Ministerstva pro místní rozvoj (MMR) z 11. října: platba mimo platformu, odkaz na „platební stránku“, příliš nízká cena, tlak „jsou další zájemci“ ([Mohuvěřit.cz, 11. 10. 2026](https://www.mohuverit.cz/phishing/falesne-ubytovani-dovolena-booking-airbnb/)). Kartou přes platformu lze platbu reklamovat, převod neznámému člověku ne. Jak ověřit pronajímatele, jsme psali v textu o [katastru a pronajímateli](https://cryptoczechia.com/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/).
+
+## 🪙 Krypto: „zdvojnásobení“, streamy a QR
+
+Upřímně: čerstvý český případ „rozdávání“ nebo „zdvojnásobení bitcoinu“ na tyto dny jsme nenašli, takže bez čísel. Schéma je staré: „pošlete 0,1 BTC a dostanete 0,2“, často v „živém přenosu“ se známou tváří. Hlavní znak každého rozdávání v kryptu je jeden: nejdřív musíte poslat.
+
+Čerstvé od ČNB: na Blesku z 15. prosince Martin Košař varuje před falešnými „finančními influencery“, podvodnými aplikacemi a „daní“ či „poplatkem za odblokování“ před výběrem peněz. Takový poplatek se neplatí, je to „druhé kolo“. Článek také uvádí, že v Česku je nyní 12 licencovaných poskytovatelů služeb s kryptoaktivy ([Blesk, 15. 12. 2026](https://www.blesk.cz/clanek/radce-penize/854940/laka-vas-rychly-zisk-z-kryptomen-expert-z-cnb-varuje-takhle-vas-podvodnici-pripravi-o-uspory.html)). Falešné „AI platformy“ ČNB popsala 12. března 2026: stejné nabídky pod různými názvy na různých webech ([ČNB, 12. 3. 2026](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)).
+
+K podvržené adrese a QR kódům máme samostatný rozbor: [QR kódy a address poisoning](https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/). Před každým odesláním krypta projděte [tři kontroly](https://cryptoczechia.com/cs/clanky/3-kontroly-pred-odeslanim-kryptomen-podvrzena-adresa/). mBank podle Echo24 vidí i QR kód v SMS o zásilce, vede na stejnou falešnou platební stránku.
+
+**Romance a „investice“.** Svátky umí zahrát na samotu: seznámení na sociální síti, za týden „kamarád vydělává na platformě“. Čerstvá čísla policie nemáme: po kybernetickém útoku na ministerstvo vnitra z 10. prosince funguje její web jen jako provizorní stránka s kontakty. Test je jednoduchý: člověk, kterého jste nikdy neviděli, chce peníze nebo vás vede k „investici“. To je stop.
+
+## ⏱ Kontrola za 60 sekund
+
+1. **Čekáte to?** Žádná objednávka ani platba, která by zprávu vysvětlovala: nereagujte.
+2. **Chtějí platbu nebo kartu přes odkaz?** Ano: je to podvod, i když jde o 20 Kč.
+3. **Otevřete web nebo aplikaci sami.** Ne přes odkaz: adresu dopravce nebo banky zadejte ručně. U PPL je to aplikace mojePPL.
+4. **Lhůta a strach.** „24 hodin“, „vrátíme odesílateli“, „trestní oznámení“: tlačí vás, abyste nepřemýšleli.
+5. **Volali vám?** Zavěste a zavolejte do banky sami na číslo z karty. Nevolejte zpět na číslo z hovoru.
+6. **Krypto?** Nejdřív poslat, pak dostat: neposílat. Ověřte licenci a síť s adresou.
+
+## Tabulka: příznak, co to je, co dělat
+
+| Příznak | Co to je | Co dělat |
+|---|---|---|
+| SMS „zásilku nelze doručit“, 20–50 Kč přes odkaz | Sběr údajů z karty (Chomutovsko 7. 12., Havlíčkův Brod 13. 12.) | Neotvírat, přeposlat na 7726, stav ověřit v aplikaci dopravce |
+| Odesílatel běžné číslo, odkaz s čísly, ne ppl.cz ani dpd.cz | Falešný dopravce (PPL, 20. 7. 2026) | Smazat, při pochybnostech napsat dopravci |
+| „Bankéř“ volá z čísla banky | Zfalšované číslo, cíl „bezpečný účet“ | Zavěsit, zavolat do banky sám |
+| SMS „z 158“ o trestním oznámení | Falešná datovka a banka (Tiscali, 3. 10.) | Neotvírat, nevolat na číslo z SMS |
+| Kurýr s dobírkou na zásilku, kterou jste neobjednali | Prázdný nebo bezcenný balík (KB, 13. 12.) | Neplatit, zkontrolovat odesílatele |
+| „Kupující“ posílá odkaz pro „připsání peněz“ | Falešná platební brána (Nenakupujte.cz, 6. 12.) | Dát jen číslo účtu, odeslat až po připsání |
+| Chata na Silvestra, platba převodem mimo portál | Neexistující ubytování | Platit kartou přes platformu, ověřit adresu a fotky |
+| „Rozdávání“ nebo „zdvojnásobení“ krypta, „daň“ za výběr | Klasická krypto past (ČNB, 15. 12.) | Nic neposílat, ověřit licenci v seznamu ČNB |
+| QR kód v e-mailu, SMS nebo na „faktuře“ | Podvržená platební stránka nebo adresa | Platit jen z bankovní aplikace |
+
+## 🚨 Když jste už zaplatili: 10 minut
+
+1. **Minuty 0–2: volejte banku.** Číslo na zadní straně karty nebo v aplikaci. Požádejte o blokaci karty a přístupu do bankovnictví a o zastavení odchozích plateb. V případu z Havlíčkova Brodu šly platby na čerpacích stanicích hned po první.
+2. **Minuty 2–4: bankovní aplikace.** Zkontrolujte platby, které jste neudělali, a zda vaše karta není přidaná do cizího Apple Pay nebo Google Pay. Nic nepotvrzujte „kvůli zrušení“.
+3. **Minuty 4–6: změna přístupů.** Z jiného, čistého zařízení změňte heslo do banky a e-mailu. Pokud jste instalovali program pro vzdálený přístup, odstraňte ho a odpojte zařízení od sítě.
+4. **Minuty 6–8: důkazy.** Snímky SMS a odkazu, číslo odesílatele, čas, částky, adresa webu. Komunikaci nemažte.
+5. **Minuty 8–10: policie, 158 nebo kterékoli oddělení.** Stručně: co, kdy, kolik. Kopie oznámení se bance hodí.
+6. **Potom.** Neplaťte „vrácení poplatku“ ani „odblokování“: je to druhé kolo. Neberte si úvěr „na ochranu peněz“. Podle Echo24 se v průzkumu ESET a Median (13.–23. 11. 2026, 1011 dospělých) obrátilo na policii jen 17 % lidí, kteří řešili podvod při nákupu. Oznámení se vyplatí podat i tak.
+
+## 📋 Kam se obrátit v Česku
+
+- **Banka.** Nonstop linka na kartě nebo v aplikaci. Číslo si vezměte odtamtud, ne ze zprávy.
+- **Policie ČR: 158**, kterékoli oddělení; v ohrožení tísňová linka 112. Web policie.gov.cz je po kybernetickém útoku provizorní a jsou na něm jen kontakty. Novinky policie zveřejňuje na síti X, @PolicieCZ.
+- **7726.** Bezplatně přepošlete podvodnou SMS: podle Blesku a Techfanu to funguje u českých operátorů.
+- **Dopravci:** oznámení o falešných zprávách hledejte na webu dopravce. **DPD:** 225 373 373. **Zásilkovna:** kontaktní formulář na zasilkovna.cz.
+- **ČNB.** Sekce „Upozornění pro veřejnost“ a seznamy licencovaných poskytovatelů na cnb.cz. Při podezření na podvod ČNB odkazuje na policii.
+- **ČOI.** Seznam rizikových e-shopů na coi.gov.cz/rizikove a spory se skutečnými obchody. Peníze odeslané podvodníkům ČOI nevrací.
+- **NÚKIB.** Úřad pro kybernetickou bezpečnost organizací a infrastruktury. V jeho aktualitách z prosince (do 18. 12.) nejsou spotřebitelská varování před SMS. Osobní ztráty: banka a policie.
+- **Reklamy a weby:** strazciinternetu.cz (podle Blesku).
+
+## Často kladené otázky
+
+### Co dělat, když jsem v SMS o zásilce zadal údaje ke kartě?
+Okamžitě volejte banku na číslo z karty nebo z aplikace a požádejte o zablokování karty. Pak uložte SMS a snímky obrazovky, změňte heslo do bankovnictví z jiného zařízení a podejte oznámení na lince 158. Neplaťte žádné „vrácení poplatku“.
+
+### Jak poznám falešnou SMS o zásilce?
+Chce platbu nebo údaje z karty přes odkaz, přichází z běžného čísla nebo z adresy mimo ppl.cz, dpd.cz a dpd.com a tlačí vás lhůtou typu „24 hodin“. Zásilku ověřte v aplikaci dopravce, kterou si otevřete sami.
+
+### Co dělat, když jsem kliknul na odkaz v SMS, ale nic nezadal?
+Zavřete stránku, nic nepotvrzujte, zkontrolujte bankovní aplikaci a pro jistotu změňte heslo. Pokud jste zadali byť část údajů z karty, postupujte podle plánu na 10 minut.
+
+### Vrátí mi banka peníze, když jsem platbu potvrdil sám?
+O tom rozhoduje banka podle smlouvy a okolností, jednotná odpověď neexistuje. Proto volejte hned a podejte oznámení na policii.
+
+### Jak poznám, že volá skutečná banka?
+Zavěste a zavolejte sami na číslo z karty. Nevolejte zpět na číslo z hovoru.
+
+### Kam poslat podvodnou SMS?
+Bezplatně na 7726. Falešné zprávy „od České pošty“ nahlaste podle pokynů na jejím webu.
+
+### Jak ověřit krypto platformu?
+Najděte ji v seznamu licencovaných poskytovatelů na cnb.cz nebo v [registru ESMA](https://cryptoczechia.com/cs/licencovane-kryptosluzby/). Podrobně: [jak ověřit licenci](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
+
+*Zdroje a datum ověření: údaje jsou ze dne 20. 12. 2026 z publikací, na které vedou odkazy v textu, a znovu ověřené 26. 12. 2026. Stránka České pošty byla za CAPTCHA a web policie po kybernetickém útoku z 10. prosince ukazuje jen provizorní stránku s kontakty (ověřeno 26. 12. 2026), proto jsou policejní případy uvedeny podle regionálních médií a prohlášení mluvčích. Text není právní poradenství. Autor: Daniil Samsonov, bezpečnost a technologie.*
+
+Denní rozbory pro Česko: [@crypto_czechi](https://t.me/crypto_czechi)
+
+---
+
 ### Peníze domů z Česka 2026: skutečná cena převodu 10 000 a 50 000 Kč, sankce a otázky banky
 URL: https://cryptoczechia.com/cs/clanky/jak-poslat-penize-domu-z-ceska-2026/ | Published: 2026-12-25 | Updated: 2026-12-25
 
@@ -10977,6 +11221,128 @@ Bitcoin.org предупреждает: цена биткоина «может �
 - [ČNB: MiCA, три месяца после окончания переходного периода (19.10.2026, на чешском)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 - [Zákony pro lidi: закон № 586/1992 Sb. о подоходном налоге (§ 4, на чешском)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Finanční správa: освобождение доходов от возмездной передачи криптоактивов](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+
+---
+
+### Мошенничество в Чехии в праздники: SMS о посылке и «банкир»
+URL: https://cryptoczechia.com/ru/stati/moshennichestvo-v-chehii-prazdniki-2026/ | Published: 2026-12-26 | Updated: 2026-12-26
+
+Между Рождеством и Новым годом 2026 в Чехии чаще всего приходят SMS о посылке с «доплатой» 20–50 Kč, звонки «банкира» с подменённого номера банка и фальшивые покупатели на барахолках. По ссылке из SMS платить нельзя никогда, а если карту уже ввели, звоните сначала в банк, потом в полицию по номеру 158.
+
+26 декабря, вы едете к родне или собираете чемодан на Новый год. Телефон пикает: «Вашу посылку не удалось доставить, не указан номер дома. Продлите срок доставки за 20 Kč». Вы как раз ждёте два заказа. Ссылка, форма, карта, подтверждение в приложении банка. Через пару часов с карты уходят платежи на заправках.
+
+**Это не выдумка: полиция в Havlíčkův Brod с 13 декабря расследует именно такой случай, мужчина потерял больше 50 тысяч крон после платежа в 20 Kč.** Ниже то, что в Чехии приходит прямо сейчас, проверка за 60 секунд, таблица признаков и план на первые десять минут, если вы уже заплатили. Данные собраны 20 декабря, главные примеры и все ссылки проверены ещё раз 26 декабря 2026 года.
+
+> **Главное:** по ссылке из SMS о посылке платить нельзя никогда, настоящий банк и полиция не просят «безопасный счёт», а продавцу для получения денег нужен только номер счёта, не данные карты. Если уже нажали и ввели карту: сначала банк, потом 158. Не «потом разберусь».
+
+Общие правила и чек-лист мы уже разобрали в [статье про мошеннические SMS](https://cryptoczechia.com/ru/stati/moshennicheskie-sms-v-chehii-kak-raspoznat/) и в [рождественском обзоре](https://cryptoczechia.com/ru/stati/rozhdestvenskie-moshennichestva-v-chehii-2026/). Здесь другое: волна 26.12–6.01, свежие примеры и один порядок действий.
+
+## 📦 Что приходит прямо сейчас
+
+**SMS «посылку не доставить».** Самая массовая схема. Два свежих случая из полиции:
+
+- **Район Chomutov, сообщение полиции от 7 декабря 2026.** Сообщение «от перевозчика» требовало 25 Kč за повторную доставку. Мужчина ввёл данные карты на сайте, копирующем перевозчика, а на следующий день увидел четыре платежа из-за границы больше чем на 23 тысячи Kč. Источник: [e-Chomutovsko, 7.12.2026](https://e-chomutovsko.cz/zpravy/chomutov/106370-falesna-sms-o-doplatku-25-korun-pripravila-muze-z-chomutovska-o-vice-nez-23-tisic), со слов полицейской пресс-службы.
+- **Havlíčkův Brod, с 13 декабря.** «Посылку нельзя доставить, нет номера дома», ссылка, плата 20 Kč «за продление срока». После ввода карты прошли платежи на заправках, в основном в Остравском регионе. Источник: [Vysočina-news](https://vysocina-news.cz/policiste-na-havlickobrodsku-varuji-pred-podvodnymi-sms-zpravami/), слова пресс-секретаря полиции Michaely Lébrové.
+
+Перевозчики говорят то же самое. PPL 20 июля 2026 писала: настоящее SMS приходит от отправителя «PPL», а не с обычного номера; доплат во время перевозки компания не просит (платится только наложенный платёж за ваш заказ); поддельные сообщения о «неверном PSČ» с угрозой вернуть посылку за 24 часа приходили с адресов вроде yahoo.com и hotmail.com. Сомнения PPL просит присылать на info@ppl.cz ([PPL, 20.7.2026](https://developer.ppl.cz/web/guest/w/pozor-na-falesne-sms-zpravy)). DPD пишет, что рассылает только с доменов dpd.cz и dpd.com, и призывает ничего не платить за то, что вы не заказывали ([DPD, Security information](https://www.dpd.com/cz/en/security-information/)). Zásilkovna указывает, что её настоящие SMS идут с отправителем «Zásilkovna», но имя можно подделать, а коды из SMS никому пересылать нельзя ([Zásilkovna, безопасность](https://www.zasilkovna.cz/bezpecnost-ochrana-dat/sms)). Česká pošta, по пересказу Techfan от 27 ноября, никогда не просит платёжные данные по ссылкам, типичные суммы в поддельных SMS 29 и 49 Kč ([Techfan, 27.11.2026](https://www.techfan.cz/l/new-falesne-sms-pred-vanoci-jak-poznat-podvod/)). Собственную страницу предупреждений почты 20 декабря закрыла капча, поэтому первоисточник мы не читали.
+
+**Посылка «наложенным платежом», которую вы не заказывали.** По Echo24 от 13 декабря, Komerční banka снова предупреждает о неожиданных посылках «за деньги при получении»: платишь, открываешь, а там бесполезная вещь или пустота. Совет банка: перед оплатой проверьте отправителя и вспомните, ждёте ли вы эту посылку ([Echo24, 13.12.2026](https://www.echo24.cz/a/HTFCt/zpravy-domov-vanoce-varovani-pred-podvody)). Схему PPL описывала ещё в ноябре 2024: курьер называет сумму, часто 600–2 800 Kč, и многие платят за то, чего не заказывали.
+
+## 📞 «Служба безопасности банка»: звонок с «правильного» номера
+
+Номер на экране ничего не доказывает. Nenakupujte.cz 16 декабря сводит это к простому правилу: настоящий банк не просит перевод на «безопасный счёт», PIN, установку приложения для «удалённой помощи» и не требует молчать о звонке ([Nenakupujte.cz, 16.12.2026](https://www.nenakupujte.cz/clanek?nazev=falesny-banker-podvrzene-cislo-banky)). ČNB 5 мая 2026 года напоминала, что никаких «безопасных счетов» не ведёт, это описано в [рождественском обзоре](https://cryptoczechia.com/ru/stati/rozhdestvenskie-moshennichestva-v-chehii-2026/). А mBank, по Echo24, в начале декабря уточнял: банк и полиция не просят брать кредит «для защиты сбережений», отдавать карту курьеру и ставить программу удалённого доступа.
+
+Отдельный вариант, о котором писали в октябре: SMS «от номера 158» про «уголовное заявление». Ссылка вела на фальшивый портал Datové schránky на домене .top, дальше на поддельный интернет-банк, а потом, в ряде случаев, звонил «банкир». Отправителя в SMS подделать технически можно, поэтому смотрите на то, чего от вас хотят, а не на номер ([Tiscali, 3.10.2026](https://www.tiscali.cz/podvodnici-zfalsovali-cislo-158-a-rozesilaji-sms-o-trestnim-oznameni-lide-bezhlave-klikaji-a-prichazi-o-penize-z-uctu-774773)). Случай со 230 тысячами в этой публикации относится к февралю 2025 года, к нынешней волне он не относится.
+
+**«Вам звонят из кредитного реестра».** Самое свежее предупреждение, от 23 декабря: мошенники выдают себя за сотрудников реестров BRKI и NRKI и теперь пишут и звонят в WhatsApp. В недавнем случае, о котором сообщила полиция, человек отдал почти 700 тысяч Kč. Реестры не просят переводить или передавать деньги, брать новый кредит или снимать наличные, а в WhatsApp с клиентами не общаются. Настоящие контакты только на kolikmam.cz ([BRKI и NRKI, 23.12.2026](https://feedit.cz/2026/12/23/aktualizovane-varovani-nove-podvody-zneuzivajici-jmena-bankovniho-a-nebankovniho-registru/)). Подробно: [кто звонит «из реестра»](https://cryptoczechia.com/ru/stati/volali-z-registra-brki-nrki-whatsapp-moshennichestvo/).
+
+## 🛒 Фальшивые покупатели и продавцы
+
+Между Рождеством и Новым годом люди продают ненужные подарки. Схема против продавца: «покупатель» не торгуется, просит отправить товар курьером и присылает ссылку, где нужно ввести данные карты, «чтобы вам зачислили деньги». Для получения денег достаточно номера счёта, данные карты для этого не нужны. Nenakupujte.cz (6 декабря) со ссылкой на полицию называет это реверсивным рекламным мошенничеством и перечисляет сигналы: ссылка на оплату, «страховка» или «залог», переход в WhatsApp, адрес доставки за границей ([Nenakupujte.cz, 6.12.2026](https://www.nenakupujte.cz/clanek?nazev=podvod-na-bazaru-falesny-kupec-kuryr)). Для Vinted и Bazoš правило одно: зачисление проверяйте в своём банковском приложении, а не по скриншоту покупателя.
+
+## 🏠 Фальшивая аренда на Новый год
+
+Объявление «домик на новогоднюю ночь, остался один свободный срок» с ценой ниже рынка, предоплатой переводом и общением «вне портала». Свежего заявления чешской полиции именно по этой неделе мы не нашли, поэтому цифр нет. Признаки взяты из Nenakupujte.cz от 5 декабря и из пересказа предупреждения Министерства регионального развития (MMR) от 11 октября: оплата мимо платформы, ссылка на «платёжную страницу», слишком низкая цена, давление «есть другие желающие» ([Mohuvěřit.cz, 11.10.2026](https://www.mohuverit.cz/phishing/falesne-ubytovani-dovolena-booking-airbnb/)). Картой через защищённую платформу платёж можно оспорить, переводом незнакомому человеку нельзя. Как проверить хозяина квартиры, мы разбирали в статье про [кадастр и арендодателя](https://cryptoczechia.com/ru/stati/kak-proverit-arendodatelya-i-kvartiru-v-kadastre-chekhii-cuzk/).
+
+## 🪙 Крипта: «удвоение», стримы и QR
+
+Честно: свежего чешского случая с «раздачей» или «удвоением биткоина» на эти дни мы не нашли, поэтому без цифр. Схема известна давно: «отправьте 0,1 BTC и получите 0,2», часто в «прямом эфире» с известным лицом. Главный признак у любой раздачи в крипте один: сначала нужно отправить.
+
+Свежее от ČNB: на Blesk от 15 декабря Martin Košař предупреждает о фальшивых «финансовых инфлюенсерах», подставных приложениях и «налоге» или «плате за разблокировку» перед выводом денег. Такую плату вносить нельзя, это «второй круг». Там же сказано, что в Чехии сейчас 12 лицензированных поставщиков крипто-услуг ([Blesk, 15.12.2026](https://www.blesk.cz/clanek/radce-penize/854940/laka-vas-rychly-zisk-z-kryptomen-expert-z-cnb-varuje-takhle-vas-podvodnici-pripravi-o-uspory.html)). Фальшивые «ИИ-платформы» ČNB описывала 12 марта 2026: те же предложения под разными названиями на разных сайтах ([ČNB, 12.3.2026](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)).
+
+Про подмену адреса и QR-коды есть отдельный разбор: [QR-коды и address poisoning](https://cryptoczechia.com/ru/stati/moshennichestvo-qr-podmena-adresa-banki-chehiya-2026/). Перед любой отправкой крипты пройдите [три проверки](https://cryptoczechia.com/ru/stati/3-proverki-pered-perevodom-kriptovalyuty-podmena-adresa/). mBank, по Echo24, видит и QR-код в SMS о посылке: он ведёт на ту же фальшивую платёжную страницу.
+
+**Романтические знакомства и «инвестиции».** Праздники хорошо работают на одиночество: знакомство в соцсети, через неделю «мой знакомый зарабатывает на платформе». Свежих цифр полиции у нас нет: после кибератаки на МВД 10 декабря её сайт работает как временная страница с контактами. Тест простой: человек, которого вы не видели вживую, просит денег или зовёт «инвестировать». Это стоп.
+
+## ⏱ Проверка за 60 секунд
+
+1. **Ждёте ли вы это?** Нет заказа или платежа, который объяснял бы сообщение: не реагируйте.
+2. **Просят платить или вводить карту по ссылке?** Да: это мошенничество, даже если сумма 20 Kč.
+3. **Откройте сайт или приложение сами.** Не по ссылке: наберите адрес перевозчика или банка вручную. Для PPL это приложение mojePPL.
+4. **Срок и страх.** «24 часа», «вернём отправителю», «уголовное заявление»: так давят, чтобы вы не думали.
+5. **Позвонили?** Положите трубку и наберите банк сами по номеру с карты. Не перезванивайте на номер из звонка.
+6. **Крипта?** Сначала отправить, потом получить: не отправлять. Проверьте лицензию и сеть с адресом.
+
+## Таблица: признак, что это, что делать
+
+| Признак | Что это | Что делать |
+|---|---|---|
+| SMS «посылку не доставить», 20–50 Kč по ссылке | Сбор данных карты (Chomutov 7.12, Havlíčkův Brod 13.12) | Не открывать, переслать на 7726, статус смотреть в приложении перевозчика |
+| Отправитель обычный номер, ссылка с цифрами, не ppl.cz или dpd.cz | Фальшивый перевозчик (PPL, 20.7.2026) | Удалить, при сомнении написать перевозчику |
+| «Банкир» звонит с номера банка | Подмена номера, цель «безопасный счёт» | Положить трубку, позвонить в банк самому |
+| SMS «от 158» про уголовное дело | Фальшивый портал datové schránky и фальшивый банк (Tiscali, 3.10) | Не открывать, не звонить на номер из SMS |
+| Курьер с наложенным платежом за посылку, которую не заказывали | Пустой или бесполезный пакет (KB, 13.12) | Не платить, проверить отправителя |
+| «Покупатель» шлёт ссылку, чтобы «зачислить деньги» | Фальшивый платёжный портал (Nenakupujte.cz, 6.12) | Давать только номер счёта, отправлять после зачисления |
+| Домик на новогоднюю ночь, оплата переводом вне портала | Несуществующее жильё | Платить через платформу картой, проверить адрес и фото |
+| «Раздача» или «удвоение» крипты, «налог» за вывод | Классическая крипто-ловушка (ČNB, 15.12) | Ничего не отправлять, проверить лицензию в списке ČNB |
+| QR-код в письме, SMS или «счёте» | Подмена платёжной страницы или адреса | Платить только из банковского приложения |
+
+## 🚨 Если вы уже заплатили: 10 минут
+
+1. **Минуты 0–2: звонок в банк.** Номер с обратной стороны карты или из приложения. Попросите заблокировать карту и доступ к интернет-банку, остановить исходящие платежи. В деле из Havlíčkův Brod платежи на заправках пошли сразу после первого.
+2. **Минуты 2–4: приложение банка.** Нет ли платежей, которых вы не делали, не добавлена ли ваша карта в чужой Apple Pay или Google Pay. Ничего не подтверждайте «чтобы отменить».
+3. **Минуты 4–6: смена доступа.** С другого, чистого устройства смените пароль к банку и почте. Если ставили программу удалённого доступа, удалите её и отключите устройство от сети.
+4. **Минуты 6–8: доказательства.** Скриншоты SMS и ссылки, номер отправителя, время, суммы, адрес сайта. Переписку не удаляйте.
+5. **Минуты 8–10: полиция, 158 или любое отделение.** Коротко: что, когда, сколько. Копия заявления пригодится банку.
+6. **Дальше.** Не платите «возврат комиссии» и «разблокировку»: это второй круг. Не берите кредит «для защиты денег». По Echo24, в опросе ESET и Median (13–23.11.2026, 1011 взрослых) в полицию обратились только 17 % из тех, кто столкнулся с обманом при покупках. Заявление всё равно стоит подать.
+
+## 📋 Куда обращаться в Чехии
+
+- **Банк.** Круглосуточная линия на карте или в приложении. Номер берите оттуда, а не из сообщения.
+- **Policie ČR: 158**, любое отделение; в опасности 112. Сайт policie.gov.cz после кибератаки временный, там только контакты. Новости полиция публикует в X, @PolicieCZ.
+- **7726.** Бесплатно перешлите мошенническое SMS: по Blesk и Techfan это работает у чешских операторов.
+- **Перевозчики:** сообщения о фальшивых письмах ищите на сайте самого перевозчика. **DPD:** 225 373 373. **Zásilkovna:** контактная форма на zasilkovna.cz.
+- **ČNB.** Раздел «Upozornění pro veřejnost» и списки лицензированных поставщиков на cnb.cz. При подозрении на обман ČNB отправляет в полицию.
+- **ČOI.** Список рискованных e-shop на coi.gov.cz/rizikove и споры с настоящими магазинами. Деньги, ушедшие мошенникам, ČOI не возвращает.
+- **NÚKIB.** Агентство по кибербезопасности для организаций и инфраструктуры. В его ленте новостей за декабрь (до 18.12) нет потребительских предупреждений о SMS. Личные потери: банк и полиция.
+- **Реклама и сайты:** strazciinternetu.cz (по Blesk).
+
+## Часто задаваемые вопросы
+
+### Что делать, если я ввёл данные карты по ссылке из SMS о посылке?
+Сразу звоните в банк по номеру с карты или из приложения и просите заблокировать карту. Затем сохраните SMS и скриншоты, смените пароль банка с другого устройства и подайте заявление в полицию по номеру 158. Не платите за «возврат комиссии».
+
+### Как отличить фальшивое SMS о посылке?
+Оно просит оплату или данные карты по ссылке, приходит с обычного номера или с адреса вне ppl.cz, dpd.cz и dpd.com и давит сроком вроде «24 часа». Статус посылки проверяйте в приложении перевозчика, которое вы открываете сами.
+
+### Что делать, если я нажал на ссылку в SMS, но ничего не ввёл?
+Закройте страницу, ничего не подтверждайте, проверьте приложение банка и на всякий случай смените пароль. Если вы ввели хотя бы часть данных карты, действуйте по плану на 10 минут.
+
+### Вернёт ли банк деньги, если я сам подтвердил платёж?
+Это решает банк по условиям договора и обстоятельствам, универсального ответа нет. Поэтому звоните сразу и подавайте заявление в полицию.
+
+### Как понять, что звонит настоящий банк?
+Положите трубку и позвоните сами по номеру с карты. Перезванивать на номер из звонка нельзя.
+
+### Куда отправлять мошенническое SMS?
+Бесплатно на 7726. О фальшивых письмах «от Česká pošta» сообщайте так, как написано на её сайте.
+
+### Как проверить крипто-платформу?
+Найдите её в списке лицензированных поставщиков на cnb.cz или в [реестре ESMA](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/). Подробнее: [как проверить лицензию](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/).
+
+*Источники и дата проверки: данные собраны 20.12.2026 из публикаций, на которые стоят ссылки выше, и проверены ещё раз 26.12.2026. Страница Česká pošta была закрыта капчей, а сайт полиции после кибератаки 10 декабря показывает только временную страницу с контактами (проверено 26.12.2026), поэтому полицейские случаи приведены по региональным СМИ со слов пресс-служб. Статья не является юридической консультацией. Автор: Даниил Самсонов, безопасность и технологии.*
+
+Ежедневные разборы для Чехии: [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
