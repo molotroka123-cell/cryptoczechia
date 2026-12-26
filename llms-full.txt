@@ -2492,6 +2492,85 @@ Signal and WhatsApp encrypt private and group chats end to end by default, while
 
 ---
 
+### Pension savings and DIP: send money by 28 Dec for 2026
+URL: https://cryptoczechia.com/articles/czech-dip-pension-tax-deduction-deadline-2026/ | Published: 2026-12-26 | Updated: 2026-12-26
+
+**For both penzijko (supplementary pension savings) and DIP (long-term investment product), the money must be credited by 31 December 2026. What counts is the day the provider receives it, not the day you press send.** The transfer alone may not be enough: some companies also want a service switched on or a notice, and the table below lists their terms. This year 25 December is a Friday and a public holiday and the 26th is a Saturday, so the last ordinary working days are 28, 29, 30 and 31 December. The safe choice is to send by Monday 28 December. Relying on the 31st is a gamble.
+
+> **Main point:** from the 2026 tax base you can deduct at most 48,000 CZK across all old-age savings products together. At the 15 percent rate that saves up to 7,200 CZK. For DIP the whole deposit counts, for penzijko only the part of the monthly contribution above 1,700 CZK.
+
+This is not tax advice. It follows the income tax act as in force from 1 August to 31 December 2026. Check your own provider's conditions with the provider.
+
+Key facts: 48,000 CZK - shared annual deduction cap; 1,700 CZK - monthly penzijko contribution above which the deduction starts counting; 7,200 CZK - maximum saving at the 15 percent rate; 31 Dec 2026 - day by which the money must be credited
+
+## Who should send what
+
+| What you have | What counts | Needed for the full 48,000 CZK | Deadline |
+|---|---|---|---|
+| DIP only | the whole deposit | 48,000 CZK for 2026 (including what is already in) | credited by 31 Dec |
+| Penzijko only | only the part above 1,700 CZK a month | 68,400 CZK a year (12 x 1,700 plus 48,000) | credited by 31 Dec |
+| Both | both, but 48,000 CZK in total | add what counts for penzijko, top up the rest with DIP | credited by 31 Dec |
+| You receive an old-age pension | per KB, your own contributions from the first crown | 4,000 CZK a month, 48,000 CZK a year | credited by 31 Dec |
+
+The table is simplified. Your provider's certificate or client zone shows what already counts, so check it before paying.
+
+## How much tax can I save?
+
+Up to 7,200 CZK at the 15 percent rate. The deduction reduces the tax base, not the tax itself. At 15 percent you save 15 percent of the amount that counts. The full 48,000 CZK returns 7,200 CZK, and every 10,000 CZK returns 1,500 CZK. The 23 percent rate applies only to the part of the tax base above 36 times the average wage (section 16), so most people use 15 percent.
+
+You do not have to use the whole cap. And without taxable income such as wages or rent there is nothing to deduct from.
+
+## Does the sending date or the credit date count?
+
+The credit date: the provider must hold the money by 31 December. The act (section 15 paragraph 6 of Act 586/1992) speaks of contributions "paid by the taxpayer in the tax period" and, for DIP, of assets "credited" to the product. For 2026 the money must therefore be with the provider in 2026.
+
+In practice a payment sent on the evening of 31 December may be credited only in January, which is the 2027 deduction. A standard transfer will be slow over the holidays. An instant payment usually arrives at once, but whether the provider books it the same day is not stated in the act. KB Penzijní společnost, in its press release of 24 November 2026, says an extra contribution goes to the pension account with the text DANĚ 2026 or via the "Mimořádný vklad" button in the KB+ app, and advises sending early. We did not find the deadlines of individual DIP providers, so ask them before sending a large sum.
+
+## What your pension company requires
+
+| Company | When the money must arrive | What you need besides the payment |
+|---|---|---|
+| Česká spořitelna | by 31 Dec 2026 | a higher contribution in the contract, easiest through the service "Příspěvek na míru" |
+| KB | by 31 Dec 2026 | the text "DANĚ 2026" or the button "Mimořádný vklad" in the KB+ app |
+| Generali | by 31 Dec 2026, advises sending by 15 Dec | the service "Daňový servis" |
+| ČSOB | by 22 December, according to the rule on its website | "Program daňové optimalizace", to be switched on by the end of November |
+| Rentea and UNIQA | by 31 Dec 2026 | the service "Daňové optimum", or tell the company about the payment |
+| Allianz | in 2026 | the service "Daňový automat", or a written notice of the higher contribution by the end of the year |
+
+Sources: [Finance.cz survey of the companies, 23 Dec 2026](https://www.finance.cz/clanky/stat-vam-diky-penzijku-muze-vratit-az-7-200-kc-na-doplaceni-prispevku-zbyva-poslednich-par-dni/), the websites of [Generali](https://www.generalipenze.cz/danovy-doplatek) and [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/), [Allianz documents valid from 11 Sep 2026](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf). In its [FAQ](https://www.kb.cz/cs/kbps/caste-dotazy/penzijko-a-dane) KB also asks you to say that the deposit is for the tax deduction: kbps@kbps.cz. We found no 2026 details for Conseq and NN.
+
+**You are with ČSOB and missed 22 December?** Call 495 800 600 on Monday and ask whether they will still book the payment for 2026. The act only requires that the contribution is paid in 2026; the earlier date is the company's own.
+
+## How much should I send to penzijko to use the deduction?
+
+For the full 48,000 CZK with penzijko alone you need 68,400 CZK a year, which is 5,700 CZK a month, because only the part above 1,700 CZK counts. Section 15 paragraph 7 allows only the part of the monthly contribution above the amount that earns the maximum state contribution. Under the supplementary pension savings act (section 14) the state adds 20 percent from 500 CZK a month, with a cap of 340 CZK from 1,700 CZK. Example: you pay 2,000 CZK a month, 300 CZK a month counts, 3,600 CZK a year, saving 540 CZK at 15 percent. To use the full 48,000 CZK with penzijko alone you need 5,700 CZK a month. How a provider spreads a one-off December deposit over the months is up to it, so ask how much of it will count.
+
+## Traps
+
+- **The money is locked.** The tax support holds only if payout comes after 120 calendar months and not before the year you turn 60 (section 15b paragraph 1). There are exceptions, for example third-degree disability. Early withdrawal means giving the tax support back. For DIP that is in practice ten years locked.
+- **Employer contributions do not count.** Only what you pay yourself.
+- **One cap for everything.** Penzijko, DIP, private life insurance and long-term care insurance share 48,000 CZK.
+- **The state contribution has conditions.** No old-age pension granted, and permanent residence in Czechia or residence in an EU state with Czech insurance (section 13 of the act).
+- **The provider does not pay it out.** You claim it in 2027 in your tax return or annual settlement, with the provider's certificate. See [tax return or annual settlement](https://cryptoczechia.com/articles/czech-employee-tax-return-or-annual-settlement-2026/) and [the 2026 return deadlines](https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/).
+
+## What to do today
+
+1. Find out how much already counts (client zone, certificate, an e-mail to the provider).
+2. Decide whether you want the whole deduction or only part. Any top-up saves tax.
+3. Find your company in the table above and meet its condition: switch on the service or report the deposit. Then send the payment with the right reference, by Monday 28 December at the latest.
+4. Keep the payment confirmation and ask for the tax certificate in January.
+
+Other deductions are in the [overview of tax credits and deductions](https://cryptoczechia.com/articles/czech-tax-credits-and-deductions-2026-2027-complete-checklist/), gifts in [gifting money or crypto](https://cryptoczechia.com/articles/gifting-money-or-crypto-czech-tax-2026/).
+
+## Sources
+
+- Act 586/1992 Sb., sections 15(6), 15(7), 15a, 15b: [zakonyprolidi.cz/cs/1992-586](https://www.zakonyprolidi.cz/cs/1992-586), version 1 Aug to 31 Dec 2026, opened 23 Dec 2026. Verify in e-Sbírka too.
+- Act 427/2011 Sb., sections 9, 13, 14: [zakonyprolidi.cz/cs/2011-427](https://www.zakonyprolidi.cz/cs/2011-427), version from 1 Aug 2026, opened 23 Dec 2026.
+- KB Penzijní společnost press release, 24 Nov 2026: [kb.cz](https://www.kb.cz/cs/o-bance/tiskove-zpravy/mimoradny-vklad-na-penzijko-pomuze-vyuzit-danove-odpocty-za-rok-2026), opened 23 Dec 2026.
+- Deadlines and terms of the companies: [Finance.cz, 23 Dec 2026](https://www.finance.cz/clanky/stat-vam-diky-penzijku-muze-vratit-az-7-200-kc-na-doplaceni-prispevku-zbyva-poslednich-par-dni/), [Generali](https://www.generalipenze.cz/danovy-doplatek), [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/), [Allianz](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf), opened 26 Dec 2026.
+
+---
+
 ### Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap
 URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Published: 2026-11-30 | Updated: 2026-12-25
 
@@ -7888,6 +7967,93 @@ Signal a WhatsApp šifrují osobní i skupinové chaty koncovým šifrováním v
 
 ---
 
+### Penzijko a DIP: do kdy poslat peníze, odpočet až 48 000 Kč
+URL: https://cryptoczechia.com/cs/clanky/dip-penzijko-odpocet-do-kdy-poslat-2026/ | Published: 2026-12-26 | Updated: 2026-12-26
+
+**Penzijko i DIP musí mít peníze připsané do 31. prosince 2026. Rozhoduje den, kdy platbu přijme poskytovatel, ne den, kdy ji odešlete.** Samotný převod nemusí stačit: některé společnosti chtějí ještě službu nebo oznámení, podmínky najdete v tabulce níže. Letos je 25. prosince pátek a svátek, 26. sobota, takže poslední běžné pracovní dny jsou 28., 29., 30. a 31. prosinec. Bezpečné je platbu odeslat nejpozději v pondělí 28. prosince, u 31. prosince už spoléháte na štěstí.
+
+> **Hlavní věc:** od základu daně za rok 2026 lze odečíst nejvýše 48 000 Kč za všechny produkty spoření na stáří dohromady. Při 15% sazbě je to úspora až 7 200 Kč. U DIP se počítá celý vklad, u penzijka jen ta část měsíčního příspěvku, která přesahuje 1 700 Kč.
+
+Toto není daňové poradenství. Rozbor vychází ze zákona o daních z příjmů ve znění platném od 1. 8. 2026 do 31. 12. 2026; podmínky konkrétního poskytovatele si ověřte u něj.
+
+Key facts: 48 000 Kč - společný roční limit odpočtu; 1 700 Kč - měsíční příspěvek na penzijko, od kterého se začíná počítat odpočet; 7 200 Kč - největší úspora při sazbě 15 %; 31. 12. 2026 - den, do kdy musí být peníze připsané
+
+## Kdo má v prosinci co poslat
+
+| Co máte | Do odpočtu se počítá | Kolik poslat pro plných 48 000 Kč | Termín |
+|---|---|---|---|
+| Jen DIP | celý vklad | 48 000 Kč za celý rok 2026 (včetně toho, co už je uložené) | připsáno do 31. 12. |
+| Jen penzijko (doplňkové penzijní spoření) | jen část nad 1 700 Kč měsíčně | 68 400 Kč za celý rok (12 x 1 700 plus 48 000) | připsáno do 31. 12. |
+| Penzijko i DIP | oboje, ale dohromady maximálně 48 000 Kč | sečtěte, co se vám počítá u penzijka, a doplňte DIP | připsáno do 31. 12. |
+| Pobíráte starobní důchod | podle KB vlastní příspěvky od první koruny | 4 000 Kč měsíčně, tedy 48 000 Kč za rok | připsáno do 31. 12. |
+
+Tabulka je zjednodušení. Přesnou částku, která se vám už počítá, ukáže potvrzení nebo klientská zóna poskytovatele; vždy ji před platbou zkontrolujte.
+
+## Kolik daně můžu ušetřit?
+
+Až 7 200 Kč při sazbě 15 %. Odpočet snižuje základ daně, nikoli samotnou daň. Při sazbě 15 % ušetříte 15 % z částky, kterou jste do odpočtu dostali. Plných 48 000 Kč tedy vrátí 7 200 Kč, z deseti tisíc korun to je 1 500 Kč. Vyšší sazba 23 % se týká jen části základu daně nad 36násobkem průměrné mzdy (§ 16), takže většina lidí počítá s 15 %.
+
+Nepotřebujete využít celý limit. Částka 10 000 Kč, která se vám do odpočtu opravdu započítá, sníží daň o 1 500 Kč. A pozor na druhou stranu: kdo nemá zdanitelný příjem, třeba z práce nebo pronájmu, nemá z čeho odpočet uplatnit.
+
+## Rozhoduje den odeslání, nebo den připsání?
+
+Den připsání: do 31. prosince musí mít poskytovatel peníze na účtu. Zákon (§ 15 odst. 6 zákona č. 586/1992 Sb.) mluví o příspěvcích „zaplacených poplatníkem ve zdaňovacím období“ a u DIP o majetku „připsaném“ ve prospěch produktu. Pro rok 2026 tedy musí být peníze u poskytovatele v roce 2026.
+
+Co to znamená prakticky:
+
+1. Platba odeslaná 31. prosince večer se může připsat až v lednu, tedy do odpočtu za 2027.
+2. Standardní převod přes svátky se zpozdí. Okamžitá platba obvykle dorazí hned, ale to, zda ji poskytovatel zaúčtuje stejný den, v zákoně nestojí.
+3. Penzijní společnost může chtít zvláštní označení platby. KB Penzijní společnost v tiskové zprávě z 24. 11. 2026 uvádí, že mimořádný příspěvek se posílá na penzijní účet s textem DANĚ 2026 nebo přes tlačítko „Mimořádný vklad“ v aplikaci KB+, a doporučuje platbu odeslat s předstihem.
+
+Pravidlo pro DIP je stejné, ale konkrétní termín jednotlivých poskytovatelů jsme pro tento text nenašli. Napište jim nebo se podívejte na jejich web, než pošlete velkou částku.
+
+## Co chce vaše penzijní společnost
+
+| Společnost | Kdy musí peníze dorazit | Co je potřeba kromě platby |
+|---|---|---|
+| Česká spořitelna | do 31. 12. 2026 | vyšší příspěvek ve smlouvě, nejjednodušeji službou Příspěvek na míru |
+| KB | do 31. 12. 2026 | text „DANĚ 2026“ nebo tlačítko „Mimořádný vklad“ v aplikaci KB+ |
+| Generali | do 31. 12. 2026, odeslat doporučuje do 15. 12. | služba Daňový servis |
+| ČSOB | podle pravidla na jejím webu do 22. prosince | Program daňové optimalizace, aktivovat ho žádá do konce listopadu |
+| Rentea a UNIQA | do 31. 12. 2026 | služba Daňové optimum, nebo platbu společnosti oznámit |
+| Allianz | v roce 2026 | služba Daňový automat, nebo písemné oznámení o navýšení příspěvku do konce roku |
+
+Zdroje: [průzkum Finance.cz z 23. 12. 2026](https://www.finance.cz/clanky/stat-vam-diky-penzijku-muze-vratit-az-7-200-kc-na-doplaceni-prispevku-zbyva-poslednich-par-dni/), weby [Generali](https://www.generalipenze.cz/danovy-doplatek) a [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/), [dokumentace Allianz platná od 11. 9. 2026](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf). KB v [častých dotazech](https://www.kb.cz/cs/kbps/caste-dotazy/penzijko-a-dane) navíc žádá oznámit, že vklad má jít do odpočtu: kbps@kbps.cz. U společností Conseq a NN jsme údaje pro rok 2026 nenašli.
+
+**Jste klientem ČSOB a 22. prosinec jste nestihli?** Zavolejte v pondělí na linku 495 800 600 a zeptejte se, zda platbu ještě započítají do roku 2026. Zákon chce jen to, aby byl příspěvek zaplacen v roce 2026, dřívější termín si stanovuje sama společnost.
+
+## Kolik poslat na penzijko, abych využil odpočet?
+
+Na plných 48 000 Kč jen penzijkem potřebujete 68 400 Kč za rok, tedy 5 700 Kč měsíčně, protože se počítá jen část nad 1 700 Kč. Zákon (§ 15 odst. 7) říká, že u penzijka se státním příspěvkem lze odečíst jen část měsíčního příspěvku, která převyšuje částku pro nejvyšší státní příspěvek. Podle zákona o doplňkovém penzijním spoření (§ 14) stát přidává od 500 Kč měsíčně 20 %, od 1 700 Kč platí strop 340 Kč.
+
+Příklad: posíláte 2 000 Kč měsíčně. Do odpočtu jde 300 Kč měsíčně, za rok 3 600 Kč, úspora při 15 % je 540 Kč. Chcete-li využít celých 48 000 Kč jen penzijkem, potřebujete 5 700 Kč měsíčně. Jak poskytovatel rozpočítá jednorázový prosincový vklad na měsíce, závisí na něm, proto se před platbou zeptejte, kolik se vám z ní do odpočtu opravdu započítá.
+
+## Co hlídat, aby úspora nebyla past
+
+- **Peníze se zamykají.** Daňová podpora platí, jen když se výplata nebo odepsání z produktu děje nejdříve po 120 kalendářních měsících od vzniku a nejdříve v roce, kdy dovršíte 60 let (§ 15b odst. 1). Výjimky existují, například při invaliditě třetího stupně. Předčasný výběr znamená vrácení daňové podpory. U DIP to prakticky znamená deset let pevně.
+- **Příspěvek zaměstnavatele se nepočítá.** Zákon mluví o příspěvcích zaplacených poplatníkem. Počítá se jen to, co posíláte vy sami.
+- **Limit je jeden pro všechny.** Penzijko, DIP, soukromé životní pojištění a pojištění dlouhodobé péče se sčítají do 48 000 Kč. Kdo už platí životní pojištění, volného limitu mnoho nezbývá.
+- **Státní příspěvek má podmínky.** Nárok má, komu nebyl přiznán starobní důchod a kdo má trvalý pobyt v Česku nebo bydliště v členském státě a je zapojen do českého pojištění (§ 13 zákona o doplňkovém penzijním spoření).
+- **Odpočet nevyplatí poskytovatel.** Uplatníte ho v roce 2027 v daňovém přiznání nebo při ročním zúčtování u zaměstnavatele a doložíte potvrzením. Jak se rozhodnout mezi přiznáním a zúčtováním, píšeme v textu [přiznání, nebo roční zúčtování](https://cryptoczechia.com/cs/clanky/danove-priznani-nebo-rocni-zuctovani-zamestnanec-2026/), termíny shrnuje [přiznání za rok 2026](https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/).
+
+## Co dělat dnes
+
+1. Zjistěte, kolik se vám už do odpočtu počítá (klientská zóna, potvrzení, e-mail poskytovateli).
+2. Rozhodněte, jestli chcete odpočet celý, nebo jen část. Jakýkoli doplatek šetří daň.
+3. Najděte svou společnost v tabulce výše a splňte její podmínku: zapněte službu, nebo vklad oznamte. Pak pošlete platbu se správným označením, nejpozději v pondělí 28. 12.
+4. Uschovejte potvrzení o platbě a v lednu si vyžádejte daňové potvrzení.
+
+Ostatní odpočty, slevy a limity dohromady najdete v [přehledu daňových slev a odpočtů](https://cryptoczechia.com/cs/clanky/danove-slevy-a-odpocty-v-cesku-2026-2027-kompletni-prehled/). Dary a jejich daň rozebíráme v textu [dar v penězích nebo kryptoměnách](https://cryptoczechia.com/cs/clanky/darovani-penez-a-kryptomen-dan-2026/), změny od ledna v [přehledu pro rok 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
+
+## Zdroje
+
+- Zákon č. 586/1992 Sb., o daních z příjmů, § 15 odst. 6 a 7, § 15a, § 15b: [zakonyprolidi.cz/cs/1992-586](https://www.zakonyprolidi.cz/cs/1992-586), aktuální znění 1. 8. 2026 až 31. 12. 2026, otevřeno 23. 12. 2026. Ověřte také v e-Sbírce.
+- Zákon č. 427/2011 Sb., o doplňkovém penzijním spoření, § 9, § 13, § 14: [zakonyprolidi.cz/cs/2011-427](https://www.zakonyprolidi.cz/cs/2011-427), znění od 1. 8. 2026, otevřeno 23. 12. 2026.
+- KB Penzijní společnost, tisková zpráva z 24. 11. 2026: [kb.cz](https://www.kb.cz/cs/o-bance/tiskove-zpravy/mimoradny-vklad-na-penzijko-pomuze-vyuzit-danove-odpocty-za-rok-2026), otevřeno 23. 12. 2026.
+- Termíny a podmínky společností: [Finance.cz, 23. 12. 2026](https://www.finance.cz/clanky/stat-vam-diky-penzijku-muze-vratit-az-7-200-kc-na-doplaceni-prispevku-zbyva-poslednich-par-dni/), [Generali](https://www.generalipenze.cz/danovy-doplatek), [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/), [Allianz](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf), otevřeno 26. 12. 2026.
+
+---
+
 ### Daně z kryptoměn v Česku: časový test, hodnotový test a limit 40 milionů
 URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Published: 2026-11-30 | Updated: 2026-12-25
 
@@ -13124,6 +13290,93 @@ Signal и WhatsApp шифруют личные и групповые чаты с
 - [WhatsApp Encryption Overview](https://www.whatsapp.com/security/WhatsApp-Security-Whitepaper.pdf)
 - [Council of the EU: interim measure protecting children now reinstated](https://www.consilium.europa.eu/en/press/press-releases/2026/07/23/fighting-child-sexual-abuse-online-interim-measure-protecting-children-now-reinstated/)
 - [France 24: France lifts travel ban on Telegram founder Durov](https://www.france24.com/en/live-news/20251113-france-lifts-travel-ban-on-telegram-founder-durov)
+
+---
+
+### Penzijko и DIP: до какого числа вносить за 2026 год
+URL: https://cryptoczechia.com/ru/stati/dip-penzijko-vychet-do-kakogo-chisla-2026/ | Published: 2026-12-26 | Updated: 2026-12-26
+
+**И по penzijko (дополнительные пенсионные накопления с доплатой от государства), и по DIP (долгосрочный инвестиционный продукт) деньги должны быть зачислены до 31 декабря 2026. Решает день, когда платёж принял провайдер, а не день, когда вы нажали «отправить».** Одного перевода может не хватить: у части компаний нужна ещё услуга или уведомление, условия собраны в таблице ниже. В этом году 25 декабря пятница и праздник, 26-е суббота, так что последние обычные рабочие дни: 28, 29, 30 и 31 декабря. Надёжно отправить не позже понедельника 28 декабря, на 31-е рассчитывать уже рискованно.
+
+> **Главное:** из налоговой базы за 2026 год можно вычесть не больше 48 000 Kč по всем продуктам накопления на старость вместе. При ставке 15 % экономия до 7 200 Kč. По DIP считается весь взнос, по penzijko только часть месячного взноса сверх 1 700 Kč.
+
+Это не налоговая консультация. Разбор основан на законе о подоходном налоге в редакции, действующей с 1.8.2026 по 31.12.2026. Условия вашего провайдера проверяйте у него.
+
+Key facts: 48 000 Kč - общий годовой лимит вычета; 1 700 Kč - месячный взнос в penzijko, с которого начинает считаться вычет; 7 200 Kč - максимальная экономия при ставке 15 %; 31.12.2026 - до этого дня деньги должны быть зачислены
+
+## Кому что отправить в декабре
+
+| Что у вас | Что идёт в вычет | Сколько нужно для полных 48 000 Kč | Срок |
+|---|---|---|---|
+| Только DIP | весь взнос | 48 000 Kč за весь 2026 год (включая уже внесённое) | зачислено до 31.12 |
+| Только penzijko (doplňkové penzijní spoření) | часть сверх 1 700 Kč в месяц | 68 400 Kč за год (12 x 1 700 плюс 48 000) | зачислено до 31.12 |
+| И penzijko, и DIP | оба, но вместе не больше 48 000 Kč | сложите то, что считается по penzijko, и добавьте DIP | зачислено до 31.12 |
+| Вы получаете пенсию по старости | по данным KB собственные взносы с первой кроны | 4 000 Kč в месяц, то есть 48 000 Kč за год | зачислено до 31.12 |
+
+Таблица упрощена. Точную уже учтённую сумму покажет справка или личный кабинет провайдера; перед платежом проверьте её.
+
+## Сколько налога можно сэкономить?
+
+До 7 200 Kč при ставке 15 %. Вычет уменьшает налоговую базу, а не сам налог. При ставке 15 % вы экономите 15 % от учтённой суммы. Полные 48 000 Kč дают 7 200 Kč, с каждых десяти тысяч 1 500 Kč. Ставка 23 % относится только к части налоговой базы выше 36-кратной средней зарплаты (§ 16), поэтому у большинства 15 %.
+
+Весь лимит использовать не обязательно. Если вам реально засчитают 10 000 Kč, налог уменьшится на 1 500 Kč. И обратная сторона: без облагаемого дохода (зарплата, аренда) вычитать не из чего.
+
+## Что считается: день отправки или день зачисления?
+
+День зачисления: к 31 декабря деньги должны уже лежать у провайдера. Закон (§ 15 абз. 6 закона № 586/1992 Sb.) говорит о взносах, «уплаченных налогоплательщиком в налоговом периоде», а по DIP об имуществе, «зачисленном» в пользу продукта. Для 2026 года деньги должны оказаться у провайдера в 2026 году.
+
+Практически это значит:
+
+1. Платёж, отправленный вечером 31 декабря, может прийти только в январе, то есть в вычет за 2027 год.
+2. Обычный перевод в праздники задержится. Мгновенный платёж обычно доходит сразу, но проведёт ли его провайдер тем же днём, в законе не сказано.
+3. Пенсионная компания может требовать особую пометку. KB Penzijní společnost в пресс-релизе от 24.11.2026 пишет, что внеочередной взнос отправляют на пенсионный счёт с текстом DANĚ 2026 или кнопкой «Mimořádný vklad» в приложении KB+, и советует отправлять заранее.
+
+Для DIP правило то же, но конкретные сроки отдельных провайдеров мы для этого текста не нашли. Напишите им или посмотрите на их сайте, прежде чем отправлять крупную сумму.
+
+## Что требует ваша пенсионная компания
+
+| Компания | Когда деньги должны прийти | Что нужно, кроме перевода |
+|---|---|---|
+| Česká spořitelna | до 31.12.2026 | повышенный взнос в договоре, проще всего через услугу «Příspěvek na míru» |
+| KB | до 31.12.2026 | пометка «DANĚ 2026» или кнопка «Mimořádný vklad» в приложении KB+ |
+| Generali | до 31.12.2026, отправить советует до 15.12 | услуга «Daňový servis» |
+| ČSOB | по правилу на её сайте до 22 декабря | «Program daňové optimalizace», включить его просят до конца ноября |
+| Rentea и UNIQA | до 31.12.2026 | услуга «Daňové optimum» или сообщение компании о платеже |
+| Allianz | в 2026 году | услуга «Daňový automat» или письменное уведомление о повышении взноса до конца года |
+
+Источники: [опрос компаний на Finance.cz от 23.12.2026](https://www.finance.cz/clanky/stat-vam-diky-penzijku-muze-vratit-az-7-200-kc-na-doplaceni-prispevku-zbyva-poslednich-par-dni/), сайты [Generali](https://www.generalipenze.cz/danovy-doplatek) и [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/), [документы Allianz, действуют с 11.9.2026](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf). KB в [ответах на вопросы](https://www.kb.cz/cs/kbps/caste-dotazy/penzijko-a-dane) просит ещё и сообщить, что взнос идёт на вычет: kbps@kbps.cz. О Conseq и NN сведений на 2026 год мы не нашли.
+
+**Вы клиент ČSOB и не успели до 22 декабря?** Позвоните в понедельник по номеру 495 800 600 и спросите, зачтут ли платёж за 2026 год. Закон требует только, чтобы взнос был уплачен в 2026 году, более ранний срок ставит сама компания.
+
+## Сколько отправить на penzijko, чтобы использовать вычет?
+
+Для полных 48 000 Kč одним penzijko нужно 68 400 Kč за год, то есть 5 700 Kč в месяц, потому что считается только часть сверх 1 700 Kč. Закон (§ 15 абз. 7) говорит, что по penzijko с госпремией вычитается только часть месячного взноса, превышающая сумму для максимальной госпремии. По закону о дополнительных пенсионных накоплениях (§ 14) государство добавляет 20 % с 500 Kč в месяц, а с 1 700 Kč действует потолок 340 Kč.
+
+Пример: вы платите 2 000 Kč в месяц. В вычет идёт 300 Kč в месяц, за год 3 600 Kč, экономия при 15 % составит 540 Kč. Чтобы закрыть все 48 000 Kč одним penzijko, нужно 5 700 Kč в месяц. Как провайдер разложит разовый декабрьский взнос по месяцам, зависит от него, поэтому перед платежом спросите, сколько из него реально пойдёт в вычет.
+
+## На что смотреть, чтобы экономия не стала ловушкой
+
+- **Деньги блокируются.** Налоговая поддержка сохраняется, только если выплата или списание из продукта происходит не раньше чем через 120 календарных месяцев после его открытия и не раньше года, в котором вам исполнится 60 лет (§ 15b абз. 1). Исключения есть, например при инвалидности третьей степени. Досрочное снятие означает возврат налоговой поддержки. По DIP это практически десять лет.
+- **Взнос работодателя не считается.** Закон говорит о взносах, уплаченных самим налогоплательщиком. Считается только то, что платите вы.
+- **Лимит один на всех.** Penzijko, DIP, частное страхование жизни и страхование долгосрочного ухода суммируются до 48 000 Kč. Если вы уже платите за страхование жизни, свободного лимита остаётся немного.
+- **У госпремии есть условия.** Право на неё имеет тот, кому не назначена пенсия по старости и у кого постоянное проживание в Чехии либо место жительства в государстве ЕС при участии в чешском страховании (§ 13 закона о дополнительных пенсионных накоплениях).
+- **Вычет не выплачивает провайдер.** Вы заявите его в 2027 году в декларации или при годовом перерасчёте у работодателя и подтвердите справкой. Как выбрать между декларацией и перерасчётом, мы разбирали в тексте [декларация или годовой перерасчёт](https://cryptoczechia.com/ru/stati/deklaraciya-ili-godovoi-pereschet-u-rabotodatelya-chehiya-2026/), сроки собраны в материале [декларация за 2026 год](https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-god-sroki/).
+
+## Что сделать сегодня
+
+1. Узнайте, сколько вам уже засчитано (личный кабинет, справка, письмо провайдеру).
+2. Решите, нужен ли весь вычет или часть. Любая доплата экономит налог.
+3. Найдите свою компанию в таблице выше и выполните её условие: включите услугу или сообщите о взносе. Потом отправьте платёж с нужной пометкой, не позже понедельника 28.12.
+4. Сохраните подтверждение платежа и в январе запросите налоговую справку.
+
+Остальные вычеты, скидки и лимиты вместе смотрите в [обзоре налоговых скидок и вычетов](https://cryptoczechia.com/ru/stati/nalogovye-lgoty-i-vychety-v-chehii-2026-2027-polnyj-chek-list/). Налог с подарков разбираем в материале [подарок деньгами или криптовалютой](https://cryptoczechia.com/ru/stati/podarok-dengami-ili-kriptoj-nalog-chehiya-2026/), перемены с января в [обзоре на 2027 год](https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/).
+
+## Источники
+
+- Закон № 586/1992 Sb. о подоходном налоге, § 15 абз. 6 и 7, § 15a, § 15b: [zakonyprolidi.cz/cs/1992-586](https://www.zakonyprolidi.cz/cs/1992-586), действующая редакция 1.8.2026 до 31.12.2026, открыто 23.12.2026. Проверьте также в e-Sbírka.
+- Закон № 427/2011 Sb. о дополнительных пенсионных накоплениях, § 9, § 13, § 14: [zakonyprolidi.cz/cs/2011-427](https://www.zakonyprolidi.cz/cs/2011-427), редакция с 1.8.2026, открыто 23.12.2026.
+- KB Penzijní společnost, пресс-релиз от 24.11.2026: [kb.cz](https://www.kb.cz/cs/o-bance/tiskove-zpravy/mimoradny-vklad-na-penzijko-pomuze-vyuzit-danove-odpocty-za-rok-2026), открыто 23.12.2026.
+- Сроки и условия компаний: [Finance.cz, 23.12.2026](https://www.finance.cz/clanky/stat-vam-diky-penzijku-muze-vratit-az-7-200-kc-na-doplaceni-prispevku-zbyva-poslednich-par-dni/), [Generali](https://www.generalipenze.cz/danovy-doplatek), [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/), [Allianz](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf), открыто 26.12.2026.
 
 ---
 

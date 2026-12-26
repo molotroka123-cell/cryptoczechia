@@ -1778,6 +1778,83 @@ Sources:
 
 ---
 
+## Penzijko a DIP: do kdy poslat peníze, odpočet až 48 000 Kč
+URL: https://cryptoczechia.com/cs/clanky/dip-penzijko-odpocet-do-kdy-poslat-2026/ | Category: dane | Updated: 2026-12-26
+
+**Penzijko i DIP musí mít peníze připsané do 31. prosince 2026. Rozhoduje den, kdy platbu přijme poskytovatel, ne den, kdy ji odešlete.** Samotný převod nemusí stačit: některé společnosti chtějí ještě službu nebo oznámení, podmínky najdete v tabulce níže. Letos je 25. prosince pátek a svátek, 26. sobota, takže poslední běžné pracovní dny jsou 28., 29., 30. a 31. prosinec. Bezpečné je platbu odeslat nejpozději v pondělí 28. prosince, u 31. prosince už spoléháte na štěstí.
+
+> **Hlavní věc:** od základu daně za rok 2026 lze odečíst nejvýše 48 000 Kč za všechny produkty spoření na stáří dohromady. Při 15% sazbě je to úspora až 7 200 Kč. U DIP se počítá celý vklad, u penzijka jen ta část měsíčního příspěvku, která přesahuje 1 700 Kč.
+
+Toto není daňové poradenství. Rozbor vychází ze zákona o daních z příjmů ve znění platném od 1. 8. 2026 do 31. 12. 2026; podmínky konkrétního poskytovatele si ověřte u něj.
+
+Key facts: 48 000 Kč - společný roční limit odpočtu; 1 700 Kč - měsíční příspěvek na penzijko, od kterého se začíná počítat odpočet; 7 200 Kč - největší úspora při sazbě 15 %; 31. 12. 2026 - den, do kdy musí být peníze připsané
+
+## Kdo má v prosinci co poslat
+
+| Co máte | Do odpočtu se počítá | Kolik poslat pro plných 48 000 Kč | Termín |
+|---|---|---|---|
+| Jen DIP | celý vklad | 48 000 Kč za celý rok 2026 (včetně toho, co už je uložené) | připsáno do 31. 12. |
+| Jen penzijko (doplňkové penzijní spoření) | jen část nad 1 700 Kč měsíčně | 68 400 Kč za celý rok (12 x 1 700 plus 48 000) | připsáno do 31. 12. |
+| Penzijko i DIP | oboje, ale dohromady maximálně 48 000 Kč | sečtěte, co se vám počítá u penzijka, a doplňte DIP | připsáno do 31. 12. |
+| Pobíráte starobní důchod | podle KB vlastní příspěvky od první koruny | 4 000 Kč měsíčně, tedy 48 000 Kč za rok | připsáno do 31. 12. |
+
+Tabulka je zjednodušení. Přesnou částku, která se vám už počítá, ukáže potvrzení nebo klientská zóna poskytovatele; vždy ji před platbou zkontrolujte.
+
+## Kolik daně můžu ušetřit?
+
+Až 7 200 Kč při sazbě 15 %. Odpočet snižuje základ daně, nikoli samotnou daň. Při sazbě 15 % ušetříte 15 % z částky, kterou jste do odpočtu dostali. Plných 48 000 Kč tedy vrátí 7 200 Kč, z deseti tisíc korun to je 1 500 Kč. Vyšší sazba 23 % se týká jen části základu daně nad 36násobkem průměrné mzdy (§ 16), takže většina lidí počítá s 15 %.
+
+Nepotřebujete využít celý limit. Částka 10 000 Kč, která se vám do odpočtu opravdu započítá, sníží daň o 1 500 Kč. A pozor na druhou stranu: kdo nemá zdanitelný příjem, třeba z práce nebo pronájmu, nemá z čeho odpočet uplatnit.
+
+## Rozhoduje den odeslání, nebo den připsání?
+
+Den připsání: do 31. prosince musí mít poskytovatel peníze na účtu. Zákon (§ 15 odst. 6 zákona č. 586/1992 Sb.) mluví o příspěvcích „zaplacených poplatníkem ve zdaňovacím období“ a u DIP o majetku „připsaném“ ve prospěch produktu. Pro rok 2026 tedy musí být peníze u poskytovatele v roce 2026.
+
+Co to znamená prakticky:
+
+1. Platba odeslaná 31. prosince večer se může připsat až v lednu, tedy do odpočtu za 2027.
+2. Standardní převod přes svátky se zpozdí. Okamžitá platba obvykle dorazí hned, ale to, zda ji poskytovatel zaúčtuje stejný den, v zákoně nestojí.
+3. Penzijní společnost může chtít zvláštní označení platby. KB Penzijní společnost v tiskové zprávě z 24. 11. 2026 uvádí, že mimořádný příspěvek se posílá na penzijní účet s textem DANĚ 2026 nebo přes tlačítko „Mimořádný vklad“ v aplikaci KB+, a doporučuje platbu odeslat s předstihem.
+
+Pravidlo pro DIP je stejné, ale konkrétní termín jednotlivých poskytovatelů jsme pro tento text nenašli. Napište jim nebo se podívejte na jejich web, než pošlete velkou částku.
+
+## Co chce vaše penzijní společnost
+
+| Společnost | Kdy musí peníze dorazit | Co je potřeba kromě platby |
+|---|---|---|
+| Česká spořitelna | do 31. 12. 2026 | vyšší příspěvek ve smlouvě, nejjednodušeji službou Příspěvek na míru |
+| KB | do 31. 12. 2026 | text „DANĚ 2026“ nebo tlačítko „Mimořádný vklad“ v aplikaci KB+ |
+| Generali | do 31. 12. 2026, odeslat doporučuje do 15. 12. | služba Daňový servis |
+| ČSOB | podle pravidla na jejím webu do 22. prosince | Program daňové optimalizace, aktivovat ho žádá do konce listopadu |
+| Rentea a UNIQA | do 31. 12. 2026 | služba Daňové optimum, nebo platbu společnosti oznámit |
+| Allianz | v roce 2026 | služba Daňový automat, nebo písemné oznámení o navýšení příspěvku do konce roku |
+
+Zdroje: [průzkum Finance.cz z 23. 12. 2026](https://www.finance.cz/clanky/stat-vam-diky-penzijku-muze-vratit-az-7-200-kc-na-doplaceni-prispevku-zbyva-poslednich-par-dni/), weby [Generali](https://www.generalipenze.cz/danovy-doplatek) a [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/), [dokumentace Allianz platná od 11. 9. 2026](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf). KB v [častých dotazech](https://www.kb.cz/cs/kbps/caste-dotazy/penzijko-a-dane) navíc žádá oznámit, že vklad má jít do odpočtu: kbps@kbps.cz. U společností Conseq a NN jsme údaje pro rok 2026 nenašli.
+
+**Jste klientem ČSOB a 22. prosinec jste nestihli?** Zavolejte v pondělí na linku 495 800 600 a zeptejte se, zda platbu ještě započítají do roku 2026. Zákon chce jen to, aby byl příspěvek zaplacen v roce 2026, dřívější termín si stanovuje sama společnost.
+
+## Kolik poslat na penzijko, abych využil odpočet?
+
+Na plných 48 000 Kč jen penzijkem potřebujete 68 400 Kč za rok, tedy 5 700 Kč měsíčně, protože se počítá jen část nad 1 700 Kč. Zákon (§ 15 odst. 7) říká, že u penzijka se státním příspěvkem lze odečíst jen část měsíčního příspěvku, která převyšuje částku pro nejvyšší státní příspěvek. Podle zákona o doplňkovém penzijním spoření (§ 14) stát přidává od 500 Kč měsíčně 20 %, od 1 700 Kč platí strop 340 Kč.
+
+Příklad: posíláte 2 000 Kč měsíčně. Do odpočtu jde 300 Kč měsíčně, za rok 3 600 Kč, úspora při 15 % je 540 Kč. Chcete-li využít celých 48 000 Kč jen penzijkem, potřebujete 5 700 Kč měsíčně. Jak poskytovatel rozpočítá jednorázový prosincový vklad na měsíce, závisí na něm, proto se před platbou zeptejte, kolik se vám z ní do odpočtu opravdu započítá.
+
+## Co hlídat, aby úspora nebyla past
+
+Full article: https://cryptoczechia.com/cs/clanky/dip-penzijko-odpocet-do-kdy-poslat-2026/
+
+Sources:
+- [zakonyprolidi.cz/cs/1992-586](https://www.zakonyprolidi.cz/cs/1992-586)
+- [zakonyprolidi.cz/cs/2011-427](https://www.zakonyprolidi.cz/cs/2011-427)
+- [kb.cz](https://www.kb.cz/cs/o-bance/tiskove-zpravy/mimoradny-vklad-na-penzijko-pomuze-vyuzit-danove-odpocty-za-rok-2026)
+- [průzkum Finance.cz z 23. 12. 2026](https://www.finance.cz/clanky/stat-vam-diky-penzijku-muze-vratit-az-7-200-kc-na-doplaceni-prispevku-zbyva-poslednich-par-dni/)
+- [Generali](https://www.generalipenze.cz/danovy-doplatek)
+- [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/)
+- [dokumentace Allianz platná od 11. 9. 2026](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf)
+- [častých dotazech](https://www.kb.cz/cs/kbps/caste-dotazy/penzijko-a-dane)
+
+---
+
 ## Daně z kryptoměn v Česku: časový test, hodnotový test a limit 40 milionů
 URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Category: dane | Updated: 2026-12-25
 
@@ -2170,92 +2247,5 @@ Sources:
 - [Finanční správa: Osvobození příjmů z úplatného převodu kryptoaktiv (30. 4. 2026)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
 - [Finanční správa: Koordinační výbor 04/26, osvobození příjmů z úplatného převodu kryptoa...](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
 - [e-Sbírka: zákon č. 32/2025 Sb.](https://e-sbirka.gov.cz/sb/2025/32)
-
----
-
-## Krypto v Česku: rok 2026 a co přinese 2027 – daně, MiCA, banky, burzy, podvodníci
-URL: https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/ | Category: regulace | Updated: 2026-12-22
-
-Prosincový večer. Člověk žije v Praze, dva roky po troškách nakupoval bitcoin a teď si s kávou otevírá aplikaci burzy. V lednu stála jedna mince asi 1,8 milionu korun. Dnes asi 1,08 milionu. V poště leží e-mail od burzy o „aktualizaci podmínek“, v bankovní aplikaci visí starý dotaz „odkud jsou peníze“ a v hlavě se točí jediné: „Co se vlastně za ten rok stalo a co mám teď dělat?“
-
-Pokud jste se v tom poznali, tenhle text je pro vás. Prošli jsme rok 2026 měsíc po měsíci a každé číslo ověřili u primárního zdroje: na webu ČNB, u ESMA, v českých médiích a v našich datových archivech. Bez předpovědí ceny a bez vymyšlených událostí, jen to, co jde zkontrolovat.
-
-> **Hlavní:** Rok 2026 byl prvním celým rokem daňových úlev pro krypto (od 15. února 2025), rokem konce přechodného období MiCA (1. července) a rokem, kdy burzy začaly sbírat data pro finanční správu podle DAC8 (od 1. ledna). Cena bitcoinu v korunách za rok klesla zhruba o 40 %. V roce 2027 je nejdůležitější: první hlášení burz finanční správě, lednový termín ESMA u stablecoinů a přiznání za rok 2026.
-
-## Co se dozvíte
-
-- jak rok probíhal po měsících: cena, regulátoři, licence a velká varování;
-- co se doopravdy stalo s firmami bez licence po 1. červenci;
-- co dělá česká centrální banka se svým testovacím bitcoinem a co nedělá;
-- jaká tři pravidla platí u finanční správy a co se změnilo právě teď, v prosinci;
-- jaké pasti číhají v lednu a checklist „co udělat do 31. ledna 2027“.
-
-Key facts: −40 % - bitcoin v korunách od 1. 1. do 19. 12. 2026; 11 - českých licencí ČNB k 1. 7. 2026; 426 - profilů v datech CASP Tracker k 10. 12. 2026; 100 000 Kč - limit osvobození podle úhrnu prodejů za rok
-
-## 📅 Leden: nejhlasitější vrchol a nejtišší zpráva
-
-V lednu žil kryptotrh obvyklým životem. Bitcoin v korunách rostl: podle CoinGecko stál první den roku asi **1,80 mil. Kč** a **15. ledna** dosáhl ročního maxima, zhruba **2,02 mil. Kč**. Je to nejvyšší bod roku 2026 v našich datech a poté se obraz změnil.
-
-Nejdůležitější lednovou zprávu pro českého držitele skoro nikdo nezaznamenal. Od **1. ledna 2026** platí v EU směrnice **DAC8**: poskytovatelé kryptoslužeb musí evidovat údaje o klientech a jejich operacích, aby je daňové správy členských států mohly vyměňovat. Daně směrnice nemění. Mění něco jiného: finanční správa má možnost vidět to, co se dřív dalo jen přiznat na slovo. Jak to funguje, popisujeme v článku [DAC8: Brusel dal Česku dva měsíce](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/).
-
-Daňová část roku začala ještě dřív. Novela zákona o daních z příjmů (zákon č. 32/2025 Sb.) vstoupila v účinnost **15. února 2025**. Rok 2026 byl tedy **prvním celým kalendářním rokem**, kdy mají fyzické osoby při prodeji kryptoaktiv dvě cesty k osvobození: podle částky a podle času. Podrobnosti v našem hlavním daňovém průvodci: [Daně z kryptoměn v Česku](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/).
-
-## ⚖️ Tři pravidla, která určují váš daňový život
-
-Aby se dál nic nepletlo, stručně, jak to funguje dnes. Není to daňové poradenství, jen převyprávění normy: u větších částek patří věc daňovému poradci.
-
-1. **Časový test.** Prodej po **více než třech letech** držení je osvobozen, v rámci **40 mil. Kč** osvobozených příjmů ročně.
-2. **Částkový test.** Pokud úhrn příjmů z prodeje kryptoaktiv za kalendářní rok nepřesáhne **100 000 Kč**, je osvobozen. Počítá se tržba, ne zisk.
-3. **Všechno ostatní** se zdaňuje sazbou **15 %** (23 % nad hranicí zvýšené sazby) a musí se uvést v přiznání.
-
-> **Past č. 1: stablecoiny.** Osvobození podle částky se nevztahuje na tokeny elektronických peněz (EMT), například USDC a EURC. Směna „bitcoin za USDC“ a prodej USDC za koruny se za limitem 100 000 Kč neschovají. Pokud mezi obchody klidně „parkujete“ peníze ve stablecoinech, počítejte je zvlášť.
-
-> **Past č. 2: limit je z tržby, ne ze zisku.** Prodali jste za 140 000 Kč to, co jste koupili za 135 000, zisk je skoro nulový, ale limit 100 000 Kč jste už překročili. Pak vás zachrání jen časový test, a ten vyžaduje doklady o datu nákupu.
-
-Kam příjem v přiznání zapsat, jsme rozebrali v článku [Kryptoměny v daňovém přiznání](https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/). Pokud vaše tržby za rok 100 000 Kč nepřekročily, osvobozený příjem se v přiznání neuvádí.
-
-## 🕯️ Únor: první licence a první propad
-
-Únor přinesl dvě věci. První: ČNB udělila **první licence CASP** (poskytovatele kryptoslužeb podle MiCA) a seznam se začal prodlužovat. Jak jsme psali v [rozboru dohledu ČNB](https://cryptoczechia.com/cs/clanky/dohled-cnb-mica-q4-2026-248-zadosti-ai-kontrola/), prvních šest licencí vyšlo právě v únoru.
-
-Druhá: cena. Na konci února stál bitcoin v korunách zhruba **1,35 mil.**, tedy asi o třetinu pod lednovým vrcholem. Únorové minimum, asi **1,29 mil.**, ještě vypadalo jako dno. Později se ukázalo, že to byl jen první schod.
-
-## 🔍 Březen: ČNB varuje před „AI investory“
-
-Dne 12. března 2026 vydala ČNB varování před podvodnými online platformami, které slibují vysoký a „bezrizikový“ výnos z obchodování s kryptoměnami pomocí umělé inteligence. Co je důležité z textu samotné banky:
-
-- tyto platformy **nemají povolení ČNB** k poskytování finančních služeb v Česku;
-- často **mění název, značku a webovou adresu**, aby je bylo těžší dohledat;
-- stejná nabídka se objevuje pod různými názvy (banka uvádí například Qubiquant, TradeVision, Trader AI).
-
-Scénáře jsme podrobně popsali v článku [Kryptopodvody v Česku](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/). Hlavní znak je vždy stejný: slibují vám výsledek, o rizicích nemluví. Cena se v březnu pohybovala mezi 1,36 a 1,59 mil. Kč: peníze byly a panika ještě ne, a to je pro podvodníky ideální doba.
-
-## 🌱 Duben a květen: nejklidnější úsek roku
-
-Od dubna do poloviny května bitcoin v korunách rostl: z asi **1,44 mil.** k 1. dubnu na asi **1,69 mil.** k 15. květnu. Bylo to příhodné okno, kdy si šlo bez spěchu uspořádat vlastní data. Pak se rok zvedl hlasitěji, a ne vždy příjemně.
-
-> **Past č. 3: „stihnu to potom“.** Výpisy z burz jsou k dispozici nejdéle ve chvíli, kdy na ně nemyslíte. Za tři roky, až budete potřebovat doložit datum nákupu pro časový test, už burza třeba nebude existovat. Export CSV jednou ročně zabere pět minut. Zvyk zachrání víc než jakákoli kalkulačka.
-
-## 🚦 Červen a červenec: den, kdy skončilo přechodné období
-
-Full article: https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/
-
-Sources:
-- [ČNB: MiCA, tři měsíce po konci přechodného období pro CASP (19. 10. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
-- [ČNB: MiCA, ČNB udělila kryptolicenci 11 subjektům (1. 7. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
-- [ČNB: Konec přechodného období MiCA 1. 7. 2026](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [ČNB: testovací portfolio digitálních aktiv (13. 11. 2025)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vytvorila-testovaci-portfolio-digitalnich-aktiv/)
-- [ČNB: varování před platformami s „AI obchodováním“ (12. 3. 2026)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
-- [ESMA: dohledová očekávání ke stablecoinům bez autorizace (8. 10. 2026)](https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-supervisory-expectations-services-related-unauthorised)
-- [České noviny: Sněmovna schválila novou povinnost poskytovatelů služeb spojených s krypt...](https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-novou-povinnost-poskytovatelu-sluzeb-spojenych-s-kryptoaktivy/2917424)
-- [banky.cz: Hlášení krypto obchodů finanční správě za rok 2026 (5. 10. 2026)](https://www.banky.cz/clanky/krypto-obchody-za-rok-2026-maji-burzy-hlasit-financnimu-uradu/)
-- [Měšec.cz: ČNB zakročila proti kryptofirmám bez licence (28. 10. 2026)](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
-- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud...](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
-- [CoinGecko: cena bitcoinu v CZK za 365 dní (staženo 19. 12. 2026)](https://www.coingecko.com/en/coins/bitcoin)
-- [CASP Tracker, podle registru ESMA (data k 10. 12. 2026, CC BY 4.0)](https://casptracker.eu)
-- [Deloitte Rent Index Q3 2026: Nájmy opět zdražují (23. 11. 2026)](https://www.deloitte.com/cz-sk/cs/about/press-room/najmy-opet-zdrazuji-nejvice-v-usti-nad-labem-a-brne.html)
-- [Deloitte Rent Index Q2 2026 (17. 8. 2026)](https://www.deloitte.com/cz-sk/cs/about/press-room/najemne-v-praze-i-vetsine-krajskych-mest-mirne-zlevnilo.html)
-- [finance.cz: jistota u nájmu, § 2254 občanského zákoníku](https://www.finance.cz/528662-vratna-jistota-najem/)
-- [sněmovní tisk 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
 
 ---

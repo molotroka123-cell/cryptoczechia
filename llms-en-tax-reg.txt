@@ -1618,6 +1618,75 @@ Sources:
 
 ---
 
+## Pension savings and DIP: send money by 28 Dec for 2026
+URL: https://cryptoczechia.com/articles/czech-dip-pension-tax-deduction-deadline-2026/ | Category: dane | Updated: 2026-12-26
+
+**For both penzijko (supplementary pension savings) and DIP (long-term investment product), the money must be credited by 31 December 2026. What counts is the day the provider receives it, not the day you press send.** The transfer alone may not be enough: some companies also want a service switched on or a notice, and the table below lists their terms. This year 25 December is a Friday and a public holiday and the 26th is a Saturday, so the last ordinary working days are 28, 29, 30 and 31 December. The safe choice is to send by Monday 28 December. Relying on the 31st is a gamble.
+
+> **Main point:** from the 2026 tax base you can deduct at most 48,000 CZK across all old-age savings products together. At the 15 percent rate that saves up to 7,200 CZK. For DIP the whole deposit counts, for penzijko only the part of the monthly contribution above 1,700 CZK.
+
+This is not tax advice. It follows the income tax act as in force from 1 August to 31 December 2026. Check your own provider's conditions with the provider.
+
+Key facts: 48,000 CZK - shared annual deduction cap; 1,700 CZK - monthly penzijko contribution above which the deduction starts counting; 7,200 CZK - maximum saving at the 15 percent rate; 31 Dec 2026 - day by which the money must be credited
+
+## Who should send what
+
+| What you have | What counts | Needed for the full 48,000 CZK | Deadline |
+|---|---|---|---|
+| DIP only | the whole deposit | 48,000 CZK for 2026 (including what is already in) | credited by 31 Dec |
+| Penzijko only | only the part above 1,700 CZK a month | 68,400 CZK a year (12 x 1,700 plus 48,000) | credited by 31 Dec |
+| Both | both, but 48,000 CZK in total | add what counts for penzijko, top up the rest with DIP | credited by 31 Dec |
+| You receive an old-age pension | per KB, your own contributions from the first crown | 4,000 CZK a month, 48,000 CZK a year | credited by 31 Dec |
+
+The table is simplified. Your provider's certificate or client zone shows what already counts, so check it before paying.
+
+## How much tax can I save?
+
+Up to 7,200 CZK at the 15 percent rate. The deduction reduces the tax base, not the tax itself. At 15 percent you save 15 percent of the amount that counts. The full 48,000 CZK returns 7,200 CZK, and every 10,000 CZK returns 1,500 CZK. The 23 percent rate applies only to the part of the tax base above 36 times the average wage (section 16), so most people use 15 percent.
+
+You do not have to use the whole cap. And without taxable income such as wages or rent there is nothing to deduct from.
+
+## Does the sending date or the credit date count?
+
+The credit date: the provider must hold the money by 31 December. The act (section 15 paragraph 6 of Act 586/1992) speaks of contributions "paid by the taxpayer in the tax period" and, for DIP, of assets "credited" to the product. For 2026 the money must therefore be with the provider in 2026.
+
+In practice a payment sent on the evening of 31 December may be credited only in January, which is the 2027 deduction. A standard transfer will be slow over the holidays. An instant payment usually arrives at once, but whether the provider books it the same day is not stated in the act. KB Penzijní společnost, in its press release of 24 November 2026, says an extra contribution goes to the pension account with the text DANĚ 2026 or via the "Mimořádný vklad" button in the KB+ app, and advises sending early. We did not find the deadlines of individual DIP providers, so ask them before sending a large sum.
+
+## What your pension company requires
+
+| Company | When the money must arrive | What you need besides the payment |
+|---|---|---|
+| Česká spořitelna | by 31 Dec 2026 | a higher contribution in the contract, easiest through the service "Příspěvek na míru" |
+| KB | by 31 Dec 2026 | the text "DANĚ 2026" or the button "Mimořádný vklad" in the KB+ app |
+| Generali | by 31 Dec 2026, advises sending by 15 Dec | the service "Daňový servis" |
+| ČSOB | by 22 December, according to the rule on its website | "Program daňové optimalizace", to be switched on by the end of November |
+| Rentea and UNIQA | by 31 Dec 2026 | the service "Daňové optimum", or tell the company about the payment |
+| Allianz | in 2026 | the service "Daňový automat", or a written notice of the higher contribution by the end of the year |
+
+Sources: [Finance.cz survey of the companies, 23 Dec 2026](https://www.finance.cz/clanky/stat-vam-diky-penzijku-muze-vratit-az-7-200-kc-na-doplaceni-prispevku-zbyva-poslednich-par-dni/), the websites of [Generali](https://www.generalipenze.cz/danovy-doplatek) and [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/), [Allianz documents valid from 11 Sep 2026](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf). In its [FAQ](https://www.kb.cz/cs/kbps/caste-dotazy/penzijko-a-dane) KB also asks you to say that the deposit is for the tax deduction: kbps@kbps.cz. We found no 2026 details for Conseq and NN.
+
+**You are with ČSOB and missed 22 December?** Call 495 800 600 on Monday and ask whether they will still book the payment for 2026. The act only requires that the contribution is paid in 2026; the earlier date is the company's own.
+
+## How much should I send to penzijko to use the deduction?
+
+For the full 48,000 CZK with penzijko alone you need 68,400 CZK a year, which is 5,700 CZK a month, because only the part above 1,700 CZK counts. Section 15 paragraph 7 allows only the part of the monthly contribution above the amount that earns the maximum state contribution. Under the supplementary pension savings act (section 14) the state adds 20 percent from 500 CZK a month, with a cap of 340 CZK from 1,700 CZK. Example: you pay 2,000 CZK a month, 300 CZK a month counts, 3,600 CZK a year, saving 540 CZK at 15 percent. To use the full 48,000 CZK with penzijko alone you need 5,700 CZK a month. How a provider spreads a one-off December deposit over the months is up to it, so ask how much of it will count.
+
+## Traps
+
+Full article: https://cryptoczechia.com/articles/czech-dip-pension-tax-deduction-deadline-2026/
+
+Sources:
+- [zakonyprolidi.cz/cs/1992-586](https://www.zakonyprolidi.cz/cs/1992-586)
+- [zakonyprolidi.cz/cs/2011-427](https://www.zakonyprolidi.cz/cs/2011-427)
+- [kb.cz](https://www.kb.cz/cs/o-bance/tiskove-zpravy/mimoradny-vklad-na-penzijko-pomuze-vyuzit-danove-odpocty-za-rok-2026)
+- [Finance.cz survey of the companies, 23 Dec 2026](https://www.finance.cz/clanky/stat-vam-diky-penzijku-muze-vratit-az-7-200-kc-na-doplaceni-prispevku-zbyva-poslednich-par-dni/)
+- [Generali](https://www.generalipenze.cz/danovy-doplatek)
+- [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/)
+- [Allianz documents valid from 11 Sep 2026](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf)
+- [FAQ](https://www.kb.cz/cs/kbps/caste-dotazy/penzijko-a-dane)
+
+---
+
 ## Crypto tax in the Czech Republic: the holding test, the value test and the CZK 40 million cap
 URL: https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/ | Category: dane | Updated: 2026-12-25
 
@@ -2241,88 +2310,5 @@ Sources:
 - [CNB: end of the MiCA transitional period on 1 Jul 2026 (15 Jun 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
 - [Act No. 31/2025 Coll. on digital finance](https://www.zakonyprolidi.cz/cs/2025-31)
 - [ÚZSVM: bitcoin in auction](https://uzsvm.gov.cz/bitcoin)
-
----
-
-## Crypto capital of the world? Tax-free crypto in Dubai and what it means if you live in Czechia
-URL: https://cryptoczechia.com/articles/crypto-in-dubai-2026-tax-vara-moving-from-czechia/ | Category: dane | Updated: 2026-12-19
-
-You are selling bitcoin and a friend says: "Move to Dubai, crypto is tax-free there." That is half true. The other half decides who you pay: nobody, the Czech tax office, or both countries.
-
-> **The short version:** the UAE has no personal income tax, crypto included. But a visa and a flat in Dubai do not end your Czech tax residency automatically. A UAE residency certificate for the treaty with Czechia needs 183 days in the country within 12 months. And from 1 September 2028 the UAE will start sharing crypto account data with other countries automatically.
-
-## 🏙 Crypto capital of the world: what the numbers say
-
-Dubai did not get the title out of nowhere, but not unanimously either.
-
-- **Second in the world.** In the Henley & Partners 2026 index the UAE climbed from fifth to second place: 46.4 points out of 60, just behind Singapore on 47.1 ([Emirates 24|7](https://www.emirates247.com/business/uae-cements-status-as-global-crypto-hub-second-in-world-for-cryptocurrency-adoption-in-2026/5400)).
-- **Tax: 10 out of 10.** The only category with full marks: trading, staking and mining are not taxed for individuals. On regulation and infrastructure the UAE ranks only tenth.
-- **A dedicated regulator.** VARA was set up by Dubai Law No. 4 of 2022 as the world's first regulator focused only on virtual assets.
-- **61 licences.** On 18 November 2026 VARA's public register listed 61 licensed providers ([Unlock Blockchain](https://www.unlock-bc.com/en/vara-licensed-vasps-commercial-reality)). Licensed firms turned over about AED 7.43 trillion in 12 months, roughly 2 trillion dollars ([Arabian Business](https://www.arabianbusiness.com/finance/dubai-virtual-asset-trading)).
-
-In short, "capital" is about tax and money more than convenience. And tax is exactly what people get wrong most often.
-
-## 💸 Crypto tax in Dubai: where it is zero and where it is not
-
-For an individual the UAE is simple: there is no income tax, so the country does not tax profit from selling coins.
-
-Companies are different. Since June 2023 the UAE has a 9% corporate tax on profit above AED 375,000. If you trade through your own company, zero is not guaranteed.
-
-But the main question is not how much Dubai takes. It is whether Czechia lets you go.
-
-## 🇨🇿 The residency trap: why moving does not cancel Czech tax
-
-The Czech Income Tax Act (§ 2) treats you as resident if you have a home in Czechia or stay here more than 183 days a year. A resident pays tax on worldwide income, crypto sales included.
-
-A UAE visa does not change that. If you keep a flat in Prague, family and work here, the tax office may well still treat you as its resident.
-
-What settles a dispute between the two countries:
-
-- **A new treaty.** Czechia and the UAE have a new double tax treaty (206/2024 Sb.), applied from 1 January 2025 ([Czech Ministry of Finance](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)). If both countries see you as resident, the tie-breaker rules decide: where your permanent home is, where your centre of vital interests is, and where you usually live.
-- **183 days.** The UAE treats a person as tax resident after 183 days in the country within any 12 months, after 90 days together with a visa and a home or job, or if their main residence is there. But for a treaty certificate the UAE tax authority generally applies the 183-day rule ([Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)).
-
-In other words, "stay three months and sell" does not work. And it is about to get harder.
-
-![The CryptoCzechia team: Roman Belkov, Daniil Samsonov, Elle Ceškova and Kostiantyn Bunkovskyi](img:cc-team-2026 "The CryptoCzechia team checks tax and relocation against the actual rules, not the adverts.")
-
-## 📡 2027–2028: quiet crypto in Dubai is ending
-
-The UAE signed up to CARF, the international standard for exchanging crypto account data.
-
-- **1 January 2027.** Target date for the rules to take effect. Providers start checking which countries their clients are resident in ([KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)).
-- **30 June 2028.** First provider reports for 2027.
-- **1 September 2028.** First automatic exchange of data with partner countries.
-
-In the EU, providers have been collecting this data since 1 January 2026 under the DAC8 directive. So keeping coins "in Dubai where nobody sees them" stops working from 2027. They will be seen.
-
-## 🏠 Buying a flat in Dubai with crypto: how it works
-
-You can buy property in Dubai with crypto money, but not directly in bitcoin.
-
-- Coins are first converted to dirhams through a VARA-licensed provider, and the Dubai Land Department registers the deal in dirhams only ([Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)).
-- A property worth AED 2 million or more qualifies for a 10-year Golden Visa.
-- Check the provider in VARA's public register before you send any money.
-
-The same principle applies in Europe: checking the licence comes first. How to do it here is in our guide [how to check a crypto service licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
-
-## 🧭 Checklist before moving from Czechia
-
-1. **Check whether you need to move at all.** In Czechia, since 15 February 2025, selling coins held for more than three years is tax-free up to CZK 40 million a year, and annual sale proceeds up to CZK 100,000 are not taxed at all. Details in [crypto tax in the Czech Republic 2026](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/).
-2. **Really move your centre of life.** Home, family, work, health insurance. A visa alone will not save you.
-3. **Collect 183 days in the UAE** and get a tax residency certificate for the treaty with Czechia.
-4. **Keep the records of buying your coins.** The Czech tax office may ask when and at what price you bought them.
-5. **Do not carry cash in bundles.** Leaving the EU, amounts of 10,000 euros or more must be declared, see [cash limits in the Czech Republic](https://cryptoczechia.com/articles/cash-limits-czech-republic-2026/).
-6. **Warn your bank in advance** if you move large sums from an exchange: how banks check such transfers is in [Czech banks and crypto transfers](https://cryptoczechia.com/articles/czech-banks-crypto-exchange-transfers-2026-aml-sepa-guide/).
-
-Full article: https://cryptoczechia.com/articles/crypto-in-dubai-2026-tax-vara-moving-from-czechia/
-
-Sources:
-- [Czech Ministry of Finance](https://mf.gov.cz/cs/zahranici-a-eu/smlouvy-o-zamezeni-dvojiho-zdaneni/prehled-platnych-smluv)
-- [Emirates 24|7](https://www.emirates247.com/business/uae-cements-status-as-global-crypto-hub-second-in-world-for-cryptocurrency-adoption-in-2026/5400)
-- [Unlock Blockchain](https://www.unlock-bc.com/en/vara-licensed-vasps-commercial-reality)
-- [Arabian Business](https://www.arabianbusiness.com/finance/dubai-virtual-asset-trading)
-- [Chambers](https://chambers.com/articles/the-new-uae-tax-residency-rules-for-individuals)
-- [KPMG](https://kpmg.com/us/en/taxnewsflash/news/2026/12/tnf-uae-guidance-and-faqs-on-carf.html)
-- [Gulf News](https://gulfnews.com/living-in-uae/banking/crypto-payments-in-uae-explained-1.500629742)
 
 ---
