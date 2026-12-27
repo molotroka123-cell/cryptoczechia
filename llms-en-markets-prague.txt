@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Markets, Czech Banks, Security & Prague Life
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-26. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-27. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not
 URL: https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/ | Category: trhy | Updated: 2026-12-05
@@ -249,6 +249,79 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesk](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Exchanging a foreign driving licence in Czechia 2026–2027: who must, by when, where, cost and exam
+URL: https://cryptoczechia.com/articles/exchange-foreign-driving-licence-czech-republic-2026/ | Category: praha | Updated: 2026-12-27
+
+You finally got your residence card and that same evening you got behind the wheel with your home licence, as always. A week later an acquaintance says: "You only have three months to exchange it, then you are driving illegally." Is that true? Partly. The deadline exists in the law, but it does not apply to everyone, and it counts not from your arrival but from one specific day.
+
+**A licence from a non-EU country that matches the Vienna or Geneva convention must be exchanged for a Czech one within three months of the day you were granted permanent residence or temporary residence of more than one year (§ 116(3) of Act No. 361/2000 Sb.). Licences from EU member states need no exchange: for them it is optional. Driving without the right to drive means a fine of 25,000 to 75,000 CZK, a driving ban of 18 months to 3 years and 4 penalty points.** Below: a table by group, the Ukrainian special case, the exchange step by step with documents and fee, when an exam is required and what we know about the penalties. Checked against primary sources on 20 December 2026.
+
+Key facts: 3 months - to file the exchange application (non-EU, stay over a year); 20 days - standard issue time, 5 working days express for 700 CZK; 25,000–75,000 CZK - fine for driving without the right to drive; 4 points - for that offence in the points list
+
+> **The minute version.** EU/EEA licence: no exchange needed while it is valid. Non-EU licence: mandatory if you have permanent residence or a stay of over a year, deadline three months. Ukraine under temporary protection: no duty until you are granted a stay longer than a year. An exam is needed only if your licence does not match the conventions (Japan, South Korea and the UAE have a simplified route).
+
+*General information, not legal advice: in a disputed case ask the driver register office in your city.*
+
+## Who has to exchange
+
+Everything rests on two provisions of the road traffic act ([Act No. 361/2000 Sb., § 116 and § 118](https://www.zakonyprolidi.cz/cs/2000-361)). They are short, and all the deadlines follow from them.
+
+- **EU member-state licence.** A holder with usual residence in Czechia "may apply" for an exchange: a right, not a duty (§ 116(1)). The licence stays valid until it expires.
+- **Third-country licence.** Anyone with permanent residence or temporary residence of more than 1 year "is obliged to apply" for an exchange within 3 months of the day the stay was granted (§ 116(3)). For foreigners the clock runs from the grant of the stay; for Czech citizens from their return.
+- **If you do not apply.** The licence stops entitling you to drive in Czechia (§ 118(2)). Note the wording: the point is that the holder "did not apply", not that they lack a new licence.
+- **Exception.** Holders of the identity card issued by the Ministry of Foreign Affairs to diplomatic staff are exempt (§ 116(8)).
+
+The law names permanent residence and temporary residence over a year. Short visas and stays of a few weeks fall outside, but the law also does not separately require "usual residence" for the duty: the granted stay itself is enough. How offices count "over a year" for different kinds of stay is not spelled out, so for borderline cases ask the office.
+
+## 🪪 Table: deadline, exchange, exam
+
+| Group | Exchange needed | Deadline | Exam |
+|---|---|---|---|
+| EU/EEA licence | No, optional (§ 116(1)) | Valid until its own expiry | No |
+| Non-EU, matches the Vienna 1968 or Geneva 1949 convention, stay over a year or permanent | Yes, mandatory (§ 116(3)) | 3 months from the grant of the stay | No |
+| Same licence, short stay (visa under a year, tourism) | No | Valid while the licence itself is valid | No |
+| Ukraine, temporary protection | No, until a stay over a year is granted; voluntary exchange possible | With a stay over a year, 3 months under § 116(3) | No |
+| Non-EU, does not match the conventions | No duty, but such a licence is not enough to drive in Czechia; a Czech one can be earned by an exam | No deadline | Yes: exam and medical certificate (§ 116(4)) |
+| Japan, South Korea, UAE (reciprocity list) | Voluntary | No deadline | No, a medical certificate is enough (§ 116(5), annex 6a to Decree 31/2001 Sb.) |
+| Diplomatic staff of the MFA | No (§ 116(8)) | | |
+
+What in the table is written directly in the law and what is not. The rows on the EU, on non-EU states and on the three months come from § 116 and § 118. The short-stay row follows from the duty being tied to a stay over a year. The reciprocity list (Japan, Korea, UAE) is in [annex 6a to Decree No. 31/2001 Sb.](https://www.zakonyprolidi.cz/cs/2001-31), current version from 1 July 2025.
+
+**Which countries match the conventions.** Dozens of states are parties to the Vienna (1968) and Geneva (1949) conventions, Ukraine among them (this follows directly from the Ministry of Transport's explanation). For other countries we did not verify a full list for this article and will not list one: what decides is the form of the licence itself. If unsure, ask the driver register before you go. This part stays **unconfirmed**.
+
+## How long a foreign licence stays valid after you get residence
+
+The question people ask most. In short, by the law.
+
+1. Until you are granted permanent residence or a stay over a year, your home licence remains a normal document to drive on, provided it matches the conventions and has not expired (§ 104(2) of the act).
+2. From the day the stay is granted, a **three-month deadline** runs for filing the exchange application. The date is in the decision or on the residence card.
+3. If you file in time, the licence apparently stays valid while you wait for the new one (the act has no explicit exception, so this is our reading). Keep the receipt and a copy of the application with you.
+4. If you miss the deadline, under § 118(2) the licence "does not entitle" you to drive, and from then on you drive without the right to do so.
+
+**An international driving permit does not replace the exchange.** In Czechia it does not by itself prove the right to drive (§ 104(3)); it only supplements the real licence. Its validity for Czechia is fixed: three years from issue under the Vienna convention, one year under Geneva (§ 104(4)).
+
+## 🇺🇦 Ukraine and temporary protection
+
+Full article: https://cryptoczechia.com/articles/exchange-foreign-driving-licence-czech-republic-2026/
+
+Sources:
+- [The same act, future version from 1 January 2027 (version 65)](https://www.zakonyprolidi.cz/cs/2000-361/zneni-20270101)
+- [Act No. 65/2022 Sb. (Lex Ukrajina)](https://www.zakonyprolidi.cz/cs/2022-65)
+- [Act No. 361/2000 Sb., § 116 and § 118](https://www.zakonyprolidi.cz/cs/2000-361)
+- [annex 6a to Decree No. 31/2001 Sb.](https://www.zakonyprolidi.cz/cs/2001-31)
+- [Ministry of Transport press release of 17 March 2022](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Ukrajinske-ridicske-prukazy-v-CR-plati,-predpisy-n)
+- [agreement of EU states of 15 July 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/07/15/eu-countries-agree-to-extend-temporary-protection-for-those-fleeing-ukraine-until-march-2028/)
+- [Ministry page](https://md.gov.cz/Zivotni-situace/Ridicske-prukazy/Vymena-ridicskeho-prukazu-vydaneho-neclenskym-stat)
+- [Ministry of Transport](https://md.gov.cz/Zivotni-situace/Ridicske-prukazy/vymena-RP-mimoEU-CZ)
+- [No. 634/2004 Sb., item 26 letters h and i](https://www.zakonyprolidi.cz/cs/2004-634)
+- [Your Europe](https://europa.eu/youreurope/citizens/vehicles/driving-licence/driving-licence-recognition-validity/index_cs.htm)
+- [Ministry of Transport page](https://md.gov.cz/Zivotni-situace/Ridicske-prukazy/jak-zjistit-body)
+- [information leaflet for holders of Ukrainian licences](https://www.mesto-horazdovice.cz/templates/projekt/data1/2658_informace_pro_drzitele_ukrajinskych_ridicskych_prukazu_04092024.pdf)
+- [Prague page](https://praha.eu/w/ridicske_prukazy_vystaveni_vymena_old_592590)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -2344,136 +2417,5 @@ Under Section 2254 of the Czech Civil Code, a residential security deposit (*kau
 Sources:
 - [e-Sbírka: Czech Civil Code Act No. 89/2012 Coll. (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
 - [ČÚZK Land Registry Lookup (nahlizenidokn.cuzk.cz)](https://nahlizenidokn.cuzk.cz/)
-
----
-
-## Prague public transport fines (PID) in 2026: on-the-spot discount, forgotten Lítačka and inspector rules
-URL: https://cryptoczechia.com/articles/prague-public-transport-fine-pid-2026-amount-discount-litacka/ | Category: praha | Updated: 2026-12-07
-
-**Ticket inspectors from the Prague Public Transit Company (DPP) check metro stations, trams, buses and ferries across Prague all day, including night lines.** Knowing the exact PID surcharge rules and how PID Lítačka activation works helps both residents and visitors avoid unnecessary fines.
-
-Key facts: CZK 2,000 - fine in Prague; CZK 1,200 - paid on the spot; CZK 1,500 - paid within 15 days
-
-## How much is the fine for riding without a valid ticket in Prague?
-
-According to the PID overview valid from 1 January 2026, the surcharge for travelling without a valid ticket within Prague (zones P, 0, B) is **CZK 2,000**. Paid on the spot to the inspector it is **CZK 1,200**; paid within 15 calendar days of the penalty it is **CZK 1,500** ([PID: Fines](https://pid.cz/jizdne-a-tarif/pokuty/)).
-
-In the outer zones and on sections to and from Prague, where IDSK inspectors check tickets, the rates are CZK 2,500, CZK 1,500 on the spot and CZK 2,000 within 15 days. The binding text is the PID Tariff and the Contractual Conditions of Carriage.
-
-## What if I have a valid Lítačka pass but could not show it?
-
-If you hold a valid long-term pass in **PID Lítačka** (card or mobile app) but could not present it during inspection (for example, due to a dead phone battery), the inspector will issue an inspection report. You can present proof of your valid pass at the DPP surcharge office within **15 calendar days** to pay only a small administrative fee instead of the full surcharge. The annual Lítačka price may change too: see the planned 2027 price in our [2027 money checklist](https://cryptoczechia.com/articles/4-czech-money-numbers-changing-in-2027-checklist/).
-
-## How to avoid an accidental fine in Prague metro and trams?
-
-- **Activate mobile tickets before boarding:** tickets purchased in the PID Lítačka app have a short activation delay (typically 1–2 minutes). Do not cross the metro ticket line until the ticket shows as active.
-- **Validate paper tickets immediately** in the yellow stamping machine at the metro entrance or upon boarding a tram or bus.
-- **Verify the inspector's badge:** DPP inspectors must show their official metal badge and ID card on request and always issue a receipt for any payment.
-
-For current ticket prices and zones, see our [Prague metro ticket guide](https://cryptoczechia.com/articles/prague-metro-ticket-prices-how-to-buy/), and for other everyday rules in Czechia check [5 hidden money traps in Czechia (2026)](https://cryptoczechia.com/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/).
-
-*This article is for information only. Always verify current surcharges and tariff rules directly on the official DPP and PID websites.*
-
-More practical guides to life in the city are in our [Prague section](https://cryptoczechia.com/category/prague/).
-
-## Sources
-
-- [DPP (Prague Public Transit Company): Ticket Inspection and Fines](https://www.dpp.cz/en/fares/ticket-inspection)
-- [Prague Integrated Transport (PID): Tariff and Conditions](https://pid.cz/en/tariff/)
-- [PID Lítačka: Official Portal and Mobile App](https://www.pidlitacka.cz/)
-
-Sources:
-- [DPP (Prague Public Transit Company): Ticket Inspection and Fines](https://www.dpp.cz/en/fares/ticket-inspection)
-- [Prague Integrated Transport (PID): Tariff and Conditions](https://pid.cz/en/tariff/)
-- [PID Lítačka: Official Portal and Mobile App](https://www.pidlitacka.cz/)
-- [PID: Fines](https://pid.cz/jizdne-a-tarif/pokuty/)
-
----
-
-## Fake crypto exchange support: how 50 customers lost $6 million
-URL: https://cryptoczechia.com/articles/fake-crypto-exchange-support-scam-6-million/ | Category: bezpecnost | Updated: 2026-12-06
-
-**On 3 December 2026 federal prosecutors in New York unsealed an indictment against a 21-year-old man from the Bronx: investigators say he and accomplices posed as Coinbase support and stole more than $6 million from over 50 customers.** Cointelegraph reported it on 5 December. The defendant has not been convicted and is presumed innocent.
-
-> **Key points:** The "support" call needs no hack, only a convincing message and time pressure. Genuine support never asks you to move crypto or share a seed phrase. If you already sent money, call your bank and the police on 158.
-
-Why it matters in Czechia: the scheme needs no hack of the exchange and does not depend on the country. A convincing call, text or email is enough. The Czech police and the ČNB describe similar tricks, and anyone in Czechia can be a customer of an international exchange.
-
-## What is known about the case
-
-According to prosecutors, as retold by Cointelegraph and other outlets, victims received an email, a text and an automated call saying their account was under threat or already compromised. "Support" then demanded immediate "protection" of the funds.
-
-Two scenarios were used:
-
-- some customers were persuaded to move crypto to a "safe" wallet that the fraudsters actually controlled;
-- others got a link to a spoofed exchange site and were asked for their [seed phrase](https://cryptoczechia.com/articles/seed-phrase-12-words-how-it-works/), after which the wallet was emptied.
-
-The stolen funds were allegedly run through a chain of transfers and split among the participants. The FBI and the US tax agency's criminal investigators (IRS-CI) are on the case. The main wire fraud and money laundering charges each carry up to 20 years in prison.
-
-The defendant was arrested in Allentown, Pennsylvania. The case is before a federal court in the Southern District of New York. The US Attorney for that district, quoted by crypto.news, said the scheme reached customers "from across the country". The head of the FBI's New York office said the defendant "stole identities, trust, and millions of dollars from unsuspecting victims."
-
-The exchange itself, according to crypto.news, says that genuine support agents never ask customers to move cryptocurrency to a new wallet.
-
-## 📞 How the "fake support" scheme works
-
-The script is almost always the same:
-
-1. **Alarm.** A message arrives: "suspicious login", "account compromised", "a large amount was withdrawn".
-2. **Urgency.** You are told to act at once, "before it is too late".
-3. **Trust.** The caller knows your name, email or recent activity, and the number on screen looks genuine.
-4. **Action.** You are asked to move funds to a "secured" wallet, enter your seed phrase, read out an SMS code or install remote-access software.
-5. **Disappearance.** A blockchain transfer cannot be reversed, and the caller vanishes.
-
-The Czech police described a similar case with fake "bankers": a woman was called in turn by "bank staff" and a "police officer", persuaded to withdraw cash and, via QR codes, deposited over 100,000 CZK into a [bitcoin ATM](https://cryptoczechia.com/articles/bitcoin-atm-prague/) supposedly to protect her savings. Step by step: [how to check a crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
-
-## Why it works
-
-Fraudsters do not hack technology, they pressure people. Fear of losing money within minutes switches off normal caution, and a professional tone and "security" vocabulary make you feel you are really being protected. The ČNB stresses the same logic in its warning: criminals create time pressure and ask you to "secure" your money.
-
-For crypto this is especially dangerous. A bank payment can sometimes be blocked before it reaches the recipient, but a blockchain transfer is irreversible. Defence therefore rests on one rule: you decide, and not during the call.
-
-## 🚨 How to recognise fake support
-
-- They contact you first, and you ordered nothing.
-- They talk about a "breach" and push for immediate action.
-- They ask you to **transfer** crypto to a "safe" address.
-- They ask for a seed phrase, password, SMS code or one-time code.
-- They want you to install remote-access software on your phone or computer.
-- The link leads to a site whose address only resembles the real one.
-- The number on screen looks plausible, but the police warn that numbers, SMS senders and email addresses can be spoofed.
-
-If even one item matches, end the conversation. Nobody should ever know your seed phrase, not even genuine support: more in the article on [how a wallet works](https://cryptoczechia.com/articles/hardware-wallet-guide/).
-
-## ✅ How to protect yourself in advance
-
-- Log in only via a saved bookmark or the app, never through links in messages.
-- Check the domain of the login page every time you enter details, as the police advise.
-- Keep your seed phrase offline and show it to no one. For larger sums a [hardware wallet](https://cryptoczechia.com/articles/hardware-wallet-guide/) makes sense.
-- Do not give remote access to your computer or phone to anyone you do not trust.
-- Monitor your online banking and read your bank's messages carefully.
-- Before you send money to any crypto service, check it in the [register of licensed crypto providers](https://cryptoczechia.com/licensed-crypto-providers/).
-
-## What to do if you already called or sent money
-
-**If you only took the call.** Hang up, enter and install nothing. Find the bank's or exchange's number only on their official sites and in the app, not in the message you were sent. Then open the exchange app yourself via a bookmark and check the account. If a seed phrase or password was disclosed, create a new wallet at once and move what is left there: the old one counts as compromised.
-
-**If money left your bank or went into an ATM.** As the ČNB advises, contact your bank immediately and ask it to block the funds, then report the case to the police.
-
-**Report to the police.** Call **158** and keep the evidence: phone numbers, screenshots, wallet addresses, transaction hashes.
-
-**If you sent crypto.** Recovering it is technically hard, but the police need the transaction data.
-
-For a general overview of scenarios in Czechia and warning signs, see our article on [crypto scams in Czechia](https://cryptoczechia.com/articles/crypto-scams-czech-republic/). New warnings are collected in our [security section](https://cryptoczechia.com/category/security/).
-
-## Sources
-
-Full article: https://cryptoczechia.com/articles/fake-crypto-exchange-support-scam-6-million/
-
-Sources:
-- [ČNB: Fraudsters try new tricks, protect your money! (10 September 2025)](https://www.cnb.cz/cs/cnb-news/aktuality/Podvodnici-zkousi-nove-triky-ochrante-sve-penize/)
-- [Police of the Czech Republic: Fraudsters keep inventing new ways to get your money](https://archiv.policie.gov.cz/clanek/podvodnici-vymysli-stale-nove-zpusoby-jak-si-prijit-k-penezum.aspx)
-- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud...](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
-- [crypto.news: Bronx man charged in $6M Coinbase impersonation case](https://crypto.news/bronx-man-coinbase-impersonation-6-million/)
-- [Hackread: Bronx Man Arrested in $6 Million Fake Coinbase Support Scam](https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam)
 
 ---

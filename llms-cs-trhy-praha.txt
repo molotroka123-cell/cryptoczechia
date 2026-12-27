@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-26. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-27. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
 URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
@@ -255,6 +255,81 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesku](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Výměna zahraničního řidičského průkazu 2026–2027: kdo musí, do kdy, kde, za kolik a kdy je potřeba zkouška
+URL: https://cryptoczechia.com/cs/clanky/vymena-zahranicniho-ridicskeho-prukazu-2026/ | Category: praha | Updated: 2026-12-27
+
+Dostali jste vytouženou kartu pobytu a ten samý večer jste jako vždycky nasedli do auta s řidičským průkazem z domova. Za týden vám známý řekne: „Na výměnu máš jen tři měsíce, pak jezdíš načerno.“ Je to pravda? Zčásti. Lhůta v zákoně opravdu je, ale netýká se všech a nepočítá se od příjezdu, nýbrž od konkrétního dne.
+
+**Zahraniční řidičský průkaz ze země mimo EU, který odpovídá Vídeňské nebo Ženevské úmluvě, musíte v Česku vyměnit do tří měsíců ode dne, kdy vám byl povolen trvalý pobyt nebo přechodný pobyt delší než rok (§ 116 odst. 3 zákona č. 361/2000 Sb.). Průkazy z členských států EU měnit nemusíte, výměna je pro ně dobrovolná. Za jízdu bez oprávnění hrozí pokuta 25 000 až 75 000 Kč, zákaz řízení na 18 měsíců až 3 roky a 4 body.** Níže najdete tabulku podle skupin, zvláštní případ Ukrajiny, postup výměny krok za krokem s doklady a cenou, kdy je potřeba zkouška a co víme o pokutách. Ověřeno v primárních zdrojích 20. prosince 2026.
+
+Key facts: 3 měsíce - na podání žádosti o výměnu (mimo EU, pobyt delší než rok); 20 dnů - běžná lhůta vydání, spěšně 5 pracovních dnů za 700 Kč; 25 000–75 000 Kč - pokuta za jízdu bez oprávnění; 4 body - za toto jednání v bodovém hodnocení
+
+> **Hlavní věc za minutu.** Průkaz z EU/EHP: měnit nemusíte, dokud platí. Průkaz mimo EU: musíte, pokud máte trvalý pobyt nebo pobyt delší než rok, lhůta tři měsíce. Ukrajina s dočasnou ochranou: dokud nemáte povolený pobyt delší než rok, povinnost nevzniká. Zkouška je potřeba jen tehdy, když váš průkaz neodpovídá úmluvám (u Japonska, Jižní Koreje a SAE je řízení zjednodušené).
+
+*Obecná informace, nikoli právní porada: ve sporné situaci se zeptejte registru řidičů ve svém městě.*
+
+## Koho se povinnost výměny týká
+
+Všechno stojí na dvou ustanoveních zákona o silničním provozu ([zákon č. 361/2000 Sb., § 116 a § 118](https://www.zakonyprolidi.cz/cs/2000-361)). Čtou se rychle a z nich plynou všechny lhůty.
+
+- **Průkaz členského státu EU.** Držitel s obvyklým bydlištěm v ČR „může požádat“ o výměnu, tedy má právo, ne povinnost (§ 116 odst. 1). Průkaz platí do konce své platnosti.
+- **Průkaz třetí země.** Kdo má v ČR trvalý pobyt nebo přechodný pobyt delší než 1 rok, „je povinen požádat“ o výměnu do 3 měsíců ode dne, kdy mu byl pobyt povolen (§ 116 odst. 3). U cizinců se lhůta počítá od povolení pobytu, u českých občanů od návratu.
+- **Když nepožádáte.** Takový průkaz přestane v ČR opravňovat k řízení (§ 118 odst. 2). Všimněte si formulace: jde o to, že držitel „nepožádal“, ne o to, že nemá nový průkaz.
+- **Výjimka.** Výměna se netýká držitelů identifikačního průkazu vydaného ministerstvem zahraničí pro diplomatický personál (§ 116 odst. 8).
+
+Pro povinnost zákon jmenuje trvalý pobyt a přechodný pobyt delší než rok. Krátká víza a pobyty na pár týdnů sem nespadají, ale zákon zároveň nevyžaduje zvlášť „obvyklé bydliště“: stačí samotný povolený pobyt. Jak úřady počítají „delší než rok“ u různých druhů pobytu, zákon nerozvádí, proto se u hraničních případů ptejte úřadu.
+
+## 🪪 Tabulka: lhůta, výměna, zkouška
+
+| Skupina | Je výměna nutná | Lhůta | Zkouška |
+|---|---|---|---|
+| Průkaz státu EU/EHP | Ne, výměna je dobrovolná (§ 116 odst. 1) | Průkaz platí do konce své platnosti | Ne |
+| Mimo EU, odpovídá Vídeňské 1968 nebo Ženevské 1949 úmluvě, pobyt delší než rok nebo trvalý | Ano, povinně (§ 116 odst. 3) | 3 měsíce ode dne povolení pobytu | Ne |
+| Totéž, ale krátký pobyt (vízum do roku, turistika) | Ne | Platí, dokud platí sám průkaz | Ne |
+| Ukrajina, dočasná ochrana | Ne, dokud není povolen pobyt delší než rok; dobrovolná výměna možná | Při povoleném pobytu delším než rok 3 měsíce podle § 116 odst. 3 | Ne |
+| Mimo EU, neodpovídá úmluvám | Povinnost není, ale takový průkaz k jízdě v ČR nestačí; český lze získat zkouškou | Bez lhůty | Ano: zkouška a lékařský posudek (§ 116 odst. 4) |
+| Japonsko, Jižní Korea, SAE (seznam vzájemnosti) | Dobrovolná | Bez lhůty | Ne, stačí zdravotní způsobilost (§ 116 odst. 5, příloha 6a vyhlášky 31/2001 Sb.) |
+| Diplomatický personál MZV | Ne (§ 116 odst. 8) | | |
+
+Co z tabulky stojí přímo na zákoně a co ne. Řádky o EU, o státech mimo EU a o lhůtě tří měsíců jsou převzaty z § 116 a § 118. Řádek o krátkém pobytu vyplývá z toho, že povinnost je navázána na pobyt delší než rok. Seznam států se vzájemností (Japonsko, Korea, SAE) je v [příloze 6a vyhlášky č. 31/2001 Sb.](https://www.zakonyprolidi.cz/cs/2001-31), platné znění od 1. července 2025.
+
+**Které státy odpovídají úmluvám.** Vídeňskou (1968) a Ženevskou (1949) úmluvu podepsaly desítky států, Ukrajina mezi nimi (plyne to přímo z vysvětlení Ministerstva dopravy). U jiných zemí jsme úplný seznam v těchto podkladech neověřovali a nebudeme ho vypisovat: rozhoduje provedení samotného průkazu. Pokud si nejste jistí, zeptejte se registru řidičů před návštěvou. Tato část zůstává **nepotvrzená**.
+
+## Jak dlouho platí zahraniční průkaz po získání pobytu
+
+Na tohle se ptá nejvíc lidí. Stručně podle zákona.
+
+1. Dokud vám nebyl povolen trvalý pobyt nebo pobyt delší než rok, zůstává průkaz z domova běžným dokladem k řízení, pokud odpovídá úmluvám a neuplynula jeho platnost (§ 104 odst. 2 zákona).
+2. Ode dne povolení pobytu běží **tříměsíční lhůta** na podání žádosti o výměnu. Datum povolení stojí v rozhodnutí nebo na kartě pobytu.
+3. Pokud žádost podáte včas, průkaz zřejmě zůstává platný, dokud čekáte na nový (výslovnou výjimku zákon nezmiňuje, takže jde o náš výklad). Berte si proto s sebou potvrzení o podání a kopii žádosti.
+4. Pokud lhůtu zmeškáte, průkaz podle § 118 odst. 2 k řízení „neopravňuje“ a od té doby jedete bez oprávnění.
+
+**Mezinárodní řidičský průkaz výměnu nenahrazuje.** V Česku vůbec neosvědčuje řidičské oprávnění (§ 104 odst. 3), jen doplňuje skutečný průkaz. Jeho platnost pro ČR je daná: u Vídeňské úmluvy tři roky ode dne vydání, u Ženevské jeden rok (§ 104 odst. 4).
+
+## 🇺🇦 Ukrajina a dočasná ochrana
+
+Pro lidi s dočasnou ochranou platí tohle. Zdroje: [informační leták pro držitele ukrajinských řidičských průkazů](https://www.mesto-horazdovice.cz/templates/projekt/data1/2658_informace_pro_drzitele_ukrajinskych_ridicskych_prukazu_04092024.pdf) (z webu města Horažďovice, datovaný 4. září 2024, odkazuje na Ministerstvo dopravy) a [tisková zpráva Ministerstva dopravy z 17. března 2022](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Ukrajinske-ridicske-prukazy-v-CR-plati,-predpisy-n).
+
+Full article: https://cryptoczechia.com/cs/clanky/vymena-zahranicniho-ridicskeho-prukazu-2026/
+
+Sources:
+- [Tentýž zákon, budoucí znění od 1. ledna 2027 (verze 65)](https://www.zakonyprolidi.cz/cs/2000-361/zneni-20270101)
+- [Zákon č. 65/2022 Sb. (Lex Ukrajina)](https://www.zakonyprolidi.cz/cs/2022-65)
+- [zákon č. 361/2000 Sb., § 116 a § 118](https://www.zakonyprolidi.cz/cs/2000-361)
+- [příloze 6a vyhlášky č. 31/2001 Sb.](https://www.zakonyprolidi.cz/cs/2001-31)
+- [tisková zpráva Ministerstva dopravy z 17. března 2022](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Ukrajinske-ridicske-prukazy-v-CR-plati,-predpisy-n)
+- [dohoda států EU z 15. července 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/07/15/eu-countries-agree-to-extend-temporary-protection-for-those-fleeing-ukraine-until-march-2028/)
+- [stránka ministerstva](https://md.gov.cz/Zivotni-situace/Ridicske-prukazy/Vymena-ridicskeho-prukazu-vydaneho-neclenskym-stat)
+- [Ministerstvo dopravy](https://md.gov.cz/Zivotni-situace/Ridicske-prukazy/vymena-RP-mimoEU-CZ)
+- [č. 634/2004 Sb., položka 26 písm. h) a i)](https://www.zakonyprolidi.cz/cs/2004-634)
+- [Your Europe](https://europa.eu/youreurope/citizens/vehicles/driving-licence/driving-licence-recognition-validity/index_cs.htm)
+- [stránku Ministerstva dopravy](https://md.gov.cz/Zivotni-situace/Ridicske-prukazy/jak-zjistit-body)
+- [informační leták pro držitele ukrajinských řidičských průkazů](https://www.mesto-horazdovice.cz/templates/projekt/data1/2658_informace_pro_drzitele_ukrajinskych_ridicskych_prukazu_04092024.pdf)
+- [stránka Prahy](https://praha.eu/w/ridicske_prukazy_vystaveni_vymena_old_592590)
+- [@crypto_czechi](https://t.me/crypto_czechi)
 
 ---
 
@@ -2268,70 +2343,5 @@ Sources:
 - [Evropský orgán pro cenné papíry a trhy (ESMA): Pravidla integrity trhu MiCA](https://www.esma.europa.eu/)
 - [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
 - [Kaiko Research: Metodika měření tržních dat a likvidity](https://research.kaiko.com/)
-
----
-
-## Podvody přes QR kód, address poisoning a falešný bankéř v Česku (2026): varování Policie ČR a ČBA a 5bodová kontrola před platbou
-URL: https://cryptoczechia.com/cs/clanky/podvody-qr-kod-address-poisoning-banka-cesko-2026/ | Category: bezpecnost | Updated: 2026-12-09
-
-**Podle České bankovní asociace (ČBA) a Policie ČR zůstává sociální inženýrství a přesměrování plateb i v roce 2026 hlavní příčinou finančních ztrát v Česku.** Útočníci nelámou bankovní šifrování. Zneužívají běžné návyky: rychlé naskenování **QR platby**, zkopírování adresy z historie kryptopeněženky nebo důvěru v naléhavý hovor, na jehož displeji svítí skutečné číslo banky či policie.
-
-> **Hlavní:** QR kód slouží k placení, nikdy k přijetí vratky. Address poisoning funguje jen tehdy, když adresu zkopírujete z historie, proto kontrolujte všechny znaky. Žádná banka ani policie po vás nikdy nebude chtít převod na „záchranný účet“.
-
-![Chytrý telefon skenující QR kód pro platbu vedle hardwarové peněženky a bezpečnostního varování](img:qr-scam-cz-2026 "Nikdy neskenujte QR kód pro přijetí vrácené platby a u kryptoměn vždy kontrolujte celou adresu před podpisem. Ilustrační foto.")
-
-## Jak fungují podvody s QR kódy, address poisoning a falešným bankéřem?
-
-Tři konkrétní scénáře stojí za většinou případů kybernetických podvodů, před kterými opakovaně varují Policie ČR, ČBA i Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB):
-
-| Typ podvodu | Jak útok probíhá | Varovné signály Policie ČR / ČBA | Okamžitá obrana |
-| :--- | :--- | :--- | :--- |
-| **Podvodný QR kód (Quishing / QR Platba)** | Přelepený QR kód na parkomatu či faktuře, případně bazarový QR kód „pro vrácení peněz“, který zadá odchozí platbu nebo otevře falešnou BankID | Požadavek naskenovat QR kód pro **přijetí** peněz; odkaz nevede na oficiální doménu banky | V aplikaci vždy zkontrolujte číslo účtu, částku a příjemce; QR kód slouží k placení, ne k příjmu |
-| **Address poisoning (Kryptoměny)** | Útočník pošle nulovou či drobnou transakci z adresy, která má shodných prvních 4–6 a posledních 4–6 znaků jako vaše nedávná protistrana | Nevyžádaná nulová/mikro transakce v historii; uživatel kopíruje adresu z historie místo adresáře | Kontrolujte **celý řetězec** adresy; posílejte jen na uložené adresy v adresáři |
-| **Falešný bankéř / policista (Vishing)** | Volající napodobí číslo české banky či Policie ČR, tvrdí, že si na vás někdo vzal úvěr, a navádí na „záchranný účet“ nebo do bitcoinmatu | Časový nátlak, zákaz mluvit na pobočce, žádost o potvrzení BankID či instalaci vzdálené správy | Okamžitě zavěste a zavolejte zpět na oficiální linku z rubu platební karty |
-
-## 🔐 Proč je address poisoning pro držitele kryptoměn tak nebezpečný?
-
-Na veřejných blockchainech sledují automatizovaní boti odchozí platby v reálném čase. Během několika sekund po vaší transakci útočník vygeneruje podobnou adresu se stejnými počátečními a koncovými znaky a odešle z ní nulovou nebo nepatrnou transakci na vaši peněženku, takže se podvržená adresa objeví na vrcholu vaší historie.
-
-Pokud při dalším převodu adresu zkopírujete z historie a zkontrolujete jen začátek a konec, odešlete peníze nevratně útočníkovi. Základy bezpečné správy vlastních klíčů najdete v článcích [jak funguje 12slovná seed fráze](https://cryptoczechia.com/cs/clanky/seed-fraze-12-slov-jak-funguje/) a [kryptopodvody v Česku: jak je poznat](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/).
-
-## Jaké signály u falešných hovorů z banky zdůrazňují Policie ČR a ČBA?
-
-Policie ČR a Česká bankovní asociace zdůrazňují dvě nekompromisní pravidla:
-
-- **Žádná česká banka, Česká národní banka (ČNB) ani Policie ČR po vás nikdy nebude chtít převod peněz na „záchranný účet“**, výběr hotovosti a vklad do bitcoinmatu ani instalaci programů pro vzdálený přístup (AnyDesk, TeamViewer).
-- **Číslo volajícího lze podvrhnout (spoofing).** I když displej ukazuje pravou infolinku vaší banky nebo policejní stanice, jakýkoli nečekaný hovor vyžadující okamžité potvrzení platby či přihlášení přes BankID považujte za podvod.
-
-Pokud vás volající nebo SMS navádí na „investiční platformu“ či „vymáhání krypta“, ověřte si subjekt v [registru varování ČNB](https://cryptoczechia.com/cs/clanky/cnb-registr-varovani/) a v [seznamu licencovaných kryptoslužeb](https://cryptoczechia.com/cs/licencovane-kryptosluzby/) a přečtěte si návod [jak poznat podvodné SMS v Česku](https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/).
-
-## ✅ Jaký 5bodový checklist projít před potvrzením každé platby?
-
-Než klepnete na potvrdit v mobilním bankovnictví nebo na [hardwarové peněžence](https://cryptoczechia.com/cs/clanky/krypto-penezenka/), ověřte pět věcí:
-
-1. **Zkontrolujte celou adresu:** U kryptoměn porovnejte **všechny znaky** (včetně prostřední části) na displeji hardwarové peněženky s uloženým adresářem. Nikdy nekopírujte adresu z příchozí historie.
-2. **Prověřte dekódovanou QR platbu:** V bankovní aplikaci vždy zkontrolujte číslo účtu, kód banky, částku v CZK a název příjemce. Pamatujte: **QR kód slouží k odeslání peněz, nikdy k přijetí vratky.**
-3. **Přerušte časový nátlak:** Při alarmujícím hovoru od „bankéře“ nebo „kriminalisty“ zavěste, počkejte 30 sekund a vytočte oficiální číslo ze zadní strany své karty.
-4. **Nikomu nedávejte kódy ani vzdálený přístup:** Nikdy nečtěte SMS/BankID kódy, nevkládejte 12- či 24slovnou seed frázi na web a neinstalujte sdílení obrazovky.
-5. **Pošlete nejprve testovací částku:** U vyšších blockchainových převodů odešlete nejprve malou zkušební částku, ověřte její doručení jiným kanálem a teprve poté pošlete zbytek.
-
-## 🚨 Co dělat okamžitě, pokud jste se v Česku stali obětí podvodu?
-
-U bankovních převodů rozhodují minuty: okamžitě volejte **nonstop linku své banky**, zablokujte karty i mobilní bankovnictví a požádejte o pokus o stažení platby. Následně podvod nahlaste **Policii ČR (linka 158)** a přineste všechny důkazy: telefonní čísla, časy hovorů, snímky obrazovky, čísla účtů i hashe blockchainových transakcí (**TXID**).
-
-*Tento článek má pouze informativní charakter a nepředstavuje právní, daňové ani investiční poradenství.*
-
-## Zdroje
-
-- [Policie ČR: Kyberkriminalita a varování před falešnými bankéři](https://www.policie.cz/clanek/kyberkriminalita.aspx)
-- [Česká bankovní asociace (ČBA): Kybertest a pravidla bezpečného bankovnictví](https://cbaonline.cz/)
-- [Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB): Veřejná varování](https://nukib.gov.cz/)
-- [Česká národní banka (ČNB): Ochrana spotřebitele a upozornění na nelicencované subjekty](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
-
-Sources:
-- [Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB): Veřejná varování](https://nukib.gov.cz/)
-- [Česká národní banka (ČNB): Ochrana spotřebitele a upozornění na nelicencované subjekty](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
-- [Policie ČR: Kyberkriminalita a varování před falešnými bankéři](https://www.policie.cz/clanek/kyberkriminalita.aspx)
-- [Česká bankovní asociace (ČBA): Kybertest a pravidla bezpečného bankovnictví](https://cbaonline.cz/)
 
 ---
