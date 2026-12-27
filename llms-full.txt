@@ -441,6 +441,66 @@ It depends on the annual total of sales and the holding period; see the checklis
 
 ---
 
+### DAC8: what to write in your exchange self-certification and which TIN
+URL: https://cryptoczechia.com/articles/dac8-self-certification-tin-crypto-exchange-czechia/ | Published: 2026-12-27 | Updated: 2026-12-27
+
+Your exchange writes: "Confirm your tax residence and give your TIN." What exactly goes in, and what happens if you put it off? **Under the act the Czech Chamber of Deputies passed on 18 December 2026, the statement holds your name, home address, the state or states of tax residence, a TIN for each of them, and your date and place of birth. If you do not answer, the exchange, after two reminders and no sooner than 60 days, stops carrying out for you the transactions it must report to the tax office.**
+
+> **In short.** The act is not yet in force: the Chamber has passed it, the Senate and the president's signature are still ahead, and the psp.cz pages say nothing about either as of 26 December. So its deadlines do not yet bind you or the exchange. But the content of the statement is known now, and you can gather the data in advance. Fill in the form only on the exchange's own site, at an address you typed yourself.
+
+Key facts: 5 items - name, address, state of residence, TIN, date and place of birth; 2 reminders - after the request, before the exchange applies a restriction; 60 days - no sooner than from the day the request is sent; 30 Apr 2027 - deadline for the exchange's first report to the tax office
+
+## What goes into the statement
+
+A statement by an individual under Annex 5 to Act No. 164/2013 Coll. is valid only if it is signed or otherwise confirmed, dated no later than the day of receipt, and contains:
+
+- the name;
+- the home address;
+- the state or states of which the person is a resident;
+- the tax identification number (TIN) for each such state;
+- the date and place of birth.
+
+In the Czech text it is called "čestné prohlášení" (a declaration on honour); in European practice it is more often called a self-certification. The exchange must also confirm that your statement can be relied on, including against documents it collected when it identified you.
+
+On the place of birth. MP Jiří Havránek proposed striking it from the list (item C10 of the amendments, print 98/3). The Chamber rejected it on 18 December: 51 for, 63 against (vote no. 643). Only two technical corrections of cross-references in another part of the act were adopted (vote no. 635, 119 for, none against), and they do not touch the self-certification. So the government's text went into the act and the place of birth stays on the list. The final text is not yet on psp.cz, so this is a conclusion from the voting record, not from the finished act. ([print 98/0](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=0), [amendments 98/3](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=3), [stenographic record of 18 Dec 2026](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm))
+
+## Which number counts as a TIN
+
+The explanatory report to the act says it is the tax identification number issued by the state of your tax residence. If you are resident in two states, a number is needed for each.
+
+In its answer of 19 January 2026 to a foreigner asking about the DIČ, the Financial Administration says: for tax purposes an individual is identified by the rodné číslo (birth number) assigned in Czechia. If no rodné číslo has been assigned, the tax administrator assigns its own identifier once the person first deals with the tax office, for example by filing a first tax return. That answer is about the DIČ, not about DAC8, and we could not check which number your exchange's form will accept. If unsure, ask the exchange's support and do not try numbers at random. We did not open the rules of other states. ([Financial Administration, question on the DIČ](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/jak-zjistit-dic-zahranicni-osoba-2286))
+
+## By when, and what is at stake
+
+Under Annex 5 the exchange must obtain the statement from clients it already had by 1 January 2027, and from new clients when the relationship begins. But the Czech act takes effect the day after promulgation, except Article I points 20 to 22, which apply from 1 January 2028 (Article III of the bill; we did not check what they cover), and it has not been promulgated. Until then section 15zb does not bind you. What is at stake under the exchange's own rules is in its terms and in its email.
+
+What section 15zb says:
+
+1. The user must give the exchange the cooperation it needs.
+2. If the user does not, although the exchange sent two reminders after the request, the exchange does not carry out a "reportable transaction" for that user.
+3. The exchange may not apply this before 60 days from the day the request was sent, and it lasts until the day you cooperate.
+4. If you doubt the exchange's conduct, the tax code provisions on complaints apply accordingly.
+
+According to the explanatory report, a "reportable transaction" is an exchange of a crypto-asset for money or for another crypto-asset, and a transfer of a crypto-asset to another user or to an external address. Read literally, the restriction would hit buying, selling, swapping and withdrawing coins. The act does not say how the exchange would apply it.
+
+One more duty of the exchange, section 15zc: before its first report to the tax authority it must tell an individual that data about them is being collected and passed on.
+
+The deadline for the exchange's own report: 30 April of the year after the reporting period, with 2026 as the first reporting year, so by 30 April 2027 (section 15zg and Article II of the bill). The DAC8 directive, according to the Financial Administration, has applied since 1 January 2026. ([Aktuální informace k implementaci DAC8](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8))
+
+## How to avoid scammers
+
+1. Open the request from an address you typed yourself, not from a link in an email.
+2. The list in the act holds no password, no recovery phrase and no private key. If a form asks for them, or asks you to pay "for verification", it is not the statement the act describes.
+3. If a form asks for anything beyond the list, ask the exchange's official support why.
+
+## What we already wrote and do not repeat
+
+The Chamber vote and the general sense of the act are in [Czech Chamber approves DAC8](https://cryptoczechia.com/articles/czech-parliament-approves-dac8-crypto-exchanges-report-tax/), the directive and Brussels deadlines in [DAC8: Brussels gives Czechia two months](https://cryptoczechia.com/articles/dac8-czechia-two-months/), the context of the year in the [2026 crypto review](https://cryptoczechia.com/articles/crypto-in-czechia-2026-review-what-changes-2027/), and tax in the [guide to crypto tax](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/). Here is only what concerns you as an exchange client.
+
+What we did not check: how an exchange decides who is resident, the TIN rules of other states, and what a particular exchange does when a person has no TIN. The next steps of the act, the Senate and the president's signature, appear on the [page of print 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98). All sources were opened on 23 December 2026, that page again on 26 December.
+
+---
+
 ### Czech Holiday Scams 2026: Parcel SMS and Fake Bankers
 URL: https://cryptoczechia.com/articles/czech-holiday-scams-2026-sms-calls-crypto/ | Published: 2026-12-26 | Updated: 2026-12-26
 
@@ -5930,6 +5990,66 @@ Záleží na ročním úhrnu prodejů a době držení; viz kontrolní seznam v�
 
 ---
 
+### DAC8: co napsat burze do čestného prohlášení a jaké TIN
+URL: https://cryptoczechia.com/cs/clanky/dac8-cestne-prohlaseni-a-tin-burza/ | Published: 2026-12-27 | Updated: 2026-12-27
+
+Burza vám píše: „Potvrďte daňovou rezidenci a uveďte TIN.“ Co přesně tam psát a co se stane, když to odložíte? **Podle zákona, který Sněmovna schválila 18. prosince 2026, patří do prohlášení jméno, adresa bydliště, stát nebo státy daňové rezidence, TIN pro každý z nich a datum a místo narození. Když neodpovíte, burza po dvou upomínkách a nejdřív po 60 dnech přestane pro vás provádět transakce, o kterých musí hlásit finanční správě.**
+
+> **Stručně.** Zákon zatím neplatí: Sněmovna ho schválila, dál ho čeká Senát a podpis prezidenta a stránky psp.cz o tom k 26. prosinci nic neuvádějí. Lhůty z něj proto zatím nezavazují ani vás, ani burzu. Obsah prohlášení už ale známe a údaje si můžete připravit předem. Formulář vyplňujte jen na webu burzy, jehož adresu jste napsali sami.
+
+Key facts: 5 údajů - jméno, adresa, stát rezidence, TIN, datum a místo narození; 2 upomínky - po žádosti, než burza zavede omezení; 60 dní - nejdříve od odeslání žádosti; 30. 4. 2027 - lhůta pro první hlášení burzy finanční správě
+
+## Co do prohlášení patří
+
+Čestné prohlášení fyzické osoby podle přílohy č. 5 k zákonu č. 164/2013 Sb. je platné, jen když je podepsáno nebo jinak potvrzeno, datováno nejpozději v den přijetí a obsahuje:
+
+- jméno;
+- adresu bydliště;
+- stát nebo státy, jichž je osoba rezidentem;
+- daňové identifikační číslo (TIN) pro každý takový stát;
+- datum a místo narození.
+
+V evropské praxi se mu častěji říká samocertifikace, v českém textu je to „čestné prohlášení“. Burza navíc musí ověřit, že se na vaše prohlášení dá spolehnout, a to i podle dokladů, které shromáždila při vaší identifikaci.
+
+Jak je to s místem narození. Poslanec Jiří Havránek navrhl, aby se ze seznamu vypustilo (bod C10 pozměňovacích návrhů, tisk 98/3). Sněmovna to 18. prosince zamítla: pro 51, proti 63 (hlasování č. 643). Schváleny byly jen dvě technické opravy odkazů v jiné části zákona (hlasování č. 635, pro 119, proti nikdo), prohlášení se netýkají. Do zákona tedy šlo znění vládního návrhu a místo narození v seznamu zůstává. Konečné znění zatím na psp.cz není, takže jde o závěr z protokolu hlasování, ne z hotového zákona. ([tisk 98/0](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=0), [pozměňovací návrhy 98/3](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=3), [stenozáznam z 18. 12. 2026](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm))
+
+## Které číslo je TIN
+
+Důvodová zpráva k zákonu říká, že jde o daňové identifikační číslo vydané státem vaší daňové rezidence. Jste-li rezidentem dvou států, uvádí se číslo pro každý z nich.
+
+Finanční správa v odpovědi cizinci na dotaz k DIČ z 19. ledna 2026 píše: k identifikaci fyzické osoby pro daňové účely slouží rodné číslo přidělené v České republice. Pokud rodné číslo přiděleno nebylo, použije se identifikátor, který přidělí správce daně, jakmile osoba poprvé něco učiní vůči správci daně, například podá první daňové přiznání. Je to odpověď o DIČ, ne o DAC8, a jaké číslo přijme formulář vaší burzy, jsme ověřit nemohli. Pokud si nejste jisti, zeptejte se podpory burzy a čísla nezkoušejte hádat. Pravidla jiných států jsme neotevřeli. ([Finanční správa, dotaz k DIČ](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/jak-zjistit-dic-zahranicni-osoba-2286))
+
+## Do kdy a co hrozí
+
+Podle přílohy č. 5 má burza u klientů, které měla už dříve, získat prohlášení do 1. ledna 2027, u nových klientů při vzniku vztahu. Český zákon ale nabude účinnosti dnem následujícím po vyhlášení, jen čl. I body 20 až 22 až 1. ledna 2028 (čl. III návrhu; čeho se týkají, jsme neověřovali), a vyhlášen ještě není. Do té doby vás § 15zb nezavazuje. Co hrozí podle pravidel samotné burzy, najdete v jejích podmínkách a v e-mailu.
+
+Co říká § 15zb:
+
+1. Uživatel musí burze poskytnout potřebnou součinnost.
+2. Pokud ji neposkytne, přestože ho burza po žádosti dvakrát upomenula, burza pro něj neprovede „oznamovanou transakci“.
+3. Dříve než za 60 dní ode dne odeslání žádosti burza toto opatření uplatnit nesmí a platí do dne, kdy součinnost poskytnete.
+4. Při pochybnostech o postupu burzy se obdobně použijí ustanovení daňového řádu o stížnosti.
+
+Podle důvodové zprávy je „oznamovaná transakce“ směna kryptoaktiva za peníze nebo za jiné kryptoaktivum a převod kryptoaktiva jinému uživateli nebo na externí adresu. Vezmeme-li důvodovou zprávu doslova, omezení dopadne na nákup, prodej, směnu i výběr mincí. Jak ho burza technicky zavede, zákon neříká.
+
+Další povinnost burzy, § 15zc: před prvním hlášením finanční správě informovat fyzickou osobu, že se o ní údaje shromažďují a předávají.
+
+Lhůta pro hlášení samotné burzy: do 30. dubna roku následujícího po sledovaném období, první sledovaný rok je 2026, tedy do 30. dubna 2027 (§ 15zg a čl. II návrhu). Směrnice DAC8 podle Finanční správy platí od 1. ledna 2026. ([Aktuální informace k implementaci DAC8](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8))
+
+## Jak se nenechat napálit
+
+1. Žádost otevírejte z adresy, kterou jste napsali sami, ne z odkazu v e-mailu.
+2. V seznamu zákona není heslo, obnovovací fráze ani soukromý klíč. Pokud formulář žádá heslo, obnovovací frázi nebo soukromý klíč, případně platbu „za ověření“, pak to není prohlášení podle zákona.
+3. Pokud formulář žádá něco navíc, zeptejte se oficiální podpory burzy, proč.
+
+## Co jsme už psali a neopakujeme
+
+Hlasování Sněmovny a obecný smysl zákona popisuje článek [Sněmovna schválila DAC8](https://cryptoczechia.com/cs/clanky/snemovna-schvalila-dac8-kryptoburzy-hlaseni-financni-sprava/), směrnici a lhůty z Bruselu text [DAC8: Brusel dal Česku dva měsíce](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/), souvislosti roku [přehled kryptoměn 2026](https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/), daně [průvodce daněmi z kryptoměn](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/). Tady je jen to, co se týká vás jako klienta burzy.
+
+Co jsme neověřovali: jak burza určuje, kdo je rezident, pravidla TIN v jiných státech a co dělá konkrétní burza, když člověk TIN nemá. Další kroky zákona, Senát a podpis prezidenta, najdete na [kartě tisku 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98). Všechny zdroje jsme otevřeli 23. prosince 2026, kartu znovu 26. prosince.
+
+---
+
 ### Podvody o svátcích 2026: SMS o zásilce, falešný bankéř
 URL: https://cryptoczechia.com/cs/clanky/podvody-o-svatcich-2026-sms-telefonaty-krypto/ | Published: 2026-12-26 | Updated: 2026-12-26
 
@@ -11387,6 +11507,66 @@ Bitcoin.org предупреждает: цена биткоина «может �
 - [ČNB: MiCA, три месяца после окончания переходного периода (19.10.2026, на чешском)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 - [Zákony pro lidi: закон № 586/1992 Sb. о подоходном налоге (§ 4, на чешском)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Finanční správa: освобождение доходов от возмездной передачи криптоактивов](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+
+---
+
+### DAC8: что писать бирже в самосертификации и какой TIN
+URL: https://cryptoczechia.com/ru/stati/dac8-samosertifikatsiya-i-tin-birzha/ | Published: 2026-12-27 | Updated: 2026-12-27
+
+Биржа пишет: «Подтвердите налоговое резидентство и укажите TIN». Что именно туда вписывать, и что будет, если отложить? **По закону, который Палата депутатов Чехии приняла 18 декабря 2026 года, в заявление входят: имя, адрес проживания, государство или государства налогового резидентства, TIN для каждого из них, дата и место рождения. Если вы не отвечаете, биржа после двух напоминаний и не раньше чем через 60 дней перестаёт проводить для вас операции, о которых обязана сообщать налоговой.**
+
+> **Коротко.** Закон ещё не вступил в силу: он принят Палатой, а дальше его ждёт Сенат и подпись президента, и на 26 декабря страницы psp.cz об этом не говорят ничего. Поэтому сроки из него пока не обязывают ни вас, ни биржу. Но состав заявления уже известен, и собрать эти данные можно заранее. Заполняйте форму только на сайте биржи, адрес которого вы набрали сами.
+
+Key facts: 5 данных - имя, адрес, государство резидентства, TIN, дата и место рождения; 2 напоминания - после запроса, прежде чем биржа введёт ограничение; 60 дней - не раньше чем с даты отправки запроса; 30.4.2027 - срок первого отчёта биржи налоговой
+
+## Что входит в заявление
+
+Заявление физического лица по приложению 5 к закону 164/2013 Sb. действительно, только если оно подписано или иным образом подтверждено, датировано не позднее дня получения и содержит:
+
+- имя;
+- адрес проживания;
+- государство или государства, резидентом которых вы являетесь;
+- налоговый идентификационный номер (TIN) для каждого такого государства;
+- дату и место рождения.
+
+В чешском тексте это называется «čestné prohlášení», в европейской практике его чаще зовут самосертификацией. Биржа обязана ещё и проверить, что вашим словам можно верить, в том числе по документам, собранным при вашей идентификации.
+
+Что с местом рождения. Депутат Иржи Гавранек предложил его из списка убрать (пункт C10 поправок к законопроекту, документ 98/3). Палата отклонила это 18 декабря: за 51, против 63 (голосование № 643). Приняты были только две технические поправки к ссылкам в другой части закона (голосование № 635, за 119, против никого), на самозаявление они не влияют. Значит, в закон вошёл текст правительственного проекта, и место рождения остаётся в списке. Окончательный текст на psp.cz ещё не выложен, так что это вывод из протокола голосований, а не из готового закона. ([законопроект 98/0](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=0), [поправки 98/3](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=3), [стенограмма 18.12.2026](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm))
+
+## Какой номер считать TIN
+
+Пояснительная записка к закону говорит: нужен налоговый идентификационный номер, выданный государством вашего налогового резидентства. Если вы резидент двух государств, номер нужен по каждому.
+
+Финансовая администрация в ответе иностранцу на вопрос о DIČ от 19 января 2026 года пишет: для налоговых целей физическое лицо идентифицирует rodné číslo (личный номер, который присваивают в Чехии). Если такого номера нет, налоговая выдаёт собственный идентификатор, когда человек в первый раз что-то делает перед налоговой, например подаёт первую декларацию. Это ответ о DIČ, не о DAC8, и какой номер примет форма вашей биржи, мы проверить не могли. Если сомневаетесь, спросите поддержку биржи, не пробуя подставлять номера наугад. Правила для других государств мы не открывали. ([Финансовая администрация, вопрос о DIČ](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/jak-zjistit-dic-zahranicni-osoba-2286))
+
+## До какого числа и что грозит
+
+По приложению 5 для клиентов, которые были у биржи раньше, она должна получить заявление до 1 января 2027 года, а у новых клиентов берёт его при начале отношений. Но чешский закон вступит в силу на следующий день после опубликования, кроме пунктов 20-22 статьи I, которые начнут действовать с 1 января 2028 (статья III проекта; чего они касаются, мы не проверяли), а он ещё не опубликован. До этого параграф 15zb вас не связывает. Что грозит по правилам самой биржи, смотрите в её условиях и в письме.
+
+Что написано в § 15zb:
+
+1. Пользователь обязан оказать бирже нужное содействие.
+2. Если он этого не сделал, хотя биржа дважды напомнила после запроса, биржа не проводит для него операцию, о которой обязана сообщать налоговой (по-чешски «oznamovaná transakce»).
+3. Раньше чем через 60 дней со дня отправки запроса это ограничение вводить нельзя, и оно действует до дня, когда вы поможете.
+4. При сомнениях в действиях биржи применяется жалоба по налоговому кодексу.
+
+По пояснительной записке «oznamovaná transakce» это обмен криптоактива на деньги или на другой криптоактив и перевод криптоактива другому пользователю или на внешний адрес. Если читать записку буквально, под ограничение попадают покупка, продажа, обмен и вывод монет. Как именно биржа его введёт, закон не говорит.
+
+Ещё одна обязанность биржи, § 15zc: до первого сообщения налоговой уведомить физическое лицо, что данные о нём собираются и передаются.
+
+Срок отчёта самой биржи: до 30 апреля года, следующего за отчётным, первый отчётный год 2026, то есть до 30 апреля 2027 (§ 15zg и статья II проекта). Директива DAC8, по словам Финансовой администрации, действует с 1 января 2026 года. ([Aktuální informace k implementaci DAC8](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8))
+
+## Как не попасть к мошенникам
+
+1. Запрос открывайте с адреса, который вы набрали сами, а не по ссылке из письма.
+2. В списке закона нет ни пароля, ни фразы восстановления, ни приватного ключа. Если форма их просит или просит заплатить «за проверку», это не заявление по закону.
+3. Если форма просит что-то сверх списка, спросите официальную поддержку биржи зачем.
+
+## Что мы уже писали и не повторяем
+
+Голосование Палаты и общий смысл закона описаны в статье [Палата одобрила DAC8](https://cryptoczechia.com/ru/stati/chehiya-birzhi-budut-peredavat-dannye-nalogovoj-dac8/), директива и сроки Брюсселя в материале [DAC8: Брюссель дал Чехии два месяца](https://cryptoczechia.com/ru/stati/dac8-chehiya-dva-mesyaca/), контекст года в [обзоре крипты 2026](https://cryptoczechia.com/ru/stati/kripta-v-chehii-itogi-2026-chto-izmenitsya-v-2027/), налоги в [руководстве по налогам с криптовалют](https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/). Здесь только то, что касается вас как клиента биржи.
+
+Что мы не проверяли: как биржа определяет, кто резидент, правила TIN в других государствах и что делает конкретная биржа, если у человека нет TIN. Следующие шаги закона, Сенат и подпись президента, видны в [карточке законопроекта 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98). Все источники открыты 23 декабря 2026 года, карточка ещё раз 26 декабря.
 
 ---
 

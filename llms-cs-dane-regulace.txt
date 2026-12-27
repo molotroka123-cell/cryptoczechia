@@ -71,6 +71,74 @@ Sources:
 
 ---
 
+## DAC8: co napsat burze do čestného prohlášení a jaké TIN
+URL: https://cryptoczechia.com/cs/clanky/dac8-cestne-prohlaseni-a-tin-burza/ | Category: dane | Updated: 2026-12-27
+
+Burza vám píše: „Potvrďte daňovou rezidenci a uveďte TIN.“ Co přesně tam psát a co se stane, když to odložíte? **Podle zákona, který Sněmovna schválila 18. prosince 2026, patří do prohlášení jméno, adresa bydliště, stát nebo státy daňové rezidence, TIN pro každý z nich a datum a místo narození. Když neodpovíte, burza po dvou upomínkách a nejdřív po 60 dnech přestane pro vás provádět transakce, o kterých musí hlásit finanční správě.**
+
+> **Stručně.** Zákon zatím neplatí: Sněmovna ho schválila, dál ho čeká Senát a podpis prezidenta a stránky psp.cz o tom k 26. prosinci nic neuvádějí. Lhůty z něj proto zatím nezavazují ani vás, ani burzu. Obsah prohlášení už ale známe a údaje si můžete připravit předem. Formulář vyplňujte jen na webu burzy, jehož adresu jste napsali sami.
+
+Key facts: 5 údajů - jméno, adresa, stát rezidence, TIN, datum a místo narození; 2 upomínky - po žádosti, než burza zavede omezení; 60 dní - nejdříve od odeslání žádosti; 30. 4. 2027 - lhůta pro první hlášení burzy finanční správě
+
+## Co do prohlášení patří
+
+Čestné prohlášení fyzické osoby podle přílohy č. 5 k zákonu č. 164/2013 Sb. je platné, jen když je podepsáno nebo jinak potvrzeno, datováno nejpozději v den přijetí a obsahuje:
+
+- jméno;
+- adresu bydliště;
+- stát nebo státy, jichž je osoba rezidentem;
+- daňové identifikační číslo (TIN) pro každý takový stát;
+- datum a místo narození.
+
+V evropské praxi se mu častěji říká samocertifikace, v českém textu je to „čestné prohlášení“. Burza navíc musí ověřit, že se na vaše prohlášení dá spolehnout, a to i podle dokladů, které shromáždila při vaší identifikaci.
+
+Jak je to s místem narození. Poslanec Jiří Havránek navrhl, aby se ze seznamu vypustilo (bod C10 pozměňovacích návrhů, tisk 98/3). Sněmovna to 18. prosince zamítla: pro 51, proti 63 (hlasování č. 643). Schváleny byly jen dvě technické opravy odkazů v jiné části zákona (hlasování č. 635, pro 119, proti nikdo), prohlášení se netýkají. Do zákona tedy šlo znění vládního návrhu a místo narození v seznamu zůstává. Konečné znění zatím na psp.cz není, takže jde o závěr z protokolu hlasování, ne z hotového zákona. ([tisk 98/0](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=0), [pozměňovací návrhy 98/3](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=3), [stenozáznam z 18. 12. 2026](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm))
+
+## Které číslo je TIN
+
+Důvodová zpráva k zákonu říká, že jde o daňové identifikační číslo vydané státem vaší daňové rezidence. Jste-li rezidentem dvou států, uvádí se číslo pro každý z nich.
+
+Finanční správa v odpovědi cizinci na dotaz k DIČ z 19. ledna 2026 píše: k identifikaci fyzické osoby pro daňové účely slouží rodné číslo přidělené v České republice. Pokud rodné číslo přiděleno nebylo, použije se identifikátor, který přidělí správce daně, jakmile osoba poprvé něco učiní vůči správci daně, například podá první daňové přiznání. Je to odpověď o DIČ, ne o DAC8, a jaké číslo přijme formulář vaší burzy, jsme ověřit nemohli. Pokud si nejste jisti, zeptejte se podpory burzy a čísla nezkoušejte hádat. Pravidla jiných států jsme neotevřeli. ([Finanční správa, dotaz k DIČ](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/jak-zjistit-dic-zahranicni-osoba-2286))
+
+## Do kdy a co hrozí
+
+Podle přílohy č. 5 má burza u klientů, které měla už dříve, získat prohlášení do 1. ledna 2027, u nových klientů při vzniku vztahu. Český zákon ale nabude účinnosti dnem následujícím po vyhlášení, jen čl. I body 20 až 22 až 1. ledna 2028 (čl. III návrhu; čeho se týkají, jsme neověřovali), a vyhlášen ještě není. Do té doby vás § 15zb nezavazuje. Co hrozí podle pravidel samotné burzy, najdete v jejích podmínkách a v e-mailu.
+
+Co říká § 15zb:
+
+1. Uživatel musí burze poskytnout potřebnou součinnost.
+2. Pokud ji neposkytne, přestože ho burza po žádosti dvakrát upomenula, burza pro něj neprovede „oznamovanou transakci“.
+3. Dříve než za 60 dní ode dne odeslání žádosti burza toto opatření uplatnit nesmí a platí do dne, kdy součinnost poskytnete.
+4. Při pochybnostech o postupu burzy se obdobně použijí ustanovení daňového řádu o stížnosti.
+
+Podle důvodové zprávy je „oznamovaná transakce“ směna kryptoaktiva za peníze nebo za jiné kryptoaktivum a převod kryptoaktiva jinému uživateli nebo na externí adresu. Vezmeme-li důvodovou zprávu doslova, omezení dopadne na nákup, prodej, směnu i výběr mincí. Jak ho burza technicky zavede, zákon neříká.
+
+Další povinnost burzy, § 15zc: před prvním hlášením finanční správě informovat fyzickou osobu, že se o ní údaje shromažďují a předávají.
+
+Lhůta pro hlášení samotné burzy: do 30. dubna roku následujícího po sledovaném období, první sledovaný rok je 2026, tedy do 30. dubna 2027 (§ 15zg a čl. II návrhu). Směrnice DAC8 podle Finanční správy platí od 1. ledna 2026. ([Aktuální informace k implementaci DAC8](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8))
+
+## Jak se nenechat napálit
+
+1. Žádost otevírejte z adresy, kterou jste napsali sami, ne z odkazu v e-mailu.
+2. V seznamu zákona není heslo, obnovovací fráze ani soukromý klíč. Pokud formulář žádá heslo, obnovovací frázi nebo soukromý klíč, případně platbu „za ověření“, pak to není prohlášení podle zákona.
+3. Pokud formulář žádá něco navíc, zeptejte se oficiální podpory burzy, proč.
+
+## Co jsme už psali a neopakujeme
+
+Hlasování Sněmovny a obecný smysl zákona popisuje článek [Sněmovna schválila DAC8](https://cryptoczechia.com/cs/clanky/snemovna-schvalila-dac8-kryptoburzy-hlaseni-financni-sprava/), směrnici a lhůty z Bruselu text [DAC8: Brusel dal Česku dva měsíce](https://cryptoczechia.com/cs/clanky/dac8-cesko-dva-mesice/), souvislosti roku [přehled kryptoměn 2026](https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/), daně [průvodce daněmi z kryptoměn](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/). Tady je jen to, co se týká vás jako klienta burzy.
+
+Co jsme neověřovali: jak burza určuje, kdo je rezident, pravidla TIN v jiných státech a co dělá konkrétní burza, když člověk TIN nemá. Další kroky zákona, Senát a podpis prezidenta, najdete na [kartě tisku 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98). Všechny zdroje jsme otevřeli 23. prosince 2026, kartu znovu 26. prosince.
+
+Sources:
+- [Finanční správa, dotaz k DIČ](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/jak-zjistit-dic-zahranicni-osoba-2286)
+- [Aktuální informace k implementaci DAC8](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
+- [tisk 98/0](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=0)
+- [pozměňovací návrhy 98/3](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=3)
+- [stenozáznam z 18. 12. 2026](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm)
+- [kartě tisku 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
+
+---
+
 ## Dar v penězích nebo kryptoměnách v Česku: kdy je daň nulová, kdy 15 % a jak mince předat bezpečně
 URL: https://cryptoczechia.com/cs/clanky/darovani-penez-a-kryptomen-dan-2026/ | Category: dane | Updated: 2026-12-24
 
@@ -2163,89 +2231,5 @@ Sources:
 - [Seznam Zprávy, 17. 12. 2026: Nejvyšší soud zasáhl proti nekonečnému opakování krátkých...](https://www.seznamzpravy.cz/clanek/ekonomika-byznys-reality-nejvyssi-soud-zasahl-proti-nekonecnemu-opakovani-kratkych-najmu-jasno-ale-neni-323182)
 - [Sreality, 15. 12. 2026: závěrečná data realitního trhu 2026](https://blog.seznam.cz/2026/12/zaverecna-data-vyvoje-na-realitnim-trhu-v-roce-2026-ceny-bytu-narazily-na-strop-narostl-pocet-pokoju-v-nabidce-a-zdrazily-garaze/)
 - [CoinDesk, 19. 12. 2026: Bitcoin nad 47 000 dolary, likvidace shortů za 313 mil.](https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts)
-
----
-
-## Daňové přiznání a kryptoměny: kam co napsat, termíny a evidence
-URL: https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/ | Category: dane | Updated: 2026-12-02
-
-Článek [Daně z kryptoměn v Česku](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/) vysvětluje, **kdy** je prodej kryptoaktiv od daně osvobozen. Tento návod navazuje a řeší praktickou otázku: **když osvobození nevyjde, kam se příjem v daňovém přiznání zapíše a na co si dát pozor.** Vychází výhradně z formulářů a informací Finanční správy a ze zákonů. Není to daňové poradenství; u vyšších částek nebo nejasných situací se vyplatí daňový poradce.
-
-> **Hlavní:** Neosvobozené prodeje kryptoměn jsou u soukromých osob ostatním příjmem podle § 10 a patří do Přílohy č. 2. Odečíst lze prokazatelnou pořizovací cenu, ale jen do výše příjmu. Hodnotu je nutné přepočíst na koruny k okamžiku každé transakce.
-
-Key facts: 3 roky - časový test; 100 000 Kč - hodnotový test za rok; 50 000 Kč - příjmy, od kterých se podává přiznání; 40 mil. Kč - strop
-
-## 1. Nejdřív zjistěte, zda se vás povinnost týká 📋
-
-Postup má tři kroky:
-
-1. **Rozdělte prodeje na osvobozené a neosvobozené.** Příjmy osvobozené podle časového testu (držení déle než 3 roky) nebo hodnotového testu (úhrn příjmů do 100 000 Kč za rok) se do základu daně nezahrnují. Kdy nákup splní tři roky, ukáže [kalkulačka časového testu](https://cryptoczechia.com/cs/kalkulacka-casoveho-testu/). Podrobnosti, výjimky pro stablecoiny typu e-money token a strop 40 milionů najdete v [přehledu daní z kryptoměn](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/).
-2. **Spočítejte příjem z neosvobozených prodejů.** Rozhoduje cena, za kterou jste kryptoaktiva prodali (příjem), ne zisk.
-3. **Ověřte povinnost podat přiznání.** Finanční správa na stránce Obecné informace uvádí, že přiznání musí podat ten, jehož roční příjmy předmět daně přesáhly 50 000 Kč, a také poplatník, který vykazuje daňovou ztrátu. Příjmy od daně osvobozené se do tohoto součtu nepočítají (tak to uvádí i starší informace GFŘ ke kryptoměnám z roku 2022, která tehdy pracovala s jinou hranicí). Zda se na vás konkrétně povinnost vztahuje, si ověřte, zejména pokud máte i jiné příjmy.
-
-## 2. Kam se příjem zapisuje: Příloha č. 2
-
-Pokud nejde o podnikání, jsou příjmy z prodeje kryptoměn podle informace GFŘ **ostatním příjmem podle § 10** zákona o daních z příjmů. (Kdo kryptoměny prodává soustavně jako podnikatel, spadá pod § 7 a situace je jiná; to tento návod neřeší.)
-
-Ostatní příjmy se vyplňují v **Příloze č. 2** k tiskopisu Přiznání k dani z příjmů fyzických osob, v oddílu *Výpočet dílčího základu daně z ostatních příjmů (§ 10 zákona)*. Pro zdaňovací období 2025 jde o tiskopis 25 5405/P2, vzor č. 21. Tabulka má sloupce:
-
-- **Druh příjmů** — před slovním popisem se uvádí předepsané písmeno (např. C – prodej movitých věcí, F – jiné ostatní příjmy),
-- **Příjmy**,
-- **Výdaje**,
-- **Rozdíl** (příjmy minus výdaje),
-- **Kód** (například „z“ pro příjmy ze zdrojů v zahraničí).
-
-Pokyny k formuláři říkají tři důležité věci:
-
-- **Každý druh příjmů se uvádí samostatně.** Prodej kryptoměn tedy nesměšujte například s prodejem nemovitosti.
-- **Ztrátu z jednoho druhu příjmů nelze započítat proti jinému.** Pokud jsou výdaje u druhu příjmů vyšší než příjem, k rozdílu se podle § 10 odst. 4 zákona nepřihlíží; do řádku 208 se výdaje počítají maximálně do výše příjmů.
-- **Souhrn se přenáší dál.** Řádek 209 (dílčí základ daně z ostatních příjmů, tedy ř. 207 minus ř. 208) se převádí do řádku 40 základní části přiznání.
-
-Jaké písmeno druhu příjmu je pro kryptoaktiva „správné“, formulářové pokyny výslovně neuvádějí. GFŘ v informaci z roku 2022 označuje kryptoměny za věc nehmotnou, movitou a zastupitelnou. Volbu popisu proto raději konzultujte s poradcem nebo finančním úřadem.
-
-## 3. Výdaje: co si lze odečíst 🧾
-
-Podle informace GFŘ je u ostatních příjmů daňovým výdajem podle § 10 odst. 5 zákona **cena, za kterou poplatník věc prokazatelně nabyl**. U věci nabyté bezúplatně (dar, dědictví) je výdajem cena určená podle zákona o oceňování majetku ke dni nabytí. Výdaje lze uplatnit **jen do výše příjmu**.
-
-Praktický důsledek: pořizovací cenu musíte umět **doložit** (výpis z burzy, bankovní převod). Zákon ani pokyny k formuláři neurčují metodu pro případ, že jste kupovali v několika dávkách za různé ceny. U takové situace je vhodné zvolit důsledný, zdokumentovaný postup a ověřit ho s poradcem.
-
-## 4. Přepočet na koruny
-
-Podle informace GFŘ musí být v okamžiku transakce hodnota vyjádřena v korunách. Protože kryptoměny nejsou v kurzovním lístku ČNB, použije se **přepočet přes třetí měnu**: například kurz bitcoinu v USD na konkrétní burze se převede na Kč. Příjmy ze zahraničí se podle pokynů k Příloze č. 2 uvádějí přepočtené na koruny. Uložte si, který zdroj kurzu a jaké datum jste použili.
-
-## 5. Co dalšího GFŘ k transakcím uvádí
-
-Informace GFŘ pochází z roku 2022, tedy z doby před novelou z února 2025, proto ji čtěte opatrně:
-
-- **Těžba** sama o sobě zdanitelný příjem nezakládá; zdanitelným příjmem je až zpeněžení vytěžených mincí nebo jejich směna za zboží či služby.
-- **Placení kryptoměnou za zboží nebo služby** je směna nepeněžních plnění a zdanitelný příjem vzniká oběma stranám.
-- **Směna kryptoměny za jinou kryptoměnu** je v téže informaci zdaňována obdobně. Tato informace ale předchází zavedení osvobození z roku 2025 a oficiální materiály uvedené ve Zdrojích aktualizovaný výklad směn podle nové úpravy neobsahují. Postupujte obezřetně.
-
-## 6. Lhůty a způsob podání 📅
-
-Finanční správa uvádí pro zdaňovací období 2025 tyto lhůty:
-
-- **do 1. 4. 2026** — základní tříměsíční lhůta (papírové podání),
-- **do 4. 5. 2026** — čtyřměsíční lhůta pro přiznání podané elektronicky,
-- **do 1. 7. 2026** — šestiměsíční lhůta pro daňového poradce a advokáta (poradce může podat i do základní lhůty).
-
-Daň vypočtená v přiznání je splatná **v poslední den lhůty stanovené pro podání přiznání**. Termíny pro další zdaňovací období se řídí stejným principem; data pro přiznání za rok 2026 shrnuje článek [Daňové přiznání za rok 2026: termíny](https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/), oficiální přehled je na webu Finanční správy. Elektronicky se přiznání podává datovou zprávou, například s ověřením způsobem, kterým se lze přihlásit do datové schránky. Tiskopis lze vytisknout na portálu MOJE daně.
-
-## 7. Evidence, která se vyplatí
-
-- exporty historie obchodů z každé burzy a peněženky,
-- bankovní výpisy k nákupům a prodejům,
-- poznámka o zdroji kurzu a datu použitém při přepočtu,
-- seznam převodů mezi vlastními peněženkami.
-
-Full article: https://cryptoczechia.com/cs/clanky/priznani-k-dani-z-kryptomen-navod/
-
-Sources:
-- [Finanční správa: Obecné informace k dani z příjmů fyzických osob (lhůty, povinnost poda...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/fyzicke-osoby/obecne-informace)
-- [Finanční správa: Příloha č. 2 k přiznání DPFO za rok 2025, tiskopis 5405/P2 vzor č. 21...](https://financnisprava.gov.cz/assets/tiskopisy/5405-P2_21.pdf)
-- [GFŘ: Informace k daňovému posouzení transakcí s kryptoměnami (č. j. 18809/22/7100-40050...](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf)
-- [Finanční správa: Osvobození příjmů z úplatného převodu kryptoaktiv (30. 4. 2026)](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
-- [Finanční správa: Koordinační výbor 04/26, osvobození příjmů z úplatného převodu kryptoa...](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
-- [e-Sbírka: zákon č. 32/2025 Sb.](https://e-sbirka.gov.cz/sb/2025/32)
 
 ---

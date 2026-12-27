@@ -50,6 +50,7 @@ Latest update: 27 December 2026. Authored by the CryptoCzechia editorial team.
 - [How to check whether a crypto service is licensed: MiCA, the ČNB and the CASP register](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/): Check if a crypto exchange or wallet has a valid MiCA license in Czechia: Czech firms in the ČNB JERRS list, other EU firms in the ESMA register.
 - [Crypto in Czechia: 2026 in review and what changes in 2027 (taxes, MiCA, banks, exchanges, scams)](https://cryptoczechia.com/articles/crypto-in-czechia-2026-review-what-changes-2027/): Crypto in Czechia in 2026: taxes, MiCA and the CNB register, DAC8, bitcoin's path in CZK and scams. What changes in 2027, with dates and a January checklist.
 ### Tax
+- [DAC8: what to write in your exchange self-certification and which TIN](https://cryptoczechia.com/articles/dac8-self-certification-tin-crypto-exchange-czechia/): Your exchange asks for a TIN and tax residence. Under the Czech act you give name, address, residence state, TIN, birth date and place. Deadlines and traps.
 - [Tax Return or Annual Settlement: What a Czech Employee Does for 2026](https://cryptoczechia.com/articles/czech-employee-tax-return-or-annual-settlement-2026/): When a Czech employee needs no tax return for 2026, how to ask the employer for the annual settlement by 15 February 2027, and when a return is a must.
 - [What Changes in Czechia on 1 January 2027: 11 Money Changes](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/): All changes in Czechia on 1 January 2027: pay, flat tax CZK 9,661, pensions, vignette, energy bills, EET 2.0, tax credits and what is still undecided.
 - [Pension savings and DIP: send money by 28 Dec for 2026](https://cryptoczechia.com/articles/czech-dip-pension-tax-deduction-deadline-2026/): Tax deduction for 2026 up to 48,000 CZK: money for penzijko and DIP must be credited by 31 Dec 2026. When to send over the holidays and what to check.
@@ -166,6 +167,7 @@ Latest update: 27 December 2026. Authored by the CryptoCzechia editorial team.
 - [Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/): MiCA licence v Česku: jak ověřit licenci kryptoslužby v seznamech CASP ČNB (JERRS) a v registru ESMA.
 - [Krypto v Česku: rok 2026 a co přinese 2027 – daně, MiCA, banky, burzy, podvodníci](https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/): Rok 2026 pro držitele kryptoměn v Česku: daně, MiCA a registr ČNB, DAC8, cena bitcoinu v korunách a podvody. Co se změní v roce 2027 a checklist na leden.
 ### Daně
+- [DAC8: co napsat burze do čestného prohlášení a jaké TIN](https://cryptoczechia.com/cs/clanky/dac8-cestne-prohlaseni-a-tin-burza/): Burza chce TIN a daňovou rezidenci. Podle českého zákona patří do prohlášení jméno, adresa, stát rezidence, TIN, datum a místo narození. Lhůty a pasti.
 - [Daňové přiznání, nebo roční zúčtování: co má udělat zaměstnanec za rok 2026](https://cryptoczechia.com/cs/clanky/danove-priznani-nebo-rocni-zuctovani-zamestnanec-2026/): Kdy zaměstnanec za rok 2026 nemusí podávat přiznání, jak do 15. února 2027 požádat o roční zúčtování a kdy se bez přiznání neobejdete.
 - [Co se mění od 1. ledna 2027: 11 změn pro vaši peněženku](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/): Co se mění od 1. ledna 2027: minimální mzda, paušální daň 9 661 Kč, důchody, dálniční známka, energie, EET 2.0, daňové slevy a co zatím není rozhodnuto.
 - [Penzijko a DIP: do kdy poslat peníze, odpočet až 48 000 Kč](https://cryptoczechia.com/cs/clanky/dip-penzijko-odpocet-do-kdy-poslat-2026/): Odpočet za 2026 až 48 000 Kč: peníze na penzijko a DIP musí být připsány do 31. 12. 2026. Kdy platbu odeslat o svátcích, kolik poslat a co hlídat.
@@ -285,6 +287,7 @@ Latest update: 27 December 2026. Authored by the CryptoCzechia editorial team.
 - [Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/): Лицензия MiCA в Чехии: как проверить лицензию криптосервиса в списках ČNB (JERRS) и в реестре ESMA.
 - [Крипта в Чехии: итоги 2026 и что изменится в 2027 — налоги, MiCA, банки, биржи, мошенники](https://cryptoczechia.com/ru/stati/kripta-v-chehii-itogi-2026-chto-izmenitsya-v-2027/): Итоги 2026 для держателей крипты в Чехии: налоги, MiCA и реестр ЧНБ, DAC8, цена биткоина в кронах, мошенники. Что изменится в 2027 и чек-лист на январь.
 ### Налоги
+- [DAC8: что писать бирже в самосертификации и какой TIN](https://cryptoczechia.com/ru/stati/dac8-samosertifikatsiya-i-tin-birzha/): Биржа просит TIN и налоговое резидентство. По чешскому закону в заявление входят имя, адрес, страна резидентства, TIN, дата и место рождения. Сроки и ловушки.
 - [Декларация или годовой пересчёт у работодателя: что делать работнику в Чехии за 2026 год](https://cryptoczechia.com/ru/stati/deklaraciya-ili-godovoi-pereschet-u-rabotodatelya-chehiya-2026/): Когда работнику в Чехии не нужна декларация за 2026 год, как до 15 февраля 2027 попросить годовой пересчёт у работодателя и когда без декларации не обойтись.
 - [Что меняется в Чехии с 1 января 2027: 11 изменений для кошелька](https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/): Что меняется в Чехии с 1 января 2027: минималка 24 900 Kč, paušální daň 9 661 Kč, пенсии, виньетка, энергия, EET 2.0 и новые налоговые скидки.
 - [Penzijko и DIP: до какого числа вносить за 2026 год](https://cryptoczechia.com/ru/stati/dip-penzijko-vychet-do-kakogo-chisla-2026/): Вычет за 2026 год до 48 000 Kč: деньги на penzijko и DIP должны быть зачислены до 31.12.2026. Когда отправлять в праздники, сколько и на что смотреть.
@@ -388,9 +391,9 @@ Latest update: 27 December 2026. Authored by the CryptoCzechia editorial team.
 - [Обновление курсов](https://cryptoczechia.com/ru/obnovlenie-kursov/): короткие ежедневные обновления рынка на одной странице
 
 ## Modular AI Reference Shards (100–200 KB each, recommended for RAG)
-- [English Guides: Crypto Tax, MiCA Regulation & Research (237 KB)](https://cryptoczechia.com/llms-en-tax-reg.txt)
+- [English Guides: Crypto Tax, MiCA Regulation & Research (235 KB)](https://cryptoczechia.com/llms-en-tax-reg.txt)
 - [English Guides: Markets, Czech Banks, Security & Prague Life (236 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
-- [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (237 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
+- [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (236 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
 - [České průvodce: Trhy, banky, bezpečnost a život v Praze (238 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
 - [Русские гайды: Налоги на крипту, MiCA регулирование и исследования (235 KB)](https://cryptoczechia.com/llms-ru-nalogi-regulirovanie.txt)
 - [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (242 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)

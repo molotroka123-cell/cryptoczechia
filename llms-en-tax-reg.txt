@@ -69,6 +69,72 @@ Sources:
 
 ---
 
+## DAC8: what to write in your exchange self-certification and which TIN
+URL: https://cryptoczechia.com/articles/dac8-self-certification-tin-crypto-exchange-czechia/ | Category: dane | Updated: 2026-12-27
+
+Your exchange writes: "Confirm your tax residence and give your TIN." What exactly goes in, and what happens if you put it off? **Under the act the Czech Chamber of Deputies passed on 18 December 2026, the statement holds your name, home address, the state or states of tax residence, a TIN for each of them, and your date and place of birth. If you do not answer, the exchange, after two reminders and no sooner than 60 days, stops carrying out for you the transactions it must report to the tax office.**
+
+> **In short.** The act is not yet in force: the Chamber has passed it, the Senate and the president's signature are still ahead, and the psp.cz pages say nothing about either as of 26 December. So its deadlines do not yet bind you or the exchange. But the content of the statement is known now, and you can gather the data in advance. Fill in the form only on the exchange's own site, at an address you typed yourself.
+
+Key facts: 5 items - name, address, state of residence, TIN, date and place of birth; 2 reminders - after the request, before the exchange applies a restriction; 60 days - no sooner than from the day the request is sent; 30 Apr 2027 - deadline for the exchange's first report to the tax office
+
+## What goes into the statement
+
+A statement by an individual under Annex 5 to Act No. 164/2013 Coll. is valid only if it is signed or otherwise confirmed, dated no later than the day of receipt, and contains:
+
+- the name;
+- the home address;
+- the state or states of which the person is a resident;
+- the tax identification number (TIN) for each such state;
+- the date and place of birth.
+
+In the Czech text it is called "čestné prohlášení" (a declaration on honour); in European practice it is more often called a self-certification. The exchange must also confirm that your statement can be relied on, including against documents it collected when it identified you.
+
+On the place of birth. MP Jiří Havránek proposed striking it from the list (item C10 of the amendments, print 98/3). The Chamber rejected it on 18 December: 51 for, 63 against (vote no. 643). Only two technical corrections of cross-references in another part of the act were adopted (vote no. 635, 119 for, none against), and they do not touch the self-certification. So the government's text went into the act and the place of birth stays on the list. The final text is not yet on psp.cz, so this is a conclusion from the voting record, not from the finished act. ([print 98/0](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=0), [amendments 98/3](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=3), [stenographic record of 18 Dec 2026](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm))
+
+## Which number counts as a TIN
+
+The explanatory report to the act says it is the tax identification number issued by the state of your tax residence. If you are resident in two states, a number is needed for each.
+
+In its answer of 19 January 2026 to a foreigner asking about the DIČ, the Financial Administration says: for tax purposes an individual is identified by the rodné číslo (birth number) assigned in Czechia. If no rodné číslo has been assigned, the tax administrator assigns its own identifier once the person first deals with the tax office, for example by filing a first tax return. That answer is about the DIČ, not about DAC8, and we could not check which number your exchange's form will accept. If unsure, ask the exchange's support and do not try numbers at random. We did not open the rules of other states. ([Financial Administration, question on the DIČ](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/jak-zjistit-dic-zahranicni-osoba-2286))
+
+## By when, and what is at stake
+
+Under Annex 5 the exchange must obtain the statement from clients it already had by 1 January 2027, and from new clients when the relationship begins. But the Czech act takes effect the day after promulgation, except Article I points 20 to 22, which apply from 1 January 2028 (Article III of the bill; we did not check what they cover), and it has not been promulgated. Until then section 15zb does not bind you. What is at stake under the exchange's own rules is in its terms and in its email.
+
+What section 15zb says:
+
+1. The user must give the exchange the cooperation it needs.
+2. If the user does not, although the exchange sent two reminders after the request, the exchange does not carry out a "reportable transaction" for that user.
+3. The exchange may not apply this before 60 days from the day the request was sent, and it lasts until the day you cooperate.
+4. If you doubt the exchange's conduct, the tax code provisions on complaints apply accordingly.
+
+According to the explanatory report, a "reportable transaction" is an exchange of a crypto-asset for money or for another crypto-asset, and a transfer of a crypto-asset to another user or to an external address. Read literally, the restriction would hit buying, selling, swapping and withdrawing coins. The act does not say how the exchange would apply it.
+
+One more duty of the exchange, section 15zc: before its first report to the tax authority it must tell an individual that data about them is being collected and passed on.
+
+The deadline for the exchange's own report: 30 April of the year after the reporting period, with 2026 as the first reporting year, so by 30 April 2027 (section 15zg and Article II of the bill). The DAC8 directive, according to the Financial Administration, has applied since 1 January 2026. ([Aktuální informace k implementaci DAC8](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8))
+
+## How to avoid scammers
+
+1. Open the request from an address you typed yourself, not from a link in an email.
+2. The list in the act holds no password, no recovery phrase and no private key. If a form asks for them, or asks you to pay "for verification", it is not the statement the act describes.
+3. If a form asks for anything beyond the list, ask the exchange's official support why.
+
+## What we already wrote and do not repeat
+
+Full article: https://cryptoczechia.com/articles/dac8-self-certification-tin-crypto-exchange-czechia/
+
+Sources:
+- [Financial Administration, question on the DIČ](https://app.fs.gov.cz/dotazy-verejnosti/dotaz/jak-zjistit-dic-zahranicni-osoba-2286)
+- [Aktuální informace k implementaci DAC8](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
+- [print 98/0](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=0)
+- [amendments 98/3](https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=3)
+- [stenographic record of 18 Dec 2026](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm)
+- [page of print 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
+
+---
+
 ## Gifting money or crypto in Czechia: when tax is zero, when it is 15%, and how to hand coins over safely
 URL: https://cryptoczechia.com/articles/gifting-money-or-crypto-czech-tax-2026/ | Category: dane | Updated: 2026-12-24
 
@@ -2213,102 +2279,5 @@ Sources:
 - [print 98 page](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
 - [transcript](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm)
 - [final vote](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)
-
----
-
-## Czech flat tax 2027 and self-employed contributions: what you pay, how to join by 11 January, when it pays off
-URL: https://cryptoczechia.com/articles/czech-flat-tax-2027-self-employed-contributions/ | Category: dane | Updated: 2026-12-21
-
-Tuesday 5 January 2027, Prague, Žižkov. Tomáš finishes his coffee and opens the spreadsheet he kept all last year: his programming invoices add up to CZK 1.2 million. A colleague told him last week, "just take the flat tax and relax." But Tomáš has three numbers in his head that will not line up: 9,661, 16,745 and 27,139. And a deadline he thinks is 10 January. That is a Sunday. Get it wrong by a single day and he pays for a whole year in a way he did not choose.
-
-This guide is for everyone in Tomáš's position: freelancers, sole traders, students with side income, employees thinking about a trade licence, and foreigners who are new to Czechia.
-
-**What you will learn:**
-
-- exactly what the three flat-tax bands cost in 2027 and what is inside the monthly payment,
-- why the right deadline is **Monday 11 January 2027**, not the 10th,
-- who cannot join even if they want to,
-- what you would pay without the flat tax (2027 minimum advances) and the profit level where it starts to pay off,
-- three worked examples: a programmer, an employee with a side business and a student,
-- what happens if you exceed the income limit, the rules for foreigners and how crypto fits in,
-- what the bitcoin price did over the weekend and what to do before CoinEx closes withdrawals on 22 December.
-
-*This is general information, not tax advice. The examples are simplified models; for complicated cases talk to an accountant or tax adviser.*
-
-## 🧾 What the flat tax is, without the legal jargon
-
-Normally a self-employed person pays three things separately: income tax, advances for social insurance (ČSSZ) and advances for health insurance (the health insurer). After the year ends they file a tax return and statements and pay the difference. The flat tax (the law calls it the paušální režim, sections 2a and 7a of the Income Tax Act) combines all of this into **one monthly payment to the tax office**. The office splits it between tax, pension insurance and health insurance. No annual top-ups and no statements for ČSSZ and the insurer, as long as you meet the conditions.
-
-The catch? You pay the same whether last year brought CZK 300,000 or CZK 900,000. A good year adds nothing and a bad year takes nothing away. It is like an unlimited phone plan: great if you talk a lot, expensive if you rarely call.
-
-Under section 7a the tax equals the flat tax, which is the number of months in the regime multiplied by the monthly advance of your chosen band. Real expenses do not come into it at all.
-
-## 💶 The three bands for 2027: exact numbers
-
-The Financial Administration published the amounts on 3 December 2026. The band is chosen by your income from self-employment **in the previous year** (for 2027 that means 2026).
-
-| Band | Total per month | Income tax | Pension insurance | Health insurance | Per year |
-|---|---|---|---|---|---|
-| I | **CZK 9,661** | CZK 100 | CZK 6,073 | CZK 3,488 | CZK 115,932 |
-| I with "EET OFF" | **CZK 11,061** | CZK 1,500 | CZK 6,073 | CZK 3,488 | CZK 132,732 |
-| II | **CZK 16,745** | CZK 4,963 | CZK 8,191 | CZK 3,591 | CZK 200,940 |
-| III | **CZK 27,139** | CZK 9,320 | CZK 12,527 | CZK 5,292 | CZK 325,668 |
-
-Bands II and III are unchanged from this year. Band I rises from CZK 9,162 (what is paid in 2026 after the retroactive July cut; before that it was CZK 9,984) to CZK 9,661. The CZK 499 monthly difference goes almost entirely to pension insurance and the health-insurance minimum.
-
-### Which band you belong to
-
-It depends on your income from self-employment in 2026 (income, not profit). According to the Financial Administration and section 2a(5):
-
-- **Band I:** income up to CZK 1,000,000 regardless of the activity. Up to CZK 1,500,000 if at least 75% of income comes from activities with flat-rate expenses of 80% or 60%. Up to CZK 2,000,000 if at least 75% comes from activities with 80% expenses.
-- **Band II:** up to CZK 1,500,000 regardless of the activity, or up to CZK 2,000,000 if at least 75% of income comes from activities with 80% or 60% expenses.
-- **Band III:** up to CZK 2,000,000 regardless of the activity.
-
-The expense percentages are in section 7(7): 80% for agriculture, forestry, water management and crafts, 60% for other trades, 40% for other self-employment (for example liberal professions and copyright) and 30% for renting out business property. The limits are upper limits only. If you qualify for a lower band you may choose a higher one, but that is just being needlessly generous to the state.
-
-One important point: **the band does not change during the year.** You choose it once a year.
-
-## 📅 The deadline: why 11 January, not 10
-
-You will often hear "by 10 January". The deadline really is counted from the tenth day of the tax period. But 10 January 2027 is a **Sunday**. Under the Tax Procedure Code, when the last day of a deadline falls on a weekend or holiday it moves to the next working day. The Financial Administration confirmed this in its press release of 3 December 2026: **Monday 11 January 2027**.
-
-It applies to four things:
-
-1. joining the regime,
-2. leaving voluntarily,
-3. changing band,
-4. the notice of a different flat-tax amount (see below, the chapter on exceeding the limit).
-
-And also to signing up for the EET OFF variant.
-
-**Watch out: the deadline cannot be restored.** The Financial Administration says a late notice of band change has no effect. If you realise on 12 January that you needed another band, you pay the old one all year. No "sorry, I was in the mountains".
-
-**If you are already in the regime and change nothing,** you file nothing. Your band stays, and the first payment for January 2027 must be on the tax office's account by **20 January 2027**. Every later one by the 20th of the month.
-
-**If you start a business during the year,** you file the notice no later than the day the activity starts, and the regime applies from the first day of the month in which you began (section 2a(2)).
-
-## 🚫 Who cannot join, even if they want to
-
-This is where most people drop out. The section 2a conditions in brief:
-
-Full article: https://cryptoczechia.com/articles/czech-flat-tax-2027-self-employed-contributions/
-
-Sources:
-- [Financial Administration: Paušální daň 2027, nové zálohy a možnost EET OFF (press relea...](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
-- [Financial Administration: information on the flat tax for 2025, 2026 and 2027](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
-- [ČSSZ: key social security data for 2027](https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
-- [Act No. 586/1992 Coll. on income taxes, sections 2a and 7a](https://www.zakonyprolidi.cz/cs/1992-586)
-- [Act No. 589/1992 Coll. on social security contributions, section 5b](https://www.zakonyprolidi.cz/cs/1992-589)
-- [EET: information on EET 2.0 and EET OFF](https://eet.gov.cz/)
-- [MOJE daně tax portal (electronic filing)](https://adisspr.mfcr.cz/dpr/)
-- [CNB: press release on the test portfolio of digital assets (13 Nov 2025)](https://www.cnb.cz/en/cnb-news/press-releases/The-CNB-creates-a-test-portfolio-of-digital-assets/)
-- [CNB Lab: Digital Assets Pilot (as of 20 Dec 2026)](https://www.cnb.cz/cs/ekonomicky-vyzkum/cnb-lab/digital-assets-pilot/)
-- [CNB: the first test portfolio of digital assets (CNBlog)](https://www.cnb.cz/cs/o_cnb/cnblog/Prvni-testovaci-portfolio-digitalnich-aktiv-v-CNB/)
-- [CNB: Aleš Michl, Engaging with bitcoin does not mean endorsing it (Central Banking, 29...](https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Ales-Michl-Engaging-with-bitcoin-does-not-mean-endorsing-it/)
-- [CNB: central bank digital currencies (CBDC)](https://www.cnb.cz/cs/platebni-styk/digitalni-penize-centralnich-bank-cbdc/)
-- [CNB: MiCA, the CNB granted crypto licences to 11 entities (1 Jul 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
-- [CNB: end of the MiCA transitional period on 1 Jul 2026 (15 Jun 2026)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [Act No. 31/2025 Coll. on digital finance](https://www.zakonyprolidi.cz/cs/2025-31)
-- [ÚZSVM: bitcoin in auction](https://uzsvm.gov.cz/bitcoin)
 
 ---
