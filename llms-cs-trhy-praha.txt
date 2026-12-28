@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-27. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-28. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
 URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
@@ -255,6 +255,70 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesku](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Banka mění poplatky od ledna: kdy jde zrušit účet zdarma a do kdy
+URL: https://cryptoczechia.com/cs/clanky/banka-meni-poplatky-od-ledna-jak-zrusit-ucet-zdarma/ | Category: banky | Updated: 2026-12-28
+
+Banka vám poslala nový sazebník od 1. ledna a vy nevíte, jestli z ní jde odejít bez poplatku. **Jde to jen za podmínek: banka vám změnu navrhla předem, ve smlouvě stojí, že mlčení znamená souhlas, a vy ji do 31. prosince odmítnete a smlouvu vypovíte. Smlouva pak končí hned, bez výpovědní doby a bez poplatku za výpověď. Ne každá změna toto právo dává, UniCredit například píše, že u části svých změn ne.**
+
+> **Hlavní věc:** právo odejít zdarma dává § 152 odst. 4 zákona č. 370/2017 Sb., o platebním styku, ve spojení s odst. 3. Datum 31. prosince platí pro banku, která mění podmínky od 1. ledna. Banka s jiným datem má jiný poslední den, takže se řiďte oznámením, které přišlo vám.
+
+Key facts: 2 měsíce - nejpozději tolik dopředu musí banka změnu navrhnout; 31. 12. 2026 - poslední den pro změnu od 1. 1. 2027; 1 měsíc - nejdelší výpovědní doba při běžném zrušení účtu; 6 měsíců - jen u kratší smlouvy smí banka chtít úplatu za výpověď
+
+## Co říká zákon
+
+Všechno je v § 152 zákona o platebním styku ([znění zákona 370/2017 Sb.](https://www.zakonyprolidi.cz/cs/2017-370)):
+
+- Banka musí změnu smlouvy navrhnout na trvalém nosiči dat nejpozději 2 měsíce před dnem, kdy má změna začít platit (odst. 1). Trvalým nosičem dat zákon rozumí jakýkoli nástroj, který uživateli umožňuje uchovat informace určené jemu osobně a znovu je zobrazit v nezměněné podobě (§ 2 odst. 3 písm. h). Informace musí přijít v češtině nebo v jazyce, na kterém jste se dohodli (§ 131 odst. 3).
+- Bylo-li sjednáno, že mlčení znamená souhlas, považuje se změna za přijatou, jestliže ji do dne účinnosti neodmítnete. Banka vám to ale musí v návrhu napsat a informovat vás o právu smlouvu vypovědět (odst. 3).
+- Když změnu odmítnete, můžete smlouvu přede dnem účinnosti změny vypovědět bezúplatně a s okamžitou účinností (odst. 4).
+
+Z toho plyne pravidlo: poslední den je den před účinností. Banka, která mění sazebník od 1. ledna, vám nechává čas do 31. prosince. Banka, která ho mění od 1. února, do 31. ledna.
+
+Tyto paragrafy mají ve znění platném od 1. ledna 2027 stejný text jako dnes, porovnali jsme obě znění slovo od slova.
+
+## Ne každá změna dává toto právo
+
+Je to vidět na dokumentu samotné banky. UniCredit Bank rozdělila [přehled změn sazebníku pro fyzické osoby k 1. 1. 2027](https://www.unicreditbank.cz/content/dam/cee2020-pws-cz/cz-dokumenty/dokumenty-produkty/sazebniky/Sazebnik-FO-01012027-prehled-zmen.pdf) na dvě části. První se jmenuje „změny, které mají dopad na práva a povinnosti klientů“. O druhé, „ostatních změnách“, banka píše, že „nezakládají právo odmítnout navrhovanou změnu ani ukončit smlouvu z důvodu této změny“. Jsou to slova banky, ne zákona. Přesto je dobré vědět, ve které části leží to, co vás zasáhlo, ještě než napíšete dopis.
+
+Pár řádků z první části:
+
+| Položka | Dosud | Od 1. 1. 2027 |
+|---|---|---|
+| Konto KOMPLET, výběr z bankomatu jiného provozovatele v ČR | 2 výběry zdarma | 45 Kč |
+| Konto EXKLUSIVE, totéž | 4 výběry zdarma | 45 Kč |
+| Debit Standard a Debit Dětská karta, převydání po ztrátě, krádeži nebo poškození | nová položka | 200 Kč |
+
+Konto KOMPLET a Konto EXKLUSIVE jsou v dokumentu v kapitole o produktech, které banka už aktivně nenabízí, takže jde o dlouholeté klienty. Jinou banku neuvádíme, protože vlastní stránku banky s datem od 1. ledna jsme našli jen u UniCredit.
+
+## Co udělat dřív, než účet zrušíte
+
+1. Otevřete nový účet dřív, než zavřete starý. Výplata, trvalé příkazy a inkasa musí mířit na nový.
+2. Zjistěte, co k účtu visí: karta, kreditka, povolený debet, spoření. Banka může chtít závazky nejdřív vyrovnat.
+3. Pošlete odmítnutí a výpověď tak, aby je banka měla nejpozději 31. prosince. Jakým způsobem je přijímá, najdete v jejích podmínkách, zákon o tom v § 152 mlčí. Kopii si nechte.
+4. Napište číslo účtu, na který má banka poslat zůstatek.
+
+## Vzor dopisu
+
+> Věc: Odmítnutí změny rámcové smlouvy a výpověď
+>
+> Dobrý den, dne [datum] jsem obdržel(a) váš návrh změny sazebníku s účinností od 1. 1. 2027. Tento návrh odmítám. Podle § 152 odst. 4 zákona č. 370/2017 Sb., o platebním styku, vypovídám rámcovou smlouvu k účtu č. [číslo účtu] bezúplatně a s okamžitou účinností. Výpověď doručuji přede dnem účinnosti změny. Zůstatek prosím převeďte na účet č. [číslo nového účtu] a ukončení smlouvy mi potvrďte.
+>
+> [Jméno a příjmení, datum, podpis nebo přihlášení do bankovnictví]
+
+## Když to nestihnete do 31. prosince
+
+Zbývá obecné právo z § 153: smlouvu můžete vypovědět kdykoli a výpovědní doba nesmí být delší než 1 měsíc. Úplatu za výpověď smí banka chtít jen tehdy, když smlouva trvala méně než 6 měsíců a úplata odpovídá jejím skutečným nákladům. Platíte-li za účet pevnou částku za období, podle § 155 si banka při výpovědi nechá jen poměrnou část za dobu do zániku smlouvy. Hned a bez výhrad už to nepůjde, ale drahý odchod zákon nepřipouští.
+
+## Co zákon neurčuje
+
+Co banka udělá, když změnu odmítnete a smlouvu přesto nevypovíte, je v jejích podmínkách a do zákona to nepíšeme. Než dopis odešlete, otevřete si své oznámení a najděte v něm den účinnosti a větu o právu smlouvu vypovědět. Na stejné téma: [co se mění od 1. ledna 2027 v penězích](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/), [platby o svátcích](https://cryptoczechia.com/cs/clanky/platby-o-svatcich-2026-prevody-okamzite-platby/), [český účet pro cizince](https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/) a [podvody o svátcích](https://cryptoczechia.com/cs/clanky/podvody-o-svatcich-2026-sms-telefonaty-krypto/). Zprávu o změně sazebníku otevírejte jen v bankovnictví, jehož adresu jste si sami napsali do prohlížeče, ne z odkazu v SMS.
+
+Sources:
+- [znění zákona 370/2017 Sb.](https://www.zakonyprolidi.cz/cs/2017-370)
+- [přehled změn sazebníku pro fyzické osoby k 1. 1. 2027](https://www.unicreditbank.cz/content/dam/cee2020-pws-cz/cz-dokumenty/dokumenty-produkty/sazebniky/Sazebnik-FO-01012027-prehled-zmen.pdf)
 
 ---
 
@@ -2283,65 +2347,5 @@ Sources:
 - [Evropská centrální banka (ECB): Analýza tržní struktury a likvidity digitálních aktiv](https://www.ecb.europa.eu/)
 - [Kaiko Research: Analýzy mikrostruktury a intradenní likvidity Bitcoinu](https://research.kaiko.com/)
 - [CME Group](https://investor.cmegroup.com/news-releases/news-release-details/cme-group-launch-247-cryptocurrency-futures-and-options-trading)
-
----
-
-## Ověřená krypto data v roce 2026: jak poznat reálný obchodní obrat od wash tradingu a falešných výsledků
-URL: https://cryptoczechia.com/cs/clanky/overena-krypto-data-obrat-vysledky-metriky-2026/ | Category: trhy | Updated: 2026-12-09
-
-**Na trzích s digitálními aktivy patří uváděné objemy obchodů a virální screenshoty zisků k nejčastěji zkreslovaným údajům a bez jasné metodiky je běžný čtenář od reality téměř nerozezná.** Recenzovaná studie americké organizace National Bureau of Economic Research (NBER) zjistila, že na neregulovaných platformách tvoří umělý *wash trading* v průměru přes 70 % vykazovaného spotového obratu, zatímco vytržené grafy výsledků systematicky zamlčují propady, poplatky i ztrátová období.
-
-![Finanční analytik kontrolující aktuální tržní obrat, časová razítka a hloubku knihy objednávek](img:market-data-volume-2026 "Institucionální audit dat ověřuje přesná časová razítka, hloubku knihy objednávek a výsledky po započtení poplatků místo neověřených screenshotů. Ilustrační foto.")
-
-## 🔎 Jak poznat reálný spotový a derivátový obrat od wash tradingu?
-
-*Wash trading* znamená, že stejný subjekt, nebo interní bot obchodní platformy, opakovaně nakupuje a prodává aktivum sám sobě, aby vytvořil iluzi vysokého obratu. Protože kryptotrh nemá jednotnou konsolidovanou pásku jako regulované akciové burzy, samotné číslo „24h objem“ bez kontextu nic nedokazuje.
-
-Analytici tržních dat oddělují skutečnou likviditu od umělého obratu pomocí tří křížových kontrol:
-
-- **Poměr hloubky knihy objednávek k obratu:** Skutečný trh s denním obratem 500 milionů dolarů má hlubokou knihu čekajících objednávek v pásmu 1–2 % od střední ceny. Obrovský vykazovaný obrat při tenké knize objednávek a širokém spreadu je typickým znakem wash tradingu.
-- **Rozdělení velikosti obchodů (Benfordův zákon):** Reálné objednávky se přirozeně shlukují kolem kulatých částek (např. 100 USD, 1 000 USD, 0,1 BTC). Syntetičtí boti často generují rovnoměrně náhodné velikosti obchodů v pravidelných intervalech i v nočních hodinách.
-- **Soulad s otevřeným zájmem (open interest) u derivátů:** U perpetual futures se reálné skoky objemu propisují do změn otevřeného zájmu, sazeb financování a globálních referenčních cen, nikoli do izolovaných tisků bez dopadu na zbytek trhu.
-
-## Proč neověřené „screenshoty zisků“ a zpětné testy klamou čtenáře?
-
-Obrázky s nápisem „+340 % ROE“ na sociálních sítích jsou udělané tak, aby skryly riziko. Zkreslují realitu třemi základními způsoby:
-
-1. **Zkreslení výběrem (survivorship bias):** Autor může otevřít deset vysoce pákových pozic na různých účtech, zveřejnit jedinou ziskovou kartičku a zbylých devět zlikvidovaných účtů smazat.
-2. **Nerealizované ROE vs. celkový kapitál:** Zisk +200 % na 20násobné páce při riskování 1 % účtu znamená pro celé portfolio jen +2 %, přičemž jediná likvidace smaže týdny drobných zisků. Rizika pákového obchodování rozebírá náš článek [páka a likvidace na krypto trzích](https://cryptoczechia.com/cs/clanky/paka-a-likvidace-lekce-z-listopadu/).
-3. **Přeučení zpětných testů (overfitting):** Historické simulace doladěné na minulá data bez započtení poplatků a skluzu ceny ukazují hladkou křivku, která v reálném provozu okamžitě selhává.
-
-Pokud se neověřené sliby výsledků spojí s placenými „VIP skupinami“ nebo garancí výnosu, často jde o přímý podvod. Přehled varovných signálů najdete v průvodci [kryptopodvody v Česku: jak je poznat](https://cryptoczechia.com/cs/clanky/kryptopodvody-jak-je-poznat/) a oprávnění každé služby v EU si ověříte podle návodu [jak ověřit licenci kryptoslužby podle MiCA](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/).
-
-## 📊 Jakých 5 institucionálních metrik dokazuje, že čísla jsou reálná?
-
-Podle standardů **Global Investment Performance Standards (GIPS)** a evropských pravidel integrity trhu **MiCA** se důvěryhodnost tržních dat a deklarovaných výsledků posuzuje podle pěti ověřitelných metrik:
-
-| Institucionální metrika | Co skutečně prokazuje | Typický varovný signál | Ověřitelný standard |
-| --- | --- | --- | --- |
-| **1. Reálný obrat a hloubka** | Trh dokáže absorbovat pokyny bez deformace | Vysoký 24h objem při mělké 1% hloubce knihy | Křížová kontrola s referenčními indexy a 1–2% hloubkou |
-| **2. Out-of-sample testování** | Metodika funguje na dosud neviděných datech | Parametry vyladěné jen na minulém býčím trhu | Walk-forward validace nebo živá auditovaná historie |
-| **3. Maximální propad (MDD)** | Největší ztráta od vrcholu ke dnu | Ukazování celkového výnosu bez 50%+ propadů | Kompletní kapitálová křivka včetně doby zotavení |
-| **4. Po poplatcích a skluzu** | Realistický výsledek po tržních nákladech | Teoretické plnění za středovou cenu s 0% poplatky | Započtení poplatků, sazeb financování a reálného spreadu |
-| **5. Aktuálnost a časová razítka** | Kurzy a záznamy jsou čerstvé a nezměněné | Zastaralá data v mezipaměti nebo oříznuté obrázky | Časová razítka UTC (ISO-8601), latence feedu, neměnné logy |
-
-## Proč je v roce 2026 klíčová aktuálnost dat (data freshness)?
-
-Na rychle se měnících trzích zkresluje i minutové zpoždění kurzu nebo tabulka uložená v mezipaměti ze včerejška reálné náklady na spread, likvidační úrovně i rozdíly mezi trhy. Než jakémukoli krypto přehledu uvěříte, zkontrolujte tři znaky čerstvosti: viditelné **časové razítko v UTC**, transparentní **zdroj a metodiku agregace** a jasné odlišení **živých dat** od denních uzávěrek. Živé kurzy v korunách ukazuje naše stránka [kurzy kryptoměn](https://cryptoczechia.com/cs/kurzy-kryptomen/) a poplatky do jakéhokoli výnosu vrátí [kalkulačka zisku z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-zisku-kryptomeny/).
-
-*Tento článek má pouze vzdělávací a informativní charakter a nepředstavuje investiční poradenství ani finanční doporučení.*
-
-## Zdroje
-
-- [NBER Working Paper 30783: Crypto Wash Trading (Cong, Li, Tang, Yang)](https://www.nber.org/papers/w30783)
-- [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
-- [Evropský orgán pro cenné papíry a trhy (ESMA): Pravidla integrity trhu MiCA](https://www.esma.europa.eu/)
-- [Kaiko Research: Metodika měření tržních dat a likvidity](https://research.kaiko.com/)
-
-Sources:
-- [NBER Working Paper 30783: Crypto Wash Trading (Cong, Li, Tang, Yang)](https://www.nber.org/papers/w30783)
-- [Evropský orgán pro cenné papíry a trhy (ESMA): Pravidla integrity trhu MiCA](https://www.esma.europa.eu/)
-- [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
-- [Kaiko Research: Metodika měření tržních dat a likvidity](https://research.kaiko.com/)
 
 ---

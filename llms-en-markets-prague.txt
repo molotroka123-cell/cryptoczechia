@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Markets, Czech Banks, Security & Prague Life
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-27. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-28. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not
 URL: https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/ | Category: trhy | Updated: 2026-12-05
@@ -249,6 +249,45 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesk](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Czech bank changes fees from January: when you can close your account for free
+URL: https://cryptoczechia.com/articles/bank-fee-change-january-2027-close-account-free/ | Category: banky | Updated: 2026-12-28
+
+Your bank sent a new price list from 1 January and you wonder whether you can leave without a fee. **You can, but only on conditions: the bank proposed the change in advance, the contract says silence means consent, and you reject it and terminate by 31 December. The contract then ends at once, with no notice period and no termination fee. Not every change gives this right: UniCredit, for one, says that for part of its changes it does not.**
+
+> **Key point:** the right comes from section 152(4) of the Czech Payment Act, no. 370/2017, read together with subsection (3). "31 December" fits a bank that changes its terms on 1 January. A bank with another date has another last day, so go by the notice you received.
+
+Key facts: 2 months - minimum notice a bank must give before a change; 31.12.2026 - last day for a change from 1.1.2027; 1 month - longest notice period for an ordinary closure; 6 months - only a shorter contract allows a termination fee
+
+## What the law says
+
+Section 152 of the [Payment Act (370/2017, in Czech)](https://www.zakonyprolidi.cz/cs/2017-370) has three rules. The bank must propose a change on a durable medium at least 2 months before it starts (1). The law defines that as any tool that lets you keep information addressed to you personally and reproduce it unchanged (section 2(3)(h)), and the information must come in Czech or a language you agreed on (section 131(3)). If the contract says silence means consent, the change counts as accepted unless you reject it before it starts, and the bank must say so in its proposal and tell you about your right to terminate (3). If you reject it, you may terminate before the effective date, free and with immediate effect (4).
+
+So the last day is the day before the change. A bank changing prices from 1 February gives you until 31 January. The text of these sections is identical in the version valid from 1 January 2027; we compared both.
+
+## Not every change gives you this right
+
+UniCredit Bank splits its [overview of changes for 1 January 2027](https://www.unicreditbank.cz/content/dam/cee2020-pws-cz/cz-dokumenty/dokumenty-produkty/sazebniky/Sazebnik-FO-01012027-prehled-zmen.pdf) into two parts. The first is "changes that affect the rights and obligations of clients". About the second, "other changes", the bank writes that they "do not give a right to reject the proposed change or to end the contract because of it". Those are the bank's words, not the law's, but check which part your item sits in before you write.
+
+From the first part: Konto KOMPLET (2 free withdrawals at other operators' ATMs in the Czech Republic) and Konto EXKLUSIVE (4 free withdrawals) move to 45 CZK, and reissuing a Debit Standard or children's card after loss, theft or damage becomes a new item at 200 CZK. Both accounts are listed among products the bank no longer actively offers. We found a bank's own page with the 1 January date only for UniCredit, so no other bank is named.
+
+## What to do
+
+Open the new account first and move salary and standing orders. Check what hangs on the old one (card, credit card, overdraft, savings). Send the termination so the bank has it by 31 December; how it accepts it is in its terms, the law does not say. Keep a copy. The bank expects Czech:
+
+> Dobrý den, dne [date] jsem obdržel(a) váš návrh změny sazebníku s účinností od 1. 1. 2027. Tento návrh odmítám. Podle § 152 odst. 4 zákona č. 370/2017 Sb., o platebním styku, vypovídám rámcovou smlouvu k účtu č. [account number] bezúplatně a s okamžitou účinností. Výpověď doručuji přede dnem účinnosti změny. Zůstatek prosím převeďte na účet č. [new account number] a ukončení smlouvy mi potvrďte.
+
+## If you miss the date
+
+Section 153 still lets you terminate at any time, with a notice period of at most 1 month. The bank may charge a termination fee only if the contract ran less than 6 months and the fee matches its real costs. For a fixed fee per period, section 155 lets the bank keep only the share up to the end of the contract.
+
+See also [what changes on 1 January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/), [bank accounts for foreigners](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/) and [holiday scams](https://cryptoczechia.com/articles/czech-holiday-scams-2026-sms-calls-crypto/). Open the notice only inside the banking app you typed in yourself, never from an SMS link.
+
+Sources:
+- [Payment Act (370/2017, in Czech)](https://www.zakonyprolidi.cz/cs/2017-370)
+- [overview of changes for 1 January 2027](https://www.unicreditbank.cz/content/dam/cee2020-pws-cz/cz-dokumenty/dokumenty-produkty/sazebniky/Sazebnik-FO-01012027-prehled-zmen.pdf)
 
 ---
 
@@ -2383,39 +2422,5 @@ Sources:
 - [Policie ČR – a "child" asking for money](https://archiv.policie.gov.cz/clanek/jak-se-zachovat-kdyz-vam-pise-dite-o-penize.aspx)
 - [ČTÚ – anti-spoofing measures and number 7726](https://ctu.gov.cz/opatreni-uradu-proti-spoofingu-funguji-blokovany-jsou-miliony-hovoru-mesicne-pocet-podvodu-klesa)
 - [Exekutorská komora ČR](https://ekcr.cz/aktuality/2024/05/24/podvodne-sms-upozorneni)
-
----
-
-## How to check a landlord and apartment ownership for free in the Czech Land Registry (ČÚZK) in 2 minutes
-URL: https://cryptoczechia.com/articles/how-to-check-landlord-czech-land-registry-cuzk-free/ | Category: praha | Updated: 2026-12-07
-
-**In the Czech Republic, anyone can check online, for free and without registration, who legally owns a specific apartment or building.** The official Czech Land Registry portal (**nahlizenidokn.cuzk.cz**) takes two minutes to use and shows who is recorded as the owner before you send a single crown. It does not verify the identity of the person you are dealing with, and it cannot tell you whether a sublease is allowed.
-
-## 🔍 How do I check apartment ownership in the Czech Land Registry for free?
-
-Go to the official [ČÚZK Land Registry Lookup (nahlizenidokn.cuzk.cz)](https://nahlizenidokn.cuzk.cz/), choose **Search Building** (*Vyhledat budovu*) or **Search Unit** (*Vyhledat jednotku*), and enter the city, street and house/unit number. After solving the simple verification code, the title deed (*List vlastnictví*) displays the legal owner's name or housing cooperative.
-
-## What red flags should you check before paying a deposit?
-
-- **Name match:** the landlord's name on the lease (and on their photo ID) must match the owner listed in ČÚZK. If someone else is signing, ask for a notarised power of attorney or written consent from the owner for subletting. Consent is usually not needed when the tenant lives in the flat permanently and sublets only a part of it (Section 2274 of the Civil Code).
-- **Cooperative flat (*družstevní byt*):** if the listed owner is a housing cooperative (*bytové družstvo*), ask for the cooperative's written approval of the sublease.
-- **Restrictions (*Omezení vlastnického práva*):** check for active enforcement proceedings (*exekuce*) or foreclosure notices, which can put your tenancy at risk.
-
-Other tricks to watch for when you send money, such as swapped QR payment codes and fake calls from "the bank", are covered in our guide to [QR, address-poisoning and fake bank scams](https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/). More warnings are collected in our [security section](https://cryptoczechia.com/category/security/).
-
-## 💰 What is the legal rent deposit limit in the Czech Republic?
-
-Under Section 2254 of the Czech Civil Code, a residential security deposit (*kauce*) cannot exceed **three months' base rent** (excluding utility advances), and you are legally entitled to statutory interest when the deposit is returned. For trusted rental portals and other everyday rules, see [where to find housing in the Czech Republic](https://cryptoczechia.com/articles/where-to-find-housing-czech-republic-property-websites/) and [5 hidden money traps in Czechia (2026)](https://cryptoczechia.com/articles/5-hidden-money-traps-czechia-2026-exchanges-rent-atms-tax/). If you are still setting up an account to pay rent from, see [Czech bank accounts for foreigners](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/).
-
-*This article is for information only and does not constitute legal advice.*
-
-## Sources
-
-- [ČÚZK: Official Czech Land Registry Public Lookup](https://nahlizenidokn.cuzk.cz/)
-- [e-Sbírka: Czech Civil Code Act No. 89/2012 Coll. (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
-
-Sources:
-- [e-Sbírka: Czech Civil Code Act No. 89/2012 Coll. (§ 2254)](https://www.e-sbirka.cz/sb/2012/89)
-- [ČÚZK Land Registry Lookup (nahlizenidokn.cuzk.cz)](https://nahlizenidokn.cuzk.cz/)
 
 ---
