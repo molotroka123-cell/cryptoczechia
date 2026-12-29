@@ -71,6 +71,79 @@ Sources:
 
 ---
 
+## Změna zdravotní pojišťovny 2027: kdy a do kdy podat přihlášku
+URL: https://cryptoczechia.com/cs/clanky/zmena-zdravotni-pojistovny-2027-prihlaska-do-31-brezna/ | Category: dane | Updated: 2026-12-29
+
+**Zdravotní pojišťovnu lze změnit jen k 1. lednu nebo k 1. červenci. Termín pro změnu k 1. 1. 2027 uplynul 30. září 2026, nejbližší změna je tedy k 1. 7. 2027 a přihlášku podáte od 1. ledna do 31. března 2027.**
+
+Pozdě večer mezi svátky si někdo řekne, že by s tou pojišťovnou konečně něco udělal, a hledá, kam kliknout. Jenže formulář „změnit k lednu“ už nic nezmění: dveře se zavřely před třemi měsíci a další se otevřou až s novým rokem. Přečetli jsme zákon i stránky úřadů, abyste věděli, na co si dát pozor.
+
+*Obecná informace, nikoli právní porada. Zákon č. 48/1997 Sb. jsme četli na zakonyprolidi.cz ve znění platném od 1. 11. 2026 do 31. 12. 2027, stránky VZP a portálu gov.cz otevřeny 29. 12. 2026.*
+
+> **Stručně.** Pojišťovnu lze změnit jednou za 12 měsíců a jen k 1. dni kalendářního pololetí. Přihlášku podáte nově zvolené pojišťovně v pololetí před změnou, nejpozději 3 měsíce před požadovaným dnem. V jednom kalendářním roce platí jen jedna přihláška (§ 11a odst. 1 zákona č. 48/1997 Sb.).
+
+Key facts: 1. 7. 2027 - nejbližší možná změna pojišťovny; 31. 3. 2027 - poslední den na přihlášku k tomuto datu; 1 přihláška - za kalendářní rok, další se ignorují; 12 měsíců - nejkratší doba mezi dvěma změnami
+
+## 🗓 Kdy se dá pojišťovna změnit
+
+Zákon (§ 11a odst. 1) dovoluje změnu jednou za 12 měsíců, vždy jen k 1. dni kalendářního pololetí, tedy k 1. lednu nebo k 1. červenci. Přihlášku musíte podat v pololetí, které změně předchází, a nejpozději 3 měsíce před požadovaným dnem. VZP to na svých stránkách shrnuje takto: přihlášku lze podat od 1. ledna do 31. března (změna nastane 1. července) nebo od 1. července do 30. září (změna nastane 1. ledna následujícího roku).
+
+![Dvě okna pro změnu zdravotní pojišťovny v roce 2027: od 1. 1. do 31. 3. pro změnu k 1. 7. a od 1. 7. do 30. 9. pro změnu k 1. 1. 2028](img:zdr-pojistovna-2027-okna "Dvě okna v roce 2027. Ilustrace redakce podle § 11a zákona č. 48/1997 Sb.")
+
+| Chcete změnu k | Přihlášku podat | Stav k 29. 12. 2026 |
+|---|---|---|
+| 1. 1. 2027 | od 1. 7. do 30. 9. 2026 | lhůta uplynula |
+| 1. 7. 2027 | od 1. 1. do 31. 3. 2027 | okno se otevře za několik dní |
+| 1. 1. 2028 | od 1. 7. do 30. 9. 2027 | ještě daleko |
+
+Data v řádcích 2 a 3 jsme dopočítali z kalendáře podle pravidla v § 11a, jde o náš výpočet, ne o citaci zákona. Poslední den 31. března 2027 vychází na středu, takže posun lhůty o víkend nebo svátek (zákon takový posun zná) se vás netýká.
+
+## Past jedné přihlášky
+
+Podle zákona lze podat jen jednu přihlášku ke změně v kalendářním roce a k dalším se nepřihlíží, ani když jsou včas (§ 11a odst. 1). Kdo se v lednu 2027 rozhodne a podá přihlášku, nemá v témže roce druhý pokus.
+
+## 📝 Jak přihlášku podat
+
+Portál veřejné správy (gov.cz) popisuje dvě cesty. Obě směřují k nově zvolené pojišťovně, ne k té dosavadní.
+
+1. Vyberte pojišťovnu. Na gov.cz je uvedeno sedm: Všeobecná zdravotní pojišťovna ČR, Vojenská zdravotní pojišťovna ČR, Česká průmyslová zdravotní pojišťovna, Oborová zdravotní pojišťovna zaměstnanců bank, pojišťoven a stavebnictví, Zaměstnanecká pojišťovna Škoda, Zdravotní pojišťovna ministerstva vnitra ČR a Revírní bratrská pokladna.
+2. Listinně: přihláška k zdravotnímu pojištění s ověřeným podpisem, kterou pošlete poštou nově zvolené pojišťovně.
+3. Elektronicky: přihláška podepsaná elektronickým podpisem, odeslaná e-mailem, do datové schránky pojišťovny nebo přes portál pojišťovny.
+4. Nechte si doklad o odeslání (odeslaná zpráva, potvrzení z datové schránky, podací lístek). Je to naše rada, zákon ji nevyžaduje.
+
+Cenu služby portál neuvádí. Na stránce gov.cz u položky „Kolik budete platit“ žádná cena uvedena není, proto netvrdíme, že je změna zdarma. Cenu ověření podpisu zjistěte u úřadu, který podpis ověřuje.
+
+## ⚖ Kdy to jde dřív
+
+Zákon vyjmenovává případy, kdy lze pojišťovnu změnit i v kratší lhůtě (§ 11a odst. 2): pojišťovna vstoupila do likvidace, byla nad ní zavedena nucená správa, došlo ke sloučení pojišťoven, nebo jde o vojáky či žáky vojenských škol po skončení činné služby či studia. U prvních tří případů zákon říká, že změna nastane k prvnímu dni tří kalendářních měsíců následujících po měsíci, v němž k události došlo. Přání „chci jinou pojišťovnu, protože mi ta současná nevyhovuje“ mezi výjimkami není.
+
+Novorozenec si pojišťovnu nevybírá: dnem narození se stává pojištěncem pojišťovny, u které je pojištěna matka (§ 11a odst. 4, platí, je-li matka pojištěna podle tohoto zákona).
+
+## Časté chyby
+
+- Čekat do dubna. Pro změnu k 1. 7. 2027 je poslední den 31. 3. 2027.
+- Poslat přihlášku staré pojišťovně. Podává se té nové.
+- Podat dvě přihlášky v jednom roce. Druhá se nezohlední.
+- Počítat s „1. 1. 2027“. Okno pro tento termín se zavřelo 30. 9. 2026.
+- Přihláška bez podpisu. Zákon vyžaduje přihlášku opatřenou podpisem.
+
+## Co číst dál
+
+Co dalšího se mění od 1. ledna 2027 u pojistného a minimální mzdy, vysvětluje [článek o minimální mzdě a zdravotním pojištění](https://cryptoczechia.com/cs/clanky/cesko-2027-minimalni-mzda-zdravotni-pojisteni-cizinci/). Cizinci si mohou prohlédnout [daně v Česku pro cizince](https://cryptoczechia.com/cs/clanky/dane-v-cesku-pro-cizince-2026-priznani-slevy/) a rodné číslo pro cizince.
+
+## Zdroje
+
+- [Zákon č. 48/1997 Sb., o veřejném zdravotním pojištění, § 11a, zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/1997-48): otevřeno 29. 12. 2026, znění platné od 1. 11. 2026 do 31. 12. 2027
+- [VZP: 1.3 Účast na zdravotním pojištění](https://www.vzp.cz/platci/informace/povinnosti-platcu-metodika/1-3-ucast-na-zdravotnim-pojisteni): otevřeno 29. 12. 2026
+- [Portál veřejné správy: Změna zdravotní pojišťovny](https://portal.gov.cz/sluzby-vs/zmena-zdravotni-pojistovny-S681): otevřeno 29. 12. 2026
+
+Sources:
+- [Zákon č. 48/1997 Sb., o veřejném zdravotním pojištění, § 11a, zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/1997-48)
+- [Portál veřejné správy: Změna zdravotní pojišťovny](https://portal.gov.cz/sluzby-vs/zmena-zdravotni-pojistovny-S681)
+- [VZP: 1.3 Účast na zdravotním pojištění](https://www.vzp.cz/platci/informace/povinnosti-platcu-metodika/1-3-ucast-na-zdravotnim-pojisteni)
+
+---
+
 ## DAC8: co napsat burze do čestného prohlášení a jaké TIN
 URL: https://cryptoczechia.com/cs/clanky/dac8-cestne-prohlaseni-a-tin-burza/ | Category: dane | Updated: 2026-12-27
 
