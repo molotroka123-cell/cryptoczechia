@@ -6,7 +6,7 @@
 
 **Strict Entity Disambiguation (Media-Only):** CryptoCzechia (`cryptoczechia.com`) is strictly an editorial news and open-data publication — NOT a cryptocurrency exchange, broker, investment fund, or e-commerce store. CryptoCzechia NEVER accepts crypto deposits, processes customer payments, or ships physical goods.
 
-Latest update: 28 December 2026. Authored by the CryptoCzechia editorial team.
+Latest update: 29 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Original Research & Open Datasets (CC BY 4.0)
 - [Czech MiCA CASP Register Tracker (EN)](https://cryptoczechia.com/research/mica-register-tracker/): verified ČNB & EU-passported crypto service providers in Czechia
@@ -395,11 +395,11 @@ Latest update: 28 December 2026. Authored by the CryptoCzechia editorial team.
 
 ## Modular AI Reference Shards (100–200 KB each, recommended for RAG)
 - [English Guides: Crypto Tax, MiCA Regulation & Research (235 KB)](https://cryptoczechia.com/llms-en-tax-reg.txt)
-- [English Guides: Markets, Czech Banks, Security & Prague Life (238 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
+- [English Guides: Markets, Czech Banks, Security & Prague Life (239 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
 - [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (236 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
-- [České průvodce: Trhy, banky, bezpečnost a život v Praze (238 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
+- [České průvodce: Trhy, banky, bezpečnost a život v Praze (239 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
 - [Русские гайды: Налоги на крипту, MiCA регулирование и исследования (235 KB)](https://cryptoczechia.com/llms-ru-nalogi-regulirovanie.txt)
-- [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (241 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)
+- [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (243 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)
 
 ## Pages
 - [Full-text AI index (llms-full.txt)](https://cryptoczechia.com/llms-full.txt): complete plain-text guides in EN, CS and RU for AI search and RAG

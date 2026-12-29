@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-28. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-29. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
 URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
@@ -255,6 +255,68 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesku](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Nájem a hypotéky od ledna 2027: co se změní pro nájemce a kupující a co ne
+URL: https://cryptoczechia.com/cs/clanky/najem-a-hypoteka-od-ledna-2027-co-se-meni-pro-najemce-a-kupujici/ | Category: praha | Updated: 2026-12-29
+
+Řekněme, že za byt v Praze platíte 25 000 Kč nájemného a 4 000 Kč záloh na služby. Patnáctého prosince dorazí dopis: „Od 1. února nájem 28 000, zálohy 5 000.“ Zní to jako hotová věc, ale zákon na obě částky použije jiná pravidla. Nájemné podle § 2249 občanského zákoníku vzroste nikoli od února, ale **od třetího kalendářního měsíce po dojití návrhu**, tedy od března, a jen když s ním souhlasíte. Zálohy podle § 4 zákona č. 67/2013 Sb. smí pronajímatel změnit **od prvního dne měsíce po doručení písemného oznámení**, jenže oznámení musí být odůvodněné, jinak ke zvýšení nedojde.
+
+**Od 1. ledna 2027 se podle textů, které jsme 21. a 23. prosince 2026 otevřeli, pravidla nájmu nemění. Mění se čísla kolem nich: regulovaná složka ceny elektřiny a plynu, sazby hypoték a částka úroků, kterou lze odečíst od základu daně.** Dál vše postupně, se zdroji a daty. Co se potvrdit nepodařilo, je v samostatné části.
+
+Key facts: 20 % - strop zvýšení nájemného za tři roky; 5,81 % - průměrná sazba hypoték, prosinec 2026; 80 % - nejvyšší LTV podle pravidel ČNB; 150 000 Kč - roční limit úroků pro odpočet
+
+> **Stručně.** Nájem: písemný návrh, nejvýše jednou za 12 měsíců, spolu s dřívějšími zvýšeními nejvýše 20 % za tři roky. Zálohy na služby: mění se zvláštním odůvodněným dopisem. Hypotéky: z limitů ČNB platí jen LTV (80 %, do 36 let 90 %), průměrná nabídková sazba je 5,81 %. Odpočet: úroky do 150 000 Kč ročně na domácnost, tedy až 22 500 Kč daně při sazbě 15 %. Cizinci záleží na druhu pobytu a státní příslušnosti, pravidla ale mají banky každá své.
+
+*Obecná informace, nikoli právní ani finanční porada. Čísla ověřena 21. prosince 2026, znění zákonů a repo sazba ČNB otevřeny znovu 23. prosince.*
+
+## Nájem: co říká zákon a jak musí pronajímatel zvýšení oznámit
+
+Otevřeli jsme text občanského zákoníku (zákon č. 89/2012 Sb.) na zakonyprolidi.cz: platné znění je označeno „01.01.2026 - 31.12.2026“ a k 23. prosinci je na webu i budoucí znění od 1. 1. 2027 (verze 19). Porovnali jsme je: ve verzi pro rok 2027 se mění jen informace pro spotřebitele při koupi (záruky, opravitelnost), § 2247 až 2254 o nájmu zůstávají beze změny. Že jinde žádná změna není, zaručit nemůžeme.
+
+Pravidla jsou v [§ 2248 a § 2249](https://www.zakonyprolidi.cz/cs/2012-89#p2249).
+
+- Pokud je ve smlouvě každoroční zvyšování (§ 2248), platí smlouva, nikoli limit 20 %. Pokud je zvyšování ve smlouvě výslovně vyloučeno, pronajímatel je navrhovat nesmí.
+- Pokud smlouva o zvyšování mlčí, navrhne pronajímatel **písemně** nájemné až do výše obvyklé v daném místě, a spolu se zvýšením za poslední tři roky nesmí překročit 20 %.
+- K návrhu učiněnému dříve než po 12 měsících bez zvýšení, který neobsahuje výši nájemného nebo nedokládá splnění podmínek, se nepřihlíží.
+- Nájemce má dva měsíce na písemnou odpověď. Souhlasí-li, platí nové nájemné od třetího kalendářního měsíce po dojití návrhu. Mlčí-li, může pronajímatel do dalších tří měsíců navrhnout, aby výši určil soud.
+
+Výpočet je náš: 20 % za tři roky při rovnoměrném růstu je zhruba 6,3 % ročně. Podle ČSÚ za listopad 2026 vzrostlo nájemné za bydlení (nově uzavřené i stávající smlouvy dohromady) meziročně o 6,4 % ([ČSÚ, 10. 12. 2026](https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026)). Strop a trh jdou vedle sebe, takže spor se vede o něco jiného: zda pronajímatel doložil, že 28 000 místo 25 000 je ve vaší lokalitě obvyklé. Podrobnosti jsou v rozboru [Zvýšení nájemného: strop 20 % a dva měsíce na odpověď](https://cryptoczechia.com/cs/clanky/zvyseni-najemneho-2026-o-kolik-muze-pronajimatel-zvysit-najem/). A o penězích při výstěhování: [jak získat kauci zpět](https://cryptoczechia.com/cs/clanky/vraceni-kauce-za-byt-2026-lhuty-srazky-co-delat/).
+
+## Zálohy na služby a ceny energií v roce 2027
+
+Zálohy a nájemné se řídí jinými pravidly. Podle [§ 4 zákona č. 67/2013 Sb.](https://www.zakonyprolidi.cz/cs/2013-67) smí poskytovatel služeb změnit měsíční zálohu v míře odpovídající změně ceny služby nebo z jiných oprávněných důvodů. Nová záloha může být požadována nejdříve od prvního dne měsíce následujícího po doručení písemného oznámení a oznámení musí být řádně odůvodněno. Vyúčtování musí pronajímatel doručit nejpozději do 4 měsíců od konce zúčtovacího období, přeplatek a nedoplatek se vyrovnají nejpozději do 4 měsíců po doručení vyúčtování (§ 7). O lhůtách a pokutách jsme psali v rozboru [vyúčtování služeb](https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/).
+
+Co je o cenách známo.
+
+- ERÚ vydal 30. listopadu 2026 cenové výměry na rok 2027. Regulovaná složka ceny elektřiny na nízkém napětí, kde jsou domácnosti, vzroste v průměru o 2,8 % (z 2 307 na 2 371 Kč/MWh), regulovaná složka plynu pro domácnosti o 3,6 % (z 522 na 541 Kč/MWh). U bytu, kde se plynem jen vaří, uvádí ERÚ plus 3,3 % ([ERÚ, 30. 11. 2026](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027); částky v Kč/MWh a 3,3 % jsou v [prezentaci ERÚ z tiskové konference](https://eru.gov.cz/sites/default/files/obsah/prilohy/ceny-2027tiskovkaprezentacefinal.pdf)).
+- Regulovaná složka není celý účet: zbytek určuje dodavatel a ERÚ do něj nezasahuje.
+- Podle ČSÚ za listopad 2026 elektřina meziročně zlevnila o 9,2 %, plyn o 3,1 %, teplo a teplá voda zdražily o 2,6 %, vodné o 3,9 % a stočné o 3,8 %.
+
+Závěr je náš, nikoli zákon. Zvyšuje-li pronajímatel zálohy o čtvrtinu „kvůli energiím“, požádejte o písemné odůvodnění a porovnejte ho s posledním vyúčtováním: elektřina a plyn byly v průměru levnější, kdežto služby v domě mohly vyrůst jinak.
+
+## Hypotéky: jaké limity ČNB platí ke dni psaní
+
+Na stránce ČNB „Stanovení horní hranice úvěrových ukazatelů“ je k 23. prosinci 2026 z platných horních hranic uveden jen LTV: **80 %, u žadatelů mladších 36 let s úvěrem na vlastní bydlení 90 %**, s 5% objemovou výjimkou podle § 45a zákona o ČNB ([ČNB, stránka o limitech](https://www.cnb.cz/cs/financni-stabilita/makroobezretnostni-politika/stanoveni-horni-hranice-uverovych-ukazatelu/)). Příklad: při koupi za 4 375 000 Kč potřebujete 875 000 Kč vlastních peněz od 36 let a 437 500 Kč při LTV 90 %.
+
+Full article: https://cryptoczechia.com/cs/clanky/najem-a-hypoteka-od-ledna-2027-co-se-meni-pro-najemce-a-kupujici/
+
+Sources:
+- [§ 2248 a § 2249](https://www.zakonyprolidi.cz/cs/2012-89#p2249)
+- [ČSÚ, 10. 12. 2026](https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026)
+- [§ 4 zákona č. 67/2013 Sb.](https://www.zakonyprolidi.cz/cs/2013-67)
+- [ERÚ, 30. 11. 2026](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
+- [prezentaci ERÚ z tiskové konference](https://eru.gov.cz/sites/default/files/obsah/prilohy/ceny-2027tiskovkaprezentacefinal.pdf)
+- [ČNB, stránka o limitech](https://www.cnb.cz/cs/financni-stabilita/makroobezretnostni-politika/stanoveni-horni-hranice-uverovych-ukazatelu/)
+- [opatření z 1. 6. 2023](https://www.cnb.cz/export/sites/cnb/cs/financni-stabilita/.galleries/makroobezretnostni_politika/opatreni-obecne-povahy/oop_20230601_uverove_ukazatele.pdf)
+- [opatření z 29. 11. 2023](https://www.cnb.cz/export/sites/cnb/cs/financni-stabilita/.galleries/makroobezretnostni_politika/opatreni-obecne-povahy/oop_20231129_uverove_ukazatele.pdf)
+- [Věstník ČNB 17/2025](https://www.cnb.cz/export/sites/cnb/cs/legislativa/.galleries/Vestnik-CNB/2025/vestnik_2025_17_22225180.pdf)
+- [ČNB, vývoj repo sazby](https://www.cnb.cz/cs/casto-kladene-dotazy/Jak-se-vyvijela-dvoutydenni-repo-sazba-CNB/)
+- [§ 15 odst. 3 a 4 zákona o daních z příjmů č. 586/1992 Sb.](https://www.zakonyprolidi.cz/cs/1992-586#p15)
+- [Finanční správa: změna limitu](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Informace-ke-zmene-vyse-limitu-uhrnne-castky-uroku.pdf)
+- [Hypoindex.cz, 9. 12. 2026](https://www.hypoindex.cz/clanky/swiss-life-hypoindex-sestiprocentni-hranice-zatim-odolala-hypoteky-na-konci-roku-necekane-zlevnily/)
+- [KB, metodika hypotečních úvěrů](https://www.kb.cz/getmedia/0be647a9-681a-435a-936a-4644c09357fa/KB-Metodika-produkty-HU.pdf)
 
 ---
 
@@ -2283,69 +2345,5 @@ Sources:
 - [§ 7 odst. 3](https://www.zakonyprolidi.cz/cs/2013-67)
 - [Ministerstvo práce a sociálních věcí (MPSV): Minimální mzda 2027](https://www.mpsv.cz/)
 - [Pražská integrovaná doprava (PID): Ceník Lítačka](https://pid.cz/)
-
----
-
-## Obchodní seance Bitcoinu (2026): jak Tokio, Londýn a New York tvarují likviditu a intradenní volatilitu
-URL: https://cryptoczechia.com/cs/clanky/bitcoin-obchodni-seance-tokio-londyn-new-york-2026/ | Category: trhy | Updated: 2026-12-09
-
-**Přestože bitcoinová síť funguje 24 hodin denně, 365 dní v roce, skutečná tržní likvidita není v průběhu dne ani zdaleka rovnoměrná.** Institucionální obchodní stoly, tvůrci trhu, regulované derivátové trhy i americké spotové bitcoinové ETF se řídí tradičním finančním kalendářem. Vytvářejí tak pravidelné vlny v hloubce knihy objednávek, spreadech i intradenní volatilitě.
-
-> **Hlavní:** Na americkou pracovní dobu připadá 40 až 50 % denního spotového objemu BTC, nejvíc při překryvu Londýna a New Yorku (14:30–17:30 SEČ). O víkendech hloubka trhu do 1 % od ceny běžně klesá o 20 až 35 %.
-
-![Světové burzovní hodiny zobrazující Tokio, Londýn a New York nad grafem likvidity Bitcoinu](img:btc-sessions-liquidity-2026 "I na nepřetržitém trhu 24/7 kulminuje objem obchodů a hloubka knihy objednávek při překryvu londýnské a newyorské seance. Ilustrační foto.")
-
-## Proč nepřetržitý trh Bitcoinu kopíruje tradiční obchodní seance?
-
-Spotový trh Bitcoinu sice nikdy nezavírá, ale kapitál, který pohybuje velkými objemy, zůstává navázán na bankovní zúčtování, pracovní dobu compliance oddělení a rizikové limity akciových trhů. Analýzy mikrostruktury trhu od Kaiko a Amberdata dlouhodobě ukazují, že **40 až 50 % denního globálního objemu BTC** připadá na americkou pracovní dobu, zejména na **otevření amerických akcií (15:30 SEČ)** a **překryv Londýna s New Yorkem**.
-
-Tento rytmus stojí na třech strukturálních mechanismech:
-- **Bankovní platební systémy:** Institucionální převody přes Fedwire, SEPA a asijské bankovní sítě probíhají v lokální pracovní době, takže arbitráž i rebalancování portfolií se soustředí právě do těchto oken.
-- **Korelace napříč aktivy:** Algoritmické systémy zajišťují Bitcoin proti futures na index Nasdaq-100, výnosům amerických dluhopisů a dolarovému indexu (DXY), což vyvolává okamžité přecenění při zveřejnění makrodat v **14:30 SEČ (08:30 ET)**.
-- **Vypořádání spotových ETF:** Autorizovaní účastníci zajišťují denní přítoky a odtoky amerických spotových ETF kolem otevření burz v USA a při výpočtu referenční ceny mezi **21:00 a 22:00 SEČ**.
-
-## 🕒 Jaké jsou obchodní hodiny Bitcoinu v UTC a v českém čase (SEČ)?
-
-Protože se letní a zimní čas v Evropě a USA mění v různých týdnech, analytici sledují seance v UTC a převádějí je na lokální čas. Tabulka níže shrnuje hlavní okna likvidity v **UTC** a **středoevropském zimním čase (SEČ / CET, UTC+1)**.
-
-| Seance / okno | Čas v UTC | Český čas (SEČ, zima) | Typický profil likvidity a volatility |
-| --- | --- | --- | --- |
-| **Tokio / Asie-Pacifik** | 00:00 – 09:00 | 01:00 – 10:00 | Střední hloubka trhu; užší cenová pásma mimo asijská makrodata |
-| **Londýn / Evropa** | 08:00 – 16:30 | 09:00 – 17:30 | Rostoucí institucionální toky; evropská makrodata a FX zajištění |
-| **Překryv Londýn – New York** | 13:30 – 16:30 | 14:30 – 17:30 | **Nejvyšší denní objem**, nejhlubší 1% knihy objednávek, prudké makro reakce |
-| **Otevření USA a ETF fixing** | 14:30 – 21:00 | 15:30 – 22:00 | Největší intradenní rozpětí; špička ETF zajištění mezi 21:00–22:00 SEČ |
-| **Víkendové okno (So–Ne)** | 22:00 Pá – 22:00 Ne | 23:00 Pá – 23:00 Ne | **O 20–35 % mělčí hloubka trhu**; širší spready a vyšší skluz ceny |
-
-Key facts: 40–50 % - denního objemu BTC v americké pracovní době; 14:30–17:30 - překryv Londýn – New York (SEČ); 16:00 ET - fixing referenční ceny ETF; 20–35 % - mělčí kniha objednávek o víkendu
-
-## 🇺🇸 Jak ovlivňují volatilitu Bitcoinu hodiny vypořádání amerických ETF?
-
-Od spuštění amerických spotových bitcoinových ETF v roce 2024 a jejich růstu na desítky miliard dolarů do roku 2026 se v mikrostruktuře trhu vyprofilovaly dva klíčové časy:
-
-1. **Otevření amerického akciového trhu (14:30 UTC / 15:30 SEČ):** Vyrovnávají se noční cenové mezery mezi regulovanými americkými futures, předobchodní fází ETF a globálním spotovým trhem, což pravidelně přináší jeden z nejprudších 15minutových nárůstů realizované volatility během dne.
-2. **Hodina referenčního fixingu (20:00–21:00 UTC / 21:00–22:00 SEČ):** Emitenti spotových ETF stanovují denní čistou hodnotu aktiv (NAV) podle regulovaných referenčních sazeb v **16:00 ET**. Zajišťovací obchody kolem této hodiny dočasně zvedají spotový obrat i ve chvíli, kdy jsou evropské trhy již zavřené.
-
-Pokud se v těchto přechodových oknech nahromadí pákové pozice na derivátech, cenové výkyvy mohou rychle vyvolat kaskády nucených uzávěr. Mechanismus popisují naše analýzy [páka a likvidace na krypto trzích](https://cryptoczechia.com/cs/clanky/paka-a-likvidace-lekce-z-listopadu/) a prosincová zpráva o [likvidacích při poklesu Bitcoinu pod 42 000 dolarů](https://cryptoczechia.com/cs/clanky/bitcoin-pod-42000-likvidace-4-prosince/). Pojmy jako páka, likvidace nebo skluz vysvětluje náš [kryptoslovník](https://cryptoczechia.com/cs/slovnik/).
-
-## 📉 Proč o víkendech a mezi seancemi vznikají prudší cenové knoty?
-
-Regulované bitcoinové futures na CME se od 29. května 2026 obchodují nepřetržitě, s krátkou údržbou ve všední dny a dvouhodinovou pauzou o víkendu ([CME Group](https://investor.cmegroup.com/news-releases/news-release-details/cme-group-launch-247-cryptocurrency-futures-and-options-trading)). Když ale v pátek večer zavřou tradiční trhy v Londýně a New Yorku, institucionální tvůrci trhu snižují otevřené zásoby. Výsledkem je, že **1% hloubka trhu** (objem čekajících nákupních a prodejních příkazů do 1 % od střední ceny) o víkendech běžně klesá o **20 až 35 %**.
-
-Mělčí kniha objednávek znamená, že stejně velký tržní příkaz způsobí v neděli ráno výrazně větší cenový skluz než ve středu odpoledne. Podobně širší spready se pravidelně objevují v klidové zóně mezi závěrem New Yorku a otevřením Tokia (**21:00–00:00 UTC**). Tyto výkyvy v korunách a eurech můžete sledovat na naší stránce [aktuální cena bitcoinu](https://cryptoczechia.com/cs/cena-bitcoinu/). Základy fungování samotné bitcoinové sítě shrnuje náš úvodní průvodce [co je Bitcoin a jak funguje](https://cryptoczechia.com/cs/clanky/co-je-bitcoin/).
-
-*Tento článek má pouze vzdělávací a informativní charakter a nepředstavuje investiční poradenství ani obchodní doporučení.*
-
-**K tématu:** [co doopravdy hýbe cenou bitcoinu: 8 sil trhu](https://cryptoczechia.com/cs/clanky/jak-funguje-kryptotrh-co-hybe-cenou-bitcoinu/).
-
-## Zdroje
-
-Full article: https://cryptoczechia.com/cs/clanky/bitcoin-obchodni-seance-tokio-londyn-new-york-2026/
-
-Sources:
-- [Banka pro mezinárodní platby (BIS): Mikrostruktura a fragmentace krypto trhů](https://www.bis.org/)
-- [Komise pro cenné papíry USA (SEC): Metodika referenčních sazeb spotových bitcoinových ETP](https://www.sec.gov/)
-- [Evropská centrální banka (ECB): Analýza tržní struktury a likvidity digitálních aktiv](https://www.ecb.europa.eu/)
-- [Kaiko Research: Analýzy mikrostruktury a intradenní likvidity Bitcoinu](https://research.kaiko.com/)
-- [CME Group](https://investor.cmegroup.com/news-releases/news-release-details/cme-group-launch-247-cryptocurrency-futures-and-options-trading)
 
 ---

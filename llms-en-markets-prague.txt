@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Markets, Czech Banks, Security & Prague Life
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-28. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-29. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not
 URL: https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/ | Category: trhy | Updated: 2026-12-05
@@ -249,6 +249,66 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesk](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Rent and mortgages in Czechia from January 2027: what changes for tenants and buyers, and what does not
+URL: https://cryptoczechia.com/articles/rent-and-mortgages-czechia-january-2027-what-changes-for-tenants-and-buyers/ | Category: praha | Updated: 2026-12-29
+
+Say you pay 25,000 CZK rent and 4,000 CZK in utility advances for a flat in Prague. On 15 December a letter arrives: "From 1 February rent is 28,000, advances 5,000." It sounds settled, but the law applies different rules to the two amounts. Rent under section 2249 of the Civil Code goes up not in February but **from the third calendar month after the proposal arrives**, so from March, and only if you agree. The landlord may change advances under section 4 of Act No. 67/2013 **from the first day of the month after a written notice**, but the notice must be justified, otherwise no increase happens.
+
+**From 1 January 2027, in the texts we opened on 21 and 23 December 2026, the rent rules do not change. The numbers around them do: the regulated part of electricity and gas prices, mortgage rates, and the amount of interest you can deduct from your tax base.** Below, one by one, with sources and dates. What we could not confirm has its own section.
+
+Key facts: 20 % - cap on rent increases over three years; 5.81 % - average mortgage rate, December 2026; 80 % - maximum LTV under CNB rules; CZK 150,000 - annual interest limit for the deduction
+
+> **In one minute.** Rent: a written proposal, at most once in 12 months, with earlier increases at most 20% over three years. Utility advances: changed by a separate, justified letter. Mortgages: of the CNB limits only LTV applies (80%, 90% under age 36), the average offered rate is 5.81%. Deduction: interest up to CZK 150,000 a year per household, so up to CZK 22,500 of tax at 15%. For a foreigner, type of residence and citizenship matter, but every bank sets its own rules.
+
+*General information, not legal or financial advice. Figures checked on 21 December 2026; the laws and the CNB repo rate were opened again on 23 December.*
+
+## Rent: what the law says and how a landlord must announce an increase
+
+We opened the Civil Code (Act No. 89/2012) on zakonyprolidi.cz: the current version is marked "01.01.2026 - 31.12.2026", and on 23 December the site also shows the future version from 1 January 2027 (version 19). We compared them: the 2027 version changes only consumer-sale information (guarantees, repairability); sections 2247 to 2254 on rent are untouched. We cannot guarantee that no change exists anywhere else.
+
+The rules are in [sections 2248 and 2249](https://www.zakonyprolidi.cz/cs/2012-89#p2249).
+
+- If the contract provides annual increases (section 2248), the contract applies, not the 20% limit. If increases are expressly excluded, the landlord may not propose them.
+- If the contract says nothing, the landlord proposes **in writing** a rent up to the usual level for the place, and together with increases of the last three years it may not exceed 20%.
+- A proposal made before 12 months without an increase, one that gives no amount, or one that does not show the conditions are met, is disregarded.
+- The tenant has two months for a written answer. If he agrees, he pays the new rent from the third calendar month after the proposal arrived. If he stays silent, the landlord has a further three months to ask a court to set the rent.
+
+The arithmetic is mine: 20% over three years, spread evenly, is about 6.3% a year. According to the Czech Statistical Office for November 2026, rent for housing (new and existing contracts together) rose 6.4% year on year ([CZSO, 10 Dec 2026](https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026)). The cap and the market run side by side, so the argument is about something else: whether the landlord showed that 28,000 instead of 25,000 is usual for your area. Details are in [Rent increase in Czechia: the 20% cap and two months to answer](https://cryptoczechia.com/articles/rent-increase-czech-republic-2026-how-much-can-a-landlord-raise/). About money when you leave: [how to get your kauce back](https://cryptoczechia.com/articles/rental-deposit-czech-republic-how-to-get-it-back-2026/).
+
+## Utility advances and energy prices in 2027
+
+Advances and rent follow different rules. Under [section 4 of Act No. 67/2013](https://www.zakonyprolidi.cz/cs/2013-67) a service provider may change the monthly advance in line with a change in the price of the service or for other justified reasons. The new advance can be demanded from the first day of the month after the written notice is delivered, and the notice must be properly justified. The annual statement must be delivered within 4 months of the end of the billing period, and the balance is settled within 4 months of delivery (section 7). We covered deadlines and penalties in [the guide to the annual utility statement](https://cryptoczechia.com/articles/czech-rent-utilities-settlement-vyuctovani-2026/).
+
+What is known about prices.
+
+- The Energy Regulatory Office (ERU) published its 2027 price decisions on 30 November 2026. The regulated part of electricity on low voltage, where households sit, rises 2.8% on average (from 2,307 to 2,371 CZK/MWh), the regulated part of gas for households 3.6% (from 522 to 541 CZK/MWh). For a flat where gas is used only for cooking, ERU gives plus 3.3% ([ERU, 30 Nov 2026](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027); the CZK/MWh figures and the 3.3% are in [the ERU press-conference slides](https://eru.gov.cz/sites/default/files/obsah/prilohy/ceny-2027tiskovkaprezentacefinal.pdf)).
+- The regulated part is not the whole bill: the supplier sets the rest and ERU does not interfere with it.
+- According to CZSO for November 2026, electricity fell 9.2% year on year and gas 3.1%, while heat and hot water rose 2.6%, water supply 3.9% and sewage 3.8%.
+
+The conclusion is mine, not a rule of law. If a landlord raises advances by a quarter "because of energy", ask for a written justification and compare it with the last annual statement: electricity and gas were on average cheaper, while services in the building may have moved differently.
+
+## Mortgages: which CNB limits apply on the day of writing
+
+Full article: https://cryptoczechia.com/articles/rent-and-mortgages-czechia-january-2027-what-changes-for-tenants-and-buyers/
+
+Sources:
+- [sections 2248 and 2249](https://www.zakonyprolidi.cz/cs/2012-89#p2249)
+- [CZSO, 10 Dec 2026](https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026)
+- [section 4 of Act No. 67/2013](https://www.zakonyprolidi.cz/cs/2013-67)
+- [ERU, 30 Nov 2026](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
+- [the ERU press-conference slides](https://eru.gov.cz/sites/default/files/obsah/prilohy/ceny-2027tiskovkaprezentacefinal.pdf)
+- [CNB, limits page](https://www.cnb.cz/cs/financni-stabilita/makroobezretnostni-politika/stanoveni-horni-hranice-uverovych-ukazatelu/)
+- [measure of 1 Jun 2023](https://www.cnb.cz/export/sites/cnb/cs/financni-stabilita/.galleries/makroobezretnostni_politika/opatreni-obecne-povahy/oop_20230601_uverove_ukazatele.pdf)
+- [measure of 29 Nov 2023](https://www.cnb.cz/export/sites/cnb/cs/financni-stabilita/.galleries/makroobezretnostni_politika/opatreni-obecne-povahy/oop_20231129_uverove_ukazatele.pdf)
+- [CNB Bulletin 17/2025](https://www.cnb.cz/export/sites/cnb/cs/legislativa/.galleries/Vestnik-CNB/2025/vestnik_2025_17_22225180.pdf)
+- [CNB, repo rate history](https://www.cnb.cz/cs/casto-kladene-dotazy/Jak-se-vyvijela-dvoutydenni-repo-sazba-CNB/)
+- [section 15(3) and (4) of the Income Tax Act No. 586/1992](https://www.zakonyprolidi.cz/cs/1992-586#p15)
+- [Financial Administration: change of the limit](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Informace-ke-zmene-vyse-limitu-uhrnne-castky-uroku.pdf)
+- [Hypoindex.cz, 9 Dec 2026](https://www.hypoindex.cz/clanky/swiss-life-hypoindex-sestiprocentni-hranice-zatim-odolala-hypoteky-na-konci-roku-necekane-zlevnily/)
+- [KB, mortgage methodology](https://www.kb.cz/getmedia/0be647a9-681a-435a-936a-4644c09357fa/KB-Metodika-produkty-HU.pdf)
 
 ---
 
@@ -2345,82 +2405,5 @@ Sources:
 - [§ 2266](https://www.zakonyprolidi.cz/cs/2012-89#p2266)
 - [§ 2288](https://www.zakonyprolidi.cz/cs/2012-89#p2288)
 - [§ 2254](https://www.zakonyprolidi.cz/cs/2012-89#p2254)
-
----
-
-## Scam SMS in Czechia: how to spot them and what to do if you clicked
-URL: https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/ | Category: bezpecnost | Updated: 2026-12-07
-
-**A scam SMS gives itself away in two ways: it wants you to click a link right now, and it asks for something, whether a payment, a login or card details.** A real bank, post office or authority does not do that by text message.
-
-You know the scene: Monday morning, your phone buzzes. "Your parcel cannot be delivered, pay 28 CZK." You happen to be expecting something, so you open it. That is exactly what scammers count on. This guide helps you decide in ten seconds and tells you what to do if it has already happened.
-
-## 📱 How to spot a scam SMS in 10 seconds
-
-Run through four checks. One match is enough.
-
-1. **Sender.** The number or name can imitate a bank, an authority or a delivery company, the police warn. So look at what the message wants from you.
-2. **Link domain.** Check where the link leads. ČSOB warns that fraudulent messages do not contain the correct link address and often differ from it only in small details. If you cannot tell which page a link will take you to, do not click it (police advice).
-3. **Urgency.** "Within 24 hours", "final notice", "your account will be blocked". According to ČSOB, fraudulent messages are written to create urgency, fear or curiosity.
-4. **A request for payment or data.** A small fee, "card verification", a PIN, an SMS code. If someone asks for your PIN, it is definitely a scam, says ČSOB.
-
-## Scam SMS from the post office or a courier
-
-The most common scenario. The message says a parcel cannot be delivered, a signature or address is missing, and you must "top up" a small amount. Česká pošta states on its website that it **never requires payment, login or personal data** to be entered via links in e-mails, SMS or social media messages. It advises checking the shipment status yourself on its website or in its mobile app.
-
-We covered the specific waves the post office describes in [Christmas scams in Czechia 2026](https://cryptoczechia.com/articles/christmas-scams-czech-republic-2026-fake-eshops-sms-bazaars/): an SMS of 1 October about a "missing signature" and one of 7 October about a parcel at customs with a 220.99 EUR surcharge. You can forward suspicious e-mails to spam@cpost.cz, an address the post office itself gives.
-
-## SMS from a bank
-
-A typical version: "We detected a login from a new device, confirm via the link." The link leads to a copy of internet banking.
-
-What the banks themselves say:
-
-- **Česká spořitelna:** no genuine institution will ask for all your card numbers or George login details in order to return money. If they are returning money, your account number is enough. The bank accepts suspicious SMS, e-mails and call recordings at podvody@csas.cz.
-- **ČSOB:** institutions as a rule do not deal with clients this way. When authorising a payment, read what you are confirming, and if you suspect fraud, end the communication.
-
-Log in to your bank yourself, via the app or an address you type in, not through a link from a message. If unsure, call the number on the bank's official website or on your card. How scammers pose as your bank by phone or with QR codes is covered in our guide to [QR, address-poisoning and bank scams](https://cryptoczechia.com/articles/qr-address-poisoning-bank-scams-czechia-2026/).
-
-## 🚨 SMS about enforcement, court or a fine
-
-The threat works because nobody wants a debt. The Czech Chamber of Judicial Executors (Exekutorská komora ČR) warned about SMS messages pointing to an unpaid debt (7,300 CZK in its example) and sending people to websites named "exekuceinfo…". The Chamber asks people not to visit those sites. It calls the Central Register of Enforcement (Centrální evidence exekucí) at ceecr.cz the only official register of enforcement proceedings.
-
-The police described a similar case: an SMS posing as ČSSZ, "a payment is available in your account", with a link to a fake website. The victim lost 150,000 CZK. A police sentence worth remembering: no institution in the Czech Republic will ever ask you for personal information via SMS.
-
-## SMS from a mobile operator (O2, T-Mobile, Vodafone)
-
-A message about a "SIM expiring", an "unpaid bill" or a "new voicemail". The link leads to a copy of a payment gateway.
-
-O2 support advises not to open any link from a suspicious message and not to use contacts from it. Serious organisations, O2 says, generally do not ask for personal data by SMS.
-
-Good to know: operators accept fake SMS at **number 7726**. How to use it is below.
-
-## "Mum, I have a new number"
-
-An SMS or WhatsApp message arrives from an unknown number: "Hi mum, my phone fell, this is my new number." Soon there is a request to pay an invoice. The police of the Liberec Region quote one such message: "Mum, my phone fell into the sink and doesn't work, I need you to pay three invoices as soon as possible." According to the police, the scammer avoids a call, for example claiming the new device's microphone is broken.
-
-Police advice: do not rush, verify the sender by calling the original number or via another relative, and call 158 before sending any money.
-
-## Who claims to write, what they want and how to check
-
-| Claimed sender | What they want | How to verify |
-|---|---|---|
-| Post office, courier | A "surcharge" via a link | Shipment status in the official app or carrier website |
-| E-shop | Order confirmation, payment | Log in to the shop via an address you type yourself |
-| Bank | Confirmation of a "new device", a code | Bank app, number from your card |
-| Mobile operator | Pay a bill, SIM renewal | Operator app or website |
-| Bailiff, court, ČSSZ | Pay a debt, a fine, log in | Central Register of Enforcement at ceecr.cz, the authority's official website |
-| A "child" from a new number | Money for an invoice | Call the original number |
-
-## ✅ What to do right away
-
-Full article: https://cryptoczechia.com/articles/scam-sms-czechia-how-to-spot/
-
-Sources:
-- [Policie ČR – smishing](https://archiv.policie.gov.cz/clanek/prevence-rady-a-doporuceni-smishing.aspx)
-- [Policie ČR – fake SMS posing as ČSSZ](https://archiv.policie.gov.cz/clanek/pozor-na-podvodne-sms-58163.aspx)
-- [Policie ČR – a "child" asking for money](https://archiv.policie.gov.cz/clanek/jak-se-zachovat-kdyz-vam-pise-dite-o-penize.aspx)
-- [ČTÚ – anti-spoofing measures and number 7726](https://ctu.gov.cz/opatreni-uradu-proti-spoofingu-funguji-blokovany-jsou-miliony-hovoru-mesicne-pocet-podvodu-klesa)
-- [Exekutorská komora ČR](https://ekcr.cz/aktuality/2024/05/24/podvodne-sms-upozorneni)
 
 ---
