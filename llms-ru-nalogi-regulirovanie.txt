@@ -1,6 +1,6 @@
 # CryptoCzechia — Русские гайды: Налоги на крипту, MiCA регулирование и исследования
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-29. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-30. Index: https://cryptoczechia.com/llms.txt
 
 ## Неделя в Чехии: должна ли Чехия снизить налоги на криптоприбыль и как ИИ меняет работу в 2026 году
 URL: https://cryptoczechia.com/ru/stati/nedelya-v-chehii-13-dekabrya-2026-nalogi-na-kriptu-i-ii-rabota/ | Category: dane | Updated: 2026-12-13
@@ -66,6 +66,70 @@ Sources:
 - [Министерство финансов ЧР: государственный бюджет на 2027 год (дефицит 386 млрд Kč)](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085)
 - [ČSÚ (Чешское статистическое управление): использование ИИ в чешских компаниях и среди н...](https://csu.gov.cz/)
 - [ČNB (Чешский национальный банк): аналитика рынка труда и производительности](https://www.cnb.cz/cs/)
+
+---
+
+## Закроет ли Binance чешский счёт 31 декабря: что известно
+URL: https://cryptoczechia.com/ru/stati/binance-chesskiy-schet-31-dekabrya-2026/ | Category: regulace | Updated: 2026-12-30
+
+Вам пришло письмо о том, что Binance закрывает счета, а вы живёте в Чехии? **Мы не знаем. Дату 31 декабря Binance подтвердила только для «затронутых счетов», страны называет пресса по сообщениям пользователей (Франция, Испания, Италия, Польша), а Чехию не называет ни один открытый нами источник. Но чешский нацбанк ещё 1 июля написал, что у Binance нет разрешения MiCA и она обязана прекратить услуги на всей территории ЕС, включая Чехию.**
+
+> **Коротко.** Дату 31 декабря подтвердила только сама Binance, и только для «затронутых счетов» без списка стран. Страны взяты из сообщений пользователей в прессе, а чешские власти дату не упоминают. Из этого не следует, что чешский счёт в безопасности: по данным ЧНБ, права обслуживать Чехию у Binance с 1 июля нет. Смотрите уведомления внутри своего аккаунта и не нажимайте ссылки из писем. Все данные ниже на 23 декабря 2026 года.
+
+Key facts: 1.7.2026 - день, с которого Binance по словам ЧНБ должна уйти из ЕС; 31.12.2026 - дата закрытия «затронутых счетов», названная Binance без списка стран; 0 - строк о Binance в файлах ESMA CASPS и NCASP от 23.12.2026
+
+## Что пишет чешский нацбанк
+
+В пресс-релизе от 1 июля 2026 года «MiCA: ČNB udělila kryptolicenci 11 subjektům» ЧНБ сообщает: Binance просила разрешение у греческого регулятора и до конца переходного периода его не получила. Поэтому, цитирую, «к 1 июля она должна прекратить оказывать услуги, связанные с криптоактивами, на всей территории ЕС, включая Чешскую республику».
+
+Там же общее правило для всех, кто разрешения не получил: прекратить набор новых клиентов и сообщить действующим, как будет сворачиваться работа. Клиентам ЧНБ советует проверить статус провайдера в [реестре ESMA](https://cryptoczechia.com/ru/licenzirovannye-kriptoservisy/) и при необходимости перевести активы к компании с лицензией или на собственный кошелёк. ([пресс-релиз ЧНБ](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/))
+
+Про закрытие счетов 31 декабря в этом документе нет ни слова.
+
+## Что говорит сама Binance, как её пересказывает пресса
+
+Своего уведомления для Чехии мы не нашли. В открытом доступе есть слова представителя, которые 7 ноября 2026 года привёл CoinDesk: «Affected accounts will be closed with effect from 31 December 2026», то есть затронутые счета будут закрыты с 31 декабря 2026 года. Ни одна страна в этой фразе не названа. Страны взяты из сообщений пользователей: CoinDesk пишет, что похожие уведомления получили пользователи в Испании, Франции и Польше, а Италию лишь упоминает; crypto.news пишет, что уведомления дошли до пользователей во всех четырёх странах. Чехии нет ни в одном тексте. ([CoinDesk, 7.11.2026](https://www.coindesk.com/business/2026/11/07/binance-users-in-some-european-countries-told-to-pull-crypto-before-fees-kick-in-with-accounts-closing-by-year-end))
+
+Что ещё сообщают CoinDesk и crypto.news о тех самых счетах:
+
+- вносить деньги на них уже нельзя, выводить можно;
+- с 29 ноября за остаток берут 0,025 процента в месяц, но не меньше 10 USDC; первое списание в течение трёх дней, второе объявлено на после 24 декабря, и было ли оно, мы не знаем; если на счёте меньше, чем плата, могут забрать всё;
+- счёт, на котором после 31 декабря остаётся крипта, Binance будет считать неактивным; CoinDesk цитирует «may result in the assets being converted or transferred», crypto.news пишет «could be converted, transferred or otherwise processed», то есть активы могут быть конвертированы или переведены.
+
+([crypto.news, 8.11.2026](https://crypto.news/binance-europe-account-closures-december-31-mica/))
+
+Чешский сайт Kryptonovinky 9 ноября написал прямо: неясно, коснётся ли это Словакии или Чехии. ([Kryptonovinky](https://www.kryptonovinky.cz/binance-ukoncuje-ucty-v-eu-a-varuje-pred-moznymi-poplatky/))
+
+Что происходило в Чехии в июле: Hospodářské noviny 13 июля 2026 года писали, что Binance продолжает пускать чешских пользователей на торговлю, и газета проверила, что чешский пользователь с чешским счётом после 1 июля действительно мог торговать. Это снимок того дня, не обещание на будущее. ([Hospodářské noviny](https://archiv.hn.cz/c1-67903480-bez-licence-binance-v-cesku-dal-nechava-uzivatele-obchodovat-i-kdyz-hrozi-obri-pokuty))
+
+Мы также открыли 23 декабря открытые страницы Binance: список объявлений и страницу лицензий. Уведомлений о закрытии счетов в Европе там нет. Это ничего не доказывает: по описаниям CoinDesk и crypto.news, такие уведомления приходят клиентам письмом, а не вывешиваются для всех.
+
+## Что показывает реестр ESMA
+
+ESMA публикует временный реестр MiCA файлами CSV и обновляет его раз в неделю. На странице реестра сказано, что сведения от национальных органов появляются не сразу. Мы скачали 23 декабря два файла и прогнал их скриптом по словам «Binance», «Nest Services» и «Bifinity». CASPS (компании с разрешением, 441 строка) и NCASP (компании, которые по данным национальных органов работают без нужной лицензии, 726 строк): совпадений нет ни в одном.
+
+Читать это нужно осторожно. Самая поздняя дата разрешения в CASPS до 23 декабря это 18.12.2026, самое свежее изменение записи 22.12.2026; в NCASP самое позднее решение от 9.12.2026. То есть «Binance в реестре нет» верно на эти даты. Если компании нет в списке NCASP, это ещё не значит, что с ней всё в порядке. Это просто другой список. ([страница реестра ESMA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica), [CASPS.csv](https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv), [NCASP.csv](https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv))
+
+## Чего никто не показал
+
+- Что чешские счета закроются именно 31 декабря.
+- Что станет с остатком чешского клиента после этой даты и когда ему начнут брать плату. Условия про «неактивный счёт» и комиссии описаны для затронутых счетов, о которых пишет пресса (Франция, Испания, Италия, Польша).
+- Собственное объявление Binance для Чехии. Посты пользователей на Binance Square как источник мы не берём.
+- Другие даты, которые ходят по сети (22, 24 и 26 декабря), мы ни в одном открытом источнике не нашли, поэтому здесь их нет.
+
+## Что сделать сегодня при любой дате
+
+Full article: https://cryptoczechia.com/ru/stati/binance-chesskiy-schet-31-dekabrya-2026/
+
+Sources:
+- [пресс-релиз ЧНБ](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [страница реестра ESMA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [CASPS.csv](https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv)
+- [NCASP.csv](https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv)
+- [CoinDesk, 7.11.2026](https://www.coindesk.com/business/2026/11/07/binance-users-in-some-european-countries-told-to-pull-crypto-before-fees-kick-in-with-accounts-closing-by-year-end)
+- [crypto.news, 8.11.2026](https://crypto.news/binance-europe-account-closures-december-31-mica/)
+- [Kryptonovinky](https://www.kryptonovinky.cz/binance-ukoncuje-ucty-v-eu-a-varuje-pred-moznymi-poplatky/)
+- [Hospodářské noviny](https://archiv.hn.cz/c1-67903480-bez-licence-binance-v-cesku-dal-nechava-uzivatele-obchodovat-i-kdyz-hrozi-obri-pokuty)
 
 ---
 
@@ -1470,101 +1534,5 @@ Sources:
 - [Налоговое управление: общая информация для работников и работодателей (страница от 13.3...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/obecne-informace)
 - [Налоговое управление: актуальные вопросы и ответы по налогу с зависимой деятельности (с...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi/2026/aktualni-dotazy-a-odpovedi-k-dani-z)
 - [@crypto_czechi](https://t.me/crypto_czechi)
-
----
-
-## Что меняется в Чехии с 1 января 2027: 11 изменений для кошелька
-URL: https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/ | Category: dane | Updated: 2026-12-12
-
-Представьте обычное январское утро 2027 года. На столе расчётный лист, в почте напоминание, что первый аванс самозанятого нужно оплатить до 20-го числа, а на заправке вы вспоминаете, когда истекает dálniční známka (виньетка на платные дороги). Всё это связано с одним днём: 1 января 2027.
-
-Ниже собраны только те изменения, которые уже закреплены законом, постановлением правительства или официальным решением. То, что пока обсуждается, вынесено в отдельный короткий раздел в конце.
-
-> **Главное:** С 1 января 2027 минимальная зарплата растёт до 24 900 Kč в месяц, paušální daň на первой ступени до 9 661 Kč, а базовая часть пенсии до 5 170 Kč. Годовая виньетка остаётся 2 570 Kč.
-
-| Что меняется | В 2026 | С 1.1.2027 | Кого касается |
-|---|---|---|---|
-| Минимальная зарплата (minimální mzda) | 22 400 Kč в месяц, 134,40 Kč в час | 24 900 Kč в месяц, 148,30 Kč в час | наёмные работники |
-| Paušální daň, 1-е pásmo (ступень) | 9 162 Kč в месяц | 9 661 Kč в месяц | самозанятые (OSVČ) в паушальном режиме |
-| Минимальный аванс на zdravotní pojištění (медицинское страхование) | 3 306 Kč | 3 488 Kč | OSVČ без паушала |
-| Základní výměra (базовая часть пенсии) | 4 900 Kč | 5 170 Kč, процентная часть +0,2 % | пенсионеры |
-| Годовая dálniční známka | 2 570 Kč | 2 570 Kč, суточная заменена на 24-часовую | водители |
-| Регулируемая часть цены электричества (низкое напряжение) | уровень 2026 | в среднем +2,8 % | домохозяйства |
-| Регулируемая часть цены газа | уровень 2026 | в среднем +3,6 % | домохозяйства |
-| Sleva na studenta (скидка на студента) | не применяется | 4 020 Kč в год | студенты до 26 лет, платящие налог |
-| Školkovné (скидка на детский сад) | нет | до 24 900 Kč на ребёнка в год | родители детей в дошкольных учреждениях |
-| Порог больничного страхования для DPP (договор о выполнении работы) | 12 000 Kč | 12 500 Kč | работающие по dohodě |
-| EET 2.0 (учёт выручки) | нет | запуск 1 января | предприниматели с кассой |
-
-Что новая минималка значит для медстраховки, DPP и студентов, мы разобрали отдельно: [минималка, медстраховка и скидка на студента в 2027](https://cryptoczechia.com/ru/stati/chehiya-2027-minimalnaya-zarplata-medstrahovka-inostrancy/).
-
-## 💶 Минимальная зарплата: +2 500 Kč брутто
-
-Министерство труда (MPSV) объявило минимум на 2027 год: **24 900 Kč в месяц и 148,30 Kč в час** при 40-часовой неделе ([сообщение MPSV № 171/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-171)). В 2026 году было 22 400 Kč и 134,40 Kč ([№ 356/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-356)).
-
-Для человека на минималке это **+2 500 Kč брутто в месяц** (24 900 − 22 400), около 11 %. В час разница 13,90 Kč.
-
-Сколько из этого останется на руки, зависит от налогов и взносов. Как считается «чистыми» на примере 2026 года, мы разбирали в статье про [минимальную и среднюю зарплату в Чехии](https://cryptoczechia.com/ru/stati/minimalnaya-srednyaya-zarplata-chehii-2026-na-ruki/).
-
-## Паушальный налог: плюс 499 Kč в месяц
-
-Для первой ступени paušální daň (единый ежемесячный платёж самозанятого вместо деклараций по взносам) вырастает с 9 162 Kč (столько платят в 2026 году после июльского снижения задним числом) до **9 661 Kč в месяц**. Разница 499 Kč в месяц, то есть 5 988 Kč за год. Она складывается так:
-
-- 317 Kč приходится на пенсионное страхование (5 756 → 6 073 Kč),
-- 182 Kč на медицинское (3 306 → 3 488 Kč),
-- налоговая часть остаётся 100 Kč ([Finanční správa](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)).
-
-Вторая и третья ступени не меняются: 16 745 и 27 139 Kč. Первый январский платёж должен прийти на счёт налоговой не позже **20 января 2027**.
-
-> **Срок:** Тем, кто хочет сменить ступень, выйти из режима или войти в него, срок до понедельника **11 января 2027**. Формы налоговая публикует 10 декабря 2026 ([пресс-релиз](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)).
-
-## OSVČ без паушала: медицинский аванс 3 488 Kč
-
-Минимальный месячный аванс на медицинское страхование для OSVČ в 2027 году составляет **3 488 Kč**: столько составляет медицинская часть платежа первой ступени по данным Finanční správa ([Finanční správa](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)). В 2026 году было 3 306 Kč ([VZP](https://www.vzp.cz/platci/informace/osvc/zalohy-na-pojistne/minimalni-vyse-zaloh)). Плюс 182 Kč в месяц, 2 184 Kč за год.
-
-Если у вас в банке настроен постоянный платёж на минимум, его стоит обновить с январского аванса.
-
-## Пенсии: +270 Kč к базовой части
-
-Постановление правительства № 177/2026 Sb. поднимает základní výměra (одинаковую для всех базовую часть пенсии) до **5 170 Kč**, то есть на 270 Kč, а процентную часть на 0,2 % ([zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-177)). По данным MPSV, средняя пенсия по старости вырастет до 22 196 Kč ([MPSV](https://mpsv.gov.cz/vlada-schvalila-valorizaci-duchodu-prumerny-duchod-vzroste-na-22-196-korun-k-tomu-duchodci-obdrzi-jednorazove-2-000-korun-navic)).
-
-Постановление датировано 21 сентября 2026 года и вступает в силу 1 января 2027 года. Прибавка состоит из двух частей: фиксированные +270 Kč к базовой части и +0,2 % к процентной.
-
-## Виньетка: цена та же, правила другие
-
-Закон № 221/2026 Sb. записывает цены прямо в текст и отменяет автоматическую индексацию. На 2027 год действуют такие цены ([zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-221)):
-
-- **год 2 570 Kč**
-- **30 дней 480 Kč**
-- **10 дней 300 Kč**
-- **24 часа 230 Kč**
-
-Министерство транспорта подтверждает, что цены остаются на уровне нынешнего года ([md.gov.cz](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Poslanecka-snemovna-schvalila-zmrazeni-cen-dalnicn)).
-
-Однодневную виньетку сменит 24-часовая. Начало действия вы выбираете сами: не раньше оплаты и не позже 30 дней после неё ([§ 21 odst. 2 закона № 13/1997 Sb.](https://www.zakonyprolidi.cz/cs/1997-13/zneni-20270101)). Раз прейскурант записан в самом законе, для любого подорожания закон придётся менять.
-
-## Электричество и газ: растёт только регулируемая часть
-
-Регулятор ERÚ 30 ноября 2026 года объявил цены на 2027 год. Регулируемая часть для домохозяйств на низком напряжении **вырастет в среднем на 2,8 %**, для газа у домохозяйств и малых потребителей **на 3,6 %**.
-
-Full article: https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/
-
-Sources:
-- [MPSV: Минимальная зарплата в 2027 году вырастет до 24 900 крон](https://mpsv.gov.cz/minimalni-mzda-v-roce-2027-vzroste-na-24-900-korun)
-- [Finanční správa: информация о внедрении DAC8](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
-- [сообщение MPSV № 171/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-171)
-- [№ 356/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-356)
-- [Finanční správa](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
-- [пресс-релиз](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
-- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-177)
-- [MPSV](https://mpsv.gov.cz/vlada-schvalila-valorizaci-duchodu-prumerny-duchod-vzroste-na-22-196-korun-k-tomu-duchodci-obdrzi-jednorazove-2-000-korun-navic)
-- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-221)
-- [md.gov.cz](https://md.gov.cz/Media/Media-a-tiskove-zpravy/Poslanecka-snemovna-schvalila-zmrazeni-cen-dalnicn)
-- [§ 21 odst. 2 закона № 13/1997 Sb.](https://www.zakonyprolidi.cz/cs/1997-13/zneni-20270101)
-- [ERÚ](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
-- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2026-180)
-- [№ 396/2025 Sb.](https://www.zakonyprolidi.cz/cs/2025-396)
-- [№ 184/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-184)
-- [Finanční správa](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/vlada-schvalila-eet-2-0)
 
 ---

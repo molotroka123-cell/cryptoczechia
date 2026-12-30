@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Crypto Tax, MiCA Regulation & Research
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-29. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-30. Index: https://cryptoczechia.com/llms.txt
 
 ## Week in Czechia: should Czechia cut crypto profit taxes and how AI is reshaping Czech jobs in 2026
 URL: https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/ | Category: dane | Updated: 2026-12-13
@@ -66,6 +66,70 @@ Sources:
 - [Czech Ministry of Finance: 2027 state budget (386 bn CZK deficit)](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/poslanecka-snemovna-schvalila-statni-rozpocet-na-r-66085)
 - [ČSÚ (Czech Statistical Office): AI use in Czech companies and among the population](https://csu.gov.cz/)
 - [ČNB (Czech National Bank): labour market and productivity analysis](https://www.cnb.cz/cs/)
+
+---
+
+## Will Binance close Czech accounts on 31 December? What we know
+URL: https://cryptoczechia.com/articles/binance-czech-account-31-december-2026-what-is-confirmed/ | Category: regulace | Updated: 2026-12-30
+
+You got a message that Binance is closing accounts, and you live in Czechia? **We do not know. Binance confirmed 31 December only for "affected accounts"; the press names countries from user reports (France, Spain, Italy, Poland) and no source we opened names Czechia. But the Czech National Bank wrote as early as 1 July that Binance has no MiCA authorisation and must stop providing services across the EU, Czechia included.**
+
+> **In short.** The date of 31 December is confirmed only by Binance itself, and only for "affected accounts" with no list of countries. The countries come from user reports in the press, and Czech authorities do not mention the date. That does not mean a Czech account is safe: according to the Czech National Bank (CNB), Binance has had no right to serve Czechia since 1 July. Look at the notices inside your own account and do not click links in emails. Everything below is as of 23 December 2026.
+
+Key facts: 1 Jul 2026 - the day Binance had to leave the EU according to the CNB; 31 Dec 2026 - closure date Binance gave for "affected accounts", without naming countries; 0 - rows about Binance in the ESMA CASPS and NCASP files of 23 Dec 2026
+
+## What the Czech National Bank says
+
+In its press release of 1 July 2026, "MiCA: ČNB udělila kryptolicenci 11 subjektům" (the CNB has granted a crypto licence to 11 entities), the CNB says Binance applied for authorisation with the Greek regulator and did not get it before the transition period ended. So, quoting, "as of 1 July it must stop providing crypto-asset services across the whole EU, including the Czech Republic".
+
+The same text gives a general rule for everyone without authorisation: stop taking on new clients and tell existing ones how the wind-down will go. Clients are advised to check the provider's status in the [ESMA register](https://cryptoczechia.com/licensed-crypto-providers/) and, if needed, move their assets to a licensed entity or to their own wallet. ([CNB press release](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/))
+
+Nothing about closing accounts on 31 December appears in this document.
+
+## What Binance itself says, as the press reports it
+
+We did not find a notice from Binance for Czechia. What is public is a line from a spokesperson, reported by CoinDesk on 7 November 2026: "Affected accounts will be closed with effect from 31 December 2026". The line names no country. The countries come from user reports: CoinDesk says users in Spain, France and Poland received similar notices and only mentions Italy, and crypto.news says the notices reached users in all four countries. Czechia is in neither text. ([CoinDesk, 7 Nov 2026](https://www.coindesk.com/business/2026/11/07/binance-users-in-some-european-countries-told-to-pull-crypto-before-fees-kick-in-with-accounts-closing-by-year-end))
+
+What else CoinDesk and crypto.news report about those accounts:
+
+- deposits are blocked, withdrawals stay open;
+- from 29 November a fee of 0.025 percent of the remaining balance is charged each month, with a minimum of 10 USDC; the first charge falls within three days, a second was announced for after 24 December and we do not know whether it happened; if the balance is smaller than the fee, the whole amount can be taken;
+- an account that still holds crypto after 31 December will be treated by Binance as inactive; CoinDesk quotes "may result in the assets being converted or transferred", crypto.news writes "could be converted, transferred or otherwise processed".
+
+([crypto.news, 8 Nov 2026](https://crypto.news/binance-europe-account-closures-december-31-mica/))
+
+The Czech site Kryptonovinky wrote plainly on 9 November that it is unclear whether Slovakia or Czechia will be affected. ([Kryptonovinky](https://www.kryptonovinky.cz/binance-ukoncuje-ucty-v-eu-a-varuje-pred-moznymi-poplatky/))
+
+And what it looked like in Czechia in the summer: on 13 July 2026 Hospodářské noviny wrote that Binance still lets Czech users trade, and the paper checked that a Czech user with a Czech account could indeed keep trading after 1 July. That is a snapshot of one day, not a promise. ([Hospodářské noviny](https://archiv.hn.cz/c1-67903480-bez-licence-binance-v-cesku-dal-nechava-uzivatele-obchodovat-i-kdyz-hrozi-obri-pokuty))
+
+On 23 December we also opened the public Binance pages, the announcement list and the licences page. There is no notice about account closures in Europe there. That proves nothing: as CoinDesk and crypto.news describe it, such notices go to customers by email and are not posted for everyone.
+
+## What the ESMA register shows
+
+ESMA keeps an interim MiCA register as CSV files and updates it once a week. The register page says that information from national authorities does not appear in it immediately. We downloaded two files on 23 December and searched them with a script for "Binance", "Nest Services" and "Bifinity". CASPS (authorised firms, 441 rows) and NCASP (firms that national authorities say operate without the required licence, 726 rows): no match in either.
+
+Read this with care. The latest authorisation date in CASPS up to 23 December is 18.12.2026 and the freshest record update is 22.12.2026; in NCASP the latest decision is dated 9.12.2026. So "Binance is not in the register" is true as of those dates. A firm missing from NCASP is not automatically in good standing. It is simply a different list. ([ESMA register page](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica), [CASPS.csv](https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv), [NCASP.csv](https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv))
+
+## What nobody has shown
+
+- That Czech accounts will close on exactly 31 December.
+- What happens to a Czech client's balance after that day and when a fee would start. The conditions about an "inactive account" and fees are described for the affected accounts the press writes about (France, Spain, Italy, Poland).
+- A notice from Binance itself for Czechia. We do not use user posts on Binance Square as a source.
+- Other dates that circulate online (22, 24 and 26 December) we did not find in any open source, so they are not here.
+
+## What to do today, whichever date is right
+
+Full article: https://cryptoczechia.com/articles/binance-czech-account-31-december-2026-what-is-confirmed/
+
+Sources:
+- [CNB press release](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
+- [ESMA register page](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
+- [CASPS.csv](https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv)
+- [NCASP.csv](https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv)
+- [CoinDesk, 7 Nov 2026](https://www.coindesk.com/business/2026/11/07/binance-users-in-some-european-countries-told-to-pull-crypto-before-fees-kick-in-with-accounts-closing-by-year-end)
+- [crypto.news, 8 Nov 2026](https://crypto.news/binance-europe-account-closures-december-31-mica/)
+- [Kryptonovinky](https://www.kryptonovinky.cz/binance-ukoncuje-ucty-v-eu-a-varuje-pred-moznymi-poplatky/)
+- [Hospodářské noviny](https://archiv.hn.cz/c1-67903480-bez-licence-binance-v-cesku-dal-nechava-uzivatele-obchodovat-i-kdyz-hrozi-obri-pokuty)
 
 ---
 
@@ -2199,85 +2263,5 @@ Sources:
 - [Deloitte Rent Index Q2 2026 (17.8.2026, in Czech)](https://www.deloitte.com/cz-sk/cs/about/press-room/najemne-v-praze-i-vetsine-krajskych-mest-mirne-zlevnilo.html)
 - [finance.cz: rental deposit, Civil Code section 2254 (in Czech)](https://www.finance.cz/528662-vratna-jistota-najem/)
 - [Chamber print 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
-
----
-
-## Czech Chamber of Deputies approves DAC8: crypto exchanges to report client transactions yearly
-URL: https://cryptoczechia.com/articles/czech-parliament-approves-dac8-crypto-exchanges-report-tax/ | Category: dane | Updated: 2026-12-22
-
-On Friday 18 December 2026 at 9:55 a.m. deputy speaker Barbora Urbanová put the act to a final vote, the one the Chamber had been working on since February. 126 deputies were present. **104 voted for, nobody against, 22 abstained.** The DAC8 amendment cleared its third reading.
-
-**The Czech Chamber of Deputies approved an amendment to Act No. 164/2013 Coll. on international cooperation in tax administration (print 98). It transposes the EU directive DAC8: crypto-asset service providers must report clients' transactions to the tax administration once a year.** Below, from primary sources: what exactly was voted, who is covered and what is reported, when the first report is due, the penalties and what remains before the act takes effect.
-
-Key facts: 104 - votes for, 0 against, 22 abstained; 98 - print number; 30.4.2027 - first reporting deadline, for 2026; CZK 1.5m - maximum fine for a provider
-
-> **In short.** On 18.12.2026 the Chamber approved the DAC8 act (vote no. 646, 104 for, 0 against). Exchanges and other crypto providers will file an annual notification on clients' transactions. The first reporting period is 2026, the deadline under section 15zg is 30.4.2027. The Senate has not yet dealt with it and the president has not signed.
-
-*General information, not legal or tax advice.*
-
-## What exactly was voted
-
-The government submitted the bill on 5 February 2026 as print 98. First reading was on 14 July, second on 3 December, third on 18 December at the 37th session. The whole path is on psp.cz ([print 98 page](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)).
-
-Vote no. 646 was the final one: the Chamber consented to the bill "as approved by the Chamber of Deputies". Six votes on amendments came before it, and all but two technical corrections from the budget committee failed ([transcript](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm), [final vote](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)):
-
-- shortening record keeping from 10 to 5 years: 53 for, 66 against;
-- a ban on sending abroad data on a client found to be tax resident only in Czechia: 42 for, 61 against;
-- no fine for failures caused by the act taking effect only during 2026: 53 for, 63 against;
-- a data protection package from deputy Michal Zuna (separate databases, access logs, independent verification of the system): 62 for, 61 against. With 125 present it missed by one vote.
-
-That matters: neither relief for providers nor extra data safeguards made it in. The act stays close to the government's text.
-
-## Who reports
-
-The act sorts providers into groups (section 15c). The following must report:
-
-- crypto-asset service providers licensed by the Czech National Bank;
-- providers that notified the ČNB under Article 60 of the MiCA regulation;
-- Czech branches of foreign providers;
-- crypto-asset operators (entities without a CASP licence that carry out exchange transactions for clients) with a registration duty in Czechia, and their branches.
-
-One point is easy to misread. The Czech act directly regulates those who operate from Czechia or hold a licence, a branch or a registration here. A foreign platform from another EU state reports in **its own** state, which passes the data on Czech residents to the Czech tax administration through automatic exchange. DAC8 also provides for registration of operators from outside the EU, but we could not establish from the Czech text how that will work for specific exchanges. That point remains unverified.
-
-## What data goes to the tax office
-
-Under section 15zf the notification contains:
-
-- on the client: name, address, state of tax residence, tax identification number (TIN) for each state, date and place of birth from the self-certification;
-- for each type of crypto-asset over the year: how much was bought and sold for ordinary money (amounts, units, number of transactions);
-- crypto-to-crypto exchanges at market value;
-- retail payments made in crypto;
-- transfers to and from the client, broken down by type where the provider knows it;
-- transfers to external addresses that the provider does not know to belong to another regulated provider.
-
-Annual totals are reported, not each trade on its own line. The provider does not compute your tax base; that is still on you.
-
-## When the first report is due
-
-Here we re-checked what we wrote earlier. The bill has a single deadline: the notification is filed **by 30 April of the calendar year following the reporting period** (section 15zg). The transitional provision (Article II, point 5) names **2026** as the first reporting period. So the first report, for 2026, is due by 30 April 2027. The Financial Administration gives the same date on its DAC8 implementation page, referring to the draft act ([financnisprava.gov.cz](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)).
-
-The act is to take effect the day after publication, with a few points (Article I, points 20 to 22) only from 1 January 2028. So the act arrives after the reporting year has ended, and the data collection duty for 2026 is retroactive for providers. As early as December 2025 the Financial Administration wrote that providers should collect data from 1 January 2026 despite the delay of the act.
-
-## Penalties and consequences for providers
-
-The tax administration can fine a provider up to **CZK 1,500,000** for breaching duties of client due diligence, data gathering, record keeping (10 years under the bill) and informing clients (section 15zp). A procedural fine for failing to file the notification has the same ceiling.
-
-For an operator that fails to register there is an offence with a fine of up to CZK 1.5 million and a ban on activity of up to 2 years (section 15zq). The tax administration also keeps a list of non-cooperating operators, and for persistent offenders all clients can be barred from using their services. A private individual who breaks such a ban risks a fine of up to CZK 5,000. These tools are aimed at providers, not at the ordinary holder.
-
-## What happens next
-
-According to the print page on psp.cz as of 21 December 2026:
-
-Full article: https://cryptoczechia.com/articles/czech-parliament-approves-dac8-crypto-exchanges-report-tax/
-
-Sources:
-- [Council Directive (EU) 2023/2226 (DAC8), EUR-Lex](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
-- [financnisprava.gov.cz](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
-- [Text of the bill and explanatory memorandum, print 98/0 (PDF)](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
-- [Amendment proposals, print 98/3 (PDF)](https://www.psp.cz/sqw/text/orig2.sqw?idd=283842)
-- [Constitution of the Czech Republic, Articles 46 and 50](https://www.psp.cz/docs/laws/constitution.html)
-- [print 98 page](https://www.psp.cz/sqw/historie.sqw?o=10&t=98)
-- [transcript](http://www.psp.cz/eknih/2025ps/stenprot/037schuz/s037636.htm)
-- [final vote](https://www.psp.cz/sqw/hlasy.sqw?g=89814&l=cz)
 
 ---
