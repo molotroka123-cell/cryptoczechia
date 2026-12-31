@@ -1,0 +1,1 @@
+(function(){var e=document.getElementById("pf27"),n=Date.now(),s=Date.parse("2027-01-01T00:00:00+01:00");if(!e)return;if(n>=Date.parse("2027-01-04T00:00:00+01:00"))e.remove();else if(n>=s)e.style.display="flex";else setTimeout(function(){e.style.display="flex";},s-n);})();
