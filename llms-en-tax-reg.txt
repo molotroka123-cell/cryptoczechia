@@ -69,6 +69,88 @@ Sources:
 
 ---
 
+## Czech TV and Radio Fee in January 2027: Abolished?
+URL: https://cryptoczechia.com/articles/czech-tv-radio-fee-january-2027-abolished-or-still-pay/ | Category: dane | Updated: 2026-12-31
+
+Early January, you open your e-mail and find a reminder from Czech Television: CZK 150 by the 15th. A week earlier the news said "the TV fee is abolished from 1 January". Who is right?
+
+> **Key point:** as of 23 December 2026 **the law has not been repealed**. The government bill has passed only a first reading in the Chamber of Deputies, and further debate is proposed from 12 January 2027. In January the current law applies: **CZK 150 a month for a TV and CZK 55 for radio**, due by the 15th. Some people do not pay at all, see the list below.
+
+We checked the status on 23 December 2026 on the Chamber's website. If you read this after 12 January, open the link to the bill at the end: things may have moved. We will update the text after the sitting.
+
+Key facts: CZK 150 - TV fee per month; CZK 55 - radio fee per month; the 15th - due date for an individual; 12 Jan 2027 - date from which the bill is proposed for further debate
+
+## 📺 What applies today
+
+The rules are in [Act No. 348/2005 Coll. on radio and television fees](https://www.zakonyprolidi.cz/cs/2005-348); its current wording is dated 1 January 2026.
+
+| Question | What the law says | Section |
+|---|---|---|
+| How much | TV CZK 150 a month, radio CZK 55 a month, CZK 205 together, so CZK 2,460 a year | § 6 |
+| What is charged on | a device technically able to receive broadcasts, however the signal arrives | § 2 |
+| Who pays | the owner; if you hold or use someone else's device for at least a month, you do | § 3 |
+| How many devices | an individual pays for one TV and one radio, even with several | § 5 |
+| Household | one person pays per shared household, if they filed the notification | § 5 |
+| When | by the 15th of every month | § 7 |
+| To whom | Czech Television or Czech Radio, directly or via an authorised agent | § 7 |
+
+The law does not name gadgets one by one. Whether a phone or computer counts is not stated outright, so settle a doubtful case with Czech Television in writing instead of guessing.
+
+## What the repeal bill contains
+
+The government sent the bill to the Chamber of Deputies on 19 June 2026. It runs as [print 231](https://www.psp.cz/sqw/historie.sqw?o=10&t=231), and the [text with the explanatory report](https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=231&CT1=0) is on the same site. It has three main points.
+
+1. **The fees act is repealed.** Instead, Czech Television gets CZK 5,741,826,000 from the state budget for 2027 and Czech Radio CZK 2,065,766,000.
+2. **The proposed effective date is 1 January 2027.**
+3. **Old debts stay.** A transitional provision keeps the old law for obligations that arose before the new one takes effect.
+
+What has happened so far, per the Chamber's page: first reading on 24 October 2026, then the Committee on Media and Culture twice interrupted the proceedings (30 October and 11 December). Further debate is possible from 24 December, and the bill is proposed for the agenda of the 41st sitting starting 12 January 2027. 66 written requests to speak are registered.
+
+## Why "from 1 January" will not just happen
+
+After the Chamber the law must pass the Senate, get the President's signature and be published in the Collection of Laws. Debate is proposed to resume only from 12 January, after the date written in the bill. So the January payment still falls under the old law. If the bill passes later, the effective date will have to change, and the final text will decide the months between 1 January and the repeal. We do not know that text today.
+
+The bill says nothing about refunding what you have already paid. Do not count on it.
+
+## Who does not pay today
+
+[The act](https://www.zakonyprolidi.cz/cs/2005-348) exempts (§ 4, § 5), among others:
+
+- foreigners who have not been granted permission for permanent or long-term residence in Czechia;
+- people with complete or practical blindness in both eyes, or complete or practical deafness in both ears, if they live alone or together;
+- an individual whose net income for the previous quarter is below 2.15 times the subsistence minimum, and a household whose combined income is below 2.15 times the subsistence minimum of all its members;
+- schools, associations (spolky) and employers where over 50 % of staff have a disability;
+- companies and entrepreneurs with at most 24 employees (the personal duty of a self-employed individual under § 5 remains).
+
+The income exemption is not permanent: it lasts at most 6 months and starts with a declaration. Whether the wording about a residence permit fits you, judge from your own document, not from this list.
+
+## What to do in January, step by step
+
+1. Check your letter or online account with Czech Television and Czech Radio to see whether you are registered as a payer. In one household only one person pays.
+2. Think you are exempt? File a notification. A new income exemption starts on the first day of the following month (§ 4).
+3. Became a payer? Report it within 15 days (§ 8). Being late can bring a surcharge: CZK 10,000 for TV and CZK 5,000 for radio (§ 9).
+4. Pay by 15 January while the law stands. Even under the repeal bill, past debts remain.
+5. After 12 January, look at the bill's page to see whether it moved on.
+
+> **A letter from ČT or ČRo:** if you are connected to the electricity grid and registered nowhere as a payer, you may get a written request. If you do not answer with a written declaration within 30 days, you will be treated as a payer (§ 3).
+
+## What we do not know
+
+- Whether the Chamber passes the bill unchanged, and from which date.
+- What happens to payments for the months between 1 January and the actual repeal.
+- How the law treats a phone or computer: the text is silent.
+
+More January deadlines are in the [overview of changes from 1 January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/). If you are a foreigner, see [taxes for foreigners](https://cryptoczechia.com/articles/czech-taxes-for-foreigners-2026-tax-return-deductions/), a [Czech bank account for foreigners](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/) and [extending your residence](https://cryptoczechia.com/articles/extend-czech-residence-permit-employee-card-by-post-december-2026/). What a month in Prague costs is worked out in the [cost calculator](https://cryptoczechia.com/articles/cost-of-living-in-prague-2027-live-budget-calculator/).
+
+Full article: https://cryptoczechia.com/articles/czech-tv-radio-fee-january-2027-abolished-or-still-pay/
+
+Sources:
+- [Act No. 348/2005 Coll. on radio and television fees](https://www.zakonyprolidi.cz/cs/2005-348)
+- [print 231](https://www.psp.cz/sqw/historie.sqw?o=10&t=231)
+- [text with the explanatory report](https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=231&CT1=0)
+
+---
+
 ## Will Binance close Czech accounts on 31 December? What we know
 URL: https://cryptoczechia.com/articles/binance-czech-account-31-december-2026-what-is-confirmed/ | Category: regulace | Updated: 2026-12-30
 

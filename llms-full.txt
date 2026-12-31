@@ -441,6 +441,83 @@ It depends on the annual total of sales and the holding period; see the checklis
 
 ---
 
+### Czech TV and Radio Fee in January 2027: Abolished?
+URL: https://cryptoczechia.com/articles/czech-tv-radio-fee-january-2027-abolished-or-still-pay/ | Published: 2026-12-31 | Updated: 2026-12-31
+
+Early January, you open your e-mail and find a reminder from Czech Television: CZK 150 by the 15th. A week earlier the news said "the TV fee is abolished from 1 January". Who is right?
+
+> **Key point:** as of 23 December 2026 **the law has not been repealed**. The government bill has passed only a first reading in the Chamber of Deputies, and further debate is proposed from 12 January 2027. In January the current law applies: **CZK 150 a month for a TV and CZK 55 for radio**, due by the 15th. Some people do not pay at all, see the list below.
+
+We checked the status on 23 December 2026 on the Chamber's website. If you read this after 12 January, open the link to the bill at the end: things may have moved. We will update the text after the sitting.
+
+Key facts: CZK 150 - TV fee per month; CZK 55 - radio fee per month; the 15th - due date for an individual; 12 Jan 2027 - date from which the bill is proposed for further debate
+
+## 📺 What applies today
+
+The rules are in [Act No. 348/2005 Coll. on radio and television fees](https://www.zakonyprolidi.cz/cs/2005-348); its current wording is dated 1 January 2026.
+
+| Question | What the law says | Section |
+|---|---|---|
+| How much | TV CZK 150 a month, radio CZK 55 a month, CZK 205 together, so CZK 2,460 a year | § 6 |
+| What is charged on | a device technically able to receive broadcasts, however the signal arrives | § 2 |
+| Who pays | the owner; if you hold or use someone else's device for at least a month, you do | § 3 |
+| How many devices | an individual pays for one TV and one radio, even with several | § 5 |
+| Household | one person pays per shared household, if they filed the notification | § 5 |
+| When | by the 15th of every month | § 7 |
+| To whom | Czech Television or Czech Radio, directly or via an authorised agent | § 7 |
+
+The law does not name gadgets one by one. Whether a phone or computer counts is not stated outright, so settle a doubtful case with Czech Television in writing instead of guessing.
+
+## What the repeal bill contains
+
+The government sent the bill to the Chamber of Deputies on 19 June 2026. It runs as [print 231](https://www.psp.cz/sqw/historie.sqw?o=10&t=231), and the [text with the explanatory report](https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=231&CT1=0) is on the same site. It has three main points.
+
+1. **The fees act is repealed.** Instead, Czech Television gets CZK 5,741,826,000 from the state budget for 2027 and Czech Radio CZK 2,065,766,000.
+2. **The proposed effective date is 1 January 2027.**
+3. **Old debts stay.** A transitional provision keeps the old law for obligations that arose before the new one takes effect.
+
+What has happened so far, per the Chamber's page: first reading on 24 October 2026, then the Committee on Media and Culture twice interrupted the proceedings (30 October and 11 December). Further debate is possible from 24 December, and the bill is proposed for the agenda of the 41st sitting starting 12 January 2027. 66 written requests to speak are registered.
+
+## Why "from 1 January" will not just happen
+
+After the Chamber the law must pass the Senate, get the President's signature and be published in the Collection of Laws. Debate is proposed to resume only from 12 January, after the date written in the bill. So the January payment still falls under the old law. If the bill passes later, the effective date will have to change, and the final text will decide the months between 1 January and the repeal. We do not know that text today.
+
+The bill says nothing about refunding what you have already paid. Do not count on it.
+
+## Who does not pay today
+
+[The act](https://www.zakonyprolidi.cz/cs/2005-348) exempts (§ 4, § 5), among others:
+
+- foreigners who have not been granted permission for permanent or long-term residence in Czechia;
+- people with complete or practical blindness in both eyes, or complete or practical deafness in both ears, if they live alone or together;
+- an individual whose net income for the previous quarter is below 2.15 times the subsistence minimum, and a household whose combined income is below 2.15 times the subsistence minimum of all its members;
+- schools, associations (spolky) and employers where over 50 % of staff have a disability;
+- companies and entrepreneurs with at most 24 employees (the personal duty of a self-employed individual under § 5 remains).
+
+The income exemption is not permanent: it lasts at most 6 months and starts with a declaration. Whether the wording about a residence permit fits you, judge from your own document, not from this list.
+
+## What to do in January, step by step
+
+1. Check your letter or online account with Czech Television and Czech Radio to see whether you are registered as a payer. In one household only one person pays.
+2. Think you are exempt? File a notification. A new income exemption starts on the first day of the following month (§ 4).
+3. Became a payer? Report it within 15 days (§ 8). Being late can bring a surcharge: CZK 10,000 for TV and CZK 5,000 for radio (§ 9).
+4. Pay by 15 January while the law stands. Even under the repeal bill, past debts remain.
+5. After 12 January, look at the bill's page to see whether it moved on.
+
+> **A letter from ČT or ČRo:** if you are connected to the electricity grid and registered nowhere as a payer, you may get a written request. If you do not answer with a written declaration within 30 days, you will be treated as a payer (§ 3).
+
+## What we do not know
+
+- Whether the Chamber passes the bill unchanged, and from which date.
+- What happens to payments for the months between 1 January and the actual repeal.
+- How the law treats a phone or computer: the text is silent.
+
+More January deadlines are in the [overview of changes from 1 January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/). If you are a foreigner, see [taxes for foreigners](https://cryptoczechia.com/articles/czech-taxes-for-foreigners-2026-tax-return-deductions/), a [Czech bank account for foreigners](https://cryptoczechia.com/articles/czech-bank-account-foreigners-sepa-swift-aml-guide-2026/) and [extending your residence](https://cryptoczechia.com/articles/extend-czech-residence-permit-employee-card-by-post-december-2026/). What a month in Prague costs is worked out in the [cost calculator](https://cryptoczechia.com/articles/cost-of-living-in-prague-2027-live-budget-calculator/).
+
+Sources opened on 23 December 2026: [the bill's page on psp.cz](https://www.psp.cz/sqw/historie.sqw?o=10&t=231), [the bill text](https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=231&CT1=0), [Act No. 348/2005 Coll.](https://www.zakonyprolidi.cz/cs/2005-348). This is not legal advice.
+
+---
+
 ### DAC8: what to write in your exchange self-certification and which TIN
 URL: https://cryptoczechia.com/articles/dac8-self-certification-tin-crypto-exchange-czechia/ | Published: 2026-12-27 | Updated: 2026-12-27
 
@@ -5987,6 +6064,83 @@ Záleží na ročním úhrnu prodejů a době držení; viz kontrolní seznam v�
 - [ČNB: MiCA, tři měsíce po konci přechodného období (19. 10. 2026)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 - [Zákony pro lidi: zákon č. 586/1992 Sb., o daních z příjmů (§ 4)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Finanční správa: osvobození příjmů z úplatného převodu kryptoaktiv](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+
+---
+
+### Poplatky za TV a rozhlas v lednu 2027: zrušeny, či ne?
+URL: https://cryptoczechia.com/cs/clanky/poplatky-za-televizi-a-radio-leden-2027-zruseni/ | Published: 2026-12-31 | Updated: 2026-12-31
+
+Začátek ledna, otevřete e-mail a vidíte upomínku od České televize: 150 Kč do 15. dne. O týden dřív přitom zprávy hlásily „poplatky za televizi se od 1. ledna ruší“. Kdo má pravdu?
+
+> **Hlavní věc:** k 23. prosinci 2026 **zákon zrušen není**. Vládní návrh prošel ve Sněmovně jen prvním čtením a další projednávání je navrženo od 12. ledna 2027. V lednu platí dosavadní zákon: **150 Kč měsíčně za televizi a 55 Kč za rozhlas**, splatnost do 15. dne. Část lidí neplatí vůbec, seznam je níže.
+
+Stav jsme ověřili 23. prosince 2026 na stránkách Poslanecké sněmovny. Pokud čtete tento text po 12. lednu, otevřete odkaz na návrh na konci článku: situace se mohla změnit. Po jednání text aktualizujeme.
+
+Key facts: 150 Kč - televizní poplatek měsíčně; 55 Kč - rozhlasový poplatek měsíčně; do 15. dne - splatnost u fyzické osoby; 12. 1. 2027 - od tohoto dne je navrženo další projednávání
+
+## 📺 Co platí dnes
+
+Pravidla jsou v [zákoně č. 348/2005 Sb., o rozhlasových a televizních poplatcích](https://www.zakonyprolidi.cz/cs/2005-348), jehož aktuální znění je k 1. lednu 2026.
+
+| Otázka | Co říká zákon | Paragraf |
+|---|---|---|
+| Kolik | televize 150 Kč měsíčně, rozhlas 55 Kč měsíčně, dohromady 205 Kč, tedy 2 460 Kč za rok | § 6 |
+| Z čeho se platí | ze zařízení technicky způsobilého k příjmu vysílání, bez ohledu na způsob příjmu | § 2 |
+| Kdo platí | vlastník; kdo cizí přijímač drží nebo užívá aspoň měsíc, platí místo něj | § 3 |
+| Kolik přijímačů | fyzická osoba platí za jeden televizní a jeden rozhlasový přijímač, i když jich má víc | § 5 |
+| Domácnost | ve společné domácnosti platí jen jeden, pokud splnil oznamovací povinnost | § 5 |
+| Kdy | nejpozději do 15. dne každého měsíce | § 7 |
+| Komu | České televizi nebo Českému rozhlasu, přímo nebo přes pověřenou osobu | § 7 |
+
+Zákon nevyjmenovává konkrétní přístroje. Zda se počítá telefon nebo počítač, v textu výslovně nestojí, takže sporný případ raději písemně vyjasněte s Českou televizí, než abyste hádali.
+
+## Co je v návrhu na zrušení
+
+Vláda poslala návrh do Sněmovny 19. června 2026, vede se jako [sněmovní tisk 231](https://www.psp.cz/sqw/historie.sqw?o=10&t=231) a [text s důvodovou zprávou](https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=231&CT1=0) najdete tamtéž. Má tři hlavní body.
+
+1. **Zákon o poplatcích se ruší.** Místo toho dostane Česká televize ze státního rozpočtu na rok 2027 příspěvek 5 741 826 000 Kč a Český rozhlas 2 065 766 000 Kč.
+2. **Účinnost navrhuje od 1. ledna 2027.**
+3. **Staré dluhy zůstávají.** Přechodné ustanovení ponechává dosavadní zákon pro povinnosti vzniklé před účinností nového.
+
+Co se dosud stalo podle stránky Sněmovny: první čtení 24. října 2026, poté výbor pro média a kulturu dvakrát přerušil projednávání (30. října a 11. prosince). Pokračovat lze od 24. prosince a na pořad 41. schůze od 12. ledna 2027 je tisk navržen. Do rozpravy je přihlášeno 66 řečníků.
+
+## Proč to od 1. ledna samo nenastane
+
+Po Sněmovně musí zákon projít Senátem, získat podpis prezidenta a být vyhlášen ve Sbírce zákonů. Projednávání je navrženo až od 12. ledna, tedy po datu, které stojí v návrhu. Lednová platba se proto dál řídí starým zákonem. Pokud návrh projde později, bude se muset změnit i účinnost a osud měsíců mezi 1. lednem a zrušením rozhodne konečné znění. To dnes neznáme.
+
+O vrácení už zaplaceného návrh nic neříká. Počítat s tím nelze.
+
+## Kdo neplatí už dnes
+
+[Zákon](https://www.zakonyprolidi.cz/cs/2005-348) osvobozuje (§ 4, § 5) mimo jiné:
+
+- cizince, kterým nebylo v Česku uděleno povolení k trvalému nebo dlouhodobému pobytu;
+- osoby s úplnou nebo praktickou slepotou obou očí a osoby s oboustrannou úplnou nebo praktickou hluchotou, pokud žijí osaměle nebo spolu;
+- jednotlivce s čistým příjmem za uplynulé čtvrtletí pod 2,15násobkem životního minima a domácnost, jejíž součet příjmů je pod 2,15násobkem životního minima všech členů;
+- školy, spolky a zaměstnavatele s více než 50 % zaměstnanců se zdravotním postižením;
+- firmy a podnikatele s nejvýše 24 zaměstnanci (osobní povinnost podnikatele jako fyzické osoby podle § 5 tím zůstává).
+
+Osvobození podle příjmu není na věčnost: trvá nejvýše 6 měsíců a vzniká čestným prohlášením. Zda se na vás hodí formulace o povolení k pobytu, posuďte podle svého dokladu, ne podle tohoto seznamu.
+
+## Co udělat v lednu, krok za krokem
+
+1. Zkontrolujte v dopise nebo klientském účtu České televize a Českého rozhlasu, zda jste vedeni jako plátce. V rodině platí jedna osoba.
+2. Myslíte si, že jste osvobozeni? Podejte oznámení. Nově vzniklé osvobození podle příjmu začíná prvním dnem následujícího měsíce (§ 4).
+3. Stali jste se plátcem, oznamte to do 15 dnů (§ 8). Za prodlení hrozí přirážka 10 000 Kč u televize a 5 000 Kč u rozhlasu (§ 9).
+4. Zaplaťte do 15. ledna, dokud zákon platí. I podle návrhu na zrušení dluhy z minulosti zůstávají.
+5. Po 12. lednu se podívejte na stránku návrhu, zda postoupil dál.
+
+> **Dopis od ČT nebo ČRo:** pokud odebíráte elektřinu a nejste nikde evidováni jako plátce, může vám přijít písemná výzva. Když do 30 dnů neodpovíte písemným čestným prohlášením, budete vedeni jako plátce (§ 3).
+
+## Co nevíme
+
+- Zda Sněmovna návrh schválí beze změn a od kterého data.
+- Co bude s platbami za měsíce mezi 1. lednem a skutečným zrušením.
+- Jak zákon pohlíží na telefon a počítač: v textu o nich nic není.
+
+Další lednové termíny jsou v [přehledu změn od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/). Jste-li cizinec, hodí se [daně pro cizince](https://cryptoczechia.com/cs/clanky/dane-v-cesku-pro-cizince-2026-priznani-slevy/), [český účet pro cizince](https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/) a [prodloužení pobytu](https://cryptoczechia.com/cs/clanky/prodlouzeni-pobytu-zamestnanecke-karty-postou-prosinec-2026/). Kolik stojí měsíc v Praze, spočítá [kalkulačka nákladů](https://cryptoczechia.com/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/).
+
+Zdroje otevřené 23. prosince 2026: [stránka tisku na psp.cz](https://www.psp.cz/sqw/historie.sqw?o=10&t=231), [text návrhu](https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=231&CT1=0), [zákon č. 348/2005 Sb.](https://www.zakonyprolidi.cz/cs/2005-348). Není to právní poradenství.
 
 ---
 
@@ -11653,6 +11807,83 @@ Bitcoin.org предупреждает: цена биткоина «может �
 - [ČNB: MiCA, три месяца после окончания переходного периода (19.10.2026, на чешском)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 - [Zákony pro lidi: закон № 586/1992 Sb. о подоходном налоге (§ 4, на чешском)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Finanční správa: освобождение доходов от возмездной передачи криптоактивов](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+
+---
+
+### Плата за ТВ и радио в Чехии в январе 2027: отменена?
+URL: https://cryptoczechia.com/ru/stati/plata-za-tv-i-radio-v-chehii-yanvar-2027/ | Published: 2026-12-31 | Updated: 2026-12-31
+
+Начало января, вы открываете почту и видите напоминание от České televize: 150 Kč до 15-го числа. А неделей раньше в новостях мелькало «плату за телевидение отменяют с 1 января». Кто прав?
+
+> **Главное:** на 23 декабря 2026 **закон ещё не отменён**. Проект об отмене прошёл в Палате депутатов только первое чтение, а продолжить его обсуждение предложено с 12 января 2027. В январе действует прежний закон: **150 Kč в месяц за телевизор и 55 Kč за радио**, срок до 15-го числа. Часть людей не платит вовсе, список ниже.
+
+Статус проверен 23 декабря 2026 на сайте Палаты депутатов. Если вы читаете позже 12 января, откройте ссылку на проект в конце статьи: картина могла измениться. После заседания мы обновим текст.
+
+Key facts: 150 Kč - плата за телевизор в месяц; 55 Kč - радио в месяц; 15-е число - срок платежа для физлица; 12.1.2027 - с этой даты предложено продолжить обсуждение проекта
+
+## 📺 Что действует сегодня
+
+Правила записаны в [законе № 348/2005 Sb. о rozhlasových a televizních poplatcích](https://www.zakonyprolidi.cz/cs/2005-348), его действующая редакция датирована 1 января 2026.
+
+| Вопрос | Что говорит закон | Параграф |
+|---|---|---|
+| Сколько | телевизор 150 Kč в месяц, радио 55 Kč в месяц, вместе 205 Kč, то есть 2 460 Kč в год | § 6 |
+| За что платят | за устройство, способное принимать вещание, независимо от способа приёма | § 2 |
+| Кто платит | владелец; если чужим устройством вы пользуетесь не меньше месяца, то вы | § 3 |
+| Сколько устройств | физлицо платит за один телевизор и один радиоприёмник, даже если их несколько | § 5 |
+| Семья | в одном домохозяйстве платит один человек, если он подал уведомление | § 5 |
+| Когда | не позже 15-го числа каждого месяца | § 7 |
+| Кому | České televizi или Českému rozhlasu, напрямую или через уполномоченное лицо | § 7 |
+
+Закон не перечисляет приборы по названиям. Считается ли телефон или компьютер, в тексте прямо не сказано, поэтому спорный случай лучше уточнить письменно в České televizi, а не гадать.
+
+## Что в проекте об отмене
+
+Правительство внесло проект в Палату депутатов 19 июня 2026, он идёт как [sněmovní tisk 231](https://www.psp.cz/sqw/historie.sqw?o=10&t=231), а [текст с пояснительной запиской](https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=231&CT1=0) лежит там же. В нём три главных пункта.
+
+1. **Закон о платах отменяется.** Вместо этого České televizi платят из госбюджета 5 741 826 000 Kč на 2027 год, а Českému rozhlasu 2 065 766 000 Kč.
+2. **Вступить в силу проект предлагает 1 января 2027.**
+3. **Старые долги остаются.** Переходная статья сохраняет прежний закон для обязанностей, возникших до вступления нового в силу.
+
+Что уже произошло, по странице Палаты: первое чтение 24 октября 2026, затем комитет по медиа и культуре дважды остановил обсуждение (30 октября и 11 декабря). Продолжить возможно с 24 декабря, а в повестку 41-го заседания проект предложен с 12 января 2027. К нему подано 66 письменных заявок на выступление.
+
+## Почему «с 1 января» само собой не получится
+
+После Палаты закон должен пройти Сенат, получить подпись президента и быть опубликован в Sbírce zákonů. Обсуждение в Палате предложено начать только с 12 января, то есть уже после даты, написанной в проекте. Поэтому за январь платёж по-прежнему положен по старому закону. Если проект примут позже, дату вступления в силу придётся менять, и судьбу месяцев между 1 января и отменой решит окончательный текст. Сегодня этот текст неизвестен.
+
+Про возврат уже уплаченного в проекте ничего не сказано. Рассчитывать на него нельзя.
+
+## Кто не платит уже сейчас
+
+[Закон](https://www.zakonyprolidi.cz/cs/2005-348) освобождает (§ 4, § 5) в том числе:
+
+- иностранцев, которым в Чехии не выдано разрешение на постоянное или долгосрочное пребывание;
+- людей с полной или практической слепотой обоих глаз или двусторонней полной или практической глухотой, если они живут одни или вместе с такими же;
+- человека, чей чистый доход за прошлый квартал ниже 2,15 прожиточного минимума, и семью, где сумма доходов ниже 2,15 прожиточного минимума всех её членов;
+- школы, spolky и работодателей, у которых больше половины работников с инвалидностью;
+- фирмы и предпринимателей, у которых работает не больше 24 человек (личная обязанность владельца-физлица по § 5 при этом остаётся).
+
+Освобождение по доходу не вечное: оно действует до 6 месяцев и оформляется заявлением. Подходит ли вам формулировка про разрешение на пребывание, смотрите по своему документу, а не по этому списку.
+
+## Что делать в январе, по шагам
+
+1. Проверьте в письме или личном кабинете České televizi и Českého rozhlasu, числитесь ли вы плательщиком. В одной семье платит один человек.
+2. Считаете, что освобождены? Подайте заявление. Новое освобождение по доходу начинается с первого дня следующего месяца (§ 4).
+3. Стали плательщиком, сообщите об этом в течение 15 дней (§ 8). За опоздание положена надбавка: 10 000 Kč за телевизор и 5 000 Kč за радио (§ 9).
+4. Платите до 15 января, пока закон действует. По проекту об отмене долги за прошлое тоже остаются.
+5. После 12 января загляните на страницу проекта: там видно, пошёл ли он дальше.
+
+> **Письмо от ČT или ČRo:** если вы подключены к электросети и нигде не записаны плательщиком, вам могут прислать письменную просьбу. Не ответили заявлением в течение 30 дней, и вас запишут плательщиком (§ 3).
+
+## Чего мы не знаем
+
+- Примет ли Палата проект без изменений и с какой даты.
+- Что будет с платежами за месяцы между 1 января и фактической отменой.
+- Как закон относится к телефону и компьютеру: в тексте об этом нет.
+
+Остальные январские сроки собраны в [обзоре перемен с 1 января 2027](https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/). Если вы иностранец, пригодятся [налоги для иностранцев](https://cryptoczechia.com/ru/stati/nalogi-v-chehii-dlya-inostrancev-2026-deklaraciya-vychety/), [чешский счёт для иностранца](https://cryptoczechia.com/ru/stati/cheshskij-bank-dlya-inostranca-sepa-swift-aml-gid-2026/) и [продление пребывания](https://cryptoczechia.com/ru/stati/dokumenty-v-mvd-chehii-dekabr-2026-rabota-uchyoba-prodlenie/). Сколько стоит месяц жизни в Праге, считает [калькулятор расходов](https://cryptoczechia.com/ru/stati/skolko-stoit-zhizn-v-prage-2027-live-kalkulyator/).
+
+Источники, открытые 23 декабря 2026: [страница проекта на psp.cz](https://www.psp.cz/sqw/historie.sqw?o=10&t=231), [текст проекта](https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=231&CT1=0), [закон № 348/2005 Sb.](https://www.zakonyprolidi.cz/cs/2005-348). Это не юридическая консультация.
 
 ---
 
