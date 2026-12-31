@@ -169,6 +169,7 @@ Latest update: 31 December 2026. Authored by the CryptoCzechia editorial team.
 - [Jak ověřit, že má kryptoslužba licenci: MiCA, ČNB a registr CASP](https://cryptoczechia.com/cs/clanky/jak-overit-licenci-kryptosluzby-mica/): MiCA licence v Česku: jak ověřit licenci kryptoslužby v seznamech CASP ČNB (JERRS) a v registru ESMA.
 - [Krypto v Česku: rok 2026 a co přinese 2027 – daně, MiCA, banky, burzy, podvodníci](https://cryptoczechia.com/cs/clanky/krypto-v-cesku-rok-2026-co-prinese-2027/): Rok 2026 pro držitele kryptoměn v Česku: daně, MiCA a registr ČNB, DAC8, cena bitcoinu v korunách a podvody. Co se změní v roce 2027 a checklist na leden.
 ### Daně
+- [Daň z úroků ze spořicího účtu: banka strhne 15 %](https://cryptoczechia.com/cs/clanky/dan-z-uroku-sporici-ucet-2026-srazka-15-procent/): Daň z úroků ze spořicího účtu a termínovaného vkladu: sazba 15 %, kdo ji strhne, kdy patří úrok do přiznání a jak je to s účtem v zahraničí. Podle zákona.
 - [Změna zdravotní pojišťovny 2027: kdy a do kdy podat přihlášku](https://cryptoczechia.com/cs/clanky/zmena-zdravotni-pojistovny-2027-prihlaska-do-31-brezna/): Změna zdravotní pojišťovny v roce 2027: nejbližší termín je 1. července, přihlášku podáte od 1. 1. do 31. 3. 2027. Pravidla § 11a, postup, výjimky.
 - [DAC8: co napsat burze do čestného prohlášení a jaké TIN](https://cryptoczechia.com/cs/clanky/dac8-cestne-prohlaseni-a-tin-burza/): Burza chce TIN a daňovou rezidenci. Podle českého zákona patří do prohlášení jméno, adresa, stát rezidence, TIN, datum a místo narození. Lhůty a pasti.
 - [Daňové přiznání, nebo roční zúčtování: co má udělat zaměstnanec za rok 2026](https://cryptoczechia.com/cs/clanky/danove-priznani-nebo-rocni-zuctovani-zamestnanec-2026/): Kdy zaměstnanec za rok 2026 nemusí podávat přiznání, jak do 15. února 2027 požádat o roční zúčtování a kdy se bez přiznání neobejdete.
@@ -292,6 +293,7 @@ Latest update: 31 December 2026. Authored by the CryptoCzechia editorial team.
 - [Как проверить, есть ли у криптосервиса лицензия: MiCA, ČNB и реестр CASP](https://cryptoczechia.com/ru/stati/kak-proverit-licenziyu-kriptoservisa-mica/): Лицензия MiCA в Чехии: как проверить лицензию криптосервиса в списках ČNB (JERRS) и в реестре ESMA.
 - [Крипта в Чехии: итоги 2026 и что изменится в 2027 — налоги, MiCA, банки, биржи, мошенники](https://cryptoczechia.com/ru/stati/kripta-v-chehii-itogi-2026-chto-izmenitsya-v-2027/): Итоги 2026 для держателей крипты в Чехии: налоги, MiCA и реестр ЧНБ, DAC8, цена биткоина в кронах, мошенники. Что изменится в 2027 и чек-лист на январь.
 ### Налоги
+- [Налог на проценты по накопительному счёту в Чехии: 15 %](https://cryptoczechia.com/ru/stati/nalog-na-procenty-nakopitelnyj-schet-chehiya-2026-srazhka-15/): Налог на проценты по накопительному счёту и срочному вкладу в Чехии: ставка 15 %, кто удерживает, когда нужна декларация и что со счётом за границей.
 - [Смена медицинской страховки в Чехии 2027: сроки и заявление](https://cryptoczechia.com/ru/stati/smena-strakhovoj-kompanii-chehiya-2027-zayavlenie-do-31-marta/): Как сменить медицинскую страховую компанию в Чехии в 2027: ближайшая смена с 1 июля, заявление с 1.1 по 31.3.2027. Правила § 11a, порядок, исключения.
 - [DAC8: что писать бирже в самосертификации и какой TIN](https://cryptoczechia.com/ru/stati/dac8-samosertifikatsiya-i-tin-birzha/): Биржа просит TIN и налоговое резидентство. По чешскому закону в заявление входят имя, адрес, страна резидентства, TIN, дата и место рождения. Сроки и ловушки.
 - [Декларация или годовой пересчёт у работодателя: что делать работнику в Чехии за 2026 год](https://cryptoczechia.com/ru/stati/deklaraciya-ili-godovoi-pereschet-u-rabotodatelya-chehiya-2026/): Когда работнику в Чехии не нужна декларация за 2026 год, как до 15 февраля 2027 попросить годовой пересчёт у работодателя и когда без декларации не обойтись.
@@ -401,7 +403,7 @@ Latest update: 31 December 2026. Authored by the CryptoCzechia editorial team.
 ## Modular AI Reference Shards (100–200 KB each, recommended for RAG)
 - [English Guides: Crypto Tax, MiCA Regulation & Research (236 KB)](https://cryptoczechia.com/llms-en-tax-reg.txt)
 - [English Guides: Markets, Czech Banks, Security & Prague Life (239 KB)](https://cryptoczechia.com/llms-en-markets-prague.txt)
-- [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (240 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
+- [České průvodce: Daně z kryptoměn, MiCA regulace a výzkum (239 KB)](https://cryptoczechia.com/llms-cs-dane-regulace.txt)
 - [České průvodce: Trhy, banky, bezpečnost a život v Praze (239 KB)](https://cryptoczechia.com/llms-cs-trhy-praha.txt)
 - [Русские гайды: Налоги на крипту, MiCA регулирование и исследования (240 KB)](https://cryptoczechia.com/llms-ru-nalogi-regulirovanie.txt)
 - [Русские гайды: Рынки, банки ЧР, безопасность и жизнь в Праге (244 KB)](https://cryptoczechia.com/llms-ru-rynki-praga.txt)

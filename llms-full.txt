@@ -5990,6 +5990,84 @@ Záleží na ročním úhrnu prodejů a době držení; viz kontrolní seznam v�
 
 ---
 
+### Daň z úroků ze spořicího účtu: banka strhne 15 %
+URL: https://cryptoczechia.com/cs/clanky/dan-z-uroku-sporici-ucet-2026-srazka-15-procent/ | Published: 2026-12-31 | Updated: 2026-12-31
+
+**Z úroků ze spořicího účtu v české bance strhne daň 15 % sama banka ve chvíli, kdy vám úrok připíše podle § 36 odst. 2 písm. j) a § 38d odst. 1 zákona o daních z příjmů. Úroky z účtu v zahraniční bance se naopak řeší jinak: jsou základem daně (§ 8 odst. 4).**
+
+Poslední dny roku, v aplikaci banky naskočí připsaný úrok a menší částka, než jste čekali. Kam zmizela část úroku a musíte kvůli tomu v lednu někam něco posílat? Přečetli jsme zákon č. 586/1992 Sb., o daních z příjmů.
+
+*Obecná informace, nikoli právní porada. Zákon č. 586/1992 Sb. jsme četli na zakonyprolidi.cz dne 29. 12. 2026, a to v znění platném od 1. 8. do 31. 12. 2026 (verze 157) i v znění účinném od 1. 1. 2027. Věty, o které se článek opírá, jsou v obou zněních stejné.*
+
+> **Stručně.** Úroky z peněžních prostředků na účtu, který podle podmínek toho, kdo účet vede, není určen k podnikání, jsou příjmem z kapitálového majetku (§ 8 odst. 1 písm. c). Zvláštní sazba daně pro fyzické osoby činí 15 % (§ 36 odst. 2 písm. j). Daň se vybírá srážkou při připsání úhrady ve prospěch poplatníka (§ 38d odst. 1), u tuzemského účtu ji provede banka, která úrok připisuje. Úroky ze zdrojů v zahraničí jsou naproti tomu základem daně (§ 8 odst. 4).
+
+Key facts: 15 % - sazba daně z úroků na nepodnikatelském účtu, § 36 odst. 2 písm. j); srážka - daň strhává banka při připsání úroku, § 38d odst. 1; 21 % - sazba jen pro veřejně prospěšné poplatníky a SVJ, § 36 odst. 5; zahraničí - úrok z účtu v zahraniční bance je základem daně, § 8 odst. 4
+
+## 🏦 Kdo daň ze spořicího účtu strhne
+
+Úrok z účtu zákon řadí mezi příjmy z kapitálového majetku: zákon tam jmenuje „úroky, výhry a jiné výnosy z vkladů na vkladních knížkách, úroky z peněžních prostředků na účtu, který není podle podmínek toho, kdo účet vede, určen k podnikání“ (§ 8 odst. 1 písm. c). Vedle toho tam je i „výnos z jednorázového vkladu a z vkladu jemu na roveň postaveného“ (§ 8 odst. 1 písm. d).
+
+Příjmy ze zdrojů na území České republiky podle § 8 odst. 1 písm. a) až f) a i) jsou samostatným základem daně pro zdanění zvláštní sazbou (§ 8 odst. 3). Zvláštní sazba se přitom neplatí tak, že si daň spočítáte sami. § 38d odst. 1 říká: „Daň se vybírá srážkou z příjmů, na které se vztahuje zvláštní sazba daně podle § 36 … Srážku je povinen provést plátce daně … při výplatě, poukázání nebo připsání úhrady ve prospěch poplatníka.“ U tuzemského spořicího účtu je plátcem banka, která úrok připisuje.
+
+V praxi to znamená, že banka úrok připíše už po srážce. Částka v aplikaci je tedy čistá.
+
+## 💰 Kolik procent daně z úroků platíte
+
+Sazba je v § 36 odst. 2 písm. j). Zvláštní sazba daně činí 15 % z příjmů fyzickým osobám z úroků, výher a jiných výnosů z vkladů na vkladních knížkách, z úroků z peněžních prostředků na vkladních listech na jméno a z vkladů na jméno jim na roveň postavených, je-li majitelem vkladu fyzická osoba, a dále z úroků z vkladů na účtech, které nejsou podle podmínek toho, kdo účet vede, určeny k podnikání, například sporožirové a devizové účty.
+
+| Co vám banka připisuje | Co z toho dělá zákon | Sazba pro fyzickou osobu | Kdo daň vybere |
+|---|---|---|---|
+| Úrok ze spořicího účtu | příjem z kapitálového majetku, § 8 odst. 1 písm. c) | 15 %, § 36 odst. 2 písm. j) | banka, která úrok připisuje (§ 38d odst. 1) |
+| Výnos z jednorázového vkladu | výnos z jednorázového vkladu a vkladu mu na roveň postaveného, § 8 odst. 1 písm. d) | 15 %, § 36 odst. 2 písm. j) | banka, která úrok připisuje (§ 38d odst. 1) |
+| Úrok z účtu v zahraniční bance | ze zdrojů v zahraničí, tedy základ daně, resp. dílčí základ daně (§ 8 odst. 4) | v tomto článku nezmiňujeme | tuzemský plátce srážku neprovádí, příjem se řeší v přiznání |
+
+Příklad s vymyšlenými čísly, jen pro výpočet: hrubý úrok 10 000 Kč, srážka 15 % je 1 500 Kč, na účet přijde 8 500 Kč.
+
+![Výpočet srážkové daně 15 % z úroku 10 000 Kč: 1 500 Kč srážka, 8 500 Kč čistý úrok](img:uroky-sporici-ucet-doklad "Příklad s vymyšlenými čísly. Ilustrace redakce.")
+
+Pro úplnost jedna výjimka, která se běžného člověka nedotkne: 21 % z úrokového příjmu z účtu a vkladu u banky platí veřejně prospěšný poplatník a společenství vlastníků jednotek (§ 36 odst. 5).
+
+## 🧾 Patří úroky ze spořicího účtu do přiznání?
+
+U účtu v tuzemské bance zákon počítá se srážkou při připsání (§ 38d odst. 1). Možnost započíst sraženou daň v přiznání zná § 36 odst. 6, ale jmenuje jen příjmy podle § 6 odst. 4 a § 10 odst. 1 písm. h) bod 1. Úroky z účtu mezi nimi nejsou. Naše čtení zákona: úrok z účtu v české bance si do přiznání dopisovat nemusíte. Je to výklad, ne závazná informace, takže při pochybnostech se zeptejte finančního úřadu. Přiznání za rok 2026 popisuje [článek o termínech přiznání](https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/).
+
+## Termínovaný vklad a vklad na jméno
+
+Slovo „termínovaný“ zákon nepoužívá. U vkladů pracuje se dvěma pojmy, které se na výpisech občas objeví. § 8 odst. 1 písm. d) řadí mezi příjmy výnos z jednorázového vkladu a z vkladu mu na roveň postaveného. § 36 odst. 2 písm. j) u fyzických osob zmiňuje úroky z peněžních prostředků na vkladních listech na jméno a vklady na jméno jim na roveň postavené. Sazba je 15 %, srážku provede banka (§ 38d odst. 1). Pod který pojem spadá konkrétní produkt vaší banky, zjistíte v jejích podmínkách, to tu neověřujeme.
+
+## Zahraniční účet: jiný režim
+
+Tady se logika mění. Plynou-li příjmy uvedené v § 8 odst. 1 písm. a) až d) a i) ze zdrojů v zahraničí, jsou nesnížené o výdaje základem daně, respektive dílčím základem daně (§ 8 odst. 4). Úrok z účtu v zahraniční bance tedy do daňového přiznání patří a tuzemský plátce u něj srážku neprovádí.
+
+Co si připravit: výpis z účtu za celý rok s připsanými úroky. Jak přesně se zahraniční úrok vyčíslí a zdaní, tu nerozebíráme, to je otázka pro finanční úřad.
+
+## Časté chyby
+
+**Čekat dopis z finančního úřadu.** U tuzemského účtu se daň vybírá srážkou při připsání (§ 38d odst. 1).
+
+**Počítat daň z částky na účtu.** Daň se počítá z úroků a jiných výnosů, tedy z příjmu (§ 8 odst. 1 písm. c); § 36 odst. 2 písm. j)), nikoli ze zůstatku na účtu.
+
+**Počítat se zápočtem sražené daně v přiznání.** § 36 odst. 6 ho zná jen u příjmů podle § 6 odst. 4 a § 10 odst. 1 písm. h) bod 1.
+
+**Mít za to, že se vás týká 21 %.** § 36 odst. 5 míří na veřejně prospěšné poplatníky a společenství vlastníků jednotek.
+
+**Zaměňovat sporožiro za podnikatelský účet.** § 8 odst. 1 písm. c) mluví o účtu, který není podle podmínek toho, kdo účet vede, určen k podnikání. Rozhodují podmínky banky k účtu.
+
+**Čekat změnu s novým rokem.** Věty, o které se článek opírá, jsou ve znění do 31. 12. 2026 i od 1. 1. 2027 stejné.
+
+**Podceňovat zahraniční účet.** Tam srážka tuzemského plátce neprobíhá a příjem je základem daně v přiznání (§ 8 odst. 4).
+
+## Co číst dál
+
+Bankovní poplatky a účty porovnává [přehled českých bank](https://cryptoczechia.com/cs/clanky/jakou-banku-vybrat-v-cesku-2027-ucty-poplatky-karty-prevody/), pojištění vkladů vysvětluje [článek o pojištění vkladů do 100 000 eur](https://cryptoczechia.com/cs/clanky/pojisteni-vkladu-v-cesku-100-000-eur-co-kdyz-banka-zkrachuje/). Co se s novým rokem mění u peněz, shrnuje přehled čísel a termínů 2027.
+
+## Zdroje
+
+- [Zákon č. 586/1992 Sb., o daních z příjmů, znění od 1. 8. do 31. 12. 2026 (verze 157), zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/1992-586): § 8, § 36, § 38d, otevřeno 29. 12. 2026
+- [Tentýž zákon ve znění od 1. 1. 2027](https://www.zakonyprolidi.cz/cs/1992-586/zneni-20270101): dotčené věty shodné, otevřeno 29. 12. 2026
+
+---
+
 ### Změna zdravotní pojišťovny 2027: kdy a do kdy podat přihlášku
 URL: https://cryptoczechia.com/cs/clanky/zmena-zdravotni-pojistovny-2027-prihlaska-do-31-brezna/ | Published: 2026-12-29 | Updated: 2026-12-29
 
@@ -11575,6 +11653,84 @@ Bitcoin.org предупреждает: цена биткоина «может �
 - [ČNB: MiCA, три месяца после окончания переходного периода (19.10.2026, на чешском)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
 - [Zákony pro lidi: закон № 586/1992 Sb. о подоходном налоге (§ 4, на чешском)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Finanční správa: освобождение доходов от возмездной передачи криптоактивов](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
+
+---
+
+### Налог на проценты по накопительному счёту в Чехии: 15 %
+URL: https://cryptoczechia.com/ru/stati/nalog-na-procenty-nakopitelnyj-schet-chehiya-2026-srazhka-15/ | Published: 2026-12-31 | Updated: 2026-12-31
+
+**Налог 15 % с процентов по накопительному счёту в чешском банке удержит сам банк в тот момент, когда зачислит вам проценты (§ 36 абз. 2 п. j) и § 38d абз. 1 закона о подоходном налоге (zákon o daních z příjmů)). Проценты по счёту в зарубежном банке решаются иначе: они формируют налоговую базу (§ 8 абз. 4).**
+
+Последние дни года, в приложении банка появляется зачисленный процент — и сумма выходит меньше, чем вы ждали. Куда делась часть процентов и нужно ли из-за этого в январе куда-то что-то отправлять? Мы прочитали закон № 586/1992 Sb. о подоходном налоге.
+
+*Это общая информация, а не юридическая консультация. Закон № 586/1992 Sb. мы читали на zakonyprolidi.cz 29.12.2026, в редакции, действовавшей с 1.8 по 31.12.2026 (версия 157), и в редакции, действующей с 1.1.2027. Фразы, на которых держится статья, в обеих редакциях одинаковые.*
+
+> **Коротко.** Проценты по денежным средствам на счёте, который по условиям банка, ведущего счёт, не предназначен для предпринимательской деятельности, — это доход от капитала (§ 8 абз. 1 п. c). Специальная ставка налога для физических лиц — 15 % (§ 36 абз. 2 п. j). Налог взимается удержанием при зачислении суммы в пользу налогоплательщика (§ 38d абз. 1), а по счёту в чешском банке это делает банк, который зачисляет проценты. Проценты из зарубежных источников, напротив, формируют налоговую базу (§ 8 абз. 4).
+
+Key facts: 15 % - ставка налога на проценты по счёту, не предназначенному для предпринимательства, § 36 абз. 2 п. j); удержание - налог удерживает банк при зачислении процентов, § 38d абз. 1; 21 % - ставка только для общественно полезных налогоплательщиков и сообществ собственников квартир (SVJ), § 36 абз. 5; зарубежный счёт - процент по счёту в зарубежном банке формирует налоговую базу, § 8 абз. 4
+
+## 🏦 Кто удерживает налог с накопительного счёта
+
+Проценты по счёту закон относит к доходам от капитала: там названы «проценты, выигрыши и иные доходы по вкладам на сберегательных книжках, проценты по денежным средствам на счёте, который по условиям лица, ведущего счёт, не предназначен для предпринимательской деятельности» (§ 8 абз. 1 п. c). Рядом там же — «доход по разовому вкладу и по приравненному к нему вкладу» (§ 8 абз. 1 п. d).
+
+Доходы из источников на территории Чешской Республики по § 8 абз. 1 п. a)–f) и i) — это отдельная налоговая база, которую облагают по специальной ставке (§ 8 абз. 3). При этом специальная ставка платится не так, что налог вы считаете сами. § 38d абз. 1 говорит: «Налог взимается удержанием из доходов, к которым применяется специальная ставка налога по § 36 … Удержание обязан произвести налоговый агент … при выплате, перечислении или зачислении суммы в пользу налогоплательщика». По накопительному счёту в чешском банке агентом выступает банк, который зачисляет проценты.
+
+На практике это значит, что банк зачислит проценты уже за вычетом налога. Сумма в приложении — чистая.
+
+## 💰 Какой процент налога вы платите с процентов
+
+Ставка — в § 36 абз. 2 п. j). Специальная ставка налога составляет 15 % с доходов физических лиц от процентов, выигрышей и иных доходов по вкладам на сберегательных книжках, от процентов по денежным средствам на именных сберегательных билетах и по приравненным к ним именным вкладам, если владельцем вклада является физическое лицо, а также от процентов по вкладам на счетах, которые по условиям лица, ведущего счёт, не предназначены для предпринимательской деятельности, например по сберегательно-текущим (sporožiro) и валютным счетам.
+
+| Что вам зачисляет банк | Что из этого делает закон | Ставка для физлица | Кто взымает налог |
+|---|---|---|---|
+| Проценты по накопительному счёту | доход от капитала, § 8 абз. 1 п. c) | 15 %, § 36 абз. 2 п. j) | банк, который зачисляет проценты (§ 38d абз. 1) |
+| Доход по разовому вкладу | доход по разовому вкладу и по приравненному к нему вкладу, § 8 абз. 1 п. d) | 15 %, § 36 абз. 2 п. j) | банк, который зачисляет проценты (§ 38d абз. 1) |
+| Проценты по счёту в зарубежном банке | из источников за рубежом, то есть налоговая база, а точнее частичная налоговая база (§ 8 абз. 4) | в этой статье не рассматриваем | чешский налоговый агент удержание не производит, доход разбирается в декларации |
+
+Пример с выдуманными цифрами, только для расчёта: проценты до налога 10 000 крон, удержание 15 % — 1 500 крон, на счёт придёт 8 500 крон.
+
+![Расчёт налога, удержанного по ставке 15 % с процентов 10 000 крон: 1 500 крон удержание, 8 500 крон чистыми](img:uroky-sporici-ucet-doklad "Пример с выдуманными цифрами. Иллюстрация редакции.")
+
+Для полноты — одно исключение, которое обычного человека не касается: 21 % с процентного дохода по счёту и вкладу в банке платят общественно полезный налогоплательщик (veřejně prospěšný poplatník) и сообщество собственников квартир (společenství vlastníků jednotek, SVJ) (§ 36 абз. 5).
+
+## 🧾 Нужно ли включать проценты по накопительному счёту в декларацию
+
+По счёту в чешском банке закон предполагает удержание при зачислении (§ 38d абз. 1). Возможность зачесть удержанный налог в декларации знает § 36 абз. 6, но называет он там только доходы по § 6 абз. 4 и § 10 абз. 1 п. h) пункт 1. Проценты по счёту среди них нет. Как мы читаем закон: проценты по счёту в чешском банке в декларацию дописывать не нужно. Это толкование, а не обязательная информация, поэтому в сомнениях спросите налоговый орган (finanční úřad). Про декларацию за 2026 год — [материал о сроках подачи декларации](https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-god-sroki/).
+
+## Срочный вклад и именной вклад
+
+Слова «срочный вклад» закон не использует. В части вкладов он оперирует двумя понятиями, которые иногда встречаются в выписках. § 8 абз. 1 п. d) относит к доходам доход по разовому вкладу и по приравненному к нему вкладу. § 36 абз. 2 п. j) упоминает у физических лиц проценты по денежным средствам на именных сберегательных билетах и именные вклады, приравненные к ним. Ставка — 15 %, удержание произведёт банк (§ 38d абз. 1). Под какое понятие попадает конкретный продукт вашего банка, нужно смотреть в его условиях — здесь мы это не проверяли.
+
+## Зарубежный счёт: другой порядок
+
+Здесь логика меняется. Если доходы, указанные в § 8 абз. 1 п. a)–d) и i), поступают из источников за рубежом, они без вычета расходов являются налоговой базой, а точнее частичной налоговой базой (§ 8 абз. 4). Проценты по счёту в зарубежном банке, значит, входят в налоговую декларацию, и чешский налоговый агент удержание с них не производит.
+
+Что подготовить: выписку по счёту за весь год с зачисленными процентами. Как именно посчитать и обложить зарубежный процент, мы здесь не разбираем, это вопрос к налоговой инспекции (finanční úřad).
+
+## Частые ошибки
+
+**Ждать письма из налогового органа.** По счёту в чешском банке налог удерживают при зачислении (§ 38d абз. 1).
+
+**Считать налог с суммы на счёте.** Налог считается с процентов и иных доходов, то есть с дохода (§ 8 абз. 1 п. c), § 36 абз. 2 п. j)), а не с остатка на счёте.
+
+**Рассчитывать на зачёт удержанного налога в декларации.** § 36 абз. 6 знает его только для доходов по § 6 абз. 4 и § 10 абз. 1 п. h) пункт 1.
+
+**Думать, что вас касается ставка 21 %.** § 36 абз. 5 адресован общественно полезным налогоплательщикам и сообществам собственников квартир.
+
+**Путать сберегательно-текущий счёт (sporožiro) с предпринимательским.** § 8 абз. 1 п. c) говорит о счёте, который по условиям лица, ведущего счёт, не предназначен для предпринимательской деятельности. Решают условия банка по этому счёту.
+
+**Ждать изменений с новым годом.** Фразы, на которых держится статья, одинаковы и в редакции до 31.12.2026, и в редакции с 1.1.2027.
+
+**Недооценивать зарубежный счёт.** Там удержание чешского агента не происходит, а доход является налоговой базой в декларации (§ 8 абз. 4).
+
+## Что почитать дальше
+
+Банковские комиссии и счета сравнивает [обзор чешских банков](https://cryptoczechia.com/ru/stati/kakoj-bank-vybrat-v-chehii-2027-scheta-komissii-karty-perevody/), страхование вкладов объясняет [материал о страховании вкладов до 100 000 евро](https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-evro-chto-esli-bank-obankrotitsya/). Что меняется с новым годом в деньгах, коротко собрано в обзоре цифр и сроков 2027 года.
+
+## Источники
+
+- [Закон № 586/1992 Sb. о подоходном налоге, редакция с 1.8 по 31.12.2026 (версия 157), zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/1992-586): § 8, § 36, § 38d, открыто 29.12.2026
+- [Тот же закон в редакции с 1.1.2027](https://www.zakonyprolidi.cz/cs/1992-586/zneni-20270101): затронутые фразы совпадают, открыто 29.12.2026
 
 ---
 
