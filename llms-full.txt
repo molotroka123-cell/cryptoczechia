@@ -441,6 +441,108 @@ It depends on the annual total of sales and the holding period; see the checklis
 
 ---
 
+### Czech money 2027: every number and date with its law, plus a calendar file
+URL: https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/ | Published: 2027-01-01 | Updated: 2027-01-01
+
+Picture one desk in January 2027: a payslip, a flat-tax reminder for the 20th, a tax return that is due in spring and a vignette that runs out. Most pages that list "what changes in 2027" give you the number and not its source, and the pages disagree with each other. This page does the opposite. Every row below names the law or the official page it comes from, and the rows we could only calculate are marked as calculations.
+
+> **Key points:** From 1 January 2027 the minimum wage is CZK 24,900 a month (CZK 148.30 an hour), flat-tax band 1 is CZK 9,661 a month, and the basic pension amount is CZK 5,170. The basic deadline to file and pay income tax for 2026 is 1 April. If no return was filed by 1 April, the deadline is 3 May for a subsequent electronic filing or 1 July if an adviser subsequently files the return. A mandatory audit also qualifies for the 1 July deadline [11].
+
+**Download:** [the table as CSV](https://cryptoczechia.com/data/czech-money-2027.csv) and [the dates as a calendar file](https://cryptoczechia.com/data/czech-money-2027.ics). Both are free to reuse under CC BY 4.0. Checked on 25 December 2026. For the wider picture of the change of year see [what changes in Czechia on 1 January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/).
+
+## Wages and insurance
+
+| What | 2027 | Basis |
+|---|---|---|
+| Minimum wage | CZK 24,900 a month, CZK 148.30 an hour (40-hour week) | notice 171/2026 Coll. [1] |
+| Health insurance for people with no taxable income | CZK 3,362 a month (13.5 percent of 24,900, rounded up) | our calculation under sections 2 and 3b of Act 592/1992 Coll. [15] and from [1] |
+| Average wage used for insurance | CZK 51,663 | ČSSZ, 9 Dec 2026 [5] |
+| Maximum annual assessment base for social insurance | CZK 2,479,824 (48 times the average wage) | [5] |
+| Annual tax base threshold above which the excess is taxed at 23% | CZK 1,859,868 (36 times the average wage) | calculated from [5] and section 16 [12] |
+| DPP insurance threshold for earnings with one employer | CZK 12,500 a month | [5] |
+| Employee small-job threshold for sickness and pension insurance | CZK 5,000 a month | [5] |
+
+## Self-employed
+
+| What | 2027 | Basis |
+|---|---|---|
+| Flat tax, band 1 | CZK 9,661 a month (tax 100, pension 6,073, health 3,488) | Financial Administration table [2] |
+| Band 1 with EET OFF if eligible, including annual self-employment income of no more than CZK 1 million | CZK 11,061 a month (surcharge CZK 1,400) | [2] [3] |
+| Flat tax, band 2 | CZK 16,745 a month (4,963, 8,191, 3,591) | [2] |
+| Flat tax, band 3 | CZK 27,139 a month (9,320, 12,527, 5,292) | [2] |
+| Minimum health advance outside the flat tax | CZK 3,488 a month (2026: CZK 3,306) | VZP [4] |
+| Minimum social advance, main activity | CZK 5,281 a month | [5] |
+| Reduced minimum for a main activity after 20 years without self-employment | CZK 3,772 a month | [5]. Where advances are waived for the start year and the following year, contributions are settled after the annual statement |
+| Minimum social advance, side activity | CZK 1,660 a month | [5] |
+| Voluntary sickness insurance, minimum | CZK 270 a month | [5] |
+
+## Pensions, credits, filing limits, prices
+
+| What | 2027 | Basis |
+|---|---|---|
+| Basic amount for a full Czech pension | CZK 5,170 (up CZK 270). The percentage component generally rises by 0.2%. Some early retirement pensions are exempt from the increase [5] | government regulation 177/2026 Coll. [6] |
+| Student credit for the 2027 tax year if section 35bc conditions are met | CZK 4,020 a year | Act 180/2026 Coll., new section 35bc [8] |
+| Childcare credit (školkovné) | proven cost, at most the minimum wage per child, so CZK 24,900 | Act 180/2026 Coll., new section 35bd [8] with [1] |
+| Filing thresholds under section 38g | For 2026 the general threshold is CZK 50,000 and the threshold for qualifying other income of employees is CZK 20,000. For 2027 they rise to CZK 100,000 and CZK 40,000 respectively | Act 180/2026 Coll., section 30 points 21 and 22 and section 31 point 1 [8], section 38g [12] |
+| Motorway vignette at the standard rate | 1 year CZK 2,570; 30 days CZK 480; 10 days CZK 300; 24 hours CZK 230 | Act 221/2026 Coll. [7] |
+| Regulated part of electricity price, households | up 2.8 percent on average | ERÚ, 30 Nov 2026 [9] |
+| Regulated part of gas price, households | up 3.6 percent on average | [9] |
+| Renewables levy (POZE) for customers | zero | [9] |
+| Property tax inflation coefficient | 1.0, so no rise from this | Ministry of Finance [10] |
+
+## Dates in 2027
+
+| Date | What | Basis |
+|---|---|---|
+| Fri 1 Jan | businesses covered by EET 2.0 must record sales. No fines for breaches of that obligation in January | Ministry of Finance, 31 Dec 2026 [14] |
+| Mon 11 Jan | last day to change flat-tax band, enter, leave, or register EET OFF | [3] |
+| Wed 20 Jan | January flat-tax advance. Normally due by the 20th, with dates moved to 22 Feb, 22 Mar, 21 Jun and 22 Nov in 2027 | [3] [11] |
+| normally by the 8th of the following month | health insurance advance outside the flat-tax regime where required. Dates moved to 10 May and 9 Aug | VZP [4] |
+| Mon 15 Feb | eligible employee submits the annual settlement request and documents to the last employer | Income Tax Act section 38ch [12] |
+| Wed 31 Mar, reminder | check the annual settlement. The employer reports the result no later than the March report. There is no universal 31 March refund date | section 38ch [12] |
+| Thu 1 Apr | basic deadline to file and pay income tax for 2026 | Financial Administration calendar [11] |
+| Mon 3 May | file and pay if no return was filed by 1 April and the return is subsequently filed electronically | [11] |
+| Thu 1 Jul | file and pay if an audit is mandatory or if no return was filed by 1 April and an adviser subsequently files it | [11] |
+
+Public holidays that move a deadline: 1 Jan, 1 May (Saturday), 8 May (Saturday), 5 and 6 Jul, 28 Sep, 28 Oct, 17 Nov, 24 to 26 Dec [13]. Good Friday 26 Mar and Easter Monday 29 Mar follow from Easter Sunday on 28 March 2027; the act lists them without dates.
+
+## Where sources disagree
+
+- Band 1 of the flat tax is CZK 9,661 according to the Financial Administration. Some calculators and news sites show 9,662. Use 9,661.
+- Government regulation 177/2026 Coll. is about pensions. It contains the base figure 48,900 and the coefficient 1.0565 from which the average wage 51,663 is calculated, but the average wage itself is published by ČSSZ.
+- Wages above CZK 50,000 in 2026 do not automatically require an employee to file. The section 38g(2) exception can apply to an employee with one employer or successive employers who signed the tax declaration with each and meets the other conditions. For 2026, the threshold for other income under sections 7 to 10 is CZK 20,000 in total. Exempt income and income subject to final withholding tax generally do not count. A tax loss can trigger filing even below the general threshold [8] [12].
+- Businesses covered by EET 2.0 must record sales from 1 January 2027. The Czech Financial Administration will impose no fines for breaches of these reporting obligations during January. [Czech Ministry of Finance, 31 December 2026](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-start-od-1-ledna-2027-prvni-mesic-bude-bez-66351).
+
+## Not decided or not confirmed
+
+As of 1 January, the [parliamentary record for DAC8 bill 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98) shows that the Chamber of Deputies approved the proposal on 18 December 2026. The text is being prepared for the next legislative steps. The [Financial Administration](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8) anticipates 30 April 2027 for the first reports by crypto providers if the relevant provisions become law. This date does not apply to an investor’s personal tax return. [More on the bill](https://cryptoczechia.com/articles/czech-parliament-approves-dac8-crypto-exchanges-report-tax/). How crypto sales are taxed is in our [crypto tax guide](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/), and the return deadlines in [tax return 2026 deadlines](https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/). Property tax and road tax dates are not on this page because we did not open the law for them.
+
+This text is general information, not tax or legal advice.
+
+## How to quote this page
+
+"Czechia 2027: numbers and dates", CryptoCzechia (TRENDEDGE s.r.o.), checked 25 December 2026, CC BY 4.0, https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/ (CSV: https://cryptoczechia.com/data/czech-money-2027.csv).
+
+## Sources
+
+1. [Notice of the Ministry of Labour 171/2026 Coll. (minimum wage 2027)](https://mpsv.gov.cz/minimalni-mzda)
+2. [Financial Administration: flat tax amounts](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+3. [Financial Administration, 3 Dec 2026: flat tax 2027 and EET OFF](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+4. [VZP, health insurance payments in 2027](https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/platby-zdravotniho-pojisteni-v-roce-2027) and [next working day rule](https://www.vzp.cz/platci/informace/osvc/splatnost-a-dalsi-zasady-pro-platbu-pojistneho/co-se-povazuje-za-den-platby)
+5. [ČSSZ, social security and pensions in 2027](https://www.cssz.gov.cz/web/cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027) and [self-employment advance rules](https://www.cssz.gov.cz/zalohy-na-pojistne-na-duchodove-pojisteni)
+6. [Government regulation 177/2026 Coll. (pensions 2027)](https://www.zakonyprolidi.cz/cs/2026-177)
+7. [Act 221/2026 Coll. (motorway vignettes)](https://www.zakonyprolidi.cz/cs/2026-221)
+8. [Act 180/2026 Coll. (sales records, tax credits, section 38g)](https://e-sbirka.gov.cz/sb/2026/180)
+9. [ERÚ: regulated prices 2027, 30 Nov 2026](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
+10. [Ministry of Finance: property tax coefficient](https://mf.gov.cz/cs/dane-a-ucetnictvi/dane/danova-a-celni-legislativa/2026/inflacni-koeficient-pro-dan-z-nemovitych-veci-zust-64563)
+11. [Financial Administration tax calendar for 2027](https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027) and [section 136 of the Tax Code](https://e-sbirka.gov.cz/sb/2009/280)
+12. [Income Tax Act 586/1992 Coll., sections 16, 38g and 38ch](https://e-sbirka.gov.cz/sb/1992/586), [2026 version](https://e-sbirka.gov.cz/sb/1992/586/2026-12-31) and [annual settlement in JMHZ](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/sdeleni-fs-cr-vykazovani-rocniho-zuctovani)
+13. [Act 245/2000 Coll. (public holidays)](https://www.zakonyprolidi.cz/cs/2000-245)
+14. [Czech Ministry of Finance, 31 December 2026. EET 2.0 starts in January with no fines that month](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-start-od-1-ledna-2027-prvni-mesic-bude-bez-66351)
+15. [Act 592/1992 Coll. (health insurance)](https://www.zakonyprolidi.cz/cs/1992-592)
+
+---
+
 ### Czech TV and Radio Fee in January 2027: Abolished?
 URL: https://cryptoczechia.com/articles/czech-tv-radio-fee-january-2027-abolished-or-still-pay/ | Published: 2026-12-31 | Updated: 2026-12-31
 
@@ -6067,6 +6169,108 @@ Záleží na ročním úhrnu prodejů a době držení; viz kontrolní seznam v�
 
 ---
 
+### Česko 2027: čísla a termíny, u každého zákon. Ke stažení tabulka a kalendář
+URL: https://cryptoczechia.com/cs/clanky/cesko-2027-cisla-a-terminy/ | Published: 2027-01-01 | Updated: 2027-01-01
+
+Představte si jeden stůl v lednu 2027: výplatní páska, připomínka paušální daně do 20., přiznání, které je splatné na jaře, a dálniční známka, která končí. Většina stránek „co se mění v roce 2027“ dá číslo bez zdroje a stránky se mezi sebou rozcházejí. Tahle stránka je opačná. U každého řádku je zákon nebo oficiální stránka, ze které číslo pochází. Co jsme jen spočítali, je označeno jako výpočet.
+
+> **Hlavní body:** Od 1. ledna 2027 je minimální mzda 24 900 Kč měsíčně (148,30 Kč za hodinu), první pásmo paušální daně 9 661 Kč měsíčně a základní výměra důchodu 5 170 Kč. Základní lhůta pro podání přiznání a úhradu daně za rok 2026 končí 1. dubna. Kdo do té doby přiznání nepodal a následně je podá elektronicky, má čas do 3. května. Při následném podání poradcem nebo při povinném auditu platí 1. červenec [11].
+
+**Ke stažení:** [tabulka jako CSV](https://cryptoczechia.com/data/czech-money-2027.csv) a [termíny jako soubor kalendáře](https://cryptoczechia.com/data/czech-money-2027.ics). Obojí lze volně převzít podle licence CC BY 4.0. Ověřeno 25. prosince 2026. Širší přehled změn k Novému roku najdete v článku [co se mění od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
+
+## Mzdy a pojištění
+
+| Co | 2027 | Podklad |
+|---|---|---|
+| Minimální mzda | 24 900 Kč měsíčně, 148,30 Kč za hodinu (40hodinový týden) | sdělení č. 171/2026 Sb. [1] |
+| Zdravotní pojištění osob bez zdanitelných příjmů | 3 362 Kč měsíčně (13,5 % z 24 900, zaokrouhleno nahoru) | náš výpočet podle § 2 a § 3b zákona č. 592/1992 Sb. [15] a z [1] |
+| Průměrná mzda pro pojistné | 51 663 Kč | ČSSZ, 9. 12. 2026 [5] |
+| Maximální roční vyměřovací základ pro sociální pojištění | 2 479 824 Kč (48násobek průměrné mzdy) | [5] |
+| Hranice, nad kterou se část ročního základu daně daní sazbou 23 % | 1 859 868 Kč (36násobek průměrné mzdy) | výpočet z [5] a § 16 [12] |
+| DPP, účast na pojištění při dosažení hranice u jednoho zaměstnavatele | 12 500 Kč měsíčně | [5] |
+| Zaměstnanec, hranice účasti na nemocenském a důchodovém pojištění | 5 000 Kč měsíčně | [5] |
+
+## OSVČ
+
+| Co | 2027 | Podklad |
+|---|---|---|
+| Paušální daň, 1. pásmo | 9 661 Kč měsíčně (daň 100, důchodové 6 073, zdravotní 3 488) | tabulka Finanční správy [2] |
+| První pásmo s EET OFF při splnění podmínek včetně ročních příjmů ze samostatné činnosti do 1 mil. Kč včetně | 11 061 Kč měsíčně (příplatek 1 400 Kč) | [2] [3] |
+| Paušální daň, 2. pásmo | 16 745 Kč měsíčně (4 963, 8 191, 3 591) | [2] |
+| Paušální daň, 3. pásmo | 27 139 Kč měsíčně (9 320, 12 527, 5 292) | [2] |
+| Minimální záloha na zdravotní pojištění mimo paušál | 3 488 Kč měsíčně (2026: 3 306 Kč) | VZP [4] |
+| Minimální záloha na sociální pojištění, hlavní činnost | 5 281 Kč měsíčně | [5] |
+| Snížené minimum u hlavní činnosti po 20 letech bez výkonu SVČ | 3 772 Kč měsíčně | [5]. Při zproštění od záloh v roce zahájení a v následujícím roce se pojistné vypořádá po podání přehledu |
+| Minimální záloha, vedlejší činnost | 1 660 Kč měsíčně | [5] |
+| Dobrovolné nemocenské pojištění, minimum | 270 Kč měsíčně | [5] |
+
+## Důchody, slevy, limity, ceny
+
+| Co | 2027 | Podklad |
+|---|---|---|
+| Základní výměra plného českého důchodu | 5 170 Kč (+270 Kč). Procentní výměra obvykle roste o 0,2 %. Výjimka se týká některých předčasných důchodů [5] | nařízení vlády č. 177/2026 Sb. [6] |
+| Sleva na studenta za rok 2027 při splnění podmínek § 35bc | 4 020 Kč ročně | zákon č. 180/2026 Sb., nový § 35bc [8] |
+| Sleva na školkovné | doložené náklady, nejvýše minimální mzda na dítě, tedy 24 900 Kč | zákon č. 180/2026 Sb., nový § 35bd [8] s [1] |
+| Hranice pro podání přiznání podle § 38g | Za rok 2026 obecně 50 000 Kč, u vybraných dalších příjmů zaměstnance 20 000 Kč. Za rok 2027 se hranice zvyšují na 100 000 a 40 000 Kč | § 30 body 21 a 22 a § 31 bod 1 zákona č. 180/2026 Sb. [8], § 38g [12] |
+| Dálniční známka, základní sazba | rok 2 570 Kč; 30 dní 480 Kč; 10 dní 300 Kč; 24 hodin 230 Kč | zákon č. 221/2026 Sb. [7] |
+| Regulovaná složka ceny elektřiny, domácnosti | v průměru plus 2,8 % | ERÚ, 30. 11. 2026 [9] |
+| Regulovaná složka ceny plynu, domácnosti | v průměru plus 3,6 % | [9] |
+| Příspěvek na POZE pro odběratele | nulový | [9] |
+| Inflační koeficient daně z nemovitých věcí | 1,0, z tohoto důvodu se daň nezvyšuje | Ministerstvo financí [10] |
+
+## Termíny v roce 2027
+
+| Datum | Co | Podklad |
+|---|---|---|
+| pá 1. 1. | začíná povinnost evidovat tržby pro podnikatele, na které se vztahuje EET 2.0. V lednu bez pokut za porušení evidenčních povinností | MF ČR, 31. 12. 2026 [14] |
+| po 11. 1. | poslední den pro změnu pásma paušální daně, vstup, odchod nebo registraci EET OFF | [3] |
+| st 20. 1. | lednová paušální záloha. Obvyklý termín je do 20. dne měsíce, v roce 2027 se posouvá na 22. 2., 22. 3., 21. 6. a 22. 11. | [3] [11] |
+| zpravidla do 8. dne následujícího měsíce | záloha na zdravotní pojištění mimo paušál, pokud ji OSVČ musí platit. Posuny na 10. 5. a 9. 8. | VZP [4] |
+| po 15. 2. | oprávněný zaměstnanec předloží žádost o roční zúčtování a doklady poslednímu zaměstnavateli | zákon o daních z příjmů § 38ch [12] |
+| st 31. 3., připomínka | ověřit výsledek ročního zúčtování. Zaměstnavatel jej vykáže nejpozději v hlášení za březen. Vrácení přeplatku nemá jednotný termín 31. 3. | § 38ch [12] |
+| čt 1. 4. | základní lhůta pro podání přiznání a úhradu daně za rok 2026 | kalendář Finanční správy [11] |
+| po 3. 5. | přiznání a úhrada, pokud přiznání nebylo podáno do 1. 4. a následně je podáno elektronicky | [11] |
+| čt 1. 7. | přiznání a úhrada při povinném auditu nebo pokud přiznání nebylo podáno do 1. 4. a následně je podal poradce | [11] |
+
+Svátky, které posouvají lhůty: 1. 1., 1. 5. (sobota), 8. 5. (sobota), 5. a 6. 7., 28. 9., 28. 10., 17. 11., 24. až 26. 12. [13]. Velký pátek 26. 3. a Velikonoční pondělí 29. 3. vycházejí z Velikonoční neděle 28. 3. 2027; zákon je uvádí bez dat.
+
+## Kde se zdroje rozcházejí
+
+- První pásmo paušální daně je podle Finanční správy 9 661 Kč. Některé kalkulačky a zpravodajské weby uvádějí 9 662 Kč. Použijte 9 661.
+- Nařízení vlády č. 177/2026 Sb. je o důchodech. Obsahuje základ 48 900 Kč a koeficient 1,0565, z nichž vychází průměrná mzda 51 663 Kč, ale samotnou průměrnou mzdu zveřejňuje ČSSZ.
+- Samotná mzda nad 50 000 Kč za rok 2026 ještě nezakládá zaměstnanci povinnost podat přiznání. Výjimku může podle § 38g odst. 2 využít zaměstnanec s jedním nebo postupně více zaměstnavateli, u nichž podepsal prohlášení k dani, pokud splní i další podmínky. Hranice pro jiné příjmy podle §§ 7 až 10 činí za rok 2026 celkem 20 000 Kč. Osvobozené příjmy a příjmy zdaněné konečnou srážkovou daní se zpravidla nezapočítávají. Při daňové ztrátě může být přiznání povinné i pod obecnou hranicí [8] [12].
+- Od 1. ledna 2027 musí podnikatelé, na které se vztahuje EET 2.0, evidovat tržby. Finanční správa nebude během ledna za porušení evidenčních povinností ukládat pokuty. [Ministerstvo financí ČR, 31. prosince 2026](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-start-od-1-ledna-2027-prvni-mesic-bude-bez-66351).
+
+## Co není rozhodnuto nebo potvrzeno
+
+Podle [historie tisku 98 k DAC8](https://www.psp.cz/sqw/historie.sqw?o=10&t=98) k 1. lednu schválila Sněmovna návrh 18. prosince 2026 a text se připravuje k dalšímu projednání. [Finanční správa](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8) počítá s prvním oznámením poskytovatelů kryptoslužeb do 30. dubna 2027 za předpokladu přijetí příslušných pravidel. Tato lhůta se netýká osobního daňového přiznání investora. [Podrobněji o návrhu](https://cryptoczechia.com/cs/clanky/snemovna-schvalila-dac8-kryptoburzy-hlaseni-financni-sprava/). Zdanění prodeje kryptoměn je v našem [průvodci daněmi z kryptoměn](https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/), lhůty přiznání v článku [přiznání za rok 2026](https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/). Termíny daně z nemovitých věcí a silniční daně na stránce nejsou, protože jsme pro ně zákon neotevřeli.
+
+Text je obecná informace, ne daňové ani právní poradenství.
+
+## Jak citovat
+
+„Česko 2027: čísla a termíny“, CryptoCzechia (TRENDEDGE s.r.o.), ověřeno 25. prosince 2026, CC BY 4.0, https://cryptoczechia.com/cs/clanky/cesko-2027-cisla-a-terminy/ (CSV: https://cryptoczechia.com/data/czech-money-2027.csv).
+
+## Zdroje
+
+1. [Sdělení MPSV č. 171/2026 Sb. (minimální mzda 2027)](https://mpsv.gov.cz/minimalni-mzda)
+2. [Finanční správa: výše paušální daně](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+3. [Finanční správa, tisková zpráva 3. 12. 2026: paušální daň 2027 a EET OFF](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+4. [VZP, platby v roce 2027](https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/platby-zdravotniho-pojisteni-v-roce-2027) a [posun splatnosti na pracovní den](https://www.vzp.cz/platci/informace/osvc/splatnost-a-dalsi-zasady-pro-platbu-pojistneho/co-se-povazuje-za-den-platby)
+5. [ČSSZ, sociální pojištění a důchody v roce 2027](https://www.cssz.gov.cz/web/cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027) a [podmínky záloh OSVČ](https://www.cssz.gov.cz/zalohy-na-pojistne-na-duchodove-pojisteni)
+6. [Nařízení vlády č. 177/2026 Sb. (důchody 2027)](https://www.zakonyprolidi.cz/cs/2026-177)
+7. [Zákon č. 221/2026 Sb. (dálniční známky)](https://www.zakonyprolidi.cz/cs/2026-221)
+8. [Zákon č. 180/2026 Sb. (evidence tržeb, slevy, § 38g)](https://e-sbirka.gov.cz/sb/2026/180)
+9. [ERÚ: regulované ceny 2027, 30. 11. 2026](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
+10. [Ministerstvo financí: inflační koeficient daně z nemovitých věcí](https://mf.gov.cz/cs/dane-a-ucetnictvi/dane/danova-a-celni-legislativa/2026/inflacni-koeficient-pro-dan-z-nemovitych-veci-zust-64563)
+11. [Daňový kalendář Finanční správy na rok 2027](https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027) a [§ 136 daňového řádu](https://e-sbirka.gov.cz/sb/2009/280)
+12. [Zákon č. 586/1992 Sb., §§ 16, 38g a 38ch](https://e-sbirka.gov.cz/sb/1992/586), [znění pro rok 2026](https://e-sbirka.gov.cz/sb/1992/586/2026-12-31) a [roční zúčtování v JMHZ](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/sdeleni-fs-cr-vykazovani-rocniho-zuctovani)
+13. [Zákon č. 245/2000 Sb. (státní svátky)](https://www.zakonyprolidi.cz/cs/2000-245)
+14. [Ministerstvo financí ČR, 31. prosince 2026. Zahájení EET 2.0 a leden bez pokut](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-start-od-1-ledna-2027-prvni-mesic-bude-bez-66351)
+15. [Zákon č. 592/1992 Sb. (zdravotní pojištění)](https://www.zakonyprolidi.cz/cs/1992-592)
+
+---
+
 ### Poplatky za TV a rozhlas v lednu 2027: zrušeny, či ne?
 URL: https://cryptoczechia.com/cs/clanky/poplatky-za-televizi-a-radio-leden-2027-zruseni/ | Published: 2026-12-31 | Updated: 2026-12-31
 
@@ -6213,7 +6417,7 @@ Co si připravit: výpis z účtu za celý rok s připsanými úroky. Jak přesn
 
 ## Co číst dál
 
-Bankovní poplatky a účty porovnává [přehled českých bank](https://cryptoczechia.com/cs/clanky/jakou-banku-vybrat-v-cesku-2027-ucty-poplatky-karty-prevody/), pojištění vkladů vysvětluje [článek o pojištění vkladů do 100 000 eur](https://cryptoczechia.com/cs/clanky/pojisteni-vkladu-v-cesku-100-000-eur-co-kdyz-banka-zkrachuje/). Co se s novým rokem mění u peněz, shrnuje přehled čísel a termínů 2027.
+Bankovní poplatky a účty porovnává [přehled českých bank](https://cryptoczechia.com/cs/clanky/jakou-banku-vybrat-v-cesku-2027-ucty-poplatky-karty-prevody/), pojištění vkladů vysvětluje [článek o pojištění vkladů do 100 000 eur](https://cryptoczechia.com/cs/clanky/pojisteni-vkladu-v-cesku-100-000-eur-co-kdyz-banka-zkrachuje/). Co se s novým rokem mění u peněz, shrnuje [přehled čísel a termínů 2027](https://cryptoczechia.com/cs/clanky/cesko-2027-cisla-a-terminy/).
 
 ## Zdroje
 
@@ -11810,6 +12014,108 @@ Bitcoin.org предупреждает: цена биткоина «может �
 
 ---
 
+### Чехия 2027: цифры и сроки, у каждой строки закон. Таблица и календарь для скачивания
+URL: https://cryptoczechia.com/ru/stati/chehiya-2027-cifry-i-sroki/ | Published: 2027-01-01 | Updated: 2027-01-01
+
+Представьте один стол в январе 2027 года: расчётный листок, напоминание о паушальном налоге до 20 числа, декларация, которую надо подать весной, и виньетка, которая заканчивается. Большинство страниц «что меняется в 2027» дают число без источника, и между собой они расходятся. Эта страница устроена наоборот. У каждой строки указан закон или официальная страница, откуда число взято. То, что мы только посчитали, помечено словом «расчёт».
+
+> **Главное:** с 1 января 2027 года минимальная зарплата 24 900 Kč в месяц (148,30 Kč в час), первый пояс паушального налога 9 661 Kč в месяц, основная часть пенсии 5 170 Kč. Основной срок подачи декларации и уплаты налога за 2026 год — 1 апреля. Если до конца 1 апреля декларацию не подали, срок продлевается до 3 мая при последующей электронной подаче или до 1 июля, если её затем подаёт налоговый консультант. При обязательном аудите действует срок 1 июля [11].
+
+**Скачать:** [таблицу в формате CSV](https://cryptoczechia.com/data/czech-money-2027.csv) и [сроки файлом календаря](https://cryptoczechia.com/data/czech-money-2027.ics). Оба файла можно свободно использовать по лицензии CC BY 4.0. Проверено 25 декабря 2026 года. Общий разбор перемен к Новому году: [что меняется в Чехии с 1 января 2027](https://cryptoczechia.com/ru/stati/chto-menyaetsya-v-chehii-s-1-yanvarya-2027-dengi/).
+
+## Зарплата и страхование
+
+| Что | 2027 | Основание |
+|---|---|---|
+| Минимальная зарплата | 24 900 Kč в месяц, 148,30 Kč в час (40-часовая неделя) | сообщение Минтруда № 171/2026 Sb. [1] |
+| Медицинская страховка для людей без налогооблагаемого дохода | 3 362 Kč в месяц (13,5 % от 24 900, округление вверх) | наш расчёт по § 2 и § 3b закона № 592/1992 Sb. [15] и по [1] |
+| Средняя зарплата для страховых взносов | 51 663 Kč | ČSSZ, 9.12.2026 [5] |
+| Максимальная годовая база социального страхования | 2 479 824 Kč (48 средних зарплат) | [5] |
+| Ставка 23 % только на часть годовой налоговой базы сверх порога | 1 859 868 Kč (36 средних зарплат) | расчёт по [5] и § 16 [12] |
+| DPP, страховые взносы при достижении порога у одного работодателя | 12 500 Kč в месяц | [5] |
+| Работник: порог участия в больничном и пенсионном страховании | 5 000 Kč в месяц | [5] |
+
+## Самозанятые
+
+| Что | 2027 | Основание |
+|---|---|---|
+| Паушальный налог, пояс 1 | 9 661 Kč в месяц (налог 100, пенсия 6 073, здоровье 3 488) | таблица Финансовой администрации [2] |
+| Первый пояс с EET OFF при соблюдении условий, включая доход от самостоятельной деятельности до 1 млн Kč включительно в год | 11 061 Kč в месяц (доплата 1 400 Kč) | [2] [3] |
+| Паушальный налог, пояс 2 | 16 745 Kč в месяц (4 963, 8 191, 3 591) | [2] |
+| Паушальный налог, пояс 3 | 27 139 Kč в месяц (9 320, 12 527, 5 292) | [2] |
+| Минимальный аванс на здоровье вне паушала | 3 488 Kč в месяц (2026: 3 306 Kč) | VZP [4] |
+| Минимальный аванс на соцстрахование, основная деятельность | 5 281 Kč в месяц | [5] |
+| Пониженный минимум при основной деятельности после 20 лет без самостоятельной деятельности | 3 772 Kč в месяц | [5]. При освобождении от авансов в год начала и следующий год взносы рассчитываются по итоговому отчёту |
+| Минимальный аванс, побочная деятельность | 1 660 Kč в месяц | [5] |
+| Добровольное больничное, минимум | 270 Kč в месяц | [5] |
+
+## Пенсии, вычеты, пороги, цены
+
+| Что | 2027 | Основание |
+|---|---|---|
+| Базовая часть полной чешской пенсии | 5 170 Kč (+270 Kč). Процентная часть обычно растёт на 0,2 %. Для некоторых досрочных пенсий есть исключение [5] | постановление правительства № 177/2026 Sb. [6] |
+| Скидка студенту при соблюдении условий § 35bc за 2027 год | 4 020 Kč в год | закон № 180/2026 Sb., новый § 35bc [8] |
+| Скидка на детский сад (школкове) | подтверждённые расходы, не больше минимальной зарплаты на ребёнка, то есть 24 900 Kč | закон № 180/2026 Sb., новый § 35bd [8] вместе с [1] |
+| Пороги подачи декларации по § 38g | За 2026 год общий порог 50 000 Kč, для отдельных других доходов работника 20 000 Kč. За 2027 год соответственно 100 000 и 40 000 Kč | § 30, пункты 21–22, и § 31, пункт 1 закона № 180/2026 Sb. [8], § 38g [12] |
+| Автодорожная виньетка, стандартная ставка | год 2 570 Kč; 30 дней 480 Kč; 10 дней 300 Kč; 24 часа 230 Kč | закон № 221/2026 Sb. [7] |
+| Регулируемая часть цены электричества, домохозяйства | в среднем плюс 2,8 % | ERÚ, 30.11.2026 [9] |
+| Регулируемая часть цены газа, домохозяйства | в среднем плюс 3,6 % | [9] |
+| Сбор на возобновляемую энергию (POZE) для потребителей | ноль | [9] |
+| Инфляционный коэффициент налога на недвижимость | 1,0, по этой причине налог не растёт | Минфин [10] |
+
+## Сроки в 2027 году
+
+| Дата | Что | Основание |
+|---|---|---|
+| пт 1 янв | обязанность учитывать выручку по EET 2.0 для подпадающих под неё предпринимателей. В январе за нарушения этой обязанности штрафы не назначают | Минфин, 31.12.2026 [14] |
+| пн 11 янв | последний день для смены пояса паушала, входа, выхода или регистрации EET OFF | [3] |
+| ср 20 янв | январский аванс по паушальному налогу. Обычно срок до 20-го, переносы в 2027 году на 22.02, 22.03, 21.06 и 22.11 | [3] [11] |
+| обычно до 8-го числа следующего месяца | аванс OSVČ на медстрахование вне паушала, если он обязателен. Переносы на 10.05 и 09.08 | VZP [4] |
+| пн 15 фев | работник с правом на годовой расчёт подаёт заявление и документы последнему работодателю | закон о подоходном налоге § 38ch [12] |
+| ср 31 мар, напоминание | уточнить результат годового расчёта. Работодатель отражает его не позднее отчёта за март. Единой даты возврата 31 марта нет | § 38ch [12] |
+| чт 1 апр | основной срок подачи декларации за 2026 год и уплаты налога | календарь Финансовой администрации [11] |
+| пн 3 мая | подача и уплата, если до конца 1 апреля декларацию не подали и затем подают электронно | [11] |
+| чт 1 июл | подача и уплата при обязательном аудите или если до конца 1 апреля декларацию не подали и затем её подаёт консультант | [11] |
+
+Праздники, сдвигающие сроки: 1 января, 1 мая (суббота), 8 мая (суббота), 5 и 6 июля, 28 сентября, 28 октября, 17 ноября, с 24 по 26 декабря [13]. Великая пятница 26 марта и Пасхальный понедельник 29 марта следуют из Пасхи 28 марта 2027 года; закон называет их без дат.
+
+## Где источники расходятся
+
+- Первый пояс паушального налога по данным Финансовой администрации 9 661 Kč. Некоторые калькуляторы и новостные сайты показывают 9 662. Берите 9 661.
+- Постановление правительства № 177/2026 Sb. о пенсиях. В нём есть база 48 900 Kč и коэффициент 1,0565, из которых получается средняя зарплата 51 663 Kč, но саму среднюю зарплату публикует ČSSZ.
+- Само превышение зарплатой 50 000 Kč за 2026 год не означает, что работник обязан подать декларацию. Для работника с одним или последовательными работодателями и подписанным у каждого заявлением действует исключение при выполнении условий § 38g(2). Порог для иных доходов по §§ 7–10 за 2026 год составляет 20 000 Kč. Освобождённые доходы и доходы с окончательным налогом у источника обычно не учитывают. При налоговом убытке декларация может потребоваться и ниже общего порога [8] [12].
+- С 1 января 2027 года предприниматели, на которых распространяется EET 2.0, обязаны учитывать выручку. В январе Финансовая администрация не будет штрафовать за нарушения этой обязанности. [Минфин Чехии, 31 декабря 2026 года](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-start-od-1-ledna-2027-prvni-mesic-bude-bez-66351).
+
+## Что не решено или не подтверждено
+
+По [карточке проекта DAC8 № 98](https://www.psp.cz/sqw/historie.sqw?o=10&t=98) на 1 января Палата депутатов одобрила проект 18 декабря 2026 года, текст готовят к дальнейшей передаче. [Финансовая администрация](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8) указывает 30 апреля 2027 года как предполагаемый срок первого отчёта криптоплатформ при принятии соответствующих норм. Это не срок личной декларации инвестора. [Подробнее о проекте](https://cryptoczechia.com/ru/stati/chehiya-birzhi-budut-peredavat-dannye-nalogovoj-dac8/). Как облагается продажа крипты, написано в [руководстве по налогам на криптовалюту](https://cryptoczechia.com/ru/stati/nalogi-na-kriptovalyutu-v-chehii-2026/), сроки деклараций в материале [декларация за 2026 год](https://cryptoczechia.com/ru/stati/nalogovaya-deklaraciya-chehiya-za-2026-god-sroki/). Сроки налога на недвижимость и дорожного налога на странице не указаны, потому что закон по ним мы не открывали.
+
+Текст общая информация, не налоговая и не юридическая консультация.
+
+## Как процитировать
+
+«Чехия 2027: цифры и сроки», CryptoCzechia (TRENDEDGE s.r.o.), проверено 25 декабря 2026 года, CC BY 4.0, https://cryptoczechia.com/ru/stati/chehiya-2027-cifry-i-sroki/ (CSV: https://cryptoczechia.com/data/czech-money-2027.csv).
+
+## Источники
+
+1. [Сообщение Минтруда № 171/2026 Sb. (минимальная зарплата 2027)](https://mpsv.gov.cz/minimalni-mzda)
+2. [Финансовая администрация: суммы паушального налога](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+3. [Финансовая администрация, пресс-релиз 3.12.2026: паушальный налог 2027 и EET OFF](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+4. [VZP, платежи в 2027 году](https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/platby-zdravotniho-pojisteni-v-roce-2027) и [перенос срока на рабочий день](https://www.vzp.cz/platci/informace/osvc/splatnost-a-dalsi-zasady-pro-platbu-pojistneho/co-se-povazuje-za-den-platby)
+5. [ČSSZ, параметры страхования и пенсий на 2027 год](https://www.cssz.gov.cz/web/cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027) и [условия авансов OSVČ](https://www.cssz.gov.cz/zalohy-na-pojistne-na-duchodove-pojisteni)
+6. [Постановление правительства № 177/2026 Sb. (пенсии 2027)](https://www.zakonyprolidi.cz/cs/2026-177)
+7. [Закон № 221/2026 Sb. (виньетки)](https://www.zakonyprolidi.cz/cs/2026-221)
+8. [Закон № 180/2026 Sb. (учёт продаж, скидки, § 38g)](https://e-sbirka.gov.cz/sb/2026/180)
+9. [ERÚ: регулируемые цены 2027, 30.11.2026](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
+10. [Минфин: инфляционный коэффициент налога на недвижимость](https://mf.gov.cz/cs/dane-a-ucetnictvi/dane/danova-a-celni-legislativa/2026/inflacni-koeficient-pro-dan-z-nemovitych-veci-zust-64563)
+11. [Налоговый календарь Финансовой администрации на 2027 год](https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027) и [§ 136 Налогового кодекса](https://e-sbirka.gov.cz/sb/2009/280)
+12. [Закон № 586/1992 Sb., §§ 16, 38g и 38ch](https://e-sbirka.gov.cz/sb/1992/586), [редакция за 2026 год](https://e-sbirka.gov.cz/sb/1992/586/2026-12-31) и [годовой расчёт в JMHZ](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/sdeleni-fs-cr-vykazovani-rocniho-zuctovani)
+13. [Закон № 245/2000 Sb. (государственные праздники)](https://www.zakonyprolidi.cz/cs/2000-245)
+14. [Минфин Чехии, 31 декабря 2026 года. Начало EET 2.0 и январь без штрафов](https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-start-od-1-ledna-2027-prvni-mesic-bude-bez-66351)
+15. [Закон № 592/1992 Sb. (медицинское страхование)](https://www.zakonyprolidi.cz/cs/1992-592)
+
+---
+
 ### Плата за ТВ и радио в Чехии в январе 2027: отменена?
 URL: https://cryptoczechia.com/ru/stati/plata-za-tv-i-radio-v-chehii-yanvar-2027/ | Published: 2026-12-31 | Updated: 2026-12-31
 
@@ -11956,7 +12262,7 @@ Key facts: 15 % - ставка налога на проценты по счёт�
 
 ## Что почитать дальше
 
-Банковские комиссии и счета сравнивает [обзор чешских банков](https://cryptoczechia.com/ru/stati/kakoj-bank-vybrat-v-chehii-2027-scheta-komissii-karty-perevody/), страхование вкладов объясняет [материал о страховании вкладов до 100 000 евро](https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-evro-chto-esli-bank-obankrotitsya/). Что меняется с новым годом в деньгах, коротко собрано в обзоре цифр и сроков 2027 года.
+Банковские комиссии и счета сравнивает [обзор чешских банков](https://cryptoczechia.com/ru/stati/kakoj-bank-vybrat-v-chehii-2027-scheta-komissii-karty-perevody/), страхование вкладов объясняет [материал о страховании вкладов до 100 000 евро](https://cryptoczechia.com/ru/stati/strakhovanie-vkladov-v-chekhii-100000-evro-chto-esli-bank-obankrotitsya/). Что меняется с новым годом в деньгах, коротко собрано в [обзоре цифр и сроков 2027 года](https://cryptoczechia.com/ru/stati/chehiya-2027-cifry-i-sroki/).
 
 ## Источники
 

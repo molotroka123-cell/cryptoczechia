@@ -69,6 +69,95 @@ Sources:
 
 ---
 
+## Czech money 2027: every number and date with its law, plus a calendar file
+URL: https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/ | Category: dane | Updated: 2027-01-01
+
+Picture one desk in January 2027: a payslip, a flat-tax reminder for the 20th, a tax return that is due in spring and a vignette that runs out. Most pages that list "what changes in 2027" give you the number and not its source, and the pages disagree with each other. This page does the opposite. Every row below names the law or the official page it comes from, and the rows we could only calculate are marked as calculations.
+
+> **Key points:** From 1 January 2027 the minimum wage is CZK 24,900 a month (CZK 148.30 an hour), flat-tax band 1 is CZK 9,661 a month, and the basic pension amount is CZK 5,170. The basic deadline to file and pay income tax for 2026 is 1 April. If no return was filed by 1 April, the deadline is 3 May for a subsequent electronic filing or 1 July if an adviser subsequently files the return. A mandatory audit also qualifies for the 1 July deadline [11].
+
+**Download:** [the table as CSV](https://cryptoczechia.com/data/czech-money-2027.csv) and [the dates as a calendar file](https://cryptoczechia.com/data/czech-money-2027.ics). Both are free to reuse under CC BY 4.0. Checked on 25 December 2026. For the wider picture of the change of year see [what changes in Czechia on 1 January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/).
+
+## Wages and insurance
+
+| What | 2027 | Basis |
+|---|---|---|
+| Minimum wage | CZK 24,900 a month, CZK 148.30 an hour (40-hour week) | notice 171/2026 Coll. [1] |
+| Health insurance for people with no taxable income | CZK 3,362 a month (13.5 percent of 24,900, rounded up) | our calculation under sections 2 and 3b of Act 592/1992 Coll. [15] and from [1] |
+| Average wage used for insurance | CZK 51,663 | ČSSZ, 9 Dec 2026 [5] |
+| Maximum annual assessment base for social insurance | CZK 2,479,824 (48 times the average wage) | [5] |
+| Annual tax base threshold above which the excess is taxed at 23% | CZK 1,859,868 (36 times the average wage) | calculated from [5] and section 16 [12] |
+| DPP insurance threshold for earnings with one employer | CZK 12,500 a month | [5] |
+| Employee small-job threshold for sickness and pension insurance | CZK 5,000 a month | [5] |
+
+## Self-employed
+
+| What | 2027 | Basis |
+|---|---|---|
+| Flat tax, band 1 | CZK 9,661 a month (tax 100, pension 6,073, health 3,488) | Financial Administration table [2] |
+| Band 1 with EET OFF if eligible, including annual self-employment income of no more than CZK 1 million | CZK 11,061 a month (surcharge CZK 1,400) | [2] [3] |
+| Flat tax, band 2 | CZK 16,745 a month (4,963, 8,191, 3,591) | [2] |
+| Flat tax, band 3 | CZK 27,139 a month (9,320, 12,527, 5,292) | [2] |
+| Minimum health advance outside the flat tax | CZK 3,488 a month (2026: CZK 3,306) | VZP [4] |
+| Minimum social advance, main activity | CZK 5,281 a month | [5] |
+| Reduced minimum for a main activity after 20 years without self-employment | CZK 3,772 a month | [5]. Where advances are waived for the start year and the following year, contributions are settled after the annual statement |
+| Minimum social advance, side activity | CZK 1,660 a month | [5] |
+| Voluntary sickness insurance, minimum | CZK 270 a month | [5] |
+
+## Pensions, credits, filing limits, prices
+
+| What | 2027 | Basis |
+|---|---|---|
+| Basic amount for a full Czech pension | CZK 5,170 (up CZK 270). The percentage component generally rises by 0.2%. Some early retirement pensions are exempt from the increase [5] | government regulation 177/2026 Coll. [6] |
+| Student credit for the 2027 tax year if section 35bc conditions are met | CZK 4,020 a year | Act 180/2026 Coll., new section 35bc [8] |
+| Childcare credit (školkovné) | proven cost, at most the minimum wage per child, so CZK 24,900 | Act 180/2026 Coll., new section 35bd [8] with [1] |
+| Filing thresholds under section 38g | For 2026 the general threshold is CZK 50,000 and the threshold for qualifying other income of employees is CZK 20,000. For 2027 they rise to CZK 100,000 and CZK 40,000 respectively | Act 180/2026 Coll., section 30 points 21 and 22 and section 31 point 1 [8], section 38g [12] |
+| Motorway vignette at the standard rate | 1 year CZK 2,570; 30 days CZK 480; 10 days CZK 300; 24 hours CZK 230 | Act 221/2026 Coll. [7] |
+| Regulated part of electricity price, households | up 2.8 percent on average | ERÚ, 30 Nov 2026 [9] |
+| Regulated part of gas price, households | up 3.6 percent on average | [9] |
+| Renewables levy (POZE) for customers | zero | [9] |
+| Property tax inflation coefficient | 1.0, so no rise from this | Ministry of Finance [10] |
+
+## Dates in 2027
+
+| Date | What | Basis |
+|---|---|---|
+| Fri 1 Jan | businesses covered by EET 2.0 must record sales. No fines for breaches of that obligation in January | Ministry of Finance, 31 Dec 2026 [14] |
+| Mon 11 Jan | last day to change flat-tax band, enter, leave, or register EET OFF | [3] |
+| Wed 20 Jan | January flat-tax advance. Normally due by the 20th, with dates moved to 22 Feb, 22 Mar, 21 Jun and 22 Nov in 2027 | [3] [11] |
+| normally by the 8th of the following month | health insurance advance outside the flat-tax regime where required. Dates moved to 10 May and 9 Aug | VZP [4] |
+| Mon 15 Feb | eligible employee submits the annual settlement request and documents to the last employer | Income Tax Act section 38ch [12] |
+| Wed 31 Mar, reminder | check the annual settlement. The employer reports the result no later than the March report. There is no universal 31 March refund date | section 38ch [12] |
+| Thu 1 Apr | basic deadline to file and pay income tax for 2026 | Financial Administration calendar [11] |
+| Mon 3 May | file and pay if no return was filed by 1 April and the return is subsequently filed electronically | [11] |
+| Thu 1 Jul | file and pay if an audit is mandatory or if no return was filed by 1 April and an adviser subsequently files it | [11] |
+
+Public holidays that move a deadline: 1 Jan, 1 May (Saturday), 8 May (Saturday), 5 and 6 Jul, 28 Sep, 28 Oct, 17 Nov, 24 to 26 Dec [13]. Good Friday 26 Mar and Easter Monday 29 Mar follow from Easter Sunday on 28 March 2027; the act lists them without dates.
+
+## Where sources disagree
+
+Full article: https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+
+Sources:
+- [Notice of the Ministry of Labour 171/2026 Coll. (minimum wage 2027)](https://mpsv.gov.cz/minimalni-mzda)
+- [Financial Administration: flat tax amounts](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+- [Financial Administration, 3 Dec 2026: flat tax 2027 and EET OFF](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+- [ČSSZ, social security and pensions in 2027](https://www.cssz.gov.cz/web/cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
+- [self-employment advance rules](https://www.cssz.gov.cz/zalohy-na-pojistne-na-duchodove-pojisteni)
+- [Government regulation 177/2026 Coll. (pensions 2027)](https://www.zakonyprolidi.cz/cs/2026-177)
+- [Act 221/2026 Coll. (motorway vignettes)](https://www.zakonyprolidi.cz/cs/2026-221)
+- [Act 180/2026 Coll. (sales records, tax credits, section 38g)](https://e-sbirka.gov.cz/sb/2026/180)
+- [ERÚ: regulated prices 2027, 30 Nov 2026](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
+- [Ministry of Finance: property tax coefficient](https://mf.gov.cz/cs/dane-a-ucetnictvi/dane/danova-a-celni-legislativa/2026/inflacni-koeficient-pro-dan-z-nemovitych-veci-zust-64563)
+- [Financial Administration tax calendar for 2027](https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027)
+- [section 136 of the Tax Code](https://e-sbirka.gov.cz/sb/2009/280)
+- [Income Tax Act 586/1992 Coll., sections 16, 38g and 38ch](https://e-sbirka.gov.cz/sb/1992/586)
+- [2026 version](https://e-sbirka.gov.cz/sb/1992/586/2026-12-31)
+- [annual settlement in JMHZ](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/sdeleni-fs-cr-vykazovani-rocniho-zuctovani)
+- [Act 245/2000 Coll. (public holidays)](https://www.zakonyprolidi.cz/cs/2000-245)
+
+---
+
 ## Czech TV and Radio Fee in January 2027: Abolished?
 URL: https://cryptoczechia.com/articles/czech-tv-radio-fee-january-2027-abolished-or-still-pay/ | Category: dane | Updated: 2026-12-31
 
@@ -2264,86 +2353,5 @@ Sources:
 - [Financial Administration: Exemption of income from the paid transfer of crypto-assets (...](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
 - [Financial Administration: Coordination committee 04/26, exemption of income from the tr...](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
 - [e-Sbírka: Act No. 32/2025 Coll.](https://e-sbirka.gov.cz/sb/2025/32)
-
----
-
-## Crypto in Czechia: 2026 in review and what changes in 2027 (taxes, MiCA, banks, exchanges, scams)
-URL: https://cryptoczechia.com/articles/crypto-in-czechia-2026-review-what-changes-2027/ | Category: regulace | Updated: 2026-12-22
-
-A December evening. Someone in Prague has been buying small amounts of bitcoin for a couple of years and is now sitting with a coffee, opening the exchange app. In January one coin cost about 1.8 million crowns. Today it is about 1.08 million. There is an email from the exchange about "updated terms", an old "where does the money come from" question is still sitting in the banking app, and one thought keeps looping: "What actually happened this year, and what should I do now?"
-
-If that sounds like you, this article is for you. We went through 2026 month by month and checked every figure against a primary source: the CNB website, ESMA, Czech media and our own data archives. No price predictions and no invented events, only what can be verified.
-
-> **Key points:** 2026 was the first full year of tax exemptions for crypto (in force since 15 February 2025), the year the MiCA transition ended (1 July) and the year exchanges began collecting data for the tax authority under DAC8 (from 1 January). Bitcoin's price in crowns fell by about 40 % over the year. The big items for 2027: the first exchange reports to the tax office, ESMA's January deadline on stablecoins and the tax return for 2026.
-
-## What you will learn
-
-- how the year went month by month: price, regulators, licences and the big warnings;
-- what really happened to firms without a licence after 1 July;
-- what the Czech central bank is doing with its test bitcoin, and what it is not doing;
-- which three tax rules apply and what changed just now, in December;
-- which traps wait in January, and a checklist of "what to do before 31 January 2027".
-
-Key facts: −40 % - bitcoin in CZK from 1 Jan to 19 Dec 2026; 11 - Czech licences granted by the CNB by 1 Jul 2026; 426 - profiles in CASP Tracker data on 10 Dec 2026; CZK 100,000 - annual sales threshold for the exemption
-
-## 📅 January: the loudest peak and the quietest news
-
-In January the crypto market went about its business. Bitcoin rose in crowns: according to CoinGecko it cost about **CZK 1.80 million** on the first day of the year and on **15 January** it hit its annual high, roughly **CZK 2.02 million**. That is the highest point of 2026 in our data, and after it the picture changed.
-
-The most important January news for a Czech holder went almost unnoticed. From **1 January 2026** the EU directive **DAC8** applies: crypto-asset service providers must record data on clients and their transactions so that national tax authorities can exchange it. The directive does not change taxes. It changes something else: the tax authority can now see what used to be taken on trust. How it works is explained in [DAC8: Brussels gave Czechia two months](https://cryptoczechia.com/articles/dac8-czechia-two-months/).
-
-The tax side of the year had started even earlier. The amendment to the Income Tax Act (Act No. 32/2025 Coll.) took effect on **15 February 2025**. So 2026 was the **first full calendar year** in which private individuals have two routes to an exemption when selling crypto-assets: by amount and by time. Details are in our main tax guide: [Crypto tax in Czechia](https://cryptoczechia.com/articles/crypto-tax-czech-republic-2026/).
-
-## ⚖️ Three rules that shape your tax life
-
-So that nothing gets mixed up later, here is how it works today. This is not tax advice, only a summary of the rule: for larger sums, see a tax adviser.
-
-1. **Time test.** A sale after **more than three years** of holding is exempt, up to **CZK 40 million** of exempt income per year.
-2. **Amount test.** If total income from selling crypto-assets in a calendar year does not exceed **CZK 100,000**, it is exempt. What counts is gross proceeds, not profit.
-3. **Everything else** is taxed at **15 %** (23 % above the higher-rate threshold) and must be declared in your return.
-
-> **Trap no. 1: stablecoins.** The amount-based exemption does not cover electronic money tokens (EMTs) such as USDC and EURC. Swapping "bitcoin for USDC" or selling USDC for crowns does not hide behind the CZK 100,000 limit. If you calmly "park" money in stablecoins between trades, count them separately.
-
-> **Trap no. 2: the limit is about proceeds, not profit.** You sold for CZK 140,000 what you bought for CZK 135,000. The profit is almost nil, but you have already crossed the CZK 100,000 threshold. Then only the time test can save you, and it needs proof of the purchase date.
-
-Where to put the income in your return is covered in [Crypto in the Czech tax return](https://cryptoczechia.com/articles/how-to-report-crypto-czech-tax-return/). If your proceeds for the year stayed under CZK 100,000, the exempt income is not reported in the return.
-
-## 🕯️ February: the first licences and the first slump
-
-February brought two things. First, the CNB granted its **first CASP licences** (crypto-asset service providers under MiCA) and the list began to grow. As we wrote in our [review of CNB supervision](https://cryptoczechia.com/articles/cnb-mica-enforcement-q4-2026-248-applications-ai-supervision/), the first six licences came out in February.
-
-Second, the price. At the end of February bitcoin cost roughly **CZK 1.35 million**, about a third below the January peak. February's low, around **CZK 1.29 million**, still looked like a bottom. It later turned out to be only the first step down.
-
-## 🔍 March: the CNB warns about "AI investors"
-
-On 12 March 2026 the CNB issued a warning about fraudulent online platforms promising high, "risk-free" returns from crypto trading supposedly powered by artificial intelligence. What matters from the bank's own text:
-
-- these platforms **hold no CNB authorisation** to provide financial services in Czechia;
-- they often **change their name, brand and web address** to make them harder to trace;
-- the same offer shows up under different names (the bank cites, for example, Qubiquant, TradeVision, Trader AI).
-
-We described the scenarios in detail in [Crypto scams in Czechia](https://cryptoczechia.com/articles/crypto-scams-czech-republic/). The main sign is always the same: they promise you a result and say nothing about the risks. In March the price moved between CZK 1.36 and 1.59 million: there was money and no panic yet, which is the ideal time for scammers.
-
-## 🌱 April and May: the calmest stretch of the year
-
-Full article: https://cryptoczechia.com/articles/crypto-in-czechia-2026-review-what-changes-2027/
-
-Sources:
-- [CNB: MiCA, three months after the end of the CASP transitional period (19 Oct 2026, in...](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-tri-mesice-po-konci-prechodneho-obdobi-proposkytovatele-sluzeb-skryptoaktivy-CASP.-Pribyvaji-nove-zadosti-rizika-investovani-do-kryptoaktiv-nemizi)
-- [CNB: MiCA, CNB granted crypto licences to 11 entities (1 Jul 2026, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/MiCA-CNB-udelila-kryptolicenci-11-subjektum/)
-- [CNB: End of the MiCA transitional period on 1 Jul 2026 (in Czech)](https://www.cnb.cz/cs/cnb-news/aktuality/Upozorneni-Ceske-narodni-banky-Konec-prechodneho-obdobi-podle-narizeni-MiCA-k1.7.2026/)
-- [CNB: test portfolio of digital assets (13 Nov 2025, in Czech)](https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-vytvorila-testovaci-portfolio-digitalnich-aktiv/)
-- [CNB: warning about "AI trading" platforms (12 Mar 2026, in Czech)](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/upozorneni/Upozorneni-na-podvodne-platformy-nabizejici-obchodovani-s-kryptomenami-za-pomoci-umele-inteligence)
-- [ESMA: supervisory expectations on services related to unauthorised stablecoins (8 Oct 2...](https://www.esma.europa.eu/press-news/esma-news/esma-sets-out-supervisory-expectations-services-related-unauthorised)
-- [Ceske noviny: Sněmovna schválila novou povinnost poskytovatelů služeb spojených s krypt...](https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-novou-povinnost-poskytovatelu-sluzeb-spojenych-s-kryptoaktivy/2917424)
-- [banky.cz: Hlášení krypto obchodů finanční správě za rok 2026 (5 Oct 2026, in Czech)](https://www.banky.cz/clanky/krypto-obchody-za-rok-2026-maji-burzy-hlasit-financnimu-uradu/)
-- [Mesec.cz: ČNB zakročila proti kryptofirmám bez licence (28 Oct 2026, in Czech)](https://www.mesec.cz/aktuality/cnb-zakrocila-proti-kryptofirmam-bez-licence-nekterym-naridila-okamzite-skoncit/)
-- [Cointelegraph: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud...](https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud)
-- [CoinGecko: bitcoin price in CZK over 365 days (fetched 19 Dec 2026)](https://www.coingecko.com/en/coins/bitcoin)
-- [CASP Tracker, based on the ESMA register (data as of 10 Dec 2026, CC BY 4.0)](https://casptracker.eu)
-- [Deloitte Rent Index Q3 2026: rents rising again (23.11.2026, in Czech)](https://www.deloitte.com/cz-sk/cs/about/press-room/najmy-opet-zdrazuji-nejvice-v-usti-nad-labem-a-brne.html)
-- [Deloitte Rent Index Q2 2026 (17.8.2026, in Czech)](https://www.deloitte.com/cz-sk/cs/about/press-room/najemne-v-praze-i-vetsine-krajskych-mest-mirne-zlevnilo.html)
-- [finance.cz: rental deposit, Civil Code section 2254 (in Czech)](https://www.finance.cz/528662-vratna-jistota-najem/)
-- [Chamber print 98, § 15zg](https://www.psp.cz/sqw/text/orig2.sqw?idd=267359)
 
 ---

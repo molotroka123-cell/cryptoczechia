@@ -3,87 +3,153 @@ VERSION:2.0
 PRODID:-//CryptoCzechia//Czech money 2027//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Czech money 2027 (CryptoCzechia, CC BY 4.0)
+X-WR-CALNAME:Czech money 2027 (CryptoCzechia\, CC BY 4.0)
 BEGIN:VEVENT
 UID:cz2027-eet-start@cryptoczechia.com
-DTSTAMP:20261225T120000Z
+DTSTAMP:20270101T131847Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:EET 2.0 regular operation starts (January is a trial month)
-DESCRIPTION:Source: Financial Administration. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+TRANSP:TRANSPARENT
+SUMMARY:EET 2.0 recording duty starts for covered businesses
+DESCRIPTION:The duty starts on 1 January. No fines for breaches of this dut
+ y in January. Ministry of Finance\, 31 December 2026. https://mf.gov.cz/cs
+ /ministerstvo/media/tiskove-zpravy/2026/eet-2-0-start-od-1-ledna-2027-prvn
+ i-mesic-bude-bez-66351
+URL:https://mf.gov.cz/cs/ministerstvo/media/tiskove-zpravy/2026/eet-2-0-sta
+ rt-od-1-ledna-2027-prvni-mesic-bude-bez-66351
 END:VEVENT
 BEGIN:VEVENT
 UID:cz2027-band-change@cryptoczechia.com
-DTSTAMP:20261225T120000Z
+DTSTAMP:20270101T131847Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Last day: change flat tax band or register EET OFF
-DESCRIPTION:Source: Financial Administration 3 Dec 2026. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+TRANSP:TRANSPARENT
+SUMMARY:Flat tax: enter\, leave\, change band or register EET OFF
+DESCRIPTION:Deadline for the start of 2027. EET OFF requires band 1 and ann
+ ual self-employment income up to CZK 1 million\, subject to eligibility. h
+ ttps://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-
+ zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet
+ -off
+URL:https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tisk
+ ove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost
+ -eet-off
 END:VEVENT
 BEGIN:VEVENT
 UID:cz2027-flat-monthly@cryptoczechia.com
-DTSTAMP:20261225T120000Z
+DTSTAMP:20270101T131847Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 RRULE:FREQ=MONTHLY;BYMONTHDAY=20;COUNT=12
-SUMMARY:Flat tax payment due by the 20th
-DESCRIPTION:Band 1 is CZK 9,661. Source: Financial Administration. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+EXDATE;VALUE=DATE:20270220,20270320,20270620,20271120
+RDATE;VALUE=DATE:20270222,20270322,20270621,20271122
+TRANSP:TRANSPARENT
+SUMMARY:Regular monthly flat-tax advance due
+DESCRIPTION:Ordinary monthly deadline\, shifted to the next working day. Ba
+ nd 1 without EET OFF is CZK 9\,661. https://financnisprava.gov.cz/cs/danov
+ y-kalendar.aspx?month=0&year=2027
+URL:https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cz2027-health-advance@cryptoczechia.com
-DTSTAMP:20261225T120000Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-RRULE:FREQ=MONTHLY;BYMONTHDAY=8;COUNT=11
-SUMMARY:Health insurance advance for the previous month (outside flat tax)
-DESCRIPTION:Source: VZP. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+DTSTAMP:20270101T131847Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+RRULE:FREQ=MONTHLY;BYMONTHDAY=8;COUNT=12
+EXDATE;VALUE=DATE:20270508,20270808
+RDATE;VALUE=DATE:20270510,20270809
+TRANSP:TRANSPARENT
+SUMMARY:Health insurance advance for the preceding month\, if required
+DESCRIPTION:For self-employed people outside the flat-tax regime. Pay by th
+ e eighth or next working day. January 2027 payment covers December 2026. h
+ ttps://www.vzp.cz/platci/informace/osvc/splatnost-a-dalsi-zasady-pro-platb
+ u-pojistneho/co-se-povazuje-za-den-platby
+URL:https://www.vzp.cz/platci/informace/osvc/splatnost-a-dalsi-zasady-pro-p
+ latbu-pojistneho/co-se-povazuje-za-den-platby
 END:VEVENT
 BEGIN:VEVENT
 UID:cz2027-settlement-request@cryptoczechia.com
-DTSTAMP:20261225T120000Z
+DTSTAMP:20270101T131847Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:Employee: ask for the annual tax settlement
-DESCRIPTION:Income Tax Act section 38ch. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+TRANSP:TRANSPARENT
+SUMMARY:Annual tax settlement: submit request and documents
+DESCRIPTION:Eligible employees apply to their last employer for 2026. Incom
+ e Tax Act section 38ch. https://financnisprava.gov.cz/cs/danovy-kalendar.a
+ spx?month=0&year=2027
+URL:https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cz2027-settlement-employer@cryptoczechia.com
-DTSTAMP:20261225T120000Z
+DTSTAMP:20270101T131847Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Employer: annual tax settlement done
-DESCRIPTION:Income Tax Act section 38ch. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:Reminder: check annual settlement with payroll
+DESCRIPTION:Reminder only. The employer reports the result no later than it
+ s March report. No universal refund date of 31 March. Section 38ch(7). htt
+ ps://e-sbirka.gov.cz/sb/1992/586
+URL:https://e-sbirka.gov.cz/sb/1992/586
 END:VEVENT
 BEGIN:VEVENT
 UID:cz2027-return-basic@cryptoczechia.com
-DTSTAMP:20261225T120000Z
+DTSTAMP:20270101T131847Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
-SUMMARY:Tax return for 2026: basic deadline
-DESCRIPTION:Tax Code section 136, three months. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+TRANSP:TRANSPARENT
+SUMMARY:2026 income tax: basic filing and payment deadline
+DESCRIPTION:Basic three-month period under section 136(1) of the Tax Code. 
+ https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027
+URL:https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cz2027-dac8-draft@cryptoczechia.com
-DTSTAMP:20261225T120000Z
+DTSTAMP:20270101T131847Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:DAC8 first report by crypto providers (only if the draft law passes)
-DESCRIPTION:Draft, Financial Administration. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SUMMARY:Proposed first DAC8 provider report\, subject to enactment
+DESCRIPTION:Tentative only. For reporting crypto providers\, not personal t
+ ax returns. Bill 98 as of 1 January 2027. https://www.psp.cz/sqw/historie.
+ sqw?o=10&t=98 https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezi
+ narodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-d
+ ac8
+URL:https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zda
+ novani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8
 END:VEVENT
 BEGIN:VEVENT
 UID:cz2027-return-electronic@cryptoczechia.com
-DTSTAMP:20261225T120000Z
+DTSTAMP:20270101T131847Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
-SUMMARY:Tax return for 2026: electronic filing after 1 April
-DESCRIPTION:Tax Code section 136; 1 May is a Saturday. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+TRANSP:TRANSPARENT
+SUMMARY:2026 income tax: electronic filing and payment after 1 April
+DESCRIPTION:Only if no return was filed by 1 April and the return is subseq
+ uently filed electronically. Section 136(2). https://financnisprava.gov.cz
+ /cs/danovy-kalendar.aspx?month=0&year=2027
+URL:https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cz2027-return-adviser@cryptoczechia.com
-DTSTAMP:20261225T120000Z
+DTSTAMP:20270101T131847Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
-SUMMARY:Tax return for 2026: filed by a tax adviser
-DESCRIPTION:Tax Code section 136. https://cryptoczechia.com/articles/czech-money-2027-numbers-and-dates/
+TRANSP:TRANSPARENT
+SUMMARY:2026 income tax: mandatory audit or later adviser filing
+DESCRIPTION:Filing and payment if audit mandatory\, or if no return was fil
+ ed by 1 April and an adviser subsequently files the return. Section 136(2)
+ . https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027
+URL:https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027
 END:VEVENT
 END:VCALENDAR

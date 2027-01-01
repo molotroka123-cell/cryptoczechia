@@ -71,6 +71,95 @@ Sources:
 
 ---
 
+## Česko 2027: čísla a termíny, u každého zákon. Ke stažení tabulka a kalendář
+URL: https://cryptoczechia.com/cs/clanky/cesko-2027-cisla-a-terminy/ | Category: dane | Updated: 2027-01-01
+
+Představte si jeden stůl v lednu 2027: výplatní páska, připomínka paušální daně do 20., přiznání, které je splatné na jaře, a dálniční známka, která končí. Většina stránek „co se mění v roce 2027“ dá číslo bez zdroje a stránky se mezi sebou rozcházejí. Tahle stránka je opačná. U každého řádku je zákon nebo oficiální stránka, ze které číslo pochází. Co jsme jen spočítali, je označeno jako výpočet.
+
+> **Hlavní body:** Od 1. ledna 2027 je minimální mzda 24 900 Kč měsíčně (148,30 Kč za hodinu), první pásmo paušální daně 9 661 Kč měsíčně a základní výměra důchodu 5 170 Kč. Základní lhůta pro podání přiznání a úhradu daně za rok 2026 končí 1. dubna. Kdo do té doby přiznání nepodal a následně je podá elektronicky, má čas do 3. května. Při následném podání poradcem nebo při povinném auditu platí 1. červenec [11].
+
+**Ke stažení:** [tabulka jako CSV](https://cryptoczechia.com/data/czech-money-2027.csv) a [termíny jako soubor kalendáře](https://cryptoczechia.com/data/czech-money-2027.ics). Obojí lze volně převzít podle licence CC BY 4.0. Ověřeno 25. prosince 2026. Širší přehled změn k Novému roku najdete v článku [co se mění od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
+
+## Mzdy a pojištění
+
+| Co | 2027 | Podklad |
+|---|---|---|
+| Minimální mzda | 24 900 Kč měsíčně, 148,30 Kč za hodinu (40hodinový týden) | sdělení č. 171/2026 Sb. [1] |
+| Zdravotní pojištění osob bez zdanitelných příjmů | 3 362 Kč měsíčně (13,5 % z 24 900, zaokrouhleno nahoru) | náš výpočet podle § 2 a § 3b zákona č. 592/1992 Sb. [15] a z [1] |
+| Průměrná mzda pro pojistné | 51 663 Kč | ČSSZ, 9. 12. 2026 [5] |
+| Maximální roční vyměřovací základ pro sociální pojištění | 2 479 824 Kč (48násobek průměrné mzdy) | [5] |
+| Hranice, nad kterou se část ročního základu daně daní sazbou 23 % | 1 859 868 Kč (36násobek průměrné mzdy) | výpočet z [5] a § 16 [12] |
+| DPP, účast na pojištění při dosažení hranice u jednoho zaměstnavatele | 12 500 Kč měsíčně | [5] |
+| Zaměstnanec, hranice účasti na nemocenském a důchodovém pojištění | 5 000 Kč měsíčně | [5] |
+
+## OSVČ
+
+| Co | 2027 | Podklad |
+|---|---|---|
+| Paušální daň, 1. pásmo | 9 661 Kč měsíčně (daň 100, důchodové 6 073, zdravotní 3 488) | tabulka Finanční správy [2] |
+| První pásmo s EET OFF při splnění podmínek včetně ročních příjmů ze samostatné činnosti do 1 mil. Kč včetně | 11 061 Kč měsíčně (příplatek 1 400 Kč) | [2] [3] |
+| Paušální daň, 2. pásmo | 16 745 Kč měsíčně (4 963, 8 191, 3 591) | [2] |
+| Paušální daň, 3. pásmo | 27 139 Kč měsíčně (9 320, 12 527, 5 292) | [2] |
+| Minimální záloha na zdravotní pojištění mimo paušál | 3 488 Kč měsíčně (2026: 3 306 Kč) | VZP [4] |
+| Minimální záloha na sociální pojištění, hlavní činnost | 5 281 Kč měsíčně | [5] |
+| Snížené minimum u hlavní činnosti po 20 letech bez výkonu SVČ | 3 772 Kč měsíčně | [5]. Při zproštění od záloh v roce zahájení a v následujícím roce se pojistné vypořádá po podání přehledu |
+| Minimální záloha, vedlejší činnost | 1 660 Kč měsíčně | [5] |
+| Dobrovolné nemocenské pojištění, minimum | 270 Kč měsíčně | [5] |
+
+## Důchody, slevy, limity, ceny
+
+| Co | 2027 | Podklad |
+|---|---|---|
+| Základní výměra plného českého důchodu | 5 170 Kč (+270 Kč). Procentní výměra obvykle roste o 0,2 %. Výjimka se týká některých předčasných důchodů [5] | nařízení vlády č. 177/2026 Sb. [6] |
+| Sleva na studenta za rok 2027 při splnění podmínek § 35bc | 4 020 Kč ročně | zákon č. 180/2026 Sb., nový § 35bc [8] |
+| Sleva na školkovné | doložené náklady, nejvýše minimální mzda na dítě, tedy 24 900 Kč | zákon č. 180/2026 Sb., nový § 35bd [8] s [1] |
+| Hranice pro podání přiznání podle § 38g | Za rok 2026 obecně 50 000 Kč, u vybraných dalších příjmů zaměstnance 20 000 Kč. Za rok 2027 se hranice zvyšují na 100 000 a 40 000 Kč | § 30 body 21 a 22 a § 31 bod 1 zákona č. 180/2026 Sb. [8], § 38g [12] |
+| Dálniční známka, základní sazba | rok 2 570 Kč; 30 dní 480 Kč; 10 dní 300 Kč; 24 hodin 230 Kč | zákon č. 221/2026 Sb. [7] |
+| Regulovaná složka ceny elektřiny, domácnosti | v průměru plus 2,8 % | ERÚ, 30. 11. 2026 [9] |
+| Regulovaná složka ceny plynu, domácnosti | v průměru plus 3,6 % | [9] |
+| Příspěvek na POZE pro odběratele | nulový | [9] |
+| Inflační koeficient daně z nemovitých věcí | 1,0, z tohoto důvodu se daň nezvyšuje | Ministerstvo financí [10] |
+
+## Termíny v roce 2027
+
+| Datum | Co | Podklad |
+|---|---|---|
+| pá 1. 1. | začíná povinnost evidovat tržby pro podnikatele, na které se vztahuje EET 2.0. V lednu bez pokut za porušení evidenčních povinností | MF ČR, 31. 12. 2026 [14] |
+| po 11. 1. | poslední den pro změnu pásma paušální daně, vstup, odchod nebo registraci EET OFF | [3] |
+| st 20. 1. | lednová paušální záloha. Obvyklý termín je do 20. dne měsíce, v roce 2027 se posouvá na 22. 2., 22. 3., 21. 6. a 22. 11. | [3] [11] |
+| zpravidla do 8. dne následujícího měsíce | záloha na zdravotní pojištění mimo paušál, pokud ji OSVČ musí platit. Posuny na 10. 5. a 9. 8. | VZP [4] |
+| po 15. 2. | oprávněný zaměstnanec předloží žádost o roční zúčtování a doklady poslednímu zaměstnavateli | zákon o daních z příjmů § 38ch [12] |
+| st 31. 3., připomínka | ověřit výsledek ročního zúčtování. Zaměstnavatel jej vykáže nejpozději v hlášení za březen. Vrácení přeplatku nemá jednotný termín 31. 3. | § 38ch [12] |
+| čt 1. 4. | základní lhůta pro podání přiznání a úhradu daně za rok 2026 | kalendář Finanční správy [11] |
+| po 3. 5. | přiznání a úhrada, pokud přiznání nebylo podáno do 1. 4. a následně je podáno elektronicky | [11] |
+| čt 1. 7. | přiznání a úhrada při povinném auditu nebo pokud přiznání nebylo podáno do 1. 4. a následně je podal poradce | [11] |
+
+Svátky, které posouvají lhůty: 1. 1., 1. 5. (sobota), 8. 5. (sobota), 5. a 6. 7., 28. 9., 28. 10., 17. 11., 24. až 26. 12. [13]. Velký pátek 26. 3. a Velikonoční pondělí 29. 3. vycházejí z Velikonoční neděle 28. 3. 2027; zákon je uvádí bez dat.
+
+## Kde se zdroje rozcházejí
+
+Full article: https://cryptoczechia.com/cs/clanky/cesko-2027-cisla-a-terminy/
+
+Sources:
+- [Sdělení MPSV č. 171/2026 Sb. (minimální mzda 2027)](https://mpsv.gov.cz/minimalni-mzda)
+- [Finanční správa: výše paušální daně](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/pausalni-dan/informace-k-institutu-pausalni-dane-pro-rok)
+- [Finanční správa, tisková zpráva 3. 12. 2026: paušální daň 2027 a EET OFF](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/pausalni-dan-2027-nove-zalohy-a-moznost-eet-off)
+- [ČSSZ, sociální pojištění a důchody v roce 2027](https://www.cssz.gov.cz/web/cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027)
+- [podmínky záloh OSVČ](https://www.cssz.gov.cz/zalohy-na-pojistne-na-duchodove-pojisteni)
+- [Nařízení vlády č. 177/2026 Sb. (důchody 2027)](https://www.zakonyprolidi.cz/cs/2026-177)
+- [Zákon č. 221/2026 Sb. (dálniční známky)](https://www.zakonyprolidi.cz/cs/2026-221)
+- [Zákon č. 180/2026 Sb. (evidence tržeb, slevy, § 38g)](https://e-sbirka.gov.cz/sb/2026/180)
+- [ERÚ: regulované ceny 2027, 30. 11. 2026](https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027)
+- [Ministerstvo financí: inflační koeficient daně z nemovitých věcí](https://mf.gov.cz/cs/dane-a-ucetnictvi/dane/danova-a-celni-legislativa/2026/inflacni-koeficient-pro-dan-z-nemovitych-veci-zust-64563)
+- [Daňový kalendář Finanční správy na rok 2027](https://financnisprava.gov.cz/cs/danovy-kalendar.aspx?month=0&year=2027)
+- [§ 136 daňového řádu](https://e-sbirka.gov.cz/sb/2009/280)
+- [Zákon č. 586/1992 Sb., §§ 16, 38g a 38ch](https://e-sbirka.gov.cz/sb/1992/586)
+- [znění pro rok 2026](https://e-sbirka.gov.cz/sb/1992/586/2026-12-31)
+- [roční zúčtování v JMHZ](https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/sdeleni-fs-cr-vykazovani-rocniho-zuctovani)
+- [Zákon č. 245/2000 Sb. (státní svátky)](https://www.zakonyprolidi.cz/cs/2000-245)
+
+---
+
 ## Poplatky za TV a rozhlas v lednu 2027: zrušeny, či ne?
 URL: https://cryptoczechia.com/cs/clanky/poplatky-za-televizi-a-radio-leden-2027-zruseni/ | Category: dane | Updated: 2026-12-31
 
@@ -2208,75 +2297,5 @@ Sources:
 - [ČSOB](https://www.csob-penze.cz/faq/jak-funguje-program-danove-optimalizace/)
 - [dokumentace Allianz platná od 11. 9. 2026](https://www.allianz.cz/content/dam/onemarketing/cee/azcz/dokumenty-a-formulare/penze/2026/Smluvni_dokumentace_Penze_09_26.pdf)
 - [častých dotazech](https://www.kb.cz/cs/kbps/caste-dotazy/penzijko-a-dane)
-
----
-
-## Daně z kryptoměn v Česku: časový test, hodnotový test a limit 40 milionů
-URL: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/ | Category: dane | Updated: 2026-12-25
-
-Ještě na začátku roku 2025 bylo zdanění kryptoměn v Česku pro drobné investory nepříjemné: prodej bitcoinu nebo jiného kryptoaktiva se u fyzických osob daňově posuzoval přísněji než prodej akcií a žádné osvobození po delší době držení neexistovalo. To se změnilo novelou zákona o daních z příjmů, která je součástí zákona č. 32/2025 Sb. Novela byla vyhlášena ve Sbírce zákonů 14. února 2025 a daňová část nabyla účinnosti hned následující den, tedy **15. února 2025**.
-
-Pro srovnání se sousedy: Nizozemsko bude od roku 2029 zdaňovat přímo držené krypto za roční růst hodnoty, i bez prodeje: [co schválilo Nizozemsko](https://cryptoczechia.com/cs/clanky/nizozemsko-dan-z-papirovych-zisku-krypto-2029/).
-
-> **Platí se daň z kryptoměn a kdy podat přiznání?** Daň z prodeje kryptoměn platíte jen tehdy, když nesplníte ani jeden test: příjmy z prodejů za rok nad 100 000 Kč **a zároveň** držení do 3 let. Zdanitelný zisk se daní 15 % (23 % nad hranicí pro vyšší sazbu). Do 100 000 Kč příjmů za rok, nebo po více než 3 letech držení (strop osvobozeného příjmu 40 milionů Kč ročně), daň není a osvobozený příjem se do přiznání neuvádí. Přiznání za rok 2026 podáváte v roce 2027: **1. 4. 2027** na papíře, **3. 5. 2027** elektronicky, **1. 7. 2027** přes daňového poradce. Daň je splatná ve stejný den. [Termíny podrobně](https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/).
-
-Tento článek shrnuje, jak pravidla fungují k 30. listopadu 2026, opírá se o text zákona a o stanovisko, které Generální finanční ředitelství (GFŘ) odsouhlasilo s Komorou daňových poradců. Nejde o daňové poradenství. U vyšších částek nebo složitějších situací se vyplatí poradit s daňovým poradcem.
-
-## ⚖️ Dvě cesty k osvobození
-
-Novela doplnila do § 4 odst. 1 zákona o daních z příjmů dvě nová písmena. Obě se týkají **fyzických osob** a příjmů z **úplatného převodu kryptoaktiva**, tedy typicky prodeje za koruny nebo eura.
-
-### Hodnotový test: do 100 000 Kč ročně
-
-Podle písmene zj) jsou od daně osvobozeny příjmy z úplatného převodu kryptoaktiva, pokud jejich úhrn u poplatníka **nepřesáhne ve zdaňovacím období 100 000 Kč**. Důležité detaily:
-
-- Rozhoduje **příjem**, ne zisk. Prodáte-li během roku kryptoměny celkem za 120 000 Kč, limit jste překročili, i kdybyste na nich vydělali jen pár tisíc.
-- Osvobození se **nevztahuje na elektronické peněžní tokeny** (e-money tokeny, EMT). To jsou stablecoiny navázané na jednu oficiální měnu, například EURC nebo USDC.
-- Osvobození se netýká kryptoaktiv, která jsou nebo byla zahrnuta do obchodního majetku (a to ještě 3 roky po ukončení podnikatelské činnosti), ani příjmů z kapitálového majetku.
-
-### Časový test: držení déle než 3 roky
-
-Podle písmene zk) je osvobozen příjem z úplatného převodu kryptoaktiva, pokud doba mezi jeho nabytím a převodem **přesáhne 3 roky**. Zákon k tomu přidává několik pravidel:
-
-- U kryptoaktiva zděděného po příbuzném v řadě přímé nebo po manželovi se tříletá lhůta zkracuje o dobu, po kterou ho vlastnil zůstavitel.
-- Lhůta se nepřerušuje při **sloučení nebo splynutí** kryptoaktiv a ani tehdy, když **vydavatel vymění** kryptoaktivum za jiné (typicky migrace tokenu).
-- Osvobození se nevztahuje na prodeje sjednané dopředu, tedy na příjem z budoucího převodu uskutečněného v době do 3 let od nabytí, i kdyby se smlouva formálně uzavřela až později.
-- Ani zde neplatí osvobození pro kryptoaktiva v obchodním majetku.
-
-Na rozdíl od hodnotového testu zákon u časového testu e-money tokeny výslovně nevylučuje. Kdy tříletá lhůta uplyne u každého vašeho nákupu, spočítá [kalkulačka časového testu](https://cryptoczechia.com/cs/kalkulacka-casoveho-testu/). Orientační výši daně u zdanitelného prodeje odhadne [kalkulačka daně z kryptoměn](https://cryptoczechia.com/cs/kalkulacka-dane-z-kryptomen/).
-
-Key facts: 100 000 Kč - hodnotový test za rok; 3 roky - časový test; 40 mil. Kč - strop osvobození; 15. 2. 2025 - účinnost pravidel
-
-## 💰 Strop 40 milionů korun
-
-Časový test má horní hranici. Podle § 4 odst. 3 zákona platí, že pokud úhrn osvobozených příjmů přesáhne **40 000 000 Kč** za zdaňovací období, příjem není osvobozen v poměrné části, která tento limit převyšuje.
-
-Za rok 2025 byl limit společný pro kryptoaktiva, cenné papíry a obchodní podíly. **Od 1. ledna 2026 se u cenných papírů a obchodních podílů limit ruší**, ale jak uvedla [Finanční správa](https://www.financnisprava.cz/) ve svém přehledu daňových novinek: „U kryptoaktiv se limit 40 milionů korun nemění." Pro drtivou většinu drobných investorů je tento strop teoretický, u velkých držitelů ale může rozhodovat o desítkách milionů.
-
-## Co potvrdila Finanční správa
-
-Protože novela vznikla jako poslanecký pozměňovací návrh a neobsahuje žádná přechodná ustanovení, vyvolala praktické otázky. Část z nich vyřešil příspěvek projednaný na koordinačním výboru s Komorou daňových poradců 29. dubna 2026. GFŘ vyjádřilo se závěry předkladatelů souhlas. Shrnutí:
-
-1. **Co je kryptoaktivum.** Pro účely osvobození se vychází z definice v nařízení MiCA: digitální zachycení hodnoty nebo práva, které lze převádět a ukládat elektronicky pomocí technologie distribuovaného registru nebo podobné technologie. Podle příspěvku však osvobození nelze vztahovat na všechna kryptoaktiva „v jejich nejširším technickém či pojmovém pojetí", ale jen na ta, která odpovídají regulatornímu rámci MiCA.
-2. **Starší nákupy se počítají.** Do tříleté lhůty se započítává i doba držení před 15. únorem 2025. Kdo koupil bitcoin v roce 2020 a prodal ho v květnu 2025, splnil časový test.
-3. **Rok 2025 je rozdělený.** Do limitu 100 000 Kč se za rok 2025 počítají jen příjmy realizované od 15. února 2025. Příjmy z prodejů do 14. února 2025 jsou zdanitelné podle § 10 zákona (s možností uplatnit související výdaje).
-4. **Limit 40 milionů se nekrátí.** I když nová pravidla platila v roce 2025 jen část roku, limit 40 milionů se za rok 2025 nepřepočítává.
-5. **Žádná „tržní hodnota k 31. 12. 2024".** U cenných papírů lze v některých případech uplatnit jako výdaj reálnou hodnotu k 31. 12. 2024. U kryptoaktiv tato možnost podle příspěvku neexistuje: při překročení limitu se uplatní jen standardní výdaje.
-
-GFŘ zároveň uvedlo, že komplexní materiál ke kryptoměnám připravuje společná pracovní skupina. Další výkladové otázky tedy zatím nejsou uzavřené.
-
-## Co když osvobození nesplníte
-
-Full article: https://cryptoczechia.com/cs/clanky/dane-z-kryptomen-2026/
-
-Sources:
-- [e-Sbírka: zákon č. 32/2025 Sb.](https://e-sbirka.gov.cz/sb/2025/32)
-- [Finanční správa: Koordinační výbor 04/26 — Osvobození příjmů z úplatného převodu krypto...](https://financnisprava.gov.cz/assets/cs/prilohy/d-placeni-dani/Krypto-29_4_2026.pdf)
-- [Finanční správa: Daňové novinky pro rok 2026 (5. 1. 2026)](https://financnisprava.gov.cz/cs/financni-sprava/media-a-verejnost/tiskove-zpravy-gfr/tiskove-zpravy-2026/danove-novinky-pro-rok-2026)
-- [Finanční správa: Osvobození příjmů z úplatného převodu kryptoaktiv](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/dotazy-a-odpovedi/dan-z-prijmu-fyzickych-osob/osvobozeni-prijmu-z-uplatneho-prevodu-kryptoaktiv)
-- [EUR-Lex: směrnice Rady (EU) 2023/2226 (DAC8)](https://eur-lex.europa.eu/eli/dir/2023/2226/oj)
-- [informaci z března 2022](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Info_kryptomeny_GFR.pdf)
-- [Grant Thornton: DAC 8 — new obligation for crypto platforms and their users in 2026](https://www.grantthornton.cz/en/news/dac-8-new-obligation-for-crypto-platforms-and-their-users-in-2026/)
-- [Finanční správa](https://www.financnisprava.cz/)
 
 ---
