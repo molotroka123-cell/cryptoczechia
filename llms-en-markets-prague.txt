@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Markets, Czech Banks, Security & Prague Life
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-31. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2027-01-01. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not
 URL: https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/ | Category: trhy | Updated: 2026-12-05
@@ -249,6 +249,54 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesk](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Czech motorway vignette 2027: prices, and care with the day pass, the law now says 24 hours
+URL: https://cryptoczechia.com/articles/czech-motorway-vignette-2027-price-24-hours/ | Category: praha | Updated: 2027-01-01
+
+The one-day vignette for 230 CZK has always ended at midnight. From 1 January 2027 the law says "24 hours" instead of "1 day" (Act 221/2026), so one bought on Friday at 3 pm might run into Saturday afternoon. **Prices for an ordinary car stay the same: 2,570, 480, 300 and 230 CZK. How the e-shop counts those 24 hours is not clear yet, so look at your receipt right after paying.**
+
+> **Key point:** the 2027 prices are written into the law and match the price list of the shop edalnice.gov.cz valid from 1 January 2026. The shop's help page still said on 23 December that a day ends at 23:59:59, but the same shop's code already lists a "24hodinová" (24-hour) pass next to "1denní" and a field for an exact start time. Only the receipt settles it.
+
+Key facts: 2,570 CZK - one year, ordinary car; 480 CZK - 30 days; 300 CZK - 10 days; 230 CZK - one day, 24 hours in the law
+
+## Prices for 2027
+
+Act 221/2026 replaced the indexation formula in section 21 of Act 13/1997 with fixed numbers ([text of Act 221/2026, in Czech](https://www.zakonyprolidi.cz/cs/2026-221)). The consolidated Act 13/1997 valid from 1 January 2027 has the same numbers.
+
+| Period | Ordinary fuel | Hybrid, CO2 up to 50 g/km | Natural gas or biomethane |
+|---|---|---|---|
+| 1 year | 2,570 CZK | 640 CZK | 1,280 CZK |
+| 30 days | 480 CZK | 120 CZK | 240 CZK |
+| 10 days | 300 CZK | 70 CZK | 150 CZK |
+| 24 hours | 230 CZK | 50 CZK | 110 CZK |
+
+The hybrid column is for vehicles that use electricity or hydrogen together with another fuel and emit at most 50 g CO2 per km in combined operation. A car on LPG does not belong in the natural gas column, says the [shop's price list](https://edalnice.gov.cz/ru/ceny). The same list shows 0 CZK for electric and hydrogen cars: by law there is no charge for a vehicle running only on electricity or hydrogen with a maximum weight of 4.25 tonnes (section 20a(1)(o)). For a Czech-registered car this applies automatically; for a foreign registration the shop asks for an exemption notification.
+
+You need a vignette for a vehicle with at least four wheels and a maximum weight of 3.5 tonnes (section 21(1)). Trailers and motorcycles do not, says the shop. The vignette is tied to the vehicle and cannot be moved to another one.
+
+## What "24 hours" means
+
+Section 21(2) used to say "1 day", now it says "24 hours". Read literally, a vignette bought at 3 pm on 1 January would run until 3 pm on 2 January. But the law does not say from which moment the period counts. The shop itself is not consistent yet: its Q&A page that we opened on 23 December says the end "always falls at 23:59:59 of the stated day", while the source code of the same page lists "24hodinová" next to "1denní" and the form has an option "Enter an exact start time" (in Czech: "Zadat i přesný čas počátku platnosti"). Which one applies from 1 January cannot be told from the public pages. So:
+
+1. Open the receipt right after paying. The shop says the start and end are on it.
+2. You can set the start when buying: the shop offers an exact time, and the start may follow at most 30 days after payment (section 21(2)). Do not assume a vignette bought ahead always starts at 00:00 unless the receipt says so.
+3. Until the receipt shows a longer period, count on the shorter one, midnight, so you do not drive without a vignette. You can check a car by plate on the shop's site.
+
+## Vignettes bought before New Year
+
+Act 221/2026 has no special rule for them. Its only transitional provision is about the transport ministry's notice of rates, which is not published in 2026 any more. What a day pass bought in December covers is on its receipt.
+
+## The fine
+
+Driving a toll section without a valid vignette (and without an exemption) can cost up to 20,000 CZK, or up to 5,000 CZK on the spot (section 42a(2) and (8)(e), (h) of Act 13/1997). The shop's pages on checks and fines say the same.
+
+More on the money changes of the year: [what changes on 1 January 2027](https://cryptoczechia.com/articles/what-changes-in-czechia-from-january-2027-money/), the [four numbers checklist](https://cryptoczechia.com/articles/4-czech-money-numbers-changing-in-2027-checklist/), [exchanging a foreign driving licence](https://cryptoczechia.com/articles/exchange-foreign-driving-licence-czech-republic-2026/) and [the cost of living in Prague](https://cryptoczechia.com/articles/cost-of-living-in-prague-2027-live-budget-calculator/).
+
+Sources:
+- [text of Act 221/2026, in Czech](https://www.zakonyprolidi.cz/cs/2026-221)
+- [shop's price list](https://edalnice.gov.cz/ru/ceny)
 
 ---
 
@@ -2318,92 +2366,5 @@ Sources:
 - [ISIC partners](https://www.isic.cz/en/discounts/discounts-in-the-czech-republic)
 - [UK other universities](https://kam.cuni.cz/KAM-352.html)
 - [ČVUT canteens](https://suz.cvut.cz/en/canteens-catering/faq)
-
----
-
-## Ending a lease in Czechia (výpověď z nájmu): notice periods, rules and a template for 2026
-URL: https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-template/ | Category: praha | Updated: 2026-12-08
-
-You have found another flat, the move is a few weeks away and the lease is still running. Is telling the landlord by phone enough? No, a call does not count. And one day's difference in delivery can cost you a whole extra month of rent.
-
-![Termination of lease](img:vypoved-creo-en "Ending a lease in Czechia: notice periods and a template.")
-
-**A tenant can end an open-ended flat lease at any time without giving a reason, with three months' notice** ([§ 2231 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89#p2231)). The notice (Czech: výpověď) must be in writing and must reach the landlord. If the landlord gives notice and does not tell the tenant about the right to a court review, the notice is invalid.
-
-The notice has to be in Czech, so the template below is in Czech.
-
-## 📄 Who can give notice, and when
-
-An open-ended lease ends by notice from either side. For real estate the notice period is three months and no reason is needed (§ 2231). That applies to the tenant. A landlord, by contrast, is tied to a list of statutory reasons, covered below.
-
-A fixed-term lease is stricter. The tenant may give notice only if the circumstances both sides clearly relied on when signing have changed so much that staying cannot reasonably be expected (§ 2287). Otherwise agree an end in writing with the landlord.
-
-| Who | Lease type | Reason | Notice period |
-|---|---|---|---|
-| Tenant | open-ended | none needed (§ 2231) | 3 months |
-| Tenant | fixed-term | changed circumstances (§ 2287) | not stated in § 2287 |
-| Landlord | fixed and open-ended | reasons in § 2288(1) | 3 months |
-| Landlord | open-ended only | reasons in § 2288(2) | 3 months |
-| Landlord | both | particularly serious breach (§ 2291) | none |
-
-If a fixed-term lease runs out and the tenant stays at least three months without the landlord asking in writing for the flat back, the lease is deemed renewed for the same period, at most two years (§ 2285).
-
-## ⏳ How the three months are counted
-
-The period does not run from the day you write or post the notice. It starts on the first day of the calendar month after the notice reaches the other side ([§ 2286(1)](https://www.zakonyprolidi.cz/cs/2012-89#p2286)).
-
-Example: the landlord receives the notice on 15 January. The period starts on 1 February and the lease ends on 30 April. If it arrived on 2 February, the lease would run until 31 May. So send it before the end of the month and keep proof of delivery.
-
-The notice must be in writing and must arrive. In practice that means registered mail with a delivery receipt, hand delivery against a signature, or a data box (datová schránka). A plain e-mail carries the risk that the landlord denies receiving it.
-
-## Step by step: from day 0 to handing over the keys
-
-Example: the notice of an open-ended lease reaches the landlord on 15 January ("day 0").
-
-| Date | What happens | Basis |
-|---|---|---|
-| before 15 Jan | You write and sign the notice and send it by registered mail with a receipt | § 2286(1) |
-| 15 Jan (day 0) | The notice reaches the landlord, the receipt proves it | § 2286(1) |
-| 16 Jan to 31 Jan | The notice period is not running yet, the lease continues unchanged | § 2286(1) |
-| 1 Feb | The three-month period starts | § 2286(1) |
-| Feb to Apr | The lease continues; you arrange handover and the deposit | contract |
-| 30 Apr | Last day of the lease: you hand back the flat and the keys | § 2292 |
-
-The lease lasts until the end of the period, so rent under the contract is still due even if you have moved out. Delivery day matters: a notice delivered on 31 January ends the lease on 30 April, one delivered on 1 February ends it on 31 May. One day's delay costs a whole extra month.
-
-The law only says the notice must "reach" the other side. If the landlord deliberately prevents that, for example by refusing the letter, [§ 570(1)](https://www.zakonyprolidi.cz/cs/2012-89#p570) treats it as delivered. Still keep proof: a receipt, a signature on your copy or a data box confirmation.
-
-![A hand holding house keys on a house-shaped keyring next to a door lock](img:najem-klice "The lease ends on the last day of the notice period, and that is the day the landlord must get the keys. Illustrative photo.")
-
-## Common mistakes when ending a lease
-
-- **A phone call only.** The law requires written form and a signature ([§ 561(1)](https://www.zakonyprolidi.cz/cs/2012-89#p561)). A call is not a notice, a chat message is weak evidence.
-- **E-mail only.** Under [§ 562(1)](https://www.zakonyprolidi.cz/cs/2012-89#p562) written form is also met by electronic means if the content can be captured and the person acting identified. The law does not rule e-mail out, but it is the weakest proof, because the landlord can claim nothing arrived.
-- **A landlord's notice without the court-review instruction.** Without it the notice is invalid (§ 2286(2)). Check also that a reason is stated (§ 2288(3)).
-- **Immediate notice without a request to fix the problem.** The landlord must describe the breach and ask the tenant beforehand to put it right, otherwise the notice is disregarded (§ 2291(3)).
-- **Stopping rent and counting on the deposit.** The deposit comes back only when the lease ends, with debts offset (§ 2254(2)), and three months of unpaid rent justifies the landlord's immediate notice (§ 2291(2)).
-
-## When no notice period applies
-
-For landlords this is § 2291: if the tenant breaches a duty in a particularly serious way, the landlord can end the lease without a notice period and demand the flat back without undue delay, at the latest within one month after the lease ends. Examples in the law: three months or more of unpaid rent and service charges, serious or irreparable damage to the flat or building, other serious damage or nuisance, and using the flat for another purpose than agreed.
-
-The general rule in [§ 2232](https://www.zakonyprolidi.cz/cs/2012-89#p2232) gives the tenant the same right: if the landlord breaches duties in a particularly serious way and causes considerable harm, the lease can be ended without notice. Immediate notice needs a provable reason, so keep photos, messages and written requests to fix the problem.
-
-For defects the tenant is not responsible for, [§ 2266](https://www.zakonyprolidi.cz/cs/2012-89#p2266) allows notice without a period if the landlord does not fix them even within an additional deadline and this is a gross breach. Report the defect in writing first.
-
-## Landlord's reasons and court review
-
-Full article: https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-template/
-
-Sources:
-- [§ 2231 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89#p2231)
-- [§ 2286(1)](https://www.zakonyprolidi.cz/cs/2012-89#p2286)
-- [§ 570(1)](https://www.zakonyprolidi.cz/cs/2012-89#p570)
-- [§ 561(1)](https://www.zakonyprolidi.cz/cs/2012-89#p561)
-- [§ 562(1)](https://www.zakonyprolidi.cz/cs/2012-89#p562)
-- [§ 2232](https://www.zakonyprolidi.cz/cs/2012-89#p2232)
-- [§ 2266](https://www.zakonyprolidi.cz/cs/2012-89#p2266)
-- [§ 2288](https://www.zakonyprolidi.cz/cs/2012-89#p2288)
-- [§ 2254](https://www.zakonyprolidi.cz/cs/2012-89#p2254)
 
 ---

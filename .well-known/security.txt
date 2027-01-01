@@ -1,4 +1,4 @@
 Contact: mailto:info@cryptoczechia.com
-Expires: 2027-10-27T20:03:22Z
+Expires: 2027-10-28T09:04:46Z
 Preferred-Languages: en, cs, ru
 Canonical: https://cryptoczechia.com/.well-known/security.txt

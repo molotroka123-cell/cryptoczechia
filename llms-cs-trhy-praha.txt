@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2026-12-31. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2027-01-01. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
 URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
@@ -255,6 +255,56 @@ Sources:
 - [TechFlow](https://www.techflowpost.com/en-US/newsletter/148461/mistaken-satoshi-50-btc-transfer-block-30178-analysis)
 - [CryptoSlate](https://cryptoslate.com/3-key-data-points-show-it-wasnt-satoshi-who-moved-50-bitcoin-today/)
 - [CoinDesku](https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years)
+
+---
+
+## Dálniční známka 2027: ceny a pozor na jednodenní, zákon říká 24 hodin
+URL: https://cryptoczechia.com/cs/clanky/dalnicni-znamka-2027-cena-24-hodin/ | Category: praha | Updated: 2027-01-01
+
+Jednodenní známka za 230 Kč dosud končila o půlnoci. Od 1. ledna 2027 stojí v zákoně „24 hodin“ místo „1 den“ (zákon č. 221/2026 Sb.), a když ji koupíte v pátek ve tři odpoledne, může to znamenat ještě sobotní odpoledne. **Ceny pro běžné osobní auto zůstaly stejné: 2 570, 480, 300 a 230 Kč. Jak e-shop těch 24 hodin počítá, zatím jistě nevíme, a proto se po zaplacení podívejte na potvrzení.**
+
+> **Hlavní věc:** ceny pro rok 2027 jsou zapsané přímo v zákoně a shodují se s ceníkem e-shopu edalnice.gov.cz platným od 1. ledna 2026. Nápověda e-shopu ještě 23. prosince psala, že den končí v 23:59:59, jenže v kódu téhož e-shopu už je vedle „1denní“ známka „24hodinová“ a políčko pro přesný čas začátku. Jistotu dá jen potvrzení.
+
+Key facts: 2 570 Kč - roční známka, běžné osobní auto; 480 Kč - 30 dnů; 300 Kč - 10 dnů; 230 Kč - jednodenní, v zákoně 24 hodin
+
+## Ceny pro rok 2027
+
+Zákon 221/2026 nahradil v § 21 zákona 13/1997 dosavadní vzorec s valorizací hotovými čísly ([znění zákona 221/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-221)). Ověřené je i znění zákona 13/1997 platné od 1. ledna 2027: čísla v něm jsou stejná.
+
+| Doba | Běžné palivo | Hybrid s CO2 do 50 g/km | Zemní plyn nebo biometan |
+|---|---|---|---|
+| 1 rok | 2 570 Kč | 640 Kč | 1 280 Kč |
+| 30 dnů | 480 Kč | 120 Kč | 240 Kč |
+| 10 dnů | 300 Kč | 70 Kč | 150 Kč |
+| 24 hodin | 230 Kč | 50 Kč | 110 Kč |
+
+Sloupec pro hybridy platí pro vozidla, která jako palivo používají elektřinu nebo vodík v kombinaci s jiným palivem a mají v kombinovaném provozu emise CO2 nejvýše 50 g/km. Auto na LPG do sloupce pro zemní plyn nepatří, uvádí to [ceník e-shopu](https://edalnice.gov.cz/ru/ceny). Ceník tam uvádí i 0 Kč pro elektromobily a auta na vodík. Podle zákona se neplatí vůbec za vozidlo, které používá výlučně elektřinu nebo vodík a má největší povolenou hmotnost nejvýše 4,25 tuny (§ 20a odst. 1 písm. o). U vozidla s českou registrací se tento tarif použije sám, u zahraniční registrace e-shop vyžaduje oznámení o osvobození.
+
+Známku potřebuje silniční motorové vozidlo nejméně se čtyřmi koly a s největší povolenou hmotností do 3,5 tuny (§ 21 odst. 1). Přívěsy a motocykly ji podle e-shopu nepotřebují. Známka je vázaná na vozidlo a na jiné se nepřenáší.
+
+## Co znamená „24 hodin“
+
+Dřív stálo v § 21 odst. 2 „na 1 den“, teď „na 24 hodin“. Při doslovném čtení by známka koupená 1. ledna v 15:00 měla platit do 2. ledna do 15:00. Zákon ale neříká, od kterého okamžiku se doba počítá. E-shop je zatím nejednotný: stránka s odpověďmi, kterou jsme otevřeli 23. prosince, píše, že konec platnosti „vždy připadá na 23 hodin 59 minut 59 sekund uvedeného dne“. Ve zdrojovém kódu téže stránky ale vedle „1denní“ stojí už i „24hodinová“ a ve formuláři volba „Zadat i přesný čas počátku platnosti“. Která varianta bude od 1. ledna platit, z veřejných stránek nepoznáme. Proto:
+
+1. Hned po zaplacení si otevřete potvrzení. E-shop píše, že začátek a konec platnosti jsou na něm uvedeny.
+2. Začátek si můžete zadat při nákupu: e-shop nabízí volbu přesného času a začátek může následovat nejpozději 30 dnů po zaplacení (§ 21 odst. 2). Že se známka koupená dopředu vždy spustí v 00:00, nepředpokládejte, dokud to nestojí na potvrzení.
+3. Dokud potvrzení neukáže delší dobu, počítejte s tou kratší, tedy s půlnocí, ať nejedete bez známky. Zda má auto platnou známku, ověříte na stránkách e-shopu podle registrační značky.
+
+## Známky koupené před Novým rokem
+
+Zvláštní pravidlo pro ně zákon 221/2026 nemá. Jediné přechodné ustanovení se týká sdělení ministerstva dopravy o sazbách: v roce 2026 se už nevyhlašuje a co bylo vyhlášeno, se nepoužije. Jak dlouho platí jednodenní známka koupená v prosinci, je na jejím potvrzení.
+
+## Pokuta
+
+Kdo pojede po zpoplatněném úseku bez platné známky (a auto není osvobozeno), může dostat pokutu až 20 000 Kč, příkazem na místě až 5 000 Kč (§ 42a odst. 2 a odst. 8 písm. e a h zákona 13/1997). Totéž stojí na stránkách e-shopu o kontrolách a pokutách.
+
+## Co dál číst
+
+Další změny roku v penězích jsou v článku [co se mění od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/), čtyři čísla pro peněženku v [checklistu](https://cryptoczechia.com/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/), a jestli jste se přestěhovali a vyměňujete průkaz, čtěte [výměnu zahraničního řidičského průkazu](https://cryptoczechia.com/cs/clanky/vymena-zahranicniho-ridicskeho-prukazu-2026/) a [náklady na život v Praze](https://cryptoczechia.com/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/).
+
+Sources:
+- [znění zákona 221/2026 Sb.](https://www.zakonyprolidi.cz/cs/2026-221)
+- [ceník e-shopu](https://edalnice.gov.cz/ru/ceny)
 
 ---
 
@@ -2291,59 +2341,5 @@ Sources:
 - [Občanský zákoník, § 2248 — každoroční zvyšování nájemného](https://www.kurzy.cz/zakony/89-2012-obcansky-zakonik/paragraf-2248/)
 - [Realita kroku: Zvýšení nájemného v roce 2026 — limit 20 %, inflace, nesouhlas nájemce](https://www.realitakroku.cz/aktuality/zvyseni-najemneho-pravidla-limit-20-procent-inflace)
 - [České noviny (ČTK): Index: Nájmy ve 3. čtvrtletí zdražily](https://www.ceskenoviny.cz/zpravy/index-najmy-ve-3-ctvrtleti-zdrazily/2905878)
-
----
-
-## Náklady na život v Praze 2027 (Live kalkulačka): nájmy, minimální mzda 24 900 Kč, zdražení Lítačky a úspory
-URL: https://cryptoczechia.com/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/ | Category: praha | Updated: 2026-12-09
-
-**Život v Praze v roce 2027 vyžaduje u jednotlivce v bytě 1+kk reálný rozpočet kolem 35 000 až 39 000 Kč měsíčně, zatímco průměrná hrubá mzda v hlavním městě dosáhla ve 3. čtvrtletí 2026 úrovně 64 140 Kč.** V **interaktivní Live kalkulačce** výše si můžete nastavit vlastní bydlení, čistou mzdu, výdaje na jídlo i úsporné návyky a okamžitě vidět měsíční přebytek v Kč, EUR i přepočtu na BTC.
-
-## 🏠 Kolik skutečně stojí život v Praze v roce 2027?
-
-Přehled vychází z oficiálních dat Českého statistického úřadu (ČSÚ), mediánů pražských nájmů a návrhů městských tarifů pro rok 2027:
-
-| Položka / ukazatel | Stav 2026 | Výhled / změna 2027 | Zdroj / poznámka |
-| :--- | :--- | :--- | :--- |
-| **Minimální mzda ČR (hrubá)** | 22 400 Kč/měs | **24 900 Kč/měs** (+11,2 %) | Platí od 1. 1. 2027 (148,30 Kč/hod) |
-| **Průměrná mzda ČR (hrubá)** | 50 463 Kč/měs | ~53 000+ Kč/měs | ČSÚ, 3. čtvrtletí 2026 |
-| **Průměrná mzda Praha (hrubá)** | **64 140 Kč/měs** | ~67 000+ Kč/měs | ČSÚ, 3. čtvrtletí 2026 (~50 tis. čistého) |
-| **Nájem 1+kk v Praze** | 16 000–19 000 Kč | **medián ~18 600 Kč** | Bez poplatků a energií |
-| **Nájem 2+kk v Praze** | 23 000–28 000 Kč | **medián ~25 000 Kč** | Bez poplatků a energií |
-| **Zálohy na služby a energie** | ~4 500 Kč/měs | **~4 500 Kč/měs** | Podléhá ročnímu vyúčtování |
-| **Roční Lítačka (PID Praha)** | 3 650 Kč/rok | **4 750 Kč/rok** (plán) | Nárůst o 1 100 Kč (+30 %) od jara 2027 |
-
-Kolik z hrubé mzdy zbude čistého, počítáme v článku [minimální a průměrná mzda 2026](https://cryptoczechia.com/cs/clanky/minimalni-prumerna-mzda-2026-cisty-plat/), další změny od 1. ledna shrnuje přehled [co se mění od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
-
-## 🚋 Co nejvíce mění pražský rozpočet na přelomu let 2026 a 2027?
-
-1. **Plánované zdražení roční Lítačky:** Po letech na ceně 3 650 Kč ročně představilo vedení města plán zvýšit roční kupón na **4 750 Kč** od jara 2027. Kdo si prodlouží roční kupón včas před změnou tarifu, ušetří 1 100 Kč.
-2. **Skryté přeplatky na energiích a službách:** Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování nejpozději do 30. dubna. Přeplatek vrací ve sjednané lhůtě, nejpozději do 4 měsíců od doručení vyúčtování ([§ 7 odst. 3](https://www.zakonyprolidi.cz/cs/2013-67)). Při doručení 30. dubna 2027 je to 30. srpna 2027. Podrobný postup a lhůty najdete v našem průvodci [vyúčtování služeb v nájmu 2026](https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/).
-
-## 💡 Jak v Praze legálně ušetřit až 8 500 Kč měsíčně?
-
-Zaškrtněte jednotlivé body přímo v kalkulačce nahoře:
-
-- **Odmítejte DCC konverzi v bankomatech a terminálech:** Vždy volte platbu v lokální měně (CZK), vyhnete se skryté přirážce 5–12 %.
-- **Ověřujte pronajímatele i směnárny:** Vlastníka bytu si zkontrolujete zdarma v katastru ([jak ověřit pronajímatele v ČÚZK](https://cryptoczechia.com/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/)) a na nevýhodnou směnárnu platí [3hodinové právo odstoupení](https://cryptoczechia.com/cs/clanky/smenarna-praha-nevyhodny-kurz-odstoupeni-3-hodiny/), viz [5 skrytých finančních pastí v ČR 2026](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
-- **Myslete na daňová pravidla při odkládání úspor:** Pokud část měsíčního přebytku ukládáte do digitálních aktiv, v ČR platí **3letý časový test** a limit příjmů **100 000 Kč** ročně, viz [daňová kontrola kryptoměn a doklady 2026](https://cryptoczechia.com/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
-
-*Upozornění: Článek i interaktivní kalkulačka slouží pouze pro informační plánování rozpočtu a nepředstavují finanční, daňové ani investiční poradenství.*
-
-**K tématu:** [hypotéka pro cizince v Česku: sazby, vlastní zdroje a limity ČNB](https://cryptoczechia.com/cs/clanky/hypoteka-pro-cizince-v-cesku-2026-2027/).
-
-## Zdroje
-
-- [Český statistický úřad (ČSÚ): Průměrné mzdy 3. čtvrtletí 2026](https://csu.gov.cz/)
-- [Ministerstvo práce a sociálních věcí (MPSV): Minimální mzda 2027](https://www.mpsv.cz/)
-- [Pražská integrovaná doprava (PID): Ceník Lítačka](https://pid.cz/)
-- [Česká národní banka (ČNB): Ochrana spotřebitele](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
-
-Sources:
-- [Český statistický úřad (ČSÚ): Průměrné mzdy 3. čtvrtletí 2026](https://csu.gov.cz/)
-- [Česká národní banka (ČNB): Ochrana spotřebitele](https://www.cnb.cz/cs/dohled-financni-trh/ochrana-spotrebitele/)
-- [§ 7 odst. 3](https://www.zakonyprolidi.cz/cs/2013-67)
-- [Ministerstvo práce a sociálních věcí (MPSV): Minimální mzda 2027](https://www.mpsv.cz/)
-- [Pražská integrovaná doprava (PID): Ceník Lítačka](https://pid.cz/)
 
 ---
