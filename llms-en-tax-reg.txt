@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Crypto Tax, MiCA Regulation & Research
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2027-01-01. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2027-01-02. Index: https://cryptoczechia.com/llms.txt
 
 ## Week in Czechia: should Czechia cut crypto profit taxes and how AI is reshaping Czech jobs in 2026
 URL: https://cryptoczechia.com/articles/week-in-czechia-13-december-2026-crypto-taxes-ai-jobs/ | Category: dane | Updated: 2026-12-13
@@ -734,7 +734,9 @@ Sources:
 ---
 
 ## Czech Crypto Tax Year-End Checklist Before 31 December 2026: 100k Cap, 3-Year Lots, EMT Trap & DAC8 Export
-URL: https://cryptoczechia.com/articles/czech-crypto-tax-year-end-checklist-before-december-31-2026/ | Category: dane | Updated: 2026-12-25
+URL: https://cryptoczechia.com/articles/czech-crypto-tax-year-end-checklist-before-december-31-2026/ | Category: dane | Updated: 2027-01-01
+
+> **Updated 1 January 2027:** 2026 is over and its trades can no longer be changed. What to file now and when is in our guide to the [tax return for 2026](https://cryptoczechia.com/articles/czech-tax-return-2026-deadlines-foreigners/).
 
 The final weeks of December 2026 carry unusual weight for cryptocurrency holders in the Czech Republic. **FY 2026 is the first full calendar year covered by EU Directive DAC8 (2023/2226)**, which requires crypto service providers to collect client and transaction records from **1 January 2026**. According to the Czech Financial Administration, the first reports for 2026 are to reach the Specialised Financial Office by **30 April 2027** (as stated in the draft amendment to Act No. 164/2013 Coll.); the first exchange between EU tax administrations is due by **30 September 2027**.
 
@@ -790,10 +792,7 @@ How the three filing deadlines are calculated, and who must file at all, is expl
 
 ## Sources
 
-- [e-Sbírka: Income Tax Act No. 586/1992 Coll. (§ 4(1)(zj), zk), § 4(3), § 10, § 16, § 38g)](https://www.e-sbirka.cz/sb/1992/586)
-- [Finanční správa ČR and GFŘ Coordination Committee 04/26 (29 April 2026)](https://financnisprava.gov.cz/)
-- [Finanční správa: Current information on the implementation of DAC8 (17 December 2025, in Czech)](https://financnisprava.gov.cz/cs/mezinarodni-spoluprace/mezinarodni-zdanovani-prime-dane/dac8-carf/aktualni-informace-k-implementaci-dac8)
-- EUR-Lex: Council Directive (EU) 2023/2226 (DAC8) & Reasoned Opinion INFR(2026)0032 (19 Nov 2026)
+Full article: https://cryptoczechia.com/articles/czech-crypto-tax-year-end-checklist-before-december-31-2026/
 
 Sources:
 - [e-Sbírka: Income Tax Act No. 586/1992 Coll. (§ 4(1)(zj), zk), § 4(3), § 10, § 16, § 38g)](https://www.e-sbirka.cz/sb/1992/586)

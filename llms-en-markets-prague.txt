@@ -1,6 +1,6 @@
 # CryptoCzechia — English Guides: Markets, Czech Banks, Security & Prague Life
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2027-01-01. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2027-01-02. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media sent $25 million for a margin call on a $200 million bitcoin loan: what is known and what is not
 URL: https://cryptoczechia.com/articles/trump-media-margin-call-bitcoin-loan-25-million/ | Category: trhy | Updated: 2026-12-05
@@ -252,6 +252,81 @@ Sources:
 
 ---
 
+## Your Czech landlord owes you interest on the deposit: a court added CZK 8,272 to fifteen thousand
+URL: https://cryptoczechia.com/articles/rental-deposit-interest-czech-republic-what-landlord-owes/ | Category: praha | Updated: 2027-01-02
+
+You are moving out. The keys are on the table, the walls are white, the landlord is happy and hands back the deposit: the same CZK 15,000 you brought more than five years ago. Fair? One tenant thought not and went to court. The court added **CZK 8,272.60**.
+
+**A rental deposit in Czechia earns you interest from the day you paid it. The law says so directly. What the law does not say is the rate, and that is where it gets interesting.**
+
+Key facts: CZK 15,000 - deposit in the real case; CZK 8,272.60 - interest the court awarded; 1.71% - rate the landlord wanted; 10% - rate the court used
+
+> **In short:** check what your contract says about interest. If it says nothing, the right is still yours. Find the average consumer loan rate for the month you paid the deposit, multiply, and send the landlord a letter. A ready Czech text is below.
+
+## One sentence in the law nobody mentions on moving day
+
+[Section 2254 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89#p2254) says two things. The deposit, called *jistota* in the law and *kauce* in daily life, and a contractual penalty together may not exceed three months' rent. And the tenant has a right to interest **from the day the deposit was provided**, at least at the statutory rate.
+
+Not from the day the landlord is late. From day one.
+
+The section gives no number. [Section 1802](https://www.zakonyprolidi.cz/cs/2012-89#p1802) then steps in: if the rate is neither agreed nor set by a regulation, the usual interest on bank **loans** applies, at the debtor's place of residence and at the time the contract was made. The debtor here is your landlord, who holds your money.
+
+## How 1.71% became 10%
+
+The case began with a modest deposit for a flat. The landlord did not deny that interest was due. He argued about the figure and proposed 1.71% a year, based on mortgages and government bonds.
+
+The district court in Nymburk and then the [Regional Court in Prague](https://pravnianalyza.cz/judikaty/ksph/26-CO-50/2022-173) (26 Co 50/2022) saw it differently: the right comparison is an ordinary long-term consumer loan. Such loans then cost even more than the 10% the tenant asked for. He was awarded the interest in full.
+
+The landlord turned to the [Constitutional Court](https://www.zakonyprolidi.cz/judikat/uscr/ii-us-2257-22-1) (II. ÚS 2257/22), which rejected the complaint on 6 September 2022. It also noted that no generally accepted criterion for this rate exists. So this is a strong argument, not a guarantee.
+
+## What it means in your money
+
+The formula is simple: deposit × rate × years. We do not count interest on interest.
+
+| Deposit and time | At 1.71% | At 8% | At 10% |
+|---|---|---|---|
+| CZK 30,000, 2 years | CZK 1,026 | CZK 4,800 | CZK 6,000 |
+| CZK 45,000, 3 years | CZK 2,309 | CZK 10,800 | CZK 13,500 |
+| CZK 60,000, 5 years | CZK 5,130 | CZK 24,000 | CZK 30,000 |
+
+Why 8%: consumer loans cost 8.02% a year on average in January 2026 and 11.03% in March 2016, [according to Peníze.cz](https://www.penize.cz/pronajem-bytu/486437-kauce-k-najemnemu-se-musi-urocit-za-par-let-vydela-najemnikum-na-dovolenou), which used Czech National Bank statistics. What counts for you is the month you signed the contract and paid the deposit, not today. Pull your own years and amount on the tape at the top of this page.
+
+## What the landlord may say, and your answer
+
+- **"The contract says nothing about interest."** The right comes from the law, silence does not cancel it.
+- **"The money sat in an account earning nothing."** In this case the court looked at the price of a bank loan, not at the landlord's account.
+- **"That is too much."** Here the landlord has allies: [economists criticise this approach](https://www.seznamzpravy.cz/clanek/ekonomika-komentar-jak-vysoke-by-mely-byt-uroky-pri-vraceni-kauce-na-byt-302086) and see a deposit as closer to savings than to a loan. Meeting in the middle is often wiser than a lawsuit.
+
+![Flat keys with a house-shaped tag at a door lock](img:najem-klice "Interest runs from the day you paid the deposit, not from the day you move out. Illustrative photo.")
+
+## What you can do in one evening
+
+1. Find the contract and the proof of payment. You need the date and the amount.
+2. Check whether the contract names an interest rate.
+3. Open the [Czech National Bank's ARAD statistics](https://www.cnb.cz/arad/) and find the average consumer loan rate for that month.
+4. Do the sum and send the letter, by registered post or in a way that proves delivery.
+5. Do not wait for years: the general limitation period is three years ([Section 629](https://www.zakonyprolidi.cz/cs/2012-89#p629)).
+
+Keep the letter in Czech:
+
+> Vážený pane / Vážená paní [jméno], dne [datum] jsem složil(a) jistotu [částka] Kč k nájmu bytu na adrese [adresa]. Nájem skončil dne [datum]. Podle § 2254 odst. 2 občanského zákoníku mám právo na vrácení jistoty a na úroky od jejího poskytnutí alespoň ve výši zákonné sazby. Smlouva výši úroků neurčuje, proto vycházím z § 1802 občanského zákoníku a z průměrné sazby spotřebitelských úvěrů podle statistiky ČNB za [měsíc a rok], tedy [sazba] % ročně. Úrok činí [částka] Kč. Žádám o zaplacení jistoty a úroku na účet [číslo účtu] do 14 dnů od doručení této výzvy. [Jméno, datum, podpis]
+
+Interest on the deposit and interest for **late return** are two different things. Deadlines, deductions and delays are covered in our guide to [getting a rental deposit back](https://cryptoczechia.com/articles/rental-deposit-czech-republic-how-to-get-it-back-2026/). If the move is still ahead, see how to [end a lease](https://cryptoczechia.com/articles/ending-a-lease-in-czechia-notice-template/) and the rules for a [rent increase](https://cryptoczechia.com/articles/rent-increase-czech-republic-2026-how-much-can-a-landlord-raise/).
+
+*This is general information, not legal advice. If the amount is large or the contract is disputed, show the documents to a lawyer.*
+
+Sources:
+- [Section 2254 of the Civil Code](https://www.zakonyprolidi.cz/cs/2012-89#p2254)
+- [Section 1802](https://www.zakonyprolidi.cz/cs/2012-89#p1802)
+- [Constitutional Court](https://www.zakonyprolidi.cz/judikat/uscr/ii-us-2257-22-1)
+- [Czech National Bank's ARAD statistics](https://www.cnb.cz/arad/)
+- [Section 629](https://www.zakonyprolidi.cz/cs/2012-89#p629)
+- [Regional Court in Prague](https://pravnianalyza.cz/judikaty/ksph/26-CO-50/2022-173)
+- [according to Peníze.cz](https://www.penize.cz/pronajem-bytu/486437-kauce-k-najemnemu-se-musi-urocit-za-par-let-vydela-najemnikum-na-dovolenou)
+- [economists criticise this approach](https://www.seznamzpravy.cz/clanek/ekonomika-komentar-jak-vysoke-by-mely-byt-uroky-pri-vraceni-kauce-na-byt-302086)
+
+---
+
 ## Czech motorway vignette 2027: prices, and care with the day pass, the law now says 24 hours
 URL: https://cryptoczechia.com/articles/czech-motorway-vignette-2027-price-24-hours/ | Category: praha | Updated: 2027-01-01
 
@@ -361,7 +436,9 @@ Sources:
 ---
 
 ## Czech bank changes fees from January: when you can close your account for free
-URL: https://cryptoczechia.com/articles/bank-fee-change-january-2027-close-account-free/ | Category: banky | Updated: 2026-12-28
+URL: https://cryptoczechia.com/articles/bank-fee-change-january-2027-close-account-free/ | Category: banky | Updated: 2027-01-01
+
+> **Updated 1 January 2027:** the time limit for price lists valid from 1 January ended on 31 December. If your bank changes its terms from 1 February, you have until 31 January.
 
 Your bank sent a new price list from 1 January and you wonder whether you can leave without a fee. **You can, but only on conditions: the bank proposed the change in advance, the contract says silence means consent, and you reject it and terminate by 31 December. The contract then ends at once, with no notice period and no termination fee. Not every change gives this right: UniCredit, for one, says that for part of its changes it does not.**
 
@@ -2268,103 +2345,5 @@ Sources:
 - [European Securities and Markets Authority (ESMA): MiCA Market Integrity & Transparency...](https://www.esma.europa.eu/)
 - [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
 - [Kaiko Research: Market Data & Exchange Liquidity Methodology](https://research.kaiko.com/)
-
----
-
-## Prague Student Discount Guide 2026: 22 Legal Ways to Save
-URL: https://cryptoczechia.com/articles/prague-student-money-saving-guide-2026/ | Category: praha | Updated: 2026-12-08
-
-Late December, a queue at the Prague transport company counter. A student holds an ISIC card that says "31. 12." and asks whether a coupon for the next six months can be bought now, while the card is still valid. The tariff answers in plain words, and the answer is not the one most people hope for. It also shows where the discount is real.
-
-Below are 22 ways to pay less, from the student public transport coupon to the ISIC card, all allowed by tariffs, laws and price lists, with prices from official pages as of 7 December 2026.
-
-> **Key points:** A student aged 18–26 pays 130 CZK for a 30-day PID coupon instead of 550 CZK, a saving of 420 CZK. An ISIC ordered online costs 400 CZK digital, and from tax year 2027 the student tax credit is 4,020 CZK a year.
-
-| Tip | What it saves | Condition |
-|---|---|---|
-| 1. Student coupon on PID | 420 CZK a month, 1,120 a quarter, 2,370 a year | 18–26, full-time study |
-| 2. Quarterly or annual coupon | 30 CZK vs three months, 280 CZK vs twelve | annual starts 15 Aug – 1 Nov |
-| 3. Buying 1 to 60 days ahead | purchase order, not a discount | coupon cannot outlast entitlement |
-| 4. Last paper coupon | up to 420 CZK | counter, entitlement +29 days |
-| 5. Outer-zone coupons | 480 CZK over 10 months | 50 %, start 15 Aug – 1 Nov |
-| 6. App and single tickets | 4 CZK per 90-minute ticket | coupon wins from the third ticket |
-| 7. Trains | half the 2nd-class fare | 18–26, ISIC or student card |
-| 8. ISIC | 400 CZK digital card | valid to 31 Dec of next year |
-| 9. Card after studies | partner discounts until expiry | transport discounts end |
-| 10. Canteens | student price at another university | card, deposit 50–200 CZK |
-| 11. Dorm bed | about 4,000 CZK vs 9,520 CZK a month | Charles University, deadlines |
-| 12. Housing scholarship | from about 750 CZK a month | address outside Prague |
-| 13. State-paid health insurance | the full premium | up to 26, report in 8 days |
-| 14. Student tax credit | 4,020 CZK a year | tax year 2027 |
-| 15. DPP under 12,000 CZK | no sickness insurance | up to 300 hours a year |
-| 16. Work without a permit | no permit needed | full-time study, accredited |
-| 17. Fee-free account | 0 CZK maintenance | up to 26 |
-| 18. Microsoft 365, GitHub, JetBrains | free licences | verified student |
-| 19. Libraries | 50 and 60 CZK a year | registration |
-| 20. Museums, galleries | 100–110 CZK a ticket | under 26, ISIC |
-| 21. National Theatre | 50 %, tickets 200–350 CZK | under 26 |
-| 22. Youth mobile plan | 12 GB for 490–495 CZK | age up to 26 |
-
-If you have a part-time job: from January 2027 the student tax credit returns, CZK 335 a month. What to sign with your employer by 15 February is [in our guide](https://cryptoczechia.com/articles/czechia-2027-minimum-wage-health-insurance-foreigners/).
-
-## 🚇 Prague public transport for students: coupons, trains, airport
-
-### 1. Lítačka student: the student public transport coupon
-
-Students aged 18–26 in full-time study (prezenční forma) pay **130 CZK for 30 days, 360 CZK for 90 days and 1,280 CZK for 365 days** for a student coupon (the lítačka) valid in zones P, 0 and B. The adult coupon costs 550, 1,480 and 3,650 CZK ([PID tariff 2026](https://pid.cz/wp-content/uploads/system/tarif_spp_historie/Tarif_PID_2026-01-01_komplet_d1_d2_d3.pdf)). You save **420 CZK a month, 1,120 CZK a quarter, 2,370 CZK a year**.
-
-The entitlement starts on your 18th birthday and ends when studies end or are interrupted, at the latest the day before your 26th birthday. Proof: a valid ISIC or a school confirmation.
-
-The catch: only season coupons are discounted. A single ticket in Prague costs a student the full price, 39 CZK for 30 minutes and 50 CZK for 90 minutes.
-
-### 2. Student public transport pass: the longest coupon your document allows
-
-The quarterly coupon (360 CZK) beats three monthly ones (390 CZK) by 30 CZK. The annual one (1,280 CZK) beats twelve monthly coupons (1,560 CZK) by 280 CZK and four quarterly ones (1,440 CZK) by 160 CZK. A student annual coupon can start only from **15 August to 1 November**, so the next window opens in August 2027.
-
-### 3. Prague public transport pass for students: buying ahead and what the tariff allows
-
-The idea of stocking up on coupons while the ISIC is valid meets three rules:
-
-- A coupon can be bought "v období jeden až šedesát dnů před začátkem platnosti", 1 to 60 days before it starts, and never backdated.
-- The entitlement must cover the whole coupon: "Nárok na slevu musí trvat a být doložen po celou dobu časové platnosti kupónu požadovaného cestujícím při nákupu. V opačném případě je cestujícímu vydán pouze kupón o takové časové délce, aby jeho platnost končila nejpozději v den, kdy má cestující ještě nárok na slevu."
-- The card must last long enough: "Platnost tohoto průkazu nebo prolongační známky ISIC nesmí být nižší než platnost jízdního dokladu (kupónu)".
-
-Result: no stock for months after your status ends. You can buy the next coupon up to 60 days ahead and an annual one in autumn.
-
-> **Practical step:** If your card expires on 31 December, renew it first (tip 8).
-
-The tariff has no separate sentence on a coupon when studies end mid-way; the unused part of a Prague coupon can be refunded if at least 16 days remain, for 60 CZK, otherwise the carrier decides.
-
-### 4. The last paper coupon after your student status ends: 29 extra days
-
-The same article has an exception in your favour: "V případě jízdních dokladů vydaných z Jízdenkového programu je povoleno, aby platnost kupónu byla ukončena i po dni konce nároku na slevu, přičemž platnost tohoto konečného kupónu musí končit nejpozději 29 dní od posledního dne platnosti nároku na slevu."
-
-It concerns paper coupons from the counter, not electronic ones. Saving against an adult 30-day coupon: 550 − 130 = **420 CZK**. Your ISIC or confirmation must be valid on the day of purchase; confirm details at the counter.
-
-### 5. Student coupons for the outer zones: BUS+VLAK
-
-For one outer zone, the electronic student coupon (50 % of the full price) costs **237 CZK a month, 600 CZK a quarter, 1,890 CZK for 10 months**. Ten monthly ones would cost 2,370 CZK, so you save 480 CZK. Students get no annual version, and the start is limited to 15 August – 1 November.
-
-### 6. Prague public transport tickets: the app, single tickets and the airport
-
-Full article: https://cryptoczechia.com/articles/prague-student-money-saving-guide-2026/
-
-Sources:
-- [Income Tax Act](https://www.zakonyprolidi.cz/cs/1992-586)
-- [Labour Code](https://www.zakonyprolidi.cz/cs/2006-262)
-- [MPSV 396/2025](https://www.zakonyprolidi.cz/cs/2025-396)
-- [MPSV 184/2026](https://www.zakonyprolidi.cz/cs/2026-184)
-- [Tax Q&A](https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi/2026/aktualni-dotazy-a-odpovedi-k-dani-z)
-- [MPSV students](https://mpsv.gov.cz/mam-praci-studenti-staziste-pravo)
-- [Act 180/2026](https://www.zakonyprolidi.cz/cs/2026-180)
-- [PID students](https://pid.cz/tarif-web/stud.php?cat=STU&lt=0&range=P-7&noprg=&nolt=&lang=)
-- [DPP news](https://www.dpp.cz/spolecnost/aktuality/detail/66_3223-souhrn-tarifnich-a-prepravnich-novinek-pid-od-1-ledna-2026)
-- [Leo Express](https://www.leoexpress.com/cs/nase-sluzby/jizdenky-a-tarify/slevy-pro-studenty)
-- [ISIC card](https://www.isic.cz/en/cards/isic-card)
-- [ISIC renewal](https://www.isic.cz/en/article/how-to-extend-the-validity-of-your-card-and-not-lose-the-benefits)
-- [ISIC transport](https://www.isic.cz/en/discounts-in-transportation)
-- [ISIC partners](https://www.isic.cz/en/discounts/discounts-in-the-czech-republic)
-- [UK other universities](https://kam.cuni.cz/KAM-352.html)
-- [ČVUT canteens](https://suz.cvut.cz/en/canteens-catering/faq)
 
 ---

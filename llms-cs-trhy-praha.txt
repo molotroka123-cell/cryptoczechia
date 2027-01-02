@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Trhy, banky, bezpečnost a život v Praze
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2027-01-01. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2027-01-02. Index: https://cryptoczechia.com/llms.txt
 
 ## Trump Media poslala 25 milionů dolarů na margin call k bitcoinové půjčce za 200 milionů: co je známo a co ne
 URL: https://cryptoczechia.com/cs/clanky/trump-media-margin-call-bitcoin-uver-25-milionu/ | Category: trhy | Updated: 2026-12-05
@@ -258,6 +258,81 @@ Sources:
 
 ---
 
+## Pronajímatel vám dluží úroky z kauce: k patnácti tisícům soud přidal 8 272 korun
+URL: https://cryptoczechia.com/cs/clanky/uroky-z-kauce-za-byt-kolik-vam-dluzi-pronajimatel/ | Category: praha | Updated: 2027-01-02
+
+Stěhujete se. Klíče leží na stole, stěny jsou bílé, pronajímatel je spokojený a vrací kauci: týchž 15 000 korun, které jste mu přinesli před více než pěti lety. Je to fér? Jeden nájemce si řekl, že ne, a šel k soudu. Soud mu přidal **8 272,60 Kč**.
+
+**Kauce za byt vám vydělává úroky ode dne, kdy jste ji složili. Je to přímo v zákoně. Sazbu ale zákon neříká, a právě tady to začíná být zajímavé.**
+
+Key facts: 15 000 Kč - kauce ve skutečném případu; 8 272,60 Kč - úroky, které přiznal soud; 1,71 % - sazba, kterou chtěl pronajímatel; 10 % - sazba, kterou vzal soud
+
+> **Stručně:** podívejte se, co o úrocích říká smlouva. Když nic, právo na ně máte stejně. Najděte průměrnou sazbu spotřebitelských úvěrů za měsíc, kdy jste kauci složili, vynásobte a pošlete pronajímateli výzvu. Hotový text je níže.
+
+## Jedna věta v zákoně, o které se při stěhování mlčí
+
+[§ 2254 občanského zákoníku](https://www.zakonyprolidi.cz/cs/2012-89#p2254) říká dvě věci. Kauce, tedy jistota, a smluvní pokuta dohromady nesmějí přesáhnout tři měsíční nájmy. A nájemce má právo na úroky z jistoty **od jejího poskytnutí**, alespoň ve výši zákonné sazby.
+
+Ne od chvíle, kdy se pronajímatel s vrácením opozdí. Od prvního dne.
+
+Samotná sazba v paragrafu není. Pak se hledí do [§ 1802](https://www.zakonyprolidi.cz/cs/2012-89#p1802): není-li výše úroků ujednaná ani stanovená předpisem, platí se obvyklé úroky z bankovních **úvěrů** v místě bydliště dlužníka v době uzavření smlouvy. Dlužníkem je tu váš pronajímatel: drží vaše peníze.
+
+## Jak se z 1,71 % stalo 10 %
+
+Případ začal nevelkou kaucí za byt. Pronajímatel nepopíral, že úroky nájemci patří. Přel se o číslo a navrhoval 1,71 % ročně, podle hypoték a státních dluhopisů.
+
+Okresní soud v Nymburce a po něm [Krajský soud v Praze](https://pravnianalyza.cz/judikaty/ksph/26-CO-50/2022-173) (26 Co 50/2022) to viděly jinak: srovnávat se má s běžným spotřebitelským úvěrem na delší dobu. Takové úvěry tehdy stály dokonce víc než 10 %, které nájemce žádal. Úroky mu přiznaly celé.
+
+Pronajímatel si stěžoval u [Ústavního soudu](https://www.zakonyprolidi.cz/judikat/uscr/ii-us-2257-22-1) (II. ÚS 2257/22). Stížnost byla 6. září 2022 odmítnuta. Soud přitom výslovně připomněl, že všeobecně uznávané a jednoznačné kritérium pro výši úroku se neuvádí. Je to tedy silný argument, ne záruka.
+
+## Kolik je to ve vašich penězích
+
+Vzorec je jednoduchý: kauce × sazba × počet let. Úroky z úroků tu nepočítáme.
+
+| Kauce a doba | Při 1,71 % | Při 8 % | Při 10 % |
+|---|---|---|---|
+| 30 000 Kč, 2 roky | 1 026 Kč | 4 800 Kč | 6 000 Kč |
+| 45 000 Kč, 3 roky | 2 309 Kč | 10 800 Kč | 13 500 Kč |
+| 60 000 Kč, 5 let | 5 130 Kč | 24 000 Kč | 30 000 Kč |
+
+Proč 8 %: v lednu 2026 stály spotřebitelské úvěry v průměru 8,02 % ročně, v březnu 2016 to bylo 11,03 %, [spočítal server Peníze.cz](https://www.penize.cz/pronajem-bytu/486437-kauce-k-najemnemu-se-musi-urocit-za-par-let-vydela-najemnikum-na-dovolenou) podle statistiky ČNB. Pro vás je důležitý měsíc, kdy jste uzavřeli smlouvu a složili kauci, ne dnešek. Své roky a částku si vytáhnete na metru nahoře na stránce.
+
+## Co řekne pronajímatel a co mu odpovědět
+
+- **„Ve smlouvě o úrocích nic není.“** Právo na ně dává zákon, mlčení smlouvy ho neruší.
+- **„Peníze ležely na účtu bez úroku.“** Soud v tomto případu nehleděl na účet pronajímatele, ale na cenu bankovního úvěru.
+- **„To je moc.“** Tady má spojence: [ekonomové tento přístup kritizují](https://www.seznamzpravy.cz/clanek/ekonomika-komentar-jak-vysoke-by-mely-byt-uroky-pri-vraceni-kauce-na-byt-302086) a kauci přirovnávají spíš ke vkladu než k úvěru. Dohoda někde uprostřed proto bývá rozumnější než soud.
+
+![Klíče od bytu s přívěskem ve tvaru domku u zámku dveří](img:najem-klice "Úroky běží ode dne, kdy jste kauci složili, ne ode dne stěhování. Ilustrační foto.")
+
+## Co zvládnete za jeden večer
+
+1. Najděte smlouvu a doklad o platbě. Potřebujete datum a částku.
+2. Zkontrolujte, zda smlouva uvádí sazbu úroku.
+3. Otevřete [statistiku ARAD České národní banky](https://www.cnb.cz/arad/) a najděte průměrnou sazbu spotřebitelských úvěrů za daný měsíc.
+4. Spočítejte úrok a pošlete výzvu. Nejlépe doporučeně nebo tak, aby bylo doručení doložitelné.
+5. Neodkládejte to na roky: obecná promlčecí lhůta je tři roky ([§ 629](https://www.zakonyprolidi.cz/cs/2012-89#p629)).
+
+Text výzvy:
+
+> Vážený pane / Vážená paní [jméno], dne [datum] jsem složil(a) jistotu [částka] Kč k nájmu bytu na adrese [adresa]. Nájem skončil dne [datum]. Podle § 2254 odst. 2 občanského zákoníku mám právo na vrácení jistoty a na úroky od jejího poskytnutí alespoň ve výši zákonné sazby. Smlouva výši úroků neurčuje, proto vycházím z § 1802 občanského zákoníku a z průměrné sazby spotřebitelských úvěrů podle statistiky ČNB za [měsíc a rok], tedy [sazba] % ročně. Úrok činí [částka] Kč. Žádám o zaplacení jistoty a úroku na účet [číslo účtu] do 14 dnů od doručení této výzvy. [Jméno, datum, podpis]
+
+Úroky z kauce a úrok z **prodlení** při pozdním vrácení jsou dvoje různé peníze. O lhůtách, srážkách a prodlení čtěte v průvodci [vrácení kauce za byt](https://cryptoczechia.com/cs/clanky/vraceni-kauce-za-byt-2026-lhuty-srazky-co-delat/). Pokud vás stěhování teprve čeká, hodí se [vzor výpovědi z nájmu](https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/) a pravidla pro [zvýšení nájmu](https://cryptoczechia.com/cs/clanky/zvyseni-najemneho-2026-o-kolik-muze-pronajimatel-zvysit-najem/).
+
+*Jde o obecnou informaci, ne o právní poradu. U vyšší částky nebo sporné smlouvy ukažte dokumenty právníkovi.*
+
+Sources:
+- [§ 2254 občanského zákoníku](https://www.zakonyprolidi.cz/cs/2012-89#p2254)
+- [§ 1802](https://www.zakonyprolidi.cz/cs/2012-89#p1802)
+- [Ústavního soudu](https://www.zakonyprolidi.cz/judikat/uscr/ii-us-2257-22-1)
+- [statistiku ARAD České národní banky](https://www.cnb.cz/arad/)
+- [§ 629](https://www.zakonyprolidi.cz/cs/2012-89#p629)
+- [Krajský soud v Praze](https://pravnianalyza.cz/judikaty/ksph/26-CO-50/2022-173)
+- [spočítal server Peníze.cz](https://www.penize.cz/pronajem-bytu/486437-kauce-k-najemnemu-se-musi-urocit-za-par-let-vydela-najemnikum-na-dovolenou)
+- [ekonomové tento přístup kritizují](https://www.seznamzpravy.cz/clanek/ekonomika-komentar-jak-vysoke-by-mely-byt-uroky-pri-vraceni-kauce-na-byt-302086)
+
+---
+
 ## Dálniční známka 2027: ceny a pozor na jednodenní, zákon říká 24 hodin
 URL: https://cryptoczechia.com/cs/clanky/dalnicni-znamka-2027-cena-24-hodin/ | Category: praha | Updated: 2027-01-01
 
@@ -371,7 +446,9 @@ Sources:
 ---
 
 ## Banka mění poplatky od ledna: kdy jde zrušit účet zdarma a do kdy
-URL: https://cryptoczechia.com/cs/clanky/banka-meni-poplatky-od-ledna-jak-zrusit-ucet-zdarma/ | Category: banky | Updated: 2026-12-28
+URL: https://cryptoczechia.com/cs/clanky/banka-meni-poplatky-od-ledna-jak-zrusit-ucet-zdarma/ | Category: banky | Updated: 2027-01-01
+
+> **Aktualizováno 1. ledna 2027:** lhůta pro sazebníky platné od 1. ledna skončila 31. prosince. Mění-li banka podmínky od 1. února, máte čas do 31. ledna.
 
 Banka vám poslala nový sazebník od 1. ledna a vy nevíte, jestli z ní jde odejít bez poplatku. **Jde to jen za podmínek: banka vám změnu navrhla předem, ve smlouvě stojí, že mlčení znamená souhlas, a vy ji do 31. prosince odmítnete a smlouvu vypovíte. Smlouva pak končí hned, bez výpovědní doby a bez poplatku za výpověď. Ne každá změna toto právo dává, UniCredit například píše, že u části svých změn ne.**
 
@@ -2202,144 +2279,5 @@ Full article: https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizinc
 Sources:
 - [Zákony pro lidi: Zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů...](https://www.zakonyprolidi.cz/cs/2008-253)
 - [Zákony pro lidi: Zákon č. 326/1999 Sb., o pobytu cizinců na území České republiky (zněn...](https://www.zakonyprolidi.cz/cs/1999-326)
-
----
-
-## 4 česká čísla pro vaši peněženku v roce 2027: mzda 24 900 Kč, Lítačka 4 750 Kč, limit 40 mil. Kč na krypto a pokuta 50 Kč/den
-URL: https://cryptoczechia.com/cs/clanky/4-ceska-cisla-pro-penezenku-2027-checklist/ | Category: praha | Updated: 2026-12-10
-
-**Většina lidí v Česku si nových zákonných limitů všimne až ve chvíli, kdy přijde vyšší faktura nebo dopis z úřadu.** Tady jsou čtyři čísla, která v roce 2027 začnou platit nebo platí dál, a co znamenají pro váš rozpočet.
-
-Key facts: 24 900 Kč - minimální mzda od 1. 1. 2027; 4 750 Kč - plánovaná roční Lítačka; 40 mil. Kč - strop časového testu u krypta; 50 Kč/den - pokuta za pozdní vyúčtování
-
-## 1. Minimální mzda od 1. 1. 2027 stoupá na 24 900 Kč: koho všeho se to dotkne?
-
-Růst z 22 400 Kč na **24 900 Kč hrubého** (148,30 Kč/hod) neovlivňuje jen zaměstnance na minimu. Automaticky zvedá minimální zdravotní pojištění pro OBZP i navázané hranice pro daňové slevy a odvody. Srovnejte si dopad v naší [Live kalkulačce nákladů na život v Praze 2027](https://cryptoczechia.com/cs/clanky/naklady-na-zivot-v-praze-2027-live-kalkulacka/).
-
-## 2. Roční Lítačka v Praze: vyplatí se prodloužit před zdražením na 4 750 Kč?
-
-Vedení Prahy představilo plán zvednout roční kupón z 3 650 Kč na **4 750 Kč** (+30 %, tedy +1 100 Kč) od jara 2027. Včasné prodloužení před změnou tarifu zafixuje původní cenu na celý další rok.
-
-## 3. Proč limit 40 milionů Kč u kryptoměn v roce 2027 stále platí?
-
-Zatímco u tradičních cenných papírů byl roční strop 40 milionů Kč zrušen, **u kryptoměn zůstává zachován** společně s **3letým časovým testem** a ročním limitem hrubých příjmů **100 000 Kč**. Dobu držby si ověříte v [kalkulačce časového testu](https://cryptoczechia.com/cs/kalkulacka-casoveho-testu/). Jaké výpisy mít připravené pro Finanční správu, shrnuje [daňová kontrola kryptoměn a doklady 2026](https://cryptoczechia.com/cs/clanky/danova-kontrola-kryptomen-doklady-cesko-2026/).
-
-## 4. Vyúčtování služeb v nájmu: kdy máte nárok na pokutu 50 Kč za den?
-
-Podle zákona č. 67/2013 Sb. musí pronajímatel doručit roční vyúčtování do **30. dubna** a vrátit přeplatek nejpozději do 4 měsíců od doručení (mnoho smluv počítá s **31. červencem**). Při prodlení vzniká nárok na pokutu **50 Kč/den**. Podrobný návod najdete v článku [vyúčtování služeb v nájmu 2026](https://cryptoczechia.com/cs/clanky/vyuctovani-sluzeb-najem-lhuty-pokuta-2026/) a v přehledu [5 peněžních pastí v Česku 2026](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/).
-
-*Upozornění: Informační přehled platných českých zákonů a návrhů tarifů; nejde o právní, daňové ani investiční poradenství.*
-
-## Zdroje
-
-- [MPSV: Minimální mzda 2027](https://www.mpsv.cz/)
-- [PID: Tarify Lítačka](https://pid.cz/)
-- [Finanční správa ČR](https://www.financnisprava.cz/)
-- [Zákon č. 67/2013 Sb. o službách spojených s užíváním bytů](https://www.zakonyprolidi.cz/cs/2013-67)
-
-Sources:
-- [Zákon č. 67/2013 Sb. o službách spojených s užíváním bytů](https://www.zakonyprolidi.cz/cs/2013-67)
-- [MPSV: Minimální mzda 2027](https://www.mpsv.cz/)
-- [PID: Tarify Lítačka](https://pid.cz/)
-- [Finanční správa ČR](https://www.financnisprava.cz/)
-
----
-
-## Pronajímatel zvyšuje nájem? Má strop 20 % za tři roky a vy dva měsíce na odpověď
-URL: https://cryptoczechia.com/cs/clanky/zvyseni-najemneho-2026-o-kolik-muze-pronajimatel-zvysit-najem/ | Category: praha | Updated: 2026-12-09
-
-Pronajímatel bytu nemůže zvýšit nájemné jednou zprávou v telefonu. Pokud smlouva zvyšování neřeší, zákon mu dovoluje jen písemně **navrhnout** novou částku, nejdřív po 12 měsících a nejvýš o 20 % za tři roky. Zda budete souhlasit, je na vás. Pravidla jsou v § 2249 občanského zákoníku (zákon č. 89/2012 Sb.).
-
-Key facts: 20 % - strop všech zvýšení za tři roky; 12 měsíců - nejkratší odstup mezi zvýšeními; 2 měsíce - má nájemce na písemnou odpověď; 3. měsíc - od něj se při souhlasu platí nová částka
-
-> **To hlavní za minutu.** Nejdřív otevřete smlouvu. Je-li v ní ujednání o každoročním zvyšování, platí ono, a ne limit 20 %. Pokud tam není, musí pronajímatel poslat písemný návrh s novou částkou a doložit, že je taková cena v místě obvyklá. Mlčení není souhlas. Za odmítnutí vám nelze dát výpověď, pronajímatel se ale může obrátit na soud.
-
-## Nejdřív se podívejte do smlouvy
-
-Zákon rozlišuje tři situace.
-
-- **Smlouva zvyšování upravuje.** Strany si mohou ujednat každoroční zvyšování nájemného, dovoluje to § 2248. Nejčastěji jde o inflační doložku. Pak platí smlouva a limit 20 % se na ni nevztahuje.
-- **Smlouva zvyšování výslovně vylučuje.** Pronajímatel nemůže po dobu nájmu novou částku požadovat.
-- **Smlouva o zvyšování mlčí.** Použije se § 2249. O něm je zbytek článku.
-
-Zvláštní případ je dohoda: oba souhlasíte s novou částkou a podepíšete dodatek. To je běžné ujednání a limit 20 % se na něj také nevztahuje. Dodatek proto nepodepisujte bez přečtení, podpis znamená souhlas.
-
-## 📜 Co přesně dovoluje § 2249
-
-Pronajímatel může navrhnout zvýšení až do výše **srovnatelného nájemného obvyklého v daném místě**. Současně musí být splněny čtyři podmínky.
-
-1. **Písemná forma.** Ústní návrh ani zprávu v chatu zákon neuznává.
-2. **Nejdřív po 12 měsících** od posledního zvýšení. K dřívějšímu návrhu se nepřihlíží.
-3. **Nejvýš 20 % za tři roky.** Do limitu se počítají i všechna zvýšení za poslední tři roky.
-4. **Částka a doložení.** Návrh musí obsahovat novou výši nájemného a doložit splnění podmínek. Jinak se k němu také nepřihlíží.
-
-Příklad. Nájemné 20 000 Kč měsíčně, tři roky se neměnilo. Nejvýš lze podle tohoto paragrafu navrhnout 24 000 Kč, a to jen tehdy, pokud se srovnatelné byty ve vaší lokalitě za takovou cenu skutečně pronajímají.
-
-![Činžovní domy v Jeseniově ulici na pražském Žižkově](img:najem-zizkov)
-
-## Jak pronajímatel dokládá „obvyklé“ nájemné
-
-Způsob zjištění srovnatelného nájemného upravuje nařízení vlády č. 453/2013 Sb. Odborný web Realita kroku v rozboru z 23. října 2026 uvádí dva obvyklé způsoby: znalecký posudek, nebo doložení nejméně tří srovnatelných nájmů. Porovnává se poloha, velikost a dispozice, technický stav, vybavení a podmínky smlouvy.
-
-Další detail z téhož rozboru: ceny z inzerátů nejsou doložené srovnatelné nájemné. V inzerátu je cena, kterou někdo požaduje, ne ta, za kterou se byt opravdu pronajal.
-
-Pro orientaci: podle Deloitte Rent Indexu za třetí čtvrtletí 2026 činí průměrné nabídkové nájemné v Praze 476 Kč za metr čtvereční měsíčně, v Brně 421 Kč a v celé zemi 352 Kč. Více o cenách a portálech najdete v přehledu [kde hledat bydlení v Česku](https://cryptoczechia.com/cs/clanky/kde-hledat-bydleni-realitni-weby/).
-
-## ⏳ Lhůty: co se děje po doručení návrhu
-
-| Co se stalo | Co to znamená |
-|---|---|
-| Souhlasili jste | Nové nájemné platíte od třetího kalendářního měsíce po dojití návrhu |
-| Do dvou měsíců jste písemně nesouhlasili | Pronajímatel se může v dalších třech měsících obrátit na soud |
-| Pronajímatel podal návrh k soudu | Soud určí nájemné obvyklé v místě a čase. Platí ode dne podání návrhu |
-| Pronajímatel do tří měsíců k soudu nešel | Nájemné zůstává stejné. Nový návrh je možný podle stejných pravidel |
-
-Mlčení není souhlas: zákon od nájemce vyžaduje souhlas písemný.
-
-## Co má nájemce udělat: postup
-
-1. **Zkontrolujte smlouvu.** Je v ní ujednání o zvyšování, nebo jeho vyloučení?
-2. **Zkontrolujte data.** Kdy se nájemné naposledy zvýšilo a o kolik vzrostlo za tři roky.
-3. **Zkontrolujte dopis.** Je v něm nová částka a doložení srovnatelného nájemného?
-4. **Odpovězte písemně.** Pokud nesouhlasíte, uveďte důvod: neuplynulo 12 měsíců, limit 20 % je překročen, cena je vyšší než obvyklá, chybí doložení.
-5. **Dál plaťte dosavadní nájemné** včas a uschovejte korespondenci i doklady o doručení.
-6. **Jednejte.** Zákon nebrání dohodě na nižší částce, než jakou pronajímatel navrhl.
-
-![Řada poštovních schránek na chodbě bytového domu](img:najem-schranky)
-
-## Může přijít výpověď za odmítnutí?
-
-Samotné odmítnutí zvýšení není důvodem k výpovědi. Tak to popisuje i rozbor webu Realita kroku. Cestou pronajímatele při nesouhlasu nájemce je soud, ne výpověď.
-
-Pamatujte ale na dobu nájmu. U nájmu na dobu určitou nemusí pronajímatel po jejím uplynutí smlouvu prodloužit za stejných podmínek. Jednání o nové smlouvě už není jednostranné zvýšení a limit 20 % se na ně nevztahuje. Kde dalšími způsoby nájemci přicházejí o peníze, třeba u kauce, shrnuje článek [5 peněžních pastí v Česku 2026](https://cryptoczechia.com/cs/clanky/5-penezni-pasti-v-cesku-2026-smenarny-kauce-bankomaty-dane/). Jak nájem končí a jaké jsou lhůty, popisuje náš článek [o výpovědi z nájmu](https://cryptoczechia.com/cs/clanky/vypoved-z-najmu-vzor-lhuty/).
-
-## Inflační doložka: na co se dívat
-
-Pokud smlouva obsahuje každoroční zvyšování o inflaci, zkontrolujte znění. Podle rozboru webu Realita kroku má srozumitelná doložka určovat:
-
-- jaký index se použije;
-- za jaké období;
-- od kdy zvýšení platí;
-- zda musí pronajímatel poslat oznámení;
-- jak se částka zaokrouhluje;
-- co se stane při nulové nebo záporné inflaci.
-
-Pronajímatel si nemůže vybrat pro sebe výhodnější údaj Českého statistického úřadu, než jaký je ve smlouvě. Nejvyšší soud v rozhodnutí 26 Cdo 1670/2018 posuzoval inflační doložku právě jako ujednání stran o zvyšování nájemného.
-
-## Zvláštní případ: stavební úpravy
-
-Po úpravách, které trvale zlepšují byt nebo dům anebo přinášejí trvalé úspory energie či vody, se použije § 2250. Pronajímatel a nájemci se mohou dohodnout na zvýšení až o 10 % účelně vynaložených nákladů ročně. Je k tomu potřeba souhlas nájemců nejméně dvou třetin bytů v domě. Bez takové dohody zákon připouští zvýšení o 3,5 % nákladů ročně, jsou-li splněny další podmínky.
-
-## Lze nájemné také snížit?
-
-Ano. Čtvrtý odstavec § 2249 dává stejné právo nájemci: můžete písemně navrhnout snížení nájemného na úroveň obvyklou ve vaší lokalitě. Lhůty a postup jsou stejné: dva měsíce na odpověď pronajímatele, poté tři měsíce na návrh k soudu.
-
-Full article: https://cryptoczechia.com/cs/clanky/zvyseni-najemneho-2026-o-kolik-muze-pronajimatel-zvysit-najem/
-
-Sources:
-- [Občanský zákoník, § 2249 — zvýšení nájemného](https://www.kurzy.cz/zakony/89-2012-obcansky-zakonik/paragraf-2249/)
-- [Občanský zákoník, § 2248 — každoroční zvyšování nájemného](https://www.kurzy.cz/zakony/89-2012-obcansky-zakonik/paragraf-2248/)
-- [Realita kroku: Zvýšení nájemného v roce 2026 — limit 20 %, inflace, nesouhlas nájemce](https://www.realitakroku.cz/aktuality/zvyseni-najemneho-pravidla-limit-20-procent-inflace)
-- [České noviny (ČTK): Index: Nájmy ve 3. čtvrtletí zdražily](https://www.ceskenoviny.cz/zpravy/index-najmy-ve-3-ctvrtleti-zdrazily/2905878)
 
 ---

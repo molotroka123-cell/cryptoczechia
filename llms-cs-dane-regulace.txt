@@ -1,6 +1,6 @@
 # CryptoCzechia — České průvodce: Daně z kryptoměn, MiCA regulace a výzkum
 
-> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2027-01-01. Index: https://cryptoczechia.com/llms.txt
+> Publisher: TRENDEDGE s.r.o. (IČO 24034339, Prague). Updated: 2027-01-02. Index: https://cryptoczechia.com/llms.txt
 
 ## Týden v Česku: mělo by Česko snížit daně z kryptoměnových zisků a jak umělá inteligence mění práci v roce 2026
 URL: https://cryptoczechia.com/cs/clanky/tyden-v-cesku-13-prosince-2026-dane-z-krypta-a-ai-prace/ | Category: dane | Updated: 2026-12-13
@@ -580,7 +580,7 @@ Sources:
 ---
 
 ## Zlevní se nealko v restauraci od ledna 2027? Všechny nealkoholické nápoje na DPH 12 %
-URL: https://cryptoczechia.com/cs/clanky/zlevni-napoje-v-restauraci-od-ledna-2027-dph-12/ | Category: dane | Updated: 2026-12-25
+URL: https://cryptoczechia.com/cs/clanky/zlevni-napoje-v-restauraci-od-ledna-2027-dph-12/ | Category: dane | Updated: 2027-01-01
 
 V lednu si objednáte kafe a cena je stejná jako v prosinci. Zlobit se na obsluhu nemá smysl: **od 1. ledna 2027 se snížená sazba DPH 12 % rozšiřuje na všechny nealkoholické nápoje podávané ve stravovacích službách, ale provozovna nemusí cenu snížit.** Finanční správa to napsala 22. prosince 2026 v aktualitě „Změny v oblasti DPH od 1. ledna 2027“.
 
@@ -588,7 +588,7 @@ Přesně uvádí „rozšíření uplatňování snížené sazby DPH ve výši 
 
 ## Co se přesně mění
 
-Jde o rozšíření. Do konce roku 2026 platí 12 % při podávání nápojů ve stravovacích službách jen pro pitnou vodu a vybrané nápoje. Od 1. ledna 2027 se snížená sazba týká všech nealkoholických nápojů, které vám v rámci stravovací služby podají ([informace Generálního finančního ředitelství, strany 1 a 2](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Informace_zmeny_oblast_DPH_01012027.pdf)).
+Jde o rozšíření. Do konce roku 2026 platilo 12 % při podávání nápojů ve stravovacích službách jen pro pitnou vodu a vybrané nápoje. Od 1. ledna 2027 se snížená sazba týká všech nealkoholických nápojů, které vám v rámci stravovací služby podají ([informace Generálního finančního ředitelství, strany 1 a 2](https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/Informace_zmeny_oblast_DPH_01012027.pdf)).
 
 Pro podávání nápojů v rámci stravovacích služeb je podstatný § 32 bod 13 zákona č. 180/2026 Sb., který mění položku 56 přílohy č. 2 zákona o DPH.
 
@@ -887,7 +887,9 @@ Sources:
 ---
 
 ## Daňový checklist pro kryptoměny do 31. prosince 2026: limit 100 tis. Kč, 3letý test, EMT a DAC8
-URL: https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/ | Category: dane | Updated: 2026-12-25
+URL: https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/ | Category: dane | Updated: 2027-01-01
+
+> **Aktualizováno 1. ledna 2027:** rok 2026 skončil a jeho obchody už nezměníte. Co a kdy teď podat, najdete v průvodci [daňové přiznání za rok 2026](https://cryptoczechia.com/cs/clanky/danove-priznani-za-rok-2026-terminy/).
 
 Poslední týdny prosince 2026 mají pro držitele kryptoměn v České republice mimořádnou váhu. **Zdaňovací období 2026 je prvním celým kalendářním rokem pokrytým směrnicí EU DAC8 (2023/2226)**, podle níž poskytovatelé kryptoaktiv (CASP) shromažďují údaje o klientech a transakcích již od **1. ledna 2026**. Podle Finanční správy mají první hlášení za rok 2026 podat Specializovanému finančnímu úřadu do **30. dubna 2027** (tak stojí v návrhu novely zákona č. 164/2013 Sb.); první výměna mezi daňovými správami států EU má proběhnout nejpozději do **30. září 2027**.
 
@@ -940,10 +942,6 @@ Jak se tři lhůty pro přiznání počítají a kdo ho vůbec musí podat, vysv
 | **Limity za rok 2027** | 100 000 Kč, 3 roky a strop 40 000 000 Kč beze změny ve znění od 1. 1. 2027 | § 4 odst. 1 písm. zj), zk), § 4 odst. 3 ZDP |
 
 *Tento materiál má pouze informativní charakter a nepředstavuje investiční, daňové ani právní poradenství.*
-
-**K tématu:** [dědictví kryptoměn v Česku: notář, klíče a daň](https://cryptoczechia.com/cs/clanky/dedictvi-kryptomen-v-cesku-2026/).
-
-## Zdroje
 
 Full article: https://cryptoczechia.com/cs/clanky/danovy-checklist-kryptomeny-do-31-prosince-2026-cesko/
 
