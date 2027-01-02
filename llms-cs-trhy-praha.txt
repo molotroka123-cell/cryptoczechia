@@ -258,6 +258,81 @@ Sources:
 
 ---
 
+## Jak zjistit exekuce a insolvenci: ISIR a CEE
+URL: https://cryptoczechia.com/cs/clanky/jak-zjistit-exekuce-a-insolvenci-isir-cee/ | Category: praha | Updated: 2027-01-02
+
+**Exekuce zjistíte v Centrální evidenci exekucí (výpis stojí 60 Kč) a insolvenci v insolvenčním rejstříku ISIR, kde na vyhledávacím formuláři žádný poplatek není. Jde přitom o dva různé registry a hledat se musí v obou.**
+
+V inzerátu na ojeté auto stojí, že „žádné exekuce nejsou“. Nebo se po svátcích prostě ptáte, jestli na vás něco neběží. Obojí se dá ověřit, ale na dvou různých místech a každé z nich ukazuje něco jiného.
+
+*Obecná informace, nikoli právní porada. Weby isir.justice.cz a ceecr.cz a znění insolvenčního zákona na zakonyprolidi.cz jsme četli 29. 12. 2026.*
+
+> **Stručně.** Centrální evidence exekucí je podle Exekutorské komory ČR veřejný seznam, ve kterém naleznete informace o konkrétních pravomocných exekučních řízeních, a nahlížení do ní je zpoplatněno 60 Kč za výpis podle vyhlášky č. 329/2008 Sb. Insolvenční rejstřík je naopak informační systém veřejné správy, jehož správcem je Ministerstvo spravedlnosti (§ 419 odst. 1 insolvenčního zákona), a je veřejně přístupný: každý má právo do něj nahlížet a pořizovat si z něj kopie a výpisy (§ 419 odst. 3). Jeden rejstřík ten druhý nenahrazuje.
+
+Key facts: 60 Kč - cena výpisu z Centrální evidence exekucí za dotaz na jednu fyzickou nebo právnickou osobu, vyhláška č. 329/2008 Sb.; 1. ledna 2008 - od tohoto data lze dlužníky hledat v ISIR, starší řízení jsou v Evidenci úpadců; § 419 odst. 3 - každý má právo do insolvenčního rejstříku nahlížet a pořizovat si z něj kopie a výpisy; 2 registry - exekuce v CEE, insolvence v ISIR, vyhledává se v obou
+
+## 🔍 Exekuce a insolvence: proč se hledá na dvou místech
+
+Centrální evidence exekucí (CEE) na ceecr.cz eviduje pravomocná exekuční řízení. Insolvenční rejstřík ISIR na isir.justice.cz obsahuje dlužníky, proti kterým bylo zahájeno insolvenční řízení po 1. lednu 2008 a nebyli z rejstříku vyškrtnuti podle § 425 insolvenčního zákona. Dlužníky, proti kterým bylo zahájeno konkursní či vyrovnací řízení před tímto datem, lze podle oznámení na webu vyhledat v Evidenci úpadců.
+
+| | Centrální evidence exekucí | Insolvenční rejstřík ISIR |
+|---|---|---|
+| Co v něm najdete | informace o konkrétních pravomocných exekučních řízeních | dlužníky s insolvenčním řízením zahájeným po 1. 1. 2008, nevyškrtnuté podle § 425 |
+| Kdo web provozuje | Exekutorská komora ČR | správcem rejstříku je Ministerstvo spravedlnosti (§ 419 odst. 1) |
+| Poplatek | 60 Kč za výpis, platba platební bránou | na stránce není žádná platba ani registrace |
+| Úřední výstup | na webu je záložka „Ověření výpisu“ | na žádost vydá ministerstvo nebo insolvenční soud úředně ověřený výstup (§ 419 odst. 4) |
+
+![Dva registry vedle sebe: ISIR pro insolvenci od roku 2008 a Centrální evidence exekucí s poplatkem 60 Kč](img:exekuce-isir-cee-dva-registry "ISIR a CEE jsou dva různé registry. Ilustrace redakce.")
+
+Rozdíl je podstatný. CEE se týká pravomocných exekučních řízení, ISIR insolvenčních řízení. Kdo se podívá jen do jednoho, o tom druhém nic neví.
+
+## 🧾 Jak si ověřit vlastní exekuce v Centrální evidenci
+
+1. Jděte na ceecr.cz a vyplňte údaje, které osobu jednoznačně identifikují. Vyhledání jde spustit bez registrace.
+2. V dalším kroku proveďte platbu poplatku 60 Kč platební bránou. Cena za dotaz na exekuce patřící fyzické nebo právnické osobě je 60 Kč za výpis, nahlížení se řídí vyhláškou č. 329/2008 Sb.
+3. Při shodě se zobrazí výpis exekučních řízení. Web nabízí základní výpis (celkový počet pravomocných exekucí, u koho jsou vedeny, doplňkové informace) a detailní výpis s podrobnostmi o každé exekuci. Za zobrazení detailu se podle webu platí dalších 60 Kč.
+4. Cena za elektronický údaj se podle webu snižuje podle toho, kolik údajů vám bylo v daném kalendářním roce poskytnuto.
+5. Výpis, který vám někdo ukáže, můžete ověřit v záložce „Ověření výpisu“ na stejném webu.
+
+Pokud výpis ukáže nulu, máte za sebou jen jednu ze dvou kontrol. Druhou je ISIR.
+
+## Jak najít insolvenční řízení v ISIR
+
+Vyhledávací formulář pro lustraci na isir.justice.cz umožňuje hledat podle příjmení nebo názvu, jména, IČ, data narození, rodného čísla, obce a spisové značky. Na stránce není žádná platba ani registrace. Právo do rejstříku nahlížet a pořizovat si z něj kopie a výpisy má každý (§ 419 odst. 3), s výjimkou údajů, o kterých tak stanoví insolvenční zákon.
+
+Aby výsledek patřil správné osobě, formulář nabízí i rodné číslo, datum narození, obec a u firem IČ. Čím přesnější údaj zadáte, tím jistěji.
+
+Potřebujete-li úřední dokument, zákon (§ 419 odst. 4) počítá s tím, že na žádost vydá ministerstvo nebo insolvenční soud úředně ověřený výstup, případně informaci, že požadovaný údaj není v rejstříku veden.
+
+Mějte na paměti i technický detail: na webu ISIR je oznámení, že v ověřovacím provozu běží nová podoba rejstříku, takže se vzhled formulářů může měnit.
+
+## Kdy se podívat
+
+Smysl to dává u sebe sama nebo u protistrany před smlouvou, třeba při koupi ojetého auta nebo před podpisem nájmu. Rejstříky jsou veřejné, ale hledejte v nich jen tehdy, když máte k tomu konkrétní důvod. Že výsledek z obou rejstříků nic nenašel, ještě neznamená, že dotyčný nemá jiné dluhy, protože rejstříky ukazují jen to, co do nich patří.
+
+## Časté chyby
+
+- **Hledat exekuci v ISIR.** Insolvenční rejstřík řeší insolvenční řízení, ne pravomocná exekuční řízení. Na to je CEE.
+- **Myslet si, že CEE je bezplatná státní databáze.** Web provozuje Exekutorská komora ČR a nahlížení je zpoplatněno podle vyhlášky č. 329/2008 Sb., 60 Kč za výpis.
+- **Zapomenout na starší řízení.** ISIR podle oznámení na svém webu obsahuje jen řízení zahájená po 1. lednu 2008, starší konkursní a vyrovnací řízení jsou v Evidenci úpadců.
+- **Brát snímek obrazovky jako úřední doklad.** Úředně ověřený výstup vydává na žádost ministerstvo nebo insolvenční soud (§ 419 odst. 4).
+- **Říkat „v registrech nic není“.** Řekněte, ve kterém registru jste hledali a kdy.
+
+## Co číst dál
+
+Když kupujete nebo pronajímáte, pomůže [ověření majitele bytu v katastru](https://cryptoczechia.com/cs/clanky/jak-overit-majitele-bytu-v-katastru-nemovitosti-cuzk-zdarma/) a [tipy na podvodné SMS](https://cryptoczechia.com/cs/clanky/podvodne-sms-jak-je-poznat/). Kdo hledá byt bez makléře, najde postup v článku o pronájmu bez makléře.
+
+## Zdroje
+
+Full article: https://cryptoczechia.com/cs/clanky/jak-zjistit-exekuce-a-insolvenci-isir-cee/
+
+Sources:
+- [Insolvenční zákon č. 182/2006 Sb., § 419, zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2006-182)
+- [ISIR, formulář pro lustraci, Ministerstvo spravedlnosti](https://isir.justice.cz/isir/common/index.do)
+- [Centrální evidence exekucí, Exekutorská komora ČR](https://www.ceecr.cz/)
+
+---
+
 ## Výpovědní doba 2027: jak dlouhá je a od kterého dne běží
 URL: https://cryptoczechia.com/cs/clanky/vypovedni-doba-2027-jak-dlouha-a-od-ktereho-dne-bezi/ | Category: praha | Updated: 2027-01-02
 
@@ -2274,85 +2349,5 @@ Sources:
 - [Zákony pro lidi: Zákon č. 586/1992 Sb., o daních z příjmů, § 4 (znění od 01.08.2026)](https://www.zakonyprolidi.cz/cs/1992-586)
 - [Garanční systém finančního trhu: Výše náhrady (pojištění vkladů do 100 000 EUR)](https://www.garancnisystem.cz/vyse-nahrady)
 - [Garanční fond obchodníků s cennými papíry: náhrada klientům do 20 000 EUR](https://www.gfo.cz/)
-
----
-
-## Český bankovní účet pro cizince a zahraniční převody (2026–2027): poplatky, SEPA/SWIFT, AML a blokace
-URL: https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/ | Category: praha | Updated: 2026-12-10
-
-Pro cizince v Česku dnes výběr banky nezávisí jen na úrocích nebo mobilní aplikaci. Rozhoduje také to, jak rychle se dostanete ke svým penězům, když banka začne prověřovat jejich původ. Banky uplatňují pravidla proti praní peněz (AML) podle zákona č. 253/2008 Sb. pod dohledem České národní banky (ČNB) a podezřelé obchody hlásí Finančnímu analytickému úřadu (FAÚ).
-
-Nejvíc se to týká lidí s příjmy ze zahraničí nebo z kryptoměn. Banky stále častěji uplatňují takzvaný de-risking: ukončí vztah s klientem, aniž by k tomu bylo potřeba soudní řízení.
-
-Blokace účtu uprostřed týdne může znamenat výpadek příjmu, nezaplacený nájem nebo zastavené podnikání. Kdo rozumí rozdílu mezi SEPA a SWIFT a umí doložit původ peněz (Source of Funds, SOF), ušetří tisíce korun a týdny čekání.
-
-> **Hlavní:** Převody v eurech přes SEPA stojí málo, převody SWIFT a směna EUR/CZK za bankovní marži 2,5–3,9 % stojí výrazně víc. Peníze z kryptoburz banky prověřují důkladněji, proto si schovávejte celou stopu obchodů. Když banka účet zablokuje, odpovězte písemně, včas a s doklady.
-
-## Právní rámec v ČR (2026–2027)
-
-Základem každého bankovního vztahu v České republice je zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu (ZAML). Banka je podle § 2 ZAML takzvanou povinnou osobou a odpovídá za hlášení podezřelých obchodů Finančnímu analytickému úřadu (FAÚ).
-
-### Klíčové právní mezníky a povinnosti
-
-1.  **Identifikace klienta (KYC):** Podle § 4 ZAML musí banka provést identifikaci před založením účtu. Pro občany EU stačí platný občanský průkaz nebo cestovní pas. Pro občany třetích zemí je nezbytné povolení k přechodnému pobytu (visa type D) nebo trvalý pobyt. Samotná turistická víza (type C) banky pro trvalé účty obvykle odmítají kvůli riziku krátkodobého pobytu.
-2.  **Povinnost hlášení (STR):** Banky musí hlásit podezřelé transakce Finančnímu analytickému úřadu do 24 hodin od zjištění. Pokud vaše transakce spustí algoritmus (např. rychlý tok velkých částek, časté převody z jurisdikcí s vysokým rizikem), může dojít k předběžnému pozastavení operací (§ 10 ZAML) ještě před vyšetřením.
-3.  **Seznam rizikových třetích zemí:** ČNB pravidelně aktualizuje seznamy. Transakce s těmito zeměmi podléhají „posílené péči“ (Enhanced Due Diligence), což prodlužuje dobu ověření zdrojů prostředků na týdny.
-4.  **Daňová přiznání a AML propojení:** Finanční správa ČR (Finanční úřad) má přístup k datům z bankovního registru. Nesoulad mezi deklarovaným příjmem OSVČ a obraty na účtě je primárním spouštěčem AML šetření.
-
-### Dokumentace podle statusu pobytu
-
-*   **Občané EU/EEA:** Občanský průkaz/pas + doklad o adrese trvalého pobytu v ČR (výpis z evidence obyvatel).
-*   **Dlouhodobé vízum (Type D):** Cestovní pas + rozhodnutí o povolení k přechodnému pobytu + potvrzení o zápisu do evidence obyvatel.
-*   **Zaměstnanecká karta:** Cestovní pas + rozhodnutí o udělení zaměstnanecké karty + smlouva o práci (pro ověření příjmu).
-*   **OSVČ (Živnostenské oprávnění):** Kromě výše uvedeného také výpis z živnostenského rejstříku a často doklad o posledním daňovém přiznání.
-
-## Přehled regulace, poplatků a limitů
-
-Následující tabulka shrnuje klíčové parametry, na které se musíte zaměřit při výběru banky a nastavení převodů. Čísla jsou založena na průměrných tržních podmínkách v roce 2026.
-
-| Parametr | Detail / Limit | Právní základ / Poznámka |
-| :--- | :--- | :--- |
-| **Identifikace (KYC)** | Nutná pro založení účtu | § 4 ZAML č. 253/2008 Sb. |
-| **Hlášení podezřelé transakce** | Do 24 hodin po zjištění | § 10 ZAML, FAÚ |
-| **SEPA převod (Standard)** | 1 pracovní den | Nařízení EU 260/2012 |
-| **SEPA Instant (SCT Inst)** | Do 10 sekund, 24/7 | Limit 100 000 EUR na transakci |
-| **SWIFT marže (Spread)** | 1,5 % – 3,9 % nad tržním kurzem | Skrytý náklad, nevybírá se zvlášť |
-| **Poplatek za SWIFT OUR** | 150 – 400 Kč / transakce | Platí odesílatel všechny poplatky |
-| **Minimální obrat pro AML check** | Individuální, často >50 000 Kč | Banky používají interní skóre rizika |
-| **Doba vyřízení SOF (Source of Funds)** | 3 – 14 pracovních dnů | Závisí na komplexnosti zdroje |
-| **Daňová přiléhavost** | Roční přiznání k dani z příjmů | Zákon č. 586/1992 Sb. |
-
-Tato data slouží jako referenční bod pro plánování. Každá banka má vlastní interní směrnice, které mohou být přísnější než zákonné minimum. Dál najdete srovnání typů účtů, skryté poplatky při převodech a postup pro případ blokace.
-
-## Praktický postup: Otevření účtu a ověření totožnosti (KYC/AML)
-
-Otevření účtu se u cizinců řídí zákonem č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu (dále jen „ZAML“). Banky v roce 2026/2027 aplikují automatizované skeny, které okamžitě blokovají transakce s nesouladem mezi deklarovaným účelem a skutečným tokem peněz.
-
-### Krok za krokem: Dokumentace podle statusu
-
-Úspěch otevření účtu závisí na přesné klasifikaci vašeho pobytového titulu. Banky rozlišují mezi občany EU a třetích zemí s odlišnou mírou rizika.
-
-1.  **Občané EU/EEA:**
-    *   **Požadavek:** Platný občanský průkaz nebo cestovní pas.
-    *   **Důkaz o adrese:** Pokud nemáte trvalý pobyt v ČR, banky vyžadují potvrzení o dočasné adrese (registrace u cizinecké policie do 30 dnů) nebo fakturu za energie/telekomunikace na vaši adresu starší 3 měsíců.
-    *   **Poznámka:** Bez trvalého pobytu mohou některé banky odepřít přístup k některým produktům nebo požadovat vyšší počáteční vklad.
-
-2.  **Občané mimo EU (DLU – dlouhodobé vízum / Zaměstnanecká karta):**
-    *   **Požadavek:** Cestovní pas s platným vízem D (DLU) nebo platná zaměstnanecká karta.
-    *   **Potvrzení o zaměstnání:** Pracovní smlouva nebo potvrzení od zaměstnavatele. Pokud jste OSVČ, živnostenský list a poslední daňové přiznání.
-    *   **Důkaz o zázemí:** Výpis z bankovního účtu z domovské země za posledních 3–6 měsíců, prokazující finanční stabilitu.
-
-3.  **Důvod otevření účtu:**
-    *   Banka musí znát účel. Běžné účty jsou pro mzdy a běžné výdaje. Účty pro investice nebo podnikání vyžadují zvláštní schválení a často vyšší počáteční vklad (min. 10 000–50 000 CZK).
-
-### Finanční matice: Skutečné náklady na převody a konverze
-
-Při výběru banky nesledujte pouze měsíční paušál za vedení účtu. Skutečnou cenu určují skryté náklady na konverzi měny a poplatky za převody. Následující tabulka porovnává reálné scenáře pro cizince, kteří pravidelně přijímají mzdu v EUR a platí v CZK.
-
-Full article: https://cryptoczechia.com/cs/clanky/cesky-bankovni-ucet-pro-cizince-sepa-swift-aml-2026/
-
-Sources:
-- [Zákony pro lidi: Zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů...](https://www.zakonyprolidi.cz/cs/2008-253)
-- [Zákony pro lidi: Zákon č. 326/1999 Sb., o pobytu cizinců na území České republiky (zněn...](https://www.zakonyprolidi.cz/cs/1999-326)
 
 ---
