@@ -252,6 +252,77 @@ Sources:
 
 ---
 
+## Notice period in Czechia in 2027: length and start day
+URL: https://cryptoczechia.com/articles/notice-period-czechia-2027-how-long-when-it-starts/ | Category: praha | Updated: 2027-01-02
+
+You write your resignation on Wednesday 30 December and give it to HR. **The notice period in Czechia is at least 2 months, and it starts on the day the employer receives the letter. Your employment therefore ends on Sunday 28 February 2027.** Not on 30 January. For a December letter the old and new rules give the same date; the June 2025 change shortens the period for letters delivered in January.
+
+> **The short version:** the rule is in section 51 of the Labour Code (Act 262/2006 Coll.). The period starts on the day the notice is delivered and ends on the day with the same number two months later. If that month has no such day, it ends on the last day of the month. Delivery is what counts, not the date on the letter, so keep proof of it.
+
+Key facts: 2 months - minimum notice period when you resign; day of delivery - when the period starts; 28 Feb 2027 - end for a notice delivered 30 Dec 2026; 4 and 8 months - longest probation, ordinary employee and manager
+
+## What the law says
+
+A few provisions of the current Labour Code answer almost every question ([zakonyprolidi.cz, Act 262/2006 Coll.](https://www.zakonyprolidi.cz/cs/2006-262)):
+
+- **Section 50:** a notice must be in writing. An employee may resign for any reason or give none. Once delivered, a notice can be withdrawn only if the other side agrees, in writing.
+- **Section 51(1):** the period starts on the day the notice is delivered and ends on the day that matches it by number. If the last month has no such day, it ends on the last day of that month.
+- **Section 51(2):** at least 2 months. One month applies only to a notice given to an employee for the reasons in section 52 letters f to h (not meeting the legal requirements, failing the job after a written warning, or a serious breach of duties). When you resign, it is at least 2 months, with one exception: resigning because your work is being transferred to another employer (section 51a), which has its own shorter periods.
+- **Section 51(3):** the two sides can lengthen the period or change its course by a written agreement, but it must be the same for both of them.
+
+Version 65, valid from 1 January 2027, has the same sections 35 and 51, so the new year changes nothing here.
+
+## What changed in June 2025
+
+Act 120/2025 Coll. took effect on 1 June 2025 and rewrote section 51. Before that, the period started on the first day of the month after delivery. The Ministry of Labour and Social Affairs states both rules in its handbook, with an example: a two-month notice delivered on 5 July 2025 ends on 5 September 2025 ([MPSV handbook](https://ppropo.mpsv.cz/VI21Obecnepodminkyplatnostivypov)). A notice delivered before 1 June 2025 still follows the old wording, so any notice you give now follows the new one.
+
+## Worked dates for resignations (2 months)
+
+Computed with a script. The last column is the old rule, which is why older articles quote other dates.
+
+| Notice delivered | Last day of employment | Under the old rule |
+|---|---|---|
+| Tue 29 Dec 2026 | Sun 28 Feb 2027 | 28 Feb 2027 |
+| Wed 30 Dec 2026 | Sun 28 Feb 2027 | 28 Feb 2027 |
+| Thu 31 Dec 2026 | Sun 28 Feb 2027 | 28 Feb 2027 |
+| Mon 4 Jan 2027 | Thu 4 Mar 2027 | 31 Mar 2027 |
+| Fri 15 Jan 2027 | Mon 15 Mar 2027 | 31 Mar 2027 |
+| Fri 29 Jan 2027 | Mon 29 Mar 2027 | 31 Mar 2027 |
+| Sun 31 Jan 2027 | Wed 31 Mar 2027 | 31 Mar 2027 |
+
+Resigning on 29, 30 or 31 December gives the same end date, 28 February, because February has no 29th, 30th or 31st. A notice delivered in January now ends up to four weeks earlier than it used to.
+
+If the last day falls on a weekend, as 28 February 2027 does, section 51 contains no rule that moves it to a working day. Your last day at work is whatever your schedule says before it, and the employment legally ends at the end of that Sunday. Ask HR for your last working day in writing.
+
+## How to deliver it so the date is certain
+
+The date counts from delivery, so how you deliver matters. Section 337 covers a notice from an employee to an employer:
+
+1. **In person at the employer's seat.** The notice is delivered when the employer takes it. On your request the employer must confirm receipt in writing. Keep a signed, dated copy. If the employer refuses to take it, it counts as delivered at the moment of refusal.
+2. **By e-mail**, only to the address the employer gave you for this purpose, and the letter must be signed. It counts as delivered when the employer confirms receipt in writing, or on the last day of 15 days from delivery if nobody confirms. It does not count if the message bounces back.
+3. **By data box**, if the employer has not blocked receiving from private persons. If the employer does not open it within 10 days, it counts as delivered on the last of those days.
+
+The practical lesson: an unconfirmed e-mail sent on 30 December could, in the worst case, count as delivered only around 14 January, and then the 2 months run to 14 March 2027 instead of 28 February. Get a confirmation reply, or hand over a paper copy.
+
+## Probation is a different clock
+
+In probation there is no notice period at all: either side can cancel the employment in writing, and it ends on the day of delivery unless the letter names a later day (section 66). The probation itself has a ceiling: 4 months for an ordinary employee and 8 months for a manager, counted from the first day of employment (section 35). A probation agreed before 1 June 2025 still follows the old section 35 (Article II of Act 120/2025).
+
+## What this article does not cover
+
+It covers resigning from an ordinary employment contract. It does not cover notice given by the employer (which needs one of the reasons in section 52 and is barred in the protected periods of section 53), agreements to end employment on a chosen day (section 49), a longer period agreed in your contract, or what a resignation means for a residence or work permit. If you are a foreigner on an employee card, read [how residence documents are handled in December 2026](https://cryptoczechia.com/articles/extend-czech-residence-permit-employee-card-by-post-december-2026/) and ask the Ministry of the Interior or a lawyer before you hand in the letter.
+
+## Useful next reads
+
+Full article: https://cryptoczechia.com/articles/notice-period-czechia-2027-how-long-when-it-starts/
+
+Sources:
+- [zakonyprolidi.cz, Act 262/2006 Coll.](https://www.zakonyprolidi.cz/cs/2006-262)
+- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2025-120)
+- [MPSV handbook](https://ppropo.mpsv.cz/VI21Obecnepodminkyplatnostivypov)
+
+---
+
 ## Your Czech landlord owes you interest on the deposit: a court added CZK 8,272 to fifteen thousand
 URL: https://cryptoczechia.com/articles/rental-deposit-interest-czech-republic-what-landlord-owes/ | Category: praha | Updated: 2027-01-02
 
@@ -2285,65 +2356,5 @@ Sources:
 - [Czech National Bank (ČNB): Consumer Protection & Unlicensed Entity Warnings](https://www.cnb.cz/en/supervision-financial-market/consumer-protection/)
 - [Policie ČR: Cybercrime Prevention & Fake Banker Warnings](https://www.policie.cz/clanek/kyberkriminalita.aspx)
 - [Czech Banking Association (ČBA): Cyber Test & Safe Banking Rules](https://cbaonline.cz/)
-
----
-
-## Verified crypto market data in 2026: how to separate real trading turnover from wash trading and misleading performance claims
-URL: https://cryptoczechia.com/articles/verified-crypto-market-data-volume-performance-2026/ | Category: trhy | Updated: 2026-12-09
-
-**In digital asset markets, headline volume numbers and viral profit screenshots are among the easiest statistics to distort, and among the hardest for casual readers to verify without a checklist.** Peer-reviewed research from the National Bureau of Economic Research (NBER) found that automated wash trading averages over 70% of reported spot volume on unregulated venues, while cherry-picked performance graphics routinely omit drawdowns, fees, and losing periods.
-
-![Financial analyst inspecting real-time market turnover logs, timestamps and order-book depth metrics](img:market-data-volume-2026 "Institutional data audits verify raw timestamps, order-book depth and net-of-fee drawdowns rather than relying on unverified screenshots. Illustrative photo.")
-
-## 🔎 How can you tell real spot and derivatives volume from wash trading?
-
-Wash trading occurs when the same entity, or a venue's internal bot, repeatedly buys and sells an asset to itself to manufacture artificial turnover. Unlike regulated securities markets with consolidated tapes, crypto order flow is fragmented across dozens of venues, making self-reported 24-hour volume unreliable on its own.
-
-Market-data researchers distinguish genuine liquidity from fabricated turnover using three cross-checks:
-
-- **Order-book depth vs. reported volume:** Real markets with $500 million in daily turnover exhibit deep resting bids and asks within 1% to 2% of mid-price. A venue printing massive volume on a thin order book with wide bid-ask spreads is a typical sign of wash trading.
-- **Trade-size distribution (Benford's Law & clustering):** Genuine retail and institutional flow clusters naturally around round fiat or coin amounts (e.g., $100, $1,000, 0.1 BTC) and follows power-law tails. Synthetic bots frequently generate uniform random trade sizes or constant intervals across off-peak hours.
-- **Open interest and funding alignment in derivatives:** In perpetual futures, legitimate volume spikes normally coincide with measurable shifts in open interest, funding rates, and on-chain settlement flows, not isolated prints disconnected from global reference prices.
-
-## Why do unverified "win screenshots" and backtests mislead readers?
-
-Social-media profit cards showing "+340% ROE" are built to hide risk. Three statistical biases make cropped screenshots useless as evidence:
-
-1. **Selection and survivorship bias:** A promoter can open ten high-leverage positions across separate accounts, share only the single winning card, and delete the nine liquidated accounts.
-2. **Unrealized ROE vs. account equity:** A +200% return on a 20x leveraged position risking 1% of capital equals just +2% on total equity, and a single liquidation wipes out weeks of small gains. See how leverage distorts risk in our analysis of [leverage and liquidations in crypto markets](https://cryptoczechia.com/articles/leverage-liquidations-november-lessons/).
-3. **In-sample overfitting:** Backtests tuned to past price history without transaction costs can show smooth upward equity curves that collapse immediately in live market conditions.
-
-When unverified claims are paired with paid "VIP signal groups" or guaranteed-return promises, they frequently overlap with consumer fraud. Review the warning signs in our guide to [how to spot crypto scams in the Czech Republic](https://cryptoczechia.com/articles/crypto-scams-czech-republic/) and always verify whether a service holds an EU authorization via [how to check a MiCA crypto licence](https://cryptoczechia.com/articles/how-to-check-crypto-licence-mica/).
-
-## 📊 What are the 5 institutional metrics that prove whether numbers are real?
-
-Under institutional reporting frameworks such as the **Global Investment Performance Standards (GIPS)** and EU **MiCA** market-integrity rules, serious market data and performance disclosures are judged by five verifiable metrics:
-
-| Institutional metric | What it actually proves | Common red flag | Verifiable standard |
-| --- | --- | --- | --- |
-| **1. Real turnover & depth** | Liquidity can absorb orders without distortion | High 24h volume with shallow 1% order-book depth | Cross-checked against regulated reference indices and 1%–2% depth |
-| **2. Out-of-sample testing** | Methodology works on unseen future data | Parameters optimized only on historical bull runs | Strict walk-forward or live paper/production track record |
-| **3. Maximum drawdown (MDD)** | Worst peak-to-trough capital loss endured | Showing total return while hiding 50%+ interim drops | Full equity curve with peak-to-trough % and recovery time |
-| **4. Net of fees & slippage** | Realism after real-world execution friction | Gross theoretical fills at mid-price with 0% fees | Taker/maker fees, funding costs, and realistic spread slippage included |
-| **5. Data freshness & timestamps** | Quotes and logs are current and unaltered | Stale cached prices or undated cropped screenshots | UTC ISO-8601 timestamps, feed latency (<1s for live quotes), immutable audit logs |
-
-## Why does data freshness matter so much in 2026?
-
-In fast-moving markets, a quote delayed by even 60 seconds, or a cached dashboard showing yesterday's volume, can misrepresent spread costs, liquidation levels, and cross-venue arbitrage gaps. Always check three freshness signals before trusting any crypto market page: an explicit **UTC timestamp** on every table or chart, a documented **data source and aggregation methodology**, and clear separation between **real-time feeds** and **daily end-of-day snapshots**. Our [crypto prices page](https://cryptoczechia.com/crypto-prices/) shows live CZK quotes, and the [crypto profit calculator](https://cryptoczechia.com/crypto-profit-calculator/) puts fees back into any return you are shown.
-
-*This article is for educational and informational purposes only and does not constitute investment advice or financial recommendations.*
-
-## Sources
-
-- [NBER Working Paper 30783: Crypto Wash Trading (Cong, Li, Tang, Yang)](https://www.nber.org/papers/w30783)
-- [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
-- [European Securities and Markets Authority (ESMA): MiCA Market Integrity & Transparency Guidelines](https://www.esma.europa.eu/)
-- [Kaiko Research: Market Data & Exchange Liquidity Methodology](https://research.kaiko.com/)
-
-Sources:
-- [NBER Working Paper 30783: Crypto Wash Trading (Cong, Li, Tang, Yang)](https://www.nber.org/papers/w30783)
-- [European Securities and Markets Authority (ESMA): MiCA Market Integrity & Transparency...](https://www.esma.europa.eu/)
-- [CFA Institute: Global Investment Performance Standards (GIPS)](https://www.cfainstitute.org/en/ethics-standards/codes/gips-standards)
-- [Kaiko Research: Market Data & Exchange Liquidity Methodology](https://research.kaiko.com/)
 
 ---

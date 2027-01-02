@@ -258,6 +258,81 @@ Sources:
 
 ---
 
+## Výpovědní doba 2027: jak dlouhá je a od kterého dne běží
+URL: https://cryptoczechia.com/cs/clanky/vypovedni-doba-2027-jak-dlouha-a-od-ktereho-dne-bezi/ | Category: praha | Updated: 2027-01-02
+
+Ve středu 30. prosince napíšete výpověď a předáte ji personalistce. **Výpovědní doba je nejméně 2 měsíce a běží ode dne, kdy zaměstnavatel výpověď převzal. Pracovní poměr tedy skončí v neděli 28. února 2027.** Ne 30. ledna. U prosincové výpovědi vychází staré i nové pravidlo stejně; změna z června 2025 zkracuje dobu u výpovědí doručených v lednu.
+
+> **Stručně:** pravidlo je v § 51 zákoníku práce (zákon č. 262/2006 Sb.). Doba začíná dnem doručení a končí dnem, který se číslem shoduje, o dva měsíce později. Není-li takový den, končí posledním dnem měsíce. Rozhoduje doručení, ne datum na papíře, proto si doručení doložte.
+
+Key facts: 2 měsíce - nejkratší výpovědní doba při výpovědi zaměstnance; den doručení - od něj doba běží; 28. 2. 2027 - konec při doručení 30. 12. 2026; 4 a 8 měsíců - nejdelší zkušební doba, řadový zaměstnanec a vedoucí
+
+## Co říká zákon
+
+Na většinu otázek stačí několik ustanovení platného zákoníku práce ([zakonyprolidi.cz, zákon 262/2006 Sb.](https://www.zakonyprolidi.cz/cs/2006-262)):
+
+- **§ 50:** výpověď musí být písemná. Zaměstnanec může dát výpověď z jakéhokoli důvodu, nebo bez uvedení důvodu. Doručenou výpověď lze odvolat jen se souhlasem druhé strany, také písemným.
+- **§ 51 odst. 1:** doba začíná dnem doručení a končí dnem, který se s ním číslem shoduje. Není-li takový den v posledním měsíci, připadne konec na poslední den měsíce.
+- **§ 51 odst. 2:** nejméně 2 měsíce. Jeden měsíc platí jen pro výpověď danou zaměstnanci z důvodů podle § 52 písm. f) až h) (nesplňuje předpoklady, neuspokojivé výsledky po písemné výzvě, závažné porušení povinností). Když dáváte výpověď vy, jsou to nejméně 2 měsíce, s jedinou výjimkou: výpověď kvůli přechodu práv a povinností na jiného zaměstnavatele (§ 51a), kde platí vlastní, kratší lhůty.
+- **§ 51 odst. 3:** písemnou dohodou lze dobu prodloužit nebo změnit její běh, ale pro obě strany stejně.
+
+Znění platné od 1. ledna 2027 (verze 65 na stejném webu) má § 35 i § 51 beze změny. Novým rokem se tu nic nemění.
+
+## Co se změnilo v červnu 2025
+
+Zákon č. 120/2025 Sb. nabyl účinnosti 1. června 2025 a § 51 přepsal. Dřív doba začínala prvním dnem měsíce následujícího po doručení. Obě pravidla uvádí příručka ministerstva práce a sociálních věcí, včetně příkladu: dvouměsíční doba u výpovědi doručené 5. 7. 2025 skončí 5. 9. 2025 ([příručka MPSV](https://ppropo.mpsv.cz/VI21Obecnepodminkyplatnostivypov)). Výpověď doručená před 1. červnem 2025 se dál řídí starým zněním. Všechno, co dáte nyní, jde podle nového.
+
+## Příklady dat u výpovědi zaměstnance (2 měsíce)
+
+Data jsem spočítal skriptem. Poslední sloupec ukazuje výsledek podle starého pravidla, aby bylo vidět, proč starší články uvádějí jiná čísla.
+
+| Výpověď doručena | Poslední den pracovního poměru | Podle starého pravidla |
+|---|---|---|
+| út 29. 12. 2026 | ne 28. 2. 2027 | 28. 2. 2027 |
+| st 30. 12. 2026 | ne 28. 2. 2027 | 28. 2. 2027 |
+| čt 31. 12. 2026 | ne 28. 2. 2027 | 28. 2. 2027 |
+| po 4. 1. 2027 | čt 4. 3. 2027 | 31. 3. 2027 |
+| pá 15. 1. 2027 | po 15. 3. 2027 | 31. 3. 2027 |
+| pá 29. 1. 2027 | po 29. 3. 2027 | 31. 3. 2027 |
+| ne 31. 1. 2027 | st 31. 3. 2027 | 31. 3. 2027 |
+
+Dvě věci stojí za povšimnutí. Výpověď z 29., 30. i 31. prosince končí stejně, 28. února, protože únor nemá 29., 30. ani 31. den. A výpověď doručená na začátku nebo uprostřed ledna dnes končí až o čtyři týdny dřív než dřív, což se hodí, když chcete odejít rychle, a vadí, když jste počítali s dlouhým překryvem s novým místem.
+
+Připadne-li poslední den na víkend, jako 28. února 2027, § 51 žádné pravidlo o posunu na pracovní den neobsahuje. Poslední pracovní den vyplyne z vašeho rozpisu směn před tímto datem a pracovní poměr končí uplynutím neděle. Zeptejte se personálního oddělení, který den je poslední pracovní, a nechte si to potvrdit písemně.
+
+## Jak výpověď doručit, aby datum seděl
+
+Doba běží od doručení, takže na způsobu záleží. Výpověď zaměstnance zaměstnavateli upravuje § 337:
+
+1. **Osobně v sídle zaměstnavatele.** Doručeno je, jakmile ji zaměstnavatel převezme. Na vaši žádost to musí písemně potvrdit. Udělejte dvě vyhotovení a jedno nechte podepsat s datem. Odmítne-li ji převzít, platí za doručenou v okamžiku odmítnutí.
+2. **E-mailem**, jen na adresu, kterou vám zaměstnavatel pro tento účel sdělil, a výpověď musí být podepsaná. Je doručena, když zaměstnavatel převzetí písemně potvrdí, nebo posledním dnem 15denní lhůty od dodání, pokud nepotvrdí. Vrátí-li se zpráva jako nedoručitelná, doručení neproběhlo.
+3. **Datovou schránkou**, pokud ji zaměstnavatel nemá zablokovanou pro dodávání od soukromých osob. Nepřihlásí-li se do 10 dnů, platí za doručenou posledním dnem této lhůty.
+
+Praktický závěr: nepotvrzený e-mail odeslaný 30. prosince může být v nejhorším případě doručen až kolem 14. ledna a dva měsíce pak skončí 14. března 2027 místo 28. února. Vyžádejte si potvrzovací odpověď, nebo předejte papír.
+
+## Zkušební doba jede na jiné hodiny
+
+Ve zkušební době žádná výpovědní doba není: obě strany mohou pracovní poměr písemně zrušit a skončí dnem doručení, není-li v zrušení uveden den pozdější (§ 66). Samotná zkušební doba má strop: 4 měsíce u řadového zaměstnance a 8 měsíců u vedoucího, od vzniku pracovního poměru (§ 35). Zkušební doba sjednaná před 1. červnem 2025 se dál řídí starým § 35 (čl. II zákona č. 120/2025 Sb.).
+
+## Co tento text neřeší
+
+Jde o výpověď z běžné pracovní smlouvy. Neřeší výpověď od zaměstnavatele (potřebuje důvod podle § 52 a v ochranné době podle § 53 je zakázána), dohodu o skončení k vybranému dni (§ 49), delší dobu sjednanou ve smlouvě ani dopad skončení práce na povolení k pobytu nebo k práci. Máte-li zaměstnaneckou kartu, přečtěte si [jak se v prosinci 2026 vyřizují pobytové doklady](https://cryptoczechia.com/cs/clanky/prodlouzeni-pobytu-zamestnanecke-karty-postou-prosinec-2026/) a před podáním výpovědi se zeptejte ministerstva vnitra nebo právníka.
+
+## Co číst dál
+
+- Kolik berete mezi místy a po nich: [minimální a průměrná mzda 2026](https://cryptoczechia.com/cs/clanky/minimalni-prumerna-mzda-2026-cisty-plat/).
+- Začíná-li nové místo 1. ledna: [co se mění od 1. ledna 2027](https://cryptoczechia.com/cs/clanky/co-se-meni-od-1-ledna-2027-penize/).
+- Nová minimální mzda a pojištění pro cizince: [24 900 Kč od roku 2027](https://cryptoczechia.com/cs/clanky/cesko-2027-minimalni-mzda-zdravotni-pojisteni-cizinci/).
+
+Full article: https://cryptoczechia.com/cs/clanky/vypovedni-doba-2027-jak-dlouha-a-od-ktereho-dne-bezi/
+
+Sources:
+- [zakonyprolidi.cz, zákon 262/2006 Sb.](https://www.zakonyprolidi.cz/cs/2006-262)
+- [zakonyprolidi.cz](https://www.zakonyprolidi.cz/cs/2025-120)
+- [příručka MPSV](https://ppropo.mpsv.cz/VI21Obecnepodminkyplatnostivypov)
+
+---
+
 ## Pronajímatel vám dluží úroky z kauce: k patnácti tisícům soud přidal 8 272 korun
 URL: https://cryptoczechia.com/cs/clanky/uroky-z-kauce-za-byt-kolik-vam-dluzi-pronajimatel/ | Category: praha | Updated: 2027-01-02
 
